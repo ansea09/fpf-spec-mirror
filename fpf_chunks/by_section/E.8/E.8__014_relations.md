@@ -6,7 +6,7 @@ section_id: "E.8:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__014_relations.md"
-commit_sha: "9d38fbfe4ce5b72d8fe05e839cbca0025a5b31cf"
+commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:12 — Relations"

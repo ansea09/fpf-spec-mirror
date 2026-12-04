@@ -6,7 +6,7 @@ section_id: "E.7:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__002_problem-frame.md"
-commit_sha: "9d38fbfe4ce5b72d8fe05e839cbca0025a5b31cf"
+commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:1 — Problem frame"

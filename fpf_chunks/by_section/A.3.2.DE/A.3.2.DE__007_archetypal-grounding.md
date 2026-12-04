@@ -6,7 +6,7 @@ section_id: "A.3.2.DE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__007_archetypal-grounding.md"
-commit_sha: "9d38fbfe4ce5b72d8fe05e839cbca0025a5b31cf"
+commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:5 — Archetypal Grounding"

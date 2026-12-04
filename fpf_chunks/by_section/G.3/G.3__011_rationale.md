@@ -6,7 +6,7 @@ section_id: "G.3:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__011_rationale.md"
-commit_sha: "9d38fbfe4ce5b72d8fe05e839cbca0025a5b31cf"
+commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:10 — Rationale"

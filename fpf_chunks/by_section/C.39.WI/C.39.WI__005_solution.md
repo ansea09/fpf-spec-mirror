@@ -6,7 +6,7 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "9d38fbfe4ce5b72d8fe05e839cbca0025a5b31cf"
+commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
@@ -147,7 +147,7 @@ If they require incompatible actions, obtain the discriminating contribution or 
 
 Correct a wrong criterion where it is maintained and in the working forms that supply it at the decision. Remove the obsolete instruction when leaving it alongside a reminder would preserve the conflict.
 
-A correct criterion that cannot be performed may instead need different provision. Preserve the useful operation while changing its support.
+When the criterion is sound, establish whether the performer can use it and whether it actually governs the consequential choice. A performer can demonstrate the operation once the omission has been pointed out. Both a repaired practice and the old practice with that extra prompt can produce this demonstration. At the next ordinary decision, supply the information and authority available there and observe which result gets accepted. A direct demonstration can also suffice: identify a condition the earlier faulty decision required and establish that the changed practice rules out that condition at the relevant point. Receiving the right information still leaves open whether it governs the choice. Preserve the useful operation and change the support its use requires.
 
 When the remedy changes the Method, identify and qualify that change. A.3.1.MI connects introduction with the comparison of delivery, mechanism and context; IS.2 and IS.3 supply diagnosis and strategy within a helping undertaking. Their adequate results can enter this repair without repeating their work.
 
