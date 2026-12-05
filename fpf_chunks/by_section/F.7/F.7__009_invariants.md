@@ -6,12 +6,12 @@ section_id: "F.7:8"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__009_invariants.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:8 — Invariants"
-line_start: 129467
-line_end: 129478
+line_start: 129471
+line_end: 129482
 dependencies:
   - "A.6.9"
   - "B.3"

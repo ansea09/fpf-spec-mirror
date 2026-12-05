@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__002_problem-frame.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:1 — Problem frame"
-line_start: 127050
-line_end: 127059
+line_start: 127054
+line_end: 127063
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

@@ -6,12 +6,12 @@ section_id: "E.18.1:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__011_rationale.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:10 — Rationale"
-line_start: 119492
-line_end: 119497
+line_start: 119496
+line_end: 119501
 dependencies:
   - "A.15"
   - "A.15.PROD"

@@ -6,12 +6,12 @@ section_id: "F.0.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__006_archetypal-grounding.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:5 — Archetypal Grounding"
-line_start: 126902
-line_end: 126954
+line_start: 126906
+line_end: 126958
 dependencies:
   - "A.2.4"
   - "C.2.1"

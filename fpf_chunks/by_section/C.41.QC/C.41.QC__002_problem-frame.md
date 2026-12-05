@@ -6,12 +6,12 @@ section_id: "C.41.QC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__002_problem-frame.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:1 — Problem frame"
-line_start: 95025
-line_end: 95032
+line_start: 95027
+line_end: 95034
 dependencies:
   - "A.10"
   - "C.41"

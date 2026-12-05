@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.MA.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
-line_start: 127044
-line_end: 127204
+line_start: 127048
+line_end: 127208
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

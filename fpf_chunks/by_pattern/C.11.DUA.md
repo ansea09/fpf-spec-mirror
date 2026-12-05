@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DUA.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
 line_start: 60560
-line_end: 60820
+line_end: 60822
 dependencies:
   - "A.10"
   - "C.11"
@@ -141,6 +141,8 @@ Follow the selected method through its completion requirements. Keep the recomme
 Apply the same appraisal to any prescribed record. If it has binding force, distinguish its usefulness from what the current procedure requires and use the available revision route. This appraisal does not grant permission to disregard it.
 
 Finish when the recipient has the warranted answer and continuation for the present question, including a justified stop when necessary. Reopen when the receiving use, possible consequence, feasible means, source basis or information opportunity changes materially.
+
+If it is still unclear how a recommendation could take effect in the work, use **C.43:4.3–4.6** to connect it to a decision or an action already required, the means of acting in time, and the consequences that could call for revision. To explain what happened, trace which advice reached the recipient, what they actually did, and what the evidence supports about its effect (**C.43:4.1–4.2**).
 
 #### C.11.DUA:4.5 - Keep recognition and assurance about the same advice
 

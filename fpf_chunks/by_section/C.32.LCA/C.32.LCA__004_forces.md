@@ -6,12 +6,12 @@ section_id: "C.32.LCA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__004_forces.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:3 — Forces"
-line_start: 80725
-line_end: 80736
+line_start: 80727
+line_end: 80738
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

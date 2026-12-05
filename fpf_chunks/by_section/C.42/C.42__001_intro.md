@@ -6,12 +6,12 @@ section_id: "C.42:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__001_intro.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:intro — Intro"
-line_start: 95215
-line_end: 95220
+line_start: 95217
+line_end: 95222
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

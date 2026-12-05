@@ -6,12 +6,12 @@ section_id: "C.39.SA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__007_bias-annotation.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.39.SA — Choose Composition Scales and Model Abstraction for the Task"
   - "C.39.SA:6 — Bias-Annotation"
-line_start: 88345
-line_end: 88352
+line_start: 88347
+line_end: 88354
 dependencies:
   - "B.1"
   - "B.5.MR"

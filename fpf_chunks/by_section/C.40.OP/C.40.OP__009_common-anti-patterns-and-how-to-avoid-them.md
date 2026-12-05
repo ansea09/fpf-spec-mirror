@@ -6,12 +6,12 @@ section_id: "C.40.OP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 93158
-line_end: 93169
+line_start: 93160
+line_end: 93171
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

@@ -6,12 +6,12 @@ section_id: "C.39.WA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__006_archetypal-grounding.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:5 — Archetypal Grounding"
-line_start: 88113
-line_end: 88170
+line_start: 88115
+line_end: 88172
 dependencies:
   - "C.20"
   - "C.39.QR"

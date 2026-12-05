@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.2.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
-line_start: 127869
-line_end: 128079
+line_start: 127873
+line_end: 128083
 dependencies:
   - "A.11"
   - "A.7"

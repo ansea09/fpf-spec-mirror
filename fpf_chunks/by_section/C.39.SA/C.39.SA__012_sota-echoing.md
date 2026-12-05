@@ -6,12 +6,12 @@ section_id: "C.39.SA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__012_sota-echoing.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.39.SA — Choose Composition Scales and Model Abstraction for the Task"
   - "C.39.SA:11 — SoTA-Echoing"
-line_start: 88371
-line_end: 88374
+line_start: 88373
+line_end: 88376
 dependencies:
   - "B.1"
   - "B.5.MR"

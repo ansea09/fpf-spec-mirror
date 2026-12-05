@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 95571
-line_end: 96104
+line_start: 95573
+line_end: 96108
 dependencies:
   - "A.12"
   - "C.11"
@@ -365,6 +365,8 @@ To explain how an existing control arrangement can behave, recover the installed
 **Assess the situation → construct possible continuations → compare and choose → realize the action → examine what happened → revise the continuation.**
 
 Each phrase recalls a relation developed above. Assessment is sufficient relative to the choice. Alternatives include future conditional actions. Comparison includes the consequences and means of the whole continuation. Realization connects a decision to a change in the subject. Examination supplies evidence for the next use. Revision follows the dependency whose basis changed.
+
+When offering advice is one possible intervention, ask what following it would make possible, whose work it would require or displace, and when the recipient could use it. If you still need to decide whether that work is worthwhile or when to suggest it, use **C.11.DUA** with §4.3–4.4.
 
 Use the mantra to locate the unresolved connection, then work there. A new observation can send reasoning to the model, a resource constraint to the alternatives, or a changed purpose to the comparison basis. Several answers can be refined together. The arrows give a teaching order, not a one-pass workflow or a required first step. Use the fuller explanation and subject Methods when a remembered phrase no longer supplies the needed operation.
 

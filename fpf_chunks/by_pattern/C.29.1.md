@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.1.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
-line_start: 73494
-line_end: 73923
+line_start: 73496
+line_end: 73925
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

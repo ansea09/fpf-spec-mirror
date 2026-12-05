@@ -6,12 +6,12 @@ section_id: "C.39.SA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__003_problem.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.39.SA — Choose Composition Scales and Model Abstraction for the Task"
   - "C.39.SA:2 — Problem"
-line_start: 88314
-line_end: 88317
+line_start: 88316
+line_end: 88319
 dependencies:
   - "B.1"
   - "B.5.MR"

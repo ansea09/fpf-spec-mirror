@@ -6,12 +6,12 @@ section_id: "F.7:12"
 section_title: "Reasoning with a comparison row"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__013_reasoning-with-a-comparison-row.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:12 — Reasoning with a comparison row"
-line_start: 129557
-line_end: 129567
+line_start: 129561
+line_end: 129571
 dependencies:
   - "A.6.9"
   - "B.3"

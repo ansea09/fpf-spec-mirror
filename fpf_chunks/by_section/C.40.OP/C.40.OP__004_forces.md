@@ -6,12 +6,12 @@ section_id: "C.40.OP:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__004_forces.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:3 — Forces"
-line_start: 93021
-line_end: 93031
+line_start: 93023
+line_end: 93033
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

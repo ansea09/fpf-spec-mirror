@@ -6,12 +6,12 @@ section_id: "C.37.MM:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__004_forces.md"
-commit_sha: "86d0ecef4dd67d3a92fc560b358f856908f72501"
+commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:3 — Forces"
-line_start: 87061
-line_end: 87064
+line_start: 87063
+line_end: 87066
 dependencies:
   - "B.5.MR"
   - "C.2.1"
