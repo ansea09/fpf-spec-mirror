@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.3.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
-line_start: 52767
-line_end: 52864
+line_start: 52778
+line_end: 52875
 dependencies:
   - "A.13"
   - "A.15"

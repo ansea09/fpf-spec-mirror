@@ -6,12 +6,12 @@ section_id: "A.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__005_solution.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:4 — Solution"
-line_start: 30019
-line_end: 30120
+line_start: 30024
+line_end: 30125
 dependencies:
   - "A.10"
   - "A.13"

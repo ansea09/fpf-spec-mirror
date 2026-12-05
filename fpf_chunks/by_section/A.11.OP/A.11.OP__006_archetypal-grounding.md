@@ -6,12 +6,12 @@ section_id: "A.11.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__006_archetypal-grounding.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
   - "A.11.OP:5 — Archetypal Grounding"
-line_start: 28866
-line_end: 28917
+line_start: 28871
+line_end: 28922
 dependencies:
   - "A.10"
   - "A.11"

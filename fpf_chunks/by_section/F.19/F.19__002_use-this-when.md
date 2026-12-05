@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:0 — Use this when"
-line_start: 135383
-line_end: 135420
+line_start: 135525
+line_end: 135562
 dependencies:
   - "A.19.SPR"
   - "A.6.P"

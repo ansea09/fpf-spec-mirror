@@ -6,12 +6,12 @@ section_id: "E.10.D2:10"
 section_title: "Anti-patterns and repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__011_anti-patterns-and-repairs.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:10 — Anti-patterns and repairs"
-line_start: 109452
-line_end: 109466
+line_start: 109584
+line_end: 109598
 dependencies:
   - "A.7"
   - "C.2.1"

@@ -6,12 +6,12 @@ section_id: "C.41.QC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__012_sota-echoing.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:11 — SoTA-Echoing"
-line_start: 95183
-line_end: 95208
+line_start: 95315
+line_end: 95340
 dependencies:
   - "A.10"
   - "C.41"

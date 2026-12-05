@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "G.8"
-pattern_title: "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+pattern_title: "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
 section_id: "G.8:4"
-section_title: "Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit"
+section_title: "Solution — Publish the rules and their evidence for selector use"
 source_path: "FPF-Spec.md"
-output_path: "by_section/G.8/G.8__005_solution-publish-sos-log-bundles-and-maturity-cards-as-uts-citable-kit.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+output_path: "by_section/G.8/G.8__005_solution-publish-the-rules-and-their-evidence-for-selector-use.md"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
-  - "G.8:4 — Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit"
-line_start: 140125
-line_end: 140332
+  - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
+  - "G.8:4 — Solution — Publish the rules and their evidence for selector use"
+line_start: 140271
+line_end: 140495
 dependencies:
   - "A.10"
   - "A.21"
@@ -37,11 +37,12 @@ dependencies:
 keywords:
   - "SoS-LOG"
   - "admissibility ledger"
+  - "evidence"
   - "rule ids"
-  - "tri-state {pass\\"
+  - "selector-facing bundle"
 ---
 
-### G.8:4 - Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit
+### G.8:4 - Solution — Publish the rules and their evidence for selector use
 
 #### G.8:4.1 - G.Core linkage (normative)
 
@@ -69,19 +70,18 @@ GCorePinSetId.PartG.AuthoringMinimal,
 
 CorePinsRequired := {
   // Public ids governed by this pattern (strengthen conditional pins where G.8 publishes UTS publication units)
-  UTSRowId[],                    // bundle/ledger/card rows + any referenced UTS rows
+  UTSRowId[],                    // bundle, ledger and any separately published evidence + any referenced UTS rows
   SoS‑LOGBundleRef,
   SoSLogRuleId[],
   MethodFamilyRowRef,             // exact G.5 <MethodFamilyId, rowEdition>
   RegistrationContext,
 
-  // Closed value sets (ids only; UTS-registered)
+  // Closed values for permitted narrower-use modes
   DegradeModeEnum,
-  MaturityRungs,
 
-  // Maturity ladder pins
-  MaturityCardRef,               // required; recommended: published as separate UTS artefact
-  MaturityRungId?,               // iff a specific rung is asserted at packaging/run-time
+  // Sources and separately published findings used by this package
+  DirectEvidenceRefs[]?,          // source, locator and supported premise as in §4.4
+  AdmissionEvidenceRef[]?,       // editioned; included when the package or decision relies on them
 
   // Evidence / provenance pins
   A10EvidenceGraphRef?[],        // packaging-time A.10 carriers (when PathId/PathSliceId not yet available)
@@ -100,7 +100,7 @@ DefaultId.GammaFoldForR_eff
 ⟩
 ```
 
-*(RSCR payload pins typically include: `SoS‑LOGBundleRef`, `SoSLogRuleId[]`, `MaturityRungId?`, and `EvidenceGraphId/PathId/PathSliceId?`.
+*(RSCR payload pins typically include: `SoS‑LOGBundleRef`, `SoSLogRuleId[]`, `DirectEvidenceRefs[]?`, `AdmissionEvidenceRef[]?`, and `EvidenceGraphId/PathId/PathSliceId?`.
 Crossing payload pins follow the actual sense, kind or plane correspondence and receiving use under G.Core:4.2.3; F.9 sense reuse uses `G.8:Ext.BridgeReuseWiring`. CL and loss-policy pins are required only by the actual calibration or separate named assurance use.
 Method-/generator‑specific payload pins are listed only inside the relevant `GPatternExtension` blocks in `G.8:5`.)*
 
@@ -120,8 +120,8 @@ Include `DefaultId.GammaFoldForR_eff` in `DefaultsConsumed` **only if** the bund
 * **`AdmissibilityLedger@Context`**
   A run‑time ledger view that records admissibility outcomes, cited evidence paths, branch tokens, and the pins required for audit/refresh.
 
-* **`MethodFamily.MaturityCardDescription@Context`**
-  A maturity ladder description published as a citable artefact: **ordinal/poset**, closed rungs, `ReferencePlane` declared; no thresholds inside.
+* **`MethodFamily.AdmissionEvidenceDescription@Context`**
+  An editioned, citable account of what the evidence establishes for the exact family row, claim, conditions and intended use (C.23:4.3). Use `AdmissionEvidenceRef` to cite an account that the recipient needs as a unit. A rule or ledger can cite its sources directly.
 
 **Naming discipline (E.10 + “Spaces ≠ Maps”).**
 
@@ -152,15 +152,15 @@ SoS-LOGBundle@Context :=
   RegistrationContext,
 
   SoSLogRuleId[] ,               // ids only; semantics governed by C.23
-  ClosedEnums: {DegradeModeEnum, MaturityRungs},  // ids only; UTS-registered closed value sets
+  ClosedEnums: {DegradeModeEnum},  // UTS-registered set of permitted narrower-use modes
   A10EvidenceGraphRef?[] ,        // packaging-time evidence carriers (A.10 anchors) when paths are not yet stable
-  MaturityCardRef ,               // UTS ref to maturity card (required; may be embedded but MUST be citable)
-  MaturityRungId? ,               // if a specific rung is asserted at packaging time
+  DirectEvidenceRefs[]? ,          // direct sources for findings already relied on (§4.4)
+  AdmissionEvidenceRef[]? ,       // separately citable findings relied on by this package, if used
 
   // Optional: Acceptance wiring (thresholds remain governed by G.4)
   AcceptanceClauseId[]? ,
 
-  // Optional: Evidence wiring (for later audit & rung transition justification)
+  // Optional: Evidence wiring (for audit and reconsideration of the decision)
   EvidenceGraphId? ,
   PathId[]/PathSliceId[]? ,
 
@@ -205,7 +205,7 @@ SoS-LOGBundle@Context :=
 
 **Binding obligations B1–B5**
 
-* **B1 — Evidence wiring.** At packaging time the bundle SHOULD provide resolvable evidence refs (typically `A10EvidenceGraphRef?[]` and/or `EvidenceGraphId?`). At run time, admissibility outcomes SHOULD cite `PathId/PathSliceId` when available (`G.6`), so rung transitions and `degrade/abstain` traces are audit‑stable.
+* **B1 — Evidence wiring.** At packaging time identify the evidence required by the rule and cite direct sources or published evidence accounts for findings already used. At run time retain the source and scope of the premise for the branch reached. Cite `PathId/PathSliceId` when that evidence is addressable under G.6. A direct A.10 source remains usable without constructing a graph.
 * **B2 — CL/plane routing pins.** When reuse depends on a sense, kind or plane correspondence, the bundle/ledger MUST cite its obtaining relation and receiving-use grounds under G.Core:4.2.3. An F.9 use keeps its separate bounded-use claim and reliance basis through `G.8:Ext.BridgeReuseWiring`; kind and plane uses retain their direct governing conditions. The bundle/ledger MUST pin the Bridge/CL/Φ/Ψ/Φ_plane references required by that use (reference-only; policy ids resolvable per `F.8:8.1`). CL and loss-policy pins are mandatory only when required by the calibration or separate named assurance account. Any numerical assurance penalty MUST satisfy `CC‑GCORE‑PEN‑1`, including its model applicability and declared-result conditions.
 * **B3 — Retention policy and QD fields.** Record `PortfolioMode` and dominance inputs under CC-G8-5 and their G.5 definitions. When the bundle or ledger binds a QD or QD-using generator branch, pin the descriptor, distance, insertion and emitter definitions required for that use under CC-G8-6. `PortfolioMode=Archive` alone preserves evidence and requires no QD definitions. Any illumination telemetry remains report-only unless a `G.4` governing-pattern policy authorises its dominance contribution and that policy id is recorded in the run-time trace.
 * **B4 — Open-ended fields.** If the bundle binds an open-ended generator family, pin `GeneratorFamilyRowRef`, `TransferRulesRef.edition` and any validity-region/coupler policy ids used. For unknown transfer validity, apply C.23 R0/R2/R3/R7: use a declared `degrade` branch only after its prerequisites pass and its narrower use is permitted; otherwise return `abstain`. Retain the unknown condition and branch basis.
@@ -215,37 +215,55 @@ SoS-LOGBundle@Context :=
 
 A conforming ledger is a UTS-published view (or a view-projection of a Work/Audit artefact) of the branch reached in the run. Its row positions are:
 
-`⟨ MethodFamilyRowRef, TaskSignatureRef, SoSLogRuleId, RuleEdition, EvidenceProfileRef?, ClaimScope?, QualificationWindow?, IntendedAdmissionUse, EligibilityVerdict?, CGSpecVerdict?, AcceptanceVerdictRefs?, PolicyEditionRefs[], GuardDecision ∈ {pass|degrade|abstain}, DegradeMode?/SoSLogBranchId[]?, MaturityRungId?, AcceptanceClauseId[]?, EvidencePathRefs?, CrossingPins?, PortfolioMode?, DominanceRegime?, Edition ⟩`
+`⟨ MethodFamilyRowRef, TaskSignatureRef, SoSLogRuleId, RuleEdition, EvidenceProfileRef?, ClaimScope?, QualificationWindow?, IntendedAdmissionUse, EligibilityVerdict?, CGSpecVerdict?, AcceptanceVerdictRefs?, PolicyEditionRefs[], GuardDecision ∈ {pass|degrade|abstain}, DegradeMode?/SoSLogBranchId[]?, DirectEvidenceRefs[]?, AdmissionEvidenceRef[]?, AcceptanceClauseId[]?, EvidencePathRefs?, ReportQualifications[]?, CrossingPins?, PortfolioMode?, DominanceRegime?, Edition ⟩`
 
-The bundle, maturity card and ledger bind one exact G.5 `MethodFamilyRowRef = <MethodFamilyId, rowEdition>`; an open-ended generator use also binds `GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>`. Their publication `Edition` does not replace a registry-row edition. Resolve an earlier result against the row edition it cites.
+The bundle, ledger and any separate admission evidence description bind one exact G.5 `MethodFamilyRowRef = <MethodFamilyId, rowEdition>`; an open-ended generator use also binds `GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>`. Their publication `Edition` does not replace a registry-row edition. Resolve an earlier result against the row edition it cites.
 
-Retain every premise established or validly reused for the branch, with its applicable evidence profile, claim scope, qualification window, intended use and policy editions. Follow C.23:4.2.1 when a required reference is unavailable or evaluation stops early: name the missing basis or the judgement not reached, and leave its dependent result unestablished. Identify an applicable earlier result as reused.
+Retain every premise established or validly reused for the branch, with its applicable evidence profile, claim scope, qualification window, intended use and policy editions. Use `ReportQualifications` (C.23:4.2.1) when a basis is missing or a judgement was not reached. Identify the affected premise or judgement, the required reference if known, the reason and the stopping rule. Cite any available basis for that conclusion. Leave the dependent result unfilled. Identify an applicable earlier result as reused.
 
-These report qualifications add no guard status or maturity rung. `pass` requires the complete admission basis, and `degrade` requires the permitted branch and its prerequisites.
+These report qualifications add no guard status. `pass` requires the complete admission basis, and `degrade` requires the permitted branch and its prerequisites.
+
+A `DirectEvidenceRefs` entry binds a branch premise to its A.10 source: identify the observation record, calculation, study or other source, its edition or dated occurrence as applicable, the location of the finding, what that source establishes and the conditions under which the branch uses it. The row’s scope and window can supply shared conditions. When the whole source states the one finding, its reference suffices as the locator. With an editioned, separately published account use `AdmissionEvidenceRef`. Neither form requires a G.6 graph.
+
+For example, a calculation in test report R, revision 2, table 4 bounds latency at 23 ms over the specified load range. For a clause requiring at most 25 ms over that range, retain the report and table, the upper bound and its load range. This settles the latency premise. If a different run stops at R0 because a required evidence profile cannot be resolved, a dated registry lookup can support *that* finding. Record the unresolved profile and “Acceptance not reached after R0” under `ReportQualifications`. The lookup establishes no performance result.
 
 Use `EvidencePathRefs` to cite the relevant `PathId[]` or `PathSliceId[]` when the outcome’s evidence is addressable through a G.6 path or slice. `CrossingPins` retain the correspondence and receiving-use grounds required by G.Core:4.2.3. For `G.8:Ext.BridgeReuseWiring`, these include the F.9 bounded-use claim, reliance basis and applicable Bridge/CL/Φ pins.
 
-#### G.8:4.5 - Maturity ladder as a citable poset (published card)
 
-`MethodFamily.MaturityCardDescription@Context` names the exact `MethodFamilyRowRef`, evidence profile, claim scope and selected slices, qualification window, and intended admission use required by C.23. It is published with:
+#### G.8:4.5 - Publish the evidence used by the rule
 
-* closed rungs (UTS‑registered identifiers),
-* `Scale kind = ordinal` and a declared `ReferencePlane`,
-* the order needed for any comparison the admission use makes, stated here or recoverable from the cited scale edition,
-* rung transition justifications that cite evidence paths (typically `G.6` paths).
+Start with the work for which the family might be used. What finding about that work will someone else need to look up or reuse? A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
 
-Choose which evidence to bind by asking what work the selector may admit under this card. Suppose a catalogue service recommends a method that transcribes a record and reconciles it with an index. Each operation has been replicated with prepared inputs. A claim about the combined method also depends on whether the entries actually supplied by transcription meet the reconciliation conditions. Identify the arrangements the admission covers and follow that handover for them. A rule covering the handover may settle compatibility. A rung that requires independent replication of the complete method needs evidence of that replication, which an existing applicable study can supply. If the card is to support only the transcription task, bind the evidence and rule for that task and preserve its narrower scope.
+Suppose a catalogue service recommends a method that transcribes a record and reconciles it with an index. Each operation has been replicated with prepared inputs. The combined method also depends on whether the entries actually produced by transcription meet the reconciliation conditions. A rule covering that handover may settle compatibility. A purchaser requiring independent replication of the complete method needs evidence of that replication, which an existing applicable study can supply. For the transcription task alone, the narrower finding can suffice.
 
-For an “at least” floor, check whether the assessed rung equals or succeeds the required rung in that order. Known incomparability fails that test. An unavailable comparison leaves the verdict undetermined under the clause's unknown rule. A clause that calls for a particular kind of evidence also needs grounds establishing that fact.
+A purchaser may require a certificate at or above a named class. Identify the clause and the scheme edition, check what the certificate covers and apply the scheme’s ordering in the required direction. If the classes are incomparable, an “at least” requirement fails. If their ordering is unknown, follow the clause’s rule for uncertainty. If the purchaser needs a particular performance, establish whether the certificate or other evidence supports it. A new input, an expired certificate or a changed test can require reconsidering a decision that relied on it.
 
-Dispatchers, auditors and refresh planners can cite the published ladder description. The card describes the ladder under C.23.
+##### G.8:4.5.1 - Read an earlier bundle or ledger
+
+Resolve an earlier citation against its published edition, retaining its original field names, values, source references and decision. An earlier `MaturityCardRef` can point to a `MaturityCard` or `MethodFamily.MaturityCardDescription@Context` (interface `Publish_MaturityCard`). Read its `MaturityRungs` and the selected `MaturityRung` or `MaturityRungId` within that edition. The old `G.12:Ext.MaturityLadderPanel` presents those recorded values. A historical `RSCRTriggerKindId.MaturityRungChange` or `G.11:T6` identifies a change to examine under `RSCRTriggerKindId.EvidenceSurfaceEdit`. Retain the original trigger and determine which uses actually relied on the changed assertion.
+
+For a new decision, recover the particular assertion, its sources and its scope. In the published L0–L4 scheme, L0 recorded anecdotal claims, L1 multiple worked examples, L2 independent replication under stated conditions, and L3 repeated wins or parity on severe tests or community baselines. The optional L4 had different grounds for a QD archive and an open-ended generator. Use the grounds for the branch that was evaluated. A larger number supplies neither independent replication nor wider applicability. A missing finding stays open. A historical card may establish the classification a contract calls for if the contract accepts that edition and assessment. Cite an applicable recovered finding directly or with `AdmissionEvidenceRef`. Keep the historical decision available on its original basis.
+
+**Earlier published headings.** The following titles open the edition that defined the older records. Use the interpretation above for a record made under that edition.
+
+> #### [“C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c23---methodfamily-evidence--maturity-methodsoslog)
+>
+> #### [“C.23:4.3 - Maturity ladder (poset, not a scalar; Description, not Spec)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#c2343---maturity-ladder-poset-not-a-scalar-description-not-spec)
+>
+> #### [“G.8 - Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g8---package-method-family-admissibility-rules-and-maturity-ladders-sos-log)
+>
+> #### [“G.8:4 - Solution — Publish SoS‑LOG bundles and maturity cards as UTS‑citable kit”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g84---solution--publish-soslog-bundles-and-maturity-cards-as-utscitable-kit)
+>
+> #### [“G.8:4.5 - Maturity ladder as a citable poset (published card)”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g845---maturity-ladder-as-a-citable-poset-published-card)
+>
+> #### [“G.12:4.9.5 - `G.12:Ext.MaturityLadderPanel` — maturity view”](https://github.com/ailev/FPF/blob/eb8dcbf12ca49afacd000b5917c6d939c0e41ea2/FPF-Spec.md#g12495---g12extmaturityladderpanel--maturity-view)
 
 #### G.8:4.6 - Interfaces (minimal I/O standard; conceptual)
 
 | Interface                               | Consumes                                                                                   | Produces                                                                              |
 | --------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
 | **G.8‑1 `Publish_LOGBundle`**           | `MethodFamilyRowRef`, `SoSLogRuleId[]` with rule editions (C.23), pins to Acceptance/Evidence/Crossings (as applicable) | `SoS‑LOGBundle@Context` (UTS row)                                                     |
-| **G.8‑2 `Publish_AdmissibilityLedger`** | Bundle + run‑time branch outcomes + evidence path refs (when available)                    | `AdmissibilityLedger@Context` (UTS row or UTS‑citable view)                           |
-| **G.8‑3 `Publish_MaturityCard`**        | Ladder description + (optional) evidence path refs for rung transitions                    | `MaturityCardDescription@Context` (UTS row; editioned)                                |
+| **G.8‑2 `Publish_AdmissibilityLedger`** | Bundle and run-time branch, including direct sources and their locators or separately cited findings as used, G.6 paths when addressable, and grounds for an early stop when applicable | `AdmissibilityLedger@Context` (UTS row or UTS‑citable view) |
+| **G.8‑3 `Publish_AdmissionEvidence`** | A claim for the specified use, findings, conditions and source or path references | `MethodFamily.AdmissionEvidenceDescription@Context` (optional editioned UTS row) |
 | **G.8‑4 `Expose_TelemetryHooks`**       | QD/OEE/archive/open‑ended telemetry signals (when declared)                                | telemetry pins for refresh (`…Ref.edition`, policy‑ids, `PathSliceId` when available) |
 

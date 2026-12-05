@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "G.8"
-pattern_title: "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+pattern_title: "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
 section_id: "G.8:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__004_forces.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+  - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:3 — Forces"
-line_start: 140114
-line_end: 140124
+line_start: 140259
+line_end: 140270
 dependencies:
   - "A.10"
   - "A.21"
@@ -37,8 +37,9 @@ dependencies:
 keywords:
   - "SoS-LOG"
   - "admissibility ledger"
+  - "evidence"
   - "rule ids"
-  - "tri-state {pass\\"
+  - "selector-facing bundle"
 ---
 
 ### G.8:3 - Forces
@@ -47,8 +48,9 @@ keywords:
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | **Pluralism vs. dispatchability**            | Preserve multiple method families and partial orders ↔ provide a consumable artefact for `G.5`.        |
 | **Auditability vs. authoring friction**      | Fine‑grained pins and citations ↔ keeping authoring lightweight and notation‑independent.                    |
-| **Maturity as poset vs. scalar ranking**     | The declared ladder may be ordinal or partially ordered ↔ a single readiness number can hide its distinctions.                                  |
+| **Comparison and coverage** | Repeated measurements can establish performance on tested inputs. A question about other inputs, a joint method, or a purchaser’s required classification can require different grounds. |
 | **Telemetry richness vs. decision hygiene**  | Rich QD/OEE telemetry ↔ avoid illegitimate promotion into dominance without explicit policy.                 |
 | **Design‑time packaging vs. run‑time trace** | Authoring produces stable bundles ↔ run‑time produces branch‑specific path traces and admissibility ledgers. |
 | **Interoperability vs. crossing discipline** | Reuse across meanings, kinds or planes ↔ establish the actual correspondence and its receiving-use conditions.                           |
+
 

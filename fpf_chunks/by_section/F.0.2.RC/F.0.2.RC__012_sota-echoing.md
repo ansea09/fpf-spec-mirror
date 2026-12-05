@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__012_sota-echoing.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:11 — SoTA-Echoing"
-line_start: 127368
-line_end: 127377
+line_start: 127500
+line_end: 127509
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

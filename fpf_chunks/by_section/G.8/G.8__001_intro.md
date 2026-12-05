@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "G.8"
-pattern_title: "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+pattern_title: "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
 section_id: "G.8:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__001_intro.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+  - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:intro — Intro"
-line_start: 140087
-line_end: 140099
+line_start: 140231
+line_end: 140244
 dependencies:
   - "A.10"
   - "A.21"
@@ -37,17 +37,19 @@ dependencies:
 keywords:
   - "SoS-LOG"
   - "admissibility ledger"
+  - "evidence"
   - "rule ids"
-  - "tri-state {pass\\"
+  - "selector-facing bundle"
 ---
 
-## G.8 - Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)
+## G.8 - Package Method-Family Admissibility Rules and Evidence (SoS-LOG)
+
 
 > **Status:** Stable
 
-**Use this when.** A selector needs a stable, citable package of C.23 admissibility rules and a maturity ladder for an already grounded G.5 method-family row. Start with the work the selector would admit. Use §4.5 to establish which rule editions and evidence cover that work for the named family row. Publish their references as a bundle and maturity card. Later applications record their outcomes in the ledger.
+**Use this when** the people or software selecting methods need to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
 
-**Boundary.** Use C.23 to define the rule itself. An ordinary G.5 result over grounded rows needs no G.8 bundle unless this packaged rule or ladder is consumed.
+**Boundary.** Use C.23 to define the rule itself. An ordinary G.5 selection can use the established registry rows directly. Create a G.8 bundle when the selector needs this package of rules and evidence.
 
 
 

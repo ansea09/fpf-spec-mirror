@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "G.8"
-pattern_title: "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+pattern_title: "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
 section_id: "G.8:8"
 section_title: "Conformance Checklist (CC‑G8)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__009_conformance-checklist-cc-g8.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+  - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:8 — Conformance Checklist (CC‑G8)"
-line_start: 140466
-line_end: 140507
+line_start: 140629
+line_end: 140670
 dependencies:
   - "A.10"
   - "A.21"
@@ -37,8 +37,9 @@ dependencies:
 keywords:
   - "SoS-LOG"
   - "admissibility ledger"
+  - "evidence"
   - "rule ids"
-  - "tri-state {pass\\"
+  - "selector-facing bundle"
 ---
 
 ### G.8:8 - Conformance Checklist (CC‑G8)
@@ -47,14 +48,14 @@ keywords:
   A conforming `G.8` SHALL satisfy the **effective** set of `CC‑GCORE‑*` obligations implied by `G.8:4.1` (expanded per `G.Core:4.2`), including required pins, trigger sets, and Default Governing Definition Index citation.
 
 * **CC‑G8‑1 (No thresholds in LOG).**
-  Any numeric gate, maturity floor, or threshold SHALL be authored as a `G.4` Acceptance artefact and cited by id; the LOG bundle/ladder SHALL NOT embed thresholds.
+  The applicable G.4 AcceptanceClause SHALL state the admission threshold or the requirement to meet a specified class under a named external scheme. The scheme’s authority defines the class and any comparison the scheme permits. The LOG bundle cites the clause and the external source it relies on.
 
 * **CC‑G8‑2 (Tri‑state discipline; delegated).**
   Guard outcomes SHALL obey the tri‑state domain and unknown handling defined in `G.Core` (delegation to `CC‑GCORE‑GUARD‑1`).
   Any sandbox/probe‑only behaviour SHALL be represented as an explicit `C.23` branch and MUST pin (and record) the controlling policy id (typically an E/E‑LOG policy id via `C.19`), rather than inventing a fourth status or silently coercing unknowns.
 
 * **CC‑G8‑3 (Path citation when evidence is path‑addressable).**
-  For each recorded `pass/degrade/abstain` outcome whose evidence is path-addressable under `G.6`, the run-time `AdmissibilityLedger` MUST cite that `PathId/PathSliceId`. At packaging time, the bundle/ledger SHALL at minimum provide resolvable evidence refs (e.g., `EvidenceGraphId?` + anchor refs).
+  For each recorded `pass/degrade/abstain` outcome whose evidence is path-addressable under `G.6`, the run-time `AdmissibilityLedger` MUST cite that `PathId/PathSliceId`. Directly cited evidence SHALL retain its source, locator and supported premise under §4.4, including the basis actually available for an early `abstain`. At packaging time, the bundle SHALL identify the evidence required by the rule and provide resolvable references for any findings already relied on. An untried rule supplies no result for a future run.
 
 * **CC‑G8‑4 (Crossing visibility and penalty routing; delegated).**
   Any cross-Context or cross-plane reuse asserted by the bundle/ledger SHALL satisfy the core crossing visibility and penalty routing invariants (delegation to `CC‑GCORE‑CROSS‑1` and `CC‑GCORE‑PEN‑1`).
@@ -67,19 +68,19 @@ keywords:
   When QD/OEE surfaces are declared, the bundle/ledger MUST pin the relevant editions and policies (`DescriptorMapRef.edition`, `DistanceDefRef.edition`, insertion/emitter policies, and `TransferRulesRef.edition` when applicable).
   The exact `CharacteristicSpaceRef` and separate `characteristicSpaceDescriptionRef: U.EpistemeRef` are **required iff** cell boundaries / de‑dup rules / parity depend on the space definition. Resolve the pair under A.19:5.1.1.1; neither substitutes for `DescriptorMapRef.edition`.
 
-* **CC‑G8‑7 (Maturity is ordinal/poset).**
-  Maturity ladders SHALL be authored as ordinal/poset descriptions with **closed** rung ids (`MaturityRungs`, UTS‑registered) and a declared `ReferencePlane`, and SHALL be published as a citable UTS artefact (editioned; twin‑register safe).
-  Rung transitions, when asserted, MUST be justifiable by citable evidence paths (when available).
+* **CC‑G8‑7 (Evidence for the admitted use).**
+  The package SHALL bind the findings it relies on to their sources and covered use, directly or by editioned `AdmissionEvidenceRef`. An external class used by an AcceptanceClause retains its own subject, scope, scheme edition, assessment basis and comparison rule.
+  When a finding or its applicability changes, identify the dependent decisions and reopen their affected premises.
 
 * **CC‑G8‑8 (Spaces ≠ Maps).**
   `CharacteristicSpace` and `DescriptorMap` SHALL remain distinct kinds; naming and twin‑register discipline must be respected.
 
 * **CC‑G8‑9 (Notational independence).**
-  The bundle, ledger, and maturity card SHALL remain notation‑independent (per `E.5.2`); any serialization choice is non‑normative and belongs outside Part‑G core.
+  The bundle, ledger, and any separate admission evidence description SHALL remain notation‑independent (per `E.5.2`); any serialization choice is non‑normative and belongs outside Part‑G core.
 
 * **CC‑G8‑10 (MOO cross‑reference).**
   When a LOG bundle is used to drive or justify a produced selected-set outcome, the record of the producing Work, or the audit artefact, SHOULD cite the controlling mechanism ids (e.g., parity/shipping/refresh artefact ids) and relevant policy pins.
 
 * **CC‑G8‑11 (SoTA‑of‑description trace).**
-  If authoring methods (e.g., discovery, clustering, summarisation) materially shaped rule text or rung definitions, the bundle/card SHOULD cite their method description refs (edition‑pinned) to support cross‑stance traceability.
+  If authoring methods (e.g., discovery, clustering, summarisation) materially shaped rule text or the published evidence description, its publisher SHOULD cite their method description refs (edition‑pinned) to support cross‑stance traceability.
 

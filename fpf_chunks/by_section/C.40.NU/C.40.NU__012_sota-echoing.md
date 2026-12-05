@@ -6,12 +6,12 @@ section_id: "C.40.NU:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__012_sota-echoing.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:11 — SoTA-Echoing"
-line_start: 92310
-line_end: 92321
+line_start: 92442
+line_end: 92453
 dependencies:
   - "C.17"
   - "C.18"

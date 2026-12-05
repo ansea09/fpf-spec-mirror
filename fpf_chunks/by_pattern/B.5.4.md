@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 52865
-line_end: 52995
+line_start: 52876
+line_end: 53006
 dependencies:
   - "A.7.1"
   - "B.5"

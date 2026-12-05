@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.2"
-pattern_title: "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+pattern_title: "Identify Who May Benefit or Bear Harm"
 section_id: "D.2:5.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__009_bias-annotation.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+  - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5.1 — Bias-Annotation"
-line_start: 97169
-line_end: 97177
+line_start: 97301
+line_end: 97309
 dependencies:
   - "A.1"
   - "A.15"

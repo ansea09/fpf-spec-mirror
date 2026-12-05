@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.6.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
-line_start: 7017
-line_end: 7991
+line_start: 7022
+line_end: 7996
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -943,7 +943,7 @@ These comparisons suggest two useful questions: which conditions matter to the r
 | Independent parallel support | **SpanUnion** | Union of independently supported areas | omitting an essential shared premise |
 | Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | intersecting the input of one stage with the output of another before relating them |
 | Scope edits                     | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**  | —                    | implicit widening                                     |
-| Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail and kind abstraction tier** | **D / AT** | establish scope separately from either annotation |
+| Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail of the description and intended treatment of the kind** | **D / AT** | establish scope separately from either annotation |
 
 **Naming rationale:**
 

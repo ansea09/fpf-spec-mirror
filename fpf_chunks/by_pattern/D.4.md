@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.4.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
-line_start: 97484
-line_end: 97696
+line_start: 97616
+line_end: 97828
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -47,7 +47,7 @@ keywords:
 
 ### D.4:1 - Problem Frame
 
-Once an interlevel ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
+Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
 
 From the conflict account, ask which continuations can be justified and what remains to be established. Use the subject method for any missing basis.
 

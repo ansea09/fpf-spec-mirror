@@ -6,12 +6,12 @@ section_id: "B.5.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__012_sota-echoing.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:11 — SoTA-Echoing"
-line_start: 52960
-line_end: 52983
+line_start: 52971
+line_end: 52994
 dependencies:
   - "A.7.1"
   - "B.5"

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.2"
-pattern_title: "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+pattern_title: "Identify Who May Benefit or Bear Harm"
 section_id: "D.2:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__005_solution.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+  - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:2 — Solution"
-line_start: 97094
-line_end: 97144
+line_start: 97226
+line_end: 97276
 dependencies:
   - "A.1"
   - "A.15"
@@ -34,10 +34,10 @@ Start with the proposed action or arrangement and the gain it promises. Use an e
 
 Connect each material consequence to the party or entity affected, the value premise that makes it matter and the conditions under which the change could produce it. If the claim concerns a whole, establish how the effects on its constituents bear on the property in question. A saving for one office may be extra work for another. If the claim concerns other settings, establish which conditions of that explanation hold there. State the next question. Use D.3 when the sides and their tension need describing. When an adequate account of the conflict already exists, it can go directly into the D.4 comparison.
 
-Use `MultilevelEthicsEntry@Context` when the practitioner or a recipient needs to recover these connections for comparison or revision. Keep its content in the existing answer or working note when that suffices. If an existing note says only “level or scope”, recover which relation, affected population or applicability condition the note identified. Retain a reference to a `U.WorkScope` with the capability it qualifies, or to a `U.PublicationScope` with the publication view or form it qualifies. If the meaning of the old label is still unclear, keep the original wording and identify that uncertainty. Add the evidence, value-frame editions and supporting relations on which the stated concern relies.
+Use `EthicalConcernEntry@Context` when the practitioner or a recipient needs to recover these connections for comparison or revision. Keep its content in the existing answer or working note when that suffices. If an existing note says only “level or scope”, recover which relation, affected population or applicability condition the note identified. Retain a reference to a `U.WorkScope` with the capability it qualifies, or to a `U.PublicationScope` with the publication view or form it qualifies. If the meaning of the old label is still unclear, keep the original wording and identify that uncertainty. Add the evidence, value-frame editions and supporting relations on which the stated concern relies.
 
 ```text
-MultilevelEthicsEntry@Context:
+EthicalConcernEntry@Context:
   ethicalConcernRef
   affectedEntityOfConcernRef
   valueFrameEditionRefs?

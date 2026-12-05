@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__012_rationale.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:10 — Rationale"
-line_start: 11058
-line_end: 11063
+line_start: 11063
+line_end: 11068
 dependencies:
   - "A.10"
   - "A.15.1"

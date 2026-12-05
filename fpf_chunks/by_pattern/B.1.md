@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
-line_start: 42726
-line_end: 42968
+line_start: 42733
+line_end: 42975
 dependencies:
   - "A.1"
   - "A.14"
@@ -104,7 +104,7 @@ HolonAggregationClaim@Context:
   partRelationRefs:
   constructionBasisRef?
   selectedStructureRef?
-  wholeLevelCharacteristicRefs?
+  wholeCharacteristicRefs?
   assuranceGroundingRef?
   neighboringNonPartRelationRefs?
   mathLensOrRepresentationRef?

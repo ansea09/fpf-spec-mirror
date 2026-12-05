@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.3"
-pattern_title: "Describe an Ethical Conflict Across Levels or Scopes"
+pattern_title: "Describe the Claims and Grounds of an Ethical Conflict"
 section_id: "D.3:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__005_solution.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.3 — Describe an Ethical Conflict Across Levels or Scopes"
+  - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:2 — Solution"
-line_start: 97260
-line_end: 97343
+line_start: 97392
+line_end: 97475
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,7 +33,9 @@ dependencies:
   - "E.17"
   - "E.24.PUB"
 keywords:
-  - "interlevel ethical conflict"
+  - "affected parties"
+  - "competing claims"
+  - "ethical conflict"
 ---
 
 ### D.3:2 - Solution
@@ -55,7 +57,7 @@ A short working note can be sufficient. Develop a more elaborate description onl
 
 #### D.3:2.2 - Reusable conflict description
 
-Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `InterlevelEthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
+Identify the account of the conflict when another reader needs to cite, compare, revise or publish that account. A short note can serve. The account is one C.2.1 `U.Episteme`, here called an `EthicalConflictDescription`. If a publication reports one observation, identify the source for that observation.
 
 Apply the C.2.1 identity test:
 
@@ -68,7 +70,7 @@ Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies 
 Use this content shape when a reusable record helps:
 
 ```text
-InterlevelEthicalConflictDescription — C.2.1 identity:
+EthicalConflictDescription — C.2.1 identity:
   entityOfConcernRef
   claimGraph:
     descriptionClaimScopeRef?
@@ -76,7 +78,7 @@ InterlevelEthicalConflictDescription — C.2.1 identity:
       - sideId
         ethicalClaim: plain statement that identifies the claim; add a ClaimAddress only when reusing an existing claim
         affectedEntityRef
-        declaredLevelRelationRef?
+        effectBearingRelationRef?
         sideClaimScopeRef?
         affectedWorkExtentRef?
         valuePremise

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.DSG.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "E.11.DSG — Architectural Reference"
-line_start: 111991
-line_end: 112332
+line_start: 112123
+line_end: 112464
 dependencies:
   - "C.2.1"
   - "C.2.P"

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.23"
-pattern_title: "MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+pattern_title: "Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
 section_id: "C.23:10"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__011_relations.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "C.23 — MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+  - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:10 — Relations"
-line_start: 67842
-line_end: 67851
+line_start: 67839
+line_end: 67848
 dependencies:
   - "A.10"
   - "B.3"
@@ -28,13 +28,11 @@ dependencies:
   - "G.9"
 keywords:
   - "MethodFamily"
-  - "SoS-LOG"
   - "abstain"
   - "admission rules"
   - "admit"
   - "degrade"
   - "evidence"
-  - "maturity"
   - "selector"
 ---
 
@@ -42,9 +40,9 @@ keywords:
 
 **Builds on:** **G.5** (selector consumes these rules), **G.4** (Acceptance & EvidenceProfiles), **C.22** (S2 typing), **C.18 NQD‑CAL**, **C.19 E/E‑LOG**, **B.3** (named assurance claims and declared aggregation, including WLNK only when applicable), **A.10** (evidence basis) and **E.10** (naming). **G.6** supplies EvidenceGraph paths when used; **E.18** applies when a selected structural crossing is current.
 
-**Publishes to:** **UTS** (MaturityCards, rule ids), **SCR/RSCR** (branch coverage; parity hooks).
+**Publishes to:** **UTS** (rule ids and any separately published admission evidence), **SCR/RSCR** (branch coverage; parity hooks).
 
-**Constrains:** **G.8** (LOG Bundling must cite MaturityCards), **G.9** (parity harness draws baselines per rung), **G.11** (refresh windows per rung & decay), **G.5** (Open‑Ended Family mode for GeneratorFamily).
+**Constrains:** **G.8** (package the rules and evidence used), **G.9** (justify the chosen baselines), **G.11** (refresh affected claims when their sources or applicability change), **G.5** (Open‑Ended Family mode for GeneratorFamily).
 
-**Outcome.** **Admissibility logic** for MethodFamilies combines LOG shells, the maturity poset, degrade modes, and publication requirements with CG‑Spec legality rules, CHR guard‑macros, and CAL acceptance mechanics.
+**Outcome.** For a registered method family and a particular task, the selector can report which use it admits, restricts or declines and why. The SoS-LOG branch uses the applicable CG-Spec conditions, CHR guards and CAL acceptance clauses. Its record identifies the evidence and any restriction, including a permitted `Degrade` mode.
 

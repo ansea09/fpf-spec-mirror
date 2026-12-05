@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "G.8"
-pattern_title: "Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+pattern_title: "Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
 section_id: "G.8:7"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__008_bias-annotation.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)"
+  - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:7 — Bias‑Annotation"
-line_start: 140462
-line_end: 140465
+line_start: 140625
+line_end: 140628
 dependencies:
   - "A.10"
   - "A.21"
@@ -37,11 +37,12 @@ dependencies:
 keywords:
   - "SoS-LOG"
   - "admissibility ledger"
+  - "evidence"
   - "rule ids"
-  - "tri-state {pass\\"
+  - "selector-facing bundle"
 ---
 
 ### G.8:7 - Bias‑Annotation
 
-A maturity label can hide different evidence or admission conditions. Keep the exact rule, row edition and receiving use beside the label; the bundle itself supplies no maturity verdict.
+A general readiness label can hide which claim was tested and for which work. Keep the rule, row edition, receiving use and evidence together so the next reader can recover the decision.
 

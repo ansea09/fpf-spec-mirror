@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 95573
-line_end: 96108
+line_start: 95705
+line_end: 96240
 dependencies:
   - "A.12"
   - "C.11"
@@ -473,7 +473,7 @@ The present uncertainty distinguishes continuations with different consequences.
 
 The completed advice is: "Perform the compatibility check before removing the old service. Continue the migration only after compatibility has been established and the other conditions are satisfied. If incompatibility is found, retain the old service and repair the migration Method. If compatibility has not been established in time, retain the old service." This advice selects inquiry and a conditional continuation. The check and migration remain to be performed.
 
-If the selected check is unavailable, other qualified evidence may establish the same compatibility in time. If compatibility has not been established in time, removal remains unavailable under the authorization. Difficulty obtaining evidence does not establish compatibility. The team can retain the service or pursue a feasible revision through the responsible authority. The qualified check supports its stated compatibility conclusion; other migration properties require a basis.
+If the selected check is unavailable, other qualified evidence may establish the same compatibility in time. Under an agreement that also prescribes this particular test before removal, other evidence can establish compatibility while the test remains due unless a substitute or exception is authorized (**C.11.DUA:4.2–4.3**). If compatibility has not been established in time, removal remains unavailable under the authorization. Difficulty obtaining evidence does not establish compatibility. The team can retain the service or pursue a feasible revision through the responsible authority. The qualified check supports its stated compatibility conclusion; other migration properties require a basis.
 
 Change the receiving use. The team now needs only an explanation of the formats' conceptual differences and makes no migration commitment. Suppose the available specifications suffice for that explanation and the check's possible outcomes would leave it unchanged. Give the supported explanation with its scope. A later migration reopens the compatibility question. The worthwhile inquiry changed with its receiving use, while the requirement governing removal retained its force.
 

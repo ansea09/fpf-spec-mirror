@@ -6,12 +6,12 @@ section_id: "C.40.JD:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__010_consequences.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:9 — Consequences"
-line_start: 93987
-line_end: 93990
+line_start: 94119
+line_end: 94122
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

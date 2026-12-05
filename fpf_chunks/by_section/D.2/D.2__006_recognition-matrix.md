@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.2"
-pattern_title: "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+pattern_title: "Identify Who May Benefit or Bear Harm"
 section_id: "D.2:3"
 section_title: "Recognition Matrix"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__006_recognition-matrix.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+  - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:3 — Recognition Matrix"
-line_start: 97145
-line_end: 97154
+line_start: 97277
+line_end: 97286
 dependencies:
   - "A.1"
   - "A.15"
@@ -36,5 +36,5 @@ keywords:
 | A city service gains capacity while access for night-shift workers in one district may worsen. | Identify the service, who can use it at the relevant hours, how the proposed change affects access, and whose responsibilities or value claims it engages. | `D.3` conflict description |
 | A technical standard improves interoperability but excludes a minority device, language, publication form, or data source. | Standard or episteme whole, affected systems, publication and use relations, consequence horizon. | `D.3`, with `C.2.1` and `E.17` as needed |
 | An overall result meets its target while the outcome for a particular group is unknown. | Recover who entered the count, which outcome was measured, and whether the result supports the claim about that group. | `D.5`, with `C.28` when a causal claim matters |
-| An architecture move reduces residual at one holon level while creating cross-scope residual elsewhere. | Architecture structure, selected scopes, residual, affected value concerns. | `C.30.ILC`; use `D.3` if ethical conflict is live |
+| An architecture move reduces residual at one composition scale while creating cross-scope residual elsewhere. | Architecture structure, selected scopes, residual, affected value concerns. | `C.30.ILC`; use `D.3` if ethical conflict is live |
 

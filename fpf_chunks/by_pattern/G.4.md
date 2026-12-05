@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.4.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
-line_start: 138084
-line_end: 138543
+line_start: 138227
+line_end: 138686
 dependencies:
   - "A.10"
   - "A.13"
@@ -359,7 +359,7 @@ This chain keeps declaration, execution, local result, result episteme, provenan
   - `SoSLogBranchId[]`
   - `FailureBehaviorPolicyId`
 - **RSCRTriggerSetIds:** `∅`
-- **RSCRTriggerKindIds:** `{RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.MaturityRungChange, RSCRTriggerKindId.TelemetryDelta}`
+- **RSCRTriggerKindIds:** `{RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.EvidenceSurfaceEdit, RSCRTriggerKindId.TelemetryDelta}`
 - **Notes:** The pinned C.23 branches and rules explain the clause's degrade/abstain behavior.
 
 ### G.4:5 - Archetypal Grounding

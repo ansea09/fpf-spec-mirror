@@ -6,12 +6,12 @@ section_id: "A.14:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__002_problem-frame.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:1 — Problem frame"
-line_start: 29557
-line_end: 29570
+line_start: 29562
+line_end: 29575
 dependencies:
   - "A.1"
   - "A.15"

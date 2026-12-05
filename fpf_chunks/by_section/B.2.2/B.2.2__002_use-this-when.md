@@ -6,12 +6,12 @@ section_id: "B.2.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__002_use-this-when.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:0 — Use This When"
-line_start: 45914
-line_end: 45935
+line_start: 45921
+line_end: 45942
 dependencies:
   - "A.1"
   - "A.10"

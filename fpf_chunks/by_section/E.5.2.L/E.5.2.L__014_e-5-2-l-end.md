@@ -6,12 +6,12 @@ section_id: "E.5.2.L:End"
 section_title: "E.5.2.L:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__014_e-5-2-l-end.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:End — E.5.2.L:End"
-line_start: 102899
-line_end: 102900
+line_start: 103031
+line_end: 103032
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

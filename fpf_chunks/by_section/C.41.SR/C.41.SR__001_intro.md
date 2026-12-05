@@ -6,12 +6,12 @@ section_id: "C.41.SR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__001_intro.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:intro — Intro"
-line_start: 94841
-line_end: 94846
+line_start: 94973
+line_end: 94978
 dependencies:
   - "A.10"
   - "B.1.5"

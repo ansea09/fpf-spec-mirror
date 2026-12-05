@@ -6,12 +6,12 @@ section_id: "D.5:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__001_intro.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:intro — Intro"
-line_start: 97697
-line_end: 97716
+line_start: 97829
+line_end: 97848
 dependencies:
   - "A.10"
   - "B.3"
@@ -39,8 +39,8 @@ keywords:
 **Not this pattern when.**
 
 - If the ethical value frame is missing, use `D.1`.
-- For multilevel ethics entry, use `D.2`.
-- To describe the sides and tension of an interlevel ethical conflict, use `D.3`.
+- To identify who may be affected, use `D.2`.
+- To describe the sides and tension of an ethical conflict, use `D.3`.
 - For mediation or decision use of that conflict, use `D.4`.
 - If the question is only evidence, causality, assurance, measurement, or architecture residual without bias, fairness, human or group impact, or ethical assurance, use the corresponding subject pattern.
 

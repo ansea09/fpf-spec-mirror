@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:End"
 section_title: "B.1.5.CM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__015_b-1-5-cm-end.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:End — B.1.5.CM:End"
-line_start: 44986
-line_end: 44987
+line_start: 44993
+line_end: 44994
 dependencies:
   - "A.3.1"
   - "B.1.5"

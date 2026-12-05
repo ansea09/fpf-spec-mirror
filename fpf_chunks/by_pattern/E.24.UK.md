@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.UK.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
-line_start: 125995
-line_end: 126544
+line_start: 126127
+line_end: 126676
 dependencies:
   - "A.1.1"
   - "A.11"

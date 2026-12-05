@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.23"
-pattern_title: "MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+pattern_title: "Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
 section_id: "C.23:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__001_intro.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "C.23 — MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+  - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:intro — Intro"
-line_start: 67553
-line_end: 67562
+line_start: 67566
+line_end: 67576
 dependencies:
   - "A.10"
   - "B.3"
@@ -28,17 +28,16 @@ dependencies:
   - "G.9"
 keywords:
   - "MethodFamily"
-  - "SoS-LOG"
   - "abstain"
   - "admission rules"
   - "admit"
   - "degrade"
   - "evidence"
-  - "maturity"
   - "selector"
 ---
 
-## C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)
+## C.23 - Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)
+
 
 > **Status:** Stable
 

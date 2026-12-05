@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WA.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
-line_start: 87937
-line_end: 88240
+line_start: 88047
+line_end: 88350
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -87,7 +87,7 @@ For an existing whole, establish its relevant constituents and organizing relati
 
 Suppose the available records concern two stores and their transport service. One client wants the closing stock, another needs six crates delivered by noon today, and a third asks whether the service can fulfil that order on every shift. Choose what to model from the commission. For stock, consider which sites and goods belong in the balance. For today's shipment, trace the handover that can change the promise and retain its arrival time precisely enough to resolve the deadline. For all shifts, examine which other bookings and capacity limits the model must admit. A confirmed reservation may settle today's capacity without a model of the vehicle's internal construction.
 
-When an explanation promises to work at every relevant level of composition, specify the eligible wholes. A stock balance can hold for each store and for a group of stores. Combining the accounts works when the stocks cover the group without overlap, the units and time window agree, and the two entries for an internal transfer cancel. Stock in transit must also be accounted for. These conditions explain why the balance survives regrouping. To explain whether a delivery can cross the same stores on time, follow the handovers and the capacity available for them. Separate balances leave that joint behavior open.
+When an explanation promises to work at every relevant composition scale, specify the eligible wholes. A stock balance can hold for each store and for a group of stores. Combining the accounts works when the stocks cover the group without overlap, the units and time window agree, and the two entries for an internal transfer cancel. Stock in transit must also be accounted for. These conditions explain why the balance survives regrouping. To explain whether a delivery can cross the same stores on time, follow the handovers and the capacity available for them. Separate balances leave that joint behavior open.
 
 **What may we leave out before combining the parts?** If a known bound or direct observation already settles the decision about the whole, use it. To claim that a proposed summary calculation preserves a result, compare it with the result for the connected detailed arrangements. A derivation can cover all admitted arrangements without constructing them one by one. If two arrangements give the same summaries but call for different decisions, recover the missing connection, use an independent source that settles the question, or give the narrower answer the summaries support. A calibrated meter on a common supply, for instance, can give the present total without reconstructing its branch currents. An exact answer is recoverable when it is the same for every admitted arrangement with those summaries. Check that the proposed calculation actually gives that answer. A bound can already settle a limit even when the exact value is unknown.
 

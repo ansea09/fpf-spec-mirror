@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `ad8a67906d48ebaa3923b2fe67365784dca92c99`
+Commit SHA: `43af99a0ccde13445dbaebd28e3fc5cccd39da92`
 
 Chunking method: `pattern-aware`
 
-Patterns: `408`
+Patterns: `409`
 
 ## Patterns
 
@@ -215,7 +215,7 @@ Patterns: `408`
 - [C.22.1 — Task-family adaptation signature](by_pattern/C.22.1.md)
 - [C.22.PFR — Problematic-For Relation](by_pattern/C.22.PFR.md)
 - [C.22.2 — ProblemCard](by_pattern/C.22.2.md)
-- [C.23 — MethodFamily Evidence & Maturity (Method‑SoS‑LOG)](by_pattern/C.23.md)
+- [C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)](by_pattern/C.23.md)
 - [C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)](by_pattern/C.24.md)
 - [C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle](by_pattern/C.25.md)
 - [C.26 — Quantum-Like Modeling Lens](by_pattern/C.26.md)
@@ -232,6 +232,7 @@ Patterns: `408`
 - [C.29.2 — Computational Formulation](by_pattern/C.29.2.md)
 - [C.29.3 — Computational Realization](by_pattern/C.29.3.md)
 - [C.29.BB — Construct a Balance across a Boundary](by_pattern/C.29.BB.md)
+- [C.29.PO — Establish What an Order Allows You to Conclude](by_pattern/C.29.PO.md)
 - [C.30 — Architecture and Selected-Structure Adequacy](by_pattern/C.30.md)
 - [C.30.AD — Architecture Description Adequacy](by_pattern/C.30.AD.md)
 - [C.30.AD.BA — Built-Asset Architecture Description and Reference Designation](by_pattern/C.30.AD.BA.md)
@@ -271,7 +272,7 @@ Patterns: `408`
 - [C.39.QR — Return Results to the Original Question](by_pattern/C.39.QR.md)
 - [C.39.WA — Develop an Account of the Whole Subject](by_pattern/C.39.WA.md)
 - [C.39.GA — Restore a Missing General Argument](by_pattern/C.39.GA.md)
-- [C.39.SA — Choose Composition Scales and Model Abstraction for the Task](by_pattern/C.39.SA.md)
+- [C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish](by_pattern/C.39.SA.md)
 - [C.39.RO — Turn a Construction into a Reusable Operation](by_pattern/C.39.RO.md)
 - [C.39.MF — Choose and Reopen a Method Development Focus](by_pattern/C.39.MF.md)
 - [C.39.WI — Discover Worthwhile Method Improvements](by_pattern/C.39.WI.md)
@@ -305,8 +306,8 @@ Patterns: `408`
 - [C.36.RP — Sustain and Renew Shared Ways of Working](by_pattern/C.36.RP.md)
 - [C.36.MC — Qualify and Develop a Method Culture](by_pattern/C.36.MC.md)
 - [D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)](by_pattern/D.1.md)
-- [D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)](by_pattern/D.2.md)
-- [D.3 — Describe an Ethical Conflict Across Levels or Scopes](by_pattern/D.3.md)
+- [D.2 — Identify Who May Benefit or Bear Harm](by_pattern/D.2.md)
+- [D.3 — Describe the Claims and Grounds of an Ethical Conflict](by_pattern/D.3.md)
 - [D.4 — Ethical Mediation and Decision Use](by_pattern/D.4.md)
 - [D.5 — Bias Audit and Ethical Assurance](by_pattern/D.5.md)
 - [E.1 — Vision & Mission](by_pattern/E.1.md)
@@ -412,7 +413,7 @@ Patterns: `408`
 - [G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration](by_pattern/G.5.md)
 - [G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths](by_pattern/G.6.md)
 - [G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)](by_pattern/G.7.md)
-- [G.8 — Package Method-Family Admissibility Rules and Maturity Ladders (SoS-LOG)](by_pattern/G.8.md)
+- [G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)](by_pattern/G.8.md)
 - [G.9 — Parity and Benchmark Harness](by_pattern/G.9.md)
 - [G.10 — SoTA Pack Shipping](by_pattern/G.10.md)
 - [G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)](by_pattern/G.11.md)

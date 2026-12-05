@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.23"
-pattern_title: "MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+pattern_title: "Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
 section_id: "C.23:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__003_problem.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "C.23 — MethodFamily Evidence & Maturity (Method‑SoS‑LOG)"
+  - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:2 — Problem"
-line_start: 67569
-line_end: 67579
+line_start: 67583
+line_end: 67593
 dependencies:
   - "A.10"
   - "B.3"
@@ -28,13 +28,11 @@ dependencies:
   - "G.9"
 keywords:
   - "MethodFamily"
-  - "SoS-LOG"
   - "abstain"
   - "admission rules"
   - "admit"
   - "degrade"
   - "evidence"
-  - "maturity"
   - "selector"
 ---
 
@@ -45,7 +43,7 @@ Unstructured “readiness” stories and undisciplined evidence lead to:
 * (i) **Illicit scalarisation** across mixed scale types,
 * (ii) ambiguous gating conditions that a dispatcher cannot apply,
 * (iii) reuse after the family, evidence profile, claim scope, qualification window, or comparison basis changed, or reliance on an unstated source-local, kind, or plane relation, and
-* (iv) Immature families entering production.
+* (iv) a family entering production on the strength of tests that covered a different use.
 
 We need a **notation‑independent LOG layer** whose **executable rules** use **TaskSignature (S2)** + **EvidenceProfiles** to return *admit / degrade / abstain*, retaining relation losses and any justified assurance consequences under R4.
 

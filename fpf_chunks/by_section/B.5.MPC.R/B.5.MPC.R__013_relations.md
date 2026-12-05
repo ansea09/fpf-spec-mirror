@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__013_relations.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:12 — Relations"
-line_start: 49950
-line_end: 49958
+line_start: 49957
+line_end: 49965
 dependencies:
   - "A.15.9"
   - "A.3.3"

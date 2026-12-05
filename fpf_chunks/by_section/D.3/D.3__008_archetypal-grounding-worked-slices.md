@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.3"
-pattern_title: "Describe an Ethical Conflict Across Levels or Scopes"
+pattern_title: "Describe the Claims and Grounds of an Ethical Conflict"
 section_id: "D.3:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__008_archetypal-grounding-worked-slices.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.3 — Describe an Ethical Conflict Across Levels or Scopes"
+  - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5 — Archetypal Grounding (Worked Slices)"
-line_start: 97361
-line_end: 97391
+line_start: 97493
+line_end: 97523
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,7 +33,9 @@ dependencies:
   - "E.17"
   - "E.24.PUB"
 keywords:
-  - "interlevel ethical conflict"
+  - "affected parties"
+  - "competing claims"
+  - "ethical conflict"
 ---
 
 ### D.3:5 - Archetypal Grounding (Worked Slices)
@@ -53,7 +55,7 @@ Tension: performing the plan would advance Side A by enabling the harm named in 
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 
-This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `InterlevelEthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
+This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `EthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
 
 If the account relies on a particular consulting Work, use A.13 and A.15.1 to establish that occurrence and its performer at the claimed scale. Evidence of a change affecting residents can already support the conflict description when its individual author is unknown. Add F.6 only if the note must also identify the assignment under which that Work was performed. Add agency or relation detail only when that claim changes the account, using its pattern and preserving its affirmative, negative, conditional or unresolved result.
 

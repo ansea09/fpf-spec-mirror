@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 80689
-line_end: 81111
+line_start: 80795
+line_end: 81217
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

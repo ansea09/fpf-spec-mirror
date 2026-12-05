@@ -6,12 +6,12 @@ section_id: "B.5.WN:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 49169
-line_end: 49179
+line_start: 49176
+line_end: 49186
 dependencies:
   - "A.15.10"
   - "A.15.11"

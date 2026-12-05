@@ -6,12 +6,12 @@ section_id: "B.4.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 48231
-line_end: 48236
+line_start: 48238
+line_end: 48243
 dependencies:
   - "A.15"
   - "A.16"

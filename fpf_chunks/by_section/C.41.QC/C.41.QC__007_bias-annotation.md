@@ -6,12 +6,12 @@ section_id: "C.41.QC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__007_bias-annotation.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:6 — Bias-Annotation"
-line_start: 95147
-line_end: 95152
+line_start: 95279
+line_end: 95284
 dependencies:
   - "A.10"
   - "C.41"

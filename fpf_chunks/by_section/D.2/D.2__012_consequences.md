@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.2"
-pattern_title: "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+pattern_title: "Identify Who May Benefit or Bear Harm"
 section_id: "D.2:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__012_consequences.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+  - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:7 — Consequences"
-line_start: 97196
-line_end: 97199
+line_start: 97328
+line_end: 97331
 dependencies:
   - "A.1"
   - "A.15"

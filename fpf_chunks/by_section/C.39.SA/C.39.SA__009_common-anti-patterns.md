@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.SA"
-pattern_title: "Choose Composition Scales and Model Abstraction for the Task"
+pattern_title: "Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
 section_id: "C.39.SA:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__009_common-anti-patterns.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "C.39.SA — Choose Composition Scales and Model Abstraction for the Task"
+  - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:8 — Common Anti-Patterns"
-line_start: 88361
-line_end: 88364
+line_start: 88493
+line_end: 88496
 dependencies:
   - "B.1"
   - "B.5.MR"

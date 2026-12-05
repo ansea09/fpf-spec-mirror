@@ -6,12 +6,12 @@ section_id: "C.40.DC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__001_intro.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:intro — Intro"
-line_start: 92534
-line_end: 92541
+line_start: 92666
+line_end: 92673
 dependencies:
   - "A.3.1"
   - "A.3.2"

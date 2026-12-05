@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.20.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
-line_start: 65130
-line_end: 65555
+line_start: 65143
+line_end: 65568
 dependencies:
   - "A.1"
   - "A.14"
@@ -442,7 +442,7 @@ Scale compliance, B.3's requirement for an applicable domain model and stated as
 - B.2 for a separately current whole-reidentification question.
 - C.3 for project-local breadth and tradition classifications.
 - C.22 for selector-facing problem typing and TaskSignature assignment.
-- C.23 for MethodFamily evidence and maturity.
+- C.23 for evidence used in a MethodFamily admission.
 - E.10 for lexical precision.
 - F.17/F.18 for local-sense term publication and durable naming.
 

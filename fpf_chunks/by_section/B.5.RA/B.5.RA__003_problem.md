@@ -6,12 +6,12 @@ section_id: "B.5.RA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__003_problem.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:2 — Problem"
-line_start: 50166
-line_end: 50173
+line_start: 50173
+line_end: 50180
 dependencies:
   - "B.5"
   - "B.5.MPC"

@@ -1,16 +1,16 @@
 ---
 chunk_kind: "parent"
 pattern_id: "C.39.SA"
-pattern_title: "Choose Composition Scales and Model Abstraction for the Task"
+pattern_title: "Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
 section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SA.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "C.39.SA — Choose Composition Scales and Model Abstraction for the Task"
-line_start: 88306
-line_end: 88382
+  - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
+line_start: 88416
+line_end: 88514
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -21,7 +21,7 @@ dependencies:
 keywords:
 ---
 
-## C.39.SA - Choose Composition Scales and Model Abstraction for the Task
+## C.39.SA - Choose Which Parts and Wholes Matter and What the Model Must Distinguish
 
 > **Type:** Method pattern
 > **Status:** Stable
@@ -33,7 +33,7 @@ keywords:
 
 ### C.39.SA:2 - Problem
 
-An account of an entire enterprise can still describe just one occurrence. A rule that applies across enterprises can concern a single constituent Method. “Consider the relevant factors” settles neither the composition scale nor the distinctions a recipient must make. A detailed description of one arrangement can be just as unhelpful when the recipient must choose among arrangements. How can the author determine where to widen the account, where to make it more concrete and where to stop?
+An account of an entire enterprise can still describe just one occurrence. A rule that applies across enterprises can concern a single step in a method. A drawing of one arrangement might be detailed enough to build it and tell the customer little about whether it will work in the situations they face. Which parts and wholes matter? What must their models distinguish? How can the author tell when the answer covers the job?
 
 ### C.39.SA:3 - Forces
 
@@ -52,7 +52,29 @@ A total can answer a question that no individual entry settles. The same total c
    Apply the same test to the work you are about to propose. If you carried it out perfectly, could the original question still have different answers? A list of places to look or cases to examine can guide an inquiry. Use an unverified possibility to guide inquiry. Before describing it as part of the practice, establish whether it actually operates there. Distinguish that finding from a possibility suggested by you or someone else. To use it as the full range, derive its coverage from the question or the organization of the subject. When the choice remains open, retain other possibilities and specify what would distinguish the ones that change the answer.
 4. **Establish what follows at each scale, between scales or from their joint use.** Does the decision need a rule at each eligible scale, a directed dependence from one scale or model to another, or a result that depends on several together? Identify the relation and give grounds for that claim. Check coupled choices under their joint constraint. A newly distinguished case may reveal a missing constituent or enclosing whole. Reopen the affected composition choice. Conversely, a shared constraint may change what the model has to distinguish. A subject rule, a sufficient bound or a justified empirical estimate can settle the task across its declared range. State its applicability. When the available grounds leave different required answers possible, identify the unresolved distinction and what would settle it.
 
-The result is a choice of composition scales for each relevant kind and of model abstraction for the intended use, with the connections and stopping grounds the recipient needs. A range need not contain every intervening description or form a rectangle with another range. When several selections give the required result, effort, access and the consequences of an error can decide between them.
+The result identifies the parts and wholes that matter, what their models must distinguish, and why the recipient can stop there. A branch can matter while a neighbouring branch has no bearing on the decision. When several selections suffice, effort, access and the consequences of an error can decide between them. For an architectural choice, test the design against the promise as described in §4.2.
+
+#### C.39.SA:4.1 - Reason across the scales the question requires
+
+In systems thinking, *scaleless reasoning* can mean tracing a connection across the scales needed to explain an effect or choose a design. Start where the question starts. A question about a single part can be settled there. When the answer depends on what parts do together, examine their interaction. A requirement on the whole can also determine which part will work.
+
+Ask whether two arrangements can agree on everything you already know about the parts and still give different results for the whole. If so, find what distinguishes them. The parts might compete for one resource, or the model might average away a difference that matters. Work out the effect using the relevant law, interface requirements, observations or model. If the question specifies two scales and the connection between them settles the decision, you can finish there. If both models predict the same thing while the decision still depends on a distinction they omit, include that distinction. This may require another scale or a better model at a scale already in view. C.37.MM:4.2 shows how to combine what several models establish.
+
+Suppose two modules take 4 A and 3 A from a 12 V supply when they run at their rated loads. Each works alone on a supply rated for 6 A. Can they run together? They would need 7 A through the shared supply. Conversely, if the first module must have its 4 A, the 6 A limit leaves at most 2 A for the second. A supply guaranteed to deliver 7 A at 12 V over the required duty cycle can meet this demand when these are the only loads. Include other loads, start-up currents or control timing if they change the answer. If the service allows the two modules to take turns, test that schedule against the same supply limit.
+
+A different model may connect scales through averaging, a response law or boundary conditions. Specify what an output at one scale means as an input at the other. Test whether two finer states that the coarser description merges could give different required answers. If they can, retain the missing state, restrict the use, or bound its effect tightly enough for the decision. For a physical renormalization-group model, C.29:4.2d and C.29.PO:4.4 distinguish the change in effective description from scale invariance in a regime.
+
+#### C.39.SA:4.2 - Test what the architecture covers
+
+Start with the promise to the people who will use the design. Who needs what result, under which conditions, and what choices will they still have? Derive the cases from those terms. A drawing of the proposed design can show how it handles a case. It cannot tell you whether the customer also needs a case the drawing leaves out.
+
+Follow the promised result through the design. Which parts must contribute together? Can two requests arrive together, compete for the same resource, or need different responses while looking alike to the person who must act? Can a different arrangement of the same parts change the outcome? Look at the whole that bears the promise and the constituents whose interaction could change it. Keep the distinctions in the model that let you decide. You can cover a family with a common argument or a bound. If the answer depends on missing information, say which case is still open.
+
+Two desks open at nine with no backlog and both printers available. Zero, one or two named customers may request a ticket at that instant, at either desk, including both at one desk. Each customer must receive the correct ticket within a minute. One printer at each desk can serve one local customer in that time. A test with one customer at each desk passes. Two at the same desk expose the gap.
+
+One design lets either desk send a ticket to either printer. For two orders the dispatcher can send one to each printer. If routing, printing and handing each ticket back to the right customer together fit the minute, this covers every permitted arrival. A second design keeps work local and equips each desk to serve two customers within the minute. That also covers every permitted arrival, including both at one desk. The first design relies on coordination between desks. The second needs enough capacity at each desk. You can construct these alternatives by asking what stays at each desk and what the desks share. In another design the choice might concern who has the information to act in time. C.32:4 develops alternative configurations. When the choice depends on how methods, their performance and their support fit together, C.32.MWA:4 connects those structures. The choice of what to model follows the design. Printer throughput alone cannot settle the handover time in the first design.
+
+Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. A comparison of these two designs requires a criterion that can tell them apart and evidence about each. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4. Continuous arrivals or a printer failure would change the promise and reopen the corresponding argument.
 
 ### C.39.SA:5 - Archetypal Grounding
 
@@ -73,7 +95,7 @@ For a proposed repair, identify a substitution that could previously pass and ex
 ### C.39.SA:7 - Conformance Checklist
 
 - The recipient’s task determines which kinds of holon and which constituent relations matter, the required range for each and the decisions that remain open.
-- The proposed model preserves the differences, grounds and freedom needed under the promised conditions. A claim spanning scales or models has grounds for the connection in its stated direction.
+- The proposed model preserves the distinctions and choices required by the promise. A conclusion drawn across parts, wholes or models has grounds in the stated direction. A conclusion about all uses of one design or about all admissible designs covers the corresponding range.
 - The author can explain why a coarser account suffices or which required use it would lose, and which extra detail would change a decision or fulfil a separate obligation.
 
 ### C.39.SA:8 - Common Anti-Patterns

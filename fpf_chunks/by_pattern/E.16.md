@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.16.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
-line_start: 113423
-line_end: 113713
+line_start: 113555
+line_end: 113845
 dependencies:
   - "A.10"
   - "A.13"

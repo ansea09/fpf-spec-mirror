@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.2"
-pattern_title: "Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+pattern_title: "Identify Who May Benefit or Bear Harm"
 section_id: "D.2:4"
 section_title: "Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__007_boundaries.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.2 — Recognize Ethical Concerns Across Levels and Scopes (Multilevel Ethics)"
+  - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:4 — Boundaries"
-line_start: 97155
-line_end: 97160
+line_start: 97287
+line_end: 97292
 dependencies:
   - "A.1"
   - "A.15"
@@ -30,7 +30,7 @@ keywords:
 
 ### D.2:4 - Boundaries
 
-D.2 recognizes ethical concerns across levels and scopes. Use the corresponding subject method to judge a conflict, mediate it or conduct an audit.
+D.2 identifies who may benefit or bear harm and how the change could reach them. Use the corresponding subject method to judge a conflict, mediate it or conduct an audit.
 
 An affected population identifies who may experience a change. A composition relation identifies a whole and its constituent. A claim’s scope identifies the conditions under which the assertion applies (`A.2.6`). A proposed use can fall within the stated scope while evidence for its predicted effect is still missing. The same fact can matter to more than one of these questions. A change to a service can affect an entire organization on one occasion. To use that explanation for future decisions, identify what would carry the effect again. `B.5.MR` compares what models fix or leave open. Use `C.29` when a mathematical representation is needed to examine scale, a trade-off or an allocation.
 

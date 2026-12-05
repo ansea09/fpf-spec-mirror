@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.3"
-pattern_title: "Describe an Ethical Conflict Across Levels or Scopes"
+pattern_title: "Describe the Claims and Grounds of an Ethical Conflict"
 section_id: "D.3:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__014_sota-echoing.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.3 — Describe an Ethical Conflict Across Levels or Scopes"
+  - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:10 — SoTA-Echoing"
-line_start: 97435
-line_end: 97470
+line_start: 97567
+line_end: 97602
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,7 +33,9 @@ dependencies:
   - "E.17"
   - "E.24.PUB"
 keywords:
-  - "interlevel ethical conflict"
+  - "affected parties"
+  - "competing claims"
+  - "ethical conflict"
 ---
 
 ### D.3:10 - SoTA-Echoing

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.3"
-pattern_title: "Describe an Ethical Conflict Across Levels or Scopes"
+pattern_title: "Describe the Claims and Grounds of an Ethical Conflict"
 section_id: "D.3:4"
 section_title: "Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__007_boundaries.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.3 — Describe an Ethical Conflict Across Levels or Scopes"
+  - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:4 — Boundaries"
-line_start: 97350
-line_end: 97360
+line_start: 97482
+line_end: 97492
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,14 +33,16 @@ dependencies:
   - "E.17"
   - "E.24.PUB"
 keywords:
-  - "interlevel ethical conflict"
+  - "affected parties"
+  - "competing claims"
+  - "ethical conflict"
 ---
 
 ### D.3:4 - Boundaries
 
 | Do this in D.3 | Do not do this in D.3 |
 | --- | --- |
-| Derive the declared levels and scopes from the case. | Impose a fixed moral ladder. |
+| Identify each affected party and trace how the proposed action reaches it. | Impose a fixed moral ladder. |
 | Connect every side's claim, affected entity, scope, value frame, consequence, and horizon. | Present flat bags of entities, values, evidence, and relations as if their connections were obvious. |
 | Keep the conflict description, the situation it describes, and its narrative, table, graph, form, carrier, and publication separate. | Treat a file or diagram as the conflict, or treat description content as proof that a direct relation obtains. |
 | Add Method, Work, assignment, classification, evidence use, agency, responsibility, publication, assurance, causal, or architecture detail only when current. | Require assurance-like apparatus before the first map exists. |

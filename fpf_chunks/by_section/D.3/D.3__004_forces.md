@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "D.3"
-pattern_title: "Describe an Ethical Conflict Across Levels or Scopes"
+pattern_title: "Describe the Claims and Grounds of an Ethical Conflict"
 section_id: "D.3:1.1"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__004_forces.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
-  - "D.3 — Describe an Ethical Conflict Across Levels or Scopes"
+  - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:1.1 — Forces"
-line_start: 97249
-line_end: 97259
+line_start: 97381
+line_end: 97391
 dependencies:
   - "A.1"
   - "A.10"
@@ -33,7 +33,9 @@ dependencies:
   - "E.17"
   - "E.24.PUB"
 keywords:
-  - "interlevel ethical conflict"
+  - "affected parties"
+  - "competing claims"
+  - "ethical conflict"
 ---
 
 ### D.3:1.1 - Forces
@@ -41,7 +43,7 @@ keywords:
 | Force | Tension |
 | --- | --- |
 | Conflict description vs. decision use | Make the sides and their tension inspectable for mediation or decision use under D.4. |
-| Level and scope plurality vs. fixed ladder | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
+| Different grounds for a consequence | Recover the relevant relations and scopes from the case; structural levels do not establish ethical priority. |
 | Conflict vs. description | A narrative, table, graph, or formal expression can describe the conflict but is not the situation, claims, harms, or relations it describes. |
 | First result vs. reusable precision | The first result needs connected sides and a tension statement; later reuse may need an identified episteme and typed supporting relations. |
 | Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. Responsibility needs its direct predicate and participants; no score, label, collection name, or assignment supplies it. |

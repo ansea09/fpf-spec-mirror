@@ -6,12 +6,12 @@ section_id: "C.30.ILC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__013_relations.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:12 — Relations"
-line_start: 78455
-line_end: 78477
+line_start: 78561
+line_end: 78583
 dependencies:
   - "A.10"
   - "A.22"
@@ -59,7 +59,7 @@ For these claims and uses, apply:
 | Source recovery and bounded reliance | `A.10` |
 | Addressable provenance paths | `G.6` |
 | A named assurance claim, when current | `B.3` |
-| Interlevel ethical conflict description | `D.3` |
+| Ethical conflict description | `D.3` |
 | Mediation and decision use of that description | `D.4` |
 
 When audience availability is current, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability. Use `C.30.ILC` only to triage a cross-scope architecture residual.

@@ -6,12 +6,12 @@ section_id: "C.41.QC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 95163
-line_end: 95172
+line_start: 95295
+line_end: 95304
 dependencies:
   - "A.10"
   - "C.41"

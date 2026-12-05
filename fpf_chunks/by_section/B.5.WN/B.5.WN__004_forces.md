@@ -6,12 +6,12 @@ section_id: "B.5.WN:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__004_forces.md"
-commit_sha: "ad8a67906d48ebaa3923b2fe67365784dca92c99"
+commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:3 — Forces"
-line_start: 48985
-line_end: 48995
+line_start: 48992
+line_end: 49002
 dependencies:
   - "A.15.10"
   - "A.15.11"
