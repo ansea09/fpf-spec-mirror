@@ -6,7 +6,7 @@ section_id: "A.6.3.CSC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__006_archetypal-grounding.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:5 — Archetypal Grounding"

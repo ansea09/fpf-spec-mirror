@@ -6,12 +6,12 @@ section_id: "C.37.CF:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__003_problem.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:2 — Problem"
-line_start: 86932
-line_end: 86937
+line_start: 86974
+line_end: 86979
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

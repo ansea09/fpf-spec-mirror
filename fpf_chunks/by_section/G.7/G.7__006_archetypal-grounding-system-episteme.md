@@ -6,12 +6,12 @@ section_id: "G.7:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__006_archetypal-grounding-system-episteme.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:5 — Archetypal Grounding (System / Episteme)"
-line_start: 140150
-line_end: 140157
+line_start: 140219
+line_end: 140226
 dependencies:
   - "A.21"
   - "B.3"

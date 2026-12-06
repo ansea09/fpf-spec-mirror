@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__005_forces.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:3 — Forces"
-line_start: 83426
-line_end: 83441
+line_start: 83468
+line_end: 83483
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

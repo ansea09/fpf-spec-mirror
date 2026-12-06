@@ -6,12 +6,12 @@ section_id: "F.8:6"
 section_title: "Reasoning Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__008_reasoning-checks.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:6 — Reasoning Checks"
-line_start: 130018
-line_end: 130034
+line_start: 130081
+line_end: 130097
 dependencies:
   - "A.11"
   - "A.15"

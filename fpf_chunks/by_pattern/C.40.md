@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
-line_start: 89989
-line_end: 90922
+line_start: 90051
+line_end: 90984
 dependencies:
   - "C.11"
   - "C.18"

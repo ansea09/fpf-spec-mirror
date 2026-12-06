@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.2.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "E.5.2 — Notational Independence"
-line_start: 102800
-line_end: 102928
+line_start: 102862
+line_end: 102990
 dependencies:
   - "A.6.3.RT"
   - "A.6.3.RT.OE"

@@ -6,12 +6,12 @@ section_id: "C.40.RQ:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__012_sota-echoing.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:11 — SoTA-Echoing"
-line_start: 93553
-line_end: 93564
+line_start: 93615
+line_end: 93626
 dependencies:
   - "A.10"
   - "A.10.1"

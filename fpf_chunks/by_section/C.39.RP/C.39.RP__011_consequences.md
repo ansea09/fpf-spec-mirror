@@ -6,12 +6,12 @@ section_id: "C.39.RP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__011_consequences.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:9 — Consequences"
-line_start: 89484
-line_end: 89489
+line_start: 89546
+line_end: 89551
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

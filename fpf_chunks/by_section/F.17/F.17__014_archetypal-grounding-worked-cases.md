@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 133657
-line_end: 134424
+line_start: 133720
+line_end: 134487
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -813,7 +813,7 @@ SenseCell.ModelRefinementLevel.2026-11-18:
 
 For a source that says “level”, “scale” or “layer”, use these model rows when it compares models for one inquiry. Library.Reference:6.2.2 gives the companion F.17 rows for the composition of each kind of holon, functional layers, measurement scales and the scope kinds of USM. A Method stack can be read for both its functional organization and its constituent Methods where both relations are established. To recover the range of a speaker's “all” before choosing a row, use C.39.QR:4.1.1.
 
-Start with the term sheet when tracing a name to its meaning. The rows cite no F.9 Bridge between distinct local meanings. Where a proposed name sends the reader to a different drawing, task or model, compare the candidates in complete instructions under F.18. Bring the selected name and its meaning back to the sheet. A citation to the same meaning can survive a change of ordinary wording. For a refinement claim compare models for the same inquiry under B.5.MR. For an architectural claim about coverage, use C.39.SA:4.2 to establish the cases the promise covers.
+Start with the term sheet when tracing a name to its meaning. The rows cite no F.9 Bridge between distinct local meanings. Where a proposed name sends the reader to a different drawing, task or model, compare the candidates in complete instructions under F.18. Bring the selected name and its meaning back to the sheet. A citation to the same meaning can survive a change of ordinary wording. When another writer needs to distinguish the whole scheme from one position in it, give the two meanings separate rows. For example, a causal ladder and its interventional rung support different references. A particular question is an occupant of that rung. Library.Reference:6.2.2 records the qualified protocol, deployment, causal, rank and degree senses. Use C.29.PO:4.3.1 to compose a passage across them. For an expression such as “at the scale of a submethod”, cite the position and the Method relation separately when both matter. In the sentence itself give both participants their kinds and state the relation. C.39.SA:4.3 shows how an L2 assertion can retain the L3 typing. For a refinement claim compare models for the same inquiry under B.5.MR. For an architectural claim about coverage, use C.39.SA:4.2 to establish the cases the promise covers.
 
 The adjective *scaleless* has several uses in Library.Reference:6.2.2. Cite the row for cross-scale reasoning when the argument explains how a constraint or effect at one scale matters at another (C.39.SA:4.1). Cite scale invariance when a relation keeps its form under a specified physical transformation in a stated regime (C.29.PO:4.4).
 

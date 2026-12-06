@@ -6,12 +6,12 @@ section_id: "C.39.WI:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__010_consequences.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:9 — Consequences"
-line_start: 89253
-line_end: 89258
+line_start: 89315
+line_end: 89320
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

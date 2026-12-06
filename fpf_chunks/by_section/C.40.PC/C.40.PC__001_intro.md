@@ -6,12 +6,12 @@ section_id: "C.40.PC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__001_intro.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:intro — Intro"
-line_start: 92467
-line_end: 92474
+line_start: 92529
+line_end: 92536
 dependencies:
   - "A.15.9"
   - "A.2.3"

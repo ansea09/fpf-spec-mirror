@@ -6,12 +6,12 @@ section_id: "C.39.WI:End"
 section_title: "C.39.WI:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__014_c-39-wi-end.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:End — C.39.WI:End"
-line_start: 89316
-line_end: 89317
+line_start: 89378
+line_end: 89379
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

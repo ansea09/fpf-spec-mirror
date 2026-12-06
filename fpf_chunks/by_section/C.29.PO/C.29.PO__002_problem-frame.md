@@ -6,7 +6,7 @@ section_id: "C.29.PO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__002_problem-frame.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:1 — Problem frame"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:1 - Problem frame
 
-A buyer asks whether one qualification covers another. An engineer asks whether one design description settles more than another. Both can point to entries called “level 3”. Before either can answer, the buyer needs to know which work the qualification covers, and the engineer which designs the description permits. A position in a table supplies neither fact.
+A buyer asks whether one qualification covers another. An engineer asks whether one design description settles more than another. Both can point to entries called “level 3”. Before either can answer, the buyer needs to know which work the qualification covers, and the engineer which designs the description permits. A position in a table supplies neither fact. An author may need to discuss both structures in one passage, refer to a range in each, and name the device that implements a function. Sections 4.3.1–4.3.2 give the writing method for that task.
 

@@ -6,12 +6,12 @@ section_id: "C.37.MM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__008_conformance-checklist.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:7 — Conformance Checklist"
-line_start: 87230
-line_end: 87235
+line_start: 87272
+line_end: 87277
 dependencies:
   - "B.5.MR"
   - "C.2.1"

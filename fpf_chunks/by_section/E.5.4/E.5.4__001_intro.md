@@ -6,12 +6,12 @@ section_id: "E.5.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__001_intro.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:intro — Intro"
-line_start: 103113
-line_end: 103116
+line_start: 103175
+line_end: 103178
 dependencies:
   - "E.3"
   - "E.5"

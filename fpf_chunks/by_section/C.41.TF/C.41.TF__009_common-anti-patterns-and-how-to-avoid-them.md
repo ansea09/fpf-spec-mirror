@@ -6,12 +6,12 @@ section_id: "C.41.TF:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 94657
-line_end: 94665
+line_start: 94719
+line_end: 94727
 dependencies:
   - "C.37"
   - "C.41"

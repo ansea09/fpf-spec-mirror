@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SA.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
-line_start: 88416
-line_end: 88514
+line_start: 88458
+line_end: 88576
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -52,7 +52,7 @@ A total can answer a question that no individual entry settles. The same total c
    Apply the same test to the work you are about to propose. If you carried it out perfectly, could the original question still have different answers? A list of places to look or cases to examine can guide an inquiry. Use an unverified possibility to guide inquiry. Before describing it as part of the practice, establish whether it actually operates there. Distinguish that finding from a possibility suggested by you or someone else. To use it as the full range, derive its coverage from the question or the organization of the subject. When the choice remains open, retain other possibilities and specify what would distinguish the ones that change the answer.
 4. **Establish what follows at each scale, between scales or from their joint use.** Does the decision need a rule at each eligible scale, a directed dependence from one scale or model to another, or a result that depends on several together? Identify the relation and give grounds for that claim. Check coupled choices under their joint constraint. A newly distinguished case may reveal a missing constituent or enclosing whole. Reopen the affected composition choice. Conversely, a shared constraint may change what the model has to distinguish. A subject rule, a sufficient bound or a justified empirical estimate can settle the task across its declared range. State its applicability. When the available grounds leave different required answers possible, identify the unresolved distinction and what would settle it.
 
-The result identifies the parts and wholes that matter, what their models must distinguish, and why the recipient can stop there. A branch can matter while a neighbouring branch has no bearing on the decision. When several selections suffice, effort, access and the consequences of an error can decide between them. For an architectural choice, test the design against the promise as described in §4.2.
+The result identifies the parts and wholes that matter, what their models must distinguish, and why the recipient can stop there. A branch can matter while a neighbouring branch has no bearing on the decision. When several selections suffice, effort, access and the consequences of an error can decide between them. For an architectural choice, test the design against the promise as described in §4.2. When the reader has to explain a relation in a new field, §4.3 shows how to write the general claim and keep its types visible in the case.
 
 #### C.39.SA:4.1 - Reason across the scales the question requires
 
@@ -75,6 +75,26 @@ Two desks open at nine with no backlog and both printers available. Zero, one or
 One design lets either desk send a ticket to either printer. For two orders the dispatcher can send one to each printer. If routing, printing and handing each ticket back to the right customer together fit the minute, this covers every permitted arrival. A second design keeps work local and equips each desk to serve two customers within the minute. That also covers every permitted arrival, including both at one desk. The first design relies on coordination between desks. The second needs enough capacity at each desk. You can construct these alternatives by asking what stays at each desk and what the desks share. In another design the choice might concern who has the information to act in time. C.32:4 develops alternative configurations. When the choice depends on how methods, their performance and their support fit together, C.32.MWA:4 connects those structures. The choice of what to model follows the design. Printer throughput alone cannot settle the handover time in the first design.
 
 Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. A comparison of these two designs requires a criterion that can tell them apart and evidence about each. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4. Continuous arrivals or a printer failure would change the promise and reopen the corresponding argument.
+
+#### C.39.SA:4.3 - Write a claim that travels from a pattern to a case
+
+For a passage combining part–whole relations with functional layers, deployment tiers or levels of model abstraction, first identify the structures, the positions and the subjects at those positions (C.29.PO:4.3.1). The following application develops the part–whole claim itself.
+
+What should the reader be able to say before anyone supplies an industry, a method name or a particular job? Write that sentence first. Give its subjects their types, say how they are related and state what follows under the given conditions. Then use the language of the discipline to say which subjects play those roles. A type in a column heading can help a reader find a topic. A statement with typed participants lets them use the reasoning in another field.
+
+| What the general pattern is about | An assertion or instruction for any eligible case |
+| --- | --- |
+| System and System, related as component and whole | At the scale of a subsystem, establish what it can supply. At the scale of its enclosing system, establish whether the subsystems can supply what the whole requires when they operate together. An interaction can change that conclusion even when each subsystem meets its own specification. |
+| Method and Method, related as submethod and encompassing method | At different scales within a method, trace the contribution of each submethod to the method that includes it. A whole method may allow two ways to obtain one required result. Both can belong to its design even if only one is used on a particular occasion. |
+| Work and Work, related as constituent and encompassing occurrences | At different scales within a single piece of work, establish which actions made up the whole job and what their completion or interruption establishes about the job so far. A constituent action can be complete while the encompassing work is still in progress. A schedule or a list of permitted methods alone cannot establish what actually took place. |
+
+A position is relative to a whole under a selected relation. If P is an immediate subsystem of S and S is an immediate subsystem of H in this breakdown, S is one step above P and one below H. P is two steps below H along this branch. Say *one step up to the parent system*, *one step down to a constituent method*, or *two steps down this branch of the work breakdown as performed*. Give the starting point and, when it matters which way you went, the intervening part. The same words can describe a disciplinary construction: if the pumping station directly contains the pump unit and the unit directly contains the pump, the pump is two steps below the station along that branch. Relative to the unit it is one step below. Here *station*, *unit* and *pump* each play the role of **System**. The two links are structural component relations. This says where the pump sits. Its size, its numerical depth in some other breakdown and the level of abstraction of its model remain separate questions. C.29.PO:4.2 gives the conditions for counting covers in a partial order.
+
+For any composite method the same relative sentence is available: “If method M directly admits submethod N and N directly admits P, P is two steps below M along that branch. N is one step above P.” For work: “This action was part of an operation that was itself part of the whole job. With both links immediate in this breakdown of the work performed, the action is two steps below the job.” Each link needs grounds for its own kind. The method can allow a branch that this job never took.
+
+To annotate a disciplinary explanation, attach the types to the assertion that needs them. For example, “the calibration **method** allows a reference check as a **submethod**” describes a design. “Yesterday’s reference check **formed part of** the calibration run” relates two occurrences of **Work**. “That check **used** the comparison method” relates a Work occurrence to a **Method**. The person issuing a certificate might have used the result of a check performed earlier. The certificate can refer to that result. Establishing that the check formed part of yesterday’s run requires evidence of that occurrence and its contribution.
+
+To abstract the passage, keep the participants, relation, conditions and consequential inference that survive replacing the names. On the B.5.MR:4.3 reading, a principle that travels between disciplines is L3, its interpretation in a discipline is L2, and an assertion about an identified run can be L0. A particular run still has that identity when its participants are explicitly typed. To make the general claim, establish the grounds that hold for the other eligible cases. To apply it, choose new occupants of the typed roles and establish the relation for them. Changing the part of a system under discussion and changing what a model of that system leaves open are two independent moves.
 
 ### C.39.SA:5 - Archetypal Grounding
 

@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__002_use-this-when.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:0 — Use this when"
-line_start: 76705
-line_end: 76718
+line_start: 76745
+line_end: 76760
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,4 +75,6 @@ Typical labels are `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, structur
 **First useful move.** Read the sentence in context and ask: “What does this label name here, what may I infer from it, and what must I do next?” If it is ordinary wording, keep it and stop. If the answer is already clear, use the applicable pattern directly. Otherwise write one line: `label -> recovered meaning and useful conclusion; any needed next action or return condition`.
 
 **Not this pattern when.** Do not detour through C.30.STRAT when the object, relation, or claim is already clear. Do not use it merely because a familiar word appears. Ordinary source prose with no FPF claim remains ordinary prose or a quotation.
+
+When the task is to write a connected explanation using two or more structures, apply C.29.PO:4.3.1 after recovering the source meanings. In an N-tier architecture one machine may host several logical layers. Giving the reader both the function and its deployment lets them follow a move to another machine.
 

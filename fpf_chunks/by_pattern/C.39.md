@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 87479
-line_end: 87795
+line_start: 87521
+line_end: 87837
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"

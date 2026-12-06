@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RQ.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.39.RQ — Construct Situated Method Requirements"
-line_start: 89516
-line_end: 89769
+line_start: 89578
+line_end: 89831
 dependencies:
   - "A.3.1"
   - "C.11"

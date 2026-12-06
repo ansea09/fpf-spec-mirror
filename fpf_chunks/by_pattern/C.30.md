@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
-line_start: 74991
-line_end: 75697
+line_start: 75031
+line_end: 75737
 dependencies:
   - "A.1"
   - "A.10"

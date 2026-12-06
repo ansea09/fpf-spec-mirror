@@ -6,12 +6,12 @@ section_id: "C.40.JF:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__011_rationale.md"
-commit_sha: "43af99a0ccde13445dbaebd28e3fc5cccd39da92"
+commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:10 — Rationale"
-line_start: 93099
-line_end: 93104
+line_start: 93161
+line_end: 93166
 dependencies:
   - "A.10"
   - "A.15.9"
