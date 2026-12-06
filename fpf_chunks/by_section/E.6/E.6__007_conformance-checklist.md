@@ -6,12 +6,12 @@ section_id: "E.6:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__007_conformance-checklist.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:6 — Conformance Checklist"
-line_start: 103302
-line_end: 103310
+line_start: 103312
+line_end: 103320
 dependencies:
   - "E.2"
 keywords:

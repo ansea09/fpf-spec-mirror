@@ -6,7 +6,7 @@ section_id: "A.15.2:End"
 section_title: "A.15.2:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__017_a-15-2-end.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:End — A.15.2:End"

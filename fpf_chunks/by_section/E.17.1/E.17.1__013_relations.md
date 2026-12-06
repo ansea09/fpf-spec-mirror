@@ -6,12 +6,12 @@ section_id: "E.17.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__013_relations.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:12 — Relations"
-line_start: 114709
-line_end: 114721
+line_start: 114721
+line_end: 114733
 dependencies:
   - "A.16.0"
   - "A.22"

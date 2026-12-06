@@ -6,12 +6,12 @@ section_id: "E.10.LRN:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__004_problem.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:2 — Problem"
-line_start: 107583
-line_end: 107588
+line_start: 107595
+line_end: 107600
 dependencies:
   - "A.10"
   - "A.15"

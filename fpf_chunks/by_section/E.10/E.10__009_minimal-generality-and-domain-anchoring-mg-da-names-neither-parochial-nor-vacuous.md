@@ -6,12 +6,12 @@ section_id: "E.10:7"
 section_title: "Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__009_minimal-generality-and-domain-anchoring-mg-da-names-neither-parochial-nor-vacuous.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:7 — Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
-line_start: 106793
-line_end: 106919
+line_start: 106803
+line_end: 106931
 dependencies:
   - "A.10"
   - "A.15"
@@ -148,8 +148,10 @@ For all eight names, Plain wording that silently turns the token into a neighbor
 #### E.10:7.6 - Metaphor guidance (informative heuristics)
 
 Prefer **object‑anchored heads** to metaphors. If a metaphor is unavoidable, ensure it is (a) explicitly defined by a pattern here, and (b) unambiguous within the **NameClass**. Example families (use sparingly):
-* For *level*, *degree*, *grade*, *rank*, *tier*, *hierarchy*, *ladder* or *rung*, ask what the comparison is about. An engineer can examine the pump or the station that contains it. The model of that same pump can change its *level of abstraction*. When both choices are live, an instruction such as “go up one level” leaves the next action open. A control layer groups functions. C.30.STRAT:4.2–4.3 helps interpret source vocabulary. E.10.ARCH:4 lists the applicable rules. To test “higher” or “at least”, establish the relation (C.29.PO:4.1–4.3). For an inference across scales, follow the connection that matters to the answer (C.39.SA:4.1). Pearl’s *ladder of causation* keeps its disciplinary sense (C.28).
+* For *level*, *degree*, *grade*, *rank*, *tier*, *hierarchy*, *ladder* or *rung*, ask what the comparison is about. An engineer can examine the pump or the station of which it is an installed component. The model of that same pump can change its *level of abstraction*. When both choices are live, an instruction such as “go up one level” leaves the next action open. A control layer groups functions. C.30.STRAT:4.2–4.3 helps interpret source vocabulary. E.10.ARCH:4 lists the applicable rules. To test “higher” or “at least”, establish the relation (C.29.PO:4.1–4.3). For an inference across scales, follow the connection that matters to the answer (C.39.SA:4.1). Pearl’s *ladder of causation* keeps its disciplinary sense (C.28).
 * When writing a passage that uses several orders, give each an intelligible local name and read the links across them as sentences. A functional layer can contain functions implemented in several devices; a drawing of those devices may be at one level of abstraction. For a method of naming the structure, a range, a position and what occupies it, use C.29.PO:4.3.1–4.3.2.
+
+* Keep the object of the verb audible. A technician can reconnect a pump. A drafter can correct a symbol or show the same verified asset on a second sheet. A designer can specify a second pump for a proposed installation. Use *branch* and *step* for traversing a stated representation or carrying out a specified procedure. For the equipment, say which system incorporates the part. A.22:4.3a explains how to read orientation in a representation.
 * **Separation metaphors** (*lane, track*): only where parallel, non‑interfering flows are enforced by rules.
 * **Grouping labels** (*family, class*): name the classified kind or grouping and use its governing membership rule. For a closed enumeration, state its value set and classification rule; a kind or family governed by another membership condition is not limited to an enumeration.
 

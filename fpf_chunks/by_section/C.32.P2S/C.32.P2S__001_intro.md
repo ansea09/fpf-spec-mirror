@@ -6,12 +6,12 @@ section_id: "C.32.P2S:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__001_intro.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:intro — Intro"
-line_start: 81260
-line_end: 81265
+line_start: 81268
+line_end: 81273
 dependencies:
   - "A.1"
   - "A.1.SCR"

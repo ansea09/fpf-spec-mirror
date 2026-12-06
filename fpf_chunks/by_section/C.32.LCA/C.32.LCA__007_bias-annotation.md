@@ -6,12 +6,12 @@ section_id: "C.32.LCA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__007_bias-annotation.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:6 — Bias-Annotation"
-line_start: 81176
-line_end: 81183
+line_start: 81184
+line_end: 81191
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

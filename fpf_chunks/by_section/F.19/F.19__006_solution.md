@@ -6,12 +6,12 @@ section_id: "F.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__006_solution.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:4 — Solution"
-line_start: 135659
-line_end: 135845
+line_start: 135675
+line_end: 135863
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -84,6 +84,8 @@ If a needed assertion or relation still cannot be recovered from the passage and
 Read the instruction as its recipient will receive it. Could someone follow it exactly and still do different work from the work promised? When wording such as “at all levels” affects the answer, recover what is ordered, which members the speaker included and what is asked about each or their connections. C.39.QR:4.1.1 gives the echo question and shows how to handle an emphatic use, a literal universal and unresolved readings. “What can vary?” lets a reader substitute another case. For a conclusion about composition, recover the relevant kind of holon, its whole and constituents, and the range of scales for each kind. Which ranges does the commission give, and which must the reader choose? When that selection is open, use C.39.SA. Look for alternatives the model merges although the recipient needs to distinguish them, and for choices the passage fixes although the recipient needs to keep them open. If the conclusion connects different kinds, recover the relation it needs, such as which dated work enacted the Method. If the decision uses several levels of model abstraction, ask what each model leaves open, which conclusion carries between them and in which direction. A more detailed account may leave the same alternatives open. Several models may supply different premises for one conclusion. Distinguish a rule that holds at each composition scale, a dependence across scales and a result of parts working together. A short question intended for separate use must carry the distinctions the reader needs there. A familiar term with an established meaning in the accompanying text can suffice.
 
 When a guide promises to teach a general way to explain, try writing its claim without the names from the example. Keep a usable subject and predicate at the intended level. “Which submethods does the whole method admit?” and “Which actions made up the work actually performed?” remain distinct in any discipline. “Which method did the crew use?” asks something else again. In a disciplinary passage name what fills each typed role and which evidence or construction grounds the link. The reader can then reconstruct the general claim and identify what the example added. A recognizable example or a label such as *System and its part* can aid recognition while leaving the reader with no general sentence to use. C.39.SA:4.3 develops the writing operation.
+
+Where the action depends on a representation, try a redraw of the same installation and a physical change that leaves yesterday’s drawing untouched. Ask which claim survives each change. “The pump forms part of both circuits”, “the diagram shows the pump in two places” and “the specification calls for a second pump” give the reader three different jobs. Use A.22:4.3a when orientation, branches or depth appear to supply the argument.
 
 **When the question changes, return to the original question (C.39.QR:4.1).** Read a restatement, delegated instruction or returned result as its recipient will encounter it. What could the recipient actually do or conclude by following it, and what work did the current commission call for? A passage can change the subject, who chooses, the population, a composition scale or what the model distinguishes while using the same terms throughout. Make the reason for the change clear to whoever will use the result for the original question. Establish what the new result warrants and whether it settles that question, supplies a premise or leaves it unresolved. Restore a displaced assignment or conclusion. A deliberately bounded inquiry can finish with its own answer. Give its performer the task and information appropriate to their part, preserving any choices or discoveries entrusted to them. The person or system drawing the wider conclusion is responsible for any grounds still needed. Use the revised commission if an authorized decision has changed it.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NP.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
-line_start: 94205
-line_end: 94354
+line_start: 94215
+line_end: 94364
 dependencies:
   - "C.18"
   - "C.19"

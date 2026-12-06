@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 127361
-line_end: 127370
+line_start: 127373
+line_end: 127382
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

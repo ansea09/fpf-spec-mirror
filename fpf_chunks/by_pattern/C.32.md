@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
-line_start: 80381
-line_end: 80836
+line_start: 80389
+line_end: 80844
 dependencies:
   - "A.10"
   - "A.15"

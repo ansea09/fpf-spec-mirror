@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.18.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
-line_start: 134593
-line_end: 135574
+line_start: 134607
+line_end: 135590
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -602,7 +602,9 @@ For the shared ReferenceScheme fix an inquiry and an interpretation. Each admiss
 
 When choosing names across several structures, run the candidates through a connected paragraph. Can a reader refer to the architecture, one group, a function in the group, and the device that implements it? A name for a position and a name for its occupant can both be ordinary words. Two explicit verbs may resolve the ambiguity more cheaply than a new term. At an entry that can be read alone, restore whatever qualifier the next action depends on. [Name positions and follow their occupants through other structures](https://fpf.tools/C.29.PO:4.3.1)
 
-A technical name must also work in a sentence about an arbitrary member of the kind. For a System hierarchy use *at the scale of a subsystem*, *at the scale of the enclosing system* and *two steps down this branch of the system hierarchy*. To locate a named part, ask “Where does the pump sit relative to the station in this breakdown?” A known path can support the answer “one step below the pump unit and two below the station”. The named systems instantiate the positions. Their names by themselves do not give the answer. With both the installation and its model in view, “go up one level” still needs a subject.
+Ask a colleague who gets the instruction what they would inspect or change. *Level* can suggest height without suggesting any component relationship. *Scale* can suggest extent, which helps ask what holds for the instrument and for the assembly it serves. It can equally suggest a length, a drawing ratio or the amount of work. Name the relation that would make the instruction true. A service tier, a place in a procedure, and a position in the product breakdown can each be called a level in familiar speech. Reserve the shorter form for a passage where the intended use is recoverable. [Ordinary English uses of level](https://dictionary.cambridge.org/dictionary/english/level) · [Ordinary English uses of scale](https://dictionary.cambridge.org/dictionary/english/scale)
+
+A technical name must work in a sentence about any member of the kind. For a System write *at the scale of the subsystem* and *at the scale of the system it forms part of*. To ask where a part belongs, use “Which assembly incorporates this part, and which larger system incorporates the assembly?” In a station the pump is a component of the pump unit and the unit is a component of the station. The drawing can omit the unit where its identity makes no difference. In a view, count the links that it actually shows. If the claim is about direct membership in the installation, establish which assemblies incorporate which components. Where a project uses *system level* with a defined decomposition, retain that local term. For the general position of a part or whole under a specified kind of parthood, use *holon scale*.
 
 For a general Method pattern use *at different scales within a method*, specifying *from the whole method to its submethods* on first use. For actual Work use *at different scales within a single piece of work*, specifying *from the whole job to its constituent actions*. In a formal discussion, *scales of method composition* and *scales of work composition* are explicit about the relation. When the relation is already clear, a pattern can refer to *the scale of a submethod* or *the scale of a constituent action*. Use these expressions in complete claims: “A method can admit two alternative submethods”; “a constituent action of this job can finish before the whole job does”. To ask about enactment, change the predicate: “Which method did this action enact?” C.39.SA:4.3 shows how to retain such types in an explanation written in disciplinary language.
 

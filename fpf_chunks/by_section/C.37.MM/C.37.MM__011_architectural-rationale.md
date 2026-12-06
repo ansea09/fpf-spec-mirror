@@ -6,12 +6,12 @@ section_id: "C.37.MM:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__011_architectural-rationale.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:10 — Architectural Rationale"
-line_start: 87286
-line_end: 87289
+line_start: 87294
+line_end: 87297
 dependencies:
   - "B.5.MR"
   - "C.2.1"

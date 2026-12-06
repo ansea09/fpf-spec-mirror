@@ -6,12 +6,12 @@ section_id: "C.40.JF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__001_intro.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:intro — Intro"
-line_start: 92979
-line_end: 92986
+line_start: 92989
+line_end: 92996
 dependencies:
   - "A.10"
   - "A.15.9"

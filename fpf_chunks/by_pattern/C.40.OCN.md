@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OCN.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
-line_start: 91464
-line_end: 91769
+line_start: 91474
+line_end: 91779
 dependencies:
   - "A.15.9"
   - "C.11"

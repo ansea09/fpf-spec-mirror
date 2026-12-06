@@ -6,12 +6,12 @@ section_id: "F.17:17"
 section_title: "Didactic distillation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__023_didactic-distillation.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:17 — Didactic distillation"
-line_start: 134587
-line_end: 134590
+line_start: 134599
+line_end: 134604
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -52,4 +52,6 @@ keywords:
 ### F.17:17 - Didactic distillation
 
 Recover the governed value and settle only the name needed for the use. If readers need a durable route, make a row that leads back to the naming decision, exact local sense and defining rules. Revisit the row and its dependent uses when those grounds change; establish publication availability separately.
+
+When a name evokes a familiar picture, record which interpretation led to its selection and which competing reading would change the recipient’s work. For *holon scale*, extent is a useful cue. Membership in a particular whole still needs grounds. A reader looking up the name should be able to get back to those grounds even if the system is represented in a table.
 

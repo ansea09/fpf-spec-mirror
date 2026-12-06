@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__006_solution.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:4 — Solution"
-line_start: 76782
-line_end: 76929
+line_start: 76788
+line_end: 76937
 dependencies:
   - "A.10"
   - "A.15"
@@ -116,9 +116,11 @@ The note is neither the selected structure nor the relation, claim, publication,
 
 **Functional layers and modular levels.** A functional layer groups functions by what they contribute or are intended to achieve. A module interface states conditions under which another module can use or replace what it supplies. To speak of modular levels, name the order, such as enclosure by a composite module or an acyclic dependency among modules. Two peers may exchange data through a well-defined interface. Their exchange alone supplies no higher or lower module. Dependencies can leave some modules unordered. When a numbered level for each module matters, state how the levels are assigned. A functional layer can span several modules and a module can serve several functions. Use A.6.F for the functional contribution and A.6.M for the module and interface claims.
 
-**Parts, extent and model abstraction.** “Review the instrument in its rack” takes the reader from a part to the assembly that contains it. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
+**Parts, extent and model abstraction.** “Review the installed instrument, then the rack assembly of which it is a component” takes the reader from a part to its whole. A spare instrument stored in the same rack would require a different account. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
 
 “Separate the layers” could ask a team to separate responsibilities in the code or to put components on separate hosts. Several logical layers can run on one physical tier. Ask which deployment or change of dependency the architecture requires. A stack diagram can show order of calls, dependence, or simply which techniques people use together. To infer precedence or support, identify the connection that gives that inference. [Microsoft, N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
+
+Two occurrences of the same tagged sensor in different boxes can denote one sensor serving two systems. Check its identity and function in each. An inventory table and two system schematics can agree about that arrangement. Removing a duplicated icon, correcting an inaccurate inventory and installing a second sensor are different assignments. A.22:4.3a supplies the test for orientation in a representation.
 
 In a functional account, *functional layer* names the local kind of grouping defined by its organizing contribution. Identify a particular grouping through its organizing function, its membership criterion and the functions included in that design or operation. Different Methods can realise the same functional layer. When the source uses *layer* to designate the repeatable Method itself, identify that Method under A.3.1. Call the Method composite when its construction admits the specified constituent Methods and organizes their contributions under B.1.5.CM. If the layer denotes a functional grouping, the composition claim concerns its implementing Method. Membership of that Method in a further encompassing Method needs its own basis. A supervisor's command to a controller may establish a control relation across layers while both perform separate Methods. Use C.30.LCA or C.32.LCA for that relation. Library.Reference:6.2.2 collects the working terms for these different uses.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__011_rationale.md"
-commit_sha: "36dfaa5ca9a938db2e62bcd6253bc5d1f2426264"
+commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:10 — Rationale"
-line_start: 88563
-line_end: 88566
+line_start: 88571
+line_end: 88576
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -25,4 +25,6 @@ keywords:
 ### C.39.SA:10 - Rationale
 
 Merging situations in a model is adequate for a decision when the resulting information still supports that decision under its permitted variations. Fixing one arrangement is adequate when the commission entrusts that choice to the designer. Constituents can vary together under a constraint. Following their separate variations alone can then misstate what the whole admits. A choice over scales and a choice of model abstraction therefore have separate tests and can require revision together.
+
+*At the scale of the pump* makes the pump a useful starting point. Widening the inquiry to the station can bring a limiting pipe or shared supply into the argument. If “one level up” could instead mean a simpler pump model or a neighbouring box on the drawing, say which whole the pump contributes to. A changed specification can be exactly the requested design result. Correcting an as-built drawing calls for evidence about the installation. Changing the installation calls for work on the equipment. The intended use determines which result answers the question.
 
