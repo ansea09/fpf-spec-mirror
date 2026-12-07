@@ -6,12 +6,12 @@ section_id: "C.30.ILC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:3 — Forces"
-line_start: 78407
-line_end: 78416
+line_start: 78408
+line_end: 78417
 dependencies:
   - "A.10"
   - "A.22"

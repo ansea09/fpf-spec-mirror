@@ -6,12 +6,12 @@ section_id: "B.5.3:7"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__008_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:7 — Rationale"
-line_start: 52864
-line_end: 52867
+line_start: 52855
+line_end: 52858
 dependencies:
   - "A.13"
   - "A.15"

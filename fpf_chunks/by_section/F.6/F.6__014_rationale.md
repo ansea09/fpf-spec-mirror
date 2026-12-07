@@ -6,12 +6,12 @@ section_id: "F.6:12"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__014_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:12 — Rationale"
-line_start: 129546
-line_end: 129553
+line_start: 129631
+line_end: 129638
 dependencies:
   - "A.1.1"
   - "A.10"

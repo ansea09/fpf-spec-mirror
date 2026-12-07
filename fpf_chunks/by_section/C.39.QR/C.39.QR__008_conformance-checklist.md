@@ -6,12 +6,12 @@ section_id: "C.39.QR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__008_conformance-checklist.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:7 — Conformance Checklist"
-line_start: 88037
-line_end: 88048
+line_start: 88042
+line_end: 88053
 dependencies:
   - "C.11.DUA"
   - "C.39"

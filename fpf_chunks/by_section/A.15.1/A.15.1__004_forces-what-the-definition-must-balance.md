@@ -6,12 +6,12 @@ section_id: "A.15.1:3"
 section_title: "Forces (what the definition must balance)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__004_forces-what-the-definition-must-balance.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:3 — Forces (what the definition must balance)"
-line_start: 30383
-line_end: 30392
+line_start: 30369
+line_end: 30378
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "C.39.RQ:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__011_consequences.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.39.RQ — Construct Situated Method Requirements"
   - "C.39.RQ:9 — Consequences"
-line_start: 89808
-line_end: 89813
+line_start: 89837
+line_end: 89842
 dependencies:
   - "A.3.1"
   - "C.11"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.7.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
-line_start: 139911
-line_end: 140317
+line_start: 140025
+line_end: 140435
 dependencies:
   - "A.21"
   - "B.3"
@@ -249,6 +249,7 @@ A conformant G.7 publication:
    *Cells:* `Accuracy@IID` ↔ `Robustness@ShiftBench` (for example, a declared distribution-shift benchmark)
    *RowCL_min:* 2
    *Loss notes:* shift taxonomy differs; comparability depends on pinned protocol editions and window selection; “robustness” is not a scalar substitute for accuracy.
+   *Receiving question:* an archive recognizer scored 96 correct pages out of 100 clear pages. The curator asks about faded pages. The curator can cite 96/100 for these clear pages. To estimate faded-page performance, use observations on comparably faded pages or a supported estimate of how fading changes recognition under the same scoring rule.
 
 3. **Quality‑Diversity archive comparability (Measurement; RowScope = “DescriptorMap‑only”).**
    *Cells:* `MAP‑Elites grid indices` ↔ `CVT‑MAP‑Elites centroids` ↔ `CMA‑ME archive`
@@ -260,6 +261,7 @@ A conformant G.7 publication:
    *Cells:* `POET-class transfer rule` ↔ `Enhanced-POET-class transfer rule`
    *RowCL_min:* 2
    *Loss notes:* environment validity region differs; transfer timing and selection pressures differ; pinning transfer rule editions is mandatory for audit.
+   *Receiving question:* one benchmark transfers a solver to a new puzzle with its parameters frozen. Another lets it practise on that puzzle first. If the second benchmark records both attempts, use the first unassisted attempt for immediate transfer and the post-practice result for performance after its stated allowance. If only the latter was recorded, that result still answers the post-practice question.
 
 **Paired receiving case — Vehicle to TransportUnit.** Use C.3.3 §9.1's exact source and target kind declarations, pinned scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record the obtaining KindBridge, preserved PassengerCar/Vehicle subkind order and collapsed EV distinction, with the reported `CL^k=2` and battery-health loss. This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
 
@@ -383,8 +385,10 @@ In C.3.3 §9.3's AdultPatient/AdultPerson_Y case, the age-boundary loss and `CL^
 **System case:** *Cross-standard comparison of safety claims about one physical system.*
 A team must compare a safety assurance claim across two regulatory Traditions (e.g., a “functional safety case” tradition and an “ML system testing” tradition) for the *same physical system scope*. Where “hazard”, “evidence carrier” or “pass criterion” has distinct source-local meanings, the team establishes the corresponding F.9 relations and uses G.7 to calibrate them. It records losses and any plane relation used in the comparison, then watches the affected uses so a protocol-edition change reopens their dependent claims under G.11.
 
+Consider two local test rules for the same station and time window. Rule A asks whether pump P17 ran. Rule B requires P17 to run and the station to deliver the stipulated outlet flow. For the pump question, the reviewer can use a supported pass under B as evidence that A's condition held because B requires that very pump to run in that window. A pass under A leaves the station flow open. If a later B edition permits the standby pump to supply the flow while P17 is idle, its pass no longer settles the P17 question. Whether the receiving authority accepts this evidence remains governed by its own rule.
+
 **Episteme case:** *Benchmark protocol pluralism.*
-A research group wants to compare “state‑of‑the‑art” across multiple evaluation Traditions (IID performance, shift robustness, preference‑based evaluation). For each actual correspondence needed by that comparison, G.7 records the calibrated scope, preserved distinctions and losses, with BridgeCards for F.9 rows. Protocol-edition pins and sentinels identify affected selector uses when a protocol or policy changes; G.11 governs their reconsideration.
+An archive researcher wants to compare transcription results from two evaluation Traditions. Both score each complete line as correct or incorrect and test the same 50 printed lines. The second protocol also tests 50 handwritten lines and reports only its combined total of 90 correct lines. Can the researcher use 90% as the result **on the printed lines**? The second result is consistent with 50 printed lines and 40 handwritten lines correct, or with 40 printed lines and all 50 handwritten lines correct. The printed-line score therefore lies between 80% and 100%. That settles an 80% acceptance threshold. To rank the protocols, first compare that range with the first protocol's printed-line score under a common scoring rule. If the range leaves the ranking open, the second protocol's printed-line count would resolve it. For the mixed collection its published score is 90%. G.7 records the scope of each supported correspondence, the distinctions lost and the protocol editions used. Cite the BridgeCard for each F.9 relation. If a scoring rule changes, G.11 reopens its dependent uses.
 
 ### G.7:6 - Bias‑Annotation
 

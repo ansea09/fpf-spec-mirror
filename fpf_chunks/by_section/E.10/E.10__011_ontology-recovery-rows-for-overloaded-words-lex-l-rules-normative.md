@@ -6,12 +6,12 @@ section_id: "E.10:9"
 section_title: "Ontology recovery rows for overloaded words (LEX L-rules; normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__011_ontology-recovery-rows-for-overloaded-words-lex-l-rules-normative.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:9 — Ontology recovery rows for overloaded words (LEX L-rules; normative)"
-line_start: 107194
-line_end: 107351
+line_start: 107271
+line_end: 107428
 dependencies:
   - "A.10"
   - "A.15"
@@ -152,7 +152,7 @@ A text **passes** LEX if all answers are **Green**:
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
-**Factory.**
+**Factory.** The shift engineer wants to know which execution failed and which system performed the restart. A failure indication, an approval and a restart are three different observations. The controller’s stop log identifies the observed failure. The deployment bot’s issued command identifies who requested the restart. To attribute a completed restart, check the service’s subsequent start event. Read the names below against those work records before assigning the actions.
 ✗ “The **process** failed; the **service** restarted itself.”
 ✓ The compact strings `PLC_17#ObserverRole:PipelineOps`, `CAB_Chair#ApproverRole:ChangeControl`, and `OpsBot#DeployerRole:CD_Pipeline_v7` remain quoted source cues only. Start with `E.10.ROLE`; they are neither system-role-kind designations nor assignment occurrences.
 `PLC_17`, `ChangeControlBoardSystem`, and `OpsBot` are independently admitted systems. Use `ObserverSystemRole`, `ApproverSystemRole`, and `DeployerSystemRole` only where those classifications matter. For each precise dated Work occurrence, recover the actual performer through A.13 and let A.15.1 independently admit the occurrence. Add F.6 only when the example or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer. A missing or failed attribution alone leaves independently admitted Work intact; recheck any A.13 or A.15.1 premise invalidated by the same finding under A.15.1:4.1. Omit only assignment identifiers that the receiving example does not use. Source suffixes and interpretation epistemes remain separate.

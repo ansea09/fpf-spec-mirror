@@ -6,12 +6,12 @@ section_id: "C.2.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:5 — Archetypal Grounding"
-line_start: 56389
-line_end: 56395
+line_start: 56380
+line_end: 56386
 dependencies:
   - "A.13"
   - "A.15"
@@ -48,7 +48,7 @@ keywords:
 ### C.2.4:5 - Archetypal Grounding
 **Tell.** “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-**Show (System).** An operator alert cue grounded in a disturbance trace may be stabilized as a candidate intervention cue before the intended intervention and its conditions are fully stated.
+**Show (System).** On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
 
 **Show (Episteme).** A research note may name a contrast and exemplars before it has a fully articulated claim.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.13.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
-line_start: 131990
-line_end: 132297
+line_start: 132079
+line_end: 132383
 dependencies:
   - "F.1"
   - "F.17"
@@ -230,10 +230,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 
 #### F.13:11.5 - Concept‑Set row refactor after duplicate comparison is established
 
-* **Rows:** `{“DBaaS”, “Database‑Service”}` representing service notions across several Contexts.
-* **Comparison basis:** Both rows display the same named comparison or use, exact source-local entries, independently established relations, losses, basis and receiving-use conclusion. Only the duplicate display is combined; no source meanings or Bridge occurrences are merged.
-* **Move:** `merges({"DBaaS","Database‑Service"} ⇒ "Database‑Service")` at **row level**. Keep “Database‑Service” as the preferred row label and “DBaaS” as its legacy alias with an epoch note.
-* **Pay‑off:** One clearer row label; old articles still understandable.
+For the row merge in F.13:9.4, try following a reference written before the merge. In that edition `DBaaS` named the comparison now listed as `Database-Service`. The retained alias and its epoch let the reader reach the same comparison from the old reference.
 
 ### F.13:12 - Reasoning primitives (judgement schemas, notation‑free)
 

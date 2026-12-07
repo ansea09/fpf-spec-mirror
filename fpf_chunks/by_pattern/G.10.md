@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.10.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
-line_start: 141399
-line_end: 141808
+line_start: 141523
+line_end: 141938
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -372,6 +372,8 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 
 ##### G.10:4.7.1 - Worked publication slice
 
+Use the pump planner’s question in §7: which methods may I schedule? The two selected methods may be scheduled as alternatives; a third archived trial may be inspected. The fields below state which result the reader is looking at and link it to the supporting collection.
+
 - If the visible surface is one tradition front under the declared `Q`, publish `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, and identify the palette it was derived from with `basePaletteRef=SoTAPaletteDescriptionId`. Publish `selectorOutcomeKind` only when a G.5 selector outcome is also shipped, and `setResultFamily` only for its `SetResultOutcome` branch.
 - If one shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.
 - If that same shortlisted surface is emitted as one stable public object, also publish `shortlistId=<...>` so a receiver can identify the shortlist by that token.
@@ -413,7 +415,11 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 A team working within a CG-Frame ships QD archive results (for example, from MAP-Elites-class or CMA-ME-class methods), a declared selector outcome derived from them, and generator-family results (for example, from POET-class environment generation). The shipped `SoTA‑Pack(Core)` cites the CHR/CAL packs and records the QD/OEE extension-required pins through the extension blocks so downstream parity and refresh can locate the affected `PathSliceId`s and reconsider their dependent uses.
 
 **Episteme‑plane (synthesis shipping).**
+A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method records score entries and one records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. To hear an improvised note the singer adds to the written part, choose the room recording and check where to place the microphone so it picks up the singer.
+
 A team working within a CG‑Frame ships a pluralistic set of admissible methods supported by a literature review and synthesis pack. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
+
+For the G.5 pump review, name the two methods the selector actually returned: ThresholdTrendReview and SpectralResidualReview. Both meet the 24-hour series and 30-minute review constraints, and the comparison supplies no order between them. A receiving planner can use this two-member result as an unordered shortlist and choose either eligible method. An archived trial of a third method can travel in the same pack as supporting material. Its presence in the archive gives the planner grounds to inspect the trial, not to schedule that method as an eligible alternative. To require two methods together, recover an actual joint-use decision.
 
 ### G.10:8 - Conformance checklist (CC‑G10)
 

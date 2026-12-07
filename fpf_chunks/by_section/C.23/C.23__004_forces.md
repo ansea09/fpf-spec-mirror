@@ -6,12 +6,12 @@ section_id: "C.23:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:3 — Forces"
-line_start: 67594
-line_end: 67600
+line_start: 67589
+line_end: 67595
 dependencies:
   - "A.10"
   - "B.3"

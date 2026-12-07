@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18 — Transformation Flow Structure"
-line_start: 118317
-line_end: 119100
+line_start: 118380
+line_end: 119171
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -48,7 +48,9 @@ keywords:
 
 E.18 helps a practitioner understand the organization of a situation in which a result is produced or used. Ask which independently identified things participate, which relations connect them in this case, which values the use in question assigns, and which dependent decisions must be reconsidered after a change. A TransformationFlowStructure is one selected A.22 structure under the flow-use conditions in this pattern. Its constituents and relations retain their own kinds and identity rules.
 
-**Use E.18 when** a decision needs that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin by naming the practical question and the actual source and receiving use. A readable note can be sufficient: “This check used the result of that measurement and this calibration; reconsider both dependent checks and their joint decision when the calibration changes.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
+For a method of batch production, say which submethods it includes and when each is called for (B.1.5). For a **creation flow**, name the systems whose work produced or changed the result. When the way of working matters, identify the methods they applied. A toolmaker finished a mandrel and a storekeeper accepted it into stock. The assembly order was cancelled before the mandrel was issued. The stores receipt can settle the question of transfer. To establish actual use, identify an operation that used the mandrel and what it did. A plan for a future job can specify where the mandrel could be used and what must be available then. Section 5.1 follows an actual transfer and use in a filling plant.
+
+**Use E.18 when** a decision needs that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin with the practical question about production, transfer or use and who needs the answer. For a claim of use, identify the actual source of the result and the operation that used it. A readable note can be sufficient: “Both checks used the value calculated from this sensor reading with calibration C. The corrected calibration changes the value. Reconsider each check against its own threshold, then the decision that uses both results.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
 
 **First useful structure result.** When the organization itself is needed, identify its constituents and obtaining relation occurrences, the constraints applied in selecting them, and the use question with its action and stop condition. Then locate the participant or connection the current question uses. Section 5.1 shows how to resolve the position. Add a valuation and path under 5.2 only when needed. The result lets the practitioner distinguish another view or valuation of the same organization from a changed selected occurrence or another independently identified structure.
 
@@ -153,7 +155,13 @@ This selection identifies an organization; it does not create its participants o
 
 An occurrence may itself be a constituent participating in another relation. An exact scope or budget contributes to S through C when it is an applied selection constraint; a record, diagram, selecting system or valuation is not an extra identity discriminator.
 
+The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constitutive relation explains how to perform the preparation method. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+
 A.6.1:4.5 supplies actual application and declaration-local argument/result bindings. Use the subject's direct rules for physical transfer, Work, actual Transformation, production, causation, source use or other participation. A local compound claim can state what follows from established base relations without becoming an additional relation occurrence in R.
+
+**Follow the transformation the question concerns.** In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
+
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. For that conclusion, name the controller that executed the diagram, the revision and input it used, the command that reached the valve and the resulting change to the batch. E.18.2 describes a selected flow mathematically when that is the result needed.
 
 If the required governor is absent, return missing-governor; if a deciding fact is unavailable, return missing-information; if sufficient facts fail the positive test, return factually unsupported. A negative conclusion requires its own applicable non-obtaining criterion. A proposed arrangement can remain useful as a description or model while the stronger selected-structure claim is unresolved.
 

@@ -6,7 +6,7 @@ section_id: "B.4.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:5 — Archetypal Grounding"
@@ -36,7 +36,7 @@ keywords:
 ### B.4.1:5 - Archetypal Grounding
 **Tell.** Route publication requires a stabilized cue and a stated candidate route set.
 
-**Show (System).** An operator alarm may support routes toward intervention, rollback, or anomaly investigation.
+**Service alert.** A latency rise after a configuration change gives the investigator a reason to examine that change. The duty manager needs the service, window and trigger specified in the response-time clause before assigning the required response. Follow both continuations in B.4.1:13.1.
 
-**Show (Episteme).** An inquiry cue about a model-vs-observation discrepancy may route toward anomaly framing, opportunity framing, or probe design before a hypothesis exists.
+**Two latency reports.** The report editor can distinguish submission-to-reply time from worker-start-to-reply time as soon as the clock boundaries are known. The investigator can estimate queueing time from the two start timestamps for the same request. B.4.1:13.2 shows when existing records suffice.
 

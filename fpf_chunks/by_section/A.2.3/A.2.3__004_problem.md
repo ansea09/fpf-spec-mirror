@@ -6,12 +6,12 @@ section_id: "A.2.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__004_problem.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:2 — Problem"
-line_start: 5842
-line_end: 5851
+line_start: 5854
+line_end: 5863
 dependencies:
   - "A.2.2"
   - "A.2.8"

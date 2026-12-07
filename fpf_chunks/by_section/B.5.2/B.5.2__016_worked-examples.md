@@ -6,12 +6,12 @@ section_id: "B.5.2:15"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__016_worked-examples.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:15 — Worked Examples"
-line_start: 52278
-line_end: 52315
+line_start: 52274
+line_end: 52307
 dependencies:
   - "A.10"
   - "A.16"
@@ -49,17 +49,13 @@ Candidate hypotheses include:
 - it is caused by composition gradients,
 - or it is an effect of one measurement regime.
 
-The geometry explanation is the prime conjecture because it fits more of the initial observations and suggests a clearer discriminating experiment. Keep the composition and measurement rivals visible. The possible experiment can inform a separate research choice; its description neither funds it nor makes it mandatory. Long-horizon research can be worthwhile on its declared contribution, without treating the conjecture as an established thermal-performance result.
+In the trial, smooth and ribbed specimens from each of two batches ran at the same heating power and airflow. In both batches the ribbed specimens ran cooler, on the contact sensor as well as the infrared camera. A larger exposed area could account for that ordering across batches and instruments. A difference between batch averages or a camera-only artefact cannot account for it alone. A composition gradient produced by ribbing is still a rival. The group can compare specimens with the same surface geometry and different measured gradients if distinguishing these explanations serves the next research decision.
 
 #### B.5.2:15.3 - Probe-driven theory repair
 
-A theory-maintenance group identifies a probe-worthy mismatch between two accepted claims. The prompt species is `ProbeCuePrompt`: *what changed assumption would allow these two claims to coexist without contradiction?*
+A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In matched trials the short jobs still take 2 minutes and the long jobs 10. Which assumption in a model that treats the mean as a property of the equipment should the group reconsider? This is its `ProbeCuePrompt`.
 
-The candidate set includes:
+The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
 
-- hidden scope restriction on the first claim,
-- mistaken invariance assumption in the second,
-- and a more general missing mediating construct.
-
-Suppose the mediating construct accounts for both claims within their warranted scopes, while the scope-restriction and invariance alternatives each explain only one side of the mismatch. On those stated grounds, retain it as the prime hypothesis. Keep the scope-restriction rival available for comparison if later deductions expose a failure in that account; revise the preference when the new grounds warrant it.
+The mix can reconcile the two observations and the booking notes support the direction of change. Retain it as the working conjecture. Counts by class and start-to-finish times from the two reporting periods would distinguish that account from a production delay missed by the trials.
 

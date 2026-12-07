@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 118414
-line_end: 118792
+line_start: 118479
+line_end: 118863
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -57,7 +57,13 @@ This selection identifies an organization; it does not create its participants o
 
 An occurrence may itself be a constituent participating in another relation. An exact scope or budget contributes to S through C when it is an applied selection constraint; a record, diagram, selecting system or valuation is not an extra identity discriminator.
 
+The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constitutive relation explains how to perform the preparation method. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+
 A.6.1:4.5 supplies actual application and declaration-local argument/result bindings. Use the subject's direct rules for physical transfer, Work, actual Transformation, production, causation, source use or other participation. A local compound claim can state what follows from established base relations without becoming an additional relation occurrence in R.
+
+**Follow the transformation the question concerns.** In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
+
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. For that conclusion, name the controller that executed the diagram, the revision and input it used, the command that reached the valve and the resulting change to the batch. E.18.2 describes a selected flow mathematically when that is the result needed.
 
 If the required governor is absent, return missing-governor; if a deciding fact is unavailable, return missing-information; if sufficient facts fail the positive test, return factually unsupported. A negative conclusion requires its own applicable non-obtaining criterion. A proposed arrangement can remain useful as a description or model while the stronger selected-structure claim is unresolved.
 

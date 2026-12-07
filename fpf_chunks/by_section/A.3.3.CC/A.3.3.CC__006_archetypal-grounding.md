@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:5 — Archetypal Grounding"
-line_start: 12905
-line_end: 12950
+line_start: 12915
+line_end: 12960
 dependencies:
   - "A.17"
   - "A.18"
@@ -29,7 +29,7 @@ keywords:
 
 #### A.3.3.CC:5.1 - A rigid link, then a variable length
 
-Consider a freely placed link in a plane, with distinguishable endpoints A and B and fixed length 2 metres. Use one Cartesian reference frame. The implicit description is
+Use a two-metre link to distinguish coordinates for its endpoints from constraints on which pairs of positions the link can occupy. The link is freely placed in a plane and its endpoints A and B are distinguishable. Use one Cartesian reference frame. The implicit description is
 
 `q = (xA, yA, xB, yB)`, with `(xB - xA)^2 + (yB - yA)^2 = 4`.
 

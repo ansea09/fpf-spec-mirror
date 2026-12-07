@@ -6,12 +6,12 @@ section_id: "A.19.USCM:End"
 section_title: "A.19.USCM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__015_a-19-uscm-end.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:End — A.19.USCM:End"
-line_start: 40174
-line_end: 40175
+line_start: 40164
+line_end: 40165
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

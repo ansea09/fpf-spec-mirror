@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 120704
-line_end: 120886
+line_start: 120785
+line_end: 120969
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -78,7 +78,9 @@ Changing only a name, reference designator, record edition, graph layout, mathem
 
 The selected direct-member nesting is acyclic. No direct or transitive member path from a network resolves back to that network, and every member path used by a reference is finite. The same network kind supports build-the-builder and supply-network recursion at any finite nesting depth.
 
-When functional layers are useful in a flow network, organize them by the contributions that the selected flows make to the stated result. In a build-the-builder case, one flow produces a system that performs work in another flow; recover the production, use and participation relations that connect them.
+An analyst can group selected flows into functional layers of a model to show how they contribute to the result under study. A production design can also allocate transformations to functional layers. To establish such an organization in operation, identify the participants performing those transformations and the results, handovers or uses on which the grouping depends. In a build-the-builder case, one flow produces a system that performs work in another flow; recover the production, use and participation relations that connect them.
+
+A roastery can group grinding and packing by the transformations they perform. The two groups alone leave the route open. One line packs whole beans directly; another packs grounds received from the grinder. For this batch, the order of supply follows the product and the receiving operation. A tool-building flow supplies a different kind of input when the next flow uses the resulting tool. State which of these relations the proposed layering preserves. If there are transfers in both directions between two groups, retain both wherever a single ordering would lose a return that the decision needs.
 
 Nesting one selected network inside another records member grouping for the current question. The depth of that nesting does not determine the functional layers or a modular hierarchy. Use C.30.STRAT:4.2 to keep functional layers distinct from levels in a module and interface structure.
 

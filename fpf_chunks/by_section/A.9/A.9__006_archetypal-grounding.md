@@ -6,12 +6,12 @@ section_id: "A.9:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:5 — Archetypal Grounding"
-line_start: 27741
-line_end: 27757
+line_start: 27725
+line_end: 27743
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -40,6 +40,8 @@ These six cases are constructed model checks, not empirical performance reports.
 | Compose `f(x)=x+1` and `g(x)=2x` in the required order | `g(f(x))=2x+2` differs from `f(g(x))=2x+1`. Keep the order; no Characteristic or measurement Scale is required for this function-composition claim. |
 | Reorder or repartition disjoint exact additive resource contributions | Exact addition permits the stated reorder and regrouping. That argument establishes neither arbitrary floating-point regrouping nor independence of repeated-source evidence. Check the numerical and source conditions when they matter. |
 | Independence is no longer warranted. The decision requires a joint success probability of at least .70, with success probabilities .9 and .8 over the same trials. | The two failure probabilities are .1 and .2. The probability of either failure is at most their sum, .3, so both succeed with probability at least .70. Accept that threshold. Joint success is at most .8, so a threshold of .85 would fail. The earlier .72 and .98 calculations for joint and alternative success lose their independence premise. |
+
+For the reliability rows, suppose two probe channels feed one data logger. In this model the logger records a pair exactly when both channel reports arrive in the sampling window, and its indicator lights exactly when at least one arrives. Assume the logger applies those rules without another loss or trigger. The arrival events for the two channels are independent in that window, with probabilities .9 and .8. The logger’s **pair rule** therefore gives .9 × .8 = .72. Its **indicator rule** gives 1 − (.1 × .2) = .98. The two conclusions differ because the logger uses the same channels in two ways.
 
 For the additive construction, the singleton base case returns 2 from the one-element input `[2]`. It does not claim `2 + 2 = 2`. Nor does writing the same observation twice create two independent observations.
 

@@ -6,12 +6,12 @@ section_id: "G.1:5"
 section_title: "Archetypal Grounding — Tell–Show–Show (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__006_archetypal-grounding-tell-show-show-informative.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:5 — Archetypal Grounding — Tell–Show–Show (informative)"
-line_start: 137238
-line_end: 137258
+line_start: 137346
+line_end: 137368
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -66,6 +66,8 @@ keywords:
 * **M6:** identify which selections to revisit if the handling rule changes or a procedure gains a qualified new capability. Use the refresh triggers from `G.11`.
 
 **Show B (clinical operations; safety‑first acceptability).**
+
+Which candidate protocols may the clinical team shortlist for review under the stated evidence rule? Suppose two candidates meet the other eligibility requirements. The rule requires validation with the kind of measurement available on this ward. A's documented validation covers that kind. B was validated using a different kind of measurement. Shortlist A. Keep B in the candidate pool, where evidence connecting the two measurements could make it eligible for a later review.
 
 * **M1:** scope a CG‑Frame around dose adjustment decisions; pin legality and evidence minima explicitly.
 * **M2:** harvest SoTA models and safety constraints as a reconstructible set (governed by `G.2`).

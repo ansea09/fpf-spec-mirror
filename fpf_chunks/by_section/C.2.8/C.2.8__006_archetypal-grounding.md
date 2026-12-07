@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 57263
-line_end: 57310
+line_start: 57254
+line_end: 57301
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,7 +38,7 @@ keywords:
 
 #### C.2.8:5.1 - Architecture account in prose and a diagram
 
-A service account states:
+For a service engineer tracing dependencies, does adding a diagram make the same four architecture claims easier to recover? Compare the expressions against what the engineer must recover. The prose states:
 
 > The API returns “stored” only after the Store confirms a durable write. Reports read a Replica updated from Store and may lag by five minutes. A synchronous report query to Store was rejected because report bursts must not delay request writes. If required report freshness becomes one second, reconsider the replica update design.
 

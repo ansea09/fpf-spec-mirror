@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.3.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.5.3 — Unidirectional Dependency between FPF Families"
-line_start: 103105
-line_end: 103184
+line_start: 103146
+line_end: 103227
 dependencies:
   - "E.4"
   - "E.5"
@@ -60,6 +60,8 @@ The acyclicity rule applies within each family as well as across families. Befor
 **When a needed import would be forbidden**, keep the contingent claim with the family that can warrant it. If Core readers need a transdisciplinary rule, supply the rule and grounds they can use independently. The guide establishes where its readers can find the distinction. To credit someone with independently discovering the distinction, establish what material they used, how they arrived at it and what they contributed. A claim of historical priority also needs evidence about the earlier work it covers. Copying a guide's convention leaves Core dependent on that convention whenever the argument still requires it. If two members would have to import one another, look for a common definition they can both use from a permitted supplier. Where two definitions must be given together, consider one defining account and check its imports. Printing two mutually dependent members in one file leaves their cycle intact.
 
 ### E.5.3:5 - Archetypal Grounding (System / Episteme)
+
+Follow the pump boundary rule and the assurance score from their definitions to a checker and a tutorial. Which decisions can a reader still make if a tool disappears, and when does the particular exercise require its result?
 
 | Family | `U.System` illustration | `U.Episteme` illustration |
 |-------|------------------------|---------------------------|

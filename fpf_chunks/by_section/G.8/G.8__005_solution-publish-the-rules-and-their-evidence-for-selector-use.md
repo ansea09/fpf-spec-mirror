@@ -6,12 +6,12 @@ section_id: "G.8:4"
 section_title: "Solution — Publish the rules and their evidence for selector use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__005_solution-publish-the-rules-and-their-evidence-for-selector-use.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:4 — Solution — Publish the rules and their evidence for selector use"
-line_start: 140358
-line_end: 140582
+line_start: 140476
+line_end: 140700
 dependencies:
   - "A.10"
   - "A.21"

@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__007_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:5 — Archetypal Grounding"
-line_start: 76938
-line_end: 76945
+line_start: 76937
+line_end: 76944
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,6 +67,6 @@ keywords:
 | Template element | `U.System` illustration | `U.Episteme` illustration |
 | --- | --- | --- |
 | Source-label cue | A neural-network source says an `expert block` sits above a `router layer`. | A publication note says a `cache layer` keeps a diagram or view current. |
-| Recovery result | The words stay source labels until module, function, path-selection, flow, or selected-structure facts become clear. | The words stay source labels until publication, view, state, currentness, temporal, or ordinary non-use facts become clear. |
+| Recovery result | Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Decide whether the cached diagram represents the required source revision. Compare the revision from which the cache entry was generated with the revision the recipient needs. If the revisions match and the entry is intact, use the copy. |
 | Next move | Use `A.6.M`, `A.6.F`, E.18, C.30.TFS-REL, G.5, or C.11 only for the recovered claim. | Use the episteme/publication route in C.30.STRAT:4.2, or A.19.SPR, A.3.3, C.27.TA, or C.27 only for the recovered claim. |
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CN.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
-line_start: 38054
-line_end: 38491
+line_start: 38042
+line_end: 38481
 dependencies:
   - "A.19"
   - "A.6.1"
@@ -220,6 +220,8 @@ A comparison depends on the meaning and basis of its values. Keeping that basis 
 
 ### A.19.CN:8 - Archetypal Grounding
 
+On the welding line, we need to distinguish a difference in physical porosity from a difference in grey-level calibration. The comparison below states which measured characteristic must survive normalization.
+
 > The cases use plain-language normalization descriptions to illustrate the choices. Applying a selected normalization requires its A.19.UNM method and instance references and the backing required by C.16.
 
 #### A.19.CN:8.1 - **Industrial line** — *Weld‑quality CN‑frame* (`AssemblyLine_2026`)
@@ -229,14 +231,14 @@ A comparison depends on the meaning and basis of its values. Keeping that basis 
 * `normalization`: affine rescale on gray‑level calibration → invariant = physical porosity
 * `comparability`: **normalization‑based (UNM)** (calibration tables applied)
 * `aggregation`: a minimum bound only for a declared bottleneck quality model; commutative count addition only for disjoint contributions; time = per-shift histograms
-* **RSG hook.** This frame makes the bead-width and porosity readings comparable for the seam in question. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
+* **RSG hook.** This frame lets the evaluator compare bead width with its width tolerance and calibrated porosity with its porosity limit for the same seam. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
 
 #### A.19.CN:8.2 - **Software/SRE line** — *Latency CN‑frame* (`SRE_Prod_Cluster_EU_2026`)
 
 * `cs_basis`: *P50Latency\[ms] (↓)*, *P99Latency\[ms] (↓)*, *Load\[req/s]*
 * `chart`: client vantage, trace sampler v4; `MethodDescription#HTTP_probe_v4`
 * Before comparing a client end-to-end reading with a server processing reading, resolve their Characteristic and observation basis. Both may use ms yet answer different questions. Keep separate coordinates or obtain readings for the same declared characteristic and basis; a unit conversion alone cannot supply that match.
-* `normalization`: monotone time‑warp compensation for collector skew; invariant = percentile order
+* `normalization`: convert the start and finish of each request to the calibrated time scale, then subtract to obtain client latency in milliseconds. A common correction of the form `t_corrected = a × t + b` with `a > 0` multiplies each duration by the same factor and preserves their order. For a varying clock rate, recompute the latencies before finding P50 and P99. For example, if recorded times 0, 2 and 3 map to 0, 1 and 3 ms, consecutive durations of 2 and 1 become 1 and 2 ms.
 * `comparability`: **normalization‑based (UNM)** with declared normalization
 * `aggregation`: use a max-of-mins latency fold only when the declared service model justifies it; a WLNK bound needs its own bottleneck model. Neither follows from latency percentiles alone.
 * **RSG hook.** The client-side P99 reading can settle the named service-level condition over its admission window. Apply it to `DeployerRole.Active` only through the applicable role-state rule, for the holder and the service it covers. Establish that the particular assignment is in force at the relevant time and that its state predicate holds. The rule determines any further conditions for the transition.

@@ -6,7 +6,7 @@ section_id: "A.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__006_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:4 — Solution"
@@ -96,7 +96,7 @@ Current accepted holon-kind examples are:
 - `U.Episteme`, used here only for a non-agentive claim-bearing holon, identified under C.2.1 by claim content, EntityOfConcern, and effective ReferenceScheme, with constitution, empirical grounding, and edition kept as distinct direct relations;
 - `U.Work`, admitted under `A.15.1` for a dated 4D occurrence holon;
 - `U.Discipline`, defined in `C.20` as a field-level practice-and-knowledge holon;
-- `U.Method`, defined in `A.3.1`, with method-composition patterns such as `B.1.5` defining how submethods compose into a whole method across levels.
+- `U.Method`, defined in `A.3.1`. A seal-inspection Method serves as a submethod of a pump-overhaul Method when the overhaul procedure calls for inspecting the seal and uses the inspection result to decide whether to replace it. `B.1.5` governs this composition.
 
 A project-local holon classification names its concrete C.3 `U.Kind`, the A.1 criterion, any kind-specific criterion, and the direct patterns for the construction facts it uses. A proposed public `U.*` holon kind first passes `E.24.UK` and gains one subject pattern. Before relying on a claim that depends on the candidate being a holon, recover its candidate-side criterion.
 

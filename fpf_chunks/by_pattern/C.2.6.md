@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.6.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
-line_start: 56747
-line_end: 56935
+line_start: 56738
+line_end: 56926
 dependencies:
   - "A.10"
   - "A.16"
@@ -114,7 +114,7 @@ A receiving use may need a semantic relation between local senses from different
 ### C.2.6:5 - Archetypal Grounding
 **Tell.** A felt cue, a controller-side probe score and a textual design note can all help begin an inquiry. Recover the observation, computation or reported assertions that the intended inquiry needs.
 
-**Show (System).** A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential.
+**Show (System).** A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
 **Show (Episteme).** A model probe produces a score from an identified internal state. A later prose account reports that result. Recovering the state and probe establishes the derivation; the account's interpretation needs its own stated grounds.
 

@@ -6,12 +6,12 @@ section_id: "C.41.SR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:3 — Forces"
-line_start: 95065
-line_end: 95074
+line_start: 95094
+line_end: 95103
 dependencies:
   - "A.10"
   - "B.1.5"

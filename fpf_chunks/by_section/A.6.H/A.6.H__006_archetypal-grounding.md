@@ -6,12 +6,12 @@ section_id: "A.6.H:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:5 — Archetypal Grounding"
-line_start: 26365
-line_end: 26409
+line_start: 26349
+line_end: 26393
 dependencies:
   - "A.1"
   - "A.10"
@@ -67,8 +67,8 @@ keywords:
 Source sentence: “After seal replacement, the assembled pump remains an integral whole.”
 
 1. The subject is `PumpUnit-37`, not the maintenance record, drawing, or seal-replacement Work.
-2. The pump's direct identity rule decides whether the same individual continued.
-3. The current use names the pump boundary, impeller, casing, replacement seal, and the assembly or parthood relations on which operation depends.
+2. Suppose the plant tracks this pump by its casing and permits a compatible replacement seal, provided the pump is reassembled with its original inlet and outlet boundaries. The maintenance history identifies the retained casing and the inspection confirms those assembly conditions.
+3. The new seal is a component of `PumpUnit-37` because it is fitted at the shaft entry of that assembly. Under the plant's rule, the reassembled pump is the same system with a different seal.
 4. If the decision consumes one selected organization of those relations, A.22 governs that structure; if it consumes a construction account, C.13 reports already recovered facts.
 5. A.1 recognizes the candidate whole; B.2 opens only if the replacement leaves a whole-reidentification question.
 6. For a calibration, seal-replacement or inspection Work claim, use the basis in §4.2. State any claimed change separately under the rule for the changed object.

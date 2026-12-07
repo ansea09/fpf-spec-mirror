@@ -6,12 +6,12 @@ section_id: "A.5:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.5/A.5__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
   - "A.5:3 — Forces"
-line_start: 14232
-line_end: 14239
+line_start: 14231
+line_end: 14234
 dependencies:
 keywords:
   - "FPF architecture"
@@ -24,9 +24,5 @@ keywords:
 
 ### A.5:3 - Forces
 
-| Force                            | Tension                                                                                                                  |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Stability vs. Evolvability**   | Stable common commitments support reuse ↔ changed domain needs can require new or revised contributions.                                       |
-| **Universality vs. Specificity** | Single kernel language ↔ disciplinary idioms.                     |
-| **Parsimony vs. Coverage**       | Fewer shared primitives can reduce learning and maintenance work ↔ domain uses need their applicable distinctions and laws. |
+A common temperature scale lets both teams interpret the readings. Each team needs a heat-transfer relation that applies to its fluid and operating regime.
 

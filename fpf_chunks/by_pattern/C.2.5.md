@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.5.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
-line_start: 56538
-line_end: 56746
+line_start: 56529
+line_end: 56737
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -113,7 +113,7 @@ An ordinary PatternID in `governingPatternRef` locates the FPF rule relevant to 
 ### C.2.5:5 - Archetypal Grounding
 **Tell.** Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-**Show (System).** An incident cue can be routed to rollback while remaining reopenable if new evidence arrives.
+**Show (System).** An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
 **Show (Episteme).** A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 
@@ -152,10 +152,10 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-An operator rule may be only moderate in `AE` but high in `CD` because policy already fixes the next step under the current horizon. This shows why closure is governance-facing, not merely stylistic.
+The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
 
 #### C.2.5:13.3 - Reopen case
-A route may move from `CD4` back to `CD2` when counter-evidence appears. Make the counter-evidence and changed scope of closure recoverable; use `A.16.2` when the publication must be revised.
+The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
 
 ### C.2.5:14 - Authoring and Review Guidance
 

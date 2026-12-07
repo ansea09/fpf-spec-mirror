@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.6.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
-line_start: 7022
-line_end: 7996
+line_start: 7036
+line_end: 8012
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -595,7 +595,7 @@ Do not write implicit “latest.” Do not add a time selector merely to complet
 
 #### A.2.6:11.1 - Claim-scope membership boundary
 
-Claim-bearing episteme `E_adhesive` states that Adhesive X retains at least 85 percent tensile strength on Al6061 for two hours at 120-150 °C under rig edition `Calib-v3`. It designates claim scope `G_adhesive`.
+Claim-bearing episteme `E_adhesive` states that Adhesive X retains at least 85 percent tensile strength on Al6061 throughout a two-hour hold at 120-150 °C, including the 90-minute point, under rig edition `Calib-v3`. It designates claim scope `G_adhesive`.
 
 * `slice_in = {substrate=Al6061, temp=140°C, dwell=90min, rig=Calib-v3}`. `member(slice_in, G_adhesive)` is true.
 * `slice_out = {substrate=Al6061, temp=160°C, dwell=90min, rig=Calib-v3}`. Membership is false; the attempted use stops.
@@ -728,6 +728,8 @@ A correct USM use makes scope checks reproducible: every judgment names an exact
 * **Prepare needed translations.** When the receiving use needs a translation, establish the F.9 Bridge, then state the proposed use with its direction, mapping rule, tolerated loss and evidence plan. Establish the §7.5 reliance condition before using the mapping.
 
 #### A.2.6:16.3 - Minimal DSL snippet for scope blocks (illustrative)
+
+In the adhesive test, compare the temperature and hold time covered by the claim with the rule about the age of evidence used to assess it. They constrain different decisions.
 
 ```
 claimScope:

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.9.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
-line_start: 33715
-line_end: 33904
+line_start: 33703
+line_end: 33892
 dependencies:
   - "A.10"
   - "A.13"
@@ -100,7 +100,7 @@ The sequence is logical, not a compulsory workflow. Step 2 can close a useful na
 
 #### A.15.9:4.2 - Return the first result in ordinary language
 
-For a small reversible use, give the answer and retain only what its recipient needs to interpret it. For example, an administrator may ask for one date already authorized for a contractor submission. Give Thursday if its eligibility is established. If the administrator has authorized payroll to select and book one qualifying date, payroll may choose Thursday and book it under that mandate. Advice about a date alone leaves the booking open. For the different question of whether Friday would also qualify, a calendar that excludes contractors leaves Friday unresolved. Obtain the contractor cutoff when resolving that question is required and feasible.
+For a small reversible use, give the result and what the recipient needs to use it. Who is to make the choice? A payroll specialist asked for an eligible date can supply one. If also entrusted with choosing and booking that date, the specialist can complete the booking. Section 5.1 works through a proposed change of date when the available calendars cover different pay runs.
 
 When acquisition has been selected under §4.1, a compact request may read:
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.2.DA.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
-line_start: 98359
-line_end: 98635
+line_start: 98398
+line_end: 98676
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -209,6 +209,8 @@ When `E.22`, `E.23`, absorption, or exceptional-improvement framing asks for imp
 ### E.2.DA:5 - Worked slices
 
 **Broad precision cleanup.** A wording pass makes many patterns more admissible but several `Problem frame`s now explain less about why the distinction matters, or a cleaned phrase changes the governed kind while the trigger word disappears. Reassess `P2`, `P6`, and `P7` against the work each measures. A reader may still make a warranted decision even when the words no longer identify which kind of thing the decision concerns. Lower each value for the loss its evidence establishes.
+
+Suppose a maintenance pattern used to say that today's repair record is evidence of the repair. The revision calls the record the repair. A planner who needs only the recorded end time can still find it, so this use can retain its former utility. For a question about the work, the new wording identifies the sheet as the occurrence. That change of kind is a reason to lower P6 even if the example still returns the right time.
 
 **Ontic architecture repair.** A campaign adds `E.24.CD`, `E.24.PUB`, or a new ontic host. Follow what the change enables in each evaluated use. A new distinction can let readers settle a previously unresolved question even when no competing definition existed. Removing duplicate definitions can ease maintenance while leaving an already well-supported practitioner decision intact. Assess each Pillar on the effect that its coordinate measures. For extra terminology or publication apparatus, follow the resulting change to the affected uses before assigning values to `P1`, `P2`, `P5`, `P6`, and `P7`.
 

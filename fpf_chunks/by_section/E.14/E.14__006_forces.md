@@ -6,12 +6,12 @@ section_id: "E.14:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__006_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:3 — Forces"
-line_start: 112974
-line_end: 112993
+line_start: 113053
+line_end: 113072
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -31,7 +31,7 @@ keywords:
    The Working-Model must accommodate revision; support must be updated or its limits exposed before a use that depends on it.
 
 3. **Parsimony vs. expressivity.**
-   The Working‑Model should **not proliferate relation types or ad‑hoc categories**; fine‑grained distinctions live in the Assurance layers and are shown **only when they materially change a decision**.
+   Keep the working relation vocabulary small enough for the decision. An inspection planner who has established that pump P17 is an installed component of skid S2 includes P17 when the commission covers all installed skid components. If acceptance also depends on the specified mounting, show the fastening and inspection evidence in the supporting assurance account. The fastening connects the equipment. The account gives the planner grounds for relying on that connection.
 
 4. **Downward grounding vs. upward contamination.**
    Present the readable claim before its needed Mapping, Logical, Constructive, or Empirical support. Assurance notation and record structure do not dictate the Working-Model's wording or layout. If support defeats or narrows the claim, revise that claim under its direct governing rule and make the change visible.

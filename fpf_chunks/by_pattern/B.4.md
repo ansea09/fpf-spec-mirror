@@ -6,7 +6,7 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
 line_start: 47902
@@ -134,7 +134,7 @@ The phase names can be shared, but each subject branch keeps its identity and re
   * **Context:** A delivery service operates a fleet of autonomous drones. Operators begin to notice that winter deliveries feel "off" before a clean anomaly statement exists.
   * **Loop Example:**
     1. **Operate:** The drones perform deliveries.
-    2. **Observe:** Operators and the monitoring service identify repeated signs of battery strain in the observed cold-weather deliveries. This gives them a cue to investigate. Its cause and its reach across the service remain open.
+    2. **Observe:** The operators and monitoring service can use repeated signs of battery strain as a cue to investigate what changes during these cold-weather deliveries. Its cause and its reach across the service remain open.
     3. **Optional B.4.1 route inside Observe:** A team performs stabilization Work. Under `A.16.1`, a `PreArticulationCuePack` preserves the cue nucleus, primary witness traces, and current language-state position without pretending that a final anomaly or action record exists; when the pack is made available for this use, name the separate publication occurrence under `E.24.PUB`.
 
        The same or another team performs routing Work. Under `B.4.1`, a `RoutedCueSet` keeps multiple continuations visible—for example, battery-chemistry investigation or route-planning adjustment; again, name its publication occurrence under `E.24.PUB` when availability matters.

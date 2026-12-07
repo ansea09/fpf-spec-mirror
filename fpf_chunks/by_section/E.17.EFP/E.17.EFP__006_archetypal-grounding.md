@@ -6,12 +6,12 @@ section_id: "E.17.EFP:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:5 — Archetypal grounding"
-line_start: 116330
-line_end: 116454
+line_start: 116415
+line_end: 116537
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,11 +43,13 @@ keywords:
 ### E.17.EFP:5 - Archetypal grounding
 
 #### E.17.EFP:5.1 - Source-pinned explanation across multiple faces
+Compare two ways of telling the same cooling-loop result. Check the loop, load condition, temperature claim and cited observations in both renderings to see whether the reader receives additional evidence or a different expression of the existing evidence.
+
 **Source claim slice.** `Claim D-14: Cooling loop CL-2 maintains the required temperature margin during standard load. Evidence pins: T-44, E-17.`
 
 **`PlainView` rendering.** `Cooling loop CL-2 keeps the required temperature margin during standard load. Source pins: T-44, E-17.`
 
-**`TechCard` rendering.** `D-14 stays source-pinned to T-44 and E-17; this rendering only shortens and reorders the claim.`
+**`TechCard` rendering.** `D-14 — CL-2, standard load: required temperature margin maintained. Evidence pins: T-44, E-17.`
 
 This stays within `SourcePinnedExplanation` because the rendering changes readability, not the semantic load.
 
@@ -124,11 +126,7 @@ That observation may frame an abductive prompt. If `B.5.2` produces hypothesis e
 
 #### E.17.EFP:5.4.a - Anti-example: explanation that quietly becomes a new claim
 
-**Source episteme claim.** `The reserve path remained available during the observed short overload interval.`
-
-**Overreaching text.** `The reserve-path design is robust against short overloads.`
-
-The second sentence has a different ClaimGraph. To retain it, constitute an exact target episteme under C.2.1, identify an obtaining source-to-target relation, and establish the wider design-robustness claim under its applicable pattern. Until that relation obtains and the wider claim is established, the sentence is unsupported and receives no EFP class. Reopening the source or calling the text face-local does not make the claim part of the source edition.
+Report the reserve path’s availability for the observed overload interval. E.17.EFP:5.2.a works through the further grounds an editor would need to publish a claim about the design across overloads.
 
 #### E.17.EFP:5.4.b - Anti-example: reader help that quietly becomes policy-bearing use
 **Source slice.** `The onboarding note explains, in simplified prose, that the reserve valve usually opens quickly enough to keep the local pressure condition inside the tolerated window.`

@@ -6,7 +6,7 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.3.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.3.3 — Assurance Subtypes & Levels"
 line_start: 47231
@@ -72,7 +72,7 @@ For a one-off receiving use, stop with the sufficient qualified assurance result
 
 #### B.3.3:3.3 - Preserve scope and inspect the grounding
 
-A claim about a design-time `MethodDescription` and one about performed `Work` or its `Trace` have different subjects. For an inference across composition scales, identify the relation the receiving claim uses. A condition established for every operating mode applies to a specified mode within that range. A rate for the whole constrains its parts to the extent their sizes and overlap permit. If passing and failing exhaust the outcomes on this criterion and at most two of 100 distinct readings failed, at least eight of any ten of those readings passed. Conversely, two groups of ten can each report nine passes yet share the same nine passing readings and have different failures. Their combined set then has nine passes among eleven readings. Establish the coverage and common conditions needed for the conclusion in the chosen direction.
+A claim about a design-time `MethodDescription` and one about performed `Work` or its `Trace` have different subjects. If the converter forms part of a measuring instrument, the converter’s calibration record can supply one error bound for the instrument’s accuracy calculation. Suppose converter error and the remaining error enter additively on the same output scale. If the calibration bounds the first by 0.8% of full scale and the other terms are jointly bounded by 1.2% of that same full scale throughout the required range, the triangle inequality bounds total absolute error by 2% of full scale. Applying a condition established for every operating mode to one of those modes uses range inclusion. Combining or restricting sets of readings requires their membership, sizes and overlap. If passing and failing exhaust the outcomes on this criterion and at most two of 100 distinct readings failed, at least eight of any ten of those readings passed. Conversely, two groups of ten can each report nine passes yet share the same nine passing readings and have different failures. Their combined set then has nine passes among eleven readings. Establish the coverage and common conditions needed for the conclusion in the chosen direction.
 
 State structural claims as readable Working-Model relations. When a publication choice or current requirement elects B.3.5's CT2R-LOG profile, follow its relation-specific grounding: structural parthood uses the applicable C.13 `sum` or `slice` construction trace; collection belonging uses the collection's `set` trace. These elected branches declare `validationMode=axiomatic`. Other permitted relation claims retain their applicable logical or empirical support. A level label alone does not elect this profile.
 

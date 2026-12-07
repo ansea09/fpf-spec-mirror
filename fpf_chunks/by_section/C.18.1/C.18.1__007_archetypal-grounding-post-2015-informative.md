@@ -6,12 +6,12 @@ section_id: "C.18.1:9"
 section_title: "Archetypal Grounding (post-2015; informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__007_archetypal-grounding-post-2015-informative.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:9 — Archetypal Grounding (post-2015; informative)"
-line_start: 64261
-line_end: 64270
+line_start: 64254
+line_end: 64265
 dependencies:
   - "C.16"
   - "C.17"
@@ -42,9 +42,11 @@ keywords:
 
 ### C.18.1:9 - Archetypal Grounding (post-2015; informative)
 
+The learning-system cases compare performance as a specified resource budget changes. The compute and data allocations in the first example show why two reported scaling curves need a common comparison basis.
+
 * **LLM scaling.** Historical Kaplan-style and **Chinchilla-optimal** regimes illustrate different compute/data allocations. **Mixture-of-Experts** and **retrieval-augmented** families require their own capacity and inference-budget account.
 * **RL/Planning.** Model-based optimization & general agents vs hand-tuned controllers; slopes reported wrt budget/FoA under safety envelopes.
-* **QD/OEE.** MAP-Elites, **CMA-ME**, **DQD**, **QDax**; **POET/Enhanced-POET** families: coverage/illumination as telemetry metrics; parity uses fixed grids/spaces and edition pins.
+* **QD/OEE.** To compare the coverage of two retained candidate sets, assign their candidates to the same behavior descriptors, ranges and grid. Merging two cells can change the fraction occupied while all candidates stay the same. For a claim about every cell visited during each run, use the visit records or establish that the retained sets preserve those visits on the chosen grid.
 
 **Constructed classification case.** A matched-probe account supports unchanged performance across the declared resource window, with uncertainty small enough for the comparison's stated tolerance. Report `flat`; the absence of a knee does not turn it into `rising`. In a second account, the uncertainty still permits both an increase and a decrease that would matter to the choice. Leave `χ` unassigned and retain that limitation. A supported monotone increase without a confirmed slope drop can instead support `rising`. These supplied accounts illustrate classification and its limit; they are not empirical scaling results.
 

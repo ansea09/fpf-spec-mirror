@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:3 — Forces"
-line_start: 127277
-line_end: 127286
+line_start: 127360
+line_end: 127369
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

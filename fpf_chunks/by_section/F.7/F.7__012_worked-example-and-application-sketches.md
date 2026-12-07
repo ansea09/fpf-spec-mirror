@@ -6,12 +6,12 @@ section_id: "F.7:11"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__012_worked-example-and-application-sketches.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:11 — Worked example and application sketches"
-line_start: 129736
-line_end: 129767
+line_start: 129823
+line_end: 129856
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -56,6 +56,8 @@ Section 11.1 supplies exact source bases for one contrast row. Sections 11.2–1
 Performed-Work attribution remains an A.15.1 and F.6 claim about actual Work and system-role assignment. The table supplies neither.
 
 #### F.7:11.3 - Measured value and target
+
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, let n requests complete with that 180 ms mean and m time out. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit if n is at least 90m. Knowing that ratio or a bound that settles the inequality is enough to decide acceptance.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |

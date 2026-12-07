@@ -6,12 +6,12 @@ section_id: "C.2.3:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:3 — Forces"
-line_start: 55730
-line_end: 55740
+line_start: 55721
+line_end: 55731
 dependencies:
   - "A.16"
   - "A.18"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MR.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
-line_start: 10294
-line_end: 10512
+line_start: 10310
+line_end: 10528
 dependencies:
   - "A.10"
   - "A.13"

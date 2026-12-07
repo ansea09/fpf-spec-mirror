@@ -6,7 +6,7 @@ section_id: "A.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__006_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:4 — Solution"
@@ -223,7 +223,7 @@ If a subject pattern still asks for a generic `U.BoundedContext` or `BoundedCont
 
 ##### A.1.1:4.4.1 - Semantic-locality examples
 
-**Hospital operating-room case.** Recover direct values and relations.
+**Hospital operating-room case.** Could the surgeon for today’s operation also be admitted as its independent auditor? The following table applies the hospital’s rule to the assignments for this case, then follows the operation into the billing office’s records.
 
 | Distinction | Direct move and first result |
 |---|---|
@@ -238,7 +238,7 @@ This replay selects no `BoundedModelUseStructure` unless one exact model's appli
 
 | Use | Direct result | Stop |
 |---|---|---|
-| Special relativity | C.2.1 and F.17 identify the selected theory-edition episteme, effective scheme, postulate and inference senses; a later theory edition has another C.2.1 episteme identity and needs exact `EpistemeEditionRelation` for a continuity claim; A.2.6 scopes the claim; C.16 carries units and measurement readings; A.2.4/A.10 carries evidence use; F.10 carries any current status use. F.9 identifies only the exact low-speed semantic correspondence between the selected relativistic-reading and Newtonian-reading sense cells. A separate C.2.1 bounded-use claim proposes interpreting specified relativistic low-speed readings with the named Newtonian approximation rule, in the relativistic-to-Newtonian direction, within a stated velocity and error tolerance, with explicit polarity and effective scheme; A.10 states whether ordinary reliance passes; when a named assurance claim is at issue, B.3 supplies its bounded result for the same use. If a later claim says the approximation occurred, recover its exact inference or operation application, any comparison Work, and the result claim episteme under their subject patterns; a proposed use alone does not establish that the approximation occurred. | No theory truth, edition continuity, global equivalence, inference permission, or approximation use follows from the label *relativity*, the Bridge, the bounded-use claim, or passing reliance alone. |
+| Special relativity | Can an engineer use Newtonian momentum for a particle moving at `0.01c` if the relative error must stay below `0.1%`? Compare Newtonian `mv` with relativistic `γmv` for the same rest mass, speed and reference frame. Relative to `γmv`, the error is `1 − √(1 − v²/c²)`, about `0.005%` at `0.01c`, so `mv` meets the requirement. At `0.1c` the error is about `0.50%`, and the engineer must use the relativistic expression for that accuracy. F.9 identifies which readings correspond. The C.2.1 bounded-use claim adds the approximation rule, direction and error budget, which A.10 can use to judge reliance. | Apply the bound to momentum in that frame. A calculation of kinetic energy calls for the error of its own approximation. |
 | FPF pattern quality | Start with the bearer and evaluation frame under C.16.Q. For example, *first-use affordability* of this exact pattern edition for a named practitioner and task is the E.21 `UseAffordabilityAndApparatusProportionality` coordinate, not a free quality label. C.2.1 identifies the pattern edition and any separately authored `PatternQualityEvaluation` result episteme; E.21 governs that evaluation record, its coordinates, and declared use; A.2.4/A.10 governs evidence use and F.10 any status use. If bare *quality* is still ambiguous, C.16.Q first distinguishes pattern quality from a product-reliability characteristic or C.25 bundle, a C.16 manufacturing-yield characteristic and measurement, B.3 safety assurance, a service-satisfaction characteristic or bundle, and ordinary praise. Resolve exact senses before any F.17/F.9 cross-scheme relation. | The word *quality* supplies neither a bearer, evaluation frame, shared characteristic, evaluation result, assurance claim, manufacturing-yield reading, nor cross-setting substitution. |
 
 #### A.1.1:4.5 - Keep descriptions and publications separate

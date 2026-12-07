@@ -6,12 +6,12 @@ section_id: "F.10:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
   - "F.10:5 — Archetypal grounding"
-line_start: 131347
-line_end: 131374
+line_start: 131436
+line_end: 131463
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,5 +67,5 @@ The AUC result leaves the clause “demographic parity delta ≤ 0.1” open. Ap
 
 #### F.10:5.4 - Status display cue
 
-A release dashboard cell shows `Ready`. The cell is only a cue until exact source assertion, target, value cell, scheme, scope, window, provenance/currentness, and intended use are recoverable. Display or list membership does not establish a status-use occurrence or actual reliance. If the status is consumed for a gate, release, assurance, admission, permission, or decision, the subject pattern must admit the separate use and result.
+A dashboard shows `Ready` beside lot L. The shift lead wants to know whether its dimensional inspection is complete. The dashboard legend defines `Ready` for that inspection, and the current signed entry identifies lot L, the drawing revision and the completed check. The lead can report completion for that lot and revision. To decide whether it may ship, consult the applicable release rule. If the signed inspection entry itself authorizes shipment under that rule, cite it; if release requires another decision, identify its holder and whether it has been made.
 

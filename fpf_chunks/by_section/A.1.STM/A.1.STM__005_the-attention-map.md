@@ -6,7 +6,7 @@ section_id: "A.1.STM:3"
 section_title: "The attention map"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__005_the-attention-map.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:3 — The attention map"
@@ -40,7 +40,7 @@ Keep these connected questions available while reasoning about the project. Begi
 | Region | Plain question | What the answer enables |
 | --- | --- | --- |
 | Outside change and use | What should become different or remain possible for whom, in which operating situation and time? | Establish the result sought, receiving transformations and success conditions, including a proposed future use. |
-| Wider functioning at that time | Of which larger functioning whole is the system a part, and how does the joint action of the parts produce the result sought? | Establish the relevant part–whole relations at the operating time, moving through the levels and inclusions that affect the decision. An unknown whole leaves the conclusions that depend on it open. Keep use, interaction, ownership and creation distinct from containment. |
+| Wider functioning at that time | Which interactions supply the result, and, where it depends on composition, of which functioning whole is the system a part and how do its parts produce the result together? | Establish the relevant part–whole relations at the operating time, following each inclusion that affects the decision. An unknown whole leaves the conclusions that depend on it open. Keep use, interaction, ownership and creation distinct from containment. |
 | Project systems-of-interest and uses | Which systems and receiving results matter to this decision, in which projects, and which boundaries and connections must the participants agree? | Connect contributions to the relevant uses and shared conditions through section 4.1. A future system can be described before an actual holder exists. |
 | Functioning sought or affected | Which contribution is needed, for how long, or may now cease? | Describe a future system by its function, or locate what must continue or end in an existing arrangement. |
 | Construction | Which organization, parts or materials can provide the needed functioning during the transition and afterwards? | Compare constructions and operating conditions through C.32.P2S and the C.30 family. An existing arrangement may suffice. |
@@ -50,7 +50,7 @@ Keep these connected questions available while reasoning about the project. Begi
 | Local result and receiving use | What is our present subject, who or what uses the result next, and how does that use serve the SoI? | Preserve a useful component, instrument, description or argument at its own scope and establish the relation the next use needs. |
 | Grounds and revision | What supports the answers relied on together, what remains unknown, and what changed condition sends us back? | Use section 4.3.1 to compare whole proposals and revise affected answers. Use A.10 when evidence support is the question and B.3 for a named assurance use. |
 
-First follow the anticipated contribution **toward receiving use** and examine the relevant containing whole **upward**, at the operating time. With that basis available, reason **backward along the providing flow** to what must be obtained and **downward into construction** to what could realize the functioning. These are two axes: a creator can provide a system without containing it. Test the proposed causal connections forward, then follow actual results as they become available. Reasoning direction, subject relations and planned or performed Work order remain distinct.
+First follow the anticipated contribution **toward receiving use** at the operating time. If the contribution depends on how the system works as part of a larger whole, establish that whole and the contributions of the other parts. With that basis available, reason **backward along the providing flow** to what must be obtained, and **from the required functioning to a possible construction** that could supply it. A creator can provide a system that will operate as part of another whole. Test the proposed causal connections forward, then follow actual results as they become available. Reasoning direction, subject relations and planned or performed Work order remain distinct.
 
 **When actual relations or a network are the question.** A proposal can be compared before it has been realized. An actuality claim needs the facts for that claim. For an actual runtime change, identify the environment or input referent that changed under A.3.4 separately from the existing system's functioning, causal, interaction or participation claim. Add an assignment, Method or Work claim only when it is needed and independently supported. A required effect or an observed output alone does not establish that change or those system-side relations.
 

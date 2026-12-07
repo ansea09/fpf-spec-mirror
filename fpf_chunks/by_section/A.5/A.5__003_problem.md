@@ -6,12 +6,12 @@ section_id: "A.5:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.5/A.5__003_problem.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
   - "A.5:2 — Problem"
-line_start: 14223
-line_end: 14231
+line_start: 14227
+line_end: 14230
 dependencies:
 keywords:
   - "FPF architecture"
@@ -24,10 +24,5 @@ keywords:
 
 ### A.5:2 - Problem
 
-Admitting domain-specific primitives without their applicability boundaries can create two problems:
-
-| Problem | Practical effect |
-| --- | --- |
-| **Kernel bloat** | Unnecessary root U-kinds or local type vocabularies can increase users' learning effort and maintainers' support work. |
-| **Conflicting assumptions** | Incompatible axioms presented as unconditional commitments leave the reader unable to select an applicable explanation. |
+The first team fitted its heat-transfer coefficient for water flowing through a given tube between 20 and 40 °C. Applying that value to an oil loop would extend the fit to a fluid with different flow properties.
 

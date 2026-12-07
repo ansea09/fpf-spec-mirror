@@ -6,12 +6,12 @@ section_id: "F.7:9"
 section_title: "Micro-illustrations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__010_micro-illustrations.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:9 — Micro-illustrations"
-line_start: 129690
-line_end: 129720
+line_start: 129775
+line_end: 129807
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -53,6 +53,8 @@ keywords:
 
 
 #### F.7:9.2 - (b) Measurement comparison
+
+Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time for completed requests in that hour** to 200 ms. The monitor reports 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. The longer waits could put the mean on either side of 200 ms. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |

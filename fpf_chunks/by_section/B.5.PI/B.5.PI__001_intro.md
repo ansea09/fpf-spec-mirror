@@ -6,12 +6,12 @@ section_id: "B.5.PI:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__001_intro.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:intro — Intro"
-line_start: 53007
-line_end: 53012
+line_start: 52998
+line_end: 53003
 dependencies:
   - "A.1.STM"
   - "A.15.11"

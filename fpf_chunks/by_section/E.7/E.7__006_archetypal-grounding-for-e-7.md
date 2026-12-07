@@ -6,12 +6,12 @@ section_id: "E.7:5"
 section_title: "Archetypal Grounding for E.7"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__006_archetypal-grounding-for-e-7.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:5 — Archetypal Grounding for E.7"
-line_start: 103367
-line_end: 103372
+line_start: 103434
+line_end: 103445
 dependencies:
   - "E.6"
 keywords:
@@ -22,4 +22,10 @@ keywords:
 An author explaining B.1 wants a practitioner to decide whether several constituents make the claimed whole. The author first identifies what would warrant that decision for the kind of whole in question. In B.1:5.1 the arrangement of physical components supports a claim about an assembly. In B.1:5.2 a collection of sources can exist while their claims still lack the integration required of the proposed episteme. The author chooses the contrast because it exposes a consequential assumption: the way constituents make a whole must be established for its kind. Merely naming a system and an episteme would leave that decision to the reader.
 
 Now change the commission: the reader of A.15.1:5.1 must establish which executions constituted a particular completed work. The same team and plan are compatible with an operation performed during that work and with an operation performed earlier whose result the team used. The author therefore grounds the rule in what was actually performed and how that execution belonged to the work. The plan and prior result have a supporting role. This choice follows from the question about performed work and can be used in another organization with other performers and records.
+
+“We are testing this aircraft as a transport system, so we will test flight as its required function with the payload and over the range specified for this route.” The type tells the engineer to seek the intended service and its conditions. The operator specifies the required route and payload. To establish the conditions of the present test the engineer can ask the pilot, “What load are we carrying and how far?” Compare the actual flight with the requirement: an empty ferry flight over the required distance leaves the loaded service untested. The explanation lets another engineer reconstruct why those are the questions to ask in a new project.
+
+A different question brings two system scales into the same inference. “This fuel pump, as a subsystem of the engine, has to supply fuel at the required take-off rate. The engine, as a subsystem of this aircraft, has to deliver the thrust we need at take-off. The pump’s bench test establishes its measured outlet delivery at the tested duty. For an engine-inlet requirement I must account for the installed supply path and operating conditions. To claim take-off thrust I also need the engine’s response under those conditions. To claim the aircraft meets its take-off requirement I need the corresponding aircraft-performance grounds.” The two uses of *subsystem* assign the professional objects their roles relative to named wholes. For one pump’s serial number, a question about the aircraft would add no useful distinction.
+
+Before rating a worked example, set the rubric aside and try to make the judgement in the reader’s place. If a practitioner can act on an assumption the author overlooked, follow its consequences for the explanation and the rule that admitted it. A repeated example earns its place when the change in the work brings out a new use of the reasoning.
 

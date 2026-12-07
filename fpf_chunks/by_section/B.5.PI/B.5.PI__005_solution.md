@@ -6,12 +6,12 @@ section_id: "B.5.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:4 — Solution"
-line_start: 53042
-line_end: 53121
+line_start: 53033
+line_end: 53112
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -101,7 +101,7 @@ After use, examine whether this occasion brought something consequential into co
 
 Make it possible to respond. A worker with no access to receiving outcomes cannot inspect them. A request that nobody can answer does not supply assistance. When raising a concern is punished, changing the conditions of joint work may be necessary; asking for greater personal vigilance does not repair those conditions. Choose support the participants can use when the question arises. Weigh what the observer would supply against the effort of observing, asking and following up. A continuing arrangement can be worthwhile when the need recurs.
 
-Producing a result, keeping it usable and learning from the attempt can be enacted together in an action. B.1.5 and B.1.5.EW help recover the relevant Method composition and how those actions enact encompassing work, including the constituent capabilities and receiving use.
+One action can produce a result, keep it usable and help its performer learn. To decide whether an inquiry forms part of the prescribed Method, inspect its construction rule under B.1.5. To explain what the worker actually did during this job, identify the action and its contribution under B.1.5.EW. A separate claim that the worker can repeat the inquiry under other conditions needs evidence of that capability.
 
 In a time-critical or bodily action, a pause, later replay or another participant's observation may preserve the whole better than an added question during execution. Human learning and changes to an AI system's access, instructions or training require their respective methods. An answer obtained with supplied guidance is not evidence of later independent recognition.
 

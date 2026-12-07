@@ -6,12 +6,12 @@ section_id: "B.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__006_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:4 — Solution"
-line_start: 45711
-line_end: 45788
+line_start: 45707
+line_end: 45786
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -115,6 +115,8 @@ Use each pattern for its corresponding claim. A C.13 collection construction doe
 #### B.2.P:4.5 - Source Mnemonics and Result Fields
 
 Treat source labels and short forms as recognition cues until the thing or claim and its pattern are identified.
+
+Older texts use *BOSC* for signs that a change may call for a different whole. Boundary, objective, supervision and changes in what a whole can do can raise that question. To decide it, use B.2:4.1–4.2 and the candidate’s identity grounds. To ask whether a particular entity is a holon in the first place, use A.1:4.2. An objective or a supervisor is relevant when the claim concerns the organization that supplies it. A surveyor can identify a stretch of a path without attributing an objective or supervision to the path.
 
 - `MET` may point to a claim that the candidate new whole is an episteme, source-title wording, episteme morphing, publication synthesis, or a source-only phrase. Identify the claim before use.
 - `MFT` may point to capability and functioning whole reidentification, a functional-structure view, function-like wording, method and work collapse, or source-only phrase. Recover before use.

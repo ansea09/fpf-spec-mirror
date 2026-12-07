@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NP.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
-line_start: 94215
-line_end: 94364
+line_start: 94244
+line_end: 94393
 dependencies:
   - "C.18"
   - "C.19"
@@ -105,7 +105,7 @@ In this constructed case, two integration leads repeatedly promise delivery befo
 
 The first undertaking has succeeded within its declared scope: the leads can distinguish adequate existing premises from a consequential unknown. Its adviser account allocated two hours to incumbent support, two to a joint construction and one to each lead’s individual case, totaling six hours per week.
 
-After the first projects work, the lead reviews a newcomer's planned integration. The newcomer has copied the visible lesson as “always run a discovery trial”. He proposes a week of replay on a feed whose operative premises are already adequately supported. Asked what result would change his action, he can name no such distinction. The previous successful project concealed a new limitation: the organization transmits the exercise more readily than the judgement that made the exercise worthwhile.
+After the first projects work, the lead reviews a newcomer's planned integration. The newcomer has copied the visible lesson as “always run a discovery trial”. He proposes a week of replay on a feed whose operative premises are already adequately supported. Asked what result would change his action, he can name no such distinction. For this feed, the lead can rely on the checked premises and keep the proposed week available for other work.
 
 The lead now identifies a further problem herself. How can another person reconstruct and dispute the reason for an inquiry, without either copying a ritual or requiring the original adviser to authorize every case? This is harder than making her own commitment: another carrier must recognize the distinction under different preparation and conditions, and the working arrangement must permit a justified disagreement. It is attainable because the first development supplied contrasting cases, an explained construction and a lead able to examine its limits.
 

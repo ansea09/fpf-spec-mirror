@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.1.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
-line_start: 30326
-line_end: 30970
+line_start: 30312
+line_end: 30956
 dependencies:
   - "A.1"
   - "A.10"
@@ -448,7 +448,7 @@ The returned `unknown` value remains the A.6.1 result binding. No `U.Transformat
 
 BuildRunner_A builds ReleaseBinary_12 during 09:00–09:12 on 21 July 2026 and populates ArtifactStorePartition_12. Separate verification takes place during 09:13–09:18. Its application returns `pass`, supported by checksums and test logs. The binary moves from ArtifactStorePartition_12 to StagingSystem_A; acceptance remains unresolved because the case supplies no acceptance predicate relating that verification verdict to the binary.
 
-`BuildRunnerAssignment` is a directly declared species whose signature uses the local `BuildRunnerSystemRole` domain. The case takes as premises the declaration of `BuildRunnerSystemRole` as a local agential kind with a specified build-action membership criterion, classification of `BuildRunner_A : U.System` under it, and adequate evidence that the System satisfies that criterion for the scope and window; no Grade or autonomy-profile claim is used. `BuildRunnerAssignment_2026-07-21` is its obtaining occurrence, with that System as holder and an extent covering 09:00–09:12. The stipulated A.1:4.2 construction, action history, enacted Method `ReproducibleBuild@BuildOps-v12`, extent, and containment facts under `BuildWorkOccursWithinServiceBoundary` for `BuildService_A` support the §4.1 admission of `ReleaseBinary12_BuildWork_2026-07-21T0900_0912 : U.Work`. The separate F.6 test establishes attribution of that Work to the same assignment with `BuildRunner_A` as holder. Those facts establish distinct Work and attribution results.
+`BuildRunnerAssignment` is a directly declared species whose signature uses the local `BuildRunnerSystemRole` domain. The case takes as premises the declaration of `BuildRunnerSystemRole` as a local agential kind with a specified build-action membership criterion, classification of `BuildRunner_A : U.System` under it, and adequate evidence that the System satisfies that criterion for the scope and window; no Grade or autonomy-profile claim is used. `BuildRunnerAssignment_2026-07-21` is its obtaining occurrence, with that System as holder and an extent covering 09:00–09:12. The stipulated A.1:4.2 construction, action history, enacted Method `ReproducibleBuild@BuildOps-v12`, extent, and containment facts under `BuildWorkOccursWithinServiceBoundary` for `BuildService_A` support the §4.1 admission of `ReleaseBinary12_BuildWork_2026-07-21T0900_0912 : U.Work`. The build request commissions this release build under `BuildRunnerAssignment_2026-07-21`. The execution record identifies the admitted run as `BuildRunner_A`’s execution of that request. These facts support the separate F.6 attribution. Those facts establish distinct Work and attribution results.
 
 The rows below add only the result and consequence claims that are current in this case. Every additional verification, evaluation, or acceptance Work named in a row needs its own A.15.1 admission basis; any precise assignment-bound attribution for it needs its own later F.6 check. It does not inherit `BuildRunner_A` or the build assignment.
 

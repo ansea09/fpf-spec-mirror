@@ -6,12 +6,12 @@ section_id: "C.32.LCA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__002_problem-frame.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:1 — Problem frame"
-line_start: 80851
-line_end: 80874
+line_start: 80854
+line_end: 80877
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -31,7 +31,7 @@ A robot can follow a target accurately and still receive a target that exceeds i
 
 **What this buys.** The reader obtains comparable control arrangements, the mechanism by which each could obtain the intended result, their conditions and costs, and a reason to retain, select or revise an arrangement. A result can be a simpler incumbent, a bounded proposal, a qualified technical construction, or a finding that the requested outcome is unavailable under the supplied conditions.
 
-The broad subject is functional organization: how contributions combine to obtain a whole result. This pattern develops its **control-architecture branch**. It constructs the organization of observation, decision and intervention, including coordination needed between controllers or participants. It does not presume a hierarchy, three layers, different update rates, or a correspondence between one function and one physical part. Layered and multirate control are important alternatives within this question.
+The broad subject is functional organization: how contributions combine to obtain a whole result. This pattern develops its **control-architecture branch**. It constructs the organization of observation, decision and intervention, including coordination needed between controllers or participants. A designer can propose functional layers to distribute control responsibilities or choose an undivided controller. An analyst describing the incumbent can group observation and decision functions in a model for comparison. To establish the division in operation, recover which participants actually supply and use each contribution. Layered and multirate control are important alternatives within this question.
 
 The primary working reader is an architect, engineer or operations practitioner who can explain the relevant work and obtain the subject knowledge needed for its consequential claims. The common method requires reasoning about dependencies, time and conditions. A numerical stability or safety claim additionally requires the appropriate control-engineering competence and model.
 

@@ -6,7 +6,7 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
 line_start: 2564
@@ -177,7 +177,7 @@ Current accepted holon-kind examples are:
 - `U.Episteme`, used here only for a non-agentive claim-bearing holon, identified under C.2.1 by claim content, EntityOfConcern, and effective ReferenceScheme, with constitution, empirical grounding, and edition kept as distinct direct relations;
 - `U.Work`, admitted under `A.15.1` for a dated 4D occurrence holon;
 - `U.Discipline`, defined in `C.20` as a field-level practice-and-knowledge holon;
-- `U.Method`, defined in `A.3.1`, with method-composition patterns such as `B.1.5` defining how submethods compose into a whole method across levels.
+- `U.Method`, defined in `A.3.1`. A seal-inspection Method serves as a submethod of a pump-overhaul Method when the overhaul procedure calls for inspecting the seal and uses the inspection result to decide whether to replace it. `B.1.5` governs this composition.
 
 A project-local holon classification names its concrete C.3 `U.Kind`, the A.1 criterion, any kind-specific criterion, and the direct patterns for the construction facts it uses. A proposed public `U.*` holon kind first passes `E.24.UK` and gains one subject pattern. Before relying on a claim that depends on the candidate being a holon, recover its candidate-side criterion.
 
@@ -287,7 +287,7 @@ No omnibus participation or candidate-classification relation is added. The pump
 
 This schematic illustration concerns Newtonian gravitation in one selected edition, first identified as a C.2.1 `U.Episteme` candidate. Its actual claim-bearing constitution can satisfy the A.1 criterion for the already admitted `U.Episteme` kind when the following facts obtain:
 
-- law, definition, derivation, diagram, exercise, and evidence-relation epistemes are the candidate constituents;
+- law, definition, derivation, diagram, exercise, and evidence-relation epistemes are the candidate constituents. For instance, the law for two point masses, together with the meanings of mass and separation, lets the reader derive that doubling their centre-to-centre distance at fixed masses reduces the force to one quarter;
 - claim-composition and episteme part relations organize those constituents as one governed claim-bearing whole;
 - C.2.1 identifies this theory episteme by its claim content, EntityOfConcern, and effective ReferenceScheme; a change to any of these identifies another episteme. Historical continuation between the earlier and later epistemes requires a separate `EpistemeEditionRelation` under an applicable edition-continuity rule;
 - inferential and explanatory characteristics arise from the organized claim-bearing whole rather than from one constituent;
@@ -306,7 +306,7 @@ If a source says "the fleet responded", determine whether it reports actions of 
 
 #### A.1:5.4 - Lathe Changing A Workpiece
 
-A lathe can change a workpiece during manufacturing without thereby becoming a part of the workpiece or the larger whole containing it.
+A machinist turns a bushing from 32 to 30 mm outside diameter. Both measurements refer to the same workpiece. The cut changes its outer surface. When the machinist removes the bushing, the lathe stays in the workshop; it was the means of machining it.
 
 Use `A.3.4` to identify the bounded transformation from the changed referent, extent, boundary conditions, actual change facts, and continuity rule. Use the direct subject patterns for the lathe's participation, method, dated work, work-to-change facts, and evidence. Use A.14 or C.13 for part-whole only when a grounded part relation independently obtains.
 

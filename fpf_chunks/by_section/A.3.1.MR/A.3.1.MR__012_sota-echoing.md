@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__012_sota-echoing.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:11 — SoTA-Echoing"
-line_start: 10492
-line_end: 10500
+line_start: 10508
+line_end: 10516
 dependencies:
   - "A.10"
   - "A.13"

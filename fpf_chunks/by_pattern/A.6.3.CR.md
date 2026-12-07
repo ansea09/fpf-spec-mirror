@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.CR.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
-line_start: 19111
-line_end: 19467
+line_start: 19099
+line_end: 19457
 dependencies:
   - "A.15"
   - "A.6.2"
@@ -233,6 +233,8 @@ This witness is local to `ConservativeRetextualization`. It does not replace the
 ### A.6.3.CR:5 - Archetypal Grounding
 
 #### A.6.3.CR:5.1 - Same-EntityOfConcern report rewrite
+
+Compare the latency note with the report to see what a rewrite must preserve for two readers: one reports a threshold crossing, the other chooses a cause to investigate.
 **Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. Two low-confidence hypotheses remain open.`
 
 **Published report slice.** `Evening-batch latency for Service S exceeded the threshold. Source pins: Trace T-44, Dashboard D-17. Low-confidence hypotheses are omitted here and remain in the pinned source note.`

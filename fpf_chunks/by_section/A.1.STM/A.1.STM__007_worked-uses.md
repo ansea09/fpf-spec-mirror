@@ -6,12 +6,12 @@ section_id: "A.1.STM:5"
 section_title: "Worked uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__007_worked-uses.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:5 — Worked uses"
-line_start: 4444
-line_end: 4525
+line_start: 4446
+line_end: 4537
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -101,7 +101,7 @@ For the diagnostic research, a supported finding that the proposed model cannot 
 
 #### A.1.STM:5.4 - The same machine as product and means of production
 
-A manufacturer proposes a cutting machine that does not yet exist. First describe its future use at the customer's plant: which component transformations are needed, what the next operation must receive, and under which operating conditions. Look upward to the production cell in which the machine is intended to be installed and explain how its functioning depends on the machine's contribution. These are proposed use and composition relations at the future operating time. The manufacturer's organization is a creator, not that production cell.
+A manufacturer proposes a cutting machine that does not yet exist. First describe its future use at the customer's plant: which component transformations are needed, what the next operation must receive, and under which operating conditions. Examine the production cell in which the machine is intended to be installed and explain how its functioning depends on the machine's contribution. These are proposed use and composition relations at the future operating time. The manufacturer designs and builds the machine for installation in that cell.
 
 The manufacturer, its contributing organizations and customer agree the work and fitness obligations for supplying that usable machine. In the extended enterprise established by those agreements, the machine is the SoI. The customer can supply the design and use requirements. Recover that use basis before comparing construction, manufacture and qualification, needed creator contributions and their provision. The control software, calibration rig and manufacturer organization are distinct local subjects. Work to develop the manufacturer has its own result and acceptance, judged by the agreed creator capability; the machine remains the product SoI.
 
@@ -114,4 +114,14 @@ If the customer undertakes to supply refurbished machines to other users, recove
 An operator, maintenance company and parts supplier agree to keep a pumping installation available at a specified capacity for the coming year. Their agreements organize the relevant joint work as an extended enterprise; the installation is its SoI. Each company retains its own boundary and other commitments. The maintenance company's obligation can end at the agreed period and acceptance without changing the installation's identity or making that company responsible for all later use.
 
 Later, the operator and a removal company agree to withdraw the installation from service and leave the site in a specified condition. Recover this undertaking's participants, decisions and commitments separately. The installation is the SoI of the retirement work while its identity persists; its removal, the end of its identity and acceptance of the site condition require their own grounds. Neither the maintenance contract nor completion of removal establishes those other facts.
+
+#### A.1.STM:5.6 - A museum entrance and its visitor map
+
+A museum wants visitors using wheelchairs to reach Gallery B independently. For the architect, the **museum building is the system of interest**. Its **entrance system** admits visitors through an automatic door. The **automatic door is itself a subsystem of the entrance system**: its sensor detects an arriving visitor, and its controller and drive open the leaf. These are installed assemblies. The museum continues to use and maintain the same door when its sensor is replaced. The clear opening is wide enough for this visitor and chair. That settles the width condition. A raised threshold or a leaf that closes too soon could still prevent them from passing. Even if they can pass the entrance, they must still reach the gallery.
+
+The **built passage** consists of connected material parts, including the corridor floor, the staircase with its two landings, and the gallery floor. The corridor floor meets the lower landing. The upper landing meets the gallery floor. The stair is a part one must traverse, and its junctions with the floors are relations between parts. The visitor can wheel along both floors, but this chair cannot climb the staircase and there is no way around it on this passage. The automatic door can perform its function perfectly while the building still lacks step-free access by this passage. For this access question the **spatial path** is the course from the entrance to Gallery B by way of these landings. Its section between the landings runs up the staircase whether anyone travels it or not. The visitor would do the travelling. Replacing a tread in the same place can preserve that path. Opening a way around the stairs can provide a different path between the same endpoints. The stair belongs to the built passage, a stretch of the path lies along the stair, and a line on the map depicts the path. An obstruction on this stretch can settle the visitor’s question. If a further inference needs the path itself to be a holon, apply A.1:4.2 to the particular path and its composition. Its sections alone establish no acting system.
+
+The visitor map is a **representation** of the premises. Its editor can correct a green step-free line through the staircase as soon as the error is established. To mark a different passage step-free, the editor needs grounds about that passage all the way from the entrance to the gallery, including its doors and thresholds. Moving a line on the map can change a visitor’s choice of route. It leaves the height difference in the first passage untouched. A commission to answer whether the marked passage is step-free can end with the finding about the staircase.
+
+If the museum commissions a usable way through, the architect has a further decision. A level side passage would do if wheelchair users can pass its doors and thresholds independently throughout opening hours. Suppose a survey establishes those physical conditions but the final door is routinely locked. The facilities team holds the key. Its ability and authority to keep the door available now matter to the proposed **method of providing access**. Suppose the team can unlock the door before the museum opens and keep it usable without a request throughout visiting hours. This operating method and the surveyed passage give the architect a way to provide independent access. Unlocking the door whenever a visitor asks would still require assistance. A report about Tuesday would need grounds about the door’s actual availability that day. If the team cannot provide access, the architect must revisit that proposal and the museum’s promise. A drawing of a ramp offers another construction to investigate. If the museum chooses the ramp, the architect can check its proposed slope, clearance and connections on the drawing. To mark this route available, the map editor needs grounds that the installed ramp and its approaches meet the access conditions during visiting hours.
 

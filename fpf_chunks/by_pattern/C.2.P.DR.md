@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.P.DR.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
-line_start: 57389
-line_end: 57740
+line_start: 57380
+line_end: 57731
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -271,13 +271,13 @@ DeclarativeRepresentationRepair:
 
 Wording: "The evidence path authorizes release."
 
-Repair: name the claim or bounded use and recover its grounds under the direct subject pattern. Add the descriptive A.10 source-to-use account when source recovery, provenance, currentness or bounded reliance must remain replayable. Release, permission, or gate passage requires the authority, gate, or release pattern that defines or constrains that claim. This pattern is used only if `path` wording itself is causing the representation to be overread as a permission route.
+Repair: the release instruction requires a passing test report and the publisher’s approval for this edition. The evidence links lead to the signed report, so the publisher can use it for the test condition. Look up the approval against the same edition to determine whether release has been authorized. Use A.10 if a later reader must be able to retrace these sources.
 
 #### C.2.P.DR:5.3 - Query plan and access path
 
 Wording: "The query plan calls the production work sequence."
 
-Repair: recover whether the query plan represents optimizer choices, expresses claims about an exact method, presents a formal substrate, supplies a source cue or evidence relation, states a work plan, or records an actual query run. If it only represents query-evaluation choices, stop at the representation.
+Repair: in the optimizer’s proposed plan, `Index Scan` selects an access operation for this table. An engineer comparing proposed ways to evaluate the query can use that selection directly. To find out how the query actually ran, examine the matching execution record for the operations and counts observed in that run.
 
 Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescription membership or a use of the method claims is the question; apply the test in 4.4 and retain its positive, negative or unresolved membership result. Use A.15.1 for a performed query run, together with the exact evidence or source-use relation when that later claim is current.
 
@@ -285,7 +285,7 @@ Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescr
 
 Wording: "The dashboard green path lets the release move."
 
-Repair: recover dashboard face, source relation, status or state bearer, value frame, source currentness, and gate or release claim. The dashboard may be a publication face and source cue. Recover release permission through the applicable gate decision (`A.21`) or authority relation, including any source contribution required by its governing rule.
+Repair: find out what turns the indicator green. If it shows successful tests, the operator can accept that test condition on the indicator’s stated source and revision. If it reads the publisher’s signed release decision for this exact edition, the same display can tell the operator that release has been authorized. A.21 governs which facts satisfy the release rule.
 
 #### C.2.P.DR:5.5 - Pattern relation
 
@@ -297,7 +297,7 @@ Repair: if the current relation is "use `A.10` when the source-to-use account mu
 
 Wording: "The solver algorithm is the mechanism."
 
-Repair: first identify the direct object or relation, any representation use, and which claim is current. A solver configuration may represent claims carried by a separately identified episteme; apply A.3.2 when MethodDescription membership is the question. File form or executability alone does not establish that membership.
+Repair: a planning group needs the fastest feasible schedule. Its MILP states the constraints and how finishing times compare. The solver uses branch-and-bound. It has found a feasible 12-hour schedule and has certified that every schedule in one branch takes at least 13 hours. It can prune that branch while preserving the best achievable finishing time. This gives the author a law for the pruning operation. To identify the A.6.1 mechanism, inspect the declaration of the operation family, its typed arguments and the conditions under which the bound justifies pruning.
 
 The reusable semantic way of solving may be `U.Method`; the MILP formulation may expose a formal substrate; a declaration episteme for a reusable operation family, with its required laws and applicability, may qualify as `U.Mechanism` under A.6.1; a solver run may be `U.Work`; and a run result may support another claim through its direct evidence relation.
 

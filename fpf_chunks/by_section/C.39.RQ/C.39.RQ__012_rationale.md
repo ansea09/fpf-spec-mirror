@@ -6,12 +6,12 @@ section_id: "C.39.RQ:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__012_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.39.RQ — Construct Situated Method Requirements"
   - "C.39.RQ:10 — Rationale"
-line_start: 89814
-line_end: 89819
+line_start: 89843
+line_end: 89848
 dependencies:
   - "A.3.1"
   - "C.11"

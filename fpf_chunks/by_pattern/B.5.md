@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
-line_start: 48356
-line_end: 48785
+line_start: 48350
+line_end: 48781
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -94,9 +94,9 @@ When you can follow a concept's explanation but cannot yet interpret the situati
 ##### B.5:4.1.1 - Propose a first model
 
 
-When the situation has no usable model yet, begin with the difference the answer must resolve. The question can concern one occurrence, a relation across composition scales, or a class of possible arrangements. Start from the part, whole, interaction or general condition that can disclose that difference. For each relevant kind of holon, follow its own part–whole relation. The steps prescribed by a Method and the performances that made up a particular job can concern the same undertaking while having different constituents. Choose what the model must distinguish at the needed scales. Explain how any inference from one scale or kind to another supports the question. C.39.SA develops these choices.
+When the situation has no usable model yet, try doing the job the model is meant to support. A stated requirement can supply a calculation or a test. An event may instead call for an explanation: establish what was observed, when, and what the subject knowledge allows to produce it. A proposed cause can guide the next observation. Several causes may still fit. Section 4.1.2 gives starting points when you have neither a known cause nor a list of alternatives. The question can concern one occurrence, a relation across composition scales, or a class of possible arrangements. Start from the actual subjects of that question and use what is known about their arrangement or behaviour to propose a first account. For each relevant kind of holon, follow its own part–whole relation. The steps prescribed by a Method and the performances that made up a particular job can concern the same undertaking while having different constituents. Choose what the model must distinguish at the needed scales. Explain how any inference from one scale or kind to another supports the question. C.39.SA develops these choices.
 
-1. **Choose what must remain distinguishable.** Identify participants, states or quantities whose differences could change the answer. Use observed differences and possible interventions to propose a boundary: what can vary separately, what connects those parts, and what surrounding conditions affect them? Keep a distinction when you can explain its consequence for the question.
+1. **Choose what to represent.** Follow the named operation far enough to say what it acts on, what observations it uses and what follows under the subject rule. For an open inquiry, an observed change, an account from a practitioner or an unexplained failure of the current prediction can supply a first candidate. Use observed differences and possible interventions to propose a boundary: what can vary separately, what connects those parts, and what surrounding conditions affect them? Keep a distinction when you can explain its consequence for the question.
 2. **Propose how they are connected.** State a relation the answer depends on and use the relevant subject knowledge to explain what follows from it. For an observed change, the relation might describe an interaction that could produce it. For a proposed arrangement, it might govern which combinations are possible. If that account is unfamiliar, use §4.3 to recover its concept of use. Mark the assumptions that let you omit other interactions or treat a quantity as fixed. When modeling a physical phenomenon mathematically, use physical knowledge to choose the law that the mathematical account will express.
 3. **Obtain a cheap consequence.** Follow the proposed relation far enough to answer a useful part of the question. A direction of change, limiting case or rough bound may suffice before parameter fitting or detailed computation. Show which premise makes that consequence follow.
 4. **Challenge a consequential choice.** Ask what observation, omitted interaction or changed condition could defeat the answer. Compare a plausible alternative when the observations leave materially different explanations. Revise the model or obtain the missing observation when that difference matters.
@@ -188,6 +188,8 @@ A bounded result may be sufficient at any of these contributions. Assurance belo
 
 Explain what was obtained, why the decisive step works, and where the result can be used. The needed depth depends on whether the receiver will apply, criticize, extend or teach the argument.
 
+When explaining your reasoning to a peer, use the general types in the judgement about their professional subjects. An engineer can say, “Pump P is a subsystem of our circulation unit. My result for P is its discharge flow. To infer the delivery of the **unit as a whole**, I apply the steady flow balance where the pump discharge splits. One branch returns fluid to P. The other reaches the unit outlet without another inflow, withdrawal or accumulation, so only the second branch supplies the customer.” If the only discharge paths are the delivery and the return and their flows balance, the engineer can obtain the delivery by subtracting the return from the discharge. The fitter asking for a pump designation may need only “P”. In a sustained explanation, move naturally between the field name, the type and the field name with its type. Make the connection audible whenever deciding which rule applies, which measurements count, or how far the conclusion travels. E.7:4.1 tests the inference the peer actually hears.
+
 **Recover the argument needed for that use.** Begin with the conclusion or proposed change the receiver needs to understand. B.5.RA develops both the main reason for the result and the local transitions needed to use it.
 
 1. Read the claim with its domain and conditions. For a mathematical statement, recover the meanings of its objects and quantifiers.
@@ -249,7 +251,7 @@ Assess the capability at the scale the commission names. Examine how the service
 
 An engineer models pairwise incompatibilities with a finite simple undirected graph and asks, “Does connectedness let us divide the vertices into two groups with every edge crossing between groups?”
 
-A triangle answers the engineer's question. Putting two adjacent vertices in different groups forces the third vertex to conflict with one of them. Connectedness therefore gives no such guarantee. An engineer who also needs a way to make the division can now ask a further question. **What obstruction prevents the partition, and how can we return either the partition or a witness of failure?**
+The triangle serves as a counterexample to the proposed guarantee because it is connected and assigning two adjacent vertices to different groups forces the third to conflict with one of them. An engineer who also needs a way to make the division can now ask a further question. **What obstruction prevents the partition, and how can we return either the partition or a witness of failure?**
 
 Build the tree by keeping an ordered waiting list. The neighbours of a vertex are the vertices joined to it by an edge.
 

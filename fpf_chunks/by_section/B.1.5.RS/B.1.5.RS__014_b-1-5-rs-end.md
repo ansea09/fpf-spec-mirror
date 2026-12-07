@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:End"
 section_title: "B.1.5.RS:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__014_b-1-5-rs-end.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:End — B.1.5.RS:End"
-line_start: 44786
-line_end: 44787
+line_start: 44782
+line_end: 44783
 dependencies:
   - "A.3.1"
   - "B.1.5"

@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:4 — Solution"
-line_start: 44469
-line_end: 44527
+line_start: 44461
+line_end: 44523
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -35,6 +35,10 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 #### B.1.5.EW:4.2 - Recover an encompassing performance
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
+
+For example, “Yesterday's selection of sampling points was part of the sampling operation, which in turn was part of receiving the shipment.” Sampling here is one performed operation, both encompassing work for the selection and a constituent of the receipt. If an earlier selection record was reused, date the original work and identify what the receiving crew actually did. The same written record can support a new decision without the earlier action being performed again.
+
+A receiver can explain the evidence too. “For yesterday’s receipt we were assigned to choose the sampling locations and draw the samples there as part of the on-site acceptance operation. Our work record describes us carrying out those two actions on that assignment. This is why the choice of locations belongs to yesterday’s sampling work. If the same crew had prepared the same map earlier that morning on a separate survey order, then merely used that map to accept the shipment, producing the map would belong to the survey. Using it would belong to the receipt.” Both histories could give the receiver exactly the same list of locations. To distinguish them, establish when and for which job the locations were chosen.
 
 For an actual occurrence, this connection must concern the performed work. Merely intending to obtain a later benefit is insufficient. A contribution can constitute part of an ongoing attempt even when that attempt fails; successful completion is a further question.
 

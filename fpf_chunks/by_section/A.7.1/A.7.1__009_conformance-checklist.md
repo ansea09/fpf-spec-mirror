@@ -6,12 +6,12 @@ section_id: "A.7.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__009_conformance-checklist.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:7 — Conformance Checklist"
-line_start: 27011
-line_end: 27025
+line_start: 26995
+line_end: 27009
 dependencies:
   - "A.11"
   - "A.7"

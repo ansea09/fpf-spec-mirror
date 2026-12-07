@@ -6,12 +6,12 @@ section_id: "E.14:7"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__010_bias-annotation.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:7 — Bias-Annotation"
-line_start: 113223
-line_end: 113236
+line_start: 113302
+line_end: 113315
 dependencies:
   - "B.3.5"
   - "C.13"

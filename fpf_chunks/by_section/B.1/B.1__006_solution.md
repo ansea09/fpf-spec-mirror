@@ -6,12 +6,12 @@ section_id: "B.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__006_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:4 — Solution"
-line_start: 42790
-line_end: 42881
+line_start: 42782
+line_end: 42873
 dependencies:
   - "A.1"
   - "A.14"
@@ -56,7 +56,7 @@ HolonAggregationClaim@Context:
 
 This claim frame identifies the objects, relations, and qualifications needed to rely on the aggregation claim. Include optional fields when they change that claim or its use.
 
-When the arrangement is yours to find, start with what could change the answer. Hold a constituent fixed and change where or how the whole uses it. Hold the reported whole result fixed and change how the constituents produced it. Follow a part or enclosing whole as far as one of those changes affects the requested decision or its grounds. Choose that extent separately for the system, Method, Work or episteme involved. Connect them through the actual relation the answer uses, such as a Work enacting a Method or a record about that Work. At each relevant scale, consider any admissible arrangements the proposed model treats alike. Recover a missing difference if they require different answers. An established rule that covers the remaining possibilities gives a stopping point.
+When you have to choose the model, find the condition the whole must meet and what is already known about it. For the skid in B.1:5.1, the carrier’s dispatch limit calls for the assembled mass. A certified gross mass can settle that question at once. The lifting engineer needs the load at each support. Use the assembly drawing to locate the components and supports, then use the applicable load balance to find or bound the support reactions. A layout change can now test the simplification: moving the pump leaves the gross mass unchanged but may alter a support reaction. If a maintenance decision also depends on how the skid was assembled, identify the prescribed Method and the actual assembly Work independently, and use the inspection record for the installed arrangement it documents. Follow each composition only as far as the receiving decision needs its contribution.
 
 Use:
 

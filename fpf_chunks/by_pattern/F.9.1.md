@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.9.1.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
-line_start: 130926
-line_end: 131136
+line_start: 131015
+line_end: 131225
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -145,7 +145,7 @@ When checking the Bridge or bounded-use claim requires the source episteme or so
 
 #### F.9.1:5.1 - Local rename inside one bounded use
 
-The Bridge obtains between the two local senses. The separate affirmative claim says that one operational label can serve as a near-renaming of the other for this glossary. A `localRename` stance can make that reading quick to recognize. It establishes neither cross-local identity nor unrestricted replacement outside the stated use.
+See the `localRename` row in [F.9.1:4.3](https://fpf.tools/F.9.1:4.3).
 
 #### F.9.1:5.2 - Operational reading of a control cue
 

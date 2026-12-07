@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
-line_start: 105790
-line_end: 107557
+line_start: 105867
+line_end: 107634
 dependencies:
   - "A.10"
   - "A.15"
@@ -1005,7 +1005,7 @@ Rename a `…Standard` designation only when its head obscures the recovered sub
 | **Tech (authoritative)** | **Plain (didactic)**                        | **Notes and guards**                                                                           |
 | ------------------------ | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `U.System`               | system, machine, team                        | Bare “service” is **never** a safe Plain twin for `U.System`. Apply L-SERV only when a relied-on use hides the concrete subject or next route, then use `A.6.P:4.11a`; quoted, historical, illustrative, and harmless ordinary wording stays outside. Avoid “service-instance”; after recovery use “system instance”, “service access point”, “service offering”, or another head phrase supplied by the pattern for the recovered claim. |
-| `U.Episteme`             | body of knowledge, document, dataset, model | The pair preserves the **Carrier and Content** distinction (A.7).                                              |
+| `U.Episteme`             | body of knowledge, document, dataset, model | Use these words when the claim concerns what is asserted about an identified subject. A bound paper volume may be called a document, but its mass belongs to the carrier. For the claim its pages express, identify the content and its interpretation (A.7).                                              |
 | `U.Method`               | how‑to, procedure (abstract)                | Do **not** call this “process” (L‑PROC).                                                     |
 | `U.MethodDescription`    | account of how one identified method is done | `recipe`, `SOP`, `playbook`, `code`, and `spec-text` are recognition cues, not automatic twins. Use this pair only after the claim-bearing episteme has one admitted `U.Method` as its EntityOfConcern and passes A.3.2's substantive-description threshold; call out **Spec** separately only after the E.10.D2 gate. |
 | `U.Work`                 | work (work kind)                           | This plain twin names the admitted kind only. A run, execution, activity, job, or case can name one Work individual only after A.15.1 grounds that occurrence; show an explicit occurrence name and the head **work occurrence** rather than reusing the kind twin. |
@@ -1110,7 +1110,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 #### E.10:7.4  - Global tests (apply after 7.2 and 7.3)
 **MG-DA-T1 (Reach of the designation).** For a `KernelToken`, check the grounds for the common meaning under MG-K1. For a local or discriminator token, check that the definition distinguishes its intended value under the relevant scheme. A contrast is useful when the alternative would change identification or use.
 
-**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors.
+**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors. Try the short form people will actually say. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together. F.18:4.3.1 gives the working comparison.
 
 **MG-DA‑T3 (Implementation-word recovery).** Do not relocate mechanism- or implementation-looking wording by lexical category. First recover the object and rule; remove accidental implementation wording from the candidate token only after that recovery. Use `U.Method`, qualifying `U.MethodDescription`, qualified holder-ability claim under A.2.2, `U.Mechanism`, a system or architecture object, A.19 `CharacteristicSpace`, A.2.5 `SystemRoleAssignmentStateRelation`, representation under its direct pattern, formal substrate, source wording, or another value only when its predicate is satisfied.
 
@@ -1118,7 +1118,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 
 **MG-DA-T5 (Collision and uniqueness).** Before merge, perform a **full-text search** over the corpus and the **Reserved-Names registry**. A candidate colliding with an existing token used in another FPF sense is not admitted; rename it or raise a DRR to deprecate the prior token.
 
-**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**.
+**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**. When the name is meant for transfer between a principle and practice, use it with a disciplinary subject in a complete inference. Say what remains valid at the adjacent, more general level and what an application in another case must supply (F.18:4.3.1).
 
 **MG-DA-T7 (EntityOfConcern ground).** The definition card states the EntityOfConcern-side kind criterion for membership; reviewers can check membership without consulting external narrative.
 
@@ -1160,8 +1160,8 @@ For all eight names, Plain wording that silently turns the token into a neighbor
 #### E.10:7.6 - Metaphor guidance (informative heuristics)
 
 Prefer **object‑anchored heads** to metaphors. If a metaphor is unavoidable, ensure it is (a) explicitly defined by a pattern here, and (b) unambiguous within the **NameClass**. Example families (use sparingly):
-* For *level*, *degree*, *grade*, *rank*, *tier*, *hierarchy*, *ladder* or *rung*, ask what the comparison is about. An engineer can examine the pump or the station of which it is an installed component. The model of that same pump can change its *level of abstraction*. When both choices are live, an instruction such as “go up one level” leaves the next action open. A control layer groups functions. C.30.STRAT:4.2–4.3 helps interpret source vocabulary. E.10.ARCH:4 lists the applicable rules. To test “higher” or “at least”, establish the relation (C.29.PO:4.1–4.3). For an inference across scales, follow the connection that matters to the answer (C.39.SA:4.1). Pearl’s *ladder of causation* keeps its disciplinary sense (C.28).
-* When writing a passage that uses several orders, give each an intelligible local name and read the links across them as sentences. A functional layer can contain functions implemented in several devices; a drawing of those devices may be at one level of abstraction. For a method of naming the structure, a range, a position and what occupies it, use C.29.PO:4.3.1–4.3.2.
+* For *level*, *degree*, *grade*, *rank*, *tier*, *hierarchy*, *ladder* or *rung*, ask what the comparison is about. An engineer can examine the pump or the station of which it is an installed component. The model of that same pump can change its *level of abstraction*. When both choices are live, an instruction such as “go up one level” leaves the next action open. A control-layer diagram can group functions for an analysis. A station design may prescribe that a pump controller use a setpoint from the station controller. To claim that dependency in the running station, establish which setpoint the pump controller actually uses. C.30.STRAT:4.2–4.3 helps interpret source vocabulary. E.10.ARCH:4 lists the applicable rules. To test “higher” or “at least”, establish the relation (C.29.PO:4.1–4.3). For an inference across scales, follow the connection that matters to the answer (C.39.SA:4.1). Pearl’s *ladder of causation* keeps its disciplinary sense (C.28).
+* When writing a passage that uses several orders, give each an intelligible local name and read the links across them as sentences. A functional layer can contain functions implemented in several devices; a drawing of those devices may be at one level of abstraction. For a method of naming the structure, a range, a position and what occupies it, use C.29.PO:4.3.1–4.3.2. For a peer explaining the reasoning, put the concrete subject and its more abstract role together. “This pump forms part of the engine. The engine is the whole relative to that pump and is itself a subsystem of the aircraft” lets the reader recover both relations. A short instruction to identify a unit in a store can use its ordinary name.
 
 * Keep the object of the verb audible. A technician can reconnect a pump. A drafter can correct a symbol or show the same verified asset on a second sheet. A designer can specify a second pump for a proposed installation. Use *branch* and *step* for traversing a stated representation or carrying out a specified procedure. For the equipment, say which system incorporates the part. A.22:4.3a explains how to read orientation in a representation.
 * **Separation metaphors** (*lane, track*): only where parallel, non‑interfering flows are enforced by rules.
@@ -1555,7 +1555,7 @@ A text **passes** LEX if all answers are **Green**:
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
-**Factory.**
+**Factory.** The shift engineer wants to know which execution failed and which system performed the restart. A failure indication, an approval and a restart are three different observations. The controller’s stop log identifies the observed failure. The deployment bot’s issued command identifies who requested the restart. To attribute a completed restart, check the service’s subsequent start event. Read the names below against those work records before assigning the actions.
 ✗ “The **process** failed; the **service** restarted itself.”
 ✓ The compact strings `PLC_17#ObserverRole:PipelineOps`, `CAB_Chair#ApproverRole:ChangeControl`, and `OpsBot#DeployerRole:CD_Pipeline_v7` remain quoted source cues only. Start with `E.10.ROLE`; they are neither system-role-kind designations nor assignment occurrences.
 `PLC_17`, `ChangeControlBoardSystem`, and `OpsBot` are independently admitted systems. Use `ObserverSystemRole`, `ApproverSystemRole`, and `DeployerSystemRole` only where those classifications matter. For each precise dated Work occurrence, recover the actual performer through A.13 and let A.15.1 independently admit the occurrence. Add F.6 only when the example or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer. A missing or failed attribution alone leaves independently admitted Work intact; recheck any A.13 or A.15.1 premise invalidated by the same finding under A.15.1:4.1. Omit only assignment identifiers that the receiving example does not use. Source suffixes and interpretation epistemes remain separate.

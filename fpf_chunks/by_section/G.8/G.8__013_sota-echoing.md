@@ -6,12 +6,12 @@ section_id: "G.8:12"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__013_sota-echoing.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:12 — SoTA-Echoing"
-line_start: 140787
-line_end: 140797
+line_start: 140911
+line_end: 140921
 dependencies:
   - "A.10"
   - "A.21"

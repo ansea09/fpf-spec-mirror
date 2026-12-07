@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.2.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
-line_start: 35731
-line_end: 35916
+line_start: 35719
+line_end: 35904
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -173,16 +173,16 @@ When retreat affects a subject result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15`
 ### A.16.2:18 - Worked Recovery Cases
 
 #### A.16.2:18.1 - Reopening a routed evaluative note
-An evaluative note may have reached a high closure state under one route, but new contrasts give the reviewer grounds to reconsider a serious rival. `reopen` is admissible when the evaluative question and its subject remain supported but the closure claim must be relaxed. Retain the witnesses that still support the inquiry.
+Use the reopening in A.16.2:13.1. Keep the witnesses that still support the question when its former answer comes back under review.
 
 #### A.16.2:18.2 - Sketch-backoff from prompt to cue pack
 An abductive prompt may later prove over-committed because its open question was formulated before the cue anchors had stabilized. The admissible recovery is to sketch-backoff to `PreArticulationCuePack`, preserving the cue carriers while withdrawing the prompt-readiness and current-use claims.
 
 #### A.16.2:18.3 - Respecifying a route specification
-A route-bearing publication may keep the same general direction but replace one route specification with another when later review shows that the original framing selected an unsuitable governing pattern within that broader question. The point of `respecify` is to make that replacement visible without pretending the earlier route specification never existed.
+For a change of governing pattern within the same inquiry, use A.16.2:13.3.
 
 #### A.16.2:18.4 - Retiring a route branch
-A route-bearing branch may later be withdrawn because better-supported grounds, clearer closure, or a more adequate successor publication now carry the work. `retire` keeps that withdrawal visible instead of letting the branch vanish into later prose.
+For the last use of a superseded branch and the grounds for its retirement, see A.16.2:13.4.
 
 ### A.16.2:19 - Review Matrix for Retreat Integrity
 

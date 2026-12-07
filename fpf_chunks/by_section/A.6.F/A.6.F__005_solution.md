@@ -6,12 +6,12 @@ section_id: "A.6.F:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.F/A.6.F__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.6.F — Function and Functional Precision Restoration (RPR-FUNCTION)"
   - "A.6.F:4 — Solution"
-line_start: 23512
-line_end: 23790
+line_start: 23500
+line_end: 23778
 dependencies:
   - "A.10"
   - "A.15"
@@ -323,7 +323,7 @@ A.6.F defines no separate quality-composition record. Use the claim form supplie
 
 - `TestArticle-7 participates passively in TestWork-9 during TestInterval-9` is not established by `TestArticleSystemRole` or `TestArticleAssignment-7`. Until a direct passive-test-participation predicate supplies participant order and identity, return `A.6.RCD missing-governor[direct passive-test-participation relation]`; the tester's Work and F.6 attribution remain usable.
 - For `Motor-M1 drives PumpAssembly-A during PumpRun-17`, the operating question is whether this motor transmitted driving torque to the pump in that run. The assignment identifies the intended drive. A measurement of the direction and transfer of torque through M1’s engaged coupling during pumping can identify the active drive. A discharge reading alone leaves the motor open if a second drive could supply the same flow. For a formal claim that needs an admitted direct motor-drive relation, an absent rule leaves `A.6.RCD missing-governor[direct motor-drive-functioning relation]`.
-- `Hammer-3 supports PaperStack-9 during Interval-P` needs a direct artifact-support predicate. Do not replace that claim with an interchangeable list of use, load, support, or function kinds; without the predicate return `A.6.RCD missing-governor[direct artifact-support relation]`.
+
 
 **Functional architecture phrase.** A team says, "the functional architecture is the user journey." A.6.F does not let the phrase create a separate architecture kind. For a receiving use that needs inspectable detail, the repair can be recorded as:
 

@@ -6,12 +6,12 @@ section_id: "A.14:11"
 section_title: "Pedagogy aids (non-normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__012_pedagogy-aids-non-normative.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:11 — Pedagogy aids (non-normative)"
-line_start: 29852
-line_end: 29862
+line_start: 29838
+line_end: 29848
 dependencies:
   - "A.1"
   - "A.15"
@@ -61,5 +61,5 @@ keywords:
 3. Does every AspectOf name the aspect, bearer, facet rule, occurrence, and identity rule—and avoid replacing a Characteristic, view, projection, partition, or time window?
 4. Is every PhaseOf a proper interval of one continuing holon rather than another episteme or Work occurrence?
 5. Does every collection claim use its own belongs-to rule without inferring or prohibiting a separate part relation?
-6. Are local system-role kinds, assignments, Methods, Work, views, and traces kept outside the part tree unless an independently admitted entity and direct part relation are current?
+6. Which entity and part relation does this tree represent? For a vehicle component, identify its physical assembly. For a submethod or a part of performed Work, establish its contribution under the appropriate Method- or Work-composition rule. For a role, assignment, view or trace, establish any claimed parthood independently.
 

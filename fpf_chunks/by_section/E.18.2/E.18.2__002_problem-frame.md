@@ -6,12 +6,12 @@ section_id: "E.18.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__002_problem-frame.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:1 — Problem frame"
-line_start: 119773
-line_end: 119821
+line_start: 119844
+line_end: 119894
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,6 +39,8 @@ keywords:
 ### E.18.2:1 - Problem frame
 
 Use this pattern to describe exactly one selected subject mathematically. That subject is a transformation-flow structure or a network of such structures. The description may focus on an independently identified part of that subject. Section 4.2 distinguishes expression families by the structure and use they expose.
+
+A **graph representing selected creation relationships** can show who built a rig, who used it to equip an assembly cell, and where a report from that cell led to a later revision. Label what each edge represents. An edge recording use of a shared tool gives different information from a part–whole edge. A node for commissioning may expose only the calibrated output or open onto the operations producing it. Choose the detail needed for the inquiry and state what a collapsed node retains. A graph whose nodes name only creator systems can describe a selected structure of those systems under A.22 and C.29. Use E.18.2 when the graph maps positions and relations in one selected transformation flow or network of flows. E.18.NET:1 shows what makes the commissioning and assembly flows members of such a network.
 
 The primary EntityOfConcern of this pattern is the mathematical description `TransformationFlowMathematicalDescription@Context`: a `C.2.1 U.Episteme` specialization whose described ontic subject is exactly one selected `TransformationFlowStructure` under E.18 or one selected `TransformationFlowStructureNetwork@Context` under E.18.NET.
 

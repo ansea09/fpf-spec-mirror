@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 12808
-line_end: 13019
+line_start: 12818
+line_end: 13029
 dependencies:
   - "A.17"
   - "A.18"
@@ -125,7 +125,7 @@ Recognition of the Method's result concerns whether the description expresses th
 
 #### A.3.3.CC:5.1 - A rigid link, then a variable length
 
-Consider a freely placed link in a plane, with distinguishable endpoints A and B and fixed length 2 metres. Use one Cartesian reference frame. The implicit description is
+Use a two-metre link to distinguish coordinates for its endpoints from constraints on which pairs of positions the link can occupy. The link is freely placed in a plane and its endpoints A and B are distinguishable. Use one Cartesian reference frame. The implicit description is
 
 `q = (xA, yA, xB, yB)`, with `(xB - xA)^2 + (yB - yA)^2 = 4`.
 

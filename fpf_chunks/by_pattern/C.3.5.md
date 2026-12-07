@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.5.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
-line_start: 58747
-line_end: 58904
+line_start: 58738
+line_end: 58895
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -173,7 +173,7 @@ These are planning cues, not default F values, R values, classification results,
 - **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
 - **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** `UndirectedGraph` up to node relabeling: state the equivalence notion and require equivalence witnesses that preserve it. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
+- **K3.** For simple `UndirectedGraph` instances, a node relabeling gives the same graph when it pairs the vertices one to one and preserves adjacency in both directions. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
 
 ### C.3.5:10 - Conformance checklist (normative)
 

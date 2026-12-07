@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.1.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
-line_start: 17468
-line_end: 18062
+line_start: 17456
+line_end: 18050
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -508,7 +508,7 @@ For the worked case, `Pump37RecognitionApplication-2026-07-21T100000Z` designate
 
 A required fastening-relation fact could not be resolved during this act, so the bound values could determine neither satisfaction nor failure. The act returned `unknown`; the extent of `recognitionJudgmentReturned(Pump37RecognitionApplication-2026-07-21T100000Z, unknown)` is the terminal return event at 10:00:04 and does not begin earlier.
 
-The application did occur; Pump #37's world-side satisfaction or failure did not change; and `unknown` is not an admission refusal.
+The evaluation record establishes that the application returned `unknown` at 10:00:04. To settle Pump #37’s classification for the required time, recover the fastening facts at that time and apply the recognition criterion. A work-admission decision can then use that result under its own rule.
 
 If the project also claims dated classification Work, recover each performer under A.13 and establish Work admission under A.15.1. Use F.6 through the same obtaining A.13 assignment only when this claim or its receiving use needs precise assignment-bound attribution. Missing or failed F.6 alone leaves independently admitted Work intact; recheck an admission premise only when the same finding questions it.
 

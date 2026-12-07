@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.3.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
-line_start: 128291
-line_end: 128549
+line_start: 128374
+line_end: 128632
 dependencies:
   - "A.11"
   - "A.7"
@@ -223,7 +223,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.6 - IEC 61131-3
 
-**Task.** In the cited usage a task is a cyclic or event-driven runtime unit that invokes programs. Identify the configured task when the question concerns its schedule, an activation when the question concerns one trigger, and the particular program execution when asking what work occurred. The same task can invoke a program many times.
+**Task.** Check the applicable IEC 61131-3 edition and clause for the relation between the configured task and the programs it invokes. A cyclic task’s configured period can answer a scheduling question; an event-driven task has a trigger to identify. To report a particular execution, identify the activation and the program run it invoked. The same task can invoke a program many times.
 
 ### F.3:13 - Reasoning about a local-sense cluster
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
-line_start: 103399
-line_end: 104494
+line_start: 103472
+line_end: 104571
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -400,9 +400,9 @@ Do not add a second enumeration taxonomy or a per-member result form. `E.10` may
 
 ##### E.8:4.1.3 - Decide Whether a Narrower Contribution Changes Practice
 
-Use this when a broader available contribution and a proposed narrower contribution both appear to answer the same recognizable working situation. State the intended reader, use, and scope. Apply both contributions at comparable effort and find the first difference in what the reader notices or decides, does, needs or checks, obtains, or uses as a stop, return, or retry.
+Use this when deciding whether a proposed contribution deserves a separate treatment. Compare it with what the intended practitioner can already work out from their usual information and with an available method or reference that answers the same working question. State the intended reader, use, and scope. Apply both contributions at comparable effort and find the first difference in what the reader notices or decides, does, needs or checks, obtains, or uses as a stop, return, or retry.
 
-A narrower title, domain noun, paraphrase, or extra example is not enough by itself. If no action-changing difference remains, omit or merge the narrower text and point to what already answers the situation.
+Read the candidate from the situation in which its intended practitioner needs help. What can that person already settle without it? Work through the same difficulty with the nearest existing account. If the candidate supplies a consequential operation, show where it changes the reasoning. If the existing account already does the work, merge any useful remainder there and keep a usable reference. A term, notation or shared convention may belong in a reference entry. Apply the same comparison to a worked example before expanding it.
 
 If the two contributions address different situations, state that boundary before deciding their relation.
 
@@ -427,11 +427,9 @@ When reuse or a gap closes the reader's question, state which of these applies:
 3. **Use a direct source as evidence.** Name the source, the claim or decision it supports, the receiving use, its limits, and a usable locator. Source availability is not result production.
 4. **State a named unavailable result.** Name what is missing, the action or decision it blocks, the missing condition, and the observable condition for retry.
 
-For example, "feed the animals" may be true for both a mouse and a tiger yet fail to tell the feeder what food to give. Grain and meat change the action, so keep or link the animal-specific guidance when that difference is warranted for the declared use.
+Take an editor deciding whether to add a pattern about explaining correspondences. For two terms already agreed to be interchangeable within one catalogue, the catalogue entry lets the editor use either name. A worked case that just calls this a rename can be replaced by a reference to the entry. Now consider a teacher writing that returning to an unresolved question is like a path returning to its initial state. F.9 can establish the correspondence for the return. Does the analogy also let the learner conclude that the next steps must repeat? The teacher can use F.9.1:5.4 to explain the return already observed. To predict the path’s next step, inspect the successors allowed by the model. To predict what the speaker will do next, establish which continuations are open to the speaker and whether the correspondence covers them. For a comparison of the two observed returns, the editor can use the existing source descriptions. Investigating possible continuations is worth the effort when the intended inference concerns what happens next. Judge any other coverage promised by the publication in turn.
 
-By contrast, a pump-maintenance restatement of an available evidence-use contribution adds nothing if it changes only pump nouns and one example. Omit or merge the restatement, point to the maintained result that already answers the situation, and judge any promised maintenance-framework coverage separately.
 
-A tiger-feeding proposal may instead require manager approval and a laboratory certificate before every ordinary feeding. That proposal changes the feeder's action, but if no safety rule, evidence limit, law, or observed failure warrants the burden for the declared use, reject it or repair it to the smallest warranted check. Distinctness alone does not preserve it.
 
 A result maintained outside the receiving framework may answer the reader's use without becoming part of that framework. In a package-coverage account, count that external result only when the exact result and supplying product, receiving use, practical discovery route, and any material currentness or availability condition are explicit, and say that the result remains external. Otherwise keep the promised family as a gap or omission.
 
@@ -735,6 +733,12 @@ A case, sketch or attempted calculation can reveal a missing relation before the
 When the promised capability is to choose and connect ranges, recover the choice still open to the learner after they received the commission and any help available before they decided. The heading, diagram or table may already identify the holon kinds, the whole and constituents, the level of model abstraction or the link that settles the decision. Credit the reader for the choices their own work supports. Give them the commission and usable information with the promised choices open when testing independent construction. Explain positively how to make those choices and use their connections under C.37.MM:4.1.1. Vary the particular circumstances while keeping the author’s argument available, including a general derivation within a single illustration. Can the reader recover how to choose the ranges, connect them for the same decision and establish where that method works? Evidence of performance on that assignment can then be judged at the reach it actually covers.
 
 When the reader is learning to model a domain, say what the reader must do with the domain's own types. For a transdisciplinary principle, explain which distinction applies to those types, how to recognize the relation and what inference it warrants. For a domain principle, supply the field's own rule and its conditions. If the intended result is a way of working, explain how to select or construct the next operation, what it produces, and which dependent choices to revisit when its grounds change. A single publication may teach all of these. On unfamiliar material, ask the reader to select, relate or revise the local types and use them to reach a result in the recipient's terms. A worked case makes that reasoning inspectable. C.39.WA:4.3 distinguishes the relations used in such inferences.
+
+Read a worked passage aloud as the practitioner. Can they say which actual item they are treating as which kind of thing, and make the decision with it in the same argument? “I’m choosing the duty pump as a subsystem of our cooling station. The user needs 10 m³/h at the outlet. At this duty 2 m³/h returns through the bypass, and those are the only discharge branches. I therefore need a pump that supplies 12 m³/h at the required head and fits the station’s connections.” A pump’s serial number can answer a stores clerk. An explanation for an engineer learning the rule makes explicit why the system boundary changes what to ask. E.7:5 gives a worked change of register. If the argument also crosses composition scales, name the wholes involved and establish what carries from one to the other.
+
+If a sustained course of reading is meant to teach that judgement, return to it in the main explanations when the work changes. An early chapter can treat the pump as a candidate for a specified duty. A later chapter can ask whether a pump’s test can be used to accept delivery at a station outlet. Trace what the test measured and whether a bypass diverts any of the measured discharge before it reaches the outlet. The installation can change which measurement answers the question. Follow the judgement beyond the first worked example and into the conclusion it supports in the later chapter. When learners are also asked to make such a choice, distinguish what the text has demonstrated from what they decide on their own.
+
+Use E.7:4.1 for the inference at each explanatory turn. When the rule asks for a law of composition, identify the subject-matter rule in the argument and use it to obtain the needed result from these constituents. An engineer can then challenge the assumption that makes addition, taking the longer of two durations, or another rule appropriate. Follow that same correspondence into a later explanation in which it changes a choice. If the author names general categories in the introduction and uses only field examples thereafter, the middle of the guide still leaves that reasoning for the reader to construct. C.39.SA:4.3.1 works one decision across equipment, its test method and the work recorded.
 
 When an author uses a case to test an independent choice, identify the choice the prompt leaves open, the sources and help available at that point, and what the learner actually supplied. A problem statement in a brief can support a test of evaluating that formulation. To test formulating the problem, use work in which the learner still had to frame it. An earlier working record can supply that evidence. Apply the same test when the task is to construct a disciplinary model. Inspect which unit, identity criterion, correspondence or decision rule was already given. A worked answer can show how the learner applied it. For independent construction, establish which model choices the learner made and whether the resulting model serves the assigned use. When the learner must also justify those choices, examine the grounds they supplied. If a completed form could be copied, check the result itself and keep attribution open until there is evidence of the learner's work. E.23.CDI:4.2.1 guides the separate decision about how a holder can acquire and demonstrate a capability under its working conditions.
 

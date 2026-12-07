@@ -6,12 +6,12 @@ section_id: "C.30:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__011_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:10 — Rationale"
-line_start: 75712
-line_end: 75721
+line_start: 75709
+line_end: 75718
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,7 +6,7 @@ section_id: "B.5.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:5 — Archetypal Grounding"
@@ -25,7 +25,7 @@ keywords:
 
 A project commissions a temperature recorder for one installation. The earlier specification permits records at whole-minute intervals of one or two minutes. The new specification permits only one-minute intervals and preserves the units, clock and operating conditions. A one-minute record is still eligible. A two-minute record is excluded. For the inquiry about permitted sampling intervals, this is strict refinement. If the recipient asks only whether every hour contains a reading, both specifications give the same answer. Whether the installed recorder met its specification last night requires observations of that recorder.
 
-Suppose a receiving comparison needs to know whether each recorder specification ensures at least one reading in every hour, without deciding between one-minute and two-minute intervals. Reuse the earlier specification as an abstraction of the one-minute specification. Every completion of the latter still satisfies the former, and both permit a completion. The abstract specification retains the hourly conclusion over all its permitted intervals. It no longer entails that the interval is one minute. For an inquiry that distinguishes the intervals this is strict abstraction. For the hourly inquiry the answers remain equivalent.
+Suppose a receiving comparison needs to know whether each recorder specification ensures at least one reading in every hour, without deciding between one-minute and two-minute intervals. We can use the earlier recorder specification as an abstraction of the one-minute specification for this comparison because every completion of the latter satisfies the former and both permit a completion. The abstract specification retains the hourly conclusion over all its permitted intervals. It no longer entails that the interval is one minute. For an inquiry that distinguishes the intervals this is strict abstraction. For the hourly inquiry the answers remain equivalent.
 
 Now consider two recorders required to use the same interval, either one or two minutes. Describing each by its allowed intervals and allowing the settings to vary independently admits the former pairs (1,1) and (2,2), as well as (1,2) and (2,1). For the inquiry about permitted pairs this is a strict abstraction. Each recorder still supplies an hourly reading under either setting. If the recipient must also be sure the intervals match, retain the common setting while leaving its value open. Both comparisons concern the same two recorders. The difference lies in what the models permit.
 

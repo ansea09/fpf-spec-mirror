@@ -6,12 +6,12 @@ section_id: "E.18.NET:1"
 section_title: "Problem frame — intent and first useful result"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__002_problem-frame-intent-and-first-useful-result.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:1 — Problem frame — intent and first useful result"
-line_start: 120622
-line_end: 120674
+line_start: 120697
+line_end: 120755
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -41,7 +41,13 @@ keywords:
 
 Use this pattern when one engineering question depends on two or more independently identified transformation-flow structures, or on nested networks of them, and at least one obtaining relation connects positions across their boundaries. Typical situations include a toolchain that builds another tool, a production system related to the product it helps produce, or an operating flow whose observation returns to a separate development flow.
 
-Start from what the recipient needs to establish across the flows. Work back from the use of a result to the flow that supplies it and any other flow on which that use depends. At a nested boundary, ask whether the exposed result suffices or whether two internal arrangements with that same result could change the answer. Follow the difference only as far as the question requires. Use a shared constraint when it affects what several members can provide together. Then select among the three cases in step 1 and continue with steps 2–5 when the question requires a network.
+Begin with the **structure of the systems that build, equip or develop other systems** when the question is who made the means of production available. A tooling team built a calibration rig. The commissioning team used it to calibrate the two assembly cells, and both cells went on to build gearboxes. The rig returned to the toolroom. It helped equip the cells and entered neither shipped gearbox. A defect found in one cell’s output can lead the tooling team to revise the rig.
+
+When the question depends on a connection between independently identified flows, select a **network of transformation flows**. For example, the cell-commissioning and gearbox-assembly flows can be members. The rig is a participating system. The flow that built it can remain outside this network if the calibration range and availability exposed at its boundary settle the question. If the cell’s adjustment is in question, trace the work inside the commissioning flow. Include the rig-building flow when how the rig was made can change the answer and its connection to commissioning is established. If the rig was instead accepted into stores and commissioning was cancelled before use, the storekeeper’s receipt can establish the handover. If building and stocking are independently identified member flows, the actual handover can connect their positions. A plan to commission the cells gives a possible later use.
+
+In the case where both cells do use the rig, that shared use leaves their mutual order open. For a required precedence, establish what imposes it: one operation may need the other’s output, or a rule may reserve the rig for one cell first. For the actual order, dated work records can show which calibration occurred first even when either order was allowed. For a functional layer, state which contributions the grouping serves. To estimate a delay, find when a result was ready and when the receiving operation could use it. A change sent back for the next rig edition adds a return relation. These creation and use relations supply no absolute level for every creator.
+
+Start from what the recipient needs to establish across the flows. For a handover, trace which result from the supplying flow reached the recipient. For a claim of use, work back from the operation that used the result to the flow that supplied it and any other flow on which that use depended. At a nested boundary, ask whether the exposed result suffices or whether two internal arrangements with that same result could change the answer. Follow the difference only as far as the question requires. Use a shared constraint when it affects what several members can provide together. Then select among the three cases in step 1 and continue with steps 2–5 when the question requires a network.
 
 1. decide whether the case is several valuations of one flow structure, an internal portion of one flow structure, or a network of independent flow structures;
 2. identify each candidate member independently;

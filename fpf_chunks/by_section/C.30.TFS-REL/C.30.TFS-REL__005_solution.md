@@ -6,12 +6,12 @@ section_id: "C.30.TFS-REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.TFS-REL/C.30.TFS-REL__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
   - "C.30.TFS-REL:4 — Solution"
-line_start: 78748
-line_end: 78998
+line_start: 78749
+line_end: 79001
 dependencies:
   - "A.10"
   - "A.15"
@@ -109,6 +109,8 @@ Keep the same three branches used by C.30.ASV:
 - `selectedTransformationFlowStructureRefs` cite E.18 structures, which may organize several independently identified transformations and transfers but are not themselves required effects or actual transformations.
 
 A `FunctionalElementClaim` is a bounded C.2.1 claim about one selected functional structure. Its bearer or candidate-bearer locus, capability, port, allocation, transformation, and correspondence refs retain their direct owners. A graph-shaped expression, path, valuation, required-effect statement, or flow packet is therefore not the functional element by default.
+
+A process engineer can group functions by what they transform: mixing ingredients, converting meter pulses into a volume, or selecting a valve command using that volume. A process-flow view can show the mixture delivered to a filler. A signal-flow view can show the computed volume delivered both to a display and to the control rule. To rely on either connection, identify the producer, the recipient and the material or value that passes. To infer control, establish how that rule can change the command and how it reaches the valve (C.43). Two recipients of the same volume need have no ordering between them. A description of the signal path becomes an input to performed work if, for example, a technician actually uses it to configure that route.
 
 ```text
 FunctionTransformationFlowRelationNote:

@@ -6,12 +6,12 @@ section_id: "E.18.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:4 — Solution"
-line_start: 119840
-line_end: 119951
+line_start: 119913
+line_end: 120026
 dependencies:
   - "A.10"
   - "A.15"
@@ -112,6 +112,8 @@ If the claim publishes a graph, table, equation, diagram, card, or other face, u
 ```
 
 The same visible source may require several records, but each E.18.2 description chooses one described ontic subject branch.
+
+Ask what happens to the expression itself. A paper flowsheet on a wall can describe valve operations. A controller can also interpret an approved, machine-readable flowsheet to dispatch those operations. To change the drawing for a reader, edit its published representation. To change the running sequence, establish which revision the interpreter loads, what its instructions mean and which commands reach the actuators. A rendering can change while those instructions stay identical. An edited instruction can change the executed sequence when it reaches the running system. For an inquiry into that processing, the interpreted flowsheet is an input to another transformation; for an inquiry into what it describes, retain its correspondence with the equipment (E.18:5.1).
 
 A refrigerator principle scheme may include an E.17 publication face, a functional-architecture view, one selected E.18 TFS, a thermodynamic mechanism claim, and an E.18.2 graph or equation description. A network diagram may similarly publish an E.18.2 description of one already selected E.18.NET network.
 

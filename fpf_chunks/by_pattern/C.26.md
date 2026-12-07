@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
-line_start: 68773
-line_end: 69439
+line_start: 68768
+line_end: 69434
 dependencies:
   - "A.10"
   - "A.15"

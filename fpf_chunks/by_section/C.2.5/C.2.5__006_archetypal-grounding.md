@@ -6,12 +6,12 @@ section_id: "C.2.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:5 — Archetypal Grounding"
-line_start: 56616
-line_end: 56622
+line_start: 56607
+line_end: 56613
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,7 +36,7 @@ keywords:
 ### C.2.5:5 - Archetypal Grounding
 **Tell.** Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-**Show (System).** An incident cue can be routed to rollback while remaining reopenable if new evidence arrives.
+**Show (System).** An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
 **Show (Episteme).** A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 

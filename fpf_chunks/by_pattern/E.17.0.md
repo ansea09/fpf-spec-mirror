@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.0.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
-line_start: 113921
-line_end: 114484
+line_start: 114000
+line_end: 114565
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -512,6 +512,8 @@ In this pattern’s Plain wording, `published view` means an already recognized 
 
 Architecture episteme E concerns system T. Maintainability viewpoint episteme P concerns its selected viewpoint-convention structure and states the target-kind, concern, admitted-kind, coverage, and semantic-form rules. E satisfies those fixed rules, so `EpistemeViewpointConformanceRelation(E,P)` obtains and the same E is a `U.View`. No source episteme or A.6.3 viewing is required.
 
+For example, a maintenance team defines P for equipment on skid S2. P requires a keyed table linking every service isolator to the equipment it isolates. The team can use table M as a maintenance view of S2 because M uses the required isolator keys, covers every isolator in the specified scope and links each key to the equipment it isolates. A query that returns every valve name but omits the equipment links cannot answer which valve isolates pump P17. Conformance to P settles what the account shows. To rely on a particular connection on the delivered skid, use evidence for the installed configuration.
+
 #### E.17.0:5.2 - Query output that is not yet a view
 
 A query over source episteme X constructs episteme Y, and A.6.3 records the source-to-Y viewing relation. Y omits a concern component that viewpoint P requires. The construction relation obtains, but conformance does not; Y is not a `U.View` under P. A later repair may create Y2 with different claim content and a new C.2.1 identity.
@@ -530,7 +532,7 @@ View episteme E conforms to P. A web publication uses expression X1 following re
 
 #### E.17.0:5.6 - Cross-view correspondence
 
-A functional view names transformation F and a structural view names module M. A project claim says M realizes F. The shared system EntityOfConcern and aligned diagram positions do not establish realization. Identify F and M, apply the direct realization-relation pattern, then identify an assertion episteme about that occurrence if review needs it. A traceability matrix may represent the assertion and occurrence through an explicit correspondence; C.29 applies when that use requires a mathematical lens. Its cell is not the realization relation.
+A functional view of a temperature recorder requires conversion from Celsius to tenths of a degree, rounded to the nearest integer under the agreed tie rule. A structural view places module M opposite that step. To decide which component realizes the conversion, trace the configured data path and inspect the code of the installed edition. Suppose M takes the Celsius value, performs that conversion and writes the resulting integer to the output field. The engineer can attribute the conversion to M in this configuration. If M forwards the reading unchanged to a separate encoder that performs the conversion, attribute it to that encoder instead. The project can state the supported realization relation and record its grounds in an assertion episteme. A traceability matrix can represent that assertion and its subject through an explicit correspondence; use C.29 when the review needs a mathematical lens.
 
 #### E.17.0:5.7 - When a procedural view also describes a Method
 

@@ -6,12 +6,12 @@ section_id: "A.15.10:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__010_consequences.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:9 — Consequences"
-line_start: 34070
-line_end: 34075
+line_start: 34058
+line_end: 34063
 dependencies:
   - "A.15"
   - "A.15.5"

@@ -6,12 +6,12 @@ section_id: "B.5.SD:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__011_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:10 — Rationale"
-line_start: 53409
-line_end: 53412
+line_start: 53400
+line_end: 53403
 dependencies:
   - "A.3.1"
   - "B.5.RA"

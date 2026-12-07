@@ -6,12 +6,12 @@ section_id: "C.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__006_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:4 — Solution"
-line_start: 61147
-line_end: 61220
+line_start: 61138
+line_end: 61213
 dependencies:
   - "A.1"
   - "A.14"
@@ -58,6 +58,8 @@ To infer a value for the whole from observations of its parts, say how the chara
 In this constructed example, Billet-20 is an identified 20 kg stock. EndPortion-5 is the same material between its left end face and a specified cross-section inside that billet; its mass is 5 kg under the same measurement conditions. The account names both objects, those boundaries and the identity conditions of the stock and portion, so it supports `ProperPortionOf(EndPortion-5, Billet-20)` and the ratio 5/20 = 25%. An AspectOf or integrated ComponentOf claim requires its own relation grounds. If the indicated cross-section is unknown, “5 kg of Billet-20” gives an amount but leaves this particular portion unresolved. After physical separation, inspect the new boundaries and stock identity before carrying the earlier relation into the new state.
 
 The same operation can describe identified report text spanning pages 1–10 of a 120-page edition under fixed pagination. That account establishes the text extent; a claim that those pages form a logical constituent needs its separate content relation. Repagination requires recovering the same text span and recalculating its page measure. The text may remain the same while its page-count account changes.
+
+A spatial course between two landmarks can have a measured stretch from a fork to a gate. The distance between the named boundaries along that course answers the surveyor’s question. A claim about an assembled route requires more. Consider three distinct waymarked legs of a walking tour: entrance to pond, pond to pavilion, pavilion to entrance. At each junction a walker can continue onto the next designated leg. The whole tour is **closed**: following the three designated legs once in the stated directions returns the walker to the starting point. Each of the three individual legs has different start and end points. The arrangement of the legs accounts for closure. All three have lengths, too. Adding lengths under a suitable distance rule can yield the distance walked, but the sum leaves open whether the route closes. If recognizing a holon matters, establish its identity and the other A.1:4.2 conditions, including how the same circuit could form part of a longer marked tour under a rule that permits returning to a junction and continuing. A bounded stretch can be measured before that recognition is settled.
 
 When B.3.5 is elected for the PortionOf assertion, link `tv:groundedBy` to this C.2.1 account and declare `validationMode=axiomatic`. Evidence needed to establish its boundary, mass or other facts remains subject to the receiving assurance question. Without that profile election, the direct relation remains usable under A.14.
 

@@ -6,12 +6,12 @@ section_id: "B.4.1:13"
 section_title: "Worked Route Sets"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__014_worked-route-sets.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:13 — Worked Route Sets"
 line_start: 48262
-line_end: 48289
+line_end: 48283
 dependencies:
   - "A.15"
   - "A.16"
@@ -36,7 +36,7 @@ keywords:
 ### B.4.1:13 - Worked Route Sets
 
 #### B.4.1:13.1 - Multi-route operator case
-An operator is asked what a service-latency alert warrants. The note records a rise after a configuration change. The response-time clause may apply to a particular service and incident window. To compare possible continuations for the recipients, the operator may publish a route set containing:
+An operator is asked what a service-latency alert warrants. As a cue for investigating the delay, the rise recorded after the configuration change warrants asking what caused it. The response-time clause may apply to a particular service and incident window. To compare possible continuations for the recipients, the operator may publish a route set containing:
 
 - `ActionInvitationRoute`,
 - `ProblemAbductionRoute`,
@@ -47,13 +47,7 @@ The investigator would need grounds for explaining the delay. The duty manager w
 Suppose the only question now is whom to notify. The record establishes that the trigger was reached at one of two service desks during the covered window, but leaves the desk unidentified. If the current rule sends alerts from both desks to the same manager, the operator can notify that manager now. If the rules require different recipients and restrict disclosure to the responsible one, the same record leaves the choice open until the desk can be identified or an authorized disposition valid in both cases is found. A commission to publish the continuations for later shifts still requires an available publication. Neither a route choice nor its publication establishes that the notification was sent.
 
 #### B.4.1:13.2 - Inquiry case
-A conceptual mismatch may route simultaneously toward:
-
-- explanatory inquiry,
-- probe design,
-- and later lexical repair.
-
-A published account that retains these routes explains what each could contribute and which question, if any, requires their results together.
+Two service reports use “latency” for different intervals. One measures from submission to reply; the other starts its clock when a worker takes the request. Tell the investigator which timestamps each report used. If the event records are available, subtract the two start times for the same request to recover its queueing time. That may explain the discrepancy without running a new test. A test that records both timestamps can resolve the question for later requests when the old records omit one. The report editor can label the two intervals as soon as their definitions are known.
 
 #### B.4.1:13.3 - Invalid jump
 It is invalid to treat a routed cue set as if it were a hypothesis, a gate, or a work plan. The route account records candidate continuations; the subject pattern governs the downstream result.

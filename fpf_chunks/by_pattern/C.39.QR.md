@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 87846
-line_end: 88096
+line_start: 87855
+line_end: 88101
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -167,11 +167,7 @@ For recovery after interruption, A.15.10 returns the purpose, operative method, 
 
 #### C.39.QR:5.1 - A field question receives a true calculation
 
-An assignment asks for an account of mathematics and an appraisal of its completeness. The contribution is a correct multiplication. Its membership in mathematics and correctness support conclusions about that calculation. The required field account has a different subject and adequacy criterion.
-
-Recover the intended reader and depth, then develop an account of relevant mathematical objects, questions, forms of construction and proof, and relations among branches. The multiplication can illustrate part of that account. C.39.WA supplies the constructive return from the missing organization to an explanation. A review of the calculation remains useful within its scope while the broader assignment continues.
-
-If the original request instead asked only for the multiplication, its correct answer can finish the work. The difference lies in the governing question. The same content has different adequacy in the two assignments.
+A checked multiplication answers a request for that calculation. In an introduction to mathematics it can illustrate a relation the reader is to learn. To judge the introduction, recover its reader and the questions it should equip that reader to answer, then examine the explanations that connect the examples. C.39.WA develops this editorial use.
 
 #### C.39.QR:5.2 - An aggregate estimate leaves operating coverage open
 

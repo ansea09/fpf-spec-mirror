@@ -6,12 +6,12 @@ section_id: "A.14:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__008_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:7 — Archetypal Grounding"
-line_start: 29725
-line_end: 29735
+line_start: 29711
+line_end: 29721
 dependencies:
   - "A.1"
   - "A.15"
@@ -57,8 +57,8 @@ keywords:
 | Relation | Physical or engineering-design example | Text, publication, or episteme example or boundary |
 | --- | --- | --- |
 | **PortionOf** | 50 L from the 200 L fuel stock in Tank-A, under one volume measure and its stated conditions. | Text on pages 1–10 of one 120-page expression under fixed pagination, with the text span and whole independently established as holons. Token count is a separate measure. |
-| **ComponentOf** | Impeller ComponentOf PumpUnit. | The printed region occupied by Figure 2, independently identified as a physical part of the poster. |
-| **ConstituentOf** | Control law ConstituentOf Controller Design. | Lemma A ConstituentOf Theorem Proof. |
+| **ComponentOf** | Impeller I37 is a component of Pump #37 because it is coupled to the shaft inside the casing and moves water through the assembled pump. A matching impeller on the shelf is a spare for this pump. | The printed region occupied by Figure 2, independently identified as a physical part of the poster. |
+| **ConstituentOf** | In this controller’s design model, the specified speed-correction law maps measured speed error to the drive command. The law is a constituent of the model because its command derivation incorporates that mapping. To establish what the installed controller calculated, identify the implementation and inputs it actually used. | In this proof that `n(n+1)` is even for every integer `n`, the first step establishes the local lemma that one of two consecutive integers is even. The final step uses that lemma to show that their product is even. The lemma as established here is a constituent of this proof. |
 | **AspectOf** | ThermalEnvelope-7 AspectOf Reactor-7 under the thermal-boundary rule; `A.14:5.3` shows the bearer, enclosure, occurrence, identity, preservation, and ending conditions. | A selected view, concern, heading, or projection of an episteme is not AspectOf. Use this relation only if a bearer-dependent structural aspect, facet rule, occurrence, and aspect identity are independently established. |
 | **PhaseOf** | PumpUnit-3 before calibration, with the same holon identity. | One unchanged theorem episteme restricted to a proper interval while its C.2.1 identity remains fixed. |
 | **Collection belonging** | “Vehicle 12 belongs to Fleet North under its registration rule.” The rule supplies beginning, ending, recurrence and history; the claim establishes neither holonhood nor parthood. | The same discipline applies to collections of epistemes. A listing establishes belonging only when the collection's rule makes that act constitutive and its conditions hold. |

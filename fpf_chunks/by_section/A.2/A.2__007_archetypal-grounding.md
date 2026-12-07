@@ -6,12 +6,12 @@ section_id: "A.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__007_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:5 — Archetypal Grounding"
-line_start: 4855
-line_end: 4951
+line_start: 4867
+line_end: 4963
 dependencies:
   - "A.1"
   - "A.15"
@@ -108,7 +108,7 @@ The assignment proves neither circulation capability over every operating region
 
 #### A.2:5.3 - A Standard Used in Design Work
 
-An engineering team uses RFC 9110 while designing an HTTP service. Keep these claims separate:
+An engineering team uses RFC 9110 to design an HTTP service. For instance, the designers choose a 204 response when a request has succeeded and the service has no response content to send. The rule in the RFC supplies the meaning of 204; the appointed team makes the design choice. Follow that distinction through the case:
 
 1. `DesignTeam-2` independently counts under `ProtocolDesignerSystemRole` in the current slice when its signature criterion is satisfied.
 2. For this hypothetical assignment-bound case, suppose the practice has declared `ProtocolDesignSystemRoleAssignment` under `U.SystemRoleAssignment` according to A.2.1, and `DesignAssignment-1` is one obtaining occurrence with holder `DesignTeam-2` and assigned kind `ProtocolDesignerSystemRole`.

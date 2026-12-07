@@ -6,12 +6,12 @@ section_id: "B.5.SD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__006_archetypal-grounding.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:5 — Archetypal Grounding"
-line_start: 53348
-line_end: 53375
+line_start: 53339
+line_end: 53366
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -34,7 +34,7 @@ The reviewer can now answer the question about the evidence in hand. It supports
 
 Now remove the lab window. The account exposes the dependent test and decision. The group revisits the narrower claim, another provider or a later release; it does not preserve an unavailable test by leaving it in the minutes. The component results remain useful for the claims they support.
 
-Suppose instead that a C6 result had established the required joint behaviour. A qualified comparison showing that C7 preserves the configuration and conditions on which that result depends can settle the review from existing evidence. A comparison covering only the tested module settles the transfer of that module's result.
+Suppose instead that a C6 result had established the required joint behaviour. The earlier joint test can serve as evidence for C7 if a qualified comparison shows that C7 preserves the configuration and load conditions on which the tested behaviour depended. A comparison confined to the tested module can justify reuse of a result about that module if it establishes that the conditions supporting that result still hold. A joint test can depend on another module or its interface even when the tested module itself is unchanged.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 

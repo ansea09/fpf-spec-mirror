@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.8.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
-line_start: 57131
-line_end: 57388
+line_start: 57122
+line_end: 57379
 dependencies:
   - "A.17"
   - "A.18"
@@ -169,7 +169,7 @@ E.23.CDI:4.2.1 uses the Method-relative profile to choose learning or provision 
 
 #### C.2.8:5.1 - Architecture account in prose and a diagram
 
-A service account states:
+For a service engineer tracing dependencies, does adding a diagram make the same four architecture claims easier to recover? Compare the expressions against what the engineer must recover. The prose states:
 
 > The API returns “stored” only after the Store confirms a durable write. Reports read a Replica updated from Store and may lag by five minutes. A synchronous report query to Store was rejected because report bursts must not delay request writes. If required report freshness becomes one second, reconsider the replica update design.
 

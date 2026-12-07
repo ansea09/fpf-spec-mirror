@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__013_sota-echoing.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:11 — SoTA-Echoing"
-line_start: 11465
-line_end: 11473
+line_start: 11477
+line_end: 11485
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

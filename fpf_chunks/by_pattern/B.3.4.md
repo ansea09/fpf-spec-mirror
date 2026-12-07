@@ -6,7 +6,7 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.4.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
 line_start: 47343
@@ -108,7 +108,7 @@ A dashboard should distinguish a review due, a defeated premise and a restricted
 
 #### B.3.4:4.6 - Worked cases: the same age, different decisions
 
-**Bridge.** An earlier structural assessment supports a specified load envelope, conditional on its stated condition and inspection regime. For an unchanged limited use, available load and condition information and satisfied required inspections can preserve that support. The assessment's age alone adds no repeat assessment.
+**Bridge.** An earlier structural assessment supports a specified load envelope, conditional on its stated condition and inspection regime. We can use the earlier report as evidence for this crossing when the load remains within the assessed envelope, the relevant bridge conditions still hold and the required inspections are current. The assessment's age alone adds no repeat assessment.
 
 In the paired case, proposed traffic exceeds the assessed envelope. The earlier report alone leaves support for that traffic open. Check for another applicable assessment or a sufficient bound. If none decides the question, restrict the supported use or obtain the assessment the proposed load requires. Evidence that a proposed load is unsafe can settle a refusal.
 

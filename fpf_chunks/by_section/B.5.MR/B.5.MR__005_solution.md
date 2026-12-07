@@ -6,11 +6,11 @@ section_id: "B.5.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:4 — Solution"
-line_start: 51013
+line_start: 51009
 line_end: 51080
 dependencies:
   - "B.1"
@@ -53,6 +53,8 @@ Identify what the next decision needs determined: a value, a construction choice
 
 An added assertion can repeat what already follows. For that inquiry the two models then admit the same answers. If the new model admits a previously excluded answer or contradicts an earlier assertion, identify what changed and reconsider the claim of refinement.
 
+A reviewer can establish that the present account answers one question and leaves another open without knowing what caused the observed outcome. For example, a certified stock total determines the quantity owned at close of business. Two distributions of that stock among branches, both compatible with that total, can allow different quantities to be issued at a named branch today. Derive the field to inspect from how issue works there: a crate must be at that branch and available at collection time. The two permissible distributions establish the limit of the total as evidence for issue. Finding out where the crates actually went takes evidence about their movements. See C.39.SA:4.
+
 ##### B.5.MR:4.2.2 - Construct or select an abstraction
 
 Start from the conclusion the recipient must draw or the choice they must make. Try releasing a determination in the starting model. What additional completion would this admit, and could it change that conclusion or the grounds the recipient has to give? When the model describes several parts, try varying their arrangement while keeping the proposed facts about each part. Retain a relation between them if it rules out a joint possibility that would change the answer. Construct an abstraction from the determinations still needed, or select one whose assertions preserve them.
@@ -64,6 +66,8 @@ Several abstractions can serve different inquiries about the same starting model
 #### B.5.MR:4.3 - Read the levels of model abstraction and refinement
 
 Read **L0 → L4 as levels of model abstraction** and **L4 → L0 as levels of model refinement**. Both names describe one order. A more concrete model preserves the earlier assertions and rules out an answer the more abstract model allowed. Abstracting a model or refining a model is the work of constructing or selecting the model on the chosen side of that comparison. In a chain of applications the five names below identify what each model specifies.
+
+To show this reasoning in use, keep the field objects in the claim as you give their model a more general role. “I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both. If it takes their entire contents before anything leaves, every distribution with a total of 6.4 units needs 6.4 free units. For a transfer from the first buffer alone, distributions with that same total can send different amounts, so the total no longer determines the actual shipment.” The map from a pair of amounts to their sum defines exactly which distributions the abstract model identifies. Adding the amounts in the model leaves the material where it is. The total still supplies an upper bound for a transfer from the first buffer. MMP.Reference:4.1 develops this distinction under its stated transfer conditions.
 
 | Level, from more abstract towards more concrete models | What the model specifies |
 | --- | --- |

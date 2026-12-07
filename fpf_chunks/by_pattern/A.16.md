@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
-line_start: 34974
-line_end: 35210
+line_start: 34962
+line_end: 35198
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -196,11 +196,11 @@ A.16 defines move admissibility and A.16.0 packages the trajectory account. A gr
 
 #### A.16:5.1 - Incident-control line
 
-An operator alert about a production disturbance may follow `notice -> stabilize -> route -> operationalize`, then `reopen` when counter-evidence arrives. The alert need not become an anomaly or requirement immediately. Each step names the form and next pattern; any dated response Work remains a separate claim.
+A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. Preserve the first reading with its time, bearing and unit. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-An inquiry cue about a model-versus-observation discrepancy may follow `notice -> stabilize -> route -> projection -> formalize`. If the framing over-commits while anchors remain unstable, continue with `reopen -> sketchBackoff -> respecify`, retaining the witnesses and withdrawing only the unsupported closure.
+Two vibration spectra each show a peak at 50 Hz. The analyst proposes that the peak follows the shaft once per revolution. To examine that interpretation, recover the shaft speed recorded during each measurement. The tachometer gives 25 revolutions per second in the first run and 50 in the second. The peak matched the once-per-revolution frequency in the second run only. Withdraw the proposed explanation for the two runs together, retain the spectra and speed records, and investigate why the 50 Hz component persisted when shaft speed changed.
 
 #### A.16:5.3 - Three identity cases in one line
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.1.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "E.5.1 — DevOps Lexical Firewall"
-line_start: 102790
-line_end: 102871
+line_start: 102831
+line_end: 102912
 dependencies:
   - "E.5"
 keywords:

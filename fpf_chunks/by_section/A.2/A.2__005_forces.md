@@ -6,12 +6,12 @@ section_id: "A.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__005_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:3 — Forces"
-line_start: 4704
-line_end: 4714
+line_start: 4716
+line_end: 4726
 dependencies:
   - "A.1"
   - "A.15"

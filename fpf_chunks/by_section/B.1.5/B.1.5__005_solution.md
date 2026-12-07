@@ -6,12 +6,12 @@ section_id: "B.1.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__005_solution.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:4 — Solution"
-line_start: 44043
-line_end: 44269
+line_start: 44033
+line_end: 44261
 dependencies:
   - "A.1"
   - "A.15"
@@ -114,6 +114,8 @@ An apparent step can be:
 - quoted wording that does not yet carry a method claim.
 
 Only an independently identified `U.Method` can be a method part; keep the other objects under their patterns.
+
+A peer explanation can keep the method names and their roles together. “Sampling is a **submethod of our delivery-acceptance method** on the branch whose procedure calls for us to select locations and draw samples from this lot. The acceptance decision on this branch uses their measured quality. Within sampling, selecting the sample locations is itself a **submethod**. Its result tells the sampler which parts of this lot to test. If selection covers only the accessible edge, even an accurate edge measurement needs a separate ground to support acceptance of the whole lot.” General acceptance can admit a supplier’s existing test result instead. The relationship between these Methods says what the design admits. The actions performed for a particular delivery are established from the work. If the author calls sample specification and sample collection *layers*, ask what result one supplies to the other and which methods each grouping contains.
 
 B.1.5 governs `MethodPartOfRelation`, expressed in Plain register as `methodPartOf(partMethod, wholeMethod)`. Both participants are `U.Method` values already identified under A.3.1. The predicate obtains exactly when the whole Method's stable construction rule names the part Method as a required contributor or as an admitted alternative for a required contribution, and that contribution participates in the whole's reusable action. It establishes neither A.14 structural-component parthood, a work part, nor a transformation part.
 

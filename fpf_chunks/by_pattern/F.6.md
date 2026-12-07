@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.6.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
-line_start: 129197
-line_end: 129585
+line_start: 129280
+line_end: 129670
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -285,6 +285,8 @@ The combined basis is not an A.15.1 membership test. A missing F.6 relation alon
 ### F.6:7 - Archetypal Grounding
 
 #### F.6:7.1 - Robot Inspection
+
+Use the inspection to distinguish who acted from the assignment under which that particular work was performed. Matching the robot and the shift locates candidate assignments. Here the case specifies which assignment governed the inspection. In another case, the work instruction, a record of the inspection or other evidence may establish that connection.
 
 `MaintenanceInspectionAssignment` is a declared species under `U.SystemRoleAssignment`. Its participants include a `HolderSystemSlot` for the assigned System and a local `AssignedSystemRoleKindSlot` whose value is an `InspectorSystemRole`. Its rule applies within the Plant A maintenance scheme and says that the fixed holder is assigned under that kind to supply the inspection contribution; one occurrence is the maximal uninterrupted interval for which that rule stays true for the same participants.
 

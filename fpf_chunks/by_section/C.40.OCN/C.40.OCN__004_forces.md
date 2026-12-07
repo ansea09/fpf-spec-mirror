@@ -6,12 +6,12 @@ section_id: "C.40.OCN:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__004_forces.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:3 — Forces"
-line_start: 91498
-line_end: 91507
+line_start: 91527
+line_end: 91536
 dependencies:
   - "A.15.9"
   - "C.11"

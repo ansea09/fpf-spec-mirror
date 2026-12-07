@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__012_rationale.md"
-commit_sha: "0a13b46a0f800947fd95a75eddc1ef61aa4c6947"
+commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:10 — Rationale"
-line_start: 11661
-line_end: 11666
+line_start: 11673
+line_end: 11678
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
