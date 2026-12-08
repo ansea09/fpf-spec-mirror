@@ -6,12 +6,12 @@ section_id: "C.22:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__001_intro.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:intro — Intro"
-line_start: 65834
-line_end: 65846
+line_start: 65865
+line_end: 65877
 dependencies:
   - "A.6.0"
   - "C.16"

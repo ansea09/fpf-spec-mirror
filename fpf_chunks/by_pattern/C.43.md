@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 95806
-line_end: 96351
+line_start: 95850
+line_end: 96397
 dependencies:
   - "A.12"
   - "C.11"
@@ -141,7 +141,7 @@ Apply **C.29** when a mathematical representation's choice, transfer or supporte
 
 ##### C.43:4.1.4 - Recover the control claim behind the field wording
 
-Read *control*, *management*, *regulation*, *governance* or *steering* in the claim where it is used. First identify what is being discussed: a field of practice, its methods, the people doing the work, an arrangement, an intervention, a power to decide, or information about the result.
+Read *control*, *management*, *regulation*, *governance* or *steering* in the claim where it is used. First identify what is being discussed: a field of practice, its methods, the participants doing the work, an arrangement, an intervention, a power to decide, or information about the result.
 
 Then recover the subject being influenced, the condition or change at issue, the available information and means, and how they determine what happens. Preserve the established field name while making this relationship explicit.
 
@@ -220,7 +220,7 @@ At the pumping station a pressure gauge has a **sampling interval** of 100 ms (1
 
 A two-second pressure time constant, if supported by a first-order model in this operating mode, describes how the pressure responds to a change in input. To specify settling time, say when the change starts and how close to the final pressure the response must come and stay.
 
-The effects of control can also change its future means. A command can reserve a resource, teach another participant a response, alter an incentive or expose a vulnerable interface. Include a strategic response by another participant when it can alter the assumed action-to-result relation. A participant's agreement to a proposal and their subsequent performance need explanation; neither is supplied by treating the person as a technical actuator.
+The effects of control can also change its future means. A command can reserve a resource, teach another participant a response, alter an incentive or expose a vulnerable interface. Include a strategic response by another participant when it can alter the assumed action-to-result relation. For a participant that can decide whether to accept a proposal, establish both its agreement and its subsequent performance. A command issued to that participant establishes neither.
 
 When unauthorized intervention is a credible influence, identify which observations, selection rules, commands, resources or recovery mechanisms it could change. Compare protection by its effect on useful control as well as on the unwanted influence. Restricting access can also remove a necessary observation or delay an authorized response.
 
@@ -438,6 +438,8 @@ Consider a constructed case. A team produces sound diagnoses with one expert's h
 The recommender recovers the connection: the team can calculate and can obtain a judgement about a failed assumption from the expert today. To secure that judgement after the expert leaves, establish who must then make it and what help will still be available. It constructs three proposals to examine against the team’s aims and commitments. Continue buying qualified diagnosis as a service; practise contrasting cases and receive feedback on the missing judgement; or change the working Method so ordinary cases are handled locally and exceptional cases obtain a reserved expert contribution.
 
 Continuing the service can secure delivery if another qualified contributor will be available when needed. Under the practice proposal the team tries contrasting cases and receives feedback. For a claim about its resulting capability, examine a judgement it makes with the support permitted after the expert leaves. The third proposes a different Method for handling ordinary cases and securing help with exceptions. A combination can protect current delivery while development proceeds.
+
+For the practice proposal, begin with expert feedback on the distinction the team has missed. Later give the team a new request among ordinary cases at a time when help would usually be available, then on a later occasion under the support conditions expected after the expert leaves. Leave the need to examine an assumption for them to recognize. Observe which relation they expect to hold, which observations could distinguish its failure from an error in calculation, and which conclusion follows from the findings. A case announced as “find the failed assumption” can show how the team investigates a named difficulty.
 
 Compare the alternatives from the team's present repertoire and commitments. Practice consumes time that could deliver existing work; the expert must have time to give the proposed feedback; continuing external help remains part of the result where required. Choose the combination only if its additional attainable capability and future uses warrant that burden. An AI assistant can supply contrasts or perform calculation, but the comparison asks which consequential judgement the resulting team can obtain and under what continuing help.
 

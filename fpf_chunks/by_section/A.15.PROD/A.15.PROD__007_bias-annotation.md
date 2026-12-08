@@ -6,12 +6,12 @@ section_id: "A.15.PROD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:6 — Bias-Annotation"
-line_start: 34833
-line_end: 34846
+line_start: 34847
+line_end: 34860
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__002_use-this-when.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:0 — Use this when"
-line_start: 8870
-line_end: 8885
+line_start: 8881
+line_end: 8896
 dependencies:
   - "A.10"
   - "A.13"

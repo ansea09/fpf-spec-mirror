@@ -6,12 +6,12 @@ section_id: "A.1.1:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__002_practitioner-entry.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:0 — Practitioner entry"
-line_start: 3155
-line_end: 3197
+line_start: 3156
+line_end: 3198
 dependencies:
   - "A.1"
   - "A.14"
@@ -39,7 +39,7 @@ keywords:
 
 ### A.1.1:0 - Practitioner entry
 
-**Working reader and current decision.** This pattern is for a domain architect, systems engineer, or service owner deciding whether several facts about one model must be treated together for the next engineering move. The reader starts from that decision—change scope, release scope, ownership boundary, integration boundary, or whether two uses belong together—not from a team name, repository, diagram, or the word *context*.
+**Working reader and current decision.** Use this pattern when deciding whether to treat several facts about one model together. What is the model applicable to, who actually uses it under which assignment, and which expressions still agree with it? A decision about one use can depend on just one of those facts. A decision about changing the model, releasing a new expression, assigning ownership or coordinating different uses can depend on how they fit together. Start with the difference that could change your decision.
 
 **Governed object in plain language.** A.1.1 governs the selected organization of where one model applies, how it is actually used in assigned Work, and whether concrete expressions still agree with it. The Tech name is `BoundedModelUseStructure`; the familiar Plain retrieval name is **bounded context**. It is a `U.Structure`, not a container for systems, teams, Work, documents, or publications.
 

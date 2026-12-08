@@ -6,12 +6,12 @@ section_id: "A.5:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.5/A.5__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
   - "A.5:1 — Problem frame"
-line_start: 14223
-line_end: 14226
+line_start: 14234
+line_end: 14237
 dependencies:
 keywords:
   - "FPF architecture"
@@ -24,5 +24,5 @@ keywords:
 
 ### A.5:1 - Problem frame
 
-A second team wants to reuse a water-loop cooling calculation for an oil installation. Which part of the calculation belongs in the shared Kernel, and which assumptions can the second team use?
+When two practices want to reuse a declaration, separate the distinction they can share from the laws or parameter values that hold only under local conditions. Which part can each practice import, and what must it establish for itself? Consider a second team adapting a water-loop cooling calculation to an oil installation.
 

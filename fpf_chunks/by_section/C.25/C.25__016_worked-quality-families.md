@@ -6,12 +6,12 @@ section_id: "C.25:15"
 section_title: "Worked Quality Families"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__016_worked-quality-families.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:15 — Worked Quality Families"
-line_start: 68585
-line_end: 68632
+line_start: 68616
+line_end: 68663
 dependencies:
   - "A.15"
   - "A.18"
@@ -49,7 +49,7 @@ The bundle form makes it possible to distinguish "the measurement fell short" fr
 
 #### C.25:15.2 - Resilience family
 
-Resilience is almost never one scalar. It commonly binds together:
+Suppose the service owner needs to know whether one restoration met the promised time. Identify the service interruption, the agreed start and end events and the time limit. Their timestamps can settle that question. If the promise also specifies which data must be recovered, a timely restart from yesterday's data may still fail it. Read the promise to determine which of these contributors belong in the broader claim:
 
 - disruption scenario scope,
 - observed restoration measures, such as mean time to restore under a declared observation protocol, and the recovered data point,

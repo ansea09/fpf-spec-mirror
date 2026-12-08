@@ -6,12 +6,12 @@ section_id: "E.16:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__004_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:3 — Forces"
-line_start: 113731
-line_end: 113747
+line_start: 113776
+line_end: 113792
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,7 +56,7 @@ keywords:
 | **Creativity vs Safety**       | Exploration autonomy vs hard constraints and override duties             |
 | **Locality vs Comparability**  | A budget stays bound to its claim, working situation, scope, window, policy, and override rule. A scheduled action check uses the actual holders, assignments and authority. A Work reference appears only when performance independently qualifies under A.15.1. |
 | **Simplicity vs Auditability** | Lightweight authoring vs ledger‑grade evidence                           |
-| **Autonomy vs SoD**            | Helpful self‑action vs separation‑of‑duties and human‑in‑the‑loop points |
+| **Autonomy vs SoD**            | Useful delegated action, separation of duties and the points where a particular decision must return to its authorized holder |
 
 #### E.16:3.1 - Bias-Annotation
 

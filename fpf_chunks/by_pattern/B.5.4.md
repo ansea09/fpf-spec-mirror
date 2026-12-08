@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 52867
-line_end: 52997
+line_start: 52884
+line_end: 53014
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -65,7 +65,7 @@ To judge what a reader can do, recover which choice the work left to them. A rea
 
 #### B.5.4:5.1 - Glare from water
 
-You want to reduce glare in an image. Identify air, water, an interface patch, incoming light and the direction from that patch to the camera. Draw the local normal and incidence plane.
+You want to reduce the reflected glare in a photograph of water using a polarizing filter. What could make the filter transmit less of the light from the bright patch? The filter distinguishes polarization directions. To find the polarization of the reflected light, trace the light reaching the camera back to that patch. The reflection rule uses the incident direction and the orientation of the reflecting surface there. Identify the air–water interface, draw its local normal and use the incoming ray and that normal to locate the incidence plane. Check the direction from the patch to the camera against the reflected ray.
 
 For unpolarized illumination of a smooth dielectric interface at Brewster incidence, reflected light is polarized perpendicular to that plane. To minimize the reflection from that patch, turn the camera filter’s pass axis perpendicular to the reflected polarization. This is the domain relation supplied by [Feynman, I.33, §33-4](https://www.feynmanlectures.caltech.edu/I_33.html#Ch33-S4).
 

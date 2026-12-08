@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.10.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
-line_start: 141523
-line_end: 141938
+line_start: 141566
+line_end: 141981
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -372,7 +372,7 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 
 ##### G.10:4.7.1 - Worked publication slice
 
-Use the pump planner’s question in §7: which methods may I schedule? The two selected methods may be scheduled as alternatives; a third archived trial may be inspected. The fields below state which result the reader is looking at and link it to the supporting collection.
+The planner in §7 needs to distinguish the methods returned for this task from trials that the review merely reports. Which candidates did the selector admit, and which collection supplied them? Publish the two alternatives as the shortlist and link it to its supporting collection. The third method appears there as an archived trial. This gives the planner the candidates to consider when scheduling the work.
 
 - If the visible surface is one tradition front under the declared `Q`, publish `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, and identify the palette it was derived from with `basePaletteRef=SoTAPaletteDescriptionId`. Publish `selectorOutcomeKind` only when a G.5 selector outcome is also shipped, and `setResultFamily` only for its `SetResultOutcome` branch.
 - If one shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.
@@ -417,9 +417,9 @@ A team working within a CG-Frame ships QD archive results (for example, from MAP
 **Episteme‑plane (synthesis shipping).**
 A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method records score entries and one records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. To hear an improvised note the singer adds to the written part, choose the room recording and check where to place the microphone so it picks up the singer.
 
-A team working within a CG‑Frame ships a pluralistic set of admissible methods supported by a literature review and synthesis pack. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
+To make a review of this kind useful in another rehearsal, publish which methods were admitted and what each can preserve. Score entry and a room recording remain options for documenting the rehearsal even though only the recording serves the manager’s immediate listening purpose. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
 
-For the G.5 pump review, name the two methods the selector actually returned: ThresholdTrendReview and SpectralResidualReview. Both meet the 24-hour series and 30-minute review constraints, and the comparison supplies no order between them. A receiving planner can use this two-member result as an unordered shortlist and choose either eligible method. An archived trial of a third method can travel in the same pack as supporting material. Its presence in the archive gives the planner grounds to inspect the trial, not to schedule that method as an eligible alternative. To require two methods together, recover an actual joint-use decision.
+For the G.5 pump review, name the two methods the selector actually returned: ThresholdTrendReview and SpectralResidualReview. Both meet the 24-hour series and 30-minute review constraints, and the comparison supplies no order between them. This answers the planner’s question about eligibility. If the planner is to assign a method to Friday’s job, check which eligible method can be provided in the available slot and apply any agreed choice rule. Either can be selected if both fit and the choice is entrusted to the planner. An archived trial of a third method can travel in the same pack as supporting material. Readers can inspect the trial there. To offer that method for the job, establish that it also meets the applicable selection rule. To require two methods together, recover an actual joint-use decision.
 
 ### G.10:8 - Conformance checklist (CC‑G10)
 

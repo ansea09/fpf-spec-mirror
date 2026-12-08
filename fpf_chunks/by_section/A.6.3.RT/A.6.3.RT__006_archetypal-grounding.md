@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:5 — Archetypal grounding"
-line_start: 19713
-line_end: 19830
+line_start: 19721
+line_end: 19838
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -77,7 +77,7 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 #### A.6.3.RT:5.2 - Positive later-specific table-to-diagram occurrence
 
-For this identity-and-obtaining illustration, take the stated endpoint, scheme, model-use, Work and binding facts as hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
+What would establish that someone actually turned a particular table into the particular diagram before you? Matching connection claims can establish agreement even when two people prepared the representations independently. To establish the transition, identify the work that used this table to produce this diagram and relate the two ways of reading the connections for the intended use. The endpoint, scheme, model-use, Work and binding facts below are hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
 
 Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
 

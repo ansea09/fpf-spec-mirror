@@ -6,12 +6,12 @@ section_id: "G.8:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__014_relations.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:13 — Relations"
-line_start: 140922
-line_end: 140928
+line_start: 140965
+line_end: 140971
 dependencies:
   - "A.10"
   - "A.21"

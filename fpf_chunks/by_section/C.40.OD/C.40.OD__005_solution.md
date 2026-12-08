@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 93722
-line_end: 93893
+line_start: 93765
+line_end: 93936
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -87,7 +87,7 @@ When existing contributors cannot perform the required work, identify which Syst
 
 The same performer can deliver a service, develop its Method and help another performer use it. These are distinct Work contributions without necessarily being distinct positions or organizational units. Compare their joint demand against capacity. Likewise, a research result can have its own scientific purpose while contributing to a product direction; the product does not become its only justification.
 
-Embed the development undertaking in the surrounding activity. Preserve the ordinary results that cannot be displaced, identify what each development alternative would displace, and settle that choice with the resource owner. A project boundary, a Method boundary and an organizational boundary answer different questions. A residence coordinator can develop a way of running programmes and also run current cohorts; drawing two project branches has not doubled that person's available time.
+Embed the development undertaking in the surrounding activity. Preserve the ordinary results that cannot be displaced, identify what each development alternative would displace, and settle that choice with the resource owner. A project boundary, a Method boundary and an organizational boundary answer different questions. A residence coordinator can develop a way of running programmes and also run current cohorts; both project branches draw on the same coordinator's available time.
 
 #### C.40.OD:4.5 - Use and vary the connected description
 

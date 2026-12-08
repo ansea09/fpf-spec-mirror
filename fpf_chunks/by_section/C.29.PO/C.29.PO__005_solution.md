@@ -6,12 +6,12 @@ section_id: "C.29.PO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:4 — Solution"
-line_start: 74903
-line_end: 74989
+line_start: 74936
+line_end: 75022
 dependencies:
   - "A.18"
   - "A.19"
@@ -75,7 +75,7 @@ Keep an established name when its meaning is clear in the discipline. The exampl
 
 Use this when you are writing an explanation or instruction that moves among hierarchies, stacks, tiers or other ordered structures. An engineer familiar with each one may still change the wrong thing after reading “move down a level”. What must the reader locate, change or explain? When a familiar local name already identifies the intended action, use it.
 
-**Name the structure and read one link aloud.** Start with what the claim is about. If a technician changes how two circuits use a shared exchanger, the installation can change. If a drafter separates their overlapping lines, the diagram becomes easier to read. Give the kinds of participants, their relation and the consequence of its direction. “This subsystem is part of that system”, “this layer supplies a service to that layer” and “this description refines that one under the same interpretation” license different moves. A stack of cards has a top. A stack of protocols can have alternative providers for one service. A list of products called a technology stack may give no order at all. If information also flows back, say which relation the order concerns. When A depends on B and B depends on A in the very same sense, that dependency has a cycle. The author can describe the two dependencies and their participants without assigning them different ordered ranks.
+**Name the structure and state what one directed link means.** Start with what the claim is about. If a technician changes how two circuits use a shared exchanger, the installation can change. If a drafter separates their overlapping lines, the diagram becomes easier to read. Give the kinds of participants, their relation and the consequence of its direction. “This subsystem is part of that system”, “this layer supplies a service to that layer” and “this description refines that one under the same interpretation” license different moves. A stack of cards has a top. A stack of protocols can have alternative providers for one service. A list of products called a technology stack may give no order at all. If information also flows back, say which relation the order concerns. When A depends on B and B depends on A in the very same sense, that dependency has a cycle. The author can describe the two dependencies and their participants without assigning them different ordered ranks.
 
 **Say what the name picks out.** An author needs several different sentences about the same structure.
 

@@ -6,12 +6,12 @@ section_id: "E.17.EFP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__001_intro.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:intro — Intro"
-line_start: 116050
-line_end: 116124
+line_start: 116095
+line_end: 116169
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,7 +75,7 @@ The note names a source-to-target relation when the text expresses a separately 
 
 **Lower-burden ordinary branch.** First try a source locator plus one sentence naming the allowed reader help and blocked stronger use. If that resolves an ordinary case, do not instantiate EFP. When class ambiguity still changes the next action, use the compact EFP result without a fuller field block.
 
-**Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect a person’s or team’s status, or be cited as evidence, approval, engineering justification, gate, or release reliance.
+**Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
 **Stop condition.** Stop before EFP when the simpler source-linked boundary sentence performs the task. After EFP is triggered, stop when the class, bounded/blocked use, and reopen condition settle the next action. Add no field or check that does not change it.
 

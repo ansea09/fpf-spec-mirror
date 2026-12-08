@@ -6,12 +6,12 @@ section_id: "B.5.2.0:0"
 section_title: "Question, account and publication form"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__002_question-account-and-publication-form.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:0 — Question, account and publication form"
-line_start: 52352
-line_end: 52355
+line_start: 52369
+line_end: 52372
 dependencies:
   - "A.16"
   - "A.16.0"

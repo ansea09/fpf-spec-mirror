@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.15.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
-line_start: 113456
-line_end: 113708
+line_start: 113501
+line_end: 113753
 dependencies:
   - "C.18"
   - "C.19"
@@ -175,7 +175,7 @@ Schedule a living refresh only for a high-value claim likely to change and only 
 
 ### E.15:5 - Archetypal Grounding
 
-**Tell.** Change the smallest semantic unit that solves the problem, but judge continuity at the scale where a reader or consumer could be harmed.
+Change the smallest semantic unit that solves the problem, but judge continuity at the scale where a reader or consumer could be harmed.
 
 #### E.15:5.1 - Typo with no semantic reach
 

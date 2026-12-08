@@ -6,12 +6,12 @@ section_id: "G.13:6"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:6 — Archetypal grounding"
-line_start: 142980
-line_end: 142994
+line_start: 143023
+line_end: 143037
 dependencies:
   - "A.18"
   - "A.19"
@@ -52,10 +52,10 @@ Use the index to find evidence for an architecture choice. Suppose a cache tacti
 **Episteme.** *Science‑of‑science discipline dashboard.*
 A research editor wants the number of completed replication attempts. Suppose an external index includes a project when its replication protocol is registered. The registration entries identify protocols and their declared targets. Suppose five registrations each concern one distinct attempt and the editor finds completion records for three different attempts. This establishes at least three completions. Exactly three follows if the other two are known to be incomplete at the counting date and those five are the whole target population.
 
-Align external claim graphs (replication, standardisation, disruption-style proxies) into CHR-typed features. For the selected DHC coordinates, establish or reuse C.16 measurement results and recover their active C.21 `DHCReplayBasis`. Use those result refs in the DHC series and its dashboard slice. Publish the selected series episteme through the dashboard form, citing `ExternalIndexRef.edition`, `ClaimMapperRef.edition`, and `MappingPolicyRef`; emit refresh triggers when the external edition updates.
+For a reusable dashboard, carry the distinction between a registered protocol and a completed attempt through the mapping from the external source. A reference to three completion records can support a lower bound in the series. Presenting it as an exact count requires the additional population and completion evidence above. Use the same discipline when mapping external claims about replication, standardisation or disruption-style proxies into CHR-typed features. For the selected DHC coordinates, establish or reuse C.16 measurement results and recover their active C.21 `DHCReplayBasis`. Use those result refs in the DHC series and its dashboard slice. Publish the selected series episteme through the dashboard form, citing `ExternalIndexRef.edition`, `ClaimMapperRef.edition`, and `MappingPolicyRef`; emit refresh triggers when the external edition updates.
 
 **OEE/QD.** *Open‑ended environment generation.*
 A teacher uses an external puzzle index to find tasks that require opening a door. The old edition has one category, ‘barrier’. The new edition splits every barrier task into ‘wall only’ and ‘includes a door’. A task formerly labelled ‘barrier’ can still be found for a general barrier exercise. For the door exercise, assign a task already classified as ‘includes a door’ or inspect one of the older tasks for a door the learner has to open.
 
-Register external environment/task taxonomies as index cards. Align them into generator‑family registries (as cited publications or records), using coverage and regret only as telemetry in this example. When the taxonomy edition changes, use G.11 to assess the mappings and downstream uses that depend on it; realign those whose basis no longer suffices.
+Register the old and new editions of an external task taxonomy on their index cards. In a generator-family registry, cite the mapping that preserves the common barrier category and the source that justifies a door-specific assignment. Coverage and regret describe the search in this example. Neither establishes that a particular puzzle requires opening a door. When the taxonomy edition changes, use G.11 to assess the mappings and downstream uses that depend on it; realign those whose basis no longer suffices.
 

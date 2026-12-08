@@ -6,12 +6,12 @@ section_id: "A.6.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:5 — Archetypal Grounding"
-line_start: 21316
-line_end: 21369
+line_start: 21324
+line_end: 21377
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -40,9 +40,9 @@ keywords:
 
 #### A.6.P:5.1 - Physical assembly and repeated occurrences
 
-**Tell.** A maintenance note says `replacement bearing is linked to Pump_P`.
+A maintenance note says `replacement bearing is linked to Pump_P`.
 
-**Show the ordinary repair.** Recover physical bearing `Bearing_B`, pump `Pump_P`, and interval `Interval_T` independently. The readable candidate claim is `Bearing_B is part of Pump_P during Interval_T`. Select the intended direct parthood reading under A.14 and its applicable subject rule. Where that predicate and the case facts already settle the receiving question, state the assertion and stop; an installation history or occurrence identifier is not required merely to report current parthood.
+Recover physical bearing `Bearing_B`, pump `Pump_P`, and interval `Interval_T` independently. The readable candidate claim is `Bearing_B is part of Pump_P during Interval_T`. Select the intended direct parthood reading under A.14 and its applicable subject rule. Where that predicate and the case facts already settle the receiving question, state the assertion and stop; an installation history or occurrence identifier is not required merely to report current parthood.
 
 **Count episodes when the maintenance question calls for them.** Bearing B was removed from pump P and installed again. The plant’s maintenance rule in A.6.REL:5.2 closes an installation episode on removal. Under that rule, an inspection showing B installed before removal and the record of its reinstallation establish two episodes for the same B and P. Where the plant supplies only the two operations and no rule for identifying an episode, report the removal and reinstallation and leave the episode count open. For repeated typed use, identify the actual plant rule and declare its participant meanings under A.6.5.
 
@@ -50,17 +50,17 @@ If the adopted construction rule makes installation Work constitutive, identify 
 
 #### A.6.P:5.2 - Clinical evidence use and negative reliance
 
-**Tell.** A care note says `the measurement supports the dose change`.
+A care note says `the measurement supports the dose change`.
 
-**Show.** Identify the measurement-result episteme, the named dose-change claim, and the evidence-use relation being asserted. Recover the measured characteristic and applicable range; `C.16` governs measurement construction and applicability. The direct rule for the dose-change claim determines what the result warrants about it. Use `A.2.4` for evidence-use classification and `A.10` when the source-to-use account must remain replayable. Identify measurement Work or a WorkPlan only when the receiving question needs those separate claims, under A.15.1 or A.15.2 respectively. The broad predicate is not replaced by a universal support relation.
+What would make this particular measurement evidence for the proposed action? Identify the result stated by the measurement-result episteme, the claim about the dose change and the rule that lets that result count for or against this claim under the present conditions. Recover the measured characteristic and applicable range; `C.16` governs measurement construction and applicability. The direct rule for the dose-change claim determines what the result warrants about it. Use `A.2.4` for evidence-use classification and `A.10` when the source-to-use account must remain replayable. Identify measurement Work or a WorkPlan only when the receiving question needs those separate claims, under A.15.1 or A.15.2 respectively. The broad predicate is not replaced by a universal support relation.
 
-**Show the boundary.** If current evidence refutes the dose-change assertion or leaves reliance unresolved, the receiving evaluation records that posture. It does not create a negative world-side measurement, treatment, or evidence occurrence. A fresh publication of the same measurement-result episteme changes availability, not the measured condition or evidence relation by itself.
+If current evidence refutes the dose-change assertion or leaves reliance unresolved, the receiving evaluation records that posture. It does not create a negative world-side measurement, treatment, or evidence occurrence. A fresh publication of the same measurement-result episteme changes availability, not the measured condition or evidence relation by itself.
 
 #### A.6.P:5.3 - Episteme correspondence and representation
 
-**Tell.** Two teams say `the models are aligned`, and one tool draws an edge between their model nodes.
+Two teams say `the models are aligned`, and one tool draws an edge between their model nodes.
 
-**Show — models.** Model epistemes `DesignModel_E` and `MaintenanceModel_E` have `EntityOfConcern` `PumpAssembly_P204` and effective reference schemes `CAD-Part-Scheme-v7` and `Asset-Register-Scheme-2026Q2`, respectively. `AlignmentEdge_17` joins nodes labelled `BRG-6204` and `bearing-4471`.
+Model epistemes `DesignModel_E` and `MaintenanceModel_E` have `EntityOfConcern` `PumpAssembly_P204` and effective reference schemes `CAD-Part-Scheme-v7` and `Asset-Register-Scheme-2026Q2`, respectively. `AlignmentEdge_17` joins nodes labelled `BRG-6204` and `bearing-4471`.
 
 **Structure decision.** No established model-use structure changes either label's reading or whether replacement approval may use the pairing. Add no `BoundedModelUseStructure`; a diagram boundary is not evidence.
 
@@ -76,7 +76,7 @@ If the adopted construction rule makes installation Work constitutive, identify 
 
 When the claim is that both model epistemes concern the same world-side holon, recover each episteme's exact EntityOfConcern or grounding designation plus the observations, trajectory, or identity evidence governed for that holon. A Bridge preserves stated correspondences and losses; it does not prove the common world-side referent.
 
-**Show the viewpoint-conformance use.** A review must decide whether model episteme `E` conforms to maintenance viewpoint episteme `P`. Identify `E` from its claim content, EntityOfConcern, and effective reference scheme, and resolve `P` as one claim-bearing viewpoint edition before reading a diagram, field, or reference as ontology. Then apply the direct predicate governed by `E.17.0`: `EpistemeViewpointConformanceRelation(E,P)`. Plainly, `E` conforms to this viewpoint.
+**Does the model conform to the selected viewpoint?** A review must decide whether model episteme `E` conforms to maintenance viewpoint episteme `P`. Identify `E` from its claim content, EntityOfConcern, and effective reference scheme, and resolve `P` as one claim-bearing viewpoint edition before reading a diagram, field, or reference as ontology. Then apply the direct predicate governed by `E.17.0`: `EpistemeViewpointConformanceRelation(E,P)`. Plainly, `E` conforms to this viewpoint.
 
 For unchanged `E` and `P`, the pair `<E,P>` determines one positive occurrence. Selecting `P` for this review is a separate use qualification: selection neither makes conformance obtain nor enters occurrence identity. If another review selects `P2`, test `<E,P2>` instead of retagging `E`. A `viewpointRef` or diagram label does not identify either participant by itself. A query, transformation, or projection may supply construction history for `E`, but neither that history nor an assertion, evaluation, representation, or publication makes conformance obtain.
 

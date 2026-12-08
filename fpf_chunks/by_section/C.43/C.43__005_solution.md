@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 95849
-line_end: 96163
+line_start: 95893
+line_end: 96207
 dependencies:
   - "A.12"
   - "C.11"
@@ -99,7 +99,7 @@ Apply **C.29** when a mathematical representation's choice, transfer or supporte
 
 ##### C.43:4.1.4 - Recover the control claim behind the field wording
 
-Read *control*, *management*, *regulation*, *governance* or *steering* in the claim where it is used. First identify what is being discussed: a field of practice, its methods, the people doing the work, an arrangement, an intervention, a power to decide, or information about the result.
+Read *control*, *management*, *regulation*, *governance* or *steering* in the claim where it is used. First identify what is being discussed: a field of practice, its methods, the participants doing the work, an arrangement, an intervention, a power to decide, or information about the result.
 
 Then recover the subject being influenced, the condition or change at issue, the available information and means, and how they determine what happens. Preserve the established field name while making this relationship explicit.
 
@@ -178,7 +178,7 @@ At the pumping station a pressure gauge has a **sampling interval** of 100 ms (1
 
 A two-second pressure time constant, if supported by a first-order model in this operating mode, describes how the pressure responds to a change in input. To specify settling time, say when the change starts and how close to the final pressure the response must come and stay.
 
-The effects of control can also change its future means. A command can reserve a resource, teach another participant a response, alter an incentive or expose a vulnerable interface. Include a strategic response by another participant when it can alter the assumed action-to-result relation. A participant's agreement to a proposal and their subsequent performance need explanation; neither is supplied by treating the person as a technical actuator.
+The effects of control can also change its future means. A command can reserve a resource, teach another participant a response, alter an incentive or expose a vulnerable interface. Include a strategic response by another participant when it can alter the assumed action-to-result relation. For a participant that can decide whether to accept a proposal, establish both its agreement and its subsequent performance. A command issued to that participant establishes neither.
 
 When unauthorized intervention is a credible influence, identify which observations, selection rules, commands, resources or recovery mechanisms it could change. Compare protection by its effect on useful control as well as on the unwanted influence. Restricting access can also remove a necessary observation or delay an authorized response.
 

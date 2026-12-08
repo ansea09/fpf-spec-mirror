@@ -6,12 +6,12 @@ section_id: "A.19.USCM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__011_consequences.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:9 — Consequences"
-line_start: 40094
-line_end: 40107
+line_start: 40111
+line_end: 40124
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

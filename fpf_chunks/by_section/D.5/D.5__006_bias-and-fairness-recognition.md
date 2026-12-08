@@ -6,12 +6,12 @@ section_id: "D.5:3"
 section_title: "Bias and Fairness Recognition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__006_bias-and-fairness-recognition.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3 — Bias and Fairness Recognition"
-line_start: 98019
-line_end: 98067
+line_start: 98065
+line_end: 98113
 dependencies:
   - "A.10"
   - "B.3"
@@ -75,5 +75,5 @@ Exposure, repetition, automation, publication, and changed populations are cues 
 | MET | Measurement and comparison. | What does the metric count, hide, compare, or turn into a pass or fail claim? |
 | LNG | Language, naming, category, definition, group label, or claim wording. | Which words change what can be asserted, counted, blamed, or done? |
 
-The codes are only concern locators. They do not replace the governed object, affected people or groups, intended use, evidence, mitigation, or accepted residual.
+The codes are only concern locators. They do not replace the governed object, affected parties, intended use, evidence, mitigation, or accepted residual.
 

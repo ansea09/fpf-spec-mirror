@@ -6,12 +6,12 @@ section_id: "E.14:6"
 section_title: "Archetypal Grounding (System and Episteme cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__009_archetypal-grounding-system-and-episteme-cases.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:6 — Archetypal Grounding (System and Episteme cases)"
-line_start: 113248
-line_end: 113301
+line_start: 113293
+line_end: 113346
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -52,7 +52,7 @@ keywords:
 
 #### E.14:6.3 - Pump-vibration measurement: short recognition, exact assurance underneath
 
-**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` A maintenance reader can use that bounded statement and stop before the machinery below. It does not by itself say the pump passes a maintenance criterion, that work may start, or that any gate or permission is current.
+**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
 
 **Assurance text.** This worked slice elects empirical assurance for a current reliance question.
 

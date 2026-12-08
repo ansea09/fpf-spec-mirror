@@ -6,12 +6,12 @@ section_id: "E.10.DEV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.DEV/E.10.DEV__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
   - "E.10.DEV:4 — Solution"
-line_start: 108075
-line_end: 108132
+line_start: 108121
+line_end: 108179
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -72,6 +72,7 @@ DevelopmentEvolutionWordingRecoveryLine:
 | --- | --- |
 | One identified entity actually changed under conditions | Use `A.3.4`, `A.3.4.P`, `B.4`, and `C.27.TA` as applicable. A sequence, record, intervention, or expected result does not establish the actual transformation or identity-through-change claim. |
 | One holder has or changed capability for a named Work family | Use `A.2.2` for the capability and its required evidence. Use A.10 when the source-to-use basis needs recovery or replay. When a prior result now fails, transfers poorly, or varies with conditions and a distinction among envelope and support, applicability, access or activation, adaptation, enactment, and capability-claim revision can change the next question, use current `E.23.CAE` only for that differential. Its disposition is not a `ChoiceResult`, authorization, trajectory selection, or selected development Work. Use `E.23.CDI` when capability development is the selected task; an observed differential alone does not select the intervention. Keep provider Work, representative later Work, transfer, effect, and causal contribution separate. |
+| An agent has begun to direct its own further development | Use `C.40.OD` and `C.40.NP`. What possibility or difficulty did the agent notice, which problem did it choose, and what work did it start? Attribute advice, authority and the actions of other contributors to their holders. For a claim about a culture of development, use `C.36` to trace how other participants take up this practice and use it on questions of their own. |
 | An organization, campaign, producing arrangement, or product-development arrangement changed | Identify the actual kind and its direct owner. Use the applicable DPF or domain Method to establish which working relations changed and under what conditions. Recover the Work, Methods, authority, interfaces, capabilities, evidence, and effects needed by the claim. Use System or programme classification when that owner's rules establish it. Use `A.3.4` for actual change, `C.30` for an architecture question, and the A.15 family for Work or planning. When an account of Methods and their use depends on several structures that do not line up one-for-one, use `C.32.MWA`: state the architecture question and preserve the obtaining or proposed status of each relied-on claim. Establish any success claim under its declared basis. |
 | An episteme, problem formulation, body of knowledge, or MethodDescription changed | Use `C.2.1` to identify each compared episteme by its claim content, EntityOfConcern, and effective ReferenceScheme; name the editions and changed content needed by the comparison. Stop when this answers the receiving use. Use `C.22.2` when a reviewable problem-side formulation is needed, `A.3.2` for a separate MethodDescription membership question, and `A.6.3.RT` for a needed same-EntityOfConcern representation transition. Add a source return, A.10 descriptive source-to-use account and bounded `RelianceDisposition`, or `G.11` currentness check only when the receiving claim or use needs that contribution. |
 | A cultural population or discipline generated, transmitted, reconstructed, recognized, selected, retained, or lost variants | Use `C.36` for the cultural claim. Use `C.36.P` only when cultural wording remains unclear. Preserve the population or practice boundary, period, variants, relations and evidence needed by that claim, and any separately claimed intervention. |

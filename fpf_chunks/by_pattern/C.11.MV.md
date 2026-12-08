@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.MV.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
-line_start: 60825
-line_end: 61092
+line_start: 60850
+line_end: 61117
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -119,7 +119,7 @@ Ordinary prose or an existing comparison can carry this content. Use the table t
 
 #### C.11.MV:4.3 - What Changes in Practice
 
-Teams stop asking whether a Method is “best” in the abstract. They can see what it changes in the receiving practice, what it demands from people and Systems, which side effects and opportunities matter, what the evidence reaches, and why several alternatives may remain.
+Teams stop asking whether a Method is “best” in the abstract. They can see what it changes in the receiving practice, what time, capabilities and resources it demands from the participants, which side effects and opportunities matter, what the evidence reaches, and why several alternatives may remain.
 
 This also makes stopping constructive. A `stop` can protect scarce Work or avoid an unrecoverable commitment while retaining the evidence and conditions needed to reopen the decision later.
 

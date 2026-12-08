@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 80848
-line_end: 81274
+line_start: 80883
+line_end: 81309
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -134,7 +134,7 @@ Recover functional contributions before assigning their bearers. Estimating stat
 
 Then associate each contribution with a possible System or participant and the means through which that effect could be obtained. One bearer can carry several contributions; several bearers can cooperate in one contribution. Keep existence, capability, access and proposed allocation as separate claims.
 
-A proposed observation layer can group the functions that combine readings into estimates for two regulators. This identifies the contribution both regulators need. To say **who supplies the estimates**, assign that function to a person or device in the design, or trace its performance in the installation being described. To place a supervisory decision in relation to both regulators, specify which setting each regulator must respect and how the setting reaches it. The two regulators can each regulate a separate load; a shared supervisor alone gives no precedence between them. Compare a central setting with local decisions coordinated by an exchange when the design brief leaves this choice open.
+A proposed observation layer can group the functions that combine readings into estimates for two regulators. This identifies the contribution both regulators need. To say **who supplies the estimates**, identify the proposed estimator in the design, or trace who actually produced the estimates in the installation. A department can commission an external estimating service, supply that service with readings, and retain the decision that uses the estimates. To place a supervisory decision in relation to both regulators, specify which setting each regulator must respect and how the setting reaches it. The two regulators can each regulate a separate load; a shared supervisor alone gives no precedence between them. Compare a central setting with local decisions coordinated by an exchange when the design brief leaves this choice open.
 
 Construct the cooperation in both directions. Work back from the required intervention to the decision, information and means that make it possible. Follow each missing intermediate result to a possible producer.
 
@@ -365,7 +365,7 @@ Similarly, a team can retain an adequate allocation when a new report does not c
 
 ### C.32.LCA:6 - Bias-Annotation
 
-The method can overfavor engineered, measurable interactions. Human participants can contest the goal, decline a request or hold interests that the model omitted. Recover what they have committed to and their protected conditions before treating a proposed arrangement as available.
+The method can overfavor engineered, measurable interactions. Participants can have grounds to contest the goal or decline a request. For example, a person may have interests the model omitted, and a supplier may already be committed elsewhere. Recover the relevant commitments and protected conditions before treating a proposed arrangement as available.
 
 A layered picture can overfavor hierarchy. Shared resources, peers, external suppliers and overlapping authority may require coordination without one superior controller. Examine the actual influence and decision rights.
 

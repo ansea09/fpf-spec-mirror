@@ -6,12 +6,12 @@ section_id: "G.1:5"
 section_title: "Archetypal Grounding — Tell–Show–Show (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__006_archetypal-grounding-tell-show-show-informative.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:5 — Archetypal Grounding — Tell–Show–Show (informative)"
-line_start: 137346
-line_end: 137368
+line_start: 137389
+line_end: 137411
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -54,9 +54,9 @@ keywords:
 
 ### G.1:5 - Archetypal Grounding — Tell–Show–Show (informative)
 
-**Tell.** Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards make that design reusable and let a reader reconstruct the sources, candidates and decision for a completed use. The manifest identifies the cards of the kit edition.
+Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards make that design reusable and let a reader reconstruct the sources, candidates and decision for a completed use. The manifest identifies the cards of the kit edition.
 
-**Show A (R&D decisions about digitizing originals).** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
+**Which procedures can be used to digitize these originals?** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
 
 * **M1:** state the decision, the physical collection under consideration, the deadline and the local information the selection requires, including the relevant handling condition. Pin the comparison specifications and reference plane.
 * **M2:** maintain the qualified handling rule and the sources that support each procedure’s claimed capabilities. Record the edition and applicability of each source in the SoTA set under `G.2`.
@@ -65,7 +65,7 @@ keywords:
 * **M5:** index the reusable CHR/CAL/LOG and UTS contributions and the tests that depend on them.
 * **M6:** identify which selections to revisit if the handling rule changes or a procedure gains a qualified new capability. Use the refresh triggers from `G.11`.
 
-**Show B (clinical operations; safety‑first acceptability).**
+**Which protocols meet this ward’s evidence rule?**
 
 Which candidate protocols may the clinical team shortlist for review under the stated evidence rule? Suppose two candidates meet the other eligibility requirements. The rule requires validation with the kind of measurement available on this ward. A's documented validation covers that kind. B was validated using a different kind of measurement. Shortlist A. Keep B in the candidate pool, where evidence connecting the two measurements could make it eligible for a later review.
 

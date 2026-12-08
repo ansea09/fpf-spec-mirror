@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__013_relations.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:12 — Relations"
-line_start: 44595
-line_end: 44604
+line_start: 44612
+line_end: 44621
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"

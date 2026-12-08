@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 89012
-line_end: 89418
+line_start: 89053
+line_end: 89459
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -29,7 +29,7 @@ keywords:
 
 Use this Method when work consumes substantial resources, causes avoidable errors or rework, or leaves valuable results unattainable, and you need to choose where to improve the way of working next. It also applies after a successful change makes a different costly limitation visible. The sought result is a warranted improvement undertaking, a useful retained possibility, or a reasoned decision to continue current practice.
 
-The practitioner may maintain a professional repertoire, an organization's practice, or a framework used by many others. Start from the result people and agents need to obtain and the work needed to make it usable. The size of a document, popularity of a topic and number of complaints are clues rather than measures of the value of its improvement.
+The practitioner may maintain a professional repertoire, an organization's practice, or a framework used by many others. Start from the result the recipients need to obtain and the work that makes it usable. The size of a document, popularity of a topic and number of complaints are clues rather than measures of the value of its improvement.
 
 This is the discovery and selection branch of Method development. It connects evidence of costly work to a useful change and later returns from its effects. C.39.MF resolves an ambiguous Method or non-Method focus; C.39 develops a missing obtaining way; C.11.MV compares the worth of complete-enough Method options. An already understood, worthwhile and authorized remedy can be performed. Do not require another improvement survey before correcting a clear error, satisfying a binding requirement or protecting someone from harm.
 
@@ -219,7 +219,7 @@ Estimate the whole burden of reaching and sustaining the useful result: discover
 
 Compare expected and adverse consequences at the strength the evidence permits. Where ranges reverse the choice, identify the uncertainty and ask which affordable observation could discriminate it. Where the same choice survives the plausible range, avoid a measurement exercise that cannot change it. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
 
-When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the people, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. A comparison can also settle the commission now, for example when the only remaining use ends before the change could repay its cost. Give the recipient the grounds for that conclusion.
+When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. A comparison can also settle the commission now, for example when the only remaining use ends before the change could repay its cost. Give the recipient the grounds for that conclusion.
 
 #### C.39.WI:4.6 - Follow the change into use and renew the search
 

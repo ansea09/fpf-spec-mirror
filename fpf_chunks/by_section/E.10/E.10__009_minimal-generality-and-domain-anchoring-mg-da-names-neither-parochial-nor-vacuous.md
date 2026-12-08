@@ -6,12 +6,12 @@ section_id: "E.10:7"
 section_title: "Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__009_minimal-generality-and-domain-anchoring-mg-da-names-neither-parochial-nor-vacuous.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:7 — Minimal Generality and Domain Anchoring (MG-DA) — names neither parochial nor vacuous"
-line_start: 106880
-line_end: 107008
+line_start: 106926
+line_end: 107054
 dependencies:
   - "A.10"
   - "A.15"
@@ -98,7 +98,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 #### E.10:7.4  - Global tests (apply after 7.2 and 7.3)
 **MG-DA-T1 (Reach of the designation).** For a `KernelToken`, check the grounds for the common meaning under MG-K1. For a local or discriminator token, check that the definition distinguishes its intended value under the relevant scheme. A contrast is useful when the alternative would change identification or use.
 
-**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors. Try the short form people will actually say. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together. F.18:4.3.1 gives the working comparison.
+**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors. Try the short form the intended users will actually use. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together. F.18:4.3.1 gives the working comparison.
 
 **MG-DA‑T3 (Implementation-word recovery).** Do not relocate mechanism- or implementation-looking wording by lexical category. First recover the object and rule; remove accidental implementation wording from the candidate token only after that recovery. Use `U.Method`, qualifying `U.MethodDescription`, qualified holder-ability claim under A.2.2, `U.Mechanism`, a system or architecture object, A.19 `CharacteristicSpace`, A.2.5 `SystemRoleAssignmentStateRelation`, representation under its direct pattern, formal substrate, source wording, or another value only when its predicate is satisfied.
 
@@ -106,7 +106,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 
 **MG-DA-T5 (Collision and uniqueness).** Before merge, perform a **full-text search** over the corpus and the **Reserved-Names registry**. A candidate colliding with an existing token used in another FPF sense is not admitted; rename it or raise a DRR to deprecate the prior token.
 
-**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**. When the name is meant for transfer between a principle and practice, use it with a disciplinary subject in a complete inference. Say what remains valid at the adjacent, more general level and what an application in another case must supply (F.18:4.3.1).
+**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**. For a designation used across fields, test its meaning in a complete inference about a disciplinary subject. Say what carries to another field and which premise that field must supply (F.18:4.3.1). When the publication teaches readers to investigate an unfamiliar case, E.7:4.1 and C.39.SA:4.3 show how to go from the recipient’s question to a general relation and use it to find the local participants and grounds. A name can pass the lexical test while its example gives the reader every participant in advance. An instruction for a specific job can use the established local name directly.
 
 **MG-DA-T7 (EntityOfConcern ground).** The definition card states the EntityOfConcern-side kind criterion for membership; reviewers can check membership without consulting external narrative.
 

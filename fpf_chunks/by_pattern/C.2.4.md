@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.4.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
-line_start: 56298
-line_end: 56528
+line_start: 56315
+line_end: 56545
 dependencies:
   - "A.13"
   - "A.15"
@@ -127,11 +127,11 @@ The anchors are a starter set. A local use may refine them, but it shall keep th
 Raising `AE` requires additional recoverable anchors, participants, actions, conditions, bounds, or stable receiving-use structure appropriate to the current branch. Lowering `AE` is admissible under `A.16.2` when a prior articulation proves over-committed, misleading, or routed to the wrong branch.
 
 ### C.2.4:5 - Archetypal Grounding
-**Tell.** “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
+“Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-**Show (System).** On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
+On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
 
-**Show (Episteme).** A research note may name a contrast and exemplars before it has a fully articulated claim.
+A research note may name a contrast and exemplars before it has a fully articulated claim.
 
 ### C.2.4:6 - Bias-Annotation
 The pattern legitimizes early cues. The counter-bias is explicit: low `AE` never licenses hidden semantics or unreviewable leaps.

@@ -6,12 +6,12 @@ section_id: "C.30:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__010_consequences.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:9 — Consequences"
-line_start: 75700
-line_end: 75708
+line_start: 75733
+line_end: 75741
 dependencies:
   - "A.1"
   - "A.10"

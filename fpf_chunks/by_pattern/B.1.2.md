@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.2.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
-line_start: 43178
-line_end: 43390
+line_start: 43195
+line_end: 43407
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 
 ### B.1.2:0 - Use This When
 
-Use this pattern when an engineering decision about a system whole depends on several independently grounded claims: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or whole-level characteristics. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
+Use this pattern when deciding what belongs to a system, where its boundary lies or what an assembly can do requires several independently grounded claims about the same whole: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or whole-level characteristics. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
 
 Typical moments:
 
@@ -59,7 +59,7 @@ Typical moments:
 
 **What goes wrong if missed.** A reader may infer components and containment from placement in a diagram, treat a functional element as a physical part, or mistake an external transformation or measurement relation for parthood. A coordination record then appears to establish facts that each need grounds.
 
-**What this buys.** The practitioner can combine the results needed for one engineering aggregation decision while retaining each claim's grounds and use conditions.
+**What this buys.** The practitioner can decide which constituents form the assembly, which relationships cross its boundary and which conclusions about the whole their combination supports.
 
 **Not this pattern when.**
 
@@ -236,7 +236,7 @@ Costs:
 
 ### B.1.2:9 - Rationale
 
-An engineering decision may depend on several relations involving the same system. Drawing them inside one box can obscure which objects are parts and which participate through other relations. B.1.2 coordinates the independently grounded results and selects an A.22 structure only when their joint organization changes the decision.
+A decision about a system may depend on several relations involving the same participants. A service provider can take part in the operation of an organization while remaining outside the organization. Drawing them inside one box can obscure which objects are parts and which participate through other relations. B.1.2 coordinates the independently grounded results and selects an A.22 structure only when their joint organization changes the decision.
 
 ### B.1.2:10 - SoTA-Echoing
 

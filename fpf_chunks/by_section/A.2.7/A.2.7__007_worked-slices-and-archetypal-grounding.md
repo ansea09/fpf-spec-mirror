@@ -6,12 +6,12 @@ section_id: "A.2.7:5"
 section_title: "Worked Slices and Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__007_worked-slices-and-archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:5 — Worked Slices and Archetypal Grounding"
-line_start: 8305
-line_end: 8433
+line_start: 8314
+line_end: 8444
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -33,6 +33,8 @@ keywords:
 ### A.2.7:5 - Worked Slices and Archetypal Grounding
 
 #### A.2.7:5.1 - Manufacturing Admission Substitution
+
+Start with the work for which someone seeks admission. Which assignment does the entry rule require, which assignment does the candidate hold, and on what grounds may one satisfy the requirement for the other? Look for a rule that permits this direction of substitution for the work and time in question. A more senior title alone gives no such permission.
 
 Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
 
@@ -113,7 +115,7 @@ A verifier system applies the work-admission Method to two assignment occurrence
 
 #### A.2.7:5.3 - Clinical Joint Admission
 
-A surgical MethodDescription states a joint rule: assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
+When admission depends on a group, find out which functions must be covered together. May one holder cover several of them? Must coverage last through the work or only until admission? The governing rule tells you which assignment records and times to check. A surgical MethodDescription states a joint rule: assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
 
 ```text
 OperatingTheatreThreeSystemRoleBundle :
@@ -155,7 +157,7 @@ RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole
 
 The proposal is not a premise for classifying Vasya or any other system. Under the aligned `KindSignature` editions and effective reference-scheme edition, direct robotics-engineering features are evaluated against both kinds. Only if every defined true `RoboticsEngineerSystemRole` judgment implies a true `EngineerSystemRole` judgment may C.3.1 establish the relation.
 
-A known robotics-engineer `true` with engineer `false` refutes the relation. If a dependency required by the broader judgment is unavailable, the result is `unknown` and the order remains unresolved. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
+A known robotics-engineer `true` with engineer `false` refutes the relation. A missing broader dependency can leave an individual judgment `unknown`. It leaves the proposed order unresolved when that gap could conceal a counterexample and the aligned criteria do not already establish inclusion. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
 
 Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `MusicianSystemRole`. Those assignment identities and extents remain under A.2.1. Robot-engineering Work, music-performance Work, and teaching-robots-music Work remain A.15 occurrences. Establish capability and admission substitution separately when the receiving use needs them.
 

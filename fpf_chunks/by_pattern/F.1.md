@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 127679
-line_end: 128162
+line_start: 127724
+line_end: 128207
 dependencies:
   - "A.10"
   - "A.7"
@@ -62,7 +62,7 @@ For that note, name the effective reference scheme: it must resolve the question
 
 ### F.1:2 - Problem
 
-The following problems can arise when people search without a guiding question or omit a source cut that the work needs.
+The following problems can arise when a search lacks a guiding question or the work proceeds without the source cut it needs.
 
 1. **Word drift.** Familiar terms silently change meaning across sources and editions.
 2. **Canon lock.** One influential standard is mistaken for the whole answer.
@@ -270,11 +270,11 @@ The cut keeps false friends visible: a BPMN participant is not an RBAC role; a P
 
 ##### F.1:5.1.2 - Methods, types, and measurement
 
-SPEM 2.0 or ISO 24744 may change the reading of Method and MethodDescription; OWL 2 and formal concept analysis may change kind reasoning; SOSA/SSN and ISO 80000-1 may change measurement and quantity claims. The cut preserves the source-fixed differences rather than making *method*, *concept*, or *measurement* globally uniform.
+Which sources would help decide whether two reported durations can be compared? Recover which intervals the reports measured and what their units mean. Inspect the relevant measurement and quantity accounts, such as SOSA/SSN and ISO 80000-1, where they supply one of those premises. A shared unit can leave the events that start and end each interval unsettled. A different question about a Method and its description can call for SPEM 2.0 or ISO 24744, and a question about how the sources distinguish kinds can call for OWL 2 or formal concept analysis. Select each source by the distinction the receiving inference requires.
 
 ##### F.1:5.1.3 - Control, actuation, and services
 
-Control-theory sources, IEC 61131-3, ISA-95, ITIL 4, and SOSA/SSN can contribute different claims about controller design, program execution, integration, service commitments, and observations. A current question may need only a subset. Keep an actuation claim separate from a service commitment, and inspect whether an incident report concerns a plant fault.
+A service log records an interruption. To decide whether service fell short of the promise, compare what the applicable commitment required with evidence of what the user received. To explain whether a plant fault caused the interruption, trace the relevant operating observations and control actions. An incident entry can be the same under several causes. Control-theory sources, IEC 61131-3, ISA-95, ITIL 4 and SOSA/SSN are possible sources for the design, execution, integration, commitment or observation concepts on which the selected question depends.
 
 #### F.1:5.2 - Minimal worked source cut
 

@@ -6,12 +6,12 @@ section_id: "A.1:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__003_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:1 — Problem Frame"
-line_start: 2609
-line_end: 2623
+line_start: 2610
+line_end: 2624
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -36,7 +36,7 @@ keywords:
 
 ### A.1:1 - Problem Frame
 
-A pump can move water, a theory can carry claims, and a team can coordinate work. FPF needs a referenceable root broad enough for these objects while retaining the different conditions for part-whole, acting and claim-bearing claims.
+Identifying something lets us refer to it. To reason about its parts, its actions or the claims it carries, we must establish the relevant further conditions. A pump moving water and a team coordinating work illustrate claims about action. A theory can carry claims we wish to examine. All three can be identified.
 
 A.1 separates four questions that are often collapsed:
 

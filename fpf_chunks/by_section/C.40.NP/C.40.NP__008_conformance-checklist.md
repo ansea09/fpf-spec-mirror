@@ -6,12 +6,12 @@ section_id: "C.40.NP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__008_conformance-checklist.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:7 — Conformance Checklist"
-line_start: 94352
-line_end: 94361
+line_start: 94395
+line_end: 94405
 dependencies:
   - "C.18"
   - "C.19"
@@ -31,8 +31,9 @@ keywords:
 - The prior result and its qualification are stated.
 - An attainable continuation is grounded in the changed starting position and a supported next contribution; a retained possibility keeps any unresolved condition explicit.
 - Any selected continuation is worthwhile relative to its complete burden and retained obligations.
+- When the undertaking credits a participant with framing a problem, establish that contribution. For a claim that the agent has begun to direct its further development, identify the problem it chose, the work it initiated and the help it used.
 - Reuse, transfer and improvement of the developing means remain distinct.
-- Independent carriers retain their own ends and consent.
+- Preserve the independent carriers’ purposes and terms of participation. Obtain their consent where participation requires it.
 - Changed criteria do not silently rewrite the earlier comparison.
 - The return permits a justified stop and makes no claim of infinite future performance.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.2.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
-line_start: 128163
-line_end: 128373
+line_start: 128208
+line_end: 128418
 dependencies:
   - "A.11"
   - "A.7"
@@ -125,11 +125,11 @@ A local reading establishes what the expression denotes in its source. Take a pr
 * **ITIL 4 (2020), selected service-management use** — expression and LNF `service-level objective`; Tech **SLO**; Plain **service target**; claim: “A target value or range for a service characteristic.”
 * **NIST RBAC (2004), RBAC scheme** — expression and LNF `role`; Tech **access role**; Plain **permission grouping**; claim: “A named grouping of permissions used in access-control assignment.”
 * **SOSA/SSN (2017), SOSA scheme** — expression and LNF `observation`; Tech **observation**; Plain **act of observing**; claim: “An act applying a procedure to a feature of interest to obtain a result.”
-* **IEC 61131-3, cited edition and runtime passage** — expression and LNF `task`; Tech **task**; Plain **unit that calls programs on a cycle or in response to an event**; claim: “A cyclic or event-driven runtime unit that invokes programs.”
+* **IEC 61131-3, candidate expression `task`.** A possible plain reading is “unit that invokes programs on a cycle or in response to an event”. Find the applicable edition and runtime clause and check which invocations it covers before using that reading in a lexical note.
 
 ### F.2:9 - Didactic heuristics (informative)
 
-* Keep the source in your inner speech: say “process in BPMN 2.0” and “activity in PROV-O”.
+* Keep the source attached to the expression when you use it, as in “process in BPMN 2.0” and “activity in PROV-O”.
 * Prefer the source’s head noun and meaningful modifier: do not shorten *service-level objective* to *objective*.
 * Preserve spelling or case when it carries source signal.
 * Compress from attested use, not from a neighbouring theory.
@@ -181,7 +181,7 @@ Classifying an FCA concept as a root kind or identifying a Method from a procedu
 
 ### F.2:12 - Reasoning from a source-local meaning
 
-1. **Localise.** Hear the expression only in the exact source use now under examination.
+1. **Localise.** Interpret the expression in the exact source use under examination.
 2. **Recover.** Identify the edition, passage, effective scheme, and source-local claim.
 3. **Normalise minimally.** Choose an LNF that preserves the source’s idiom.
 4. **Label when needed.** Keep the source-faithful designation; add a Plain label when the receiving reader needs it.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.13.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
-line_start: 132079
-line_end: 132383
+line_start: 132124
+line_end: 132428
 dependencies:
   - "F.1"
   - "F.17"
@@ -169,7 +169,7 @@ Legacy label **“process”** was used to mean both **“collaboration”** and
 
 Suppose the two Concept-Set rows labelled **“DBaaS”** and **“Database-Service”** display the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion. They are duplicate displays; combining them asserts no new sameness among their entries.
 **Relation:** `merges({"DBaaS","Database‑Service"} ⇒ "Database‑Service")`.
-**Effect:** “DBaaS” becomes a legacy alias with an epoch note.
+**Effect.** A reader following an earlier reference to the comparison row under “DBaaS” can find it under “Database-Service” using the retained alias and its effective date. Any proposal to use the two names interchangeably for services themselves requires the meanings and grounds for that separate use.
 
 #### F.13:9.5 - Not a rename: Cross‑context temptation (forbidden)
 
@@ -209,7 +209,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 
 * **Contexts:** *IEC 61131‑3 (run)*; *state‑space control texts (design)*.
 * **Temptation:** Rename **“task execution”** to **“actuation”** “to sound control‑ish”.
-* **Diagnosis:** Different Contexts; different SenseCells (program run vs control output).
+* **Diagnosis.** In the two passages being compared, one expression identifies a program run and the other the control output it produces. The same run can return the output or fail before returning it. A rename would erase a difference on which the reader’s report depends.
 * **Move:** **No rename.** Keep the labels. Establish any actual Work-to-signal production or output relation under the pattern for that relation, following F.11. Add F.9 only when a separate semantic correspondence between the particular local senses is needed. Then keep the bounded-use claim and reliance separate.
 * **Pay-off.** The reader can distinguish a running program from its control output. To claim that plant writers have changed their usage, compare what their earlier and later texts actually say.
 
@@ -217,7 +217,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 
 * **Contexts:** *OWL 2 (types, design)*; *SPEM 2.0 (methods, design)*.
 * **Issue:** A row labeled **“Class”** tried to absorb **“WorkProductKind”** by a `renames`.
-* **Diagnosis:** Not same sense; different calculi (type vs artefact category).
+* **Diagnosis.** Here *Class* can apply to classes of people as well as classes of things made. *WorkProductKind* groups work products. Expressing such a category as a class can be useful, but replacing either term with the other would change what the reader could include.
 * **Move:** Reject the proposed rename. If the old row already combined both meanings, apply `splits("class" ⇒ {"type‑class","work‑product‑category"})` and preserve the earlier reading path.
 * **Pay-off:** Later descriptions can cite the exact local meaning they use. Any SystemRoleKindDescription still describes its independently recovered system-role kind under F.4; a source-cell pointer does not establish that kind.
 

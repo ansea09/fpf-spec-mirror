@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.3.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
-line_start: 120117
-line_end: 120688
+line_start: 120162
+line_end: 120733
 dependencies:
   - "A.10"
   - "A.15"
@@ -46,7 +46,7 @@ keywords:
 
 ### E.18.3:0 - Use This When
 
-Use this pattern when a team is planning, reviewing, or explaining a transformation and a route-like flow card is useful, but branches, joins, guards, or connections to independently identified neighboring values or neighboring claims already shown to obtain determine what can follow. Recover those transformation-flow relations without treating displayed order as performed-work order, evidence, decision, or authorization.
+Use this pattern when you are planning, reviewing, or explaining a transformation and a route-like flow card is useful, but branches, joins, guards, or connections to independently identified neighboring values or neighboring claims already shown to obtain determine what can follow. Recover those transformation-flow relations without treating displayed order as performed-work order, evidence, decision, or authorization.
 
 The admitted object is the same selected `U.Structure` already identified under A.22 and qualified as a CGUS by its constituents, selected obtaining relation occurrences, applied constraints, and one named selection-use frame. E.18.3 recognizes that object under an additional transformation-flow unfolding condition; it creates no second structure alongside that CGUS.
 
@@ -181,7 +181,7 @@ Use the numbered recovery branch below only when a named use depends on the iden
 
 #### E.18.3:4.0a - Exact relation references
 
-When another person or later use must replay how one selected relation occurrence participates in the selected transformation-flow structure or supports a separately current subject use, materialize one ordinary C.2.1 episteme. Its EntityOfConcern is the already-obtaining relation occurrence, its ClaimContent contains only the current reference use below, and its effective ReferenceScheme governs every designation.
+When a recipient or a later use needs to recover how one selected relation occurrence participates in the selected transformation-flow structure or supports a separately current subject use, materialize one ordinary C.2.1 episteme. Its EntityOfConcern is the already-obtaining relation occurrence, its ClaimContent contains only the current reference use below, and its effective ReferenceScheme governs every designation.
 
 *Transformation-flow relation reference* is Plain wording for this use, not a local U-kind. The episteme’s edition and currentness remain ordinary C.2.1 and G.11 concerns; they do not add an identity field or ambient context.
 

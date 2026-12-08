@@ -6,12 +6,12 @@ section_id: "A.6.A:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:5 — Archetypal Grounding"
-line_start: 23233
-line_end: 23284
+line_start: 23241
+line_end: 23292
 dependencies:
   - "A.15"
   - "A.16"
@@ -49,11 +49,11 @@ keywords:
 
 ### A.6.A:5 - Archetypal Grounding
 
-#### A.6.A:5.1 - Tell
+#### A.6.A:5.1 - Which action or inquiry does the sentence suggest?
 
 Read an affordance-like sentence as a question about its intended meaning. The result can be an ordinary supported claim, a proposed action, an inquiry question, or a gap. Keep the subject conditions that make that result usable. An optional record can express the result but does not give different subjects one obtaining predicate.
 
-#### A.6.A:5.2 - Show (System case)
+#### A.6.A:5.2 - Does the alarm warrant a rollback?
 
 **Draft:** “The alarm calls for rollback.”
 
@@ -79,7 +79,7 @@ When that subject rule and the evidence support the claim, return the qualified 
 
 With the same robot, grip, clearance, reach and door facts, changing PS4 can change detection without changing the physical opportunity. Changing an operator cue can likewise change what the operator notices. Withdrawing the description changes its availability; it does not close the door or remove the opportunity. A different, information-constituted relation must be assessed under its own predicate rather than inferred from this physical case.
 
-#### A.6.A:5.3 - Show (Episteme case)
+#### A.6.A:5.3 - When a problem statement leads to a new question
 
 **Draft:** “This problem asks for a better question.”
 

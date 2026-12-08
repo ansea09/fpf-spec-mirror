@@ -6,12 +6,12 @@ section_id: "E.14:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__006_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:3 — Forces"
-line_start: 113053
-line_end: 113072
+line_start: 113098
+line_end: 113117
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -25,7 +25,7 @@ keywords:
 ### E.14:3 - Forces
 
 1. **Cognitive economy vs. semantic precision.**
-   Managers and engineers must navigate with a handful of names and relations; assurance authors must still check that each name has one intended model value, each relation claim has the required world-side basis, and identity conditions are explicit.
+   A reader making a decision needs the few names and relations that affect it. A reader examining its grounds must be able to establish what each name denotes, what makes each relation claim true and how the participants are identified.
 
 2. **Speed of change vs. guarantees.**
    The Working-Model must accommodate revision; support must be updated or its limits exposed before a use that depends on it.

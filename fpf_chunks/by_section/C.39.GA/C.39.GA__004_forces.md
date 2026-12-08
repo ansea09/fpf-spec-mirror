@@ -6,12 +6,12 @@ section_id: "C.39.GA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__004_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:3 — Forces"
-line_start: 88412
-line_end: 88415
+line_start: 88453
+line_end: 88456
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

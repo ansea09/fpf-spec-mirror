@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.6.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
-line_start: 32338
-line_end: 32823
+line_start: 32352
+line_end: 32837
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -348,7 +348,7 @@ Stop when the subject, the required relation or claim, and its basis are clear. 
 
 The following constructed cases illustrate the distinctions with stipulated admission and relation facts; they are not field observations. Whenever a case stipulates an admitted Work, that premise includes the full A.15.1:4.1 test for that occurrence, including its independently grounded A.1:4.2 common construction and complete-occurrence containment facts under a declared local rule. The Work-specific facts highlighted below explain the case; they are not a replacement admission test.
 
-**Integrated pump-modernization case: one project, several subjects.** Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
+**Integrated pump-modernization case: one project, several subjects.** When someone asks whether the project is finished, find out what their next decision depends on. The contractor may need to account for the work it completed. The operator may need to know whether the pump can go back into service. These questions direct you to different subjects and grounds even when both parties quote the same project number. Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
 
 The stipulated upgrade history runs from 08:00 UTC on 2026-07-20 to 16:00 UTC on 2026-07-23. The candidate composite occurrence has an independently established A.1:4.2 common construction. Its performers, `MaintenanceTeam-4` and `ControllerAssemblyCell-2`, are independently admitted Systems. The local `UpgradeCoordinatorRole` and `ControllerProductionPerformerRole` criteria require respectively goal-directed upgrade coordination and condition-sensitive controller production; observations support those classifications. The declared `UpgradeCoordinationAssignment` and `ControllerProductionAssignment` species assign those kinds when the project designation and relevant control connection obtain. The stipulated designations and connections establish `RA-Upgrade-Team4` and `RA-Controller-Cell2` for the stated scope and window.
 

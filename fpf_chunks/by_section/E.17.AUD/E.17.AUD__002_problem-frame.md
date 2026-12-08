@@ -6,12 +6,12 @@ section_id: "E.17.AUD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:1 — Problem frame"
-line_start: 117382
-line_end: 117399
+line_start: 117427
+line_end: 117444
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -33,7 +33,7 @@ keywords:
 
 ### E.17.AUD:1 - Problem frame
 
-Use this pattern when a person or an agent is meant to interpret a note, memo, sheet, table, screen or short section as one unit, and a change of subject, publication move or boundary with a decision, gate, work or reliance claim goes unmarked. A validator asked only whether the material meets a syntax rule can finish with that finding. To report what the intended reader understood, use evidence showing how that reader interpreted the content.
+Use this pattern when the intended reader needs to interpret a note, memo, sheet, table, screen or short section as one unit, and a change of subject, publication move or boundary with a decision, gate, work or reliance claim goes unmarked. A validator asked only whether the material meets a syntax rule can finish with that finding. To report what the intended reader understood, use evidence showing how that reader interpreted the content.
 
 A typical case starts with one bounded architecture or status question and ends by sounding like rollout, approval, assignment, or assurance. One reviewer wants to repair a vague word, another wants to rewrite the whole unit, and a third sees a comparison or explanation problem. Before they patch different defects, identify the bounded publication unit and its current interpretation.
 

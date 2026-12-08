@@ -6,12 +6,12 @@ section_id: "C.41.SR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__008_conformance-checklist.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:7 — Conformance Checklist"
-line_start: 95206
-line_end: 95215
+line_start: 95250
+line_end: 95259
 dependencies:
   - "A.10"
   - "B.1.5"

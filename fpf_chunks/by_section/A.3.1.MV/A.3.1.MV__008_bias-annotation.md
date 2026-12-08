@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__008_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:6 — Bias-Annotation"
-line_start: 11631
-line_end: 11642
+line_start: 11642
+line_end: 11653
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

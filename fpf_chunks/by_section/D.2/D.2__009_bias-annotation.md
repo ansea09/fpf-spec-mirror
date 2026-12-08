@@ -6,12 +6,12 @@ section_id: "D.2:5.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__009_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5.1 — Bias-Annotation"
-line_start: 97412
-line_end: 97420
+line_start: 97458
+line_end: 97466
 dependencies:
   - "A.1"
   - "A.15"
@@ -34,6 +34,6 @@ keywords:
 | --- | --- | --- |
 | Local improvement treated as sufficient | A proposal benefits one party while imposing costs elsewhere. | Trace where the work, risk or loss goes and why it matters to those affected. |
 | Fixed ladder bias | A hierarchy such as individual, team and society is imposed on an affected population. | Identify actual composition, membership, use or exposure. Establish responsibility where the judgement relies on it. |
-| System-only bias | Multilevel ethics is limited to material systems and misses epistemes, standards, publications, or descriptions. | For a standard that excludes a device, trace the relevant clause to the people whose access depends on that device. If the judgement also depends on the standard’s composition, establish how the clause belongs to its claim-bearing content. |
+| System-only bias | Multilevel ethics is limited to material systems and misses epistemes, standards, publications, or descriptions. | For a standard that excludes a device, trace whose access or work depends on that device and why the loss matters under the applicable value premise. If the judgement also depends on the standard’s composition, establish how the clause belongs to its claim-bearing content. |
 | Architecture absorbs ethics | A cross-scope residual is treated only as architecture because it has a structural shape. | Use `C.30.ILC` for architecture residual and `D.3` and `D.4` when value, harm, responsibility, or admissible sacrifice is live. |
 

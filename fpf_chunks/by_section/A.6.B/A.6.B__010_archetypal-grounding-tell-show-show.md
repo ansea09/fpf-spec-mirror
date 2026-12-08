@@ -6,12 +6,12 @@ section_id: "A.6.B:8"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__010_archetypal-grounding-tell-show-show.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:8 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 15536
-line_end: 15934
+line_start: 15547
+line_end: 15942
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -80,10 +80,7 @@ keywords:
 
 #### A.6.B:8.1 - Tell (universal rule)
 
-Decomposing every normative statement into atomic claims, classifying each under
-exactly one quadrant of the Boundary Norm Square, and expressing cross‑quadrant
-dependencies by claim ID or canonical location rather than paraphrase supports
-later boundary evolution and audit.
+When a rule changes, the reader must be able to find which other claims relied on it. Break each normative statement into claims that can be assessed separately. Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim needs one from another quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
 
 #### A.6.B:8.2 - Show #1: Effect signature vs handler (post‑2015 effect systems)
 

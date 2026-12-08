@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.Core.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
-line_start: 136147
-line_end: 136583
+line_start: 136190
+line_end: 136626
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -349,13 +349,13 @@ The same Δ-discipline applies to every non-CC public identifier, including `UTS
 
 ### G.Core:5 - Archetypal grounding
 
-**Tell.**
+
 A Part G pattern can present a short normative Core linkage section alongside its pattern-scoped `Extensions`. A direct reference with its use conditions also suffices (§4.2). Authors cite the governing definitions of universal obligations, including `A.6.7`, `A.15.3`, `A.19`, `G.0`, and `A.19.CHR`. Typed RSCR trigger kinds and `DefaultGoverningDefinitionRef` references point to named definitions.
 
-**Show 1: Refresh triggers without semantic drift.**
+**Which change calls for another examination?**
 `G.11` uses trigger tokens `T0…T7`. `G.Core` keeps them as aliases and maps them to canonical trigger kinds (e.g., `TelemetryDelta`, `EditionPinChange`, `CrossingBundleEdit`). This makes RSCR reason codes consistent across patterns and avoids re-explaining trigger semantics in every pattern.
 
-**Show 2: Resolving competing defaults.**
+**Where is the applicable default defined?**
 If several patterns imply a default for `PortfolioMode`, the Default Governing Definition Index points to the governing definition, `CC‑G5.23`. Other patterns, including bundle and log patterns, must leave the definition there and cite or delegate to it. A separate local wording could change how their readers interpret the default.
 
 ### G.Core:6 - Bias-annotation (informative)

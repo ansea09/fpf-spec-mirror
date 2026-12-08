@@ -6,12 +6,12 @@ section_id: "C.40.JD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:5 — Archetypal Grounding"
-line_start: 94146
-line_end: 94195
+line_start: 94189
+line_end: 94238
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -68,7 +68,7 @@ At each workplace, the lead brings the local episode and identifies the decision
 
 The shared contribution is a usable way of asking for and interpreting a qualified answer, together with permitted access and maintenance. Its application still requires different engineering, accounting and customer evidence. A common AI assistant may retrieve the approved material and offer contrasting cases within its qualified scope. It does not acquire a right to make the company's commitment, and its fluent answer cannot silently replace the lead's intended practice.
 
-Suppose later work shows that leads can now question an estimate, but commitments from different teams use incompatible meanings of “available capacity”. The completed learning result remains useful. They now need to make commitments across teams using comparable capacity claims, a more demanding use of the acquired judgement. Use these cases to develop the shared repertoire; connect the practices through a useful joint contribution. The relevant accounting and operating Methods must supply the common comparison's meaning. If that construction is unavailable, obtain it before making a commitment that depends on the comparison.
+Suppose the leads can now question an estimate in their own projects. After one estimate has served its purpose, a lead notices that two teams made incompatible commitments against the same shift. One team counted all staffed hours as “available capacity” and the other counted only uncommitted hours. The lead asks how the teams could compare capacity before making a joint promise and starts by tracing the two estimates to their rosters. Here the lead framed the next question. If a consultant supplied that question, the lead’s work can still establish how well they examine the estimates. To judge whether a lead has become better at framing questions, compare with earlier work in which the lead had a similar opportunity. Use these cases to develop the shared repertoire; connect the practices through a useful joint contribution. The relevant accounting and operating Methods must supply the common comparison's meaning. If that construction is unavailable, obtain it before making a commitment that depends on the comparison.
 
 Now stipulate that the preparation needed for recurring cross-team work exceeds the time local managers can provide within their retained commitments. A common service becomes an alternative if it can supply that shared preparation at the required times while local specialists retain their judgements. A specialised development provider is a different alternative if the missing contribution is sustained problematisation and improvement of how the company develops its ways. Its technical suppliers remain explicit. A federation can combine that common work with local conditions. Compare these arrangements against the changed demand, available competence, total work and powers.
 

@@ -6,12 +6,12 @@ section_id: "E.18.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__010_consequences.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:9 — Consequences"
-line_start: 119764
-line_end: 119773
+line_start: 119809
+line_end: 119818
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -56,7 +56,7 @@ keywords:
 
 | Consequence | Benefit | Cost or mitigation |
 |---|---|---|
-| A compact carry-through note can be materialized when another person or later action needs replay. | A practitioner can recover how the accepted problem-side claim led to the applicable pattern contribution and its result. | Ordinary conversation adds no record; transfer, audit, delayed feedback, costly reversal, automation, or durable reuse pays for the note. |
+| A compact carry-through note can preserve the reasoning for a recipient or for later use. | A practitioner can recover how the accepted problem-side claim led to the applicable pattern contribution and its result. | Ordinary conversation adds no record; transfer, audit, delayed feedback, costly reversal, automation, or durable reuse pays for the note. |
 | Positive carry-through structure comes before boundary. | First use is readable before the heavier relation aid. | Boundary checks remain available in one section. |
 | The reader can identify what a result claim means. | Artifacts, telemetry, acceptance, measurement, and refresh can be handled by their own records; unresolved *role enactability* wording goes through E.10.ROLE and then to the pattern for the recovered object or relation. | More than one application may be needed for one wording span from an admitted source. |
 | P2W stays non-procedural. | The pattern can be used in many project situations without prescribing one local procedure. | A work procedure comes from method material or `A.15.2` planning material outside P2W. |

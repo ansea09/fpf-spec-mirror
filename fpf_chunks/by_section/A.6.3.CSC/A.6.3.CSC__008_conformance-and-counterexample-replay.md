@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:7"
 section_title: "Conformance and counterexample replay"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__008_conformance-and-counterexample-replay.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:7 — Conformance and counterexample replay"
-line_start: 18983
-line_end: 19026
+line_start: 18991
+line_end: 19034
 dependencies:
   - "A.15"
   - "A.20"
@@ -43,7 +43,7 @@ A check is retained only if it changes the next admissible use, blocks a concret
 | **CC-CSC-2 (Exact construction when material).** | The same trigger requires `c : X -> Y` with same EntityOfConcern, claim construction, endpoint-scheme relation, preservation, controlled loss, prohibited strengthening, applicability, and return. | Makes a load-bearing coarsening claim testable without making the formal account the ordinary entrance. |
 | **CC-CSC-3 (Admissible use).** | The ordinary candidate names its present use; `Y` has one stated narrower admissible use. | Keeps convenience from becoming broad authority. |
 | **CC-CSC-4 (Non-admissible use).** | The use boundary is clear. Where a proposed stronger use needs lost distinctions or additional support, its limiting condition remains explicit; express the boundary under `F.19:4`. | Blocks authority laundering. |
-| **CC-CSC-5 (Return).** | For ordinary use, a person who needs to verify the comparison can recover its source directly or through an authorized route under the applicable access and timing conditions. An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
+| **CC-CSC-5 (Return).** | For ordinary use, the intended verifier can recover the source directly or through an authorized route under the applicable access and timing conditions. An exact account resolves to `X`, an established source relation, an authority source or the particular contribution needed by a stronger claim. | Preserves the means of verification for the use at issue. |
 | **CC-CSC-6 (Neighbor separation).** | Work, additional source epistemes, correspondence, representation, mathematical-lens use under C.29, viewpoint/`U.View`, grounding, publication occurrence, form, carrier, audience, and bounded use remain separate and use their own definitions, tests, or methods when current. | Prevents a filled coarsening card from becoming an omnibus ontology. |
 | **CC-CSC-7 (Ordinary economy).** | Ordinary cases return the shorter candidate with the source return required for the receiving use (§4.2, §4.4) after comparison; a separate six-row note is optional. Exact endpoint and construction identity open only when independent transfer or the receiving use makes them material. | Preserves usability without deleting the exact branch. |
 

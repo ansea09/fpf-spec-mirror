@@ -6,12 +6,12 @@ section_id: "A.1.RI:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:6 — Bias-Annotation"
-line_start: 3082
-line_end: 3087
+line_start: 3083
+line_end: 3088
 dependencies:
   - "A.1"
   - "A.3.3.PI"

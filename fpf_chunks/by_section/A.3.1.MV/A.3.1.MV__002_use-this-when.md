@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__002_use-this-when.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:0 — Use This When"
-line_start: 11502
-line_end: 11527
+line_start: 11513
+line_end: 11538
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

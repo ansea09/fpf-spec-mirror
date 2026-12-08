@@ -6,12 +6,12 @@ section_id: "C.2.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:4 — Solution"
-line_start: 56767
-line_end: 56807
+line_start: 56784
+line_end: 56824
 dependencies:
   - "A.10"
   - "A.16"
@@ -58,7 +58,7 @@ The following are recurring examples of questions to resolve, not a closed taxon
 
 | Working question | Claim to recover | Possible basis |
 |---|---|---|
-| What did someone experience or do? | The person's bodily sensation, observation or enactment, and what the resulting cue reports. | Witness account, observation circumstances or an observed performance. |
+| What did a participant experience, observe or do? | For a report of bodily sensation, identify the experiencer and what they report. For an observation or action, identify the observer or performer, what happened and what the cue reports. | A first-person or witness account, observation circumstances or an observed performance, as the claim requires. |
 | Where did this reading come from? | The source trace and the operation that produced the reading. If evidence is needed, separately establish what observation supports which target claim. | Trace references, measured events and the calculation or other derivation; evidence qualification for the target claim. |
 | What does this model-derived account report? | The identified model state, probe or decoding operation and its output; the grounds for the interpretation made from that output. | Model-state references, probe conditions and results, and interpretation evidence. |
 | What can the recipient recover from the document? | The particular assertions available to that recipient, and any source or evidence claim on which their use depends. | The identified document edition, accessible content and relevant cited sources. |

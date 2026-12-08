@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.HCS.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
-line_start: 81786
-line_end: 81997
+line_start: 81821
+line_end: 82032
 dependencies:
   - "A.19"
   - "C.11"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern when a practitioner must choose a few architecture-characteristic starter heads for a described holon or for method, system-role-assignment, work, evidence, or cultural-evolution structures recovered from a source label, and the available catalogues are too broad to choose the first project criteria rows.
+Use this pattern when a catalogue offers many possible qualities and you need to choose the first questions to ask about a particular architecture. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 
@@ -119,7 +119,7 @@ A function depends on what performs it, while a functional demand may also depen
 
 ### C.32.HCS:4 - Solution
 
-Choose a starter pack by the admitted holon family or recovered architecture-bearing family. Use the pack only to start narrowing starter heads into project criteria rows; then hand the result to `C.32.ACS` for the project criteria set.
+Identify the entity whose organization might affect the result. Use the starter pack for that kind of entity to find candidate characteristics. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
 
 #### C.32.HCS:4.1 - Starter pack construction
 
@@ -183,7 +183,7 @@ Before ACS criteria-row use, ask whether improving a visible catalogue, benchmar
 
 For example, a correct architecture diagram may reproduce the solution included in an exercise. To assess the learner’s design work, recover the decisions the task left open, the help available, what the learner actually designed and the grounds they supplied. A learner who set and justified a timeout can receive credit for that choice. Credit for the complete design also requires the structural decisions the assignment placed with its designer. Earlier project work can already provide that evidence. If the purpose is to apply an approved design, supplying it is appropriate.
 
-**AI-agent workflow.** A retrieval-action setup starts from evidence refresh, policy controllability, latency, observability, and rollback. Benchmark performance stays a benchmark signal or comparison input until an architecture bearer and scale row are named.
+**AI-agent workflow.** Suppose a service retrieves the rule an archivist needs before a decision deadline. Serving an obsolete rule promptly and serving the applicable rule too late can each defeat that use. The update path and retrieval time therefore suggest separate characteristics to examine. If maintainers must restore a previously working retrieval policy, ask which configurations permit that recovery. A benchmark result can support a project comparison once its subject, scale and conditions fit that use.
 
 **Starter-pack proxy near-miss.** A review team copies availability, throughput, and testability from a software quality catalogue because the list looks mature. The copied heads make the starter pack look complete, but they hide exception growth, evidence reuse, kind substitution, assignment continuity, and Work coverage, which have different bearers and predicates. C.32.HCS keeps the catalogue terms as source wording; A.3.1 and A.15 separate the Method, descriptions, assignments, and Work, while A.2.7 supplies kind-relation structure and substitution only for kinds. HCS carries only the recovered questions to `C.32.ACS`.
 

@@ -6,12 +6,12 @@ section_id: "C.36.MC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__004_problem.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:2 — Problem"
-line_start: 96784
-line_end: 96791
+line_start: 96830
+line_end: 96837
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -28,5 +28,5 @@ Training is called adoption. Publication is called institutional memory and prac
 
 These compressions make cultural claims impossible to falsify. The team cannot tell which relation changed, whether the intended population received or selected anything, what consequence followed, who was authorized to intervene, or what evidence would justify continuation.
 
-Correct classification alone does not repair this difficulty. A team can distinguish teaching, a description and later Work yet leave unexplained what the recipient must learn or obtain, how the contributions work together, and how a useful new result returns to the repertoire. The practice then depends on private reconstruction by the few people who already know it.
+Correct classification alone does not repair this difficulty. A team can distinguish teaching, a description and later Work yet leave unexplained what the recipient must learn or obtain, how the contributions work together, and how a useful new result returns to the repertoire. The practice then depends on the few participants already able to reconstruct the missing connections.
 

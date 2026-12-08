@@ -6,12 +6,12 @@ section_id: "C.32.HCS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:4 — Solution"
-line_start: 81868
-line_end: 81923
+line_start: 81903
+line_end: 81958
 dependencies:
   - "A.19"
   - "C.11"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.32.HCS:4 - Solution
 
-Choose a starter pack by the admitted holon family or recovered architecture-bearing family. Use the pack only to start narrowing starter heads into project criteria rows; then hand the result to `C.32.ACS` for the project criteria set.
+Identify the entity whose organization might affect the result. Use the starter pack for that kind of entity to find candidate characteristics. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
 
 #### C.32.HCS:4.1 - Starter pack construction
 

@@ -6,12 +6,12 @@ section_id: "C.39.RQ:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__008_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.RQ — Construct Situated Method Requirements"
   - "C.39.RQ:6 — Bias-Annotation"
-line_start: 89800
-line_end: 89810
+line_start: 89843
+line_end: 89853
 dependencies:
   - "A.3.1"
   - "C.11"

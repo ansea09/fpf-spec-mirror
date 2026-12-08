@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
-line_start: 2564
-line_end: 2946
+line_start: 2565
+line_end: 2947
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -80,7 +80,7 @@ Use `A.1.STM` when the project needs a connected account. Start with the use to 
 
 ### A.1:1 - Problem Frame
 
-A pump can move water, a theory can carry claims, and a team can coordinate work. FPF needs a referenceable root broad enough for these objects while retaining the different conditions for part-whole, acting and claim-bearing claims.
+Identifying something lets us refer to it. To reason about its parts, its actions or the claims it carries, we must establish the relevant further conditions. A pump moving water and a team coordinating work illustrate claims about action. A theory can carry claims we wish to examine. All three can be identified.
 
 A.1 separates four questions that are often collapsed:
 
@@ -254,7 +254,7 @@ The SlotSpec belongs to the direct relation declaration. Its SlotKind names the 
 
 #### A.1:5.1 - Pump As Acting System
 
-Use this illustrative engineering case to decide whether Pump #37 qualifies as a `U.System`. Take the following construction and operating facts as the case inputs:
+Does the installed pump qualify as a `U.System`? Start with what the candidate can do as one continuing assembly. To explain that response, look for the parts and connections that produce it. To check that the pump can itself serve as a constituent, look for a larger assembly with an installation rule it can actually meet. In this illustrative case the construction and operating facts are:
 
 - Pump #37 is the assembly initially built from casing C37, impeller I37, seal S37, motor M37, inlet flange FI37, and outlet flange FO37. Each is a physical component of that pump under A.14 `ComponentOf`.
 - C37 encloses I37; M37 is bolted to C37 and its shaft is coupled to I37; S37 seals the shaft entry; FI37 and FO37 are fastened to C37 and open into its water passage. These obtaining fastening, enclosure, coupling, sealing, and connection relations assemble the named components as one pump.

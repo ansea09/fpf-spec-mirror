@@ -6,12 +6,12 @@ section_id: "B.2.2:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__012_rationale.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:9 — Rationale"
-line_start: 46127
-line_end: 46132
+line_start: 46144
+line_end: 46149
 dependencies:
   - "A.1"
   - "A.10"

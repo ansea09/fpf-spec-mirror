@@ -6,12 +6,12 @@ section_id: "E.18.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:1 — Problem frame"
-line_start: 119183
-line_end: 119225
+line_start: 119228
+line_end: 119270
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -86,7 +86,7 @@ The team jumps from a convincing problem-side formulation into downstream langua
 
 The practitioner gets one concrete next move: keep the accepted claim in view, state the question and participants, apply the pattern that answers it, and use the result it returns. Split several relation claims before applying their patterns. If the relation or needed facts are missing, keep the cue and stop. If a relied-on result changes, reopen only the continuation that used it.
 
-Add the compact note only when another person or later action must replay that path. The accepted problem-side distinction remains useful without becoming hidden permission to start work.
+Add the compact note only when a recipient or a later use needs to recover that path. The accepted problem-side distinction remains useful without becoming hidden permission to start work.
 
 #### E.18.1:1.4 - Not this pattern when
 

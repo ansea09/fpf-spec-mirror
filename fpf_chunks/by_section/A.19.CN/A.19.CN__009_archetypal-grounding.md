@@ -6,12 +6,12 @@ section_id: "A.19.CN:8"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__009_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:8 — Archetypal Grounding"
-line_start: 38224
-line_end: 38360
+line_start: 38238
+line_end: 38377
 dependencies:
   - "A.19"
   - "A.6.1"
@@ -89,11 +89,14 @@ The three small schemas below show an operations use, an assurance use, and an a
 
 ##### A.19.CN:8.4.1 - Operations CN‑frame — runtime gating and enactment
 
+May this holder start the work now? The entry rule tells you which assignment and state matter and when they must obtain. Look for the actual assignment under its declaring species and a state assessment that covers the required time. To report work already performed, identify its performer and enactment from that occurrence.
+
 _Entity graph view:_
 
 ```
 System ── classifiedAs ──> SystemRoleKind
-System + SystemRoleKind + scope/window ── assignment ──> SystemRoleAssignment
+System + SystemRoleKind ── obtaining assignment predicate of its declared species ──> SystemRoleAssignment
+Entry check ── tests assignment coverage ──> required scope and window
 Role-state graph ── lists ──> State
 Checklist ── tested by evaluation Work ──> StateAssertion
 Work ── performedBy ──> assigned System
@@ -164,7 +167,7 @@ _Relational stub:_
 | **RSG_REFINEMENT** | `REFINEMENT_ID`; `SOURCE_SYSTEM_ROLE_KIND_ID`; `TARGET_SYSTEM_ROLE_KIND_ID`; `SOURCE_STATE_ID`; `TARGET_STATE_ID`; `ENTAILMENT_RULE`; `EVIDENCE_REF` |
 | **CHECKLIST_REEXPRESSION** | `REEXPRESSION_ID`; `SRC_STATE_ID`; `TGT_STATE_ID`; `NORMALIZATION_INSTANCE_ID?`; `BRIDGE_USE_CLAIM_REF?`; `SOURCE_EDITION`; `TARGET_EDITION`; `VALIDITY_WINDOW?` |
 
-At least one enactable source state must correspond under the stated rule to an enactable target state when that is the promised refinement. The re-expression record fixes the two editions and any validity window required by the re-expression or receiving use, so later changes can reopen the affected alignment rather than silently changing an old checklist. A referenced UNM instance retains its required validity window.
+For a request to exhibit one case admitted under both schemes, a single grounded correspondence can suffice. To reuse admission under the source scheme for every case in scope, show that each enactable source case in that scope meets the receiving condition under the correspondence. A source case that can pass while its target fails defeats that general reuse claim. The re-expression record fixes the two editions and any validity window required by the re-expression or receiving use, so later changes can reopen the affected alignment rather than silently changing an old checklist. A referenced UNM instance retains its required validity window.
 
 #### A.19.CN:8.5 - Same basis, different holder and timing cases
 

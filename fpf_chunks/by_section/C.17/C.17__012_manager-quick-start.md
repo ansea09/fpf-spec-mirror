@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 63734
-line_end: 63756
+line_start: 63763
+line_end: 63785
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -58,7 +58,7 @@ keywords:
 
 #### C.17:10.1 - Optional one-page comparison brief
 
-When several people must reuse the same comparison, publish one short view containing only the fields they need:
+When the same comparison must be reused, publish one short view containing the fields its recipients need:
 
 - the working question, bearer, intended use, and stop;
 - the finite corpus or reference set, inclusion rule, source editions, and window;

@@ -6,12 +6,12 @@ section_id: "A.16:6"
 section_title: "Bias and common mistakes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__007_bias-and-common-mistakes.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:6 — Bias and common mistakes"
-line_start: 35134
-line_end: 35149
+line_start: 35148
+line_end: 35163
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -67,7 +67,7 @@ A.16 biases authors toward typed movement and away from “it naturally matured.
 - **Silent branch disappearance.** Retire, merge, or show that a route never became a separate branch.
 - **Status bundle.** Do not call route selection, endpoint admission, publication, current use, and actual authority one state.
 - **Hidden Work.** Formal wording, a gate-facing form, or an operational hook establishes no Work or Work result.
-- **Endpoint substitution.** A.16 docks to the endpoint pattern; it never relaxes or replaces that pattern's conditions.
+- **Endpoint substitution.** A.16 identifies the pattern that governs the later use. That pattern determines whether its conditions are met.
 - **Old formality-only climb.** Unpack “informal to formal” into the move, facet change, route selection, identity case, and use change.
 - **Hidden-lineage laundering.** If an endpoint claim depends on earlier move publications that cannot be recovered anywhere in the publication chain, treat the history as incomplete until those records or an adequate A.16.0 account are supplied.
 

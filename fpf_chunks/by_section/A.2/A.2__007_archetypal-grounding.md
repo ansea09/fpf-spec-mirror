@@ -6,12 +6,12 @@ section_id: "A.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:5 — Archetypal Grounding"
-line_start: 4867
-line_end: 4963
+line_start: 4868
+line_end: 4964
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,7 @@ keywords:
 
 #### A.2:5.1 - Reviewer Membership and a Non-Circular Subkind
 
-The JournalReview practice records one local kind under C.3. The source label locates the definition; the kind itself is recovered through its system-candidate domain, substantive-review condition, boundary probes, and continuity rule:
+May this person count as a reviewer for this submission? Find what the journal requires the reviewer to be able to judge, then look for evidence that the person meets those conditions for this use. If the question is who was commissioned to review the submission, find the appointment instead. The JournalReview practice records one local kind under C.3. The source label locates the definition; the kind itself is recovered through its system-candidate domain, substantive-review condition, boundary probes, and continuity rule:
 
 ```text
 ReviewerSystemRole : U.Kind
@@ -78,7 +78,7 @@ J(Alice, ReviewerSystemRole, KindSignature@ReviewerSystemRole/e3, LaterSlice-18)
 
 The later result follows only from a known failed currentness or fit condition. Ending an assignment alone changes neither judgment because this signature does not use assignment as a feature. If a dependency is unavailable, the result is `unknown`.
 
-For `RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole`, evaluate the two aligned signatures independently for every admitted candidate and slice needed by the declared domain. Only after every defined true narrower judgment implies a true broader judgment may C.3.1 admit the relation. The proposed edge proves neither judgment. An independently obtaining robotics assignment also proves neither judgment unless the relevant signature explicitly uses it as a non-circular feature.
+For `RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole`, first ask what qualifying as a robotics engineer requires under these two aligned definitions. If it requires every engineering qualification plus a robotics condition, the criteria themselves establish inclusion. For a question only about one closed roster, adequate records covering that roster can establish inclusion there, even when the definitions alone leave it open. Only after every defined true narrower judgment implies a true broader judgment may C.3.1 admit the relation. The proposed edge proves neither judgment. An independently obtaining robotics assignment also proves neither judgment unless the relevant signature explicitly uses it as a non-circular feature.
 
 #### A.2:5.2 - Pump in a Cooling Loop
 

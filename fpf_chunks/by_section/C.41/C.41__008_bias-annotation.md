@@ -6,12 +6,12 @@ section_id: "C.41:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__008_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:6 — Bias-Annotation"
-line_start: 94582
-line_end: 94587
+line_start: 94626
+line_end: 94631
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.41:6 - Bias-Annotation
 
-Selection reflects the experience of those asked. Frequent, visible failures can crowd out rare consequential ones, and the person creating the list may never see the costs borne by its user. Include relevant practitioners and people consuming the result. Ask what their work reveals that the proposed questions miss.
+Selection reflects the experience of those asked. Frequent, visible failures can crowd out rare consequential ones. Whoever prepares the list may lack evidence of the costs its users bear. Examine the work of the relevant practitioners and recipients, including what happens when they use the result. What do their actions or reports reveal that the proposed questions miss?
 
 A generated list reflects its prompt, examples and model as well as the task. Treat its fluency as help in proposing questions, not grounds for coverage.
 

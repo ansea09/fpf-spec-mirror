@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:5"
 section_title: "Archetypal Grounding (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__007_archetypal-grounding-informative.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:5 — Archetypal Grounding (informative)"
-line_start: 39678
-line_end: 39715
+line_start: 39695
+line_end: 39732
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -35,7 +35,7 @@ UINDM selects basis positions. A projection to those positions retains their coo
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 
-A program manager maintains a `DeclaredCharacteristicSpace` for manufacturing sites, including ~30 characteristics (quality, safety, cost, throughput, sustainability).
+A program manager maintains a `DeclaredCharacteristicSpace` for manufacturing sites, including ~30 characteristics (quality, safety, cost, throughput, sustainability). Which readings belong on the weekly executive dashboard? Look up the indicator policy for that use and resolve each selection to a position and its Scale. A missing weekly observation raises a different question: what does the policy allow the manager to report about that position?
 
 * The CN‑Spec’s `indicator_policy` for the “weekly executive dashboard” selects a subset:
   `{DefectRate, IncidentRate, UnitCost, LeadTime, EnergyPerUnit, OnTimeDelivery}`.

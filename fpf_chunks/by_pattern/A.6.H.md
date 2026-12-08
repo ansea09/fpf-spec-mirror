@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.H.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
-line_start: 26185
-line_end: 26500
+line_start: 26193
+line_end: 26510
 dependencies:
   - "A.1"
   - "A.10"
@@ -228,6 +228,8 @@ Do not substitute a generic change lexicon for those objects and predicates. A r
 #### A.6.H:5.1 - Assembled pump
 
 Source sentence: “After seal replacement, the assembled pump remains an integral whole.”
+
+Does maintenance need to identify the same asset after the repair, or does operations need to know whether it can run? For the first question, find the rule for continuing the identity of this assembly and check which parts and connections persisted. A test of its required operating response can be needed for the second. The example follows the identity question.
 
 1. The subject is `PumpUnit-37`, not the maintenance record, drawing, or seal-replacement Work.
 2. Suppose the plant tracks this pump by its casing and permits a compatible replacement seal, provided the pump is reassembled with its original inlet and outlet boundaries. The maintenance history identifies the retained casing and the inspection confirms those assembly conditions.

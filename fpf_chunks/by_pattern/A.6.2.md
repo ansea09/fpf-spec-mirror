@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.2.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
-line_start: 18051
-line_end: 18506
+line_start: 18059
+line_end: 18514
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -366,7 +366,7 @@ The details belong to A.6.4 and E.18; EFEM provides the generic discipline.
 #### A.6.2:5.4 - Worked endpoint-value and relation-read profile (engineering SystemDescription episteme kind)
 *(informative)*
 
-To make the C.2.1 value and EFEM law discipline concrete, consider an engineering episteme of a dependent system-description kind whose EntityOfConcern is one `U.System`:
+Suppose an engineer must decide whether two descriptions concern the same system and whether the second merely makes the first more precise. Establish what each description refers to under its own designation rules, then compare what each asserts. The same system can be described under different rules, and a new requirement about that system can add a claim. The comparison below uses an engineering episteme of a dependent system-description kind whose EntityOfConcern is one `U.System`:
 
 | Value named by the EFEM species | How it is identified | Use |
 | --- | --- | --- |

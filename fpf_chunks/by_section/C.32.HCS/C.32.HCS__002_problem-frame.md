@@ -6,12 +6,12 @@ section_id: "C.32.HCS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:1 — Problem frame"
-line_start: 81792
-line_end: 81851
+line_start: 81827
+line_end: 81886
 dependencies:
   - "A.19"
   - "C.11"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern when a practitioner must choose a few architecture-characteristic starter heads for a described holon or for method, system-role-assignment, work, evidence, or cultural-evolution structures recovered from a source label, and the available catalogues are too broad to choose the first project criteria rows.
+Use this pattern when a catalogue offers many possible qualities and you need to choose the first questions to ask about a particular architecture. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 

@@ -6,12 +6,12 @@ section_id: "C.26:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:1 — Problem frame"
-line_start: 68774
-line_end: 68856
+line_start: 68805
+line_end: 68887
 dependencies:
   - "A.10"
   - "A.15"
@@ -105,7 +105,7 @@ Phrase hygiene:
 
 | Risky phrase | Better FPF phrase |
 | --- | --- |
-| Dashboard changed the state. | Name the reported measure and its time. If publication changed how people worked, identify the change and how it was established. |
+| Dashboard changed the state. | Name the reported measure and its time. If publication changed how the work was done, identify the change and how it was established. |
 | Metric acted as observer. | Measurement/publication regime functioned as a probe interaction. |
 | Organization knows. | Coordinated work traces support a low-recoverability state reading over a declared collective bearer. |
 | Market is entangled with product team. | Market participants and the product team respond to each other; identify the observed responses and the model used to relate them. |

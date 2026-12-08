@@ -6,12 +6,12 @@ section_id: "C.41:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__003_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:1 — Problem frame"
-line_start: 94467
-line_end: 94474
+line_start: 94511
+line_end: 94518
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -27,7 +27,7 @@ keywords:
 
 **Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. An organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
 
-The Method selects a bounded question set for a stated use. Start with the result people are trying to obtain and one consequential omission. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
+The Method selects a bounded question set for a stated use. Start with the intended work result and one omission that can prevent it. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
 
 Use a direct question when that settles the immediate difficulty. Use domain inquiry when nobody yet knows what characteristics would serve the work. Selection can reveal that missing contribution, but cannot replace it.
 

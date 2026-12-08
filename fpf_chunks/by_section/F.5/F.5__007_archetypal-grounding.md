@@ -6,12 +6,12 @@ section_id: "F.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:5 — Archetypal Grounding"
-line_start: 129147
-line_end: 129184
+line_start: 129192
+line_end: 129229
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ keywords:
 
 #### F.5:5.1 - Public or Cross-Local Kind Name
 
-A Concept-Set row compares SOSA `Observation`, metrology *measurement result*, ML practice *metric reading*, and a dashboard value exported for comparison. The row is a comparison and evidence surface, not admission or identity of a common result value.
+What could readers safely call a “reading” across several practices? First identify what each proposed name would designate and which of its properties the next user relies on. A Concept-Set row places SOSA `Observation`, metrology *measurement result*, ML practice *metric reading* and an exported dashboard value together for inspection. To choose a common name the editor still needs an established common subject and the conditions under which it can be used.
 
 Keep the objects with the rules that establish them. Pump 14 was measured before the reading was recorded, but this naming example does not identify a dated Work occurrence. If a use needs that occurrence, recover its exact actual performer through A.13 and admit it independently under A.15.1. Attribute it under F.6 only when that use also consumes precise assignment-bound attribution.
 
@@ -79,7 +79,7 @@ The kind label helps readers recover the kind; the description episteme describe
 
 #### F.5:5.3 - Evidence Use Is Not a System-Role Name
 
-Source text may say `ModelFitEvidenceRole`. This naming example does not identify the model-fit evaluation as a dated Work occurrence. It uses three objects: `ModelFitResult_2026-07-15T09-22Z` is a separately constituted domain-local result episteme; `ModelFitTargetClaim-v5` is the target claim; and `ModelFitRunTrace_2026-07-15` is the provenance record. G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
+Suppose a report says `ModelFitEvidenceRole`. What needs a name here: the result, the claim it bears on, the evidence use linking them, or the history of that result? Follow the report from the result it cites to the conclusion the reader must assess. In this example the relevant source information identifies three objects: `ModelFitResult_2026-07-15T09-22Z` is a separately constituted domain-local result episteme; `ModelFitTargetClaim-v5` is the target claim; and `ModelFitRunTrace_2026-07-15` is the provenance record. G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
 
 Keep any operation-result binding, result-episteme inception claim, evidence use, provenance, and current assurance claim separate, and apply the rule that defines or tests each relation.
 

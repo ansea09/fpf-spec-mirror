@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:4 — Solution"
-line_start: 11353
-line_end: 11407
+line_start: 11364
+line_end: 11418
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

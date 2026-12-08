@@ -6,12 +6,12 @@ section_id: "A.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.5/A.5__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
   - "A.5:4 — Solution"
-line_start: 14235
-line_end: 14240
+line_start: 14246
+line_end: 14251
 dependencies:
 keywords:
   - "FPF architecture"
@@ -24,7 +24,7 @@ keywords:
 
 ### A.5:4 - Solution
 
-A.18 supplies the shared Kernel distinction between a characteristic, here fluid temperature, and the scale on which its value is expressed. Both engineering extensions can cite the same Celsius scale. Keep the water-specific fit and its operating range in the cooling extension. For the oil loop choose a correlation that covers its fluid, tube and flow conditions. Test a proposed new Kernel U-kind for cross-domain use under A.8 and check under A.11 whether an existing concept suffices.
+Identify the existing Kernel concept that each application can use. Keep a law, fit or assumption with the extension whose conditions warrant it. A receiving practice may reuse that result once it establishes those conditions for its own question. If a new Kernel U-kind appears necessary, check under A.11 whether an existing concept suffices and test the proposed kind for cross-domain use under A.8. In the cooling calculation, A.18 distinguishes the characteristic (fluid temperature) from its scale. Both extensions can cite the Celsius scale. The water-specific fit stays with its operating range. For the oil loop, choose a correlation that covers its fluid, tube and flow conditions.
 
-When the extension publishes a signature, name the scale declaration it imports and the cooling declarations it provides under A.6.0. A change to the scale calls for checking the calculations that use it. A revised water fit calls for checking the predictions that use that fit. E.5.3 governs the direction of imports. A.6.1:4.8 supplies the separate preservation tests when a mechanism declaration claims refinement, conservative extension or equivalence. Cite a registry entry such as a policy edition where it is used. List in `provides` the declarations the extension actually supplies.
+When publishing a signature under A.6.0, distinguish the declarations the extension imports from those it provides. Follow each changed declaration to the results that depend on it. Here a change to the scale calls for checking calculations that use the scale. A revised water fit calls for checking predictions that used that fit. E.5.3 governs the direction of imports. A.6.1:4.8 supplies the separate preservation tests when a mechanism declaration claims refinement, conservative extension or equivalence. Cite a registry entry such as a policy edition where it is used. List in `provides` the declarations the extension actually supplies.
 

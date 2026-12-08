@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.5.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
-line_start: 14217
-line_end: 14244
+line_start: 14228
+line_end: 14255
 dependencies:
 keywords:
   - "FPF architecture"
@@ -29,21 +29,21 @@ keywords:
 
 ### A.5:1 - Problem frame
 
-A second team wants to reuse a water-loop cooling calculation for an oil installation. Which part of the calculation belongs in the shared Kernel, and which assumptions can the second team use?
+When two practices want to reuse a declaration, separate the distinction they can share from the laws or parameter values that hold only under local conditions. Which part can each practice import, and what must it establish for itself? Consider a second team adapting a water-loop cooling calculation to an oil installation.
 
 ### A.5:2 - Problem
 
-The first team fitted its heat-transfer coefficient for water flowing through a given tube between 20 and 40 °C. Applying that value to an oil loop would extend the fit to a fluid with different flow properties.
+Using the same words and units can make a local result look transferable. In the cooling example, the first team fitted its heat-transfer coefficient for water flowing through a given tube between 20 and 40 °C. Applying that value to oil would extend the fit to a fluid with different flow properties.
 
 ### A.5:3 - Forces
 
-A common temperature scale lets both teams interpret the readings. Each team needs a heat-transfer relation that applies to its fluid and operating regime.
+A common declaration lets users interpret one another’s results. Its usefulness depends on keeping the assumptions of each application visible. Both teams can interpret readings on the same temperature scale while needing different heat-transfer relations.
 
 ### A.5:4 - Solution
 
-A.18 supplies the shared Kernel distinction between a characteristic, here fluid temperature, and the scale on which its value is expressed. Both engineering extensions can cite the same Celsius scale. Keep the water-specific fit and its operating range in the cooling extension. For the oil loop choose a correlation that covers its fluid, tube and flow conditions. Test a proposed new Kernel U-kind for cross-domain use under A.8 and check under A.11 whether an existing concept suffices.
+Identify the existing Kernel concept that each application can use. Keep a law, fit or assumption with the extension whose conditions warrant it. A receiving practice may reuse that result once it establishes those conditions for its own question. If a new Kernel U-kind appears necessary, check under A.11 whether an existing concept suffices and test the proposed kind for cross-domain use under A.8. In the cooling calculation, A.18 distinguishes the characteristic (fluid temperature) from its scale. Both extensions can cite the Celsius scale. The water-specific fit stays with its operating range. For the oil loop, choose a correlation that covers its fluid, tube and flow conditions.
 
-When the extension publishes a signature, name the scale declaration it imports and the cooling declarations it provides under A.6.0. A change to the scale calls for checking the calculations that use it. A revised water fit calls for checking the predictions that use that fit. E.5.3 governs the direction of imports. A.6.1:4.8 supplies the separate preservation tests when a mechanism declaration claims refinement, conservative extension or equivalence. Cite a registry entry such as a policy edition where it is used. List in `provides` the declarations the extension actually supplies.
+When publishing a signature under A.6.0, distinguish the declarations the extension imports from those it provides. Follow each changed declaration to the results that depend on it. Here a change to the scale calls for checking calculations that use the scale. A revised water fit calls for checking predictions that used that fit. E.5.3 governs the direction of imports. A.6.1:4.8 supplies the separate preservation tests when a mechanism declaration claims refinement, conservative extension or equivalence. Cite a registry entry such as a policy edition where it is used. List in `provides` the declarations the extension actually supplies.
 
 ### A.5:End
 

@@ -6,12 +6,12 @@ section_id: "G.8:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__001_intro.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:intro — Intro"
-line_start: 140436
-line_end: 140449
+line_start: 140479
+line_end: 140492
 dependencies:
   - "A.10"
   - "A.21"
@@ -47,7 +47,7 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when** the people or software selecting methods need to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
+**Use this when** a method selector needs to cite the same C.23 admission rules for a G.5 registry entry that already identifies the methods belonging to the family. State what work the rules cover, which rule editions apply, which G.4 conditions they test and what evidence they require. Cite any findings you have already used. You can publish the bundle before anyone has applied the rule. When the selector does apply it, record the outcome and the evidence used in the ledger.
 
 **Boundary.** Use C.23 to define the rule itself. An ordinary G.5 selection can use the established registry rows directly. Create a G.8 bundle when the selector needs this package of rules and evidence.
 

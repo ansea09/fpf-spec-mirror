@@ -6,12 +6,12 @@ section_id: "E.11.PUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:5 — Archetypal Grounding"
-line_start: 111222
-line_end: 111305
+line_start: 111269
+line_end: 111352
 dependencies:
   - "A.13"
   - "A.15"
@@ -92,9 +92,9 @@ If the clinically relevant state existed before the current pattern use, state w
 
 #### E.11.PUA:5.3a - Learned capability and assessment remain separate
 
-For a precise teaching-performer claim, first recover every performer's A.13 core and let A.15.1 independently admit the dated teaching Work; add F.6 only when exact assignment-bound attribution through the same obtaining assignment is current. Use the applicable educational pattern for the educational claim.
+A supervisor needs to know whether a colleague can now carry out a task unaided. Start with what the colleague will have to do, under which conditions and with what help. Look for an occasion on which the colleague's own performance could establish that ability. To establish who taught the lesson, use A.13 and A.15.1 for the performers and the dated teaching Work. Use F.6 if the claim also concerns performance under a particular assignment.
 
-A later assessment episteme may support a claim that the learner demonstrated a bounded capability or skill only when an applicable educational, assessment, evidence-use, or subject predicate establishes that claim. The capability and the assessment episteme remain distinct.
+A later assessment report can supply evidence of what the colleague did. Suppose it records that the colleague found a discrepancy and explained its cause, unaided, on a representative task. A suitable assessment under the intended working conditions can support the supervisor’s judgement about present capability. For the further claim that the colleague learned this during the course, compare the earlier capability under sufficiently similar conditions. If the colleague could already do it, the same successful assessment is compatible with no gain in that ability. E.10.LRN:5.1 develops this distinction. Use the applicable educational and evidence rules for the claim the supervisor actually needs.
 
 A completed lesson, assessment plan, or filled record cannot occupy the learned-capability position by itself; if no applicable capability predicate is available, return `missing-governor` rather than a generic learning result.
 

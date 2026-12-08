@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:4"
 section_title: "Quick worked-slice starter"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__005_quick-worked-slice-starter.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:4 — Quick worked-slice starter"
-line_start: 117808
-line_end: 117819
+line_start: 117853
+line_end: 117864
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,13 +37,13 @@ keywords:
 
 ### E.17.AUD.LHR:4 - Quick worked-slice starter
 
-When you need a starting sentence, choose an example that fits the working situation:
+What needs clarifying in this sentence for the reader’s task? Start with the supported answer to that question. Here are three examples in which the author has checked the stated facts.
 
-| Working moment | Starter sentence |
+| What the reader needs to recover | Possible wording |
 | --- | --- |
-| Architecture note | `This note is one review publication unit about the proposed service boundary, not yet about rollout work.` |
-| Operations review | `This review unit is about the incident episode and its timing contrast, not yet about action approval.` |
-| Semio-heavy paragraph | `This paragraph is about the comparative review unit, not the wider architecture strategy.` |
+| A designer needs the proposed boundary between accepting a booking and fulfilling it. | “In the proposed design the booking service validates the request. The warehouse handles fulfillment.” |
+| An operator needs to know how long after the stop the controller restarted. | “The incident log records the stop at 09:05 and the restart at 09:08, three minutes later.” |
+| A colleague comparing two descriptions needs to know where to find who can release the item. | “The procedure identifies the supervisor who may release the item. The diagram shows the inspection and leaves release authority unspecified.” |
 
 Use these starters only as local examples. If outside observations or downstream constraints change what the sentence can claim, reassess the affected claim under the applicable FPF pattern or project-side basis. A new answer can still address the same question. The starter does not set the first step of a fixed flow.
 

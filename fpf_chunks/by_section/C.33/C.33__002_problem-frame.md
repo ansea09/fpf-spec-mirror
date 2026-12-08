@@ -6,12 +6,12 @@ section_id: "C.33:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:1 — Problem frame"
-line_start: 85211
-line_end: 85278
+line_start: 85248
+line_end: 85315
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -52,13 +52,13 @@ keywords:
 
 ### C.33:1 - Problem frame
 
-Use this pattern when an architect has a description, view, decision record, ADR-like projection, eval report, method handoff, generated relation graph, source model, or realized holon observation that carries or describes selected architecture-relevant structure and needs to know which selected structure is recoverable for the next architecture use.
+Use this pattern when you must decide what a description or observation establishes about the organization of something and whether it answers the next architecture question. A missing connection in a diagram could be absent from the system, omitted by the diagram’s author or outside the scope of the observation. The proposed use determines whether those possibilities need to be distinguished.
 
 Use the same pattern when the carrier is a narrative rendering or principle-framework publication for architecture work: the carrier may preserve a problem-to-structure ordering, problem-situation architecture, solution-move architecture, candidate trade-off, decision rationale, or missing-structure cue, but it may also hide selected structures that the next architecture use still needs.
 
-In architecture-mediated rendering, inspect the chain from carrier to architecture description or view, then to the described holon and its architecture-relevant selected structures in context, then to wider selected source structures, because each relation may have captured and lost different structure.
+Trace the particular connection you need through the account in hand. Which source structures does the underlying architecture description select? Which of those does the published view carry through? Recover the description, its source or an observation of the actual subject at the first point where their difference could change your answer.
 
-Primary working reader: an architect, architecture reviewer, method steward, or AI-assisted architecture worker who must use one carrier or observation without letting it stand for the whole architecture, the project decision, evidence sufficiency, or realized structure.
+Primary working reader: whoever must use one carrier or observation in architecture work without letting it stand for the whole architecture, the project decision, evidence sufficiency, or realized structure.
 
 Typical entry phrases:
 

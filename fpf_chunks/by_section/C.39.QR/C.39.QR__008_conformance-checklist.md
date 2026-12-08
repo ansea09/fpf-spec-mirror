@@ -6,12 +6,12 @@ section_id: "C.39.QR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__008_conformance-checklist.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:7 — Conformance Checklist"
-line_start: 88042
-line_end: 88053
+line_start: 88083
+line_end: 88094
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -24,7 +24,7 @@ keywords:
 
 At the relevant occasion in section 4.6, answer from the work and its grounds:
 
-1. What material did the speaker give, and what must the answer establish or leave to the recipient? If it says “every”, every member of which domain, and what is asked about them?
+1. What material came with the request, and what must the answer establish or leave to the recipient? If it says “every”, every member of which domain, and what is asked about them?
 2. What relation connects the working construction to that subject?
 3. What does the partial result warrant, and what grounds permit the returned inference?
 4. Does that warranted result supply the original use, including necessary connections and shared conditions?

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 65564
-line_end: 65833
+line_start: 65595
+line_end: 65864
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -54,7 +54,7 @@ keywords:
 
 ### C.21:0 - Use This When
 
-Use this pattern when a team must say something practical about the health, maturity, or structure of an already identified discipline. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
+Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for a practical decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
 
 **What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, entropy and concentration are read in the same direction, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
 
@@ -198,7 +198,7 @@ Formal benchmark approval and actual benchmark adoption have separate results, `
 
 #### C.21:6.2 - Biomedicine: evidence resolution without ratio substitution
 
-One claim reports `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3`. A separate result reports `SupportAnchorsPerClaim = 2.4 anchors/claim` for the declared corpus. Neither value is substituted for `ClaimsPerArtifact`. Replication is a separate `ReproducibilityRate` over independent cohorts and a 36-month window.
+An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents. For replication, choose the tested claims, independent cohorts and 36-month window used by `ReproducibilityRate`.
 
 #### C.21:6.3 - Software performance engineering: explicit cross-local use
 
@@ -210,7 +210,7 @@ That directed relation is one counted member of the declared AlignmentDensity ce
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-`TraditionShareEntropy` uses normalized Shannon entropy with base and category set fixed. `TraditionShareConcentration` uses HHI over the same population and has the opposite dispersion direction. A view may show both. If a receiving comparison wants one orientation, it declares `1-HHI` as a transformation and still does not equate that Scale with normalized entropy.
+What aspect of a field's traditions matters to the decision maker? If two contributions are sampled independently from the declared population with its observed shares, the probability that they come from the same tradition is the sum of the squared shares, the HHI used by `TraditionShareConcentration`. `TraditionShareEntropy` uses normalized Shannon entropy with base and category set fixed. It describes the uncertainty about the tradition of one draw. A view may show both. `1-HHI` reverses the concentration orientation and gives the probability of different traditions in the two draws. Its meaning still differs from normalized entropy.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 

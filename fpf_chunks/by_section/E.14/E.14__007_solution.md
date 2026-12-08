@@ -6,12 +6,12 @@ section_id: "E.14:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__007_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:4 — Solution"
-line_start: 113073
-line_end: 113151
+line_start: 113118
+line_end: 113196
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -31,7 +31,7 @@ Keep the target assertion, its EntityOfConcern and its scope recoverable in both
 
 If the pattern distinguishes an EntityOfConcern, the interpretive or operational move applied to that object, and the wider review or work process around it, the text should distinguish them explicitly instead of changing nouns as though the object, move and work were interchangeable.
 
-Begin the Working-Model text in the subject domain. If a pattern is meant to help with a review, design, cultural, research, or operational problem, the recognition text should open from that problem-owning moment before internal taxonomy or package architecture.
+Open the Working-Model text at the difficulty its reader must resolve. A colleague asked for a particular reading can go straight to the instrument and occasion. When the pattern teaches a judgement across fields, give the reader the question that selects what to investigate. For instance, to decide whether a reported value applies to an item now in use, first ask which item and conditions the report actually covers and what could have changed since the observation. That tells a reader in an unfamiliar practice what to look for before the local identification, records and changes are known. A brief opening incident can make the difficulty recognizable. Follow it into the general reasoning as soon as the question is clear. Introduce the taxonomy or package organization where readers need it to use the argument.
 
 If a broader umbrella and a narrower working branch are both live, say plainly what each names, what object is being discussed, what move the reader makes, and what wider work remains outside.
 

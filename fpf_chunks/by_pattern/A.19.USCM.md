@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.USCM.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
-line_start: 39820
-line_end: 40165
+line_start: 39837
+line_end: 40182
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -214,7 +214,7 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 ### A.19.USCM:5 - Archetypal Grounding — informative
 
-#### A.19.USCM:5.1 - Tell
+#### A.19.USCM:5.1 - From admitted measurements to scores
 
 Think of USCM as **admissibility‑gated scoring**:
 
@@ -223,7 +223,7 @@ Think of USCM as **admissibility‑gated scoring**:
 
 **USCM is allowed to transform measures only within the admissibility surface (SCP+CSLC), and it must not hide normalization, aggregation, or ordering.**
 
-#### A.19.USCM:5.2 - Show — rollout-plan evaluation
+#### A.19.USCM:5.2 - Evaluating plans for a product rollout
 
 A program manager evaluates competing rollout plans for a product launch.
 
@@ -234,7 +234,7 @@ A program manager evaluates competing rollout plans for a product launch.
 
 A downstream comparison can use that interval only under a rule that accepts its meaning and uncertainty. The audit identifies the grounds; it does not supply a missing comparison rule.
 
-#### A.19.USCM:5.3 - Show — U.Episteme
+#### A.19.USCM:5.3 - Scoring model families across environments
 
 A research lead compares several model families for deployment across heterogeneous environments.
 

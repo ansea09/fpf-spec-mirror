@@ -6,12 +6,12 @@ section_id: "A.1.RI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 3098
-line_end: 3107
+line_start: 3099
+line_end: 3108
 dependencies:
   - "A.1"
   - "A.3.3.PI"

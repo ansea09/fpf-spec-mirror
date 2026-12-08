@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.9.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
-line_start: 27669
-line_end: 27801
+line_start: 27679
+line_end: 27811
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -77,7 +77,7 @@ Describing the choice does not perform the fold, establish parthood or authorize
 | Weakest-part bound — **WLNK** | Does the specified result and dependency model justify this bound? A bound need not be the exact result, and it is not a cap on every aggregate. |
 | Monotonicity — **MONO** | Under which input/output order and side conditions can improving an input not worsen the result? Interactions can defeat the proposed claim. |
 
-Suppose a station controller sets the speed demanded of a pump and the drive uses measured speed to correct its output. The setpoint passes from the station controller to the drive. The sensor-to-drive feedback path carries the measured speed at its sampling times. A bound on tracking error concerns the closed loop. It depends on the controller, drive and pump response under the specified timing and operating conditions. To move a calculation, check that it still receives the reading and reference it needs in time. To claim that both calculations are submethods of one control Method, identify the procedure that combines them. When the installed controllers divide the work this way, their functional layers describe an operating arrangement. A drawing can also propose such an allocation or group functions for a timing analysis. Use its status and intended use to decide what it says about the installation.
+For a proposed relocation of a calculation, start with the result the move must preserve. Which values must the receiving operation get, at what times, and how much difference could its use tolerate? If the claim concerns the behavior of a feedback loop, follow how the changed timing or value of an output can affect the next input. A station controller, for example, sets the speed demanded of a pump and the drive uses measured speed to correct its output. The setpoint passes from the station controller to the drive. The sensor-to-drive feedback path carries the measured speed at its sampling times. A bound on tracking error concerns the closed loop. It depends on the controller, drive and pump response under the specified timing and operating conditions. To move a calculation, check that it still receives the reading and reference it needs in time. To claim that both calculations are submethods of one control Method, identify the procedure that combines them. When the installed controllers divide the work this way, their functional layers describe an operating arrangement. A drawing can also propose such an allocation or group functions for a timing analysis. Use its status and intended use to decide what it says about the installation.
 
 #### A.9:4.2 - Keep Whole Reidentification Separate
 

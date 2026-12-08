@@ -6,12 +6,12 @@ section_id: "E.10:9"
 section_title: "Ontology recovery rows for overloaded words (LEX L-rules; normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__011_ontology-recovery-rows-for-overloaded-words-lex-l-rules-normative.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:9 — Ontology recovery rows for overloaded words (LEX L-rules; normative)"
-line_start: 107271
-line_end: 107428
+line_start: 107317
+line_end: 107474
 dependencies:
   - "A.10"
   - "A.15"
@@ -62,7 +62,7 @@ keywords:
 
 > **What this section does.** LEX L-rules standardise **how we recover kind and use** in Core and local uses when overloaded everyday words hide FPF concepts.
 > **What this section does not do.** It does **not** restate naming (see **§ 7 MG-DA**) or morphology, casing, and suffix rules (see **§ 8 LEX.Morph**); it **depends** on them.
-> **Guards.** Tokens are classified by **`LEX.TokenClass ∈ {KernelToken, ContextToken, DiscriminatorToken}`** (§ 7.1). Only **CHR:ReferencePlane** may use the bare word *plane*. E.10.D2 keeps the EntityOfConcern, an episteme that describes it, and specification use of that episteme distinct; specification use needs a granting gate named by value. Publication faces, publication forms, `PublicationUnit`s, carriers, and renderings stay separate.
+> **Guards.** Tokens are classified by **`LEX.TokenClass ∈ {KernelToken, ContextToken, DiscriminatorToken}`** (§ 7.1). Use **CHR:ReferencePlane** for the world, concept and episteme distinction. The naming rule concerns framework designations. An optics explanation can still identify the plane containing the incident ray and the surface normal. E.10.D2 keeps the EntityOfConcern, an episteme that describes it, and specification use of that episteme distinct; specification use needs a granting gate named by value. Publication faces, publication forms, `PublicationUnit`s, carriers, and renderings stay separate.
 >
 > An enumeration becomes a CHR construction only when it names a `U.Characteristic` with one declared CSLC scale. Without that declaration, recover the exact construction instead of defaulting to a non-measurable attribute: it may be source wording, a field or other representation element under its direct pattern, an example set, unresolved alternatives, a status or state-frame value set, a local kind or classifier, or another value whose kind and definition are already known. It becomes an A.6.5 `SlotSpec` only inside one exact reusable `RelationSignature`.
 
@@ -152,7 +152,7 @@ A text **passes** LEX if all answers are **Green**:
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
-**Factory.** The shift engineer wants to know which execution failed and which system performed the restart. A failure indication, an approval and a restart are three different observations. The controller’s stop log identifies the observed failure. The deployment bot’s issued command identifies who requested the restart. To attribute a completed restart, check the service’s subsequent start event. Read the names below against those work records before assigning the actions.
+**Factory.** The shift engineer wants to know which execution failed and which system performed the restart. A failure indication, an approval and a restart are three different observations. The controller’s stop log identifies the failed execution. The command log identifies the deployment bot as the requester. A subsequent start event can show that the service started. To find what carried out the restart, follow the operation that brought the service back up. An execution record that identifies the supervisor, the command it handled and the resulting service start can support that attribution. If the records also allow an independent automatic restart, the requester and the later start are known, while the system that carried it out is still unidentified. Read the names below against those records before assigning the actions.
 ✗ “The **process** failed; the **service** restarted itself.”
 ✓ The compact strings `PLC_17#ObserverRole:PipelineOps`, `CAB_Chair#ApproverRole:ChangeControl`, and `OpsBot#DeployerRole:CD_Pipeline_v7` remain quoted source cues only. Start with `E.10.ROLE`; they are neither system-role-kind designations nor assignment occurrences.
 `PLC_17`, `ChangeControlBoardSystem`, and `OpsBot` are independently admitted systems. Use `ObserverSystemRole`, `ApproverSystemRole`, and `DeployerSystemRole` only where those classifications matter. For each precise dated Work occurrence, recover the actual performer through A.13 and let A.15.1 independently admit the occurrence. Add F.6 only when the example or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer. A missing or failed attribution alone leaves independently admitted Work intact; recheck any A.13 or A.15.1 premise invalidated by the same finding under A.15.1:4.1. Omit only assignment identifiers that the receiving example does not use. Source suffixes and interpretation epistemes remain separate.
@@ -175,7 +175,7 @@ procedure wording first recovers one exact `U.Method`; a separately identified c
 ✓ `A.16` keeps `projection` as a move name for route-bounded partialization; `F.9.1` keeps `projection` as a bridge stance label. If one durable reusable replacement name is needed, recover the value and use that need a name, record the applicable **F.8** decision, and then use **F.18** plus **F.17** when public publication is current; otherwise retain the source expression or local phrase rather than flattening both interpretations into one umbrella rewrite.
 
 **Related lexical rules.**
-Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Characteristic` and `CharacteristicSpace` only when one named Characteristic has that enumeration as its declared CSLC scale; collision checks) and section 8 **LEX.Morph** (suffix, prefix, and casing). The only admitted uses of *plane* in the Core are **CHR:ReferencePlane** and the derived operators **CL^plane** and **Phi_plane**; policy flags do not introduce new planes. To distinguish pre-operational and operational states within **ReferencePlane=world**, use **WorldRegime in {prep | live}**.
+Apply section 7 **MG-DA** (anchored head nouns; enumeration rule gate; `U.Characteristic` and `CharacteristicSpace` only when one named Characteristic has that enumeration as its declared CSLC scale; collision checks) and section 8 **LEX.Morph** (suffix, prefix, and casing). For the CHR distinction use **CHR:ReferencePlane** and its derived operators **CL^plane** and **Phi_plane**. Identify a policy flag by the policy condition it records. A geometric plane in a domain example takes its meaning from the geometry used there. To distinguish pre-operational and operational states within **ReferencePlane=world**, use **WorldRegime in {prep | live}**.
 
 #### E.10:9.7 - Guarded-head cross-reference *(normative lexical caution)*
 When one wording head already carries several FPF-governed local interpretations, lexical cleanup should prefer a **guarded-head note** over silent flattening. The note may record that the head remains risky, name the cited texts or patterns that define or constrain the local interpretations, and point readers to the local canonical interpretation in each cited text.

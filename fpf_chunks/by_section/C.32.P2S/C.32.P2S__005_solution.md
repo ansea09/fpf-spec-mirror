@@ -6,12 +6,12 @@ section_id: "C.32.P2S:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:4 — Solution"
-line_start: 81456
-line_end: 81605
+line_start: 81491
+line_end: 81640
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -45,7 +45,7 @@ A distinct usable machine or component supply can have its own product SoI under
 
 Several products can constrain one creator decision. Preserve the relevant demands, shared capacity and authorized limits instead of choosing whichever product makes the preferred option look best.
 
-Compare creator-architecture alternatives by the capability they can provide under those conditions, including the required Methods, people, means, access, cooperation and authority. Carry material gains and losses through to C.32.PAD and to the acceptance of the promised local result.
+Compare creator-architecture alternatives by the capability they can provide under those conditions, including the Methods, performers, equipment, access, cooperation and authority each alternative requires. Carry material gains and losses through to C.32.PAD and to the acceptance of the promised local result.
 
 For example, acquiring equipment, preparing its operators and establishing a workshop's production capability have different completion grounds. Suitable evidence can establish a bounded capability before every future product is used; uncertainty about the later product effect remains explicit. Research may instead finish with a supported answer or a reason to stop the proposed development.
 

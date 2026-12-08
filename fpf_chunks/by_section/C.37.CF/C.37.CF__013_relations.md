@@ -6,12 +6,12 @@ section_id: "C.37.CF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__013_relations.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:12 — Relations"
-line_start: 87204
-line_end: 87212
+line_start: 87245
+line_end: 87253
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

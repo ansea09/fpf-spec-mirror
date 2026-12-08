@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RQ.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.RQ — Construct Situated Method Requirements"
-line_start: 89617
-line_end: 89870
+line_start: 89660
+line_end: 89913
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -143,7 +143,7 @@ Carry the useful reason and limit in the same criteria or recommendation result.
 
 The situation family is a safety-relevant controller change combining firmware and supplier-originated harness geometry under a fixed release calendar. The intended Work produces one released change with traceable affected requirements, implementation revisions, verification results, evidence status, and human release authority. Some cases have signed supplier evidence before integration; others have only versioned provisional evidence until later. AI support may suggest trace links but may not receive confidential geometry or decide release.
 
-Three accounts inform the release decision. The project plan gives dates, allocations and decision authority. The process account shows how supplier evidence, integration and verification support a release decision across changes. The case record shows which evidence is available for this release and how it affects the next decision. Use each account to identify criteria for what it describes.
+To derive criteria for a new release, work back from the decision that someone can actually take. What must already be true to authorize release? Which of those conditions must hold earlier, when the team can still choose how to integrate? Here signed evidence is due at safety closure. That establishes a release criterion. It leaves the choice of when to integrate open unless an earlier condition rules out an alternative. Look for dates, allocations and authority in the project plan, dependencies among the contributions in the process account, and the editions actually available for this change in the case record.
 
 Required Method contributions are stated without selecting an architecture: produce the affected hardware verification result; integrate the implementation against a versioned evidence state; produce signed supplier approval or a missing-approval stop; and return release, withhold, or next-slot authorization under named human authority. Evidence reconciliation and trace review are additional candidate contributions, not pre-admitted Methods.
 

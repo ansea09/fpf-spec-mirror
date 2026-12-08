@@ -6,12 +6,12 @@ section_id: "G.0:4"
 section_title: "Solution — CG‑Spec as the design-time legality gate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.0/G.0__005_solution-cg-spec-as-the-design-time-legality-gate.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)"
   - "G.0:4 — Solution — CG‑Spec as the design-time legality gate"
-line_start: 136623
-line_end: 136858
+line_start: 136666
+line_end: 136901
 dependencies:
   - "A.10"
   - "A.17"
@@ -194,7 +194,7 @@ Begin with the receiving question and the available material: the task or decisi
 
 ##### G.0:4.5.1 - Obtain the comparison basis
 
-1. **Recover the decision and its conditions.** Use C.39.RQ:4.1 to work backward from what the recipient must decide or explain using this comparison, and forward from what each proposed way can supply. If the decision concerns work done by other people, follow it through to the result those people need. Inspect the request, relevant commitments or rules, and the descriptions of actual use. For each consequential success or failure, ask which property of the subject makes that difference. Recover a binding limit from its applicable requirement or authorized allocation; an observed value establishes performance under its conditions, not the limit the receiver must accept. Where two uses need different conditions, retain distinct scope slices.
+1. **Recover the decision and its conditions.** Use C.39.RQ:4.1 to work backward from what the recipient must decide or explain using this comparison, and forward from what each proposed way can supply. If the decision affects work performed elsewhere, follow it to the result its recipients need and the conditions in which they can use it. Inspect the request, relevant commitments or rules, and the descriptions of actual use. For each consequential success or failure, ask which property of the subject makes that difference. Recover a binding limit from its applicable requirement or authorized allocation; an observed value establishes performance under its conditions, not the limit the receiver must accept. Where two uses need different conditions, retain distinct scope slices.
 
    **Choose what to compare.** An editor asks for help with a publisher's catalogue index. Find out what the editor must decide. To choose an index for this edition, compare how the entries in each candidate index lead readers to the material they need. To explain the effort spent on past editions, examine the work performed and the resources it used. To recommend a method for later editions, compare what each method can deliver under the conditions those editions allow. When the editor needs several of these results, identify which work produced each index and how the method was used wherever the conclusion relies on those connections. A commission that already establishes the subjects and an applicable comparison rule can proceed directly to comparing them.
 

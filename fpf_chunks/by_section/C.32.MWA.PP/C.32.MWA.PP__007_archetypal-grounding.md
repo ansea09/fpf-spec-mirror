@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:5 — Archetypal Grounding"
-line_start: 83749
-line_end: 83928
+line_start: 83784
+line_end: 83965
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -196,6 +196,8 @@ The worked arrangement ends with the used comparison and its unresolved items. I
 Keep the reporting task, but add a separately chosen purpose: an analyst must learn to identify when a changed source condition alters the comparison. The AI-assisted production arrangement can continue supplying this week's usable result while the learning work is arranged. Include the learning time in the same capacity account.
 
 Use appropriate learning Methods to design representative practice and perform it with feedback and correction. Give the learner a relevant notice and its receiving question, with the assistance permitted for this learning purpose. Ask the learner to identify the condition, show which conclusion it changes and explain why. Feedback addresses the observed omission; a subsequent attempt tests the repaired operation. Giving the answer before an attempt may support production while defeating the particular evidence sought about the learner's own performance.
+
+If the analyst will also have to recognize when this comparison is called for, give them later planning requests at intervals through the same channel as ordinary work. Retain the usual access to notices. Leave the choice of method and records to the analyst. One request might need only the current quoted date. Another turns on whether orders already accepted fall under a changed term. In the latter, observe whether the analyst identifies the applicable premise, looks up the order and effective dates, and uses that relation to answer. Naming the two dates beforehand would let the analyst demonstrate the comparison with its inputs already selected.
 
 When the claim concerns unfamiliar work or retained ability, use an assessment Method for that transfer or retention claim under the required support and timing conditions. One successful attempt supports only what was exercised. If the later work permits a source or AI aid, test the person's required contribution with that support instead of silently changing the goal to unaided recall.
 

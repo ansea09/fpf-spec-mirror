@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 120160
-line_end: 120404
+line_start: 120205
+line_end: 120449
 dependencies:
   - "A.10"
   - "A.15"
@@ -139,7 +139,7 @@ Use the numbered recovery branch below only when a named use depends on the iden
 
 #### E.18.3:4.0a - Exact relation references
 
-When another person or later use must replay how one selected relation occurrence participates in the selected transformation-flow structure or supports a separately current subject use, materialize one ordinary C.2.1 episteme. Its EntityOfConcern is the already-obtaining relation occurrence, its ClaimContent contains only the current reference use below, and its effective ReferenceScheme governs every designation.
+When a recipient or a later use needs to recover how one selected relation occurrence participates in the selected transformation-flow structure or supports a separately current subject use, materialize one ordinary C.2.1 episteme. Its EntityOfConcern is the already-obtaining relation occurrence, its ClaimContent contains only the current reference use below, and its effective ReferenceScheme governs every designation.
 
 *Transformation-flow relation reference* is Plain wording for this use, not a local U-kind. The episteme’s edition and currentness remain ordinary C.2.1 and G.11 concerns; they do not add an identity field or ambient context.
 

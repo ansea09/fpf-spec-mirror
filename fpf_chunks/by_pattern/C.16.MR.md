@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.MR.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
-line_start: 61740
-line_end: 61950
+line_start: 61765
+line_end: 61975
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -150,7 +150,7 @@ If s=f, q is independent of p and the test does not distinguish the two conditio
 
 Now change the procedure by offering hints. The earlier rates may cease to apply. Recover rates for the changed procedure or restore independent performance if that remains the target. The subject's capability and assessment Methods establish those conditions; the general construction shows where they enter the inference.
 
-This population estimate does not identify which particular people or agents have the capability. That different question requires an individual assessment account.
+This population estimate does not identify which individual holders have the capability. That different question requires an individual assessment account.
 
 #### C.16.MR:5.3 - Interpret a wrapping event counter
 

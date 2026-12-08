@@ -6,12 +6,12 @@ section_id: "A.19.SPR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__005_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:3 — Forces"
-line_start: 36959
-line_end: 36967
+line_start: 36973
+line_end: 36981
 dependencies:
   - "A.10"
   - "A.16"

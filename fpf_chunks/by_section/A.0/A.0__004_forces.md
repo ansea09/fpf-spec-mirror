@@ -6,12 +6,12 @@ section_id: "A.0:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.0/A.0__004_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
   - "A.0:3 — Forces"
-line_start: 2331
-line_end: 2339
+line_start: 2332
+line_end: 2340
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -59,8 +59,8 @@ keywords:
 
 | Force                         | Tension                                                                         |
 | ----------------------------- | ------------------------------------------------------------------------------- |
-| **Readability vs Rigor**      | One‑liners for managers ↔ lawful definitions with editions and scale types.     |
+| **Readability vs Rigor**      | A short definition can guide a first choice. Reusing a measurement may also require the defining edition and scale type.     |
 | **Creativity vs Assurance**   | Open‑ended search (OEE/QD) ↔ conformance, parity, and publication discipline.   |
 | **Comparability vs Locality** | Shared N‑U‑C‑D terms ↔ context‑local CG‑frames and bridges with CL.             |
-| **Tool‑agnostic Core**        | Conceptual publication in UTS ↔ engineering teams’ urge to cite specific tools. |
+| **Tool‑agnostic Core**        | Publish a term’s reusable meaning in UTS. Cite a particular tool where the application depends on it. |
 

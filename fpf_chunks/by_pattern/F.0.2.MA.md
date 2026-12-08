@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.MA.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
-line_start: 127338
-line_end: 127498
+line_start: 127383
+line_end: 127543
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -152,7 +152,7 @@ The worked case illustrates allocation decisions. It does not establish the effe
 
 ### F.0.2.MA:9 - Consequences
 
-The engineer gains a language or description whose source decisions can be challenged and repaired locally. Reuse becomes more selective. The new body omits material that a current supplier already provides and preserves differences that matter to the receiving use.
+A later author can trace a disputed method contribution to the source and conditions that warranted including it. When those grounds change, the author can revise the affected part of the language or description. Reuse becomes more selective. The new body omits material that a current supplier already provides and preserves differences that matter to the receiving use.
 
 The cost is retaining the few source and dependency facts needed for later reconsideration. For a one-off question that F.0.2 or a direct source already closes, another allocation account adds no value.
 

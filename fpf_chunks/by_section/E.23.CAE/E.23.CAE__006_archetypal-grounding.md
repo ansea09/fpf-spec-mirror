@@ -6,12 +6,12 @@ section_id: "E.23.CAE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:5 — Archetypal Grounding"
-line_start: 124592
-line_end: 124623
+line_start: 124637
+line_end: 124668
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -30,11 +30,11 @@ keywords:
 
 **Situation.** A practitioner can explain a structural decision principle when it is named but does not use it in a differently worded workplace case. The failure may concern retrieval, recognition of applicability, adaptation, enactment, or an envelope limit; “they forgot” decides none of these.
 
-**Probe.** First confirm that the workplace case lies inside the claimed capability envelope. Without reteaching, present a qualified reference case that the practitioner previously solved, then the workplace case, then the reference again. Ask separately whether the principle is relevant before asking for a solution.
+**Probe.** Check that the workplace case lies within the claimed capability envelope. What approach did the practitioner choose when deciding how to handle the case? Use the earlier attempt if its task, help and response are known. If a new uncued observation is needed, give a comparable workplace case while the practitioner still has to choose what to look for. Observing or asking how they begin can reveal the choice without naming the principle. A later question about that principle, a familiar reference case or a structural comparison may suggest it. Use those conditions to examine what the practitioner can do with that support. Return to the reference task when the question concerns recovery of the previously observed response.
 
 If a structural comparison makes the principle recognizable and the practitioner can then adapt it, the observations show reference availability and successful prompted use. They support applicability-selection failure under the uncued condition only if the comparison made an already available relation recognizable without supplying missing guidance. If new guidance remains a possible explanation, retain that rival and leave the stronger distinction unresolved. Neither observation proves one universal retrieval mechanism or complete workplace capability.
 
-When an existing instruction selects the follow-up, use the result under the conditions of that instruction. If a consequential choice between changed support, further learning and another response remains open, take it to the person or body entitled to decide.
+When an existing instruction selects the follow-up, use the result under the conditions of that instruction. If a consequential choice between changed support, further learning and another response remains open, take it to whoever holds that choice under the applicable terms.
 
 The case keeps the first probe small while retaining the distinction between prompted use and the stronger applicability diagnosis.
 

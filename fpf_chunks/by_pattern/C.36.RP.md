@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 96527
-line_end: 96739
+line_start: 96573
+line_end: 96785
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -99,11 +99,11 @@ Return the missing contribution in terms a provider can act on: “relate this i
 
 #### C.36.RP:4.3 - Choose how the method will remain obtainable
 
-Decide which contributions the receiving participants will perform themselves and which they will obtain through other people, AI or tools. Keep the capability where the later use needs it. A person who must recognize a faulty physical interpretation needs that understanding; an available specialist or AI may supply the algebra.
+Decide which contributions the receiving participants will perform themselves, which they will obtain from other providers and which tools will support the work. Keep the capability where the later use needs it. A person who must recognize a faulty physical interpretation needs that understanding; an available specialist or AI may supply the algebra.
 
 Compare retaining the existing arrangement, adding a contributor, teaching or training, providing a tool, changing the method, and retiring a superseded way only where those alternatives answer the found difficulty. C.11 supplies a consequential choice among formed options. C.40 supplies construction of alternatives when the way is still to be found.
 
-Retain the material that makes the selected arrangement usable. Depending on the gap, this can be a readable construction, its inputs and conditions, an explanation of a decisive step, an executable model or an example that shows how to change the method. Keep access to the needed performer or executor as part of the arrangement. If several contributions are promised, trace the allowed uses through the people, tools and handovers they need. Establish whether the provisions can meet their respective commitments together. One handover can be assessed on its own delivery conditions. Select a form that the receivers can use.
+Retain the material that makes the selected arrangement usable. Depending on the gap, this can be a readable construction, its inputs and conditions, an explanation of a decisive step, an executable model or an example that shows how to change the method. Keep access to the needed performer or executor as part of the arrangement. If several contributions are promised, trace the allowed uses through the performers, tools and handovers they need. Establish whether the provisions can meet their respective commitments together. One handover can be assessed on its own delivery conditions. Select a form that the receivers can use.
 
 When the method changes, make the changed operations and conditions recoverable so participants can obtain the version their work needs. Keep the earlier variant when continued use, comparison or recovery needs it. An access repair can leave the method itself unchanged.
 

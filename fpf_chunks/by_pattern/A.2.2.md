@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.2.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
-line_start: 5451
-line_end: 5813
+line_start: 5452
+line_end: 5814
 dependencies:
   - "A.1"
   - "A.15"
@@ -203,7 +203,7 @@ Do not put the threshold into the local system-role-kind name.
 
 #### A.2.2:6.1 - Manufacturing Cell
 
-This constructed example states the robot's ability separately from its assignment:
+Can the assigned robot make the seam this particular job needs? Find the conditions and tolerance of the job, then ask what the evidence establishes for that robot in those conditions. The shift assignment answers who is designated. It leaves the achievable tolerance open. This is the capability statement available in the constructed case:
 
 ```text
 CapabilityStatement:

@@ -6,12 +6,12 @@ section_id: "E.18.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:4 — Solution"
-line_start: 119247
-line_end: 119602
+line_start: 119292
+line_end: 119647
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -84,7 +84,7 @@ If a selected CGUS already exists, an A.22 demonstrative slice may include this 
 
 Here and elsewhere in this pattern, *move* is Plain wording for the current use action or continuation: stating a question, applying the pattern that answers it, keeping its returned result, stopping, splitting, or reopening. In another case it may instead refer to an independently defined recommendation, PlanItem, enabled continuation of a qualified CGUS, dated Work, or actual Transformation. No universal Move object or shared identity connects proposed, chosen, and performed work.
 
-The decision aid below helps the practitioner choose which relation question to answer now. Fill a compact carry-through or replay episteme only when another person or later action must recover the path. The aid shows the accepted claim, concrete question, relation and participants, pattern contribution that answers it, returned result or stop, and the smallest continuation to reopen after a relied-on result changes.
+The decision aid below helps the practitioner choose which relation question to answer now. Use a compact carry-through or replay episteme when a recipient or a later operation needs to recover the path. The aid shows the accepted claim, concrete question, relation and participants, pattern contribution that answers it, returned result or stop, and the smallest continuation to reopen after a relied-on result changes.
 
 Choose the first of these three levels that lets the current reader act and, when later use requires replay, lets that reader recover the path to the result or stop:
 
@@ -141,7 +141,7 @@ The conversational move, optional positive note, and stop description therefore 
 
 If a later use asks whether a P2W relation occurrence persists, recurs, ceases, or participates in another relation, reopen `A.6.RCD` and obtain the direct subject settlement and admission before declaring or instantiating such a kind.
 
-A positive use closes only when the accepted card and carried slice remain current for the receiving use, the cited pattern has returned its result for that use, and the rationale remains a truthful claim in the note or is directly recoverable in conversation. A preceding P2W note may be cited for replay, but it supplies neither occurrence continuity nor a supporting relation; use each relation's defining predicate and identity rule. If these conditions fail, correct the value-kind pair, apply the pattern that answers the question, split the claims, or retain a reduced-use cue and stop.
+A positive use closes only when the accepted card and carried slice remain current for the receiving use, the cited pattern has returned its result for that use, and the rationale can be recovered from the current work or its note and accurately states why the result supports that use. A preceding P2W note may be cited for replay, but it supplies neither occurrence continuity nor a supporting relation; use each relation's defining predicate and identity rule. If these conditions fail, correct the value-kind pair, apply the pattern that answers the question, split the claims, or retain a reduced-use cue and stop.
 
 #### E.18.1:4.0a - P2W Declarative Carry-Through Structure
 

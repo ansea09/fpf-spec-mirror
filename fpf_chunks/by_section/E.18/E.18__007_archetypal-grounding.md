@@ -6,12 +6,12 @@ section_id: "E.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:6 — Archetypal Grounding"
-line_start: 118864
-line_end: 118941
+line_start: 118909
+line_end: 118986
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -97,9 +97,9 @@ A new uncertainty or suitability valuation may preserve S; substituting a select
 
 *One first-principles P2W specialization.* A first-principles-to-work path is one path through a selected transformation-flow structure, not P2W as a whole: `U.Signature(profile=FormalSubstrate)` declaration, principle frame, mechanism, normalization, selection, planning, pre-run work-entry claim, later Work occurrence when one exists, and current evaluation or currentness relations occupy identified positions. `E.18.1` separately carries the accepted problem-side claim through whichever of those relations becomes current.
 
-*Cooling-loop first use.* For an emergency-load review, begin with the independently grounded cooling-loop stabilization Transformation, its control-law mechanism, the measurement and setting-change WorkPlan, and any dated test-run Work that occurred. Select only the relations whose predicates and case facts connect the participants for that review, then apply the constraints and use frame in 5.1. A work-to-change or production claim uses its direct predicate or the local claim route stated in the Intent; proximity of the plan, run and stabilization supplies no such claim. Locate the needed path or slice. Stop at that first useful selection when no crossing, launch, publication, comparison, cycle, refresh or assurance claim is current. An emergency-load model valuation can reuse S only while its selected constituents and obtaining relations remain unchanged.
+*Cooling-loop first use.* Did the loop stabilize under the emergency load, or is the reviewer asking how the team plans to test it? For the planned test, follow the WorkPlan to the specified load, measurements and setting changes. For the outcome of an actual run, find which load the loop experienced, how stabilization was defined and which observations establish whether it occurred. If the question is what brought about stabilization, trace the control-law mechanism through the commands actually applied and the response. Establish the work-to-change relation under its direct predicate or the local claim route stated in the Intent. A response also compatible with a fall in load leaves the cause open. Use the relations supported for the question to select the structure under §5.1. Locate the needed path or slice. Stop at that first useful selection when no crossing, launch, publication, comparison, cycle, refresh or assurance claim is current. An emergency-load model valuation can reuse S only while its selected constituents and obtaining relations remain unchanged.
 
-*Supply chain.* The loci run from procurement through inbound quality control and normalization to supplier selection; selection and planning inform each other; planning leads to execution and then refresh. Execution includes receipt Work admitted under `U.Work` and keeps its receipt records separate; refresh uses quality telemetry and re-emits the affected faces.
+*Supply chain.* To decide whether a delivered lot can enter stock, follow that lot from receipt to its applicable incoming-inspection condition. Identify what arrived, what was checked and which result the receiving decision uses. Receipt is dated `U.Work`; the receipt record can help identify the lot. An inspection made after delivery can inform a later supplier choice if its findings apply to the supplies then being compared. To explain the choice for the order already placed, look for the information available when that choice was made. If revised quality data change a comparison or plan, follow their actual uses and update the affected publication faces.
 
 When an incoming lot moves from the supplier-receipt position to the internal-QC position and its locality binding changes, record the crossing with `CrossingRef`, the A.2.6 locality fact, the rule that permits the change, and the A.21 gate. If the two labels also use different local senses, identify their F.17 cells and test the F.9 Bridge, the C.2.1 bounded-use claim, and current reliance separately.
 

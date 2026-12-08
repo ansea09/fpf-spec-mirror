@@ -6,12 +6,12 @@ section_id: "C.32.LCA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:6 — Bias-Annotation"
-line_start: 81191
-line_end: 81198
+line_start: 81226
+line_end: 81233
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.32.LCA:6 - Bias-Annotation
 
-The method can overfavor engineered, measurable interactions. Human participants can contest the goal, decline a request or hold interests that the model omitted. Recover what they have committed to and their protected conditions before treating a proposed arrangement as available.
+The method can overfavor engineered, measurable interactions. Participants can have grounds to contest the goal or decline a request. For example, a person may have interests the model omitted, and a supplier may already be committed elsewhere. Recover the relevant commitments and protected conditions before treating a proposed arrangement as available.
 
 A layered picture can overfavor hierarchy. Shared resources, peers, external suppliers and overlapping authority may require coordination without one superior controller. Examine the actual influence and decision rights.
 

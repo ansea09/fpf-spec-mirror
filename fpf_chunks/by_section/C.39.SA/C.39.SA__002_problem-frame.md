@@ -6,12 +6,12 @@ section_id: "C.39.SA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:1 — Problem frame"
-line_start: 88469
-line_end: 88472
+line_start: 88510
+line_end: 88513
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.39.SA:1 - Problem frame
 
-**Use this when** you must decide how far to follow the parts and enclosing wholes of a system, Method, Work or other holon, or what to represent so that a colleague can use the model to answer a particular question. A commission can specify some of these choices and leave others to you. You can make the selection before a model or explanation exists, or revisit it when a recipient cannot use what you supplied. If the relevant whole and model already settle the commissioned task, use them directly.
+**Use this when** you must decide how far to follow the parts and enclosing wholes of a system, Method, Work or other holon, or what to represent so that the intended recipient can use the model to answer a particular question. A commission can specify some of these choices and leave others to you. You can make the selection before a model or explanation exists, or revisit it when a recipient cannot use what you supplied. If the relevant whole and model already settle the commissioned task, use them directly.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.18.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
-line_start: 134693
-line_end: 135694
+line_start: 134738
+line_end: 135737
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -544,7 +544,7 @@ Find a sentence in which this reader will have to use the name. Start with the c
 Judge candidates on:
 
 - semantic fidelity: does the label preserve the governed value without adding or losing required conditions?
-- reader ergonomics: can the intended reader recognize, say, and remember it in the current situation?
+- reader ergonomics: can the intended user recognize and reuse the name in the current situation? Check pronunciation and recall when the work needs them.
 - morphology fit: does the word shape fit the kind being named?
 - alias risk: will a careful reader import a wrong sense from nearby FPF patterns or external practice?
 
@@ -554,17 +554,17 @@ A candidate can be selected despite a remaining weakness. The `SelectionRational
 
 ##### F.18:4.3.1 - Try the names in the reasoning they must carry
 
-**Naming mantra.** What must the reader decide? What does the name suggest, and which relation actually matters? Choose the noun and verb together. Make the inference aloud with the field names. What is each thing **in this claim**, what holds between these very things, and why does that warrant the conclusion here? Use *as a …* where it identifies the relevant type or role. Where a relation does the work, name its participants and the field rule that makes it hold. Could the facts just stated still be true if the conclusion were false? Supply the missing ground, narrow the conclusion or leave the question open. Try the short form people will repeat. If the work changed, or only its description changed, what would they inspect or alter? Which part of the inference travels to another case, and what must be established there? Keep the wording that preserves the distinction in use.
+**Naming mantra.** What must the reader decide? What does the name suggest, and which relation actually matters? Choose the noun and verb together. Make the inference with the field names in the form the practitioner uses. Say it aloud when the name must work in speech. What is each thing **in this claim**, what holds between these very things, and why does that warrant the conclusion here? Use *as a …* where it identifies the relevant type or role. Where a relation does the work, name its participants and the field rule that makes it hold. Could the facts just stated still be true if the conclusion were false? Supply the missing ground, narrow the conclusion or leave the question open. Try the short form the intended users will reuse. If the work changed, or only its description changed, what would they inspect or alter? Which part of the inference travels to another case, and what must be established there? Keep the wording that preserves the distinction in use.
 
 Try the relation words with their local subjects as well as the nouns. “B is a subsystem of A” assigns B a role relative to the named whole. It leaves open how B affects A. A connection, a requirement on it and a record that it held can warrant different conclusions. Use A.6.P:4.2 to identify the predicate, its participants and the conditions under which it holds. If you call something a *composition law*, a colleague should be able to say which rule in this field the name denotes and use it in the inference. For example, “With a common command, our composition law uses the same command setting in the response function of each heater. Different heaters may give different powers at that setting.” Retain the general name when teaching a peer to see the relationship. E.7:4.1 shows how to test all the correspondences that carry the inference.
 
-Start with the question a colleague has to answer. Say the proposed name in a sentence about a familiar subject, using the short form people will actually repeat. What would that wording prompt the colleague to inspect, compare or change? Try the nearest plausible reading that would send them to a different object or lead to a different decision. For a family of names, try the names together. A dictionary can give each word a distinct definition while the instruction “go up a level” still leaves the engineer guessing what to do.
+Start with the question the recipient has to answer. Use the proposed name in a sentence about a familiar subject, in the short form that will recur in the work. What would that wording prompt the recipient to inspect, compare or change? Try the nearest plausible reading that would send them to a different object or lead to a different decision. For a family of names, try the names together. A dictionary can give each word a distinct definition while the instruction “go up a level” still leaves the engineer guessing what to do.
 
-Choose the noun and the verb together. In a pump, **the bushing is part of the shaft support** identifies systems at different scales. **Reaming the bore is a submethod of making this bushing** identifies two scales within the chosen method. In the machining shop **the machine tool reams the blank** identifies a system doing work and the material it changes. In assembly **the fitter installed the bushing in the support** identifies an occurrence of work. **The bushing is now part of the support** gives a consequence of successful installation. A shop instruction that the bushing *goes into* the support could specify insertion, physical fit or membership in the finished assembly. Say *the fitter installed it*, *it fits the bore* or *it forms part of the support*, according to the claim. If only the drawing changed, its revision might correct an as-built view or propose a new arrangement. Its status matters for a claim about an approved design. Establishing installation takes evidence about the pump. E.18 follows the actual transformation and use. E.10.ARCH and A.22 distinguish the organization of the equipment, its planned arrangement and what a view depicts.
+Choose the noun and verb together so that the reader can tell whether a sentence describes a constituent of a whole, an operation a method includes, an action that occurred or a condition that now holds. In a pump, **the bushing is part of the shaft support** identifies systems at different scales. **Reaming the bore is a submethod of making this bushing** identifies two scales within the chosen method. In the machining shop **the machine tool reams the blank** identifies a system doing work and the material it changes. In assembly **the fitter installed the bushing in the support** identifies an occurrence of work. **The bushing is now part of the support** gives a consequence of successful installation. A shop instruction that the bushing *goes into* the support could specify insertion, physical fit or membership in the finished assembly. Say *the fitter installed it*, *it fits the bore* or *it forms part of the support*, according to the claim. If only the drawing changed, its revision might correct an as-built view or propose a new arrangement. Its status matters for a claim about an approved design. Establishing installation takes evidence about the pump. E.18 follows the actual transformation and use. E.10.ARCH and A.22 distinguish the organization of the equipment, its planned arrangement and what a view depicts.
 
-When a term must carry reasoning across levels of model abstraction, try it in a colleague’s own design question. “This pump, as a subsystem of our station, met its pressure criterion on the bench. Can I accept the station’s specified outlet flow? A bypass returns part of the pump discharge upstream. I can use a station-outlet measurement or calculate the delivered flow from a balance that includes the bypass.” The subsystem relation directs attention to the installation. The bypass supplies a local reason to change where the engineer measures. If an operator needs only a gauge reading, the engineer can ask for it in the usual shop language. When teaching how to assign the type, the same utterance makes both the general role and the particular pump audible. Use the number of levels the decision calls for (B.5.MR:4.3).
+When a term must carry reasoning across levels of model abstraction, identify the inference it should support. Calling one system a subsystem of another lets a reviewer ask whether evidence about the part also covers the condition required of the whole. In a design review this can change which measurement the engineer seeks. “This pump, as a subsystem of our station, met its pressure criterion on the bench. Can I accept the station’s specified outlet flow? I need to find where the specified flow must be delivered and trace the installed flow path to that point. Does all the pump discharge get there under the specified conditions? On our drawing I find a bypass that can return part of it upstream. I can measure the station outlet, or calculate its delivery from the flow balance under those conditions, including any return through the bypass.” The subsystem relation directs attention to the installation. The bypass supplies a local reason to change where the engineer measures. If an operator needs only a gauge reading, the engineer can ask for it in the usual shop language. When teaching how to assign the type, the same utterance makes both the general role and the particular pump audible. Use the number of levels the decision calls for (B.5.MR:4.3).
 
-The test is economical. In a shop-floor instruction, “fit the bushing” may say everything the fitter needs. In a guide for peers, let the reader hear the general type attached to the actual bushing, method or work, and the conclusion it supports. Use ordinary terms at the disciplinary level where they work. For a general pattern the reverse trip must also work: give an unbound statement that survives a change of industry. MG-DA under E.10:7 determines how general the designation needs to be. C.39.SA:4.3 shows how to use it in a mixed explanation. If a live ambiguity survives the normal shortening, restore the smallest qualifier or choose a different word and try the passage again.
+The test is economical. In a shop-floor instruction, “fit the bushing” may say everything the fitter needs. In a guide for peers, show how the general type applies to the actual bushing, method or work and what follows from that relation. Use ordinary terms at the disciplinary level where they work. In a general pattern, a reader in a different field should already know what to look for when they enter the example. Return to the relation they can use in their own situation and the local facts they would need to establish. MG-DA under E.10:7 determines how general the designation needs to be. C.39.SA:4.3 shows how to use it in a mixed explanation. If a live ambiguity survives the normal shortening, restore the smallest qualifier or choose a different word and try the passage again.
 
 #### F.18:4.4 - Public Term Rows
 
@@ -647,7 +647,7 @@ A durable system-role-kind name designates one exact local kind admitted through
 
 The Tech designation normally ends in `...SystemRole`, for example `ReviewerSystemRole`. `SystemRole` is compound morphology, not a universal governed value. The name creates no system admission, kind membership, assignment, agency, capability, or Work.
 
-A system-role-kind name preserves the distinctions in its operative membership condition. Keep a current holder, particular assignment or Work occurrence, temporary status, and current evidence or assurance claim separate from the kind name. A skill, Method-family or other qualifier belongs in the label when the admitted kind's definition makes that distinction necessary, under §6.
+A system-role-kind name preserves the distinctions in its operative membership condition. A role called *reviewer* may admit any System that can make the required judgement. Retain *human reviewer* when the local rule reserves membership to a natural person. A journal may appoint an outside review service and require a named editor to sign its decision. The appointment, work of examining the manuscript and right to issue the decision can then belong to different participants. Name the one the claim concerns. Keep a current holder, particular assignment or Work occurrence, temporary status, and current evidence or assurance claim separate from the kind name. A skill, Method-family or other qualifier belongs in the label when the admitted kind's definition makes that distinction necessary, under §6.
 
 If a phrase such as `SeniorReviewer`, `NightOperator`, or source wording such as *evidence role* appears, recover the current claim first. The result may be an exact local system-role kind, one direct assignment occurrence, a status assertion, an evidence-use relation, a Work admission condition, another governed value, or a local source phrase. Do not force all of them into one system-role-kind name.
 
@@ -818,7 +818,7 @@ NameCard:
   PublicRowStatus: localOnly
   UnifiedTermRowRef: absent
   LineageEntries: `ShipbuilderRole` is retained only as predecessor wording; source word `shipbuilder` remains ordinary where no stable kind reference is needed
-  RefreshCondition: reopen if the local kind identity changes or repeated readers infer a non-human-only system, admission, assignment, agency, capability, or Work from the name
+  RefreshCondition: reopen if the local kind identity changes or repeated readers restrict candidates to humans or machines without a local membership condition, or infer admission, assignment, agency, capability, or Work from the name
 ```
 
 The candidate comparison meets the section 4.3 stopping condition: each live head family is represented, and the recovered Method and Work objects are not synonyms for the local kind. If public or cross-context reuse becomes current, apply section 4.4; until it passes, keep this card local.
@@ -845,14 +845,14 @@ NameCard:
   PublicRowStatus: localOnly
   UnifiedTermRowRef: absent
   LineageEntries: `ReviewerRole` is predecessor wording only; ordinary `reviewer` remains available when no stable technical reference is needed
-  RefreshCondition: reopen on a changed local kind or repeated non-human-only, admission, assignment, agency, capability, participation, or Work overread
+  RefreshCondition: reopen on a changed local kind, a recurring human-only or machine-only reading unsupported by the criterion, or an inference of admission, assignment, agency, capability, participation, or Work from the name
 ```
 
 No F.17 row is created without a named public or cross-local reader use.
 
 #### F.18:7.2 - Engineer-Roboticist and Musician
 
-A lab says: “Vasya is an engineer, does robot engineering, is therefore an engineer-roboticist. These are musical robots, and Vasya is also a musician, performs music, and teaches robots music.”
+A lab says: “Vasya is an engineer, does robot engineering, is therefore an engineer-roboticist. These are musical robots, and Vasya is also a musician, performs music, and teaches robots music.” What name does a colleague need to reuse? For a category of engineers, find out what counts as robotics engineering in this lab and whether another performer meeting those conditions would qualify. To tell someone how the robots are taught, look for the teaching method. Vasya could change that method while continuing to qualify as the lab's robotics engineer. His playing music can matter to a third question. The facts needed for these uses are different.
 
 Recovered values:
 
@@ -912,9 +912,9 @@ F.18 settlement: `RobotEngineeringMethod` names a Method or method family only w
 
 #### F.18:7.3 - Evidence-Like Source Phrase
 
-A review table contains the phrase "model card evidence role".
+A review table contains the phrase "model card evidence role". What does the reviewer need to name? If the question is whether a reported test supports a performance claim, locate the test in the card, identify which model and conditions the claim concerns, and check what that result warrants. A card for a different model could use the same words. The outcome determines whether there is a particular evidence use to name.
 
-Recovered values:
+Distinguish the following possible participants and relations:
 
 - a model-card episteme;
 - an evidence-use relation to a target claim;
@@ -943,9 +943,7 @@ Do not mint `PaymentInterfaceRole` from the ambiguous phrase. If the speakers me
 
 #### F.18:7.5 - Cross-Context Name
 
-Two teams use `component`, `module`, and `unit` for nearby meanings.
-
-Recovered values:
+Two teams use `component`, `module` and `unit`. Before using the terms across teams, ask what a reader must identify in each practice. What belongs to the assembly, what can be deployed independently, and which organizational unit is responsible for the work? These questions can lead to different objects even when teams use the same word. Suppose the teams’ descriptions and operating rules establish the following local uses:
 
 - structural component under architecture and part-whole patterns;
 - deployable module under module-interface patterns;
@@ -989,7 +987,7 @@ Use these checks before a durable name is reused in a pattern. If an F.17 row is
 | Bridge and bounded use | Apply the F.9 predicate only to exact local senses whose `<ReferenceScheme, LocalSenseClaim>` projections differ. Same projection plus another expression is designation; same scheme plus another claim can open the F.9 question; scheme difference opens only the question; no current correspondence use creates no Bridge or use claim. A separate C.2.1 claim says whether an obtaining Bridge suits the named naming use, and A.10 or B.3 supplies the reliance rule. None authorizes or proves that reuse occurred. |
 | Local-plain non-use | A one-off claim about whether an exact Bridge suits a named use stays in ordinary wording. No `NameCard`, public claim kind, or durable CamelCase name is created unless an independent later reuse need reopens F.18. |
 | Lineage and reopen | Rename, alias, split, merge, and retirement history is recorded under `F.13`, and the card names the change or repeated reader error that reopens this settlement. |
-| Reader use | In the text where the designation will be used, a practitioner can identify its referent, apply the relevant limits and reach the subject method when a decision about the referent is required. If a task calls for an independently chosen name, the evidence shows who selected it and what was fixed or supplied. Attribute development of the alternatives or of their distinguishing criteria separately when that contribution is in question. | For a name intended to carry a principle between a pattern and practice, use §4.3.1 to hear the type and the concrete subject together, and check the inference that survives a change of case. Ask for one conclusion with the general relation, disciplinary subject and any decisive local condition present together. Point to the words that assign that type or role to that named subject. If the author supplied only a general statement and an adjacent untyped example, return the missing connection to the example.
+| Reader use | In the text where the designation will be used, a practitioner can identify its referent, apply the relevant limits and reach the subject method when a decision about the referent is required. If a task calls for an independently chosen name, the evidence shows who selected it and what was fixed or supplied. Attribute development of the alternatives or of their distinguishing criteria separately when that contribution is in question. | For a name intended to carry a principle between a pattern and practice, use §4.3.1 to identify the type and the concrete subject in the same claim, and check the inference that survives a change of case. Ask for one conclusion with the general relation, disciplinary subject and any decisive local condition present together. Point to the words that assign that type or role to that named subject. If the author supplied only a general statement and an adjacent untyped example, return the missing connection to the example.
 | Work-name boundary | An action nominal remains a morphology cue: a hidden claim-bearing function-like use goes through A.6.F, while an already recovered value is named under its direct pattern. A WBS or Work Package label remains plan- or assignment-episteme content. A performed-Work name is accepted only for one independently grounded A.15.1 occurrence with the A.13 performer basis needed at the claimed scale. Add assignment and F.6 refs only when the naming record or receiving use expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3. Neighbouring production claims, measurement results, evaluation results, decisions, delivery occurrences, and acceptance verdicts stay under their direct patterns. |
 
 Regression checks:

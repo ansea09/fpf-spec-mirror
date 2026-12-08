@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.DSG.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.11.DSG — Architectural Reference"
-line_start: 112275
-line_end: 112616
+line_start: 112322
+line_end: 112663
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -210,7 +210,7 @@ Check the full contents and complete returned sections, including their children
 
 #### E.11.DSG:4.3 - Keep lookup Work and the answer separate
 
-A person, team, or assisting System may use one Reference edition while doing lookup Work. Ordinary use alone does not establish a Method, assignment, operation application, evidence, or authority. Identify those objects only when the claim needs their direct rules.
+An agent doing lookup Work may use a Reference edition directly or with assistance. Ordinary use alone does not establish a Method, assignment, operation application, evidence, or authority. Identify those objects only when the claim needs their direct rules.
 
 An ordinary answer may remain readable conversation. Persist one only when review, reuse, publication, or later reliance needs an addressable result.
 

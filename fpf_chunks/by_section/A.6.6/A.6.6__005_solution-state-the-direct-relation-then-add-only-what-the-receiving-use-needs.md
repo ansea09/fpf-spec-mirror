@@ -6,12 +6,12 @@ section_id: "A.6.6:4"
 section_title: "Solution - State the direct relation, then add only what the receiving use needs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__005_solution-state-the-direct-relation-then-add-only-what-the-receiving-use-needs.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:4 — Solution - State the direct relation, then add only what the receiving use needs"
-line_start: 24732
-line_end: 24905
+line_start: 24740
+line_end: 24913
 dependencies:
   - "A.10"
   - "A.14"
@@ -43,11 +43,11 @@ keywords:
 
 #### A.6.6:4.0 - Ordinary direct path
 
-Start with a readable sentence:
+Name the thing whose interpretation or use is at issue, what it depends on, and the specific relation between them. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
 
 > `Thermocouple channel TC-17 is calibrated to standard ITS-90 for rig R3.`
 
-Identify `TC-17` and `ITS-90`, then apply the direct `calibratedTo` predicate and its applicability rule to the current facts. If the task only asks whether that calibration relation obtains for this rig, the sentence and predicate result are complete. Do not create a declaration record, witness set, edition, or assurance package merely because those fields could be written down.
+Here the channel designated by `TC-17` and the standard designated by `ITS-90` are the two participants. Test the `calibratedTo` claim for the stated rig under the applicable calibration rule. If the task only asks whether that calibration relation obtains for this rig, the sentence and predicate result are complete. Do not create a declaration record, witness set, edition, or assurance package merely because those fields could be written down.
 
 Add a qualifier only when it changes the direct assertion or a named receiving use:
 

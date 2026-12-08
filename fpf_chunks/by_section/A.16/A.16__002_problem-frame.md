@@ -6,12 +6,12 @@ section_id: "A.16:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:1 — Problem frame"
-line_start: 34984
-line_end: 34989
+line_start: 34998
+line_end: 35003
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -57,7 +57,7 @@ keywords:
 
 ### A.16:1 - Problem frame
 
-The language-state `U.CharacteristicSpace` in `C.2.2a` makes positions explicit, but practitioners still need admissible moves for preserving, publishing, narrowing, reopening, or docking selected content to a later use. Those moves must not become a second formality-only climb, a generic one-pass process, or an invisible jump into a stronger pattern claim.
+The language-state `U.CharacteristicSpace` in `C.2.2a` describes what is already available. The next question is what somebody can do with it. Preserve, publish, narrow or reopen the content according to the use it can support. When a later task needs it as an input, test whether it meets that task’s entry conditions.
 
 The existing publication or a short local note can make the move recoverable. A fuller history is warranted only when lineage, branching, loss, supersession, or a question about who held responsibility across the moves changes what a later reader needs to establish.
 

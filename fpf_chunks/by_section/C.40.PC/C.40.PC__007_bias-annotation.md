@@ -6,12 +6,12 @@ section_id: "C.40.PC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:6 — Bias-Annotation"
-line_start: 92696
-line_end: 92704
+line_start: 92739
+line_end: 92747
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -27,7 +27,7 @@ keywords:
 ### C.40.PC:6 - Bias-Annotation
 
 - **Solution-first framing:** the supposed problem contains the technology or intervention it is meant to justify.
-- **Receiver-preference inflation:** one person's interest is treated as established demand at another scale.
+- **Receiver-preference inflation:** one receiver's interest is treated as established demand at another scale.
 - **Benefit inflation:** an inspectable intermediate contribution is described as a guaranteed downstream improvement.
 - **Supplier authority:** an offer is taken as evidence of need, capability, or fulfilment.
 - **Commercial projection:** a research or community contribution is forced into a sales promise.

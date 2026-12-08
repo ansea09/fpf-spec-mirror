@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 95284
-line_end: 95343
+line_start: 95328
+line_end: 95387
 dependencies:
   - "A.10"
   - "C.41"
@@ -36,7 +36,7 @@ Separate two uncertainties. A criterion can faithfully express the description w
 
 A cheap indirect signal can justify further examination without certifying the larger result when it passes. An obsolete edition label on the card box can prompt inspection of its contents; a current label alone does not establish that every card was replaced.
 
-Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If people can satisfy the visible signal while bypassing the substantive work, examine whether the signal remains informative for the intended use.
+Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If the visible signal can be produced while bypassing the substantive work, examine whether it remains informative for the intended use.
 
 #### C.41.QC:4.2 - Construct a discriminating challenge
 

@@ -6,12 +6,12 @@ section_id: "C.3.1:4"
 section_title: "Core Objects"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__006_core-objects.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:4 — Core Objects"
-line_start: 57952
-line_end: 57975
+line_start: 57973
+line_end: 57996
 dependencies:
   - "A.1"
   - "A.11"
@@ -56,7 +56,7 @@ keywords:
 
 #### C.3.1:4.1 - Direct U.SubkindOf Relation Boundary
 
-A readable sentence such as `CoolingPumpKind is a subkind of PumpKind for this declared plant use` states that the direct relation obtains. It needs no occurrence identifier when no receiver distinguishes or refers to the occurrence.
+Once inclusion has been established, state the narrower kind, the broader kind and the scope in which the relation holds. For example, `CoolingPumpKind is a subkind of PumpKind for this declared plant use`. It needs no occurrence identifier when no receiver distinguishes or refers to the occurrence.
 
 The criterion-entailment branch compares the two membership conditions under an aligned interpretation and applicability. For the finite-domain branch, identify the complete domain to which both declarations apply and account for each candidate using the pinned editions. Every narrower member must also satisfy the broader criterion. An unresolved classification that could conceal a counterexample leaves inclusion unestablished. If the declarations apply together only on part of the proposed domain, state that smaller domain on the conclusion.
 

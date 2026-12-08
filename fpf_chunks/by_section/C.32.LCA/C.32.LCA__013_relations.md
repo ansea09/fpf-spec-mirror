@@ -6,12 +6,12 @@ section_id: "C.32.LCA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__013_relations.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:12 — Relations"
-line_start: 81262
-line_end: 81272
+line_start: 81297
+line_end: 81307
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

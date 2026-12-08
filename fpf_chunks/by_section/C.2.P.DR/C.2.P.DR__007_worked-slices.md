@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__007_worked-slices.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:5 — Worked slices"
-line_start: 57583
-line_end: 57677
+line_start: 57600
+line_end: 57698
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,7 +50,7 @@ keywords:
 
 Wording: "The P2W path routes the team from principle to work."
 
-Repair:
+What would the team need the highlighted path to establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. To decide who should act next, look for a work plan or an instruction that actually orders the actions. The task order can change even while the same record links stay highlighted. The repair records the first use:
 
 ```text
 DeclarativeRepresentationRepair:
@@ -105,6 +105,8 @@ Use A.6.1 to recover and test the proposed declaration. Use E.20 when an FPF int
 
 Wording: "The preserved heat-flow path authorizes the valve change."
 
+What can the highlighted path settle? In any diagram-based decision, identify the relation its marks describe. From the proposed conclusion work back to any further relation it would require. A route drawn on a site plan can show where a passage is represented. To say who approved using it, find the applicable decision or rule. The distinction also determines what can be returned from this graph.
+
 Repair:
 
 ```text
@@ -123,6 +125,8 @@ DeclarativeRepresentationRepair:
 #### C.2.P.DR:5.8 - CRISPR guide-selection table
 
 Wording: "The guide-selection table approves the edit."
+
+A reader faces the same problem with a ranked list of library acquisitions. Two libraries can have the same rankings and different purchasing decisions. To report the ranking, inspect the comparison. To report which item was approved, establish which decision was made or which applicable rule gave the ranking that effect. Read the table below with the claimed conclusion in view.
 
 Repair:
 

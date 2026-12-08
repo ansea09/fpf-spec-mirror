@@ -6,12 +6,12 @@ section_id: "F.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__003_problem.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:2 — Problem"
-line_start: 127708
-line_end: 127720
+line_start: 127753
+line_end: 127765
 dependencies:
   - "A.10"
   - "A.7"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.1:2 - Problem
 
-The following problems can arise when people search without a guiding question or omit a source cut that the work needs.
+The following problems can arise when a search lacks a guiding question or the work proceeds without the source cut it needs.
 
 1. **Word drift.** Familiar terms silently change meaning across sources and editions.
 2. **Canon lock.** One influential standard is mistaken for the whole answer.

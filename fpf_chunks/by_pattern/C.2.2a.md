@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2a.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
-line_start: 55450
-line_end: 55696
+line_start: 55467
+line_end: 55713
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -194,11 +194,11 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 Use the position facts for the named receiving question. If the next action uses a local threshold, compare the relevant readings with it and state whether they meet it, fail it or leave the result undecided. Use the supported result to decide whether to keep the publication where it is, route it through a seam or prompt pattern, or open a facet or endpoint question. An unknown reading prevents only the action or conclusion that requires it. The receiving pattern governs the route, comparison or publication decision.
 
 ### C.2.2a:5 - Archetypal Grounding
-**Tell.** One note can be used in an operator's acknowledgement procedure yet still have low closure. Another can report an architecture document's assertions in symbolic form while its route choice remains open. Both notes have positions in one language-state chart, but not on one maturity progression.
+One note can be used in an operator's acknowledgement procedure yet still have low closure. Another can report an architecture document's assertions in symbolic form while its route choice remains open. Both notes have positions in one language-state chart, but not on one maturity progression.
 
-**Show (System).** The operator sees a pressure indication at the console. Whether pressure in the installation itself has changed is a question about the plant. “I treat this 70 kPa indication as grounds for a diagnostic check on Pump P7. Sensor bias, low supply and an open bypass could each account for it, so I cannot yet name the cause.” In `Pump-alert-21` (:13.2), the assessed episteme is the alert content. Its position combines the declared observation terms and unit-bearing values, `CD1`, and local/sparse/symbolic readings for the defined indicator code. The console makes that content available. Acknowledgement and selection of the check are actions in the operator’s procedure.
+The operator sees a pressure indication at the console. Whether pressure in the installation itself has changed is a question about the plant. “I treat this 70 kPa indication as grounds for a diagnostic check on Pump P7. Sensor bias, low supply and an open bypass could each account for it, so I cannot yet name the cause.” In `Pump-alert-21` (:13.2), the assessed episteme is the alert content. Its position combines the declared observation terms and unit-bearing values, `CD1`, and local/sparse/symbolic readings for the defined indicator code. The console makes that content available. Acknowledgement and selection of the check are actions in the operator’s procedure.
 
-**Show (Episteme).** The research note in :13.1 names a discrepancy and two possible causes. Its reader can compare the causes but cannot yet attribute the discrepancy to either one. To assess the internal encoding of the readings, the reader would need evidence about the meters. The typography of the note supplies no such evidence.
+The research note in :13.1 names a discrepancy and two possible causes. Its reader can compare the causes but cannot yet attribute the discrepancy to either one. To assess the internal encoding of the readings, the reader would need evidence about the meters. The typography of the note supplies no such evidence.
 
 ### C.2.2a:6 - Bias-Annotation
 The pattern favors separate facet readings over one stage adjective when a decision depends on them. Ordinary descriptions remain sufficient under the non-use boundary in :0.

@@ -6,12 +6,12 @@ section_id: "F.4:5"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__007_invariants.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:5 — Invariants"
-line_start: 128785
-line_end: 128798
+line_start: 128830
+line_end: 128843
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -50,7 +50,7 @@ keywords:
 1. **One described kind.** A `SystemRoleKindDescription` describes exactly one local system-role kind.
 2. **Direct kind identity.** The candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule remain recoverable. A source, practice, taxonomy row, signature edition, or scheme helps locate, state, or interpret that basis; none decides identity by itself.
 3. **Description boundary.** The description is a `U.Episteme`; it is not the kind, candidate, classification judgment, assignment, holder system, capability, Method, Work, or status-use relation.
-4. **System range.** A candidate must independently pass A.1 as `U.System`. No description or kind name performs that admission, and `SystemRole` does not narrow the candidate to non-human technical systems.
+4. **System range.** A candidate must independently pass A.1 as `U.System`. Use the local membership rule to determine which Systems qualify. Establish any restriction to personal, organizational or machine performance from that rule.
 5. **No hidden assignment.** Classification under a local kind neither creates nor proves a `U.SystemRoleAssignment` occurrence.
 6. **No hidden capability.** Capability requirements may be cited, but the description proves no capability.
 7. **No hidden Method.** Method requirements may be cited, but the description is not a MethodDescription.

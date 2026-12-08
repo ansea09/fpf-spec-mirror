@@ -6,12 +6,12 @@ section_id: "E.18.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__008_conformance-checklist.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:7 — Conformance Checklist"
-line_start: 119721
-line_end: 119747
+line_start: 119766
+line_end: 119792
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -66,7 +66,7 @@ keywords:
 - `CC-E18.1-7` Measurement, `G.11` source-currentness relation, reference-plane, method-set, comparator, or problem-side changes return to every application, branch and join that depends on the change.
 - `CC-E18.1-8` The stable P2W core contains only accepted claim, receiving use and concrete question, applicable pattern contribution, returned result or a justified stop, split, use of the supported answers for the receiving decision, and local return. Reliance notes, explicit E.18.3 structure, development examples, and naming or publication are optional extensions. No extension may add a core input or change a returned result. Relation obtaining and identity, occurrence declarations, admission, production, evidence, gates, decisions, and other neighbouring algorithms remain in the patterns whose Solutions answer those questions.
 - `CC-E18.1-9` Local boundary wording remains only where it names a near-miss that changes the next P2W application.
-- `CC-E18.1-10` The pattern leaves one usable next move: apply the pattern that answers the question and use its result, write a compact note when another person or later action needs replay, split independent claims or establish how several answers support the same use, keep a cue and stop, or reopen only the continuation affected by a changed relation.
+- `CC-E18.1-10` The pattern leaves one usable next move: apply the pattern that answers the question and use its result, write a compact note when the reasoning must be recoverable for a recipient or for later use, split independent claims or establish how several answers support the same use, keep a cue and stop, or reopen only the continuation affected by a changed relation.
 - `CC-E18.1-11` For a structure-bearing use, identify what the receiving question needs from the structure. Resolve its values as valuations of one TFS, a parent-relative internal `SubflowRef`, or an E.18.NET network of independently selected members and cross-boundary occurrences, as applicable. Preserve each member’s boundary. Keep Work, actual transformations, valuations, position bindings and `DesignRunTag` values at their respective leaf TFSs. Section `5.3` illustrates the distinction. A request to replay one of those pilots can close on that pilot. The self-evolving-spec case keeps use-found evidence outside practitioner-facing prose.
 - `CC-E18.1-12` Every carried claim family can be lowered, stopped, split, or reopened through `E.18.1:4.7`; a cue from a wording span in an admitted source or from a source-pack cue that cannot name the recovered FPF kind or relation remains a reduced-use cue.
 - `CC-E18.1-13` Every materialized replay identifies the changed value, occurrence, assertion, or description; its kind and `changedValuePatternRef`; what still carries and what no longer carries; the smallest reopened continuation; any current `G.11` currentness line; and `nextApplicablePatternRef`. If the changed object is relation-bearing, the cited result—not a P2W copy—retains its kind, participants, obtaining or claim basis, occurrence-identity rule, and any receiver-conditioned `RelationSignature` or typed SlotSpecs.

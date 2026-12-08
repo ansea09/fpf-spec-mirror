@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 112846
-line_end: 112922
+line_start: 112893
+line_end: 112969
 dependencies:
   - "A.10"
   - "A.21"
@@ -78,7 +78,7 @@ A proxy can be harmless as an orientation cue and dangerous as a target. State h
 | Measure | Reports one declared characteristic under `C.16`. | Treated as the whole objective. |
 | Decision driver | Informs a choice under the applicable decision rule. | The proxy displaces the intended objective or protected qualities in the choice. |
 | Target | Work is optimized to move the proxy. | Goodhart pressure. |
-| Incentive | People or agents are rewarded for the proxy. | Behavioral distortion and gaming. |
+| Incentive | The reward for a person, a team or a deployed agent follows the proxy. | Behavioral distortion and gaming. |
 | Gate or release argument | Passage depends on the proxy. | Proxy becomes authority. |
 | Reputation or status signal | People, teams, models, or patterns are ranked by the proxy. | Surrogation and status gaming. |
 | Repair target | The object is changed to raise a coordinate or score. | Apparatus is added instead of value. |

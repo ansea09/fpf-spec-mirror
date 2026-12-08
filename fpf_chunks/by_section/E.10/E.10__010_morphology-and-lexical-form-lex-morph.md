@@ -6,12 +6,12 @@ section_id: "E.10:8"
 section_title: "Morphology and Lexical Form (LEX.Morph)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__010_morphology-and-lexical-form-lex-morph.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:8 — Morphology and Lexical Form (LEX.Morph)"
-line_start: 107009
-line_end: 107270
+line_start: 107055
+line_end: 107316
 dependencies:
   - "A.10"
   - "A.15"
@@ -117,7 +117,7 @@ IDs and instances: **flat with delimiters** chosen by the exact local naming sch
 
 **Notes.**
 - See §8.2 for inadmissible KernelToken suffixes and §8.3 for reserved prefixes.
-- **CHR guard:** the only token that may use the word *plane* is **CHR:ReferencePlane**.
+- **CHR naming rule.** For the framework distinction among world, concept and episteme, use **CHR:ReferencePlane**. Name other framework classifications by the distinctions they make. In a worked explanation, a Euclidean plane or a plane of incidence keeps its geometric meaning.
 - **Axis and dimension metaphors** are not selected FPF heads; use **Characteristic** only for one declared measured aspect. For an enumeration, name its closed value set, classified kind, and classification rule; use **CharacteristicSpace** only when that enumeration is the declared CSLC scale of the named Characteristic (see § 7).
 
 **Guards beyond suffixes**

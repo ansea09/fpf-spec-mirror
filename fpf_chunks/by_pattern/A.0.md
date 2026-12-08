@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.0.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
-line_start: 2307
-line_end: 2563
+line_start: 2308
+line_end: 2564
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -65,7 +65,7 @@ keywords:
 
 ### A.0:1 - Problem Frame
 
-Engineer-managers choosing a search or selection need to distinguish candidate quality, search coverage, explore/exploit policy and the result being returned. Plain definitions provide an entry to these distinctions; the corresponding operation in C.17–C.19 or Part G supplies the method and its conditions.
+When choosing how to search or deciding what to use from a search, distinguish the quality of a candidate, the territory actually explored, the policy for exploring or refining, and the result the recipient is being offered. Plain definitions provide an entry to these distinctions; the corresponding operation in C.17–C.19 or Part G supplies the method and its conditions.
 
 ### A.0:2 - Problem
 
@@ -73,7 +73,7 @@ The following mistakes obscure how a search result was obtained and what it can 
 
 * **Single‑winner bias.** Publishing a winner can take away a choice the recipient intended to make, conceal an efficient alternative or hide the coverage of a search. One eligible candidate with established fitness can finish an order for one workable option.
 * **Metric confusion.** “Novelty” and “quality” are used informally; units and scales are omitted; ordinal values are averaged, breaking comparability.
-* **Hidden policies.** Explore/exploit budgets and governor rules are implicit; results are irreproducible and **refresh‑unsafe** (no edition/policy pins).
+* **Hidden policies.** When the exploration budget or the rule for switching to refinement is omitted, readers may be unable to reproduce the search or tell which results to revisit after a policy change. Identify the edition and policy used.
 * **Tool lock‑in.** Implementation terms (pipelines, file formats) leak into the Core, violating Guard‑Rails.
 
 This glossary names the generative terms in **Plain** register and ties them to their **formal anchors**, so a publication can distinguish candidate scores, retained sets and selected results.
@@ -82,10 +82,10 @@ This glossary names the generative terms in **Plain** register and ties them to 
 
 | Force                         | Tension                                                                         |
 | ----------------------------- | ------------------------------------------------------------------------------- |
-| **Readability vs Rigor**      | One‑liners for managers ↔ lawful definitions with editions and scale types.     |
+| **Readability vs Rigor**      | A short definition can guide a first choice. Reusing a measurement may also require the defining edition and scale type.     |
 | **Creativity vs Assurance**   | Open‑ended search (OEE/QD) ↔ conformance, parity, and publication discipline.   |
 | **Comparability vs Locality** | Shared N‑U‑C‑D terms ↔ context‑local CG‑frames and bridges with CL.             |
-| **Tool‑agnostic Core**        | Conceptual publication in UTS ↔ engineering teams’ urge to cite specific tools. |
+| **Tool‑agnostic Core**        | Publish a term’s reusable meaning in UTS. Cite a particular tool where the application depends on it. |
 
 ### A.0:4 - Solution - Normative onboarding glossary and publication hooks
 

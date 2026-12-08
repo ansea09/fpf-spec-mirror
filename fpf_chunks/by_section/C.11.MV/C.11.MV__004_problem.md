@@ -6,12 +6,12 @@ section_id: "C.11.MV:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__004_problem.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:2 — Problem"
-line_start: 60864
-line_end: 60869
+line_start: 60889
+line_end: 60894
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"

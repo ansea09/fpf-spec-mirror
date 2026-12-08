@@ -6,12 +6,12 @@ section_id: "C.40.JD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:4 — Solution"
-line_start: 94031
-line_end: 94145
+line_start: 94074
+line_end: 94188
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -36,7 +36,7 @@ This way then separates into three possible receiving contributions:
 2. A capability-development Method appropriate to the holder can use the explained operations and revealing contrasts to develop that holder, under its own mechanism and evidence conditions.
 3. Provision and organizational design can use its requirements to construct the access, time, tools, authority and cooperation needed for performance.
 
-These branches are joined by **the same intended use and its operative conditions**, not by a shared document title. Choose an opportunity suited to how the person can learn the operation. Observing a demonstration or understanding an explanation may prepare someone to do it. If the question is what they can now do, use evidence of their own contribution under the help permitted in the intended work. In a provision branch, capacity must be available when that task and later work consume it. When immediate delivery and learning use one occasion, distinguish the helper's contribution from the learner's. A helper can complete the project while accidentally removing every opportunity for the learner to make the judgement being developed.
+These branches are joined by **the same intended use and its operative conditions**, not by a shared document title. Choose a way of developing the capability appropriate to its holder. A person may learn from a demonstration or an explanation. A service might need access to a missing input and a change to its deployed procedure. A unit might need permission to allocate the work across shifts. To find what the holder can now do, examine its own contribution under the help permitted in the intended work. In a provision branch, capacity must be available when that task and later work consume it. When immediate delivery and learning use one occasion, distinguish the helper's contribution from the learner's. A helper can complete the project while accidentally removing every opportunity for the learner to make the judgement being developed.
 
 The branches also return results to one another. If a learner's attempt exposes an unexplained distinction, return it to the Method construction. If a sound operation cannot be executed under local information access, return the missing access to provision or alter the way. If changing the arrangement removes the operation entirely, reconsider whether learning it still serves a retained development aim. A machine that eliminates an unnecessary decision can be a better whole solution than training everyone to make it.
 
@@ -78,7 +78,7 @@ Consider a team developing its ability to frame and revise consequential operati
 | Development of the subject | The team learns to formulate the question, judge premises, interpret alternatives and revise its own decision. Calculation construction may be delegated. | Keep these contributions where they remain the aim. Receiving a technically correct answer does not replace them. |
 | First consequential use | The local calculation and decision work must be ready together. | The external result must answer the local question in time; unsuitable scope returns to the question or supplier. |
 | Provision | Local technical development time, tools and qualification are required. | Provider availability, confidentiality, compatibility and continuing access become material conditions. |
-| Cultural continuation | Preserve the local explanation and the means of maintaining the calculation. | Preserve the interpretation and return route to the supplier, without teaching every carrier to recreate its technical machinery. |
+| Use by another team | Arrange for the second team to interpret the calculation in one of its own decisions. Keep the explanation available and agree who will maintain the calculation when its inputs change. | Arrange for the second team to interpret the supplied calculation in one of its own decisions and return questions to the supplier. The supplier can retain the technical work. |
 | Organization choice | A temporary specialist team may be justified by the development burden. | A local decision owner with a development adviser and an external specialist may suffice. An internal calculation office has lost its former justification unless another use supports it. |
 
 The changed supply removes one internal branch and adds a provider dependence. It does not automatically remove the subject's development or transfer responsibility for the operating decision. Conversely, if the only retained aim was obtaining a qualified decision and no independent judgement is wanted or needed, revise the direction openly and compare a service solution. Do not retain compulsory training under a discarded aim.
@@ -110,7 +110,7 @@ For each alternative, recover the Work contributions, capability holders, means,
 
 Developing the organization concept, creating positions or establishing enabling relations requires the corresponding organizational design and change work; comparing alternatives does not establish these results.
 
-Start with the contributions that must remain with the developing subject or at the place of work. For self-development, identify what the person, team or other agent will do with its present capabilities to change what it can subsequently do. A mentor may locate the difficulty and supply the practice while the learner develops the targeted judgement through their own attempts. If the aim also includes choosing what to develop next, leave that choice to the developing subject and arrange the evidence or advice it needs. For a service, the provider can undertake the entire operation when the terms allow.
+Start with the contributions that must remain with the developing subject or at the place of work. For a capability the holder is to acquire, establish how its way of working needs to change. When the change calls for practice, identify which operations the holder needs to perform or organize. A mentor may find the difficulty and design the exercise while the learner develops the judgement through its own attempts. If the aim is to help the holder direct its further development, give it room to decide what is worth pursuing. To judge what happened, establish whose question it was, what the holder undertook in response and what help it used. For a judgement about the holder’s capability, earlier work in which it made those choices can supply the evidence. For a service, the provider can undertake the entire operation when the terms allow.
 
 Then locate professional help, common means and decisions that need a wider view. They may be performed by the same person, ordinary managers, peers, a temporary team, a specialist office, a common service, an external provider, AI systems or combinations. A name such as “development office” establishes neither a capability nor an authority relation.
 

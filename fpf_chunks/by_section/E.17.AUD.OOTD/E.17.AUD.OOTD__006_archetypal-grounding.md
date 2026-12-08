@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:5 — Archetypal grounding"
-line_start: 118214
-line_end: 118286
+line_start: 118259
+line_end: 118331
 dependencies:
   - "A.10"
   - "A.15"
@@ -80,8 +80,8 @@ If the commissioned question is the packaging strategy itself, inspect what the 
 #### E.17.AUD.OOTD:5.4 - Unit stabilizes and bounded comparison becomes primary
 
 A review note first shifts between the selected interface boundary, the move it is making over the current evidence, and the rollout implications around that boundary.
-After one publication-unit repair it now says:
-`This review unit is about the interface-boundary options and the contrast they make visible under the current incident evidence; rollout responsibility and approval remain outside this note.`
+Suppose the incident log records a catalogue update that checkout rejected. The reviewer narrows the note to the interface question the incident raises:
+`The catalogue accepted the update, and checkout rejected the message. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Compare what each design reports after a rejection.`
 
 At that point the same unit already holds one stable primary subject, one carried comparison move, and one outside-work boundary.
 `PublicationUnit Primary-Subject Discipline` has done its job.

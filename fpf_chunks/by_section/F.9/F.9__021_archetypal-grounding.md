@@ -6,12 +6,12 @@ section_id: "F.9:19"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__021_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:19 — Archetypal Grounding"
-line_start: 130900
-line_end: 130917
+line_start: 130945
+line_end: 130962
 dependencies:
   - "A.10"
   - "A.13"
@@ -59,11 +59,11 @@ keywords:
 
 #### F.9:19.1 - Tell
 
-A Bridge is an actual semantic relation, not a synonym claim or enactment edge. Its profile says what correspondence holds. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
+When two practices use different terms, establish which meanings correspond and which differences remain. FPF calls the established semantic relation a Bridge. Its profile says what the correspondence preserves. Use it for synonymy only when the meanings justify that particular relation. A separate claim says whether that relation suits one proposed use. Evidence, authorization, packaging, and actual performance remain separate.
 
 #### F.9:19.2 - Show: service lane
 
-The observation sense can bear a semantic relation to the target sense without being the target status. The team then states and warrants one comparison use; status and acceptance remain separate claims.
+The service team in §12.1 wants to compare an availability observation with its target. It checks that both use the same quantity, that the windows align and that conversion and rounding preserve the distinction the comparison needs. These grounds let it use this observation for the comparison. Whether the target was met depends on the observed value and the target criterion. Acceptance requires the act or rule that gives that result its effect.
 
 #### F.9:19.3 - Show: access-control lane
 

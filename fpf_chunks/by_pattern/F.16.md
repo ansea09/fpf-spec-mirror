@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.16.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
-line_start: 133230
-line_end: 133524
+line_start: 133275
+line_end: 133569
 dependencies:
   - "A.10"
   - "A.15"
@@ -327,7 +327,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 
 * Recognizable situation, failure, and gain?
 * One bounded worked claim and receiving use?
-* If the method is meant to transfer, which inputs and choices can change, and why does the operation still work? If several parts or pages supply the answer, what holds their results together across the stated range?
+* If the reader must find the relevant objects in an unfamiliar field, what in the original question directs their first search? Which inputs and choices can change between applications, and why does the operation still work where transfer is claimed? If several parts or pages supply the answer, what holds their results together across the stated range?
 * Actual values named?
 * Defining or testing pattern named for every substantive relation, with direct measurement checked before any proxy?
 * Exact sources and editions and evidence where material?

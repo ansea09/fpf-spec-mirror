@@ -6,12 +6,12 @@ section_id: "A.1.STM:5"
 section_title: "Worked uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__007_worked-uses.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:5 — Worked uses"
-line_start: 4446
-line_end: 4537
+line_start: 4447
+line_end: 4538
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -57,7 +57,7 @@ This case shows why the mantra must connect whole bodies of subject knowledge. R
 
 For the next project step, suppose the proposed housing can still be revised, but no alternative calibration instrument with demonstrated fit is available. The team chooses to investigate an access feature in the housing: the designer develops an option, the production specialist checks whether it can be made, and the calibration specialist checks whether it permits the required measurement. Their next result is a jointly supported option or a reason to return to the other repairs, not a claim that the pump is already qualified. If sealing or strength rules out the access feature, that result reopens the pre-closure calibration or alternative-instrument question. The operating requirement remains in force until those entitled to change it agree otherwise.
 
-This also distinguishes a creator contribution from its performer. The chosen option may require housing redesign, manufacture and a calibration argument. Those descriptions guide the search for suitable people and equipment; naming a designer or assigning a laboratory does not establish their fit. If the measurement Method changes, compare its required access, range and conditions with the proposed laboratory and instrument again, then check that design, fabrication and calibration can obtain their shared inputs in time.
+This also distinguishes a creator contribution from its performer. The chosen option may require housing redesign, manufacture and a calibration argument. Those descriptions guide the search for performers and equipment. A design office could develop the housing; a qualified outside service could supply the calibration argument. For each proposed allocation, establish that the selected performer has the required basis, means and access. If the measurement Method changes, compare its required access, range and conditions with the proposed laboratory and instrument again, then check that design, fabrication and calibration can obtain their shared inputs in time.
 
 ##### A.1.STM:5.1.2 - When actual production and use must be established
 
@@ -117,7 +117,7 @@ Later, the operator and a removal company agree to withdraw the installation fro
 
 #### A.1.STM:5.6 - A museum entrance and its visitor map
 
-A museum wants visitors using wheelchairs to reach Gallery B independently. For the architect, the **museum building is the system of interest**. Its **entrance system** admits visitors through an automatic door. The **automatic door is itself a subsystem of the entrance system**: its sensor detects an arriving visitor, and its controller and drive open the leaf. These are installed assemblies. The museum continues to use and maintain the same door when its sensor is replaced. The clear opening is wide enough for this visitor and chair. That settles the width condition. A raised threshold or a leaf that closes too soon could still prevent them from passing. Even if they can pass the entrance, they must still reach the gallery.
+A museum wants visitors using wheelchairs to reach Gallery B independently. Which physical whole must provide this use, and what have the participants undertaken to provide? Follow the visitor's journey before deciding where the system boundary belongs. In this case the museum and its building team maintain the premises for that journey from entrance to gallery. The **museum building is the system of interest** for their undertaking. Their immediate question may still concern one passage. Its **entrance system** admits visitors through an automatic door. The **automatic door is itself a subsystem of the entrance system**: its sensor detects an arriving visitor, and its controller and drive open the leaf. These are installed assemblies. The museum continues to use and maintain the same door when its sensor is replaced. The clear opening is wide enough for this visitor and chair. That settles the width condition. A raised threshold or a leaf that closes too soon could still prevent them from passing. Even if they can pass the entrance, they must still reach the gallery.
 
 The **built passage** consists of connected material parts, including the corridor floor, the staircase with its two landings, and the gallery floor. The corridor floor meets the lower landing. The upper landing meets the gallery floor. The stair is a part one must traverse, and its junctions with the floors are relations between parts. The visitor can wheel along both floors, but this chair cannot climb the staircase and there is no way around it on this passage. The automatic door can perform its function perfectly while the building still lacks step-free access by this passage. For this access question the **spatial path** is the course from the entrance to Gallery B by way of these landings. Its section between the landings runs up the staircase whether anyone travels it or not. The visitor would do the travelling. Replacing a tread in the same place can preserve that path. Opening a way around the stairs can provide a different path between the same endpoints. The stair belongs to the built passage, a stretch of the path lies along the stair, and a line on the map depicts the path. An obstruction on this stretch can settle the visitor’s question. If a further inference needs the path itself to be a holon, apply A.1:4.2 to the particular path and its composition. Its sections alone establish no acting system.
 

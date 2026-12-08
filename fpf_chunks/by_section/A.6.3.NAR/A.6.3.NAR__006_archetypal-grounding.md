@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:5 — Archetypal Grounding"
-line_start: 20535
-line_end: 20594
+line_start: 20543
+line_end: 20602
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -43,7 +43,7 @@ keywords:
 
 ### A.6.3.NAR:5 - Archetypal Grounding
 
-Tell: NAR turns selected source structure into a reader-useful sequence while keeping ordering, loss, unsupported strengthening, and source return visible. It is not a general story-writing pattern.
+These examples show how to choose an order for a particular reader. Follow what each source establishes, how the sequence lets the reader use it, and which further questions would take the reader back to that source.
 
 #### A.6.3.NAR:5.1 - Scientific mechanism narrative
 
@@ -55,11 +55,11 @@ When a receiving use needs exact preservation of this account, identify source e
 
 An architecture team needs to explain a candidate selection. It can order the account by the binding constraint, compared alternatives, decision and remaining trade-off. Preserve the decision's stated basis rather than inventing the sequence by which the team discovered it.
 
-**Source fixture.** `For project system S, data must be processed at Plant P. Under the same workload W, candidate C1 processes at P with a measured median latency of 40 ms; C2 processes at regional site R outside P with a measured median latency of 30 ms. Decision D selects C1 because the placement constraint is mandatory. D does not authorize implementation.`
+**Source account for this example.** For project system S, data must be processed at Plant P. Under workload W, C1 processes the data at P with a measured median latency of 40 ms. C2 processes it at regional site R outside P with a measured median latency of 30 ms under that same workload. Decision D selects C1 because processing at P is mandatory. Implementation requires authority beyond decision D.
 
-**Narrative.** `Decision D selects C1 because it processes S's data at Plant P, as the mandatory placement constraint requires. C2 processes at regional site R outside P, which would violate the mandatory placement constraint. Under W, its measured median latency was 30 ms, 10 ms lower than C1's 40 ms. D does not authorize implementation.`
+**Explanation for a colleague asking why C1 was selected.** Decision D selects C1 because it processes S’s data at Plant P as required. C2 processes the data at regional site R outside P. Under the same workload W, its measured median latency of 30 ms was 10 ms lower than C1’s 40 ms. That advantage could not satisfy the placement requirement. Implementation requires authority beyond D.
 
-**Comparison.** The narrative foregrounds the constraint before the performance trade-off. It preserves both candidates, sites, workload, measured characteristic and decision basis; the 10 ms difference follows from the two comparable medians. It asserts no discovery history or actual implementation. This short fixture omits no source claim. For a changed workload or placement rule, return to the measurement and decision basis before carrying the selection forward.
+**What the order explains.** Giving the placement requirement first lets the colleague understand why the faster candidate lost. The account retains both candidates and sites, the shared workload, the measured medians, the basis of D and the limits of its authority. Subtracting the two comparable medians gives the 10 ms difference. The order explains the decision. Establishing how the team discovered the constraint or whether it implemented C1 would require further sources. For a changed workload or placement rule, return to the measurement and decision basis before carrying the selection forward.
 
 When the receiver needs exact claim identity, `ArchitectureTradeoff-X` and `ArchitectureRationale-Y` concern the same project system, and `ArchitectureRationaleNarrativization : X -> Y` states the construction and return. Independently identified A.22 candidate structures are designated by the source claims. The posture is prospective during choice and retrospective when recounting the decision; publication, decision, synthesis and performed Work remain separate.
 

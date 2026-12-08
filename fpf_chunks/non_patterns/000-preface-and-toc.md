@@ -8,7 +8,7 @@
 - **DocID:** `FPF` within **FPF Library**.
 - **Status:** Normative Core, eternal alpha: already used in working projects and development programs, while still evolving.
 
-Begin with a working question or a worthwhile occasion to examine ordinary work; FPF helps make the reasoning explicit enough to review and improve.
+Begin with a working question or a worthwhile occasion to examine ordinary work. FPF helps make the reasoning explicit enough to review and improve. When choosing who can do a job, establish what the recipient needs, what discretion and access the performer will need, and which arrangements can supply them. A.15.8 compares performing arrangements and A.13 explains when a System qualifies as an agent in a particular assignment.
 
 Before selecting framework guidance, read and apply [Using FPF Library](https://github.com/ailev/FPF/blob/main/USING-FPF.md). It explains how to search the Table of Contents and available publications, then read and apply the relevant pattern. If a reading test explicitly limits the reader to an isolated excerpt, use only the materials supplied for that test.
 
@@ -479,7 +479,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | E.5.2 | **Notational Independence** | Stable | Explain how to read a table, diagram or formula and use it for the intended work. When replacing another expression, compare what the recipient can still determine or choose and what information that takes. Check a required delivery form against its convention. Use A.6.3.RT to change representations, A.6.3.RT.OE to construct an operative expression and B.5.MR to compare changed model assertions. | **Refines:** E.5. **Constrains:** All Core patterns. |
 | E.5.2.L | **Languages, Expressions and Interpretation** | Stable | Establish how a language forms expressions. For a representation language, recover the permissible readings. For a language of designations, recover how an entry identifies an entity under the applicable rules and bindings. | E.5.2, C.2.1, A.6.3.RT and F.18. |
 | E.5.3 | **Unidirectional Dependency between FPF Families** | Stable | Which family may supply a rule to another? May a guide rely directly on Core? Check permitted directions and cycles, including imports within a family. E.4.PFR identifies the claim another edition needs for a particular use. | **Part of:** E.5. **Constrains:** Imports in the family architecture of E.4. |
-| E.5.4 | **Cross-Disciplinary Bias Audit** | Stable | Examine a normative pattern through Gov, Arch, Epist, Prag and Did. For use in another discipline, state what the rule lets its practitioner conclude or do, then establish its conditions there. When plausible readings differ in their consequences, test a case that distinguishes them. Report the material result in the Bias-Annotation. D.5 addresses fairness and human impact. A.8 governs projections for universal-core placement under E.24.UK. | **Refines:** E.5. **Constrains:** All Core patterns. **Links to:** Part D. |
+| E.5.4 | **Cross-Disciplinary Bias Audit** | Stable | Examine a normative pattern through Gov, Arch, Epist, Prag and Did. For use in another discipline, state what the rule lets its practitioner conclude or do, then establish its conditions there. When plausible readings differ in their consequences, test a case that distinguishes them. Report the material result in the Bias-Annotation. D.5 addresses fairness and effects on affected parties. A.8 governs projections for universal-core placement under E.24.UK. | **Refines:** E.5. **Constrains:** All Core patterns. **Links to:** Part D. |
 | **Cluster E.II — The Author’s Handbook** | | | | |
 | E.6 | **Didactic Architecture of the FPF Specification** | Stable | Choose an entry from the reader's work and preparation. The specification supplies an architectural overview, precise definitions and reasoning Methods. Use a case where it helps the reader understand or use that contribution. | **Builds on:** E.2 (P-2 Didactic Primacy). |
 | E.7 | **Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule** | Stable | Ground what the practitioner was asked to explain, choose, perform or devise. Establish the relations they need at the relevant composition scales and levels of model abstraction. A contrast can expose a missing condition. The grounds for a wider claim must reach that scope. E.8 supplies the section form, E.5.4 the bias lenses, and A.8 the distinct universal-core U-kind test. | **Builds on:** E.6. **Constrains:** All architectural patterns. |
@@ -726,11 +726,11 @@ For example, a corrected recording with a qualified movement–sound mismatch bo
 - **Start with:** Use [C.40](#c40---develop-branching-search-from-reusable-material) for material whose useful result is still open; [C.39](#c39---find-and-develop-a-way-to-obtain-a-result) when the result is known but its obtaining way is missing; [C.11.DUA](#c11dua---make-advice-and-evidence-demands-worth-their-burden) when a proposed change needs a value-and-burden judgement. Use adequate domain reasoning directly.
 - **Stop or return:** If the question was what possibility is worth investigating, give the supported possibility or the reason to continue as at present. For a decision about making the change, take the finding back to its expected effect and cost. Obtain the work owed under the commission. For an optional inquiry, compare what its attainable answers could contribute to the decision with the cost and time they take. Existing obligations remain in force.
 
-Start with what would make a continuation worthwhile for the people who will use it. When the aim is still open, ask who could use a possible result and what it would let them do. If you have working material, examine how varying an operation, its order or its use could change that consequence. For example, replaying a queue can show which orders would reach their recipients sooner. Take that finding back to the proposed change and its cost. Where the work is still to be designed, derive the contributions and arrangements it would require from its intended use.
+Start with the result that could make continuing worthwhile for its recipients. When the aim is still open, ask who could use a possible result and what it would let them do. If you have working material, examine how varying an operation, its order or its use could change that consequence. For example, replaying a queue can show which orders would reach their recipients sooner. Take that finding back to the proposed change and its cost. Where the work is still to be designed, derive the contributions and arrangements it would require from its intended use.
 
 When the proposal depends on how actions make up an existing performance and that connection is unclear, use [B.1.5.EW](#b15ew---recover-how-constituent-actions-enact-encompassing-work) to establish which actions constitute the larger performance. Follow the later use of its result when it could affect the proposal. Use [B.1.5.RS](#b15rs---evaluate-a-method-replacement-in-its-encompassing-uses) if replacing a method could change what the whole achieves or what another recipient can do. Follow those connections as far as they affect the continuation under consideration.
 
-Compare with continuing as at present. Thinking, obtaining evidence, explaining the advice, deciding and making the change can burden different people and resources. Include already committed work and other proposed changes in the same interval: two worthwhile changes can exceed shared capacity together. DUA supplies this comparison and returns to [C.11.CRC](#c11crc---configuration-relative-contribution-comparison) when a finite comparison is missing. Offer only the result whose contribution warrants that burden; explain its decisive conditions in the recipient's working language. A useful local answer can end the inquiry.
+Compare with continuing as at present. Establish who can obtain the evidence, explain the advice, decide and make the change. These contributions can draw on different performers and resources. Include already committed work and other proposed changes in the same interval: two worthwhile changes can exceed shared capacity together. DUA supplies this comparison and returns to [C.11.CRC](#c11crc---configuration-relative-contribution-comparison) when a finite comparison is missing. Offer only the result whose contribution warrants that burden; explain its decisive conditions in the recipient's working language. A useful local answer can end the inquiry.
 
 ### COMMUNICATION-FOR-USE — Make communication useful, then learn from what happens
 
@@ -894,7 +894,7 @@ Use FPF when more explicit distinctions or connections would help keep the work 
 
 When the task is small, feedback is fast and cheap, the vocabulary is stable, the decision will not be reused or audited, and a quick answer is enough, use that answer directly. Use only the framework guidance the question needs.
 
-FPF can help people who need to keep work understandable across boundaries, including:
+People, organizations and technical agents can use FPF to keep reasoning understandable across work boundaries. Examples of users include:
 
 - engineers and systems engineers working with complex products or operations;
 - researchers building claims for inspection or reuse by others;
@@ -907,6 +907,7 @@ Examples of use include:
 1. Human-only: use it as a writing and review discipline for meetings, notes, decisions, and technical documents.
 2. Mixed team: use it to keep specialists, managers, safety leads, and AI assistants aligned around the same work.
 3. AI-assisted: attach or index the specification, ask for plain-language project help first, and use pattern names only when they make the answer easier to check.
+4. A provider commissioned to check a catalogue can authorize its deployed service to accept entries that meet an agreed rule. Give the service the rule and access to the evidence. Decide under the terms of the commission who can resolve the exceptions. Use the actual run to establish which entries the service checked.
 
 FPF can help with the evidence and decision questions that remain as AI becomes more capable. AI can generate fluent options quickly, but projects still need to decide what counts as evidence, which option is being compared, who may rely on an answer, when a claim is stale, what remains a guess, and what work is authorized. FPF helps make those boundaries explicit before the answer is used.
 
@@ -982,7 +983,7 @@ It helps teams:
 
 - keep meanings stable when work crosses teams, tools, documents, and time;
 - separate the project object being discussed from diagrams, dashboards, explanations, promises, decisions, and actual work;
-- state what a claim can responsibly be used for before people rely on it;
+- state which uses a claim supports before a recipient relies on it;
 - compare options without collapsing too early to one favorite;
 - define quality criteria before improvement starts;
 - keep evidence, assurance, decisions, and implementation work visible as different questions;
@@ -1185,7 +1186,7 @@ FPF addresses that drift while preserving useful early inquiry and communication
 
 The aim is to keep difficult reasoning alive long enough to improve it. A project should be able to generate alternatives, preserve uncertainty, compare options, choose locally, publish decisions, reopen stale claims, and repair language without losing the EntityOfConcern the reasoning was about.
 
-For humans, FPF gives a shared working memory for complex reasoning. For AI agents, FPF gives typed constraints, named distinctions, and checkable written forms so generated text can be checked against the work and results it describes. For organizations, FPF gives a way to make reasoning transfer across teams while preserving each team’s local meanings.
+People can use a shared account to reason together. AI agents can use the same distinctions to seek evidence, select an authorized action or check a result against the work it describes. An organization can carry conclusions across teams or commission a provider while retaining authority over particular decisions. In each arrangement establish which choices remain open, who can make them and what will show that the resulting work was done.
 
 ## FPF.Reference:4 - Creativity And Assurance Mature Together
 
@@ -1564,7 +1565,7 @@ For this worked example, define the operational requirement as follows: a qualif
 
 ##### FPF.Reference:16.5.4.2 - Compare proposed ways to meet the need
 
-The nightly windows require 56 hours of coverage per week. Qualified members of the internal team have 12 hours available without conflicting with their other assignments. No night assignment has been established. Even if the owner assigns those 12 hours and verifies the required response, another 44 hours still need staff.
+The nightly windows require 56 hours of coverage per week. Qualified members of the internal team have 12 hours available without conflicting with their other assignments. No night assignment has been established. Even if the owner assigns those 12 hours and verifies the required response, the other 44 hours still need qualified coverage.
 
 Assume an external provider offers all 56 hours for 600 units per week, within a budget of 800. The proposed service includes a qualified operator and replacement coverage. For the declared incident class, its proposed serial bounds are 0.5 minutes for alarm delivery, 1 minute for the operator to take responsibility for the incident, 1.5 minutes for diagnosis and 1 minute to start mitigation. Their sum is 4 minutes. These are offer terms to verify, not observed performance.
 

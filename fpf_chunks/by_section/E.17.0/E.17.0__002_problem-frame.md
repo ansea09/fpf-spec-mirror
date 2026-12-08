@@ -6,12 +6,12 @@ section_id: "E.17.0:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:1 — Problem frame"
-line_start: 114026
-line_end: 114043
+line_start: 114071
+line_end: 114088
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -32,7 +32,7 @@ keywords:
 
 ### E.17.0:1 - Problem frame
 
-An engineer may have several claim-bearing epistemes about one system, method, structure, work occurrence, or another identified entity. A functional description, safety description, maintenance description, and allocation description may serve different concerns. One episteme may also be constructed from another by a query or projection, rendered in several forms, published several times, or compared with another view.
+Several accounts of one entity can serve different decisions. A viewpoint specifies which concerns and rules a description must satisfy for its intended use. For example, accounts of the same system can describe its function, safety, maintenance or allocation. Accounts of a method, structure or occurrence of work can likewise serve different concerns. One episteme may also be constructed from another by a query or projection, rendered in several forms, published several times, or compared with another view.
 
 Those uses involve different objects and relations:
 

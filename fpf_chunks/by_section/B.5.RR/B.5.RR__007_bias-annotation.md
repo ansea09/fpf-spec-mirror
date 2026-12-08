@@ -6,12 +6,12 @@ section_id: "B.5.RR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:6 — Bias-Annotation"
-line_start: 50667
-line_end: 50672
+line_start: 50684
+line_end: 50689
 dependencies:
   - "B.5"
   - "B.5.MPC.R"

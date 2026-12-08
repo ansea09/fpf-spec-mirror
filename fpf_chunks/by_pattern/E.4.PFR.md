@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFR.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
-line_start: 101964
-line_end: 102428
+line_start: 102010
+line_end: 102474
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -398,7 +398,7 @@ The basis analysis retains both alternatives, records the exact pairwise conflic
 
 #### E.4.PFR:4.5 - Establishment, minimality and a total answer
 
-For a receiving derivation of p under ordinary premise introduction, both `{p}` and `{p,q}` are sufficient without any undeclared premise. Both can be established when their required axes are true. Only `{p}` is inclusion-minimal among their sub-bases. If the receiver requires a minimal family and that additional search is incomplete, the minimal-family answer stays qualified while establishment of these two bases survives.
+Can the advertised premises yield the requested conclusion, and would a smaller set also suffice? Consider two independent propositions p and q in ordinary propositional logic, with no further assumption fixing p. Both `{p}` and `{p,q}` yield p by using the premise p directly. Both bases can be established when the other conditions their use requires are met. Remove p: q could be true while p is false, and with no premises p could also be false. Thus `{p}` is inclusion-minimal, while `{p,q}` contains a sufficient proper subset. If the receiver requires a minimal family and that additional search is incomplete, the minimal-family answer stays qualified while establishment of these two bases survives.
 
 | Bounded cell case | Exactly one disposition and retained distinction |
 | --- | --- |

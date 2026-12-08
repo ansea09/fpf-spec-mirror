@@ -6,12 +6,12 @@ section_id: "A.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:4 — Solution"
-line_start: 29366
-line_end: 29437
+line_start: 29376
+line_end: 29449
 dependencies:
   - "A.10"
   - "A.12"
@@ -50,6 +50,8 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 2. the exact local agential system-role kind whose membership criterion the holder satisfies;
 3. an occurrence of a directly declared `U.SystemRoleAssignment` species that assigns that kind to the holder and actually obtains; and
 4. any claim scope, working situation, and time window needed by the intended use, kept separate from the assignment's identity.
+
+To find a candidate, ask what outcome the holder must be able to pursue, which choices it must make and under what conditions. Look for a System in the actual arrangement that can do that. It may be a person, a deployed AI service, a robot, a department or an outside provider. An arrangement can meet the requirement through several contributors. Claim a single collective holder when the collective itself meets the System and local kind criteria. A file of instructions can supply a method to a performer, and a tool can enable the action. Identify the System that actually pursues the outcome when claiming agency.
 
 This keeps a useful ordinary word without creating a universal `Agent` or `AgentialRole` kind. Classification by the local kind does not establish an assignment or performed Work. An episteme cannot be this assignment’s holder because the holder must be a `U.System`. Support each core fact under its own criterion, using characteristic results when that criterion requires them. A characteristic-only claim about an admitted System need not add an assignment.
 

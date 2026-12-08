@@ -6,12 +6,12 @@ section_id: "A.15.11:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:6 — Bias-Annotation"
-line_start: 34277
-line_end: 34283
+line_start: 34291
+line_end: 34297
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -28,7 +28,7 @@ keywords:
 
 ### A.15.11:6 - Bias-Annotation
 
-The person arranging a cue has a candidate method in mind and can mistake its uptake for success. Retain cases where the appropriate outcome is to dismiss the method or continue with a simpler answer.
+A designer or recommendation service can optimize uptake of its proposed method while missing the outcome that matters to the recipient. Retain cases where the appropriate outcome is to dismiss the method or continue with a simpler answer.
 
 Institutional authority and repeated prompting can make an optional suggestion feel compulsory. State optionality where it affects the recipient's choice. A method supplier's wish for adoption does not establish value for the work.
 

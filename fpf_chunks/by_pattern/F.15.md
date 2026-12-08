@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.15.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
-line_start: 132724
-line_end: 133229
+line_start: 132769
+line_end: 133274
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -401,7 +401,7 @@ The Bridge, use claim, evidence/reliance, authorization, and any receiving occur
 
 #### F.15:13.1 - Activity and task under two run schemes
 
-The slice resolves `activity` under `PROVORunScheme-2026` and `task` under `IEC61131RunScheme-2026` as two exact F.17 SchemeSenseCells. A named comparison use is current.
+A reporting team wants to describe selected task executions as activities and tell its readers which timing information the description retains. It has resolved the local meanings of `activity` under `PROVORunScheme-2026` and `task` under `IEC61131RunScheme-2026` as two exact F.17 SchemeSenseCells. The proposed use makes the direction of the comparison and any loss of timing information material.
 
 F.15 result:
 
@@ -421,7 +421,7 @@ A.15.1 then independently admits `CheckRun-17` from its performance history, ena
 
 #### F.15:13.2 - Service availability across service and observation schemes
 
-The slice contains one service-management status value/use and one uptime-observation claim under different effective schemes, plus exact cells only for the naming use that addresses them.
+A service owner can ask what status a service-management scheme assigned for July, or whether uptime in July met the service promise. The status and the observation are available under different interpretation rules. Identify which question the report must answer before selecting its checks. Use exact cells when the report also relies on the local meanings of the names.
 
 F.15 result:
 

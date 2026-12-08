@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:1 — Problem frame"
-line_start: 20294
-line_end: 20329
+line_start: 20302
+line_end: 20337
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -45,7 +45,7 @@ keywords:
 
 Use this pattern when selected source structure must become a readable sequential account for a declared reader or listener use. In plain language: **turn this structure into a narrative that this reader can follow without hiding what the narrative leaves behind**. Typical cases include a scientific mechanism turned into a paper section, an architecture trade-off turned into a team explanation, a conceptual graph turned into a lesson sequence, or an event graph turned into a story draft.
 
-Start with the reader’s practical need and the material already available. For a new account, select the source structures, choose an order and develop the connections the reader needs. When reviewing or repairing an existing narrative, compare its actual sequence and claims with the sources for that use. Retain adequate choices and supply missing connections. An attribution to the person who chose the structure, wrote the prose or commissioned it requires grounds for that contribution.
+Start with the reader’s practical need and the material already available. For a new account, select the source structures, choose an order and develop the connections the reader needs. When reviewing or repairing an existing narrative, compare its actual sequence and claims with the sources for that use. Retain adequate choices and supply missing connections. To attribute the choices of structure and sequence, the wording or the commission, identify who made each contribution. A service may have composed the prose from a sequence chosen by an editor.
 
 Plain starting vocabulary:
 

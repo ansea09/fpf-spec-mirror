@@ -6,12 +6,12 @@ section_id: "E.23:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:4 — Solution"
-line_start: 123582
-line_end: 124001
+line_start: 123627
+line_end: 124046
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -117,7 +117,7 @@ The organization keeps all proposals and pilot observations, preserves the earli
 
 If the four untried designs are serious alternatives, an appropriate new pilot or justified subject model supplies their missing consequences; if they are irrelevant to the present decision, it can retain a narrower answer without testing them all. If the new requirement concerns a longer service period than any pilot recorded, even the six lack the required observation. A revised score cannot extend observation time.
 
-**Human self-development.** A person formerly chose familiar exercises because the self-assessment rewarded fluent completion. A new question asks whether the acquired way works on unfamiliar problems. Saved answers can reveal previously missed reasoning defects, but awarding them new marks supplies no performance on the excluded problem classes. Preserve what those answers show, retire a transfer claim based only on the familiar exercises, and obtain suitable new cases. Update the practice-selection rule that used the old success estimate. Neither erasing the person's history nor averaging old fluency marks with new transfer results answers that question; the subsequent practice and its actual use remain separate from changing the evaluation.
+**Reassessing practice on familiar exercises.** A person formerly chose familiar exercises because the self-assessment rewarded fluent completion. A new question asks whether the acquired way works on unfamiliar problems. Saved answers can reveal previously missed reasoning defects, but awarding them new marks supplies no performance on the excluded problem classes. Preserve what those answers show, retire a transfer claim based only on the familiar exercises, and obtain suitable new cases. Update the practice-selection rule that used the old success estimate. Neither erasing the person's history nor averaging old fluency marks with new transfer results answers that question; the subsequent practice and its actual use remain separate from changing the evaluation.
 
 **Worked slice.** A review evaluation rewards concise explanations but misses an omitted dependency that makes the instruction unusable. Adding the missing dependency improves the object under its existing usefulness requirement. Changing the evaluator so it notices that defect is a different proposal. Compare that evaluator with its predecessor on the defective text and a concise, fully usable alternative; reject a repair that makes every explanation longer without need. A new independently grounded case supports adoption beyond those development cases. Previously supported readability judgements remain scoped to their text and reading conditions; only conclusions depending on the missed dependency need reopening.
 

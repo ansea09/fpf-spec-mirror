@@ -6,12 +6,12 @@ section_id: "E.21:5"
 section_title: "Archetypal Grounding - worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.21/E.21__006_archetypal-grounding-worked-slices.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
   - "E.21:5 — Archetypal Grounding - worked slices"
-line_start: 122827
-line_end: 122946
+line_start: 122872
+line_end: 122991
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -139,7 +139,7 @@ Move discoverability to README, ToC, `E.11`, or retrieval loci; put compact patt
 
 **Overformalized precision.** A pattern uses correct FPF kinds, slots, references, and cross-pattern pointers so densely that the working reader cannot recover the first useful move, practical delta, or generalizing insight without auditing the text themselves. Lower `UseAffordabilityAndApparatusProportionality`, `WorkingSituationAndUseBoundaryRecognizability`, and sometimes `PatternApplicationGuidance`.
 
-Repair by keeping the ontology named by value only where it carries a current FPF-governed claim, moving restoration evidence to the evaluation result or DRR, and adding a short worked slice or plain recognition sentence that preserves the same kind without extra apparatus.
+Try the reader’s task in a different setting. If the operative reasoning is already available, use ordinary names for the relevant participants, retain technical designations where the claim needs them, and move the editor’s restoration evidence to the evaluation result or DRR. A short recognition sentence may then give sufficient access. If the example supplied the decisive objects or relations and the Solution gives the reader no grounds for finding their counterparts, repair the reasoning itself. From the question the reader receives, show which relation would settle it, how to find and examine its possible participants, and how the findings change the answer. Follow that use into the next decision that relies on it.
 
 **QualityEvidenceLeakage in the pattern.** The pattern says that corpus projection, README, ToC, `E.11` alignment, retrieval or cold-reader evidence, monolith parity, external-review readiness, landing evidence, `PatternQualityStatus`, all-`4` or all-`5` result framing, or another quality-result locus is what the user should do with the pattern's `EntityOfConcern`, or records developer, reviewer, or executor correspondence as if it were pattern content.
 

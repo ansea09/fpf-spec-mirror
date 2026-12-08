@@ -6,12 +6,12 @@ section_id: "A.15.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:1 — Problem frame"
-line_start: 34112
-line_end: 34125
+line_start: 34126
+line_end: 34139
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -28,7 +28,7 @@ keywords:
 
 ### A.15.11:1 - Problem frame
 
-Use this pattern when a useful way of working repeatedly goes unused because the practitioner or agent does not recognize an occasion for it. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
+Use this pattern when a useful way of working repeatedly goes unused because the intended practitioner does not recognize an occasion for it. The practitioner may be a person or another capable System. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
 
 A colleague can know how to compare alternatives yet estimate a proposed addition without asking whether it is worth making. An assistant can retrieve an applicable method when asked while never offering it at the moment it would help. A learner can recognize a difficulty after a teacher points it out but overlook it during the whole task.
 

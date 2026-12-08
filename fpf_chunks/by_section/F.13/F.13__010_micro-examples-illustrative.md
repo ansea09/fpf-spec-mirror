@@ -6,12 +6,12 @@ section_id: "F.13:9"
 section_title: "Micro‑examples (illustrative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__010_micro-examples-illustrative.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:9 — Micro‑examples (illustrative)"
-line_start: 132191
-line_end: 132225
+line_start: 132236
+line_end: 132270
 dependencies:
   - "F.1"
   - "F.17"
@@ -58,7 +58,7 @@ Legacy label **“process”** was used to mean both **“collaboration”** and
 
 Suppose the two Concept-Set rows labelled **“DBaaS”** and **“Database-Service”** display the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion. They are duplicate displays; combining them asserts no new sameness among their entries.
 **Relation:** `merges({"DBaaS","Database‑Service"} ⇒ "Database‑Service")`.
-**Effect:** “DBaaS” becomes a legacy alias with an epoch note.
+**Effect.** A reader following an earlier reference to the comparison row under “DBaaS” can find it under “Database-Service” using the retained alias and its effective date. Any proposal to use the two names interchangeably for services themselves requires the meanings and grounds for that separate use.
 
 #### F.13:9.5 - Not a rename: Cross‑context temptation (forbidden)
 

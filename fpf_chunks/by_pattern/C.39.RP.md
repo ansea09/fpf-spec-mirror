@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 89419
-line_end: 89616
+line_start: 89460
+line_end: 89659
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -119,7 +119,9 @@ Teams stop searching a repository as though every file were a reusable Method. T
 
 ### C.39.RP:5 - Archetypal Grounding — EC-417 Release-Evidence Repertoire
 
-The EC-417 project needs a repertoire for a Method-relation comparison around one safety-relevant controller release. The relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for the named receiving result. The following identifiers and editions are local scenario records; they are not population evidence.
+The EC-417 project must compare ways of coordinating evidence for a controller release. How should the team find the methods that belong in its repertoire? Start from the result the release decision consumes. Follow one decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
+
+The resulting relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for this release. The identifiers and editions below are local scenario records.
 
 | Subject and status | Claim-bearing basis and edition | Supported relations or lineage | Use limit or missing position |
 | --- | --- | --- | --- |

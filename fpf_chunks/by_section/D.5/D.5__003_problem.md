@@ -6,12 +6,12 @@ section_id: "D.5:1.0"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__003_problem.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:1.0 — Problem"
-line_start: 97966
-line_end: 97969
+line_start: 98012
+line_end: 98015
 dependencies:
   - "A.10"
   - "B.3"
@@ -30,5 +30,5 @@ keywords:
 
 ### D.5:1.0 - Problem
 
-The failure is to treat technical verification as sufficient for a fairness or ethical-assurance conclusion without identifying the audited object, affected people and intended use. Examine the evidence and any mitigation or residual on which that conclusion relies.
+The failure is to treat technical verification as sufficient for a fairness or ethical-assurance conclusion without identifying the audited object, the parties whose treatment is at issue and the intended use. Examine the evidence and any mitigation or residual on which that conclusion relies.
 

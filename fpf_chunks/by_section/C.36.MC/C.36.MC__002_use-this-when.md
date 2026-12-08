@@ -6,12 +6,12 @@ section_id: "C.36.MC:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__002_use-this-when.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:0 — Use This When"
-line_start: 96747
-line_end: 96775
+line_start: 96793
+line_end: 96821
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.36.MC:0 - Use This When
 
-Use this pattern when a group intends to continue or change how a bounded population generates, transmits, recognizes, selects, remembers, retains, or loses the ways of working in that practice—not merely improve one Method, publish an edition, teach one person, or change one project choice. Recover the change the group needs to understand or bring about. One testable claim about transmission, selection or retention can settle it. Where the practice must continue through changes of membership, trace how successive participants can acquire, use and pass on the relevant way under those conditions. Explain how the links together support continuation. Use an adequate existing predicate and its test; derive a missing predicate as in §4.1.
+Use this pattern when the question is how to continue or change the way a bounded population generates, transmits, recognizes, selects, remembers, retains, or loses the ways of working in that practice—not merely improve one Method, publish an edition, teach one person, or change one project choice. Identify the change to be understood or brought about. One testable claim about transmission, selection or retention can settle it. Where the practice must continue through changes of membership, trace how successive participants can acquire, use and pass on the relevant way under those conditions. Explain how the links together support continuation. Use an adequate existing predicate and its test; derive a missing predicate as in §4.1.
 
 For a question about transmission, follow the material, distinction or practice from the claimed source to the outcome required of the recipient. Receipt can settle an order to pass on material. When developing a capability, follow the recipient through the relevant work. Can they explain the important choice, perform it with the intended support and adapt it when the situation changes? Section 4.5 connects the contributions needed for that receiving work. Identifying a card, teacher or repository does not supply the connection.
 

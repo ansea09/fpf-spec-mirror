@@ -6,12 +6,12 @@ section_id: "F.2:9"
 section_title: "Didactic heuristics (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__010_didactic-heuristics-informative.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:9 — Didactic heuristics (informative)"
-line_start: 128260
-line_end: 128267
+line_start: 128305
+line_end: 128312
 dependencies:
   - "A.11"
   - "A.7"
@@ -33,7 +33,7 @@ keywords:
 
 ### F.2:9 - Didactic heuristics (informative)
 
-* Keep the source in your inner speech: say “process in BPMN 2.0” and “activity in PROV-O”.
+* Keep the source attached to the expression when you use it, as in “process in BPMN 2.0” and “activity in PROV-O”.
 * Prefer the source’s head noun and meaningful modifier: do not shorten *service-level objective* to *objective*.
 * Preserve spelling or case when it carries source signal.
 * Compress from attested use, not from a neighbouring theory.

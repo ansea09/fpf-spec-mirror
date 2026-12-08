@@ -6,12 +6,12 @@ section_id: "C.37.MP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__014_relations.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:12 — Relations"
-line_start: 86963
-line_end: 86972
+line_start: 87002
+line_end: 87011
 dependencies:
   - "A.10"
   - "A.3.1"

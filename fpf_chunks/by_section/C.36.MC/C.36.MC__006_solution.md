@@ -6,12 +6,12 @@ section_id: "C.36.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:4 — Solution"
-line_start: 96805
-line_end: 96915
+line_start: 96851
+line_end: 96961
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -87,7 +87,7 @@ The evaluator uses the following answer key for two seeded findings adapted from
 
 The existing card identifies the two defect layers. The reviewer still has to connect the particular defeated claim to the result that owns it and select the maintenance action. In this constructed trial, dated returns from three reviewers show where each used the engineers' rule and how each chose the owner and next action on both cases. The fourth return merges the two maintained results. Keep the arrangement for the three reviewers under these conditions. Work on the merger with the fourth. The four returns settle that the all-four criterion failed in this trial. They leave open what the fourth reviewer can do after a repair.
 
-A proposed teaching card will give the complete dispositions for these two examples. It can support correct work on those examples. To find out whether reviewers can decide which owner should act on a further finding, give them evidence for that finding and leave its disposition open. Record which decisions the card supplied. If who made them matters, trace them to the person or process that selected them. An editor may have copied the dispositions from an approved answer key.
+A proposed teaching card will give the complete dispositions for these two examples. It can support correct work on those examples. To find out whether reviewers can decide which owner should act on a further finding, give them evidence for that finding and leave its disposition open. Record which decisions the card supplied. If who made them matters, establish which participant selected the dispositions and which decision rule or prior result that participant used. An editor may have copied the dispositions from an approved answer key.
 
 Now suppose the receiving team needs all four reviewers to handle equivalent findings without immediate coaching. A supervised preparation session is available before that use, the reviewers and seeded cases are accessible, its burden is acceptable, and the existing permissions cover the selected card edit and practice-session work. Replace only the card's label-only worked contrast with the two owner/action dispositions above, then give each already coached reviewer one equivalent case without immediate help and before further coaching. The obtainable answer is whether these reviewers, with this revised card and their prior learning, handle that case correctly or make errors or request help.
 
@@ -99,7 +99,7 @@ Return `revise` for the changed receiving conditions. The original two-case test
 
 #### C.36.MC:4.5 - Make a practice recoverable and changeable by its recipients
 
-**Begin with the receiving work.** Recover what the practitioners need to obtain and which decisions make the difference between a usable result and imitation of an example. A newcomer who must choose and adapt an exercise needs more than the instruction for running one selected exercise. Someone who only needs to perform a familiar operation may need a reminder rather than another course. State which contribution must be available from the practitioner, material, tool or another person under the receiving conditions. Distinguish a required change in the recipient's own capability from a result that adequate available support can supply. Preserve sufficient existing capability and help; use A.2.2 for the relied-on capability and E.23.CDI when a capability-change question is current. A.3.1.MI handles a bounded introduction when no cultural question is being asked.
+**Begin with the receiving work.** Recover what the practitioners need to obtain and which decisions make the difference between a usable result and imitation of an example. A newcomer who must choose and adapt an exercise needs more than the instruction for running one selected exercise. Someone who only needs to perform a familiar operation may need a reminder rather than another course. Identify what the practitioner must do and which contributions can come from available tools, material or other performers under the receiving conditions. Distinguish a required change in the recipient's own capability from a result that adequate available support can supply. Preserve sufficient existing capability and help; use A.2.2 for the relied-on capability and E.23.CDI when a capability-change question is current. A.3.1.MI handles a bounded introduction when no cultural question is being asked.
 
 **Recover the reason for the way before preserving its form.** Trace the available explanation from its inputs, through the operations and their dependencies, to the needed result. Ask what each consequential operation makes possible, which conditions must remain true, and which features belong only to the demonstrated situation. A condition protecting the result is not interchangeable with the historical choice of an instrument or presentation. If the source or a competent contributor cannot supply a necessary reason, retain that gap. Do not turn permission to improvise into missing domain knowledge. A.3.2.DE supplies development of the needed explanation; C.39.MF, C.39.RP, C.39.RQ, A.3.1.DR, A.3.1.QM, C.32.MWA.PP, B.1.5.CM and C.39 supply construction and comparison when the way itself is missing.
 
@@ -129,7 +129,7 @@ Now the agent restarts without the relevant task state, or the person encounters
 
 Follow the return into the shared repertoire. A useful clarification may need to change the public account, the teaching material, an agent instruction or the access arrangement. Change the dependent use and preserve its correspondence to the governed value. A local shorthand can remain useful among familiar participants while requiring translation or explanation for newcomers. A technically retained memory can preserve an obsolete rule; preservation is not correctness.
 
-For an agent result, retain the model and operative configuration, context and memory conditions, tools, permitted assistance and interval that qualify it. A changed model or tool can reopen a relied-on result without proving failure. For a human result, retain the actual person or supported population, task conditions and assistance. Do not import a model benchmark as a ceiling on every agent, or a human-learning mechanism as a universal explanation of technical adaptation.
+For a result about an AI agent, retain its model and operative configuration, context and memory conditions, tools, permitted assistance and interval that qualify it. A changed model or tool can reopen a relied-on result without proving failure. For a human result, retain the actual person or supported population, task conditions and assistance. Do not import a model benchmark as a ceiling on every agent, or a human-learning mechanism as a universal explanation of technical adaptation.
 
 Finally separate the cultural judgement from work output, individual capability and team capability. The team can continue supported work while one broader transmission or retention claim remains unknown. A successful team result is not a substitute for that claim, and the unresolved claim does not automatically require stopping the useful work.
 

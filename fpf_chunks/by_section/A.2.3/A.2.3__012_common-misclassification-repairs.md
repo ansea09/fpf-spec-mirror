@@ -6,12 +6,12 @@ section_id: "A.2.3:9"
 section_title: "Common misclassification repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__012_common-misclassification-repairs.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:9 — Common misclassification repairs"
-line_start: 6283
-line_end: 6292
+line_start: 6286
+line_end: 6295
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -39,5 +39,5 @@ keywords:
 * **A ticket or case record is being used for the whole service claim.** Recover its claim-bearing content as a ticket or case-description `U.Episteme`; keep the particular expression, any selected reusable publication form, and its physical or digital carrier separate. Relate that episteme to the named `U.WorkPlan` or `U.Work` occurrence it describes.
 * **Cost or elapsed time is attached to the promise content.** Keep resource and time actuals on the performed `U.Work` occurrence. Derive a measure over work occurrences participating in `PromiseContentUse` only through its declared characteristic, C.16 measurement template, named A.10 evidence relations, aggregation rule, and `Gamma_time` policy. Name the measurement Method when it affects interpretation; cite its `U.MethodDescription` only when this measurement claim depends on that edition's claims.
 * **Promise content is placed in a product or system breakdown.** Keep the promise content as an episteme. The access and delivery systems may have parts and selected structures under A.22 and C.30; the promise-content episteme is not one of those parts.
-* **A person or organization name is stored as the provider system-role kind.** Identify the local provider system-role kind through `providerSystemRoleKindRef`. When an actual provider assignment is claimed, identify the person or organization, establish its A.1 System membership, and name one occurrence of a directly declared `U.SystemRoleAssignment` species with its explicit interval. A.2.1 requires an admitted holder `U.System`; describing the promise alone does not require creating an assignment.
+* **A provider’s name is stored as the provider system-role kind.** Identify the local provider system-role kind through `providerSystemRoleKindRef`. When an actual provider assignment is claimed, identify the holder, which could be an individual, a deployed service or a provider organization, establish its A.1 System membership, and name one occurrence of a directly declared `U.SystemRoleAssignment` species with its explicit interval. A.2.1 requires an admitted holder `U.System`; describing the promise alone does not require creating an assignment.
 

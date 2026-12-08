@@ -6,12 +6,12 @@ section_id: "C.37.MM:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:6 — Bias-Annotation"
-line_start: 87285
-line_end: 87288
+line_start: 87326
+line_end: 87329
 dependencies:
   - "B.5.MR"
   - "C.2.1"

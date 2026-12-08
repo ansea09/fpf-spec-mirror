@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 29918
-line_end: 30311
+line_start: 29930
+line_end: 30325
 dependencies:
   - "A.10"
   - "A.13"
@@ -72,7 +72,7 @@ keywords:
 
 **Use this when.** Use A.15 when a receiving decision needs to connect classification or assignment, Method, capability, planning and performed Work while keeping the claims distinct. Recover only the values and relations that decision consumes.
 
-**Start here when.** The team is mixing system classification or assignment with recipe, schedule, capability, or performed Work, often under an ambiguous source word such as *role*, *process*, *workflow*, or *activity*.
+**Start here when.** An account mixes system classification or assignment with recipe, schedule, capability, or performed Work, often under an ambiguous source word such as *role*, *process*, *workflow*, or *activity*.
 
 **First output.** For planning, state how the proposed contributions fit together to deliver the promised result. Identify a present WorkPlan, intended performers or local system-role kinds and Methods at the detail needed to coordinate them. For precise actual performance, recover the A.13 core and independently admit dated Work under A.15.1 from its history, Method, extent and containing-System relation. Add F.6 `performedUnderAssignment` only for precise assignment-bound attribution, using that same obtaining assignment. State that the System performed the Work under the assignment and that the Work enacted the Method only when both relations obtain. Keep descriptions, plans, capability claims, records and results distinct.
 
@@ -178,6 +178,8 @@ When wording about changing, producing, selecting, deriving, controlling or main
 
 #### A.15:4.2 - Canonical relations
 
+What do you need to establish about the inspection? To allocate tomorrow’s work, compare its requirements with the holder’s qualified ability. To report which assignment the holder acted under yesterday, start from the actual inspection and identify the commission it executed. The same inspector can hold two assignments covering the same day.
+
 ```mermaid
 graph TD
     subgraph "Direct system-role assignment species"
@@ -192,7 +194,7 @@ graph TD
         Fit["capability-fit condition"] -- "tests" --> Cap
     end
 
-    W["W : U.Work"] -- "performedUnderAssignment<br/>holder equality check: RA.Holder = H" --> RA
+    W["W : U.Work"] -- "performedUnderAssignment<br/>H performed W under this covering RA" --> RA
     W -- "enactsMethod" --> M
     style K fill:#fff2cc,stroke:#d6b656,stroke-width:2px
     style Cap fill:#d5e8d4,stroke:#82b366,stroke-width:2px

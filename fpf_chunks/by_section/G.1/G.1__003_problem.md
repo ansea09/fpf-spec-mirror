@@ -6,12 +6,12 @@ section_id: "G.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__003_problem.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:2 — Problem"
-line_start: 137001
-line_end: 137011
+line_start: 137044
+line_end: 137054
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -54,12 +54,12 @@ keywords:
 
 ### G.1:2 - Problem
 
-Without the connections supplied by the chassis, a CG-Frame kit can have the following gaps:
+If the kit leaves these connections implicit, the recipient may have no grounds for one of the following decisions:
 
 * **Unscoped SoTA inputs.** A reader cannot reconstruct which sources belong to the local set.
 * **Generation is ad‑hoc**: variant candidates are emitted without a stable trace of why/when/how.
 * **Selection is opaque**: eligibility/acceptance and assurance are not pinned to explicit surfaces.
 * **Outputs are hard to reuse.** The kit lacks the bindings needed to hand them on to UTS, RoleDescription, Concept‑Sets or RSCR.
-* **No kit‑level snapshot**: the scaffold lacks a versioned manifest, so downstream can’t reliably cite “which chassis edition” was used.
+* **No kit‑level snapshot**: without a versioned manifest, a later user cannot reliably identify the combination of cards used for the selection.
 * **Refresh is unplanned**: there is no canonical wiring from edits/telemetry/decay to RSCR causes along the P2W path.
 

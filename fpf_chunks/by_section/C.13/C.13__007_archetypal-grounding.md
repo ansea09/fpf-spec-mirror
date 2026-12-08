@@ -6,12 +6,12 @@ section_id: "C.13:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__007_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:5 — Archetypal Grounding"
-line_start: 61214
-line_end: 61249
+line_start: 61239
+line_end: 61274
 dependencies:
   - "A.1"
   - "A.14"
@@ -31,7 +31,7 @@ keywords:
 
 #### C.13:5.1 - Pump Skid: Integrated Assembly, Not A Parts List
 
-PumpSkid #7 is assembled from identified Pump, Motor, Baseframe, Manifold, enclosure, pipe, cable, and connector entities. The direct mechanical, electrical, and fluid part-relation patterns identify the fastening, coupling, enclosure, terminal, flange, and seal occurrences. The skid assembly method or rule states how those facts form the candidate, and the skid reidentification rule says which replacements preserve PumpSkid #7.
+The workshop needs to establish whether it has assembled a pump skid that can be treated as one unit. Ask what connections give the proposed whole its interfaces and operating characteristics. That question determines what to look for beyond the parts on the packing list. For PumpSkid #7 the identified entities include the pump, motor, baseframe, manifold, enclosure, pipes, cables and connectors. Inspect the actual fastenings, couplings, enclosure connections, terminals, flanges and seals required by the assembly rule. If the question later concerns replacing a part, the skid's reidentification rule determines which replacements preserve PumpSkid #7.
 
 The shorthand `Γ_m.sum{Pump, Motor, Baseframe, Manifold, ...}` is truthful only with those facts beside it. It records an integrated-assembly construction; it does not make the relations obtain. The composition sustains skid-level boundary, interface, load-envelope, and operating characteristics not attributable to one constituent alone.
 

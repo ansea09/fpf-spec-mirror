@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 18807
-line_end: 18948
+line_start: 18815
+line_end: 18956
 dependencies:
   - "A.15"
   - "A.20"
@@ -59,14 +59,14 @@ Use this optional six-row aid when the receiving use needs an inspectable compar
 
 | Row | Question |
 | --- | --- |
-| Source passage or account | Which source is being shortened, and how can a person authorized to check the comparison recover it? |
+| Source passage or account | Which source is being shortened, and how can the authorized reviewer retrieve it? |
 | Shorter candidate | What shorter wording or account is offered now? |
 | Present use and must-retain distinctions | Who will use it for what, and which distinctions, qualifiers, alternatives, uncertainty, or scope must survive for that use? |
 | Loss or unsupported addition | What detail, qualifier, alternative, uncertainty, scope, evidence path, relation, recoverability, or representation factor was omitted, weakened, aggregated, or redacted; and what, if anything, did the candidate add or strengthen beyond what the source supports—for example a number, classification, temporal statement, approval status, causal claim, modal claim, or authority claim? |
 | Non-admissible downstream use | What downstream claim, effect, work, or reliance use is not admissible from this candidate alone? |
 | Return trigger | What demand forces comparison with the source, re-expansion, or use of the pattern that supplies the needed stronger claim? |
 
-When a card is useful, keep it with the candidate and identify the source so that the person responsible for checking the comparison can recover it under the applicable access conditions.
+When a card is useful, keep it with the candidate and identify the source so that the reviewer can retrieve the source under the applicable access conditions. If the review is delegated, establish whether access covers the delegate and the actual receiving environment.
 
 If no required distinction was lost, no claim was added or strengthened beyond what the source licenses, the non-use boundary is clear, and the return remains cheap, stop. Do not create another durable coarsening object or an identity dossier solely for local orientation.
 
@@ -77,7 +77,7 @@ If the candidate must travel independently or the content identity changes the r
 Before using the shorter candidate, ask:
 
 1. What is the present reader’s use, and which distinctions must this candidate retain for it? If how the author produced it is itself in question, establish that history from evidence of the work.
-2. Are the distinctions needed for the receiving use preserved? Can the person responsible for checking the comparison reach the source by a permitted route? For a recipient using an authorized extract, establish what that extract and its stated grounds support.
+2. Are the distinctions needed for the receiving use preserved? Can the assigned reviewer reach the source by a permitted route? For a recipient using an authorized extract, establish what that extract and its stated grounds support.
 3. Which omissions or weakenings could change what a reader may infer, decide or do in the intended uses? Is every surviving claim supported by the source under the stated conditions? Check any added number, classification, temporal, causal, modal or authority claim that could strengthen the result.
 4. Are the supported use and any required source return clear, with any explicit exclusion justified under F.19:4?
 5. Are the source material, candidate content, publication occurrence, form, carrier, Work, evidence, assurance, authority, and gate claim kept separate whenever one of those distinctions is current?
@@ -164,7 +164,7 @@ Neighboring guidance may cite CSC when controlled loss, narrower use, and source
 
 #### A.6.3.CSC:4.7 - Well-formedness constraints
 
-**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for a person who must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. For exact endpoint identity or a construction that will travel independently, establish the corresponding conditions under §4.3.
+**Well-formedness constraint CSC-WF-0 (ordinary bounded use).** The candidate identifies its present use and retains the distinctions it needs. Make material losses, additions or strengthening beyond source support, and the resulting use boundary visible. Provide a practicable route to the source for whoever must check the comparison. An authorized recipient can use a verified extract on grounds sufficient for their decision while the source remains with its custodian. For exact endpoint identity or a construction that will travel independently, establish the corresponding conditions under §4.3.
 
 **Well-formedness constraint CSC-WF-1 (exact controlled-coarsening construction).** An exact or independently reused CSC account is well formed only when it identifies `X`, `Y`, and `c : X -> Y`; the same EntityOfConcern; one declared narrower admissible use; controlled loss; and one visible return to `X`, established source relations, or the pattern that supplies the needed definition, constraint, test, or method. Identify the claim-bearing whole under C.2.1; a model, graph, state representation or selected set qualifies only when it satisfies those conditions. Keep its publication, form and carrier separate. An open corpus, folder, topic or search cluster alone does not identify either endpoint.
 

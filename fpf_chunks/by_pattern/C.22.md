@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
-line_start: 65834
-line_end: 66299
+line_start: 65865
+line_end: 66330
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -338,7 +338,7 @@ The SCR change record retains current editions and actual edition increments of 
 
 ### C.22:6 - Archetypal Grounding (Tell–Show–Show)
 
-The examples show which TaskSignature fields supply eligibility or acceptance inputs. Keep that dependency recoverable when a downstream decision relies on it—for example, an ordinal service level permits order comparison, while budget arithmetic requires aligned units. The compact field projections below illustrate declaration content; §5.2 governs the complete signature and assignment.
+A person commissioning a calculation wants a result under particular conditions. Work back from those conditions to the distinctions a solver choice must preserve. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
 
 **A. Differential equations (continuous systems, solver choice).**
 

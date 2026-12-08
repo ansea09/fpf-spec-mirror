@@ -6,12 +6,12 @@ section_id: "A.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:4 — Solution"
-line_start: 30010
-line_end: 30111
+line_start: 30022
+line_end: 30125
 dependencies:
   - "A.10"
   - "A.13"
@@ -87,6 +87,8 @@ When wording about changing, producing, selecting, deriving, controlling or main
 
 #### A.15:4.2 - Canonical relations
 
+What do you need to establish about the inspection? To allocate tomorrow’s work, compare its requirements with the holder’s qualified ability. To report which assignment the holder acted under yesterday, start from the actual inspection and identify the commission it executed. The same inspector can hold two assignments covering the same day.
+
 ```mermaid
 graph TD
     subgraph "Direct system-role assignment species"
@@ -101,7 +103,7 @@ graph TD
         Fit["capability-fit condition"] -- "tests" --> Cap
     end
 
-    W["W : U.Work"] -- "performedUnderAssignment<br/>holder equality check: RA.Holder = H" --> RA
+    W["W : U.Work"] -- "performedUnderAssignment<br/>H performed W under this covering RA" --> RA
     W -- "enactsMethod" --> M
     style K fill:#fff2cc,stroke:#d6b656,stroke-width:2px
     style Cap fill:#d5e8d4,stroke:#82b366,stroke-width:2px

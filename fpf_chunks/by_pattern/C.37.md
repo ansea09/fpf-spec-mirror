@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 86425
-line_end: 86724
+line_start: 86462
+line_end: 86761
 dependencies:
   - "A.10"
   - "A.2.4"

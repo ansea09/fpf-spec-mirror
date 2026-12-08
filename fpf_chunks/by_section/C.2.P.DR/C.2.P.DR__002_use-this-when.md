@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__002_use-this-when.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:0 — Use this when"
-line_start: 57386
-line_end: 57415
+line_start: 57403
+line_end: 57432
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,7 +50,7 @@ Use this pattern when the appearance of a representation is being used to establ
 
 **First useful move.** Identify the expression and the claim being inferred from it. Recover what the expression states or represents, then apply the rule for the disputed claim. Return wording that preserves the supported use and identifies what remains unestablished. A sentence can suffice. Use a `DeclarativeRepresentationRepair` note only when the receiving use needs a separately inspectable repair.
 
-**Quick example.** A heat-flow graph can express which flow paths a design retains. To decide whether someone may change a valve, check whether the applicable rule permits that person to do so under the current conditions. The graph can still answer the flow question while permission remains unknown.
+**Quick example.** A heat-flow graph can express which flow paths a design retains. To decide whether an operator may change a valve, check whether the applicable rule permits that operator to do so under the current conditions. The graph can still answer the flow question while permission remains unknown.
 
 Use this pattern especially when:
 

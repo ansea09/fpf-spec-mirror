@@ -6,12 +6,12 @@ section_id: "F.18:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__009_worked-cases.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:7 — Worked Cases"
-line_start: 135427
-line_end: 135609
+line_start: 135472
+line_end: 135652
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -85,7 +85,7 @@ NameCard:
   PublicRowStatus: localOnly
   UnifiedTermRowRef: absent
   LineageEntries: `ShipbuilderRole` is retained only as predecessor wording; source word `shipbuilder` remains ordinary where no stable kind reference is needed
-  RefreshCondition: reopen if the local kind identity changes or repeated readers infer a non-human-only system, admission, assignment, agency, capability, or Work from the name
+  RefreshCondition: reopen if the local kind identity changes or repeated readers restrict candidates to humans or machines without a local membership condition, or infer admission, assignment, agency, capability, or Work from the name
 ```
 
 The candidate comparison meets the section 4.3 stopping condition: each live head family is represented, and the recovered Method and Work objects are not synonyms for the local kind. If public or cross-context reuse becomes current, apply section 4.4; until it passes, keep this card local.
@@ -112,14 +112,14 @@ NameCard:
   PublicRowStatus: localOnly
   UnifiedTermRowRef: absent
   LineageEntries: `ReviewerRole` is predecessor wording only; ordinary `reviewer` remains available when no stable technical reference is needed
-  RefreshCondition: reopen on a changed local kind or repeated non-human-only, admission, assignment, agency, capability, participation, or Work overread
+  RefreshCondition: reopen on a changed local kind, a recurring human-only or machine-only reading unsupported by the criterion, or an inference of admission, assignment, agency, capability, participation, or Work from the name
 ```
 
 No F.17 row is created without a named public or cross-local reader use.
 
 #### F.18:7.2 - Engineer-Roboticist and Musician
 
-A lab says: “Vasya is an engineer, does robot engineering, is therefore an engineer-roboticist. These are musical robots, and Vasya is also a musician, performs music, and teaches robots music.”
+A lab says: “Vasya is an engineer, does robot engineering, is therefore an engineer-roboticist. These are musical robots, and Vasya is also a musician, performs music, and teaches robots music.” What name does a colleague need to reuse? For a category of engineers, find out what counts as robotics engineering in this lab and whether another performer meeting those conditions would qualify. To tell someone how the robots are taught, look for the teaching method. Vasya could change that method while continuing to qualify as the lab's robotics engineer. His playing music can matter to a third question. The facts needed for these uses are different.
 
 Recovered values:
 
@@ -179,9 +179,9 @@ F.18 settlement: `RobotEngineeringMethod` names a Method or method family only w
 
 #### F.18:7.3 - Evidence-Like Source Phrase
 
-A review table contains the phrase "model card evidence role".
+A review table contains the phrase "model card evidence role". What does the reviewer need to name? If the question is whether a reported test supports a performance claim, locate the test in the card, identify which model and conditions the claim concerns, and check what that result warrants. A card for a different model could use the same words. The outcome determines whether there is a particular evidence use to name.
 
-Recovered values:
+Distinguish the following possible participants and relations:
 
 - a model-card episteme;
 - an evidence-use relation to a target claim;
@@ -210,9 +210,7 @@ Do not mint `PaymentInterfaceRole` from the ambiguous phrase. If the speakers me
 
 #### F.18:7.5 - Cross-Context Name
 
-Two teams use `component`, `module`, and `unit` for nearby meanings.
-
-Recovered values:
+Two teams use `component`, `module` and `unit`. Before using the terms across teams, ask what a reader must identify in each practice. What belongs to the assembly, what can be deployed independently, and which organizational unit is responsible for the work? These questions can lead to different objects even when teams use the same word. Suppose the teams’ descriptions and operating rules establish the following local uses:
 
 - structural component under architecture and part-whole patterns;
 - deployable module under module-interface patterns;

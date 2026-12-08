@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MP.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
-line_start: 86725
-line_end: 86974
+line_start: 86762
+line_end: 87013
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -135,6 +135,8 @@ Begin with a claim that two uses must interpret together: an input identity, an 
 Use C.37.CF when the question becomes whether the revised content or its form improves the reader's action. Use A.3.1.MV when the proposed instruction changes reusable operations, dependencies or conditions of the Method. These questions can arise from the same comparison but need different answers.
 
 ### C.37.MP:5 - Archetypal Grounding - EC-417 Method Material for Four Uses
+
+Four people need to act on the same proposed release method. The release decision maker compares possible trials. The safety reviewer needs to know which checks a changed pinout affects. The support builder must configure access to the material for those checks. After the trial, the method engineer must decide which findings warrant revising the proposal. Start each account with the action its recipient must take. Work back to the instruction, comparison or evidence that could support that action, then trace the premises the accounts share. This is how to discover the rows of a profile for a different method.
 
 The EC-417 team holds candidate whole `C-EC-Release-v2`, its current candidate-account edition, and trial WorkPlan `WP-EC417-B2-Trial-1`. A.3.2.DE has supplied the bounded claims needed for the proposed B2 trial: purpose, A/B/B2/R alternatives, evidence entry, Work order, allocations, authority, confidentiality, recovery, and stops. C.37.MP does not admit the candidate as a Method or turn the WorkPlan into Work.
 

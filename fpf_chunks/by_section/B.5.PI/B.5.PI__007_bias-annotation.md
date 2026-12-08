@@ -6,12 +6,12 @@ section_id: "B.5.PI:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__007_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:6 — Bias-Annotation"
-line_start: 53159
-line_end: 53162
+line_start: 53176
+line_end: 53179
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,5 +27,5 @@ keywords:
 
 ### B.5.PI:6 - Bias-Annotation
 
-An expert can mistake the absence of their preferred method for a defect. A familiar institution can instead normalize costly adaptations or silence a contribution because it has no accepted vocabulary. Test both interpretations against what the work enables. The person who notices a difference need not know its cause; the person who supplies an explanation needs to show that it answers the original use.
+An expert can mistake the absence of their preferred method for a defect. A familiar institution can instead normalize costly adaptations or silence a contribution because it has no accepted vocabulary. Test both interpretations against what the work enables. An observer can notice a difference without knowing its cause. Whoever supplies an explanation needs to show what it establishes for the intended use.
 

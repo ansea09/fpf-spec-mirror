@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 92767
-line_end: 93017
+line_start: 92810
+line_end: 93060
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -142,7 +142,7 @@ Reopen only the affected contribution, support, transition, comparison, or downs
 
 This constructed case concerns Mira's four-month exploration of useful engineering-review Work. The case assumes permitted example packages and a maximum of two inquiry hours per week. The stipulated review record identifies recurring delays from missing outside-practice premises. Her current ability to recognize those missing premises in representative Work is unknown. Independent acceptance, confidentiality, and sustainable workload remain protected.
 
-One lead is “learn A.15.9.” The direction instead cites the complete [A.15.9 body](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and recovers its contribution:
+Where does a reviewer's decision stall? In this case another practice holds a premise the reviewer needs. The delay could arise because the result is hard to obtain or because the reviewer cannot tell which result would settle the question. Those possibilities suggest different directions for Mira's work. To develop the second, look for a way to recognize a missing premise, find an adequate existing answer and decide when a further request is worth its cost. [A.15.9, Use or Request a Bounded Result from Another Practice](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) supplies these operations. Recover its contribution to the actual review:
 
 | Contribution position | What Mira would need to recognize or do in later Work |
 | --- | --- |

@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__006_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:4 — Solution"
-line_start: 10950
-line_end: 11008
+line_start: 10961
+line_end: 11019
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -58,7 +58,7 @@ Keep these distinctions in the account and its referenced records. A table is us
 
 #### A.3.1.WT:4.3 - What Changes in Practice
 
-The trial designer can deliver a feasible way to distinguish the alternatives before a trial date. The person reporting a performance can point to the actual Work, the admitted Methods it enacted, the conditions under which it took place, and the later question each observation can answer.
+The trial designer can deliver a feasible way to distinguish the alternatives before a trial date. A report about a performance identifies the actual Work, the admitted Methods it enacted, the conditions under which it took place, and the later question each observation can answer.
 
 A failed or incomplete occurrence remains useful. It can expose a description defect, a representation difficulty, a missing support relation, a capability condition, or a situation boundary without being inflated into a universal verdict on the Method.
 

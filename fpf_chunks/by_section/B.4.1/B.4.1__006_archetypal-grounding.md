@@ -6,12 +6,12 @@ section_id: "B.4.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__006_archetypal-grounding.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:5 — Archetypal Grounding"
-line_start: 48220
-line_end: 48226
+line_start: 48237
+line_end: 48243
 dependencies:
   - "A.15"
   - "A.16"
@@ -34,7 +34,7 @@ keywords:
 ---
 
 ### B.4.1:5 - Archetypal Grounding
-**Tell.** Route publication requires a stabilized cue and a stated candidate route set.
+Route publication requires a stabilized cue and a stated candidate route set.
 
 **Service alert.** A latency rise after a configuration change gives the investigator a reason to examine that change. The duty manager needs the service, window and trigger specified in the response-time clause before assigning the required response. Follow both continuations in B.4.1:13.1.
 

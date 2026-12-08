@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 34145
-line_end: 34228
+line_start: 34159
+line_end: 34242
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -76,7 +76,7 @@ Choose timing that preserves the work. An explanation during a difficult movemen
 
 Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
 
-When a person cannot discern the relation, recover what the recipient needs. An adequate answer, a clearer cue or help from another participant may meet the immediate commission. When the recipient needs to recognize the relation themselves, establish whether they can do so with the information and aids permitted in their work. If the distinguishing feature is missing from their view, make it accessible. If the ability needs developing, choose the kind of learning the person needs. An explanation may supply a missing distinction. A demonstration may show what to look for. Arrange practice when needed or commissioned. Where recognition is established but execution is unavailable, identify the missing capability, resource or supporting contribution. E.23.CDI frames capability development for that work.
+When the recipient cannot discern the relation, establish what their work requires. An adequate answer, a clearer cue or help from another participant may meet the immediate commission. When the recipient needs to recognize the relation themselves, establish whether they can do so with the information and aids permitted in their work. If the distinguishing feature is missing from their view, make it accessible. If the ability needs developing, choose a way suited to its bearer. For a person, an explanation can supply a missing distinction and a demonstration can show what to look for. Arrange practice when needed or commissioned. For a deployed agent, compare what information reaches the running system in each case and whether its selection policy can use the distinguishing feature. A change to instructions or routing needs evidence on the intended work before attributing a capability gain. Where recognition is established but execution is unavailable, identify the missing capability, resource or supporting contribution. E.23.CDI frames capability development for that work.
 
 Keep the action proportionate to the present need. Sometimes a colleague's answer is enough. Sometimes the recipient needs a reusable method or practice across changed conditions. Introducing a method does not by itself choose between those purposes.
 

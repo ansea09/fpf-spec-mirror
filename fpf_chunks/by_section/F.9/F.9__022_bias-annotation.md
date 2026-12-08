@@ -6,12 +6,12 @@ section_id: "F.9:20"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__022_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:20 — Bias-Annotation"
-line_start: 130918
-line_end: 130926
+line_start: 130963
+line_end: 130971
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,5 +62,5 @@ keywords:
 * **Architecture bias.** Typed relation profiles can look heavier than synonym prose. The five-part script begins with the practical action and introduces exact terms only where they stop a real overread.
 * **Ontology and episteme bias.** F.9 resists global meaning claims and keeps claims separate from their subject. Explicit Bridges permit practical cross-context comparison.
 * **Pragmatic bias.** Conservative separation can feel slower than reusing a mapping table. A fixed Bridge can support many independently stated uses without being reidentified.
-* **Didactic bias.** An explanation using only internal nouns can obscure the action. Every use starts by saying what a person will do, what rule they will follow, and what result would make them stop.
+* **Didactic bias.** An explanation using only internal nouns can obscure the action. For a proposed use, explain the action the receiving participant can take, the applicable rule and the result that would make it stop. For example, a registry service can compare terms within its authorized mapping and refer an unresolved meaning to a reviewer.
 

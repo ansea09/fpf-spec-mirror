@@ -6,12 +6,12 @@ section_id: "A.6.RCD:5"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__007_archetypal-grounding-worked-cases.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:5 — Archetypal Grounding — Worked Cases"
-line_start: 22426
-line_end: 22489
+line_start: 22434
+line_end: 22497
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -35,7 +35,7 @@ keywords:
 
 #### A.6.RCD:5.1 - Promise-content fulfilment: use the existing direct A.2.3 predicate
 
-**Situation.** `PromiseContent_Housing42_v3` says that housing `Housing_42` must be delivered to `AssemblyCell_B` during `Interval_42`, satisfy `OutcomeSpec_Housing42_v3`, and satisfy the acceptance predicate in `AcceptanceSpec_Housing42_v3`. The delivery work is the independently identified `U.Work` occurrence `Work_DeliverHousing42`; it is not the delivered entity, the post-delivery state, the evaluation, or the acceptance result.
+**Situation.** To judge whether a delivery fulfilled a particular promise, begin with the promise that governed this work. What facts about the delivered item satisfy its outcome and acceptance conditions? Evidence that the item was already in the right place can leave open whether this work delivered it under that promise. Here `PromiseContent_Housing42_v3` says that housing `Housing_42` must be delivered to `AssemblyCell_B` during `Interval_42`, satisfy `OutcomeSpec_Housing42_v3`, and satisfy the acceptance predicate in `AcceptanceSpec_Housing42_v3`. The delivery work is the independently identified `U.Work` occurrence `Work_DeliverHousing42`; it is not the delivered entity, the post-delivery state, the evaluation, or the acceptance result.
 
 **A.2.3 predicate and required subset.** A.2.3 already supplies the direct predicate `fulfilsPromiseContent(W, SC)`, so disposition 1 is available. For this promise-content edition, the necessary and sufficient world-side subset is:
 

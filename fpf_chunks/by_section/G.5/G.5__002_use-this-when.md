@@ -6,12 +6,12 @@ section_id: "G.5:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__002_use-this-when.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:0 — Use this when"
-line_start: 138898
-line_end: 139007
+line_start: 138941
+line_end: 139050
 dependencies:
   - "C.11"
   - "C.18"
@@ -101,7 +101,7 @@ A prior C.11 choice, C.19 pool-policy result, C.24 next action or another govern
 
 #### G.5:0.5 - Minimum ordinary slice and bounded non-use
 
-**Situation.** A pump-maintenance team has two already admitted A.3.1 Methods, `ThresholdTrendReviewMethod-E2` and `SpectralResidualReviewMethod-E1`, behind the exact project-local selector rows `<ThresholdTrendReview-local, R3>` and `<SpectralResidualReview-local, R2>`. These are `MethodFamilyRowRef` values: each fixes its row edition, exact `MethodRef[]`, and declared grouping basis `PumpTriageCandidateGrouping-E1`. The same `TaskSignatureRef=PumpVibrationTriage-T1` and effective reference scheme apply to both. The task signature requires a 24-hour series input and a 30-minute review budget, and both declared Method interfaces meet those constraints. No G.4 CAL gate is current in this ordinary case, so `TaskMapRef` is absent. No admitted comparator justifies ordering one above the other. The live `G.5` question is now how to surface that admissible set, not which pump action a decision-maker should choose.
+**Situation.** A maintenance planner asks which vibration-review methods meet the task conditions. To answer, test the candidates against the conditions. A preference between the survivors would need an additional ground. In this project the pump-maintenance team has two already admitted A.3.1 Methods, `ThresholdTrendReviewMethod-E2` and `SpectralResidualReviewMethod-E1`, behind the exact project-local selector rows `<ThresholdTrendReview-local, R3>` and `<SpectralResidualReview-local, R2>`. These are `MethodFamilyRowRef` values: each fixes its row edition, exact `MethodRef[]`, and declared grouping basis `PumpTriageCandidateGrouping-E1`. The same `TaskSignatureRef=PumpVibrationTriage-T1` and effective reference scheme apply to both. The task signature requires a 24-hour series input and a 30-minute review budget, and both declared Method interfaces meet those constraints. No G.4 CAL gate is current in this ordinary case, so `TaskMapRef` is absent. Each method therefore qualifies on the given basis, and no admitted comparator orders them. Hand the planner both alternatives with the conditions for using them.
 
 
 The minimum truthful result is:
@@ -145,7 +145,7 @@ SelectorOutcome(
 
 #### G.5:0.6 - Reuse a local grouping, then register it publicly when needed
 
-The pump team in §0.5 already dispatches through R3 and R2. That unordered shortlist requires no new row. If the grouping of both Methods must recur across triage runs, the team can define:
+A handoff can name the retained alternatives using their existing rows. Define a grouping of its own when later selections need to reuse that membership or its selection basis. The pump team in §0.5 can hand over R3 and R2 as an unordered shortlist. For recurring triage runs it can define:
 
 ```text
 MethodFamilyRowRef = <PumpReviewCandidates-local, R1>

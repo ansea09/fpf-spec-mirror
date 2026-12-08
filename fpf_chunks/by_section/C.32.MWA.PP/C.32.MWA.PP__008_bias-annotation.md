@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__008_bias-annotation.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:6 — Bias-Annotation"
-line_start: 83929
-line_end: 83948
+line_start: 83966
+line_end: 83985
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -31,7 +31,7 @@ keywords:
 | local-efficiency bias | Reduced effort in one role hides burden moved to another role or interval. | Show combined peak and total burdens with receiving scopes. |
 | trial-as-reality bias | A selected possible-future synthesis is reported as obtaining practice. | Keep decision, implementation Work, trial Work, observations, and relation truth distinct. |
 
-This Method starts from an intended contribution and can therefore underrepresent people who bear costs without being named as recipients. Recover affected participants when their workload, autonomy, exposure or legitimate interests can change the design. A sponsor's preferred culture is not the whole account of those consequences.
+This Method starts from an intended contribution and can therefore underrepresent parties who bear costs without being named as recipients. Recover affected participants when their workload, autonomy, exposure or legitimate interests can change the design. A sponsor's preferred culture is not the whole account of those consequences.
 
 Existing organizational boundaries bias generation toward moving tasks inside the current chart. Existing framework or professional labels can create the opposite bias: every useful distinction becomes a separate permanent specialty. Test contribution and interaction before selecting either boundary.
 

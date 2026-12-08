@@ -6,12 +6,12 @@ section_id: "C.41.QC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__004_forces.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:3 — Forces"
-line_start: 95274
-line_end: 95283
+line_start: 95318
+line_end: 95327
 dependencies:
   - "A.10"
   - "C.41"
@@ -26,7 +26,7 @@ keywords:
 | --- | --- |
 | Useful coverage and cheap proxies | Test the consequential distinction rather than the easiest correlated signal. |
 | Improvement speed and qualification cost | Start with a discriminating counterexample; expand only for the intended reliance. |
-| Human judgement and executable checks | Use the means capable of observing the relevant property; neither is universally superior. |
+| Judgement and executable checks | Select the means that can distinguish the property in question. A person or a qualified technical system may make an interpretive judgement within its demonstrated scope. |
 | Aggregate evaluation and individual failures | Inspect the cases that could defeat the intended use. |
 | Stable reuse and changing models or tools | Bound the qualification and identify what would reopen it. |
 

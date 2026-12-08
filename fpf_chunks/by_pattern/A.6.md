@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
-line_start: 14245
-line_end: 14834
+line_start: 14256
+line_end: 14845
 dependencies:
   - "A.10"
   - "A.15"
@@ -456,7 +456,7 @@ The two cases below distinguish declaration, admissibility, governance and actua
 
 #### A.6:5.2 - Payment-processing System and its API boundary
 
-**System:** the payment-processing System supplying the “Payment Authorize” service.
+**System:** the payment-processing System supplying the “Payment Authorize” service. A merchant asks what an approval message establishes about a particular payment. First recover what `APPROVED` means under the applicable rule. Then ask what establishes that this request received such a decision under that rule. If the question concerns the actual reservation and the message alone leaves it open, look for the transaction evidence that settles it.
 
 * **Signature layer (A.6.0).**
 

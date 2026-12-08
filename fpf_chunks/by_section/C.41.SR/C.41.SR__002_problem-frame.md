@@ -6,12 +6,12 @@ section_id: "C.41.SR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:1 — Problem frame"
-line_start: 95080
-line_end: 95087
+line_start: 95124
+line_end: 95131
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.41.SR:1 - Problem frame
 
-**Use this when** several people or agents rely on local checklist answers to conduct shared work, one person combines several such contributions, or a change may have invalidated those answers. A technician's equipment list, a facilitator's material list and an organizer's summary can all be green while the session lacks a usable exercise.
+**Use this when** several participants rely on local checklist answers to conduct shared work, one performer combines several such contributions, or a change may have invalidated those answers. A technician's equipment list, a facilitator's material list and an organizer's summary can all be green while the session lacks a usable exercise.
 
 This Method establishes which local answers support a stated shared conclusion, what remains unresolved, and which reliance changes after a new premise. Start by naming the shared result and the local claim someone is about to use.
 

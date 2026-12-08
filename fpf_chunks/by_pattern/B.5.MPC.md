@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
-line_start: 49228
-line_end: 49706
+line_start: 49245
+line_end: 49723
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -361,7 +361,7 @@ The coordinating Method makes the physical card and room-boundary rules, mathema
 | A precise answer hides an uncertain premise | Small numerical error is reported while model or measurement uncertainty can dominate the result. | Carry the uncertain physical premise into the returned consequence or obtain the measurement that can settle it. |
 | Contributor identity substitutes for usable grounds | An expert or AI report is trusted beyond what its stated assumptions and explanation support. | Recover the connection consumed by this use and obtain the missing explanation or evidence from a capable contributor. |
 
-These biases can affect one person as well as a team. Apply the correction at the missing subject operation, correspondence or observation.
+These biases can affect an individual reasoner or a team. Apply the correction at the missing subject operation, correspondence or observation.
 
 ### B.5.MPC:7 - Conformance Checklist
 

@@ -6,12 +6,12 @@ section_id: "B.5.RA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__002_problem-frame.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:1 — Problem frame"
-line_start: 50159
-line_end: 50168
+line_start: 50176
+line_end: 50185
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.RA:1 - Problem frame
 
-Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and what the speaker is trying to establish. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
+Use this pattern when you have an argument or a reported result but cannot understand why it supports the conclusion you want to use. Ordinary prose or dialogue may leave the argument uncertain: which claims are being made, which reasons work together and which conclusion they are offered to support. You may need to apply the result, criticize it, explain its decisive step or decide which part survives a proposed change.
 
 The **argument** is the reasoning that connects premises to a conclusion. It may use a mathematical construction, a calculation or a subject inference from observations. The relevant practice supplies the permitted inference and the grounds for its premises.
 

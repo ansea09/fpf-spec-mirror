@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
-line_start: 48350
-line_end: 48781
+line_start: 48367
+line_end: 48798
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -170,7 +170,7 @@ The following are common alternatives, not an exhaustive classification or a seq
 4. Apply the operations to the inputs the question requires. A particular instance can show how a rule works. To recover a construction for a class, establish how to obtain its output for an arbitrary admitted input, including any conditions where a different operation is required. If the notation obstructs the work, use A.6.3.RT to prepare and compare a more usable expression. In a mathematical account, track the formation and equality rules on which the construction depends.
 5. Establish the needed property by the appropriate argument or test. Return the construction and what follows under its premises, or the input, rule or unsupported transition that prevents the result. Stop when this supplies the receiving use.
 
-For example, a stand specification calls for a portable display. Its assembly rules allow a compatible upright to be joined to a base and a compatible panel to be attached to that upright. Those rules yield the assembly order and the connections to check. Portability remains a requirement to check on the resulting design.
+For example, a stand specification calls for a portable display. Its assembly rules allow a compatible upright to be joined to a base and a compatible panel to be attached to that upright. These rules identify the connections to check. To find the assembly order, ask which intermediate assembly each fitting operation needs. If fitting the panel requires the upright to be secured to the base, fit the upright first. If either connection can be made first and the other remains accessible, both orders are candidates. Check the resulting design against the specification's portability requirement.
 
 If the supplied panel does not fit, the next contribution is a compatible panel, an adapter with its connection rules, or another assembly design. The construction result here is the assembly design; whether the erected stand is stable needs its physical-design argument.
 
@@ -188,7 +188,7 @@ A bounded result may be sufficient at any of these contributions. Assurance belo
 
 Explain what was obtained, why the decisive step works, and where the result can be used. The needed depth depends on whether the receiver will apply, criticize, extend or teach the argument.
 
-When explaining your reasoning to a peer, use the general types in the judgement about their professional subjects. An engineer can say, “Pump P is a subsystem of our circulation unit. My result for P is its discharge flow. To infer the delivery of the **unit as a whole**, I apply the steady flow balance where the pump discharge splits. One branch returns fluid to P. The other reaches the unit outlet without another inflow, withdrawal or accumulation, so only the second branch supplies the customer.” If the only discharge paths are the delivery and the return and their flows balance, the engineer can obtain the delivery by subtracting the return from the discharge. The fitter asking for a pump designation may need only “P”. In a sustained explanation, move naturally between the field name, the type and the field name with its type. Make the connection audible whenever deciding which rule applies, which measurements count, or how far the conclusion travels. E.7:4.1 tests the inference the peer actually hears.
+If a peer needs to make the same kind of judgement in a different installation, show which question led you to investigate the local arrangement. Start from what the whole has to supply, then identify how the part contributes and which other contributions or losses could change the result. An engineer can say, “The customer needs the delivery of the **unit as a whole**. My existing measurement is the discharge of pump P, one subsystem. Where does this fluid go between the pump and the customer's outlet, and could anything else enter or leave there? Tracing the installed piping for this steady operating condition, I find a split. One branch returns fluid to P. The other reaches the unit outlet without another inflow, withdrawal or accumulation, so only the second branch supplies the customer.” If the only discharge paths are the delivery and the return and their flows balance, the engineer can obtain the delivery by subtracting the return from the discharge. The fitter asking for a pump designation may need only “P”. In a sustained explanation, move naturally between the field name, the type and the field name with its type. Make the connection clear wherever it determines which rule applies, which measurements count, or how far the conclusion travels. E.7:4.1 tests which inference the peer can recover from the explanation.
 
 **Recover the argument needed for that use.** Begin with the conclusion or proposed change the receiver needs to understand. B.5.RA develops both the main reason for the result and the local transitions needed to use it.
 
@@ -242,7 +242,7 @@ When the question depends on a result from another practice, use [A.15.9][fpf-a1
 
 Derive the required capability from the holder’s later work. What must the team, service or individual be able to understand, ask, construct, criticize or arrange with the assistance then available? A service can supply a checked proof through a specialist and a checking tool. An engineer asked to explain a proof needs to interpret its main idea. An engineer using a calculated mean to advise on overheating may need to recognize that it leaves the maximum temperature open. Constructing or modifying the theory calls for a different depth of mathematical study.
 
-Assess the capability at the scale the commission names. Examine how the service obtains the result with its available people, tools and access. To assess a learner’s own judgement, leave the relevant choice to the learner with the permitted help and examine how they made it. An AI-assisted report can satisfy the delivery while leaving the author of a particular inference unknown.
+Assess the capability at the scale the commission names. Examine how the service obtains the result with its available performers, tools and access. A service can arrange the required operations across a specialist and an automated checker, or provide them through a qualified running system. To assess a learner’s own judgement, leave the relevant choice to the learner with the permitted help and examine how they made it. An AI-assisted report can satisfy the delivery while leaving the author of a particular inference unknown.
 
 ### B.5:5 - Archetypal Grounding
 

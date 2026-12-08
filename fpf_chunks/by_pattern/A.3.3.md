@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
-line_start: 12470
-line_end: 12817
+line_start: 12481
+line_end: 12828
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -227,7 +227,7 @@ When a source label such as “process” or “model” leaves the asserted rel
 
 #### A.3.3:5.1 - Reactor control
 
-A reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
+Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
 For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6. A control policy can determine the input from the observed state. Two policies that differ only outside the conditions of this run can supply the same command throughout it. For a forecast, use the input or policy assumed in the model. To decide which policy the controller applied, use evidence that distinguishes its application in that run. Selecting and describing the policy uses the Method contributions in :4.3.
 
@@ -239,7 +239,7 @@ A service team asks whether the queue can stay at or below 20 requests. There ar
 
 #### A.3.3:5.3 - Evolutionary architecture
 
-An architecture group tracks latency, coupling, operational cost, and change lead time across releases. An episteme about that architecture can be `U.Dynamics` when its `ClaimGraph` declares a state space over those characteristics and a discrete-time transition map as the transition law.
+An architecture group tracks latency, coupling, operational cost, and change lead time across releases. To predict the effect of the next release, ask how the proposed change enters the transition. Two releases can start with the same four readings and make different architectural changes. If the model predicts the same successor for both, establish why those differences leave the requested prediction unchanged, or include the relevant change as an input. An episteme about that architecture can be `U.Dynamics` when its `ClaimGraph` declares the state space and the discrete-time transition law. Its usefulness for this forecast depends on that law and its assumptions.
 
 #### A.3.3:5.4 - Knowledge dynamics
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.3.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
-line_start: 5814
-line_end: 6367
+line_start: 5815
+line_end: 6370
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -268,7 +268,7 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
 
 #### A.2.3:4.4 - Didactic card: Relations around one service-delivery evaluation
 
-> **Didactic (non-normative).** This representation keeps each promise-content episteme, access-description episteme, work occurrence, and direct relation in one delivery evaluation visible without prescribing an order of work. Promise content and an access description remain epistemes; an individual commitment and a system-role assignment remain relations; delivery and evaluation remain work occurrences; evidence remains in its A.10 relations. When order matters, describe semantic method order in `U.MethodDescription`, intended dated order in `U.WorkPlan`, and transformation dependencies in the relevant `TransformationFlowStructure`.
+> **Didactic (non-normative).** To decide whether the recipient got what was promised, find the applicable acceptance clause. What outcome does it cover, where and when must it hold, and what evidence would settle it? Use the diagram to trace the relations that matter for that answer. If the agreement calls for a separate evaluation, find who performed it and what result it produced. Promise content and an access description remain epistemes; an individual commitment and a system-role assignment remain relations; delivery and evaluation remain work occurrences; evidence remains in its A.10 relations. When order matters, describe semantic method order in `U.MethodDescription`, intended dated order in `U.WorkPlan`, and transformation dependencies in the relevant `TransformationFlowStructure`.
 >
 > `U.PromiseContent` states the promise. An A.2.8 `U.Commitment` relation may refer to that content; its duty-bearer position is filled by one System or separately identified party. The provider-assignment species defines holder and assigned-kind meanings. Delivery and evaluation follow the §4.3 route: A.13 identifies who performed the Work, and A.15.1 admits the dated occurrence independently. The diagram shows an F.6 edge only when this case also needs the exact assignment under which that Work was performed. Evidence relations support selected delivery-work facts and post-work states. The evaluation operation carries its result binding, while C.2.1 identifies any verdict episteme and A.15.PROD states any identity-inception claim.
 >
@@ -281,14 +281,16 @@ flowchart LR
   W["Delivery work<br/>(U.Work occurrence)"]
   EV["Evidence epistemes<br/>(observations used as evidence)"]
   EW["Acceptance evaluation<br/>(U.Work occurrence)"]
-  ER["Evaluation result<br/>(U.Episteme with verdict value)"]
+  R["Result value of the evaluation application"]
+  ER["Verdict episteme, when issued<br/>(U.Episteme stating the result)"]
 
   C -->|"refers to"| SC
   %% The actual duty-bearer position of the commitment is filled directly; no universal commitment-to-assignment relation is asserted.
   W -->|"performedUnderAssignment"| RA
   EW -->|"evaluates selected facts about"| W
   EW -->|"criteria from"| SC
-  EW -->|"evaluation operation; result binding stated in ER"| ER
+  EW -->|"includes evaluation application with this result binding"| R
+  ER -->|"states"| R
   EV -->|"A.10 evidence relation supports verdict assertion in"| ER
 ```
 **Reading guide.**
@@ -507,7 +509,7 @@ When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover 
 * **A ticket or case record is being used for the whole service claim.** Recover its claim-bearing content as a ticket or case-description `U.Episteme`; keep the particular expression, any selected reusable publication form, and its physical or digital carrier separate. Relate that episteme to the named `U.WorkPlan` or `U.Work` occurrence it describes.
 * **Cost or elapsed time is attached to the promise content.** Keep resource and time actuals on the performed `U.Work` occurrence. Derive a measure over work occurrences participating in `PromiseContentUse` only through its declared characteristic, C.16 measurement template, named A.10 evidence relations, aggregation rule, and `Gamma_time` policy. Name the measurement Method when it affects interpretation; cite its `U.MethodDescription` only when this measurement claim depends on that edition's claims.
 * **Promise content is placed in a product or system breakdown.** Keep the promise content as an episteme. The access and delivery systems may have parts and selected structures under A.22 and C.30; the promise-content episteme is not one of those parts.
-* **A person or organization name is stored as the provider system-role kind.** Identify the local provider system-role kind through `providerSystemRoleKindRef`. When an actual provider assignment is claimed, identify the person or organization, establish its A.1 System membership, and name one occurrence of a directly declared `U.SystemRoleAssignment` species with its explicit interval. A.2.1 requires an admitted holder `U.System`; describing the promise alone does not require creating an assignment.
+* **A provider’s name is stored as the provider system-role kind.** Identify the local provider system-role kind through `providerSystemRoleKindRef`. When an actual provider assignment is claimed, identify the holder, which could be an individual, a deployed service or a provider organization, establish its A.1 System membership, and name one occurrence of a directly declared `U.SystemRoleAssignment` species with its explicit interval. A.2.1 requires an admitted holder `U.System`; describing the promise alone does not require creating an assignment.
 
 ### A.2.3:10 - Existing promise-description repair applications
 

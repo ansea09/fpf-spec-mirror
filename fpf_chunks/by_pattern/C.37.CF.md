@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.CF.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
-line_start: 86975
-line_end: 87214
+line_start: 87014
+line_end: 87255
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -96,6 +96,8 @@ Keep a design estimate separate from an actual recovery observation or a mapped 
 Before interpreting a correct answer, reconstruct what each reader received. The text, prompt, examples, available tools or another participant may already have chosen the unit of comparison, the rule for matching two entries, or the action to take. Credit the reader with the choice they made. Following a supplied rule can be exactly the intended use.
 
 A stronger claim may be that the reader can turn a general method into a rule for work in a discipline. Give the reader the general method and material from that discipline. Leave the consequential modeling choices open. Ask them to construct and justify a rule that another practitioner could apply. Where plausible rules remain and their difference matters, use a change that distinguishes them. A justified construction can already cover the variations in the commission. A request for an actual trial also requires its execution. An illustration of the principle or a fresh set of numbers for an already specified calculation provides different evidence. B.5.MR:4.3 explains how to test a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
+
+If the comparison also concerns selecting the general approach, begin a later trial with the recipient’s request in an unfamiliar field. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
 
 A missing basis leaves the affected conclusion open. A result under changed conditions can support that use within the conditions examined.
 

@@ -6,12 +6,12 @@ section_id: "E.14:11"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__014_rationale.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:11 — Rationale"
-line_start: 113406
-line_end: 113417
+line_start: 113451
+line_end: 113462
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -24,7 +24,7 @@ keywords:
 
 ### E.14:11 - Rationale
 
-**Why Working-Model is canonical.** FPF privileges **human-oriented relations** as the primary language and working representation for thinking and communication. This satisfies didactic primacy while preserving conceptual integrity: formal work serves the human layer. The canonical template and style principles make that choice part of ordinary writing while preserving notational independence.
+**Why Working-Model is canonical.** For a publication people need to understand, FPF gives **human-oriented relations** primacy in the Working-Model. The supporting reasoning makes the published claim open to examination. A deployed checker can use a structured expression of the same claim. When the work uses both expressions, preserve their correspondence. The canonical template and style principles make that choice part of ordinary writing while preserving notational independence.
 
 **Why grounding is presented underneath the claim.** The direct claim stands on the pattern that defines or tests it. When assurance is current, Mapping, Logical, Constructive, and Empirical support sits beneath that claim, and the applicable profile or requirement says what must be declared.
 

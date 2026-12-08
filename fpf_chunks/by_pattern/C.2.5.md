@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.5.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
-line_start: 56529
-line_end: 56737
+line_start: 56546
+line_end: 56754
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -111,11 +111,11 @@ For a higher `CD` reading, identify what the relevant scale anchor adds (:4.2). 
 An ordinary PatternID in `governingPatternRef` locates the FPF rule relevant to the closure claim. Use a separate `relationFunctionClaimRef` for its exact defining or constraining `ClaimGraph` only when admissible interpretation, comparison, migration, publication, or reuse depends on that exact rule identity (`E.10`, `E.4.PFR`). Use `authoritySourceRef` when a non-pattern source carries the relevant authority.
 
 ### C.2.5:5 - Archetypal Grounding
-**Tell.** Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
+Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-**Show (System).** An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
+An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
-**Show (Episteme).** A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
+A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 
 ### C.2.5:6 - Bias-Annotation
 Explicit closure takes description work; it makes the remaining rivals and grounds of fixation recoverable.

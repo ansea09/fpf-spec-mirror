@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.C.md"
-commit_sha: "67094a75d46fb290a7b23d79f1748c6966346309"
+commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
-line_start: 16052
-line_end: 16488
+line_start: 16060
+line_end: 16496
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -251,9 +251,9 @@ When stable reuse, decision, audit, dispute, or cross-face projection needs a re
 
 Each row uses the A.6.B fields for one statement, claim ID, quadrant, and canonical location. Do not create a second boundary-language record or a `Permission`, `Utterance`, `WorkEvidence`, or result-or-evidence umbrella kind.
 
-### A.6.C:5 — Archetypal Grounding (Tell–Show–Show)
+### A.6.C:5 — Archetypal Grounding
 
-#### A.6.C:5.1 — Tell
+#### A.6.C:5.1 — What does the undertaking establish?
 
 When boundary contract-language leaves a consequential ambiguity, recover the claim and referent, then answer only the live questions below. Keep ordinary metonymy when its participant and relation are clear. When attributing a dated act, establish who performed it at the scale claimed. A supported outcome may already settle a question about fulfilment. For an individual duty, identify its bearer and what put it in force. Investigate the bearer’s ability, access and available help when the question concerns fulfilment or the governing rule makes them a condition.
 
@@ -266,7 +266,7 @@ When acceptance or the work still due depends on how undertakings, conditions or
 
 When those answers need stable reuse, decision, audit, dispute, or cross-face projection, write them in the one A.6.B Claim Register: one atomic statement, direct object, subject assertion, non-semantic pattern locator, and quadrant per row. Otherwise stop with the repaired atomic prose. Faces cite reused claim IDs or canonical locations; they do not create another bundle record.
 
-#### A.6.C:5.2 — Show (System archetypes)
+#### A.6.C:5.2 — Promises, responsibility and performance in a system
 
 **(A) Software API boundary**
 
@@ -340,7 +340,7 @@ The draft leaves open whether “Devices must not exceed 20V” is a device-beha
 * **E — optional result or delivery:** if `DeployRun-4711` returns `ReleaseArtifact-4711`, cite the A.6.1 result binding or an already governed subject-specific `WorkResultRelation`; if that artifact is transferred, cite the independently obtaining delivery/transfer relation defined by its subject pattern.
 * **E — evidence (optional):** an A.10 path may link the grant, Work, exercise, result, or delivery claim to its current carriers for one bounded reliance use.
 
-#### A.6.C:5.3 — Show (Episteme archetypes)
+#### A.6.C:5.3 — What a published account of an undertaking can establish
 
 **(C) Multiparty protocol boundary (behavioural and session-type motif)**
 
