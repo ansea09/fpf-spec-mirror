@@ -6,12 +6,12 @@ section_id: "C.29:6"
 section_title: "Naming, ontology, and epistemic precision-restoration account"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__007_naming-ontology-and-epistemic-precision-restoration-account.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:6 — Naming, ontology, and epistemic precision-restoration account"
-line_start: 73239
-line_end: 73259
+line_start: 73247
+line_end: 73267
 dependencies:
   - "A.1.1"
   - "A.10"

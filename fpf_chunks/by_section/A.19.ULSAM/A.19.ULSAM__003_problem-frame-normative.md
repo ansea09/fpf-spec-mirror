@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:1"
 section_title: "Problem frame (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__003_problem-frame-normative.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:1 — Problem frame (normative)"
-line_start: 40216
-line_end: 40224
+line_start: 40220
+line_end: 40228
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"

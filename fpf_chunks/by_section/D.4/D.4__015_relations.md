@@ -6,12 +6,12 @@ section_id: "D.4:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__015_relations.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:11 — Relations"
-line_start: 97976
-line_end: 97983
+line_start: 97984
+line_end: 97991
 dependencies:
   - "A.1.CSD"
   - "A.10"

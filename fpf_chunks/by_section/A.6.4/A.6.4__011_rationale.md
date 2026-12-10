@@ -6,12 +6,12 @@ section_id: "A.6.4:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__011_rationale.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:10 — Rationale"
-line_start: 20923
-line_end: 20926
+line_start: 20927
+line_end: 20930
 dependencies:
   - "A.10"
   - "A.15"

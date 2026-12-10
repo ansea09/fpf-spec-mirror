@@ -6,12 +6,12 @@ section_id: "C.29.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__006_archetypal-grounding.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:5 — Archetypal Grounding"
-line_start: 74080
-line_end: 74235
+line_start: 74088
+line_end: 74243
 dependencies:
   - "A.10"
   - "A.3.1"

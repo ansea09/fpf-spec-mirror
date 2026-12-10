@@ -6,12 +6,12 @@ section_id: "C.23:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__002_problem-frame.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:1 — Problem frame"
-line_start: 67603
-line_end: 67608
+line_start: 67611
+line_end: 67616
 dependencies:
   - "A.10"
   - "B.3"

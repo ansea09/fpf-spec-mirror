@@ -6,12 +6,12 @@ section_id: "D.3:4"
 section_title: "Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__007_boundaries.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:4 — Boundaries"
-line_start: 97639
-line_end: 97649
+line_start: 97647
+line_end: 97657
 dependencies:
   - "A.1"
   - "A.10"

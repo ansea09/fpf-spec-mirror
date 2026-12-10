@@ -6,12 +6,12 @@ section_id: "A.2.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__007_solution.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:4 — Solution"
 line_start: 9296
-line_end: 9456
+line_end: 9460
 dependencies:
   - "A.10"
   - "A.13"
@@ -46,6 +46,10 @@ keywords:
 ### A.2.9:4 — Solution
 
 Start with the intended receiving use, including later use by the producer. If the order calls for an authorised response, determine whose response counts, for which subject and by when under the applicable terms. An authenticated reply meeting those conditions can itself complete the order. Where acceptance takes effect on delivery or after an objection period, establish the event and conditions that rule specifies. A question about understanding, subsequent use or causal influence requires evidence for that particular conclusion.
+
+When participants use different professional languages, ask what each needs to do with the message. For a single exchange, use the recipient’s terms directly or obtain a translation. An actual instruction, decision or conversation can establish how that practice uses a term. For several audiences, carry the needed distinction into each language. A colleague, an AI assistant or a bilingual glossary can help at any of these points. If the participants will repeatedly make decisions together, consider who could usefully learn the others’ terms or a shared vocabulary. Compare the time and support this takes with the cost of continuing to translate and the consequences of a missed distinction.
+
+For example, a museum registrar can approve a loan before the conservator has cleared the object for travel. A courier asks whether the conservator has cleared an object for travel. If the registrar knows that clearance is still pending, that answers the question. If the status is unknown, ask the conservator or tell the courier which confirmation is missing. For regular exchanges between museums whose registers use “cleared” differently, show how each records those two decisions, or teach the distinction to the staff who arrange shipments. Try an approved loan still awaiting the conservator’s decision. Can each participant tell which clearance has been given and which is still due? If the partner needs to handle future cases independently, let them interpret one using the support they will actually have.
 
 Repair the smallest thing that blocks the stated use—for example, wording, representation, prerequisites, medium, interaction, or a future receiving use—or stop. Judge earlier communicative Work against the use stated for that occurrence. A revised use applies to later communication or to a separately named reevaluation; it does not turn the earlier response into achievement of the earlier declared use. Authority, consent, permission, and ethical or institutional admissibility remain separate questions.
 

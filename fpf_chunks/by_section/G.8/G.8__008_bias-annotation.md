@@ -6,12 +6,12 @@ section_id: "G.8:7"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__008_bias-annotation.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:7 — Bias‑Annotation"
-line_start: 140879
-line_end: 140882
+line_start: 140887
+line_end: 140890
 dependencies:
   - "A.10"
   - "A.21"

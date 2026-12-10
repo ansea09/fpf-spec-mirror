@@ -6,12 +6,12 @@ section_id: "E.10:4"
 section_title: "Solution - compact cues with lexical routes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__006_solution-compact-cues-with-lexical-routes.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:4 — Solution - compact cues with lexical routes"
-line_start: 106716
-line_end: 106725
+line_start: 106724
+line_end: 106733
 dependencies:
   - "A.10"
   - "A.15"

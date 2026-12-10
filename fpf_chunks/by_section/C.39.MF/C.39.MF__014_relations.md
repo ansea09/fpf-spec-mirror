@@ -6,12 +6,12 @@ section_id: "C.39.MF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__014_relations.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:12 — Relations"
-line_start: 89043
-line_end: 89050
+line_start: 89051
+line_end: 89058
 dependencies:
   - "A.15.6"
   - "A.3.1"

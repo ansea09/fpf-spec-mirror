@@ -6,12 +6,12 @@ section_id: "B.2.2:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__014_relations.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:11 — Relations"
-line_start: 46162
-line_end: 46169
+line_start: 46166
+line_end: 46173
 dependencies:
   - "A.1"
   - "A.10"

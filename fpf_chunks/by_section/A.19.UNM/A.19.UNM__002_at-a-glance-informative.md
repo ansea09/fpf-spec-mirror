@@ -6,12 +6,12 @@ section_id: "A.19.UNM:0"
 section_title: "At a glance — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__002_at-a-glance-informative.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:0 — At a glance — informative"
-line_start: 39094
-line_end: 39120
+line_start: 39098
+line_end: 39124
 dependencies:
 keywords:
   - "CV→NCV"

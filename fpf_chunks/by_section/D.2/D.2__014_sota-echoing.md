@@ -6,12 +6,12 @@ section_id: "D.2:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__014_sota-echoing.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:10 — SoTA-Echoing"
-line_start: 97493
-line_end: 97500
+line_start: 97501
+line_end: 97508
 dependencies:
   - "A.1"
   - "A.15"

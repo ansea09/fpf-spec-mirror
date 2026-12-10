@@ -6,12 +6,12 @@ section_id: "C.40.DC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__002_problem-frame.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:1 — Problem Frame"
-line_start: 92818
-line_end: 92827
+line_start: 92826
+line_end: 92835
 dependencies:
   - "A.3.1"
   - "A.3.2"

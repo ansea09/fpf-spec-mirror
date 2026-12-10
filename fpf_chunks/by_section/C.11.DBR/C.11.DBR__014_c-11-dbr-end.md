@@ -6,12 +6,12 @@ section_id: "C.11.DBR:End"
 section_title: "C.11.DBR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__014_c-11-dbr-end.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:End — C.11.DBR:End"
-line_start: 60583
-line_end: 60586
+line_start: 60591
+line_end: 60594
 dependencies:
   - "A.10"
   - "A.10.1"

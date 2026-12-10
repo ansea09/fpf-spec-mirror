@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__006_solution.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:4 — Solution"
-line_start: 10961
-line_end: 11019
+line_start: 10965
+line_end: 11023
 dependencies:
   - "A.10"
   - "A.15.1"

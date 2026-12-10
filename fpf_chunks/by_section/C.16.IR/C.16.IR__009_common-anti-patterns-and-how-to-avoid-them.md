@@ -6,12 +6,12 @@ section_id: "C.16.IR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 62148
-line_end: 62158
+line_start: 62156
+line_end: 62166
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"

@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__008_bias-annotation.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:6 — Bias-Annotation"
-line_start: 11249
-line_end: 11259
+line_start: 11253
+line_end: 11263
 dependencies:
   - "A.10"
   - "A.15.8.MS"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.3.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
-line_start: 97512
-line_end: 97772
+line_start: 97520
+line_end: 97780
 dependencies:
   - "A.1"
   - "A.10"

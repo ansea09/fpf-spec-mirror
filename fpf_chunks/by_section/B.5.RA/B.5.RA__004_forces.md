@@ -6,12 +6,12 @@ section_id: "B.5.RA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__004_forces.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:3 — Forces"
-line_start: 50194
-line_end: 50203
+line_start: 50198
+line_end: 50207
 dependencies:
   - "B.5"
   - "B.5.MPC"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 57753
-line_end: 57931
+line_start: 57757
+line_end: 57939
 dependencies:
   - "A.1"
   - "A.11"
@@ -110,6 +110,10 @@ The kind does not carry scope. A `KindSignature` episteme may carry its own `U.C
 Use the lightest object that answers the current typed-reasoning question.
 
 Identify what the term must pick out for the work the recipient is doing. “Repair this stool” designates an individual item. For this catalogue, a stool is a seat designed for one person, with neither back nor arms. Those features settle classification under the agreed rule. For a delivery count, establish what counts as one delivered unit. If a complete delivery contains ten seats and exactly two fall outside the stool criterion, the total is eight. Naming those eight also requires grounds for their identities. A furniture specification can concern a design used for many units. A product family groups models on a stated basis. An individual, a design and a kind have different identity criteria. A catalogue row or a plural noun may refer to any of them. Establish what it denotes before using it as evidence of membership.
+
+When a field uses “is a” for two different claims, try the sentence with an actual member of the kind being discussed. Suppose a furniture survey says both “a stool is a seat” and “stool is a furniture category.” Take the stool by the door. The survey’s definition of a stool makes this stool, and every other stool in scope, a seat. The survey counts *stool* itself as one of its furniture categories. Ten stools recorded under that one category contribute ten seats to the stock count and one category to the count of kinds represented.
+
+To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
 When choosing the classification is your task, work back from the receiving use. A buyer ordering replacement fittings may need to distinguish two catalogue stools that take different fittings and group a compatible chair with one of them. Try cases on both sides of the proposed distinction. Keep the conditions that change the order or its required justification. Use the existing catalogue kind directly for a request stated in its terms. F.19:4.3.1 explains how to retain the distinction in working prose.
 

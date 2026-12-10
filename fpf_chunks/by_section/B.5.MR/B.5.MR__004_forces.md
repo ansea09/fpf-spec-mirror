@@ -6,12 +6,12 @@ section_id: "B.5.MR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__004_forces.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:3 — Forces"
-line_start: 51022
-line_end: 51025
+line_start: 51026
+line_end: 51029
 dependencies:
   - "B.1"
   - "B.5.FM"

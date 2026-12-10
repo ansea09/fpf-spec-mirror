@@ -6,12 +6,12 @@ section_id: "C.40.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__005_solution.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:4 — Solution"
-line_start: 93522
-line_end: 93603
+line_start: 93530
+line_end: 93611
 dependencies:
   - "A.10"
   - "A.10.1"

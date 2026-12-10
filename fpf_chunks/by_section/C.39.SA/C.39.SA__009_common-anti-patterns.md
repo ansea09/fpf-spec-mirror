@@ -6,12 +6,12 @@ section_id: "C.39.SA:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__009_common-anti-patterns.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:8 — Common Anti-Patterns"
-line_start: 88633
-line_end: 88636
+line_start: 88641
+line_end: 88644
 dependencies:
   - "B.1"
   - "B.5.MR"

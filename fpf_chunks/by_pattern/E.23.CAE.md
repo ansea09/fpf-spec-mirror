@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CAE.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
-line_start: 124470
-line_end: 124768
+line_start: 124478
+line_end: 124776
 dependencies:
   - "A.15.7"
   - "A.15.8"

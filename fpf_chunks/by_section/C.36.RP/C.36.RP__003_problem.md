@@ -6,12 +6,12 @@ section_id: "C.36.RP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__003_problem.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:2 — Problem"
-line_start: 96593
-line_end: 96600
+line_start: 96601
+line_end: 96608
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

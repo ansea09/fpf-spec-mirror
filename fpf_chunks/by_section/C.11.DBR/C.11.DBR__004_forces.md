@@ -6,12 +6,12 @@ section_id: "C.11.DBR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__004_forces.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:3 — Forces"
-line_start: 60419
-line_end: 60428
+line_start: 60427
+line_end: 60436
 dependencies:
   - "A.10"
   - "A.10.1"

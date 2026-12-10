@@ -6,12 +6,12 @@ section_id: "C.40.OI:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__004_forces.md"
-commit_sha: "4d41bbdc142b072a3c0d57bd3ada09f3f6e63333"
+commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:3 — Forces"
-line_start: 91894
-line_end: 91905
+line_start: 91902
+line_end: 91913
 dependencies:
   - "A.15.9"
   - "B.5.PI"
