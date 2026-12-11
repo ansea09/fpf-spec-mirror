@@ -6,12 +6,12 @@ section_id: "A.15:12f"
 section_title: "Lowering, Repair, and Refresh Conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__019_lowering-repair-and-refresh-conditions.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:12f — Lowering, Repair, and Refresh Conditions"
-line_start: 30320
-line_end: 30327
+line_start: 30333
+line_end: 30340
 dependencies:
   - "A.10"
   - "A.13"

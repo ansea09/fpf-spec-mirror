@@ -6,12 +6,12 @@ section_id: "E.18.3:End"
 section_title: "E.18.3:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__015_e-18-3-end.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:End — E.18.3:End"
-line_start: 120740
-line_end: 120741
+line_start: 120982
+line_end: 120983
 dependencies:
   - "A.10"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__014_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:12 — Relations"
-line_start: 10902
-line_end: 10910
+line_start: 10915
+line_end: 10923
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

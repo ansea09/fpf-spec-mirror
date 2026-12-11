@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
-line_start: 131279
-line_end: 131601
+line_start: 131521
+line_end: 131843
 dependencies:
   - "A.10"
   - "A.15.1"

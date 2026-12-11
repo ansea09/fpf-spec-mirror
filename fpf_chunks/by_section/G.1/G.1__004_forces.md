@@ -6,12 +6,12 @@ section_id: "G.1:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__004_forces.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:3 — Forces"
-line_start: 137063
-line_end: 137071
+line_start: 137305
+line_end: 137313
 dependencies:
   - "A.10"
   - "A.15.2"

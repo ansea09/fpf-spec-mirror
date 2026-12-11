@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.2.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
-line_start: 137491
-line_end: 138012
+line_start: 137733
+line_end: 138254
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -230,7 +230,7 @@ Apply the following operations to the declared source population. A conforming p
 1. **Declare scope and plurality.**
    Identify the exact CG-frame (the declared framing episteme), the initial `Tradition` set, each intended claim region and EntityOfConcern, the comparison basis, and the receiving use. Record the cited CG-frame and source editions and evidence anchors in the pack pins rather than hiding them in a generic context field. Before counting, fix the HarvestPolicy's receiving question, counted population, grouping and same-family equivalence, including overlap handling for a combined population.
 
-   Derive the search boundary from what the receiving practitioner must compare. Work back from the possible answers to the claims that could distinguish them. If one source describes a method, another reports an occasion when it was used and a third describes its result, identify what connects those claims in this use. To move from a constituent to the whole, look for evidence about how it was used in the encompassing arrangement. To draw on a more general model, establish which of its conclusions carries into the receiving conditions. These needs determine which source regions to seek and which can be omitted. Evidence already qualified for the whole question can settle a bounded inquiry.
+   Derive the search boundary from what the receiving practitioner must compare. Work back from the possible answers to the claims that could distinguish them. If one source describes a method, another reports an occasion when it was used and a third describes its result, identify what connects those claims in this use. To move from a constituent to the whole, look for evidence about how it was used in the encompassing arrangement. To draw on a more general model, establish which of its conclusions carries into the receiving conditions. These needs determine which source regions to seek and which can be omitted. Evidence already qualified for the whole question can settle a bounded inquiry. If a rival explanation would put an achievement outside these selection rules, examine what that exclusion costs the synthesis. [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) explains how an achievement in use can reopen the initial choice of traditions. Record a revised search boundary when it changes the work of this inquiry.
 
 2. **Discover and triage sources (ledger‑first).**
    Identify the supplied or previously qualified corpus in `CorpusLedger` and use it when its coverage meets the commission. For a search entrusted to the practitioner, record the work actually done:

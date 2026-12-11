@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__005_solution.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:4 — Solution"
-line_start: 83101
-line_end: 83158
+line_start: 83142
+line_end: 83199
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -42,10 +42,11 @@ dependencies:
   - "G.5"
 keywords:
   - "Pareto front"
-  - "declared level"
+  - "conflict between local and whole outcomes"
   - "declared scope"
+  - "former search term “multilevel architecture residual optimization”"
+  - "holon scale"
   - "ideality pressure"
-  - "multilevel architecture residual optimization"
   - "residual-reducing candidate frame"
   - "scale amenability"
   - "stepping stone"
@@ -78,10 +79,10 @@ For a claim of improvement across scopes, identify what is being compared and fo
 | `addControlStructure` | Rate, feedback, policy, or supervisor conflict persists. | Adds or changes control relations, states timing burden, and names any direct control-responsibility predicate with actual participants; if none is admitted, records the missing governor instead of inferring responsibility from the control structure. |
 | `addInterfaceGrammar` | Variation grows through unmanaged interface variants. | Names allowed variation, conformance expectation, and exception risk. |
 | `repairFunctionBearerGap` | A residual-reducing functional change has no feasible bearer at the affected composition scale or within the declared scope. | Proposes or changes a feasible bearer, splits the function, changes placement, resource access, or control relations, or rejects the candidate. Any responsibility change uses its direct domain predicate; if none is admitted, record the missing governor. |
-| `addEvidenceScope` | Reusable candidate bearer lacks reusable evidence scope. | Makes evidence maintenance part of the candidate. For a current evidence use, apply `A.10` for source recovery and bounded reliance, and the applicable subject rule to judge whether the evidence supports the named claim or meets the named requirement. |
+| `addEvidenceScope` | Reusable candidate bearer lacks reusable evidence scope. | Makes evidence maintenance part of the candidate. For a current evidence use, apply `A.10` for source recovery and bounded reliance, and the applicable subject rule to judge whether the evidence supports the named claim or satisfies the applicable condition for acceptance. |
 | `addWorkMethodScope` | Repeated work remains bespoke because method structure is missing. | Proposes reusable method structure for the repeated work and names review or training burden. |
 | `repairArchitectureInfluenceCorrespondence` | A rule, operating arrangement or performed Work constrains a proposed change. For a claim of correspondence between two architectures, establish the structures on both sides and the relation between them. | Open `C.32.CONWAY`; keep the changed referent and any actual A.3.4 `U.Transformation` separate, then prepare candidate alternatives that change the influence-source side, change the transformed side, change both, or keep a bounded mismatch. |
-| `acceptBoundedException` | The exception falls within an allowed tolerance or the responsible authority has changed the obligation. Record its consequences and the cost of removing it. | Record the conditions under which the exception applies and when it must be reconsidered. |
+| `proposeBoundedException` or `applyBoundedException` | Does the proposed exception need a new decision? If a standing rule or an authorized decision already covers the case, state why it applies. | Record the consequences, cost of removing the exception and conditions for reconsideration. While a decision is pending, assess the proposal conditionally. |
 
 **Comparison-input boundary.** C.32.MLAO prepares comparison inputs; it does not run the comparison or choose a candidate. Its comparison inputs state expected residual reduction, possible new burden, selected structures and relevant preservation or loss. Include source-return conditions when a later use needs omitted distinctions, and C.29 lens-output references when used.
 

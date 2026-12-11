@@ -6,12 +6,12 @@ section_id: "A.19.CN:12"
 section_title: "Interaction summary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__013_interaction-summary.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:12 — Interaction summary"
-line_start: 38429
-line_end: 38435
+line_start: 38442
+line_end: 38448
 dependencies:
   - "A.19"
   - "A.6.1"

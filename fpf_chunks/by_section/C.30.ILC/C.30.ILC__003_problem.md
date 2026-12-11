@@ -6,12 +6,12 @@ section_id: "C.30.ILC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__003_problem.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:2 — Problem"
-line_start: 78435
-line_end: 78450
+line_start: 78463
+line_end: 78478
 dependencies:
   - "A.10"
   - "A.22"
@@ -31,6 +31,7 @@ dependencies:
   - "G.5"
   - "G.6"
 keywords:
+  - "conflict across holon scales"
   - "cross-scope residual"
   - "declared scope"
   - "first architecture move"
@@ -43,9 +44,9 @@ keywords:
 
 ### C.30.ILC:2 - Problem
 
-Architecture work often starts from a residual: a local fix works at one composition scale or declared scope and fails in another. Component optimization increases whole-holon or product-line integration cost. A new module boundary reduces local complexity and increases exceptions at the product-line scope. A control layer improves local safety and creates accountability or latency claims elsewhere. A reusable evidence set reduces repeated work and hides a new source-return condition.
+A local comparison answers which variant improves the chosen property of a part. An architect also needs to know what the change permits the whole to achieve, which other uses it affects and whether a different arrangement is worth considering. The answer depends on how the contributions interact and on which choices are still open.
 
-The architecture intuition concerns how local optimization at one declared composition scale or declared scope can create a persistent residual at another composition scale, declared scope, or relation between affected structures. It does not introduce a new `Frustration` kind.
+A loss can arise because the parts no longer work together, because one use precludes another, or because a model hides a combination that would work. Locate the dependence before choosing what to change.
 
 When a recoverable multilevel, scale, or coarse-graining mapping is claimed, use `C.29` to state and test that lens use. When the claim compares architecture alternatives over a declared scale window, use `C.31.ASAP`.
 
@@ -55,5 +56,5 @@ An ordinary conflict between structures is not enough for the RG lens or frustra
 
 Without a pattern, teams either discuss the residual as vague `complexity`, treat it as an ordinary negotiation problem, jump into measurement, use mathematical frustration language as proof, or jump to candidate generation too early. `C.30.ILC` keeps the first move small: identify whether the residual is architecture-shaping and name the first admissible architecture move or subject-pattern application.
 
-The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared composition scale, declared scope, level-bearing selected structure, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
+The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared composition scale, declared scope, structure connecting the affected parts or uses, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
 

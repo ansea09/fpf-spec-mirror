@@ -6,12 +6,12 @@ section_id: "C.39.GA:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__009_common-anti-patterns.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:8 — Common Anti-Patterns"
-line_start: 88490
-line_end: 88493
+line_start: 88719
+line_end: 88722
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

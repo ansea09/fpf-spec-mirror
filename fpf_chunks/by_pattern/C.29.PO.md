@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.PO.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
-line_start: 74925
-line_end: 75074
+line_start: 74945
+line_end: 75094
 dependencies:
   - "A.18"
   - "A.19"

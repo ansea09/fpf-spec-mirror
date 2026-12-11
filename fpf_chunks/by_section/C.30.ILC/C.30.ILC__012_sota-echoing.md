@@ -6,12 +6,12 @@ section_id: "C.30.ILC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__012_sota-echoing.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:11 — SoTA-Echoing"
-line_start: 78646
-line_end: 78654
+line_start: 78687
+line_end: 78695
 dependencies:
   - "A.10"
   - "A.22"
@@ -31,6 +31,7 @@ dependencies:
   - "G.5"
   - "G.6"
 keywords:
+  - "conflict across holon scales"
   - "cross-scope residual"
   - "declared scope"
   - "first architecture move"

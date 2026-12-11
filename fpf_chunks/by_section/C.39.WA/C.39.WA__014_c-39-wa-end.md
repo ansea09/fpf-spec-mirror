@@ -6,12 +6,12 @@ section_id: "C.39.WA:End"
 section_title: "C.39.WA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__014_c-39-wa-end.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:End — C.39.WA:End"
-line_start: 88445
-line_end: 88446
+line_start: 88674
+line_end: 88675
 dependencies:
   - "C.20"
   - "C.39.QR"

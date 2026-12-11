@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__001_intro.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:intro — Intro"
-line_start: 82984
-line_end: 82989
+line_start: 83025
+line_end: 83030
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -42,10 +42,11 @@ dependencies:
   - "G.5"
 keywords:
   - "Pareto front"
-  - "declared level"
+  - "conflict between local and whole outcomes"
   - "declared scope"
+  - "former search term “multilevel architecture residual optimization”"
+  - "holon scale"
   - "ideality pressure"
-  - "multilevel architecture residual optimization"
   - "residual-reducing candidate frame"
   - "scale amenability"
   - "stepping stone"

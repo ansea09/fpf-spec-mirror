@@ -6,12 +6,12 @@ section_id: "C.40.RQ:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__011_rationale.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:10 — Rationale"
-line_start: 93699
-line_end: 93704
+line_start: 93928
+line_end: 93933
 dependencies:
   - "A.10"
   - "A.10.1"

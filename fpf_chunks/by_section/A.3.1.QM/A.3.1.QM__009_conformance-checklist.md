@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__009_conformance-checklist.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:7 — Conformance Checklist"
-line_start: 10861
-line_end: 10871
+line_start: 10874
+line_end: 10884
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

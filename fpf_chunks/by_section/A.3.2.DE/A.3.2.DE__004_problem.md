@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__004_problem.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:2 — Problem"
-line_start: 12328
-line_end: 12333
+line_start: 12341
+line_end: 12346
 dependencies:
   - "A.3.2"
   - "C.37"

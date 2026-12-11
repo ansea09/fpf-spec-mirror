@@ -6,12 +6,12 @@ section_id: "A.6.M:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__012_sota-echoing.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:11 — SoTA-Echoing"
-line_start: 24255
-line_end: 24265
+line_start: 24268
+line_end: 24278
 dependencies:
   - "A.10"
   - "A.20"

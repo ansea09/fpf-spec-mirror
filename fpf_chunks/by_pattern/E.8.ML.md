@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.ML.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
-line_start: 104626
-line_end: 104825
+line_start: 104865
+line_end: 105064
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"

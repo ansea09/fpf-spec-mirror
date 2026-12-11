@@ -6,12 +6,12 @@ section_id: "C.32.LCA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__012_sota-echoing.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:11 — SoTA-Echoing"
-line_start: 81287
-line_end: 81304
+line_start: 81328
+line_end: 81345
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

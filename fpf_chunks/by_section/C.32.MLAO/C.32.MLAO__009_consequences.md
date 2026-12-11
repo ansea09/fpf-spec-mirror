@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__009_consequences.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:9 — Consequences"
-line_start: 83200
-line_end: 83209
+line_start: 83241
+line_end: 83250
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -42,10 +42,11 @@ dependencies:
   - "G.5"
 keywords:
   - "Pareto front"
-  - "declared level"
+  - "conflict between local and whole outcomes"
   - "declared scope"
+  - "former search term “multilevel architecture residual optimization”"
+  - "holon scale"
   - "ideality pressure"
-  - "multilevel architecture residual optimization"
   - "residual-reducing candidate frame"
   - "scale amenability"
   - "stepping stone"
@@ -55,7 +56,7 @@ keywords:
 
 | Positive consequence | Cost or trade-off |
 |---|---|
-| Residual-reducing architecture candidates are made explicit. | The practitioner must recover the affected scopes and structures, expected residual reduction, possible new burdens and relevant preservation or loss. Comparison or choice adds its own requirements; unresolved level or whole-reidentification wording uses `C.30.STRAT` or `B.2.P`. |
+| Residual-reducing architecture candidates are made explicit. | The practitioner must recover the affected scopes and structures, expected residual reduction, possible new burdens and relevant preservation or loss. Establish the grounds for any further comparison or choice. Unresolved level or whole-reidentification wording uses `C.30.STRAT` or `B.2.P`. |
 | Optimization language is usable without carrying architecture adequacy. | No scalar selector or architecture decision is available by wording alone. |
 | Holonic breadth is preserved. | Non-software cases must recover their selected structures and patterns for the next questions. |
 | Residual triage and candidate framing stay distinct. | The team may need both `C.30.ILC` and C.32.MLAO. |

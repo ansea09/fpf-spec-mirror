@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.4.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
-line_start: 13530
-line_end: 13879
+line_start: 13543
+line_end: 13892
 dependencies:
   - "A.1"
   - "A.10"
@@ -304,7 +304,7 @@ A proof constructs a formal object and shows that a morphism preserves an invari
 
 #### A.3.4:5.5 - Architecture change
 
-An architecture team performs dated architecture `U.Work`. During the same interval, a selected structure undergoes a separately identified transformation: an interlevel conflict decreases while a key architecture characteristic stays within bounds. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
+An architecture team performs dated architecture `U.Work`. During the same interval, a selected structure undergoes a separately identified transformation: fewer requests from constituent services now miss the response deadline for the whole service, while peak load stays within bounds. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
 
 #### A.3.4:5.6 - Functional transformer in a flow
 

@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 86113
-line_end: 86289
+line_start: 86154
+line_end: 86333
 dependencies:
   - "A.1"
   - "A.10"
@@ -65,6 +65,7 @@ First state the cultural-evolution case in ordinary language: which practice and
 
 An admitted System may perform dated Work, and that Work may enact a Method. Work and Method families may organize comparison. Variants may be preserved, transmitted, selected, suppressed, or refreshed through canon or memory epistemes, recognition and selection relations, mediation systems or architectures, measurement or visibility relations, and publication forms.
 
+
 These are separate facts. For a particular occurrence asserted as `U.Work`, recover each performer through A.13 and let A.15.1 independently admit the Work. Add assignment refs and F.6 when precise assignment-bound attribution is represented; this does not make the A.13 assignment basis optional for actual Work. Keep families, assignments, Methods, epistemes, and selected structures distinct from the performers and Work.
 
 Cultural-evolution engineering proposes or performs a deliberate change to one or more of these relations. Proposal, performed Work, actual transformation, measured effect, responsibility, authority, selected structure, and publication are different claims. Assert each as obtaining only when its own predicate is satisfied.
@@ -74,6 +75,8 @@ Ask what would count as the change for the decision at hand. A decision to adopt
 For continuation through a change of participants, identify the operation or result that must persist and the variation the receiving use allows. Work through the occasions for which the practice is to remain possible. Check which permissions, capabilities and material the successors can use, which must be renewed, and whether earlier work leaves them available in time. The same participants need to remain involved only if that is part of the claim or a necessary condition. To report past continuation, establish the occurrences and links that the stated criterion requires.
 
 To trace transmission, identify what was to pass from the source to the recipient and what would establish the outcome in question. A receiving archive can confirm delivery of an amended part before an ensemble plays it. For a claim about a practice, establish the distinction or operation acquired, retained or put to use as the claim requires. Decide what may vary while it remains that practice. Link the relevant outcome to the claimed source. One documented handoff can settle a question about receipt. Similar performances can also arise from separate invention or a common third source. The evidence may identify an immediate teacher, peer or publication while leaving the first inventor unknown. Seek that earlier history when the question depends on it.
+
+To explain how a practice arose from contributions selected and transmitted by different groups, establish when practitioners could use those contributions together and how they learnt to choose. That explanation may settle the inquiry. If the inquiry also reveals an achievement missing from the available methods, [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) uses it to reopen the subject of a synthesis. Ask what a practitioner can now derive and which variants an intervention would make available for later use.
 
 For a claim about a group, specify the unit, period and criterion for use. Count plays as play events. For a count of people or teams, establish how many distinct recipients or users meet the criterion. If estimating a proportion from a sample, explain how the observations represent the population and how much uncertainty matters to the decision. Date the work as well as the arrival of its evidence. A growing file of confirmations may document earlier uses. When a network expands, the number of users can rise while the proportion using the method stays the same. For a claim about continuing members, compare their opportunity and use across the periods. Linked records can establish individual histories. Counts and known entries or departures can also settle a question about the group. If seven ensembles in all were eligible across two seasons and five distinct ensembles performed in each, at least three performed in both. A claim about one named ensemble, or about who transmitted the practice to whom, needs evidence of that particular connection.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OP:End"
 section_title: "C.40.OP:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__014_c-40-op-end.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:End — C.40.OP:End"
-line_start: 93491
-line_end: 93492
+line_start: 93720
+line_end: 93721
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

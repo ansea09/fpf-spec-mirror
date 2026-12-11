@@ -6,12 +6,12 @@ section_id: "C.40.CD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__008_conformance-checklist.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:7 — Conformance Checklist"
-line_start: 91227
-line_end: 91237
+line_start: 91456
+line_end: 91466
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

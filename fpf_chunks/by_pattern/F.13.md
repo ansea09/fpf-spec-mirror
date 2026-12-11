@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.13.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
-line_start: 132132
-line_end: 132436
+line_start: 132374
+line_end: 132678
 dependencies:
   - "F.1"
   - "F.17"

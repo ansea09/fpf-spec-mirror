@@ -6,12 +6,12 @@ section_id: "D.2:1.0"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__003_problem.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:1.0 — Problem"
-line_start: 97377
-line_end: 97380
+line_start: 97606
+line_end: 97609
 dependencies:
   - "A.1"
   - "A.15"

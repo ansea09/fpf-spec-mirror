@@ -6,12 +6,12 @@ section_id: "C.43:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__013_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:12 — Relations"
-line_start: 96392
-line_end: 96403
+line_start: 96621
+line_end: 96632
 dependencies:
   - "A.12"
   - "C.11"

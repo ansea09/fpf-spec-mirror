@@ -6,12 +6,12 @@ section_id: "C.37.MP:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__012_rationale.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:10 — Rationale"
-line_start: 86994
-line_end: 86997
+line_start: 87038
+line_end: 87041
 dependencies:
   - "A.10"
   - "A.3.1"

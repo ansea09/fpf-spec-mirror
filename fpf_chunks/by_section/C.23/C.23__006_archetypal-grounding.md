@@ -6,12 +6,12 @@ section_id: "C.23:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__006_archetypal-grounding.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:5 — Archetypal Grounding"
-line_start: 67786
-line_end: 67836
+line_start: 67804
+line_end: 67856
 dependencies:
   - "A.10"
   - "B.3"
@@ -49,7 +49,9 @@ The following are constructed branch examples. For each later branch, stipulate 
 *Rules.*
 
 - `Implicit‑BDF`: with `Jacobian_sparsity=high`, its declared unknown-handling branch permits `Degrade(probe-only)` under exploration policy `EE-ODE-1` and Acceptance-bound guards `Probe-ODE-1`. The report retains the benchmark result for the tested inputs. It leaves stiffness on the present input open. If later observations establish `stiff?=true` and `Hamiltonian=false`, and the complete R1 basis for the intended use holds, that new input can receive `Admit`; the original unknown is not silently converted to true.
-- `Explicit‑RK`: requires `stiff?=false` for ordinary use. Its declared unknown branch permits `Degrade(sandbox)` after R0 and eligibility are checked for that bounded use.
+- `Explicit‑RK`: requires `stiff?=false` for ordinary use. Its declared unknown branch permits `Degrade(sandbox)` after R0 and eligibility are checked for that bounded use. In this family the fallback branch `RK-stop` returns `Abstain` when no declared restriction can meet all the conditions or when no rule settles the choice.
+
+Suppose the same family’s exploration policy also limits this task to a budgeted probe. A sandbox restricts **where** the method runs. A probe limit restricts **what** can run and at what cost. If the family declares a `probe-only` branch with an enforced sandbox condition and both sets of guards hold, that branch can express the joint restriction. If the only declared `Degrade` branches allow unrestricted work in the sandbox or a probe outside it, neither branch respects both restrictions. Return `Abstain` through `RK-stop` for that use. The set of modes stays the same.
 - `Symplectic`: requires `Hamiltonian=true`; its declared branch for the live `unknown` returns `Abstain`, without reporting a false Hamiltonian judgement.
 
 

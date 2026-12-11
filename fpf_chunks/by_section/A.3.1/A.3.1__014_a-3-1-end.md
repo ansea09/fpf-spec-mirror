@@ -6,12 +6,12 @@ section_id: "A.3.1:End"
 section_title: "A.3.1:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__014_a-3-1-end.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:End — A.3.1:End"
-line_start: 10323
-line_end: 10324
+line_start: 10336
+line_end: 10337
 dependencies:
   - "A.1"
   - "A.1.1"

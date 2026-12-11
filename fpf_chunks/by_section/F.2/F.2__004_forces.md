@@ -6,12 +6,12 @@ section_id: "F.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__004_forces.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:3 — Forces"
-line_start: 128244
-line_end: 128252
+line_start: 128486
+line_end: 128494
 dependencies:
   - "A.11"
   - "A.7"

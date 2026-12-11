@@ -6,12 +6,12 @@ section_id: "C.39:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 87848
-line_end: 87859
+line_start: 87906
+line_end: 87917
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -41,5 +41,5 @@ keywords:
 | A sufficient way is kept open until a second rival appears. | Finish this search; enter same-result comparison only when that question is live. |
 | A candidate correction is described as an achieved result. | State the candidate and missing support separately, as in the timing case. |
 | A description format is treated as the way of developing every Method. | Construct and explain what the receiving use requires, then select the necessary form. |
-| One failed receiver discards all uses of a shared result. | Follow the changed condition and preserve uses whose premises and requirements still hold. |
+| One failed receiver discards all uses of a shared result. | Follow the changed condition and preserve uses whose premises still hold and whose conditions the result still meets. |
 

@@ -6,12 +6,12 @@ section_id: "E.4.CM:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__003_problem.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:2 — Problem"
-line_start: 99337
-line_end: 99342
+line_start: 99566
+line_end: 99571
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -33,7 +33,7 @@ keywords:
 
 ### E.4.CM:2 - Problem
 
-A catalogue can cover each constituent operation and still leave a recurring whole problem unexplained. A practitioner must then select compatible operations, resolve different meanings, recognize what belongs to the environment, and determine which lower action changes when a higher requirement changes. A catalogue can also leave relationships among independent Methods unexplained: where one receives another's result, which conditions they share, and when a failure calls for developing a method rather than repeating it. Only readers who can invent these connections benefit from the catalogue.
+A catalogue can cover each constituent operation and still leave a recurring whole problem unexplained. A practitioner must then select compatible operations, resolve different meanings, recognize what belongs to the environment, and determine which submethod to revisit when the intended result of the whole method changes. A catalogue can also leave relationships among independent Methods unexplained: where one receives another's result, which conditions they share, and when a failure calls for developing a method rather than repeating it. Only readers who can invent these connections benefit from the catalogue.
 
 The opposite failure is to publish a broad umbrella that repeats its suppliers without constructing the connections. Its apparent completeness hides an unavailable operation or treats alternatives as mandatory stages. A third failure uses the author's successful synthesis as evidence that the synthesis need not be made available to anyone else.
 

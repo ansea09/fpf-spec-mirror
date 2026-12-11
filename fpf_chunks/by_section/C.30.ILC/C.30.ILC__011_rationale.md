@@ -6,12 +6,12 @@ section_id: "C.30.ILC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__011_rationale.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:10 — Rationale"
-line_start: 78638
-line_end: 78645
+line_start: 78679
+line_end: 78686
 dependencies:
   - "A.10"
   - "A.22"
@@ -31,6 +31,7 @@ dependencies:
   - "G.5"
   - "G.6"
 keywords:
+  - "conflict across holon scales"
   - "cross-scope residual"
   - "declared scope"
   - "first architecture move"
@@ -43,9 +44,9 @@ keywords:
 
 ### C.30.ILC:10 - Rationale
 
-Interlevel conflict and frustration serve as Plain entry labels by pointing to a recurrent architecture failure: local repair at one composition scale or declared scope leaves a residual in another. Used as generic labels, they can hide which level, scope, structure carrying the affected parts or scopes, relation, conflict carrier, or source-return condition bears the residual.
+A constituent contributes to the whole through its actual connections. Change one connection and the same local performance can yield a different result for the whole. A claim about that result also has a scope. It may hold for just one use or for all uses under consideration. Keeping these questions distinct lets the architect find both a change that works for one use at the expense of another and a combination that works for them together.
 
-A local optimum or successful local repair is therefore not treated as whole-architecture adequacy. It becomes relevant to C.30.ILC triage only when the residual-bearing locus is recoverable and the next architecture use can be named.
+A local improvement can settle the architectural question when the dependence is understood and the other outcomes remain attainable under that choice. Where the same connection frustrates every local choice under consideration, the architect has reason to examine the connection itself.
 
 `C.30.ILC` keeps the entry label but recovers the architecture relation or structure claim. It treats conflict or frustration as architecture-shaping only when declared composition scales or declared scopes, the structure carrying the affected parts or scopes, conflict carriers, and residual-bearing loci are named. This lets FPF preserve the practical intuition without introducing a second ontology of levels, a hidden measurement pattern, a physics or biology transfer, a global optimizer proof, or a prescribed architecture work order.
 

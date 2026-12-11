@@ -6,12 +6,12 @@ section_id: "A.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__001_intro.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:intro — Intro"
-line_start: 4649
-line_end: 4654
+line_start: 4662
+line_end: 4667
 dependencies:
   - "A.1"
   - "A.15"

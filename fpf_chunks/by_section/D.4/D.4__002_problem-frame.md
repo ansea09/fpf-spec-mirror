@@ -6,12 +6,12 @@ section_id: "D.4:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__002_problem-frame.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:1 — Problem Frame"
-line_start: 97795
-line_end: 97800
+line_start: 98024
+line_end: 98029
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -34,7 +34,7 @@ keywords:
 
 ### D.4:1 - Problem Frame
 
-Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
+Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, grant an organization automatic priority over its members, or hide a refusal behind technical language.
 
 From the conflict account, ask which continuations can be justified and what remains to be established. Use the subject method for any missing basis.
 

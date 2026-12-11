@@ -6,12 +6,12 @@ section_id: "B.1.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__002_use-this-when.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:0 — Use This When"
-line_start: 43205
-line_end: 43232
+line_start: 43218
+line_end: 43245
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,7 +45,7 @@ Use this pattern when deciding what belongs to a system, where its boundary lies
 Typical moments:
 
 - a machine, building asset, or organization is proposed as a whole assembled from identified constituents;
-- a system-level characteristic is to be rolled up from constituent characteristics;
+- a characteristic of the system as a whole is to be rolled up from constituent characteristics;
 - a supply, signal, measurement, control, source, publication, evidence, or transformation relation is being mistaken for a part relation;
 - a functional element must be distinguished from and allocated to physical, organizational, software, or operational bearers;
 - a named decision needs one recoverable view of the system boundary, crossings, and compatibility choices without turning that view into the system.

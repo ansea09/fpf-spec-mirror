@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `a1ed050288356d765c1c80dc576692cf127b65a8`
+Commit SHA: `0ddb71c2e35f03633dfeccb6be32635bbc7c81ad`
 
 Chunking method: `pattern-aware`
 
-Patterns: `409`
+Patterns: `410`
 
 ## Patterns
 
@@ -269,6 +269,7 @@ Patterns: `409`
 - [C.37.MM — Coordinate Related Models for Use and Handover](by_pattern/C.37.MM.md)
 - [C.38 — Construct Comparable Ways to Obtain One Result](by_pattern/C.38.md)
 - [C.39 — Find and Develop a Way to Obtain a Result](by_pattern/C.39.md)
+- [C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices](by_pattern/C.39.SMS.md)
 - [C.39.QR — Return Results to the Original Question](by_pattern/C.39.QR.md)
 - [C.39.WA — Develop an Account of the Whole Subject](by_pattern/C.39.WA.md)
 - [C.39.GA — Restore a Missing General Argument](by_pattern/C.39.GA.md)

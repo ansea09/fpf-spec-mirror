@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
-line_start: 48985
-line_end: 49248
+line_start: 48998
+line_end: 49261
 dependencies:
   - "A.15.10"
   - "A.15.11"

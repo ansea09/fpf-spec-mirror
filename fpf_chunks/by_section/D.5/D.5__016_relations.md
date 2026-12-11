@@ -6,12 +6,12 @@ section_id: "D.5:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__016_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:11 — Relations"
-line_start: 98186
-line_end: 98195
+line_start: 98415
+line_end: 98424
 dependencies:
   - "A.10"
   - "B.3"
@@ -30,7 +30,7 @@ keywords:
 
 ### D.5:11 - Relations
 
-- Builds on `D.1` and coordinates with `D.2`, `D.3`, and `D.4` for value frame, multilevel entry, conflict description, and mediation or decision use.
+- Builds on `D.1` and coordinates with `D.2`, `D.3`, and `D.4` for value frame, identification of affected parties, conflict description, and mediation or decision use.
 - Coordinates with `A.10` when the source-to-use relation behind relied-on evidence is implicit or needs a replayable account.
 - Coordinates with `C.11.DUA` for the contribution and feasibility of further inquiry and the merits and current force of disputed audit or protective requirements.
 - Coordinates with `B.3` for assurance relation and reliance.

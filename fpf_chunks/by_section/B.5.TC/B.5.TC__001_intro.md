@@ -6,12 +6,12 @@ section_id: "B.5.TC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__001_intro.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:intro — Intro"
-line_start: 51354
-line_end: 51359
+line_start: 51367
+line_end: 51372
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

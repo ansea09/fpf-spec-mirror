@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.9.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
-line_start: 9213
-line_end: 9637
+line_start: 9226
+line_end: 9650
 dependencies:
   - "A.10"
   - "A.13"

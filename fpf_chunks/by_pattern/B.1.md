@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
-line_start: 42746
-line_end: 42986
+line_start: 42759
+line_end: 42999
 dependencies:
   - "A.1"
   - "A.14"

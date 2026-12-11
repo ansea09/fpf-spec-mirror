@@ -1,0 +1,28 @@
+---
+chunk_kind: "child"
+pattern_id: "C.39.SMS"
+pattern_title: "Build and Revise a Methodological Synthesis across Schools and Practices"
+section_id: "C.39.SMS:8"
+section_title: "Common Anti-Patterns"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.39.SMS/C.39.SMS__009_common-anti-patterns.md"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+heading_path:
+  - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
+  - "C.39.SMS:8 — Common Anti-Patterns"
+line_start: 88107
+line_end: 88110
+dependencies:
+  - "C.36"
+  - "C.39"
+  - "C.43"
+  - "E.4.CM"
+  - "F.0.2"
+  - "G.2"
+keywords:
+---
+
+### C.39.SMS:8 - Common Anti-Patterns
+
+**Begin and end with the schools supplied.** Find out what a rival framing would have let you see. **Turn a workflow into a general theory by naming its stages.** Recover why the stages have these contributions and how to derive another arrangement. **Infer a single synthesis from repeated vocabulary or a shared step.** Look for the further decision that depends on the connection between principles. **Treat a successful reconstruction as a discovery story.** Seek evidence for the historical choices or present the construction as a way available now.
+

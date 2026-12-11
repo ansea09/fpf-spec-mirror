@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.1.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
-line_start: 42987
-line_end: 43198
+line_start: 43000
+line_end: 43211
 dependencies:
   - "A.1"
   - "A.10"

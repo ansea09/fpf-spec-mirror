@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
-line_start: 123581
-line_end: 124234
+line_start: 123823
+line_end: 124476
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -204,7 +204,7 @@ The next table names the local values used after this routing choice.
 | `ObjectUnderImprovementEvaluationResultRef` | Reference to one separately constituted result episteme whose claims state the evaluation result. The episteme is not the returned value; the exact A.6.1 result binding or direct evaluation-result relation remains separately identified. |
 | `ImprovementPassWorkRef` | Reference to one independently identified dated A.15.1 Work occurrence that changes or attempts to change the object. Selection of a proposal supplies no such occurrence. |
 | `CostAndRiskAccount` | Cost and risk account used to judge another pass or operation. |
-| `ImprovementLoopDecisionValue` | Local closed value set `stop | continue | switchMethodFamily | openNewFrame | holdUntilInformationBasisSufficient`. |
+| `ImprovementLoopDecisionValue` | Local closed value set `stop` \| `continue` \| `switchMethodFamily` \| `openNewFrame` \| `holdUntilInformationBasisSufficient`. |
 | `QualityImprovementLoopRecord` | `U.Episteme` whose EntityOfConcern is the exact starting object version for one bounded improvement-loop application. Its ClaimGraph relates that version to one admitted unfolding structure, selected next-action proposals, independently identified evaluation and improvement Work, exact result bases and result epistemes, changed versions, evidence bases, trade-offs, cost and risk, and the selected continuation and boundaries. It describes those objects and relations; it is not the method, performer, Work occurrence, changed object, or structure. |
 | `QualitySideEvaluationChangeClaim` | Controlled form for a claim within an episteme's claim content; it compares before and after evaluation results for named object versions on declared `Q` coordinates. Each result uses the evaluation-use declaration bound to its own object version; keep the evaluation criterion, scope, scale and qualification conditions comparable, or state the evaluation change adopted under E.23:4.1a and which results remain comparable. |
 | `SourceComposedResultClaim` | Controlled form for a claim within an episteme's claim content; it relates one changed-object result claim to exact accepted source-use decisions and each source contribution. It is neither the changed object nor a source-use decision. |

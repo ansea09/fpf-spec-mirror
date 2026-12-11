@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__013_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:12 — Relations"
-line_start: 13032
-line_end: 13042
+line_start: 13045
+line_end: 13055
 dependencies:
   - "A.17"
   - "A.18"

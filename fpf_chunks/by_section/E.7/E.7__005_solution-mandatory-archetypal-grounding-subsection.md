@@ -6,12 +6,12 @@ section_id: "E.7:4"
 section_title: "Solution — mandatory Archetypal Grounding subsection"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__005_solution-mandatory-archetypal-grounding-subsection.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:4 — Solution — mandatory Archetypal Grounding subsection"
-line_start: 103456
-line_end: 103487
+line_start: 103691
+line_end: 103724
 dependencies:
   - "E.6"
 keywords:
@@ -20,6 +20,8 @@ keywords:
 ### E.7:4 - Solution — mandatory *Archetypal Grounding* subsection
 
 Every architectural pattern **SHALL** include a section headed **Archetypal Grounding**. Derive its content from the practitioner’s question and the work they must be able to do. Compare that work with what the Solution actually supplies. Establish who must choose, perform or explain what, which kinds of thing the question concerns and which relations support the answer. A method can organize several constituent methods. A system can perform work by a method, and an episteme can report what happened. A fact about one of these can help answer a question about another when the connection is established.
+
+**Establish the reach of the rule.** When the reader needs a general method, derive the operation from the result sought and the properties of the subject. Which choices remain open before the author picks an illustration? What can vary while the reasoning still holds? If you distinguish cases, state the basis of the distinction. Two questions can apply to the same subject together. If you claim that a division covers all possibilities, give grounds for that coverage. A series of successful applications establishes what worked in those applications.
 
 Choose a fitting passage, case, comparison, or usable boundary of the rule. Show what the practitioner starts with, what the rule enables them to explain or obtain and how. If they must devise the way of working, show how to make and justify the choices that a finished example would supply for them. When a passage changes the kind of holon, its scale of composition, or the level of abstraction of its model, identify the correspondence at the point the reader needs it. On returning to the commissioned question, use the part of the argument that survives this move. For a reader seeking a reusable rule, frame the difficulty where it can arise in their own work. Explain which relation to look for and what conclusion it warrants. A worked demonstration can carry the whole argument when the reader can tell which inference travels and which premises they must establish anew. If the reader commissioned an answer about a particular occurrence, its own facts can lead straight to that answer.
 

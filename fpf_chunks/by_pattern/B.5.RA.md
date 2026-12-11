@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RA.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
-line_start: 50174
-line_end: 50562
+line_start: 50187
+line_end: 50575
 dependencies:
   - "B.5"
   - "B.5.MPC"

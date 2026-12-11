@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.7.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
-line_start: 103435
-line_end: 103525
+line_start: 103670
+line_end: 103762
 dependencies:
   - "E.6"
 keywords:
@@ -40,6 +40,8 @@ An author can explain a related subject accurately while leaving the reader's qu
 ### E.7:4 - Solution — mandatory *Archetypal Grounding* subsection
 
 Every architectural pattern **SHALL** include a section headed **Archetypal Grounding**. Derive its content from the practitioner’s question and the work they must be able to do. Compare that work with what the Solution actually supplies. Establish who must choose, perform or explain what, which kinds of thing the question concerns and which relations support the answer. A method can organize several constituent methods. A system can perform work by a method, and an episteme can report what happened. A fact about one of these can help answer a question about another when the connection is established.
+
+**Establish the reach of the rule.** When the reader needs a general method, derive the operation from the result sought and the properties of the subject. Which choices remain open before the author picks an illustration? What can vary while the reasoning still holds? If you distinguish cases, state the basis of the distinction. Two questions can apply to the same subject together. If you claim that a division covers all possibilities, give grounds for that coverage. A series of successful applications establishes what worked in those applications.
 
 Choose a fitting passage, case, comparison, or usable boundary of the rule. Show what the practitioner starts with, what the rule enables them to explain or obtain and how. If they must devise the way of working, show how to make and justify the choices that a finished example would supply for them. When a passage changes the kind of holon, its scale of composition, or the level of abstraction of its model, identify the correspondence at the point the reader needs it. On returning to the commissioned question, use the part of the argument that survives this move. For a reader seeking a reusable rule, frame the difficulty where it can arise in their own work. Explain which relation to look for and what conclusion it warrants. A worked demonstration can carry the whole argument when the reader can tell which inference travels and which premises they must establish anew. If the reader commissioned an answer about a particular occurrence, its own facts can lead straight to that answer.
 
@@ -87,7 +89,7 @@ Before rating a worked example, set the rubric aside and try to make the judgeme
 |----|-------------|---------|
 | **CC‑AG.1** | Every architectural pattern **SHALL** contain an *Archetypal Grounding* section under E.8's heading rules. | Readers can find the application beside its rule. |
 | **CC‑AG.2** | The grounding **MUST** show what allows the reader to answer the commissioned question for the kinds and relations it concerns. Use a contrast when it reveals an otherwise unresolved choice or limit. | For a rule that teaches reasoning, use §4.1. A reader can point to the author’s words assigning each consequential object its role and each relation or law its local meaning, and can follow their use in the inference. |
-| **CC‑AG.3** | For a claim confined to particular conditions, identify what the operation requires. For a wider claim, give grounds that reach its stated uses. E.5.4's lenses can expose an assumption worth testing. | Readers can distinguish a boundary of the rule from the reach of evidence shown. |
+| **CC‑AG.3** | For a claim confined to particular conditions, identify what the operation requires. For a wider claim, recover the inference without borrowing a premise or a choice supplied only by the example. Explain why it holds over the stated range, or state the supported range and what remains unresolved in the original commission (C.39.GA:4). E.5.4's lenses can expose an assumption worth testing. | Readers can distinguish a boundary of the rule from the reach of evidence shown. |
 | **CC‑AG.4** | Admission of an architectural pattern requires a grounding section satisfying CC‑AG.1–3. | Keeps grounding a condition of acceptance. |
 
 ### E.7:7 - Consequences

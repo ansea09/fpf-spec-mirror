@@ -6,12 +6,12 @@ section_id: "C.39.GA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__008_conformance-checklist.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:7 — Conformance Checklist"
-line_start: 88484
-line_end: 88489
+line_start: 88713
+line_end: 88718
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

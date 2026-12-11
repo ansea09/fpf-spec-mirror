@@ -6,12 +6,12 @@ section_id: "A.19.SPR:8"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__010_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:8 — Relations"
-line_start: 37154
-line_end: 37169
+line_start: 37167
+line_end: 37182
 dependencies:
   - "A.10"
   - "A.16"

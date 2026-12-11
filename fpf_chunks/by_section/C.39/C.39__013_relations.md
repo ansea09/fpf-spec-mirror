@@ -6,12 +6,12 @@ section_id: "C.39:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__013_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:12 — Relations"
-line_start: 87884
-line_end: 87901
+line_start: 87942
+line_end: 87960
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -43,6 +43,7 @@ C.39.MC continues a connected Method-development question after a result or chan
 - C.38 constructs comparable whole ways for one result after sufficient obtaining content is available.
 - C.40 develops and examines material variations; it returns here for a missing obtaining operation.
 - F.0.1 resolves an action-changing source-local meaning; F.1 selects sources whose claims, methods or counterexamples can change the answer. F.0.2 compares source accounts when a semantic-synthesis question is current.
+- C.39.SMS develops a methodological synthesis when the choice of sources, the subject itself and the methods may need to change together.
 - E.4.CM applies this general Method construction, connected explanation and change to authoring framework content. E.8 governs the pattern form used in that application; neither is required for an ordinary practical description.
 - C.30.ASV selects the relevant structural views; C.32.MWA relates Methods, performance, support and development for a practical architecture decision.
 - B.1.5 qualifies Method composition; B.1.5.EW and B.1.5.RS develop enactment and replacement. A.22.CGUS develops the currently available continuations and their conditions.

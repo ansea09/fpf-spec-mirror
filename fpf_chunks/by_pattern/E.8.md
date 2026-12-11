@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
-line_start: 103526
-line_end: 104625
+line_start: 103763
+line_end: 104864
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -83,7 +83,7 @@ The result is a formally neat text that authors can defend but practitioners can
 
 `E.8` gives FPF authors a shared pattern shape and authoring discipline: recognition text first, assurance text second, canonical sections present, terminology kept stable, SoTA used as current practice grounding rather than decoration, and practical consequences visible before a reader has to reconstruct the architecture.
 
-**First useful move.** Recover the practitioner’s question, its scope and the work it calls for from the initiating material and the practice itself. Do this as you choose the governing question and working title. When the same subject gives rise to different commissions, use [§4.2.1](#e8421---recognition-text-and-assurance-text) to choose the starting materials and sufficient result for each. Develop the contribution that would answer it. For a Method, show how a practitioner can make the choice entrusted to them and why the operation works under the stated conditions. For a definition, boundary or relation, establish what it distinguishes and which judgement depends on the distinction. An incident that suggested the pattern may carry the full argument. Apply §4.2.1.3 while the choice of subject is still open to determine how its grounds reach the promised use. Choose the first operation by the contribution it makes to that work. Put the working situation, that operation, its practical payoff, the ordinary boundary and the nearest heavier assurance condition into the recognition text.
+**First useful move.** Recover the practitioner’s question, its scope and the work it calls for from the initiating material and the practice itself. Do this as you choose the governing question and working title. When the same subject gives rise to different commissions, use [§4.2.1](#e8421---recognition-text-and-assurance-text) to choose the starting materials and sufficient result for each. Develop the contribution that would answer it. For a Method, show how a practitioner can make the choice entrusted to them and why the operation works under the stated conditions. For a definition, boundary or relation, establish what it distinguishes and which judgement depends on the distinction. For a reusable method, first account for the work across its intended range. Which relations make that work possible, which choices are still open and how can the reader settle them? A case may suggest the method. Establish what warrants its use beyond that case. Apply §4.2.1.3 while the choice of subject is still open to determine how its grounds reach the promised use. Choose the first operation by the contribution it makes to that work. Put the working situation, that operation, its practical payoff, the ordinary boundary and the nearest heavier assurance condition into the recognition text.
 
 **Solution and working move.** `Solution` gives the pattern's conditional answer to its `Problem frame`, `Problem`, and `Forces`: what the reader should do or decide, under which conditions, what result to seek, and when to stop or return.
 
@@ -751,6 +751,8 @@ Make the common claim, its scope and its grounds available in the explanation. I
 If the text calls the example a stricter model, compare the two models for the same inquiry under B.5.MR.
 
 When cases suggest a new general claim, develop and qualify that claim through the relevant subject Method. A constructed instance can demonstrate an operation, a counterexample can defeat a universal claim, and observed cases can contribute empirical evidence; the wider inference retains the grounds appropriate to that use.
+
+**Separate the author’s reasoning from the demonstration.** To develop or assess a method, start from the task before a solution has been chosen. Derive the operations and their limits from what the result depends on. Account for any alternatives or combinations the task leaves open. Why does each proposed step supply what the next choice needs? Where the method separates cases, what permits the division, and can the cases overlap? Recover this argument without using a choice that only the illustration supplies. If it fails, repair the method or its explanation under C.39.GA:4. Then use E.7 to show how a practitioner finds and uses the relevant relations. A reader can need only the application even when the author needs the wider argument to justify teaching it.
 
 Select an example for the contribution it makes: making an unfamiliar relation inspectable, exposing an intermediate operation, distinguishing plausible rules, showing a boundary, or connecting several Methods in use. Work the correspondence between the account and the instance.
 

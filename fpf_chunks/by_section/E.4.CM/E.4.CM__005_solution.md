@@ -6,12 +6,12 @@ section_id: "E.4.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__005_solution.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:4 — Solution"
-line_start: 99356
-line_end: 99649
+line_start: 99585
+line_end: 99882
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -132,13 +132,13 @@ Each function asks for substantive content, not a filled heading. The functions 
 
 For an account of several Methods, apply the corresponding questions to their material relations: why and where they connect, what each supplies, how their conditions affect use and what changes when one result or receiver changes. E.11.PFP:4.7 governs its placement in the framework's Architectural Reference and declared support units. Exact inherited answers can satisfy a question when the public reader can obtain and use them. Neither this account nor its profiles automatically become a new Method or pattern.
 
-Choose the expression that makes those answers usable: prose, notation, reading order, media and publication location. Each declared pattern keeps E.8's body form; the whole account keeps E.11.PFP's publication form. These are additional obligations of this framework use, not requirements on every ordinary Method description. A translation or short entry can preserve the Method; omitting an applicability condition can change it even when every Solution step remains.
+Choose the expression that makes those answers usable: prose, notation, reading order, media and publication location. Each declared pattern keeps E.8's body form; the whole account keeps E.11.PFP's publication form. Those conventions govern the framework publication. An ordinary Method description can use any form that serves its readers. A translation or short entry can preserve the Method; omitting an applicability condition can change it even when every Solution step remains.
 
 Develop a complete receiving case. Show which consequential conditions can change and why the conclusion follows over the range you claim. The general grounds can occur inside the example. For a choice assigned to the reader, start at the point before the example supplied its answer. Can the reader use the published explanation, their preparation and available support to make that choice? A heading, a form or a supplier may already have made it for them. Preserve the resulting work and use C.39.GA:4 to restore the missing step when the commission includes design. A different case can reveal a hidden restriction. An argument covering the allowed variation can settle the general question directly. Distinguish a change to the Method, another execution and a revision of its description. Reuse the branches and evidence whose conditions still hold.
 
 Keep the grounds connected as C.39:4.5 requires: need, nature of the proposal, development choices, the content supplied and claims. The framework adds a publication concern: the arrangement described and examined must be the one its readers receive, with necessary source reasoning and support still accessible. A local repair belongs at the source of the connected omission. Short cards, headings and source lists cannot close an absent public explanation.
 
-In §5.4, the timing requirements motivate a stipulated use, the minimax reasoning selects the constant correction, and independent professional premises support the conditional interval result. The framework account must expose those grounds. Nothing in the pattern form supplies evidence of improved movement analysis, lower learning cost or widespread studio need.
+In §5.4, the tolerances for timing error come from the two stipulated uses, the minimax reasoning selects the constant correction, and independent professional premises support the conditional interval result. The framework account must expose those grounds. Nothing in the pattern form supplies evidence of improved movement analysis, lower learning cost or widespread studio need.
 
 For a new pattern-quality or admission conclusion, apply E.21 and E.19 at their declared scope. Preserve valid source assurance and unaffected constituent results. A correct constituent, a compatible repertoire and a useful composite are different units of judgement; publication form does not make one answer stand for the others.
 
@@ -191,6 +191,10 @@ Construct Method descriptions and their connections from the source contribution
 This account develops the connections among the existing recovery, allocation, description, language and reconstruction Methods. The following actions and result dependencies explain their use together without establishing a decomposition into part Methods. When the receiving use depends on a constituent Method, use B.1.5.CM/B.1.5 to identify it and establish its relation to the whole; B.1.5.EW recovers how its work is performed within the encompassing work. A further claim about one composite Method requires its own whole-forming grounds; the developed explanation and constructed case do not establish success in recurring production practice.
 
 **Inputs and applicability.** Start with a named receiving practice and use, inspectable source contributions, their roles and limits, and the relevant current FPF/DPF supply. Recover the source's connected explanation before selecting its Method contributions.
+
+**When the source methods leave the subject open**, use [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) to develop the common grounds for choosing and revising methods across schools and practices. Give the reader the reasoning from a difficulty to a choice, with access to each specialist operation at the point of use. Explain a shared principle where a practitioner can use and revise it. Follow a change in the principle through each line of reasoning that relies on it. A change confined to a specialist technique can leave the other lines intact.
+
+**When the methods you draw on are themselves methods of synthesis, use [C.39:4.3.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39433---build-and-revise-a-methodological-synthesis) on their work as authors.** For instance, interfield theorizing helps an author propose a relation between two aspects of a phenomenon and derive a question about their connection. In *best fit* framework synthesis, findings that fall outside an initial model can change its categories and their relationships. Taken together, these moves give a framework author something to do when a sound recommendation disappears from a proposed general method. Treat the lost recommendation as a clue to a dependence that the shared explanation leaves out. If more than one revision could recover the recommendation, derive an action on which they disagree and compare their grounds. A direct explanation of the loss can already determine which revision is needed. Put the resulting rule in the pattern whose users need it across cases, and return the specialist technique and its conditions to the field method. Leave competing accounts available when the source material cannot distinguish them. The [account in FPF.Reference:16.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1682---production-and-situated-use-are-different-contributions) follows the change of method in a published study. [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) · [Carroll and colleagues, *“Best fit” framework synthesis: refining the method*](https://doi.org/10.1186/1471-2288-13-37)
 
 When several actions rely on a principle or argument, use B.5.RA to recover its reasons and dependent conclusions; F.0.2 compares those explanations across source ontologies. Reuse an adequate recovered account. Definitions, explanatory principles and empirical claims retain their contribution and status rather than becoming steps merely to enter this Method-development branch.
 

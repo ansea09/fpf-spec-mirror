@@ -6,12 +6,12 @@ section_id: "B.5.FM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__002_problem-frame.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:1 — Problem frame"
-line_start: 50755
-line_end: 50762
+line_start: 50768
+line_end: 50775
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

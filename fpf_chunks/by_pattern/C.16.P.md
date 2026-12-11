@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.P.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
-line_start: 62442
-line_end: 62645
+line_start: 62455
+line_end: 62658
 dependencies:
   - "A.17"
   - "A.18"

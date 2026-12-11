@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.8.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
-line_start: 8536
-line_end: 8874
+line_start: 8549
+line_end: 8887
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -331,7 +331,7 @@ policy mentions one system-role kind
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
 | “The API shall…” as duty-bearer structure | The API label leaves unclear whether the sentence states generic policy or an individual duty, and what entity it concerns. | Recover the referent. For an individual duty, identify the actual System or party and test institution under §4.2. |
-| `CommitmentSubject ::= RoleRef | RoleAssignmentRef | PartyRef` | It merges a kind, relation occurrence, and actual bearer. | Use one actual bearer branch; keep kind and assignment in the rule's grounds. |
+| `CommitmentSubject ::= RoleRef` \| `RoleAssignmentRef` \| `PartyRef` | It merges a kind, relation occurrence, and actual bearer. | Use one actual bearer branch; keep kind and assignment in the rule's grounds. |
 | Optional institution source | A published sentence appears sufficient to create the relation. | Require the applicable rule and its actual instituting basis. |
 | Assignment-as-duty | Staffing becomes obligation. | Treat the assignment only as a rule fact and identify a separate commitment. |
 | Duty-as-responsibility | One deontic relation is treated as ownership. | State the independent responsibility predicate or return `missing-governor`. |

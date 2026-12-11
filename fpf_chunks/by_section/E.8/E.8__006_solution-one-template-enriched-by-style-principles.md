@@ -6,12 +6,12 @@ section_id: "E.8:4"
 section_title: "Solution — One template, enriched by style principles"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__006_solution-one-template-enriched-by-style-principles.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:4 — Solution — One template, enriched by style principles"
-line_start: 103667
-line_end: 104411
+line_start: 103904
+line_end: 104650
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -611,6 +611,8 @@ Make the common claim, its scope and its grounds available in the explanation. I
 If the text calls the example a stricter model, compare the two models for the same inquiry under B.5.MR.
 
 When cases suggest a new general claim, develop and qualify that claim through the relevant subject Method. A constructed instance can demonstrate an operation, a counterexample can defeat a universal claim, and observed cases can contribute empirical evidence; the wider inference retains the grounds appropriate to that use.
+
+**Separate the author’s reasoning from the demonstration.** To develop or assess a method, start from the task before a solution has been chosen. Derive the operations and their limits from what the result depends on. Account for any alternatives or combinations the task leaves open. Why does each proposed step supply what the next choice needs? Where the method separates cases, what permits the division, and can the cases overlap? Recover this argument without using a choice that only the illustration supplies. If it fails, repair the method or its explanation under C.39.GA:4. Then use E.7 to show how a practitioner finds and uses the relevant relations. A reader can need only the application even when the author needs the wider argument to justify teaching it.
 
 Select an example for the contribution it makes: making an unfamiliar relation inspectable, exposing an intermediate operation, distinguishing plausible rules, showing a boundary, or connecting several Methods in use. Work the correspondence between the account and the instance.
 

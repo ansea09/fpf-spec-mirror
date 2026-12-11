@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.19.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
-line_start: 135746
-line_end: 136197
+line_start: 135988
+line_end: 136439
 dependencies:
   - "A.19.SPR"
   - "A.6.P"

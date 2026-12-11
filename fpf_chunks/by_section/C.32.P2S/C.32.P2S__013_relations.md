@@ -6,12 +6,12 @@ section_id: "C.32.P2S:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__013_relations.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:12 — Relations"
-line_start: 81769
-line_end: 81826
+line_start: 81810
+line_end: 81867
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -60,7 +60,7 @@ keywords:
 | --- | --- |
 | `A.22.CGUS` | The P2S unfolding-structure block when problem pressure, structure uncertainty, candidate synthesis, decision linkage, work linkage, and actual-structure feedback must remain inspectable as one constraint-governed unfolding structure. |
 | `E.18.3`, `C.30.TFS-REL`, `E.18`, and `A.3.4` | When architecture pressure concerns transformation-flow or bounded change. |
-| `C.30.ILC`, `C.32.MLAO`, and `B.2` family patterns | When cross-scope, interlevel, interlayer, meta-holon, emergence, or reidentification pressure changes the candidate frame. |
+| `C.30.ILC`, `C.32.MLAO`, and `B.2` family patterns | When a conflict between demands on a part and a whole, between control functions or between other uses changes which candidates to consider. Use the B.2 family for questions of emergence or recognition of a new whole. |
 | `C.32.CONWAY` | When co-synthesis of influence-source and transformed-side architecture content is current. |
 | `C.32.FAIL` | When a recognizable architecture-synthesis failure becomes a repair action. |
 

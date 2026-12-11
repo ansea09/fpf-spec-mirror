@@ -6,12 +6,12 @@ section_id: "F.0.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__005_solution.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:4 — Solution"
-line_start: 127182
-line_end: 127248
+line_start: 127424
+line_end: 127490
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -97,5 +97,5 @@ When the requested result is a new or revised way of working, call the whole und
 
 Carry each result to the scope at which its recipient will use it. A transdisciplinary way of reasoning can guide the work of a single discipline. Identify the conclusion at stake, examine how the field's types and relations warrant it and revisit dependent conclusions when a premise changes. In interdisciplinary work, identify what each field supplies and who needs each result. If a field uses a result from another, establish the correspondence it relies on. A recipient may use independent findings together. Identify the subject, conditions or constraint they must share for that recipient’s conclusion to follow. When two contributions appear to conflict, establish whether they concern the same subject under the same conditions. If the accounts are consistent but the products cannot work together, identifying the incompatibility may answer the inquiry. When the purpose requires joint operation, consider a change to the arrangement or the products and test whether it resolves the incompatibility. If the claims still conflict, identify what further evidence or revised account could resolve the conflict. Carry forward the conclusions whose grounds hold. A discipline supplies the particular means by which those grounds can be obtained or tested. A field method can be complete at this scope before a project selects performers, tools or a schedule. In a project, choose an applicable way and recover the local evidence needed for the next action. Reuse a known way when it suffices. Where several pattern Solutions supply the Method, show how their operations contribute to the outcome. Establish which results feed another operation and which must fit together at the point of use. If a needed result is unavailable, give the affected user an alternative or a way to revisit the choice. This is how a language of patterns expresses a way to act across cases. Use the mantra in C.39.WA:4.3 when an inference changes what the claim concerns, extends it to other cases, or changes which way applies. Name the relation and the grounds for that particular move. C.39.RO:4.2–4.5 develops the grounds for generalizing an operation.
 
-Use C.39 to construct, connect, explain or change ways of obtaining the needed results. E.4.CM applies that general methodological work to a framework author's public account of one composite Method or several independent Methods. Those constructions can use the semantic result returned here; trying a proposed way can expose a missing distinction or reopen source comparison. A sufficient existing Method can be used directly.
+Use C.39 to construct, connect, explain or change ways of obtaining the needed results. E.4.CM applies that general methodological work to a framework author's public account of one composite Method or several independent Methods. Those constructions can use the semantic result returned here; trying a proposed way can expose a missing distinction or reopen source comparison. A sufficient existing Method can be used directly. If a conceptual relation changes what a practitioner can do, [C.39:4.3.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39433---build-and-revise-a-methodological-synthesis) develops a methodological synthesis from that relation and the source methods. A conceptual explanation can also answer the original question in its own right. When the selection of schools or the initial description of the subject may exclude a method that changes the choice, [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) takes the author back to the achievements themselves.
 

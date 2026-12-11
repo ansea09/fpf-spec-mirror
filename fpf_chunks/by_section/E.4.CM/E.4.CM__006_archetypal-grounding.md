@@ -6,12 +6,12 @@ section_id: "E.4.CM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__006_archetypal-grounding.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:5 — Archetypal Grounding"
-line_start: 99650
-line_end: 99727
+line_start: 99883
+line_end: 99962
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -71,7 +71,9 @@ The constructive choice is to identify the identical predicate and input, preser
 
 #### E.4.CM:5.4 - Apply the general studio construction to a framework publication
 
-C.39:5.3 constructs an ordinary studio arrangement without requiring framework authorship: preparation supplies a corrected recording, analysis and viewing use it independently, and an unmet requirement returns the affected connection to method development. Now suppose an author is developing a movement-analysis DPF whose supplied methods already cover recording, editing, analysis and viewing, but whose public text leaves those joins to the reader. This is a constructed framework-authoring case, not a claim that such a DPF is already available.
+How can a framework author teach readers to decide which methods to revise when one result serves several uses? Work back from each use to the conditions on which it relies. Trace the change through those dependencies. Revise what supplies a condition that can no longer be met and preserve uses that still have adequate grounds.
+
+For example, suppose you are developing a movement-analysis DPF. In C.39:5.3, preparation supplies the corrected recording that both analysis and viewing can use independently. Your framework already explains recording, editing, analysis and viewing separately. The missing contribution is how the tolerance for each use guides the choice and revision of the shared preparation method.
 
 **Reuse the general construction.** The author first follows C.39's account. The marker offsets 40, 42 and 45 ms give a constant correction of 42.5 ms and marker residuals −2.5, −0.5 and 2.5 ms. The independent engineer's bound of 40–45 ms throughout the interval, together with the qualified distortion-free editing operation, permits the interval conclusion. Both premises remain explicit. A number alone is not the corrected recording or its professional qualification.
 
@@ -81,13 +83,13 @@ Under that basis, one prepared recording meets analysis at 3 ms and viewing at 8
 
 Prepare that account for publication in the DPF's Architectural Reference, with direct returns from the affected patterns and a short Readme entry. Keep the arithmetic and general change explanation with C.39:5.3/C.39.RO:5.1 and the professional operations with their qualified suppliers. Explain the domain interpretation and receiving conditions in the DPF.
 
-For example, its practical instruction can say: “Obtain the recording's interval qualification; compare its bound separately with each receiving use; pass it to a use only when that use's tolerance is met; develop another preparation for an unmet requirement and retain qualified uses.” The earlier preparation explanation supplies how the qualification is obtained; this paragraph supplies how the receivers use it.
+For example, its practical instruction can say: “Establish a bound on the recording's timing error over the relevant interval. Compare it with the tolerance for each use. Where the bound suffices, use the recording. If the available evidence leaves it open whether the recording meets the tolerance, seek a tighter bound or obtain the missing evidence. If the preparation method cannot meet a tolerance, develop another preparation for that use.” The earlier preparation explanation supplies how the qualification is obtained; this paragraph supplies how the receivers use it.
 
 **Apply the content functions rather than infer a Method from a template.** The construction supplies much of the explanation; applying E.8 and E.11.PFP also exposes a domain-source question that it cannot answer:
 
 | Function | Worked content or remaining authoring question |
 | --- | --- |
-| Problem frame and Problem | A reader must use one prepared recording for receivers with different timing requirements, but the separate method descriptions leave that choice and its prerequisites unclear. |
+| Problem frame and Problem | A reader must use one prepared recording for two purposes with different tolerances for timing error, but the separate method descriptions leave that choice and its prerequisites unclear. |
 | Forces | Sharing preparation saves work; unequal tolerances and interval qualifications limit what can be shared. More elaborate correction may require unavailable support. |
 | Solution | Construct and qualify preparation, apply each receiver's condition, preserve independent branches and return only the failed connection to development. |
 | Archetypal Grounding | Carry the 40/42/45 ms case through correction, both receivers and the change from 3 to 2 ms, with the independent interval and editing premises. |
@@ -99,9 +101,9 @@ For example, its practical instruction can say: “Obtain the recording's interv
 | SoTA-Echoing | Open: which current synchronization and timing-validation method should this studio use for the stated receiving tolerances? Domain sources and a serious alternative to constant post-recording correction have not been compared. The local comparison of joins does not answer this question. |
 | Relations | Distinguish composition within preparation, its enactment in Work, result use by independent Methods and development that changes later preparation. |
 
-To complete the SoTA function, obtain current domain sources for acquisition and synchronization, timing-error validation, and the movement-analysis requirements behind the receiving tolerances. Compare a serious alternative for the same receiving task, equipment and access constraints, and error measures; distinguish supported bounds from stipulated values.
+To complete the SoTA function, obtain current domain sources for acquisition and synchronization, timing-error validation, and how much timing error movement analysis and demonstration viewing can tolerate. Compare a serious alternative for the same receiving task, equipment and access constraints, and error measures; distinguish supported bounds from stipulated values.
 
-Under E.8:11, state the best-known line, the alternative's action-changing defect or the deliberate trade-off, and each source's role and limits. Show how the comparison retains, narrows or changes the preparation, qualification or receiving rule, including the 2 ms return to development. Reopen if a changed source, requirement or observed failure defeats that choice. E.4.CM:11's method-engineering sources do not supply these domain claims.
+Under E.8:11, state the best-known line, the alternative's action-changing defect or the deliberate trade-off, and each source's role and limits. Show how the comparison retains, narrows or changes the preparation, qualification or receiving rule, including the 2 ms return to development. Reopen if a change in the source or tolerance, or an observed failure, undermines that choice. E.4.CM:11's method-engineering sources do not supply these domain claims.
 
 The answers can use connected prose with references to the passages that supply each answer. They do not require twelve new headings in the Architectural Reference. If a separately recognizable recurring difficulty needs a new Method pattern, that pattern uses E.8's canonical body form and receives its own developed Solution and limits. Here the shared account and existing suppliers answer the missing-joins question; pattern creation is not forced by the number of Methods.
 

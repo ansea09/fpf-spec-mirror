@@ -6,12 +6,12 @@ section_id: "C.36.P:5"
 section_title: "Worked Micro-Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.P/C.36.P__007_worked-micro-examples.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
   - "C.36.P:5 — Worked Micro-Examples"
-line_start: 96528
-line_end: 96562
+line_start: 96757
+line_end: 96791
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -89,5 +89,5 @@ If technique names a way of doing work, use `A.3.1 U.Method`. If it names a trai
 
 #### C.36.P:5.4 - "The Scene Became A New Level"
 
-If a music or dance source says a scene, platform circulation, or canon “became a new level”, first recover the claim. Have participants become constituents of a new performing collective, has circulation reached more of the existing groups, or does a model retain fewer distinctions for the same question? Identify the actual composition, coverage or model change and the evidence for it. Wider circulation can itself be the whole claim. Use C.36 for a changed recognition regime, C.18 for an archive relation, G.5 for a selected-set result declaration, G.11 for refresh, and F.17, F.18, or F.9 for term and bridge work. A whole-reidentification or MHT claim uses B.2.P and then B.2 or its System or episteme specialization when current. A feedback-down claim uses B.2.5. A frustration or residual claim uses C.30.ILC for an architecture residual, C.29 for a mathematical lens, and D.3 or D.4 for ethical level conflict or mediation.
+If a music or dance source says a scene, platform circulation, or canon “became a new level”, first recover the claim. Have participants become constituents of a new performing collective, has circulation reached more of the existing groups, or does a model retain fewer distinctions for the same question? Identify the actual composition, coverage or model change and the evidence for it. Wider circulation can itself be the whole claim. Use C.36 for a changed recognition regime, C.18 for an archive relation, G.5 for a selected-set result declaration, G.11 for refresh, and F.17, F.18, or F.9 for term and bridge work. A whole-reidentification or MHT claim uses B.2.P and then B.2 or its System or episteme specialization when current. A feedback-down claim uses B.2.5. A frustration or residual claim uses C.30.ILC for an architecture residual, C.29 for a mathematical lens, and D.3 or D.4 for conflicting ethical claims or mediation.
 

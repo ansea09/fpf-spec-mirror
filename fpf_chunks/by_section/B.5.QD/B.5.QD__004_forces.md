@@ -6,12 +6,12 @@ section_id: "B.5.QD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__004_forces.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:3 — Forces"
-line_start: 51580
-line_end: 51589
+line_start: 51593
+line_end: 51602
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.P.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
-line_start: 45670
-line_end: 45933
+line_start: 45683
+line_end: 45946
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -129,7 +129,7 @@ Retain the source phrase beside the recovered claim and replacement only when th
 | Ordinary capability claim | `A.2.2` and `C.16` | MHT |
 | Function or functioning claim | `A.6.F`, `A.3.4`, `C.30.TFS-REL`, `C.16`, or subject pattern named by value | `U.Emergence` or MHT by wording |
 | Whole-level characteristic or threshold | `C.16` and `A.19` for the characteristic, bearer and criterion; `A.13` for a separate agency or agency-profile question; evidence-use patterns for a needed support or reliance account | new whole by metric alone |
-| Architecture-induced property or residual | `C.30` for the architecture contribution and `A.22` for a selected organization; `C.30.ASV` for a needed structural-view qualification, `C.30.TFS-REL` for a selected transformation-flow structure or network, and `C.30.ILC` for a cross-scope or interlevel residual. Use `C.29` for a remaining mathematical representation, correspondence, transfer or reliance question. | MHT unless B.2 reidentification is recovered |
+| Architecture-induced property or residual | `C.30` for the architecture contribution and `A.22` for a selected organization; `C.30.ASV` for a needed structural-view qualification, `C.30.TFS-REL` for a selected transformation-flow structure or network, and `C.30.ILC` for a residual across scales of a holon or across other scopes. Use `C.29` for a remaining mathematical representation, correspondence, transfer or reliance question. | MHT unless B.2 reidentification is recovered |
 | Selected dependent `U.Structure`, including bounded model use | `A.22`, `A.1.1`, and the patterns for its selected relation occurrences | a holon, acting agent, system part, or new whole named by an MHT claim merely by selection or name |
 | Several changes in one work or flow | `A.3.4` for each independently identified change | a composite transformation, transformation parthood, holonhood, or atomism without a composition governor |
 | Mathematical emergence, scale, coarse-graining, graph, morphism, benchmark, or MSPD expression | Apply the mathematical rule and subject pattern to the recovered claim; an adequate calculation can finish. Use `C.29` for a remaining representation-choice, correspondence, transfer or reliance question. | ontology by mathematical spelling |

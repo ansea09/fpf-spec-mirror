@@ -6,12 +6,12 @@ section_id: "D.1:3"
 section_title: "Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__006_boundaries.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:3 — Boundaries"
-line_start: 97266
-line_end: 97279
+line_start: 97495
+line_end: 97508
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -39,7 +39,7 @@ keywords:
 
 | Question | Subject pattern |
 | --- | --- |
-| Which levels, scopes, holons, interests, responsibilities, methods, work, and consequences are in ethical tension? | `D.3` |
+| Whose interests or responsibilities are in tension, which methods or work are involved, and who bears the consequences? | `D.3` |
 | How should a mapped ethical conflict be mediated, refused, escalated, or used in a decision? | `D.4` |
 | Is a model, metric, policy, publication, or release-bearing claim biased, unfair, or ethically unsafe? | `D.5` |
 | Does the causal fairness claim have the required C.28 evidence value and verdict? | `C.28`, with `D.5` for ethical-audit use |

@@ -6,12 +6,12 @@ section_id: "C.39.WI:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__001_intro.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:intro — Intro"
-line_start: 89061
-line_end: 89065
+line_start: 89290
+line_end: 89294
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

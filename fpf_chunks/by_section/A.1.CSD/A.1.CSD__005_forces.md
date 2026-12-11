@@ -6,12 +6,12 @@ section_id: "A.1.CSD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__005_forces.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:3 — Forces"
-line_start: 3984
-line_end: 3994
+line_start: 3997
+line_end: 4007
 dependencies:
   - "A.1"
   - "A.1.SCR"

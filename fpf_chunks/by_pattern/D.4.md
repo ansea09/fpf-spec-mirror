@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.4.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
-line_start: 97781
-line_end: 97993
+line_start: 98010
+line_end: 98222
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -47,7 +47,7 @@ keywords:
 
 ### D.4:1 - Problem Frame
 
-Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, use one level's value as a trump card, or hide a refusal behind technical language.
+Once an ethical conflict is visible, the next risk is premature closure. A team may declare a compromise before evidence is sufficient, turn an assurance input into ethical permission, grant an organization automatic priority over its members, or hide a refusal behind technical language.
 
 From the conflict account, ask which continuations can be justified and what remains to be established. Use the subject method for any missing basis.
 
@@ -212,7 +212,7 @@ Use a mathematical representation when its operations improve the comparison. Ex
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
 | Decision-ready by map | The account identifies a conflict but gives its recipient no grounds to act. | Trace the consequences of the available choices for those who bear them. Apply the governing commitments and identify who may decide. Give the resulting advice or the authorized decision that answers the request. |
-| Trump-card level | One level's value automatically overrides all others. | Recover the affected sides through D.3 and compare their consequences and value premises through :2.1; a larger scale alone supplies no priority. |
+| Automatic priority | The interests of a whole automatically override those of its constituents. | Recover the affected sides through D.3 and compare their consequences and value premises through :2.1; a larger scale alone supplies no priority. |
 | Unsupported stronger use | A decision or recommendation relies on a claim whose needed support is missing. | Qualify that claim and obtain the required basis for its use, or select a supported narrower continuation through C.11.DUA. An accepted residual does not make the missing claim true. |
 | Permission by assurance | A passed assurance relation is treated as moral authorization. | Keep B.3 assurance and D.4 ethical use distinct. |
 
@@ -237,7 +237,7 @@ For **deciding how much investigation this mediation needs**, **adopt** C.11.DUA
 ### D.4:11 - Relations
 
 - Uses `D.3` to recover the conflict and its sides; identify the description episteme when the receiving use needs that reference.
-- Coordinates with `D.1` and `D.2` when value frame or multilevel entry is incomplete.
+- Coordinates with `D.1` and `D.2` when value frame or the account of who may benefit or bear harm is incomplete.
 - Coordinates with `D.5` when bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance is current.
 - Coordinates with `A.10`, `B.3`, `C.11`, `C.11.DUA`, `C.28`, `C.29`, and `C.30.ILC` when evidence, assurance, choice, inquiry value, causal, mathematical-lens, or architecture-residual questions are current.
 - Uses `B.5.QD.CF` and `C.39` when a conflict over the proposed means calls for another construction; `A.1.CSD` supplies inquiry into a consequential missing party.

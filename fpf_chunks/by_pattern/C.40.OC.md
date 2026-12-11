@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OC.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
-line_start: 92123
-line_end: 92415
+line_start: 92352
+line_end: 92644
 dependencies:
   - "C.11.CRC"
   - "C.16"

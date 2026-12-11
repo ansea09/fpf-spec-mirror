@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 87593
-line_end: 87606
+line_start: 87637
+line_end: 87650
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.39:1 - Problem frame
 
-Use this when you know what result is needed but cannot yet explain an adequate way to obtain it, connect it to another use, or change the way when a relevant condition changes. A diagnostic team may need to explain recurring errors; a recording workshop may need one preparation method to serve movement analysis and demonstration viewing under different timing requirements. “Use AI”, “get a specialist” and “synchronize” name possibilities without supplying the missing actions.
+Use this when you know what result is needed but cannot yet explain an adequate way to obtain it, connect it to another use, or change the way when a relevant condition changes. Begin with what the next practitioner will do with the result. If several practitioners will use it, establish what each can accept and which conditions can be met together. For example, a recording workshop may need one method of preparation for movement analysis and demonstration viewing, each with its own tolerance for timing error. A diagnostic team may need a method for explaining recurring errors. “Use AI”, “get a specialist” and “synchronize” name possibilities without supplying the missing actions.
 
 The working reader is anyone developing a way of acting for a practical use. No framework-author role or pattern format is required. The subject is the obtaining way and the connections needed for that use: how actions, inputs, conditions and support make the result possible. Developing a Method is one use; explaining the relations among independently usable Methods is another. They need not form one composite Method.
 

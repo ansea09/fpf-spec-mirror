@@ -6,12 +6,12 @@ section_id: "B.5.EA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__011_rationale.md"
-commit_sha: "a1ed050288356d765c1c80dc576692cf127b65a8"
+commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:10 — Rationale"
-line_start: 48957
-line_end: 48962
+line_start: 48970
+line_end: 48975
 dependencies:
   - "B.5"
   - "B.5.4"
