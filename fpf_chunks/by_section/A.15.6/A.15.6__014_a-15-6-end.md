@@ -6,12 +6,12 @@ section_id: "A.15.6:End"
 section_title: "A.15.6:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__014_a-15-6-end.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:End — A.15.6:End"
-line_start: 32853
-line_end: 32854
+line_start: 32882
+line_end: 32883
 dependencies:
   - "A.1"
   - "A.1.STM"

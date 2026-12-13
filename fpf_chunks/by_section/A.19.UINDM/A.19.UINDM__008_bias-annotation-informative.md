@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:6"
 section_title: "Bias-Annotation (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__008_bias-annotation-informative.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:6 — Bias-Annotation (informative)"
-line_start: 39750
-line_end: 39760
+line_start: 39779
+line_end: 39789
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"

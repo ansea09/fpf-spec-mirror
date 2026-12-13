@@ -6,12 +6,12 @@ section_id: "A.16.1:17"
 section_title: "Cue-Pack Lineage"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__017_cue-pack-lineage.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:17 — Cue-Pack Lineage"
-line_start: 35708
-line_end: 35717
+line_start: 35737
+line_end: 35746
 dependencies:
   - "A.16"
   - "A.16.0"

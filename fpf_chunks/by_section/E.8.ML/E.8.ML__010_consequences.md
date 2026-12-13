@@ -6,12 +6,12 @@ section_id: "E.8.ML:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__010_consequences.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:9 — Consequences"
-line_start: 105030
-line_end: 105035
+line_start: 105364
+line_end: 105369
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"

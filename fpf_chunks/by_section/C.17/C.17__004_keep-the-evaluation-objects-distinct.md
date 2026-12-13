@@ -6,12 +6,12 @@ section_id: "C.17:2"
 section_title: "Keep the evaluation objects distinct"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__004_keep-the-evaluation-objects-distinct.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:2 — Keep the evaluation objects distinct"
-line_start: 63534
-line_end: 63556
+line_start: 63584
+line_end: 63606
 dependencies:
   - "A.1.1"
   - "A.10"

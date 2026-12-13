@@ -6,12 +6,12 @@ section_id: "G.8:11"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__012_rationale.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:11 — Rationale"
-line_start: 141200
-line_end: 141203
+line_start: 141573
+line_end: 141576
 dependencies:
   - "A.10"
   - "A.21"

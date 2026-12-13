@@ -6,12 +6,12 @@ section_id: "C.40.OI:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__011_rationale.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:10 — Rationale"
-line_start: 92319
-line_end: 92324
+line_start: 92651
+line_end: 92656
 dependencies:
   - "A.15.9"
   - "B.5.PI"

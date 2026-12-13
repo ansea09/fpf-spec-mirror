@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 100960
-line_end: 101549
+line_start: 101292
+line_end: 101881
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -127,7 +127,7 @@ Bring this account back to the proposed repertoire. Show why its grounds select,
 
 A successful application of the selected patterns supplies its bounded evidence, not the unexplained field account. Reuse an adequate current account and qualified source comparison rather than reconstructing them merely for a new edition.
 
-For each promised family of work, follow the decision from the information available before the example chose its units, methods or model. A recurring department-level method and the record of one performance can use the same form. If the reader must choose the relevant wholes and model distinctions, show how to tell whether a change in the receiver's work calls for a different selection. Explain why the original choice still serves when the same range and distinctions suffice. A field rule can already supply the needed choice in a local practice. Its local adoption alone leaves the alternatives admitted by that rule unchanged.
+For each promised family of work, follow the decision from the information available before the example chose its units, methods or model. A recurring method used by a department and the record of one performance can use the same form. If the reader must choose the relevant wholes and model distinctions, show how to tell whether a change in the receiver's work calls for a different selection. Explain why the original choice still serves when the same range and distinctions suffice. A field rule can already supply the needed choice in a local practice. Its local adoption alone leaves the alternatives admitted by that rule unchanged.
 
 Before authoring a new edition, the `E.4.PFAD` architecture answer states:
 
@@ -430,7 +430,7 @@ If the account also claims dated Work or a result relation, identify that claim 
 
 A DPF Suite is a larger DPF describing a composite discipline. Use the accepted E.4:4.2 and E.4.PFAD answer and C.20 to determine the constituent subdisciplines and their frameworks. Recover what those disciplines explain and make possible, and what must be understood or constructed at the encompassing scale. Develop the field account required by :4.0 for that composite subject. Explain the consequential relations among the constituents' knowledge and practices, including any shared distinctions, objects, operations or conditions that their separate accounts do not determine on their own.
 
-Obtain the needed joint construction and return it to the constituents. Show how a changed whole-level condition changes the selection, interpretation or combination of their contributions, and how a constituent result can revise the encompassing explanation. Retain the constituent DPFs' own problem families, grounds, sources, cases, limits and assurance. Explain where one constituent can be used directly and where the composite work needs more; not every application requires every constituent.
+Obtain the needed joint construction and return it to the constituents. Show how a changed condition affecting the whole changes the selection, interpretation or combination of their contributions, and how a constituent result can revise the encompassing explanation. Retain the constituent DPFs' own problem families, grounds, sources, cases, limits and assurance. Explain where one constituent can be used directly and where the composite work needs more; not every application requires every constituent.
 
 Supply separately selectable missing Methods as complete E.8 patterns in their appropriate framework. The Suite account makes the composition understandable; its publication or a list of dependencies does not create that composition.
 

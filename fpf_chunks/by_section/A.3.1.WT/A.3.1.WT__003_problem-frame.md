@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__003_problem-frame.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:1 — Problem Frame"
-line_start: 10954
-line_end: 10959
+line_start: 10961
+line_end: 10966
 dependencies:
   - "A.10"
   - "A.15.1"

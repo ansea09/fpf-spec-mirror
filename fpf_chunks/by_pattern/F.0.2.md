@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
-line_start: 127381
-line_end: 127632
+line_start: 127730
+line_end: 127983
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -128,6 +128,8 @@ An author may use identified claims and provenance from a `G.2` pack as inputs h
 Semantic synthesis and wording restoration both pass through ontology, but they answer different questions. Semantic synthesis forms or revises a cross-source claim. Wording restoration starts from an already current subject claim and repairs a consequential wording use so that the intended entity, relation, claim kind, and admissible action can again be recovered.
 
 A recurring wording failure may supply evidence that a subject distinction is missing or unstable. The system maintaining the affected FPF or DPF edition then uses that evidence in a named content decision. The findings can support a proposed revision. The content decision governs changes to the claim maintained in that edition. A DPF keeps its domain wording entries beside the domain patterns that use them; `E.10.ARCH` supplies the shared restoration method.
+
+When a term suggests the wrong operation, compare a different expression, a different view of the same subject and a proposal to change the ontology (F.18:4.3.2). A source practice may already distinguish the objects correctly. Recover how its practitioners move from one to the other before adding a new kind.
 
 A DPF may need a reliable current domain ontology so practitioners can recognize situations, distinguish Methods and results, and use its solution moves. An author can use F.0.2 to synthesize or revise that ontology as a proposed contribution. Ontology alone is not a DPF: use `E.4` and `E.4.DPF` to connect it to recurring problems, constructive Methods, a usable first cut, evidence practice, access, and maintenance.
 

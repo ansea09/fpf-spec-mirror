@@ -6,12 +6,12 @@ section_id: "C.39.RP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__004_problem.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:2 — Problem"
-line_start: 89735
-line_end: 89740
+line_start: 90067
+line_end: 90072
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

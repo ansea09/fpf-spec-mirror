@@ -6,12 +6,12 @@ section_id: "A.22:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__012_sota-echoing.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:11 — SoTA-Echoing"
-line_start: 42363
-line_end: 42375
+line_start: 42392
+line_end: 42404
 dependencies:
   - "A.1"
   - "A.1.1"

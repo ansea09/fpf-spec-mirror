@@ -6,12 +6,12 @@ section_id: "B.1.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__002_use-this-when.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:0 — Use This When"
-line_start: 43218
-line_end: 43245
+line_start: 43247
+line_end: 43274
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,7 +40,7 @@ keywords:
 
 ### B.1.2:0 - Use This When
 
-Use this pattern when deciding what belongs to a system, where its boundary lies or what an assembly can do requires several independently grounded claims about the same whole: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or whole-level characteristics. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
+Use this pattern when deciding what belongs to a system, where its boundary lies or what an assembly can do requires several independently grounded claims about the same whole: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or characteristics of the whole. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
 
 Typical moments:
 

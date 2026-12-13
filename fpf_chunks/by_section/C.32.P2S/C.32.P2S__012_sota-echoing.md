@@ -6,12 +6,12 @@ section_id: "C.32.P2S:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__012_sota-echoing.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:11 — SoTA-Echoing"
-line_start: 81793
-line_end: 81809
+line_start: 81843
+line_end: 81859
 dependencies:
   - "A.1"
   - "A.1.SCR"

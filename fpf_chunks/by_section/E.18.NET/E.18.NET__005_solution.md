@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 121080
-line_end: 121264
+line_start: 121416
+line_end: 121611
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -205,6 +205,17 @@ Resolve the record ref first, then match `crossFlowRelationRows[]` by the occurr
 `NetworkCrossFlowRelationRowRef` is a reference shape, not a U-kind, episteme, or relation occurrence. Its `U.EpistemeRef` targets the containing record, never the nested row.
 
 #### E.18.NET:4.7 - Keep descriptions, demonstrations, architecture, and Work outside identity
+
+**Which systems do the work, and how do they do it?** For a question spanning several flows, locate the result that connects them. Identify the work that produced it and the work in which it was used. At each end, recover the performer and the method it applied (A.3, A.15). The same connection can matter in two different accounts.
+
+* **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. Establish whether it performed the work, assisted another performer or supplied a resource.
+* **A view of the methods** shows how the result obtained by one method contributes to work by another. Say what the next method uses. It might use a value, a tool or a description from which a practitioner learns how to proceed. Where one method was used to devise another, name the method used and the one devised. To claim that one is a constituent of the other, identify the operation it supplies within that method (B.1.5).
+
+Try replacing the performer while keeping the method, then changing the method while keeping the performer. Can you identify which work supplied the result and what the recipient did with it from the view alone? Return to the work and its participants for any missing link. Several systems can use one method, and one system can use several. A method description can reach a team that never uses the method.
+
+**Which part of the network?** In ordinary discussion name the flows and the relation of interest. For a position within a flow or a portion of that flow, use `FlowPositionRef` or `SubflowRef`, respectively (E.18:5.2b). For a connection across flows, name the result or participant and both positions it connects, keeping any other participants the relation needs (§4.5). Call a group of flows a *member network* when it has been identified as a network in its own right and selected as a member (§4.3). To locate a position exposed through nested members, follow the finite `memberPath[]` in its `ExposedFlowPositionRef` to the flow and its local position. A path in a drawing can help you find any of these. State what the path represents before drawing a conclusion about the work.
+
+For the same use, these can be two views of one network (§4.2). If you say “network of performers” or “network of methods”, say what connects them. A network of performers who can replace one another and a network of methods taught together would express different relations. If you now want to know which systems can substitute for one another, or which methods can be combined in a proposed design, establish the relevant relations for that question. Apply §4.1 again when the selection changes.
 
 Use E.18.2 for a graph, hypergraph, network expression, wiring diagram, category-theory object, tuple, fold, or other mathematical description of the selected network. State what that description preserves and loses. Use E.17 when publishing a rendered graph or another face. Use C.29 when the adequacy of the mathematical lens for its declared use is at issue.
 

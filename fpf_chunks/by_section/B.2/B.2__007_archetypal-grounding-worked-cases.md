@@ -6,12 +6,12 @@ section_id: "B.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 45507
-line_end: 45601
+line_start: 45536
+line_end: 45630
 dependencies:
   - "A.1"
   - "A.10"
@@ -103,7 +103,7 @@ Use `B.2.4` when capability or functioning changes raise a whole-reidentificatio
 
 On the machining order, the lathe cuts the workpiece to the specified profile. The run record identifies the turning Method used on this piece, and measurements before and after the cut establish its change in shape. These facts support both the performed Work and the transformation it produced. A mark found on a clamped piece, without that history, leaves open how it arose. B.2 becomes current when changes in the manufacturing arrangement raise a consequential question about retaining or reidentifying the existing whole.
 
-If the comparison establishes that a new whole is needed, recover the proposed candidate—for example, a production cell with constituents, obtaining coordination and supervision relations, a governed assembly, an objective, a whole-level capability, and its reidentification rule—and show why the earlier arrangement cannot meet the receiving use while retaining its identity.
+If the comparison establishes that a new whole is needed, recover the proposed candidate—for example, a production cell with constituents, obtaining coordination and supervision relations, a governed assembly, an objective, a capability of the whole, and its reidentification rule—and show why the earlier arrangement cannot meet the receiving use while retaining its identity.
 
 A.1 recognition additionally requires the cell's boundary, interfaces, relevant characteristics, and identity-preservation conditions to fit at least one applicable governed construction method or rule under which the cell can remain a constituent of a larger production system.
 

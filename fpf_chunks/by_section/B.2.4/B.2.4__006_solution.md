@@ -6,12 +6,12 @@ section_id: "B.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__006_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:4 — Solution"
-line_start: 46500
-line_end: 46559
+line_start: 46529
+line_end: 46588
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,7 +56,7 @@ Begin by testing whether the facts are already explained under an applicable sub
 | Fact or claim under concern | Subject pattern if sufficient | B.2.4 remains current only when |
 | --- | --- | --- |
 | Capability envelope | `A.2.2` for the capability of a System holder, `C.16` for measured characteristics; `A.10` when a replayable source-to-use account is needed | the envelope and holder facts leave a consequential question about whether the existing whole carries the receiving claim |
-| Function or functioning relation | The pattern for the functioning claim; `A.6.F` for unresolved function-like wording, `A.3.4` for a transformation and `C.16` for a measured characteristic | the obtaining relation and whole-level facts leave a residual new-whole question |
+| Function or functioning relation | The pattern for the functioning claim; `A.6.F` for unresolved function-like wording, `A.3.4` for a transformation and `C.16` for a measured characteristic | the obtaining relation and facts about the whole leave a residual new-whole question |
 | Transformation-flow structure | `E.18` for the selected structure, `A.3.4` for transformations, `C.30.TFS-REL` for bounded architecture use; `C.29` for an unresolved representation-choice, transfer or reliance question | the selected in-life structure leaves a consequential question about which whole can carry the claim |
 | Method relation or method family | `A.3.1` for Method identity, `B.1.5` for composition, `A.15` for role–Method–Work alignment, and `G.5` for registry or selector-facing use; use the pattern for any separately claimed family relation and `C.29` for an unresolved representation-choice, transfer or reliance question | the method facts leave a consequential question about whether the existing whole carries the receiving claim |
 | Method description or procedure text | `A.3.2` and `C.2.1` distinguish the MethodDescription and its episteme identity; use `E.24.PUB` for a publication availability, form or carrier question, `E.17` for a needed reader face of the accepted account, and `C.2.P` for unresolved source-expression or source-to-use wording. Use `A.10` when bounded reliance needs a source-to-use account and `G.6` when a provenance chain must be citable or replayable, preserving each direct relation and its governor | an in-life whole-reidentification question remains after the description is separated |

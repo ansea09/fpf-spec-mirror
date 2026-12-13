@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__005_forces.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:3 — Forces"
-line_start: 10966
-line_end: 10977
+line_start: 10973
+line_end: 10984
 dependencies:
   - "A.10"
   - "A.15.1"

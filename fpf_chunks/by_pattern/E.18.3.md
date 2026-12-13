@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.3.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
-line_start: 120412
-line_end: 120983
+line_start: 120748
+line_end: 121319
 dependencies:
   - "A.10"
   - "A.15"
@@ -296,7 +296,7 @@ Every selected cross-flow relation remains the occurrence whose predicate-defini
 
 A source phrase or graph enters only through an exact source-to-use claim or relation. A separately identified `BoundedModelUseStructure` participates only when the current assertion or use selects it and its organization changes interpretation of that claim; shared wording, adjacency, or a crossing display is evidence of neither model-use qualification nor crossing.
 
-**Positive case.** A four-level build-the-builder demonstration follows one finite member path to an established leaf position, maps it to the same included CGUS locus binding, cites an admitted cross-flow relation-reference episteme, and keeps path slice and tag in one leaf-local row.
+**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. The demonstration takes an established position in that flow, maps it to the same included CGUS locus binding, cites an admitted cross-flow relation-reference episteme, and keeps path slice and tag in one leaf-local row.
 
 **Near miss.** A graph supplies raw positions or an edge label, mixes locator families, duplicates bindings, assigns one tag to the network, or cites a row without endpoint bindings; keep that demonstration provisional or return the missing member, relation, position, or binding.
 

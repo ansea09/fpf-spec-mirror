@@ -6,12 +6,12 @@ section_id: "B.5.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__006_archetypal-grounding.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:5 — Archetypal Grounding"
-line_start: 53147
-line_end: 53192
+line_start: 53195
+line_end: 53240
 dependencies:
   - "A.1.STM"
   - "A.15.11"

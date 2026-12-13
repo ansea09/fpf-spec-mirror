@@ -6,12 +6,12 @@ section_id: "B.5.TU:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 51315
-line_end: 51324
+line_start: 51344
+line_end: 51353
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"

@@ -6,12 +6,12 @@ section_id: "B.5.EA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__001_intro.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:intro — Intro"
-line_start: 48816
-line_end: 48821
+line_start: 48845
+line_end: 48850
 dependencies:
   - "B.5"
   - "B.5.4"

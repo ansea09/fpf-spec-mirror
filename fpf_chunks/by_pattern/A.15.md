@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 29947
-line_end: 30342
+line_start: 29976
+line_end: 30371
 dependencies:
   - "A.10"
   - "A.13"

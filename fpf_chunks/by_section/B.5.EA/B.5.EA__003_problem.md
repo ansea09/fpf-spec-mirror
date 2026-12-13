@@ -6,12 +6,12 @@ section_id: "B.5.EA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__003_problem.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:2 — Problem"
-line_start: 48830
-line_end: 48835
+line_start: 48859
+line_end: 48864
 dependencies:
   - "B.5"
   - "B.5.4"

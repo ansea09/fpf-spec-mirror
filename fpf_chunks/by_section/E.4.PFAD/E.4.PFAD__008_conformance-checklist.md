@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__008_conformance-checklist.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:7 — Conformance Checklist"
-line_start: 100841
-line_end: 100863
+line_start: 101173
+line_end: 101195
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -69,7 +69,7 @@ keywords:
 | CC-PFAD.6 Object boundaries | Answer, acceptance, DRR, authoring Work, Method results, edition, and publication remain distinct. Proposal locators serve discovery. For a programme answer, the exact persisting subjects, any provider System, maintenance relation, accepted commitment, or admitted service state that independently obtains, each bounded inquiry Work occurrence, and each evidence-package edition remain distinct. |
 | CC-PFAD.7 Conditional apparatus | Naming, quality, admission, currentness, and package details appear only when they change the answer or serve a named use. |
 | CC-PFAD.8 Reopen condition | The DRR states what change in field boundary, framework architecture, evidence, or receiving use requires reconsideration. For each framework-edition dependency, it distinguishes a change of the relied-on edition from a material change to a relied-on claim and names the dependent use to reopen. |
-| CC-PFAD.9 DPF Suite decision | A Suite answer establishes the C.20 composite discipline, its constituent subdisciplines and actual coverage before choosing the framework assembly. It separates part-of, specialization and external use; names constituent and whole-level Methods, their current homes and connections; compares independent frameworks and alternative partitions; and states useful consequences and reopen conditions. Suite edition, constituent editions, Reference, publication-series continuity, availability and maintenance remain separately supported claims. |
+| CC-PFAD.9 DPF Suite decision | A Suite answer establishes the C.20 composite discipline, its constituent subdisciplines and actual coverage before choosing the framework assembly. It separates part-of, specialization and external use; names the constituent Methods and the Methods for the whole, their current homes and connections; compares independent frameworks and alternative partitions; and states useful consequences and reopen conditions. Suite edition, constituent editions, Reference, publication-series continuity, availability and maintenance remain separately supported claims. |
 
 
 When audience access, whole cost or shared change can alter the architecture answer, apply :4.1.1: keep the promised result fixed, identify relevant preparation and support, compare an adequate available alternative, and expose the decisive cost or change dependency. This is a conditional substantive comparison, not a required numerical score.

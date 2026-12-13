@@ -6,12 +6,12 @@ section_id: "C.42:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__011_architectural-rationale.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:10 — Architectural Rationale"
-line_start: 96046
-line_end: 96055
+line_start: 96378
+line_end: 96387
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

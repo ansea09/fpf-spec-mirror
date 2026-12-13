@@ -6,12 +6,12 @@ section_id: "A.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__011_consequences.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:9 — Consequences"
-line_start: 2908
-line_end: 2923
+line_start: 2914
+line_end: 2929
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -47,6 +47,6 @@ Positive consequences:
 Costs:
 
 - Practitioners pay the cost of replacing umbrella uses of "system", "boundary", "interaction", "level", "emergence", and "collection" with governed claims.
-- A reviewable holon-recognition claim states the constituents, construction, reidentification, larger-assembly compatibility, whole-level characteristic, admitted kind, and subject pattern on which it relies.
+- A reviewable holon-recognition claim states the constituents, construction, reidentification, larger-assembly compatibility, characteristic of the whole, admitted kind, and subject pattern on which it relies.
 - Some familiar sentences need repair: "the document decided" becomes a claim about the deciding `U.System`, the direct decision relation or admitted Work, and an episteme or publication. A Work claim requires the A.13 performer core even when a short account leaves it recoverable rather than restating it; an ordinary direct decision or change account stays with its subject pattern.
 

@@ -6,12 +6,12 @@ section_id: "D.2:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__012_consequences.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:7 — Consequences"
-line_start: 97722
-line_end: 97725
+line_start: 98054
+line_end: 98057
 dependencies:
   - "A.1"
   - "A.15"

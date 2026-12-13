@@ -6,12 +6,12 @@ section_id: "B.5.FM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__013_relations.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:12 — Relations"
-line_start: 51012
-line_end: 51021
+line_start: 51041
+line_end: 51050
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

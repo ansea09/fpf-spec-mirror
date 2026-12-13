@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 89290
-line_end: 89696
+line_start: 89622
+line_end: 90028
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

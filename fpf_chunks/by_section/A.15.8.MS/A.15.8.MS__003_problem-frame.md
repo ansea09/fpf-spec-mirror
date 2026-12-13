@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__003_problem-frame.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:1 — Problem Frame"
-line_start: 33386
-line_end: 33391
+line_start: 33415
+line_end: 33420
 dependencies:
   - "A.15.8"
   - "A.19"

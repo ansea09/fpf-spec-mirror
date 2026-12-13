@@ -6,12 +6,12 @@ section_id: "F.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__006_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:4 — Solution"
-line_start: 133881
-line_end: 133895
+line_start: 134232
+line_end: 134248
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -50,6 +50,8 @@ keywords:
 ---
 
 ### F.17:4 - Solution
+
+When a choice of words also changed what practitioners follow, preserve the reason for that choice with the naming decision (F.18:4.3.2). Give the reader a way back to each view and to the work that connects them. Two views of a single subject may name different things.
 
 Recover the naming objects needed for the declared reuse, then constitute a row only when its separate gate is met:
 

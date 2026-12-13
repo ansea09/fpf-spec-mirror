@@ -6,12 +6,12 @@ section_id: "E.11:4"
 section_title: "Solution - Give Each Entry Publication Unit One Job"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__005_solution-give-each-entry-publication-unit-one-job.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:4 — Solution - Give Each Entry Publication Unit One Job"
-line_start: 110263
-line_end: 110757
+line_start: 110597
+line_end: 111091
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -58,7 +58,7 @@ E.11 still tells the reader how to state the practical question, obtain a first 
 
 Use `E.11.DSG` for the full architectural reference of a framework, Suite or FPF Library and its useful question-led entries. The account explains the whole's architecture and reasons; an entry starts with a recognizable situation and returns to the full Methods, available results, evidence or a statement of what is missing.
 
-For a Suite, distinguish constituent subdisciplines from outside suppliers. Embed the framework account in an all-in-one publication; a Suite or Library account can have its own carrier at that assembly level. These are applications of the same explanatory function, not additional frameworks or necessarily independent product series.
+For a Suite, distinguish constituent subdisciplines from outside suppliers. Embed the framework account in an all-in-one publication; a Suite or Library account can have its own carrier for that whole. These are applications of the same explanatory function, not additional frameworks or necessarily independent product series.
 
 A known sufficient contribution remains directly usable; an absent or stale account limits its explanatory route. `E.11.PFP` governs framework publication form.
 

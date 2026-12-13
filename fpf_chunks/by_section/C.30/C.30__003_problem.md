@@ -6,12 +6,12 @@ section_id: "C.30:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__003_problem.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:2 — Problem"
-line_start: 75157
-line_end: 75179
+line_start: 75207
+line_end: 75229
 dependencies:
   - "A.1"
   - "A.10"

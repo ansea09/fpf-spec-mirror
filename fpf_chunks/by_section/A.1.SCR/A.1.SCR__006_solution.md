@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 3712
-line_end: 3815
+line_start: 3718
+line_end: 3821
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -68,7 +68,7 @@ When the decision still depends on systemhood, recover all six A.1 constructive 
 | Constituents | Which entities actually constitute it rather than merely being nearby, listed, sampled, or described with it? |
 | Constructive part relations and assembly | Which obtaining part relations and assembly make these constituents this whole? |
 | Reidentification rule | Which changes preserve it, and which replacement, disassembly, completion, or termination ends it? |
-| Composition-grounded whole-level characteristic | Which characteristic follows from the actual assembly rather than from a label, plan, measurement, or one constituent? |
+| Composition-grounded characteristic of the whole | Which characteristic follows from the actual assembly rather than from a label, plan, measurement, or one constituent? |
 | Possible participation in a larger constructive assembly | Which boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy the applicable governed construction rule? |
 
 Then apply the already admitted `U.System` condition: the whole is physically embodied and has an organization of constituents and interactions through which it can causally participate in Work or transformation while preserving identity.

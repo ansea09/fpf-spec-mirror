@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__006_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:4 — Solution"
-line_start: 57479
-line_end: 57616
+line_start: 57527
+line_end: 57666
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -181,4 +181,6 @@ The source distinctions below help identify what an expression is being used to 
 - e-graphs and monoidal rewriting represent equivalence and composition; inspect that relation before treating an edge or rewrite as execution order.
 
 Use the distinction relevant to the case to recover the object or claim, then apply its subject pattern.
+
+If the issue is a *paradigm of thinking*, recover the choices open to the agent before the answer was known. What did the agent try to construct, and what grounds led them to accept it or to look elsewhere? The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
 

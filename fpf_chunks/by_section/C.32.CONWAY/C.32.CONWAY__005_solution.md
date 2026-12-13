@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__005_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:4 — Solution"
-line_start: 82802
-line_end: 82898
+line_start: 82852
+line_end: 82948
 dependencies:
   - "A.10"
   - "A.12"
@@ -52,7 +52,7 @@ Begin with the source-side pressure and candidate changes, using the local frame
 #### C.32.CONWAY:4.1 - Keep acting, influence, and correspondence facts separate
 
 1. **Name the domain action and changed referent.** Identify `changedReferentRef` independently. Add `actualTransformationRef` only when A.3.4 independently admits one bounded change of that same continuing referent; keep actor-side and Work-to-change relations under their subject patterns. Architecture influence identifies none of those facts.
-2. **Add acting and performance facts only when claimed.** Every precise performer is one exact `U.System` recovered through A.13. Claimed performance requires one exact dated `U.Work` independently admitted through A.15.1 and the exact actor-side or Work-to-change relation needed by the claim. When this frame or its receiving use consumes precise assignment-bound attribution, separately represent the same obtaining A.13 assignment and its declared A.2.1 species, and test F.6 `performedUnderAssignment(W, RA)`; then compare `S` with `RA.HolderSystemSlot`. F.6 identifies neither assignment nor performer, and missing or failed F.6 attribution alone leaves the Work intact while its independent A.13/A.15.1 grounds hold. Use A.15.1 `CC-A15.1-17` when several systems jointly perform the top-level Work or when the use instead needs a parent Work with separately performed child occurrences.
+2. **Add acting and performance facts only when claimed.** Every precise performer is one exact `U.System` recovered through A.13. Claimed performance requires one exact dated `U.Work` independently admitted through A.15.1 and the exact actor-side or Work-to-change relation needed by the claim. When this frame or its receiving use consumes precise assignment-bound attribution, separately represent the same obtaining A.13 assignment and its declared A.2.1 species, and test F.6 `performedUnderAssignment(W, RA)`; then compare `S` with `RA.HolderSystemSlot`. F.6 identifies neither assignment nor performer, and missing or failed F.6 attribution alone leaves the Work intact while its independent A.13/A.15.1 grounds hold. Use A.15.1 `CC-A15.1-17` when several systems jointly perform one Work occurrence or when the use instead needs a Work occurrence with separately performed constituent occurrences.
 3. **Name every influence source by kind.** Architecture, selected structure, Work, communication, constraint, and candidate-synthesis results retain their kinds and direct influence relations. Influence alone supplies no system identity, system-role kind or assignment, Work, performer status, changed-referent identity, or transformation participation.
 4. **Select one architecture pair.** For an exact row, name one obtaining influence-source C.30 `ArchitectureRelation` and one obtaining transformed-side C.30 `ArchitectureRelation`, with each exact holon and selected-`U.Structure` participant. Their architecture-bearing holons may differ from every acting system. Record equality only when independent actor and architecture-bearer facts establish it. If either side is only candidate, required, desired, or expected, keep its exact `ArchitectureClaim` and the pair in the synthesis frame; do not assert an exact pair row.
 5. **Map only structures and characteristics that change the candidate.** Use the available source-side and transformed-side structures, intended gain and known loss. For an unexplained dependency, use :4.1.1 to recover its operative condition or a discriminating inquiry. Include a window or source return when the use depends on it. A comparison relies on its relevant bound C.32.ACS criteria and any declared C.25 slots; earlier candidate construction can retain provisional heads.

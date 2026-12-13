@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.14.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
-line_start: 29563
-line_end: 29946
+line_start: 29592
+line_end: 29975
 dependencies:
   - "A.1"
   - "A.15"

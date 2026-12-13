@@ -6,12 +6,12 @@ section_id: "C.36.MC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__001_intro.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:intro — Intro"
-line_start: 97023
-line_end: 97029
+line_start: 97355
+line_end: 97361
 dependencies:
   - "A.15.1"
   - "A.3.1"

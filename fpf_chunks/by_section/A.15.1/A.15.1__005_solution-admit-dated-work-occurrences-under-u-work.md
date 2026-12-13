@@ -6,12 +6,12 @@ section_id: "A.15.1:4"
 section_title: "Solution — admit dated Work occurrences under U.Work"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__005_solution-admit-dated-work-occurrences-under-u-work.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:4 — Solution — admit dated Work occurrences under U.Work"
-line_start: 30410
-line_end: 30564
+line_start: 30439
+line_end: 30593
 dependencies:
   - "A.1"
   - "A.10"
@@ -81,7 +81,7 @@ Do not infer agency from systemhood, acting eligibility, an actor-like product n
 
 On admission, state the obtaining `enactsMethod` and containing-System relations. A.15.1 neither assumes nor requires F.6 `performedUnderAssignment` to establish `W : U.Work`.
 
-**From candidate facts to typed claims.** A.1:4.1 permits reference to the independently identified occurrence as a `U.Entity` while its Work membership is unsettled. Use A.1:4.2 for the six common constructive components of that same occurrence. In addition to identifying the candidate, recover its constituents, constructive part relations and assembly, reidentification rule, composition-grounded whole-level characteristic, and possible participation in a larger constructive assembly, under that pattern's conditions.
+**From candidate facts to typed claims.** A.1:4.1 permits reference to the independently identified occurrence as a `U.Entity` while its Work membership is unsettled. Use A.1:4.2 for the six common constructive components of that same occurrence. In addition to identifying the candidate, recover its constituents, constructive part relations and assembly, reidentification rule, composition-grounded characteristic of the whole, and possible participation in a larger constructive assembly, under that pattern's conditions.
 
 Recover the facts required by each constructive part predicate and assembly rule. Make a resulting Work-typed part assertion after the participating Work individuals have been admitted. Where those facts cannot be established independently of the proposed Work classification, leave the common premise unresolved. Reuse an established common-criterion result when its candidate and grounds are unchanged. Combine these construction premises with the Work-specific factual premises in §§4.0–4.1.
 
@@ -155,7 +155,7 @@ When a separate assertion or description episteme describes one Work occurrence,
 
 Report the fit, mismatch or named unresolved premise; stop when that answer suffices for the receiving decision. If a selected continuation still requires a positive fit, obtain the missing basis or arrange a permitted way to supply the required contribution, as the unresolved premise or failed test warrants; recheck the affected fit after any selected action. Before entry, use A.15.5's actual readiness criterion, including any allowed gap. During Work, use A.15.7 to choose a supported continuation or stop under the domain Method. When loss or replacement of a performer or support makes the configuration uncertain, A.15.8 identifies and tests the relation to repair. Preserve independently grounded performance history, and recheck any Work-admission premise that the finding also challenges.
 
-**Example.** The department in A.2.2:6.3 can close books for eight legal entities under IFRS with ERP v12, at least six qualified staff and a duration below five business days. In a constructed variation, reconciliation and consolidation are assigned to different performers, and the Method requires each performer to detect duplicate entries. Compare each performer's qualified ability with its contribution's requirement and with the Method's shared duplicate-detection condition. Losing the sole consolidation specialist leaves that contribution unsupported even if reconciliation is finished. Recover qualified support or revise the continuation under the Method's limits, and recheck the affected individual and department-level claims.
+**Example.** The department in A.2.2:6.3 can close books for eight legal entities under IFRS with ERP v12, at least six qualified staff and a duration below five business days. In a constructed variation, reconciliation and consolidation are assigned to different performers, and the Method requires each performer to detect duplicate entries. Compare each performer's qualified ability with its contribution's requirement and with the Method's shared duplicate-detection condition. Losing the sole consolidation specialist leaves that contribution unsupported even if reconciliation is finished. Recover qualified support or revise the continuation under the Method's limits, and recheck the affected claims about individuals and claims about the department.
 
 #### A.15.1:4.3 - Clear distinctions in a Work claim
 

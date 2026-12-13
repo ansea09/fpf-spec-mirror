@@ -6,12 +6,12 @@ section_id: "B.1.5:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__007_bias-annotation.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:6 — Bias-Annotation"
-line_start: 44364
-line_end: 44375
+line_start: 44393
+line_end: 44404
 dependencies:
   - "A.1"
   - "A.15"
@@ -62,7 +62,7 @@ keywords:
 The following risks concern cross-domain order-sensitive composition of already identified `U.Method` values. B.1.5 does not cover sole-Method identification, description-only organization, dated Work decomposition, structural mereology, or transformation composition without a governor.
 
 - **Gov:** each `methodPartOf` occurrence and each other whole-forming claim stays with its governor; a named receiver changes how much of the boundary account must be stated or published, not whether a world-side fact obtains.
-- **Arch:** the whole is qualified from part Methods and construction facts; order aggregation, a selected A.22 Structure, and a separate higher-level reidentification claim remain distinct architectural objects.
+- **Arch:** the whole is qualified from part Methods and construction facts; order aggregation, a selected A.22 Structure, and a separate claim about the identity of the whole remain distinct architectural objects.
 - **Onto/Epist:** Methods and obtaining relation occurrences remain distinct from MethodDescription claims, boundary-account presentation, carriers, publication Work, and publication occurrences.
 - **Prag:** ordinary use may stop at local claims; reusable definitions, relation kinds, declarations, publication, and assurance are added only when a named receiving use needs them.
 - **Did:** the manufacturing, emergency-intake, learned-pipeline, evidence-synthesis, and performance slices show positive composition, useful non-composite stopping results, and the difference between order and simultaneous contribution across domains.

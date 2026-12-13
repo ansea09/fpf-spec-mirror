@@ -6,12 +6,12 @@ section_id: "C.39:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__006_archetypal-grounding.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:5 — Archetypal Grounding"
-line_start: 87816
-line_end: 87888
+line_start: 88018
+line_end: 88165
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -103,4 +103,79 @@ The author has constructed an instruction and shown its conditional application.
 
 **Change one receiving condition.** Tighten movement analysis to 2 ms as in section 5.3. The 2.5 ms bound remains correct, but it no longer supports that use; the 5 ms span of the marker offsets rules out meeting 2 ms with any constant correction. Reopen the analysis proposal and develop another warranted preparation or explain why the method cannot yet supply a recording within the new tolerance. Viewing at 8 ms remains qualified under its unchanged conditions. The proposal–criticism–revision Method also remains available for examining the replacement. If a changed calibration instead undermined the shared interval bound, reconsider both receiving uses that relied on it. Whether the uses are independent depends on what each relies on, not on their different names.
 
+
+#### C.39:5.5 - Derive an operation from what would justify the result
+
+**Example of building a relation into an action.** A maker wants two lengths of ribbon to match within a small tolerance. Their common length can be anywhere in a much wider interval. A small error in either of two separate cuts can spoil the match. What change would leave it intact? Moving both cuts the same distance. That suggests a single operation that moves both cut positions together. Align the starting edges, hold the ribbons together without stretching them and cut across both at once. The common start and common cut secure the match to the accuracy of alignment, holding and cutting. Leave room for error at both ends of the allowed interval. If one ribbon contracts on release, compare the relaxed lengths and reconsider how to hold or compensate for the stretch.
+
+**Why link the cuts?** Suppose the maker wants to allow both a short pair and a long pair. The two lengths differ by more than the matching tolerance. Any rule that allows each strip its two lengths independently also allows a short strip with a long one. If the maker needs only one pair of a preset length, separate cuts to a sufficiently tight tolerance could do. To let the length vary freely from pair to pair, the maker can leave the choice open and link the cuts.
+
+**The same example, from the description to the work.** The maker describes the method in words and then draws it. A drawing with a start line and a cut line for each strip could invite four independent settings. A single start guide for both strips and one cut through both convey what the method relies on. Watch the maker use the guide. If one strip slips, the drawing can be accurate and the work can still miss the tolerance. Changing the drawing helps someone recover the method. Keeping the strips aligned during the cut calls for a way of holding them together.
+
+**What carries over.** Ask what the method secures by construction, how its representation communicates that choice and what the performer has to maintain during the work. A failure at any of these points can spoil the same result. To choose a repair, establish where the relation was lost.
+
+**Example of predicting what I will try and deciding how to prepare.** Two ways of devising methods could have led me to the common cut. Do I usually look first for an operation that will act on both strips together? Or do I start by working out how far apart the finished lengths could be?
+
+I need a change that leaves the common cut available but puts my reason for trusting it in doubt. Suppose the new cutter feeds both strips under tension, and the materials stretch differently. On the first account I would try to align the strips as they enter the cutter. On the second I would estimate the mismatch after release even with perfect alignment. My first sketches and trials could help distinguish these accounts even if both led me to change the feed.
+
+**How the same comparison helps me prepare.** When choosing where to align the strips, I can ask *when will the lengths be compared?* For a match after release, I need to allow for how the materials recover. If I have the measurements, I can put the stretched and relaxed lengths side by side in my sketch. Otherwise I could try the feed on offcuts. If the difference would spoil the match, could I change the feed to support the strips without tension or work out a separate allowance for each?
+
+**What carries over.** Vary what makes your usual operation reliable while leaving it available. Use that change to predict what you will notice and to decide what you want to be able to tell in time to reconsider.
+
+**Example of a choice that shapes both invention and judgement.** Suppose the maker has tried several ways to hold the ribbons. All rely on cutting both at once. Now the first strip has to leave before the second arrives. The maker’s table already has a stop that locks at a chosen distance from the cutting line.
+
+The common cut helped the maker match the finished lengths. What could stay the same across two separate cuts? The distance from the stop to the cutting line. Lock the stop, place each strip against it in turn and cut at the same setting. The old argument about moving both cuts together leaves open how well this will work.
+
+How far can each relaxed length depart from that setting? Allow for movement of the stop, placement, cutting and changes on release. If each departure is at most half the matching tolerance, even errors in opposite directions leave the lengths within tolerance of one another. If that bound is too hard to meet, how far apart can the two errors be? A shift common to both cancels in the difference. It still matters for keeping both lengths inside the allowed interval.
+
+**What carries over.** The common cut was both the starting point for every design and the maker’s reason to trust the match. Accepting only designs justified by a common cut would rule out separate cuts before the maker even checked the errors. A new argument about errors would leave the maker just as stuck if every design still called for cutting both at once. The change in delivery gave the maker a reason to revisit both choices. The equipment was there all along.
+
+**Example of choosing how to reason before choosing a setting.** Suppose the maker wants any two strips in a batch to match. Leave the stop setting open. Express each strip’s relaxed length as the stop setting plus its deviation from that setting. Subtract one length from another. The common setting cancels, as does any change in deviation common to both strips. How far apart can the deviations be at each setting? For example, suppose one strip contracts by 1% of the cut length on release and another by 2%. If both cuts follow the setting exactly, doubling it doubles the mismatch. Does that ever put the pair outside tolerance? If every pair stays within tolerance throughout the available range, the maker can choose the setting on other grounds, including how long the strips need to be.
+
+**Which checks could the maker leave out?** Suppose the maker allows a difference of at most 2 mm between any two relaxed lengths. Each strip is within 2 mm of a sample strip. One could be 2 mm shorter than the sample and another 2 mm longer. They would be 4 mm apart. The maker needs to know how far apart any two lengths can be. For an existing batch with known lengths, compare the longest with the shortest. Every other pair differs by at most that much.
+
+**What carries over.** By leaving a choice open you can discover which effects cancel and which still need investigation. Ask what would make a decision fail even after all your proposed checks passed. That failure can tell you what to compare instead. Here the maker can check a batch by its extremes. To rely on the cutting method for future batches, the maker still needs grounds for bounding the spread of the lengths it will produce.
+
+**Example of inventing an operation from a recurring difficulty.** I need to present a two-sided sign with a specified face towards the audience. Before the curtain rises I can move the sign between the stage and a storage bay, and I can turn it half a turn at either end. I know where the sign is. My only view of its face comes from a camera on stage. It sometimes gives a clear view but can remain dark throughout the preparation. Moving the sign between the two places preserves its orientation.
+
+With a clear view I know whether to turn the sign. What could keep me from finishing on time? I could still be in doubt on stage or in doubt in the bay. A half turn exchanges the two possible orientations. A trip changes where I am in doubt. Every action can leave me in one of these two situations, however often I try.
+
+**Where could I end the uncertainty?** Suppose I have room to change the mechanism in the bay. What moves with the sign as it turns? Its mounting shaft. I could fit a peg to the shaft so that it passes on the left as the sign enters the bay with the required face towards the audience. With the other face towards the audience it passes on the right. Put a switch on each side and have the peg light the corresponding lamp. Whichever lamp lights, I know how to finish. Return the sign to the stage and give it a half turn there if needed.
+
+**Could the trip itself put the sign the right way round?** The two starting orientations call for different turns but the same final orientation. Where could I apply a force in one case only? The peg passes on the right only when the sign needs turning. Try a guide there that engages the peg, turns the shaft half a turn and releases it as the sign seats in the bay. A catch holds the sign in the desired position for the return trip. With either design, check the mounting while you can see the sign. Try both orientations. Does each lamp identify the face correctly? With the guide fitted instead, does the peg pass freely on the left and complete the turn on the right? Check that the sign keeps its orientation on the trip back. If the sign starts in the bay, allow for taking it out first. With the lamps, I may need time for three trips and a half turn.
+
+**What carries over.** Work back from what you need to achieve after an action. The same difference can guide a choice or produce the desired change directly. Check which facts you will still need afterwards. For example, if I also have to report the original orientation, I could record which switch the peg trips on first entry before the guide turns the sign. For that to work I would leave the sign unturned until then.
+
+**Example of designing an action that can serve as preparation or repair.** I want to flip a data bit and restore a second bit, the work bit, to its starting value. I cannot read either bit. My only command A flips both. If I use A once, a second flip of the work bit alone would restore it. The hardware lets me add a pulse that flips the work bit at just one setting of a control bit and does nothing at the other setting. I can send the pulse at either setting. How could I make sure it takes effect exactly once?
+
+Try sending the pulse once before A and once after. What changes predictably between those two occasions? A flips the data bit. Use that bit as the control. If the pulse acts at zero, it must do nothing at one. Check the other starting value. It calls for the very same setting. I wire the new command B to flip the work bit when the data bit is zero. B leaves the data bit alone.
+
+* If the data bit starts at zero, B can prepare the work bit. A then restores it. A final B has no effect.
+* If it starts at one, the first B has no effect. A flips both bits. Now B repairs the work bit.
+
+I can always send **B then A then B**. With these two commands I need all three sends for a fixed sequence. To flip the data bit in two sends I would have to use A once. The one remaining B would miss one of the two starting values whichever order I chose. Knowing the starting data bit would let me choose between **B then A** and **A then B** and save one send. If another operation needs the original work bit after **every** command, I cannot use A at all. Starting with the original value, each use of A would change it. I could change the equipment or check whether the other operation can wait.
+
+**Variation on the example.** Suppose the only control available for B is a dial with three positions. A still flips both bits and also advances the dial from 1 to 2, 2 to 3 or 3 to 1. B flips the work bit at one position of my choice, fixed when I build the tool. It leaves the dial and the data bit alone. I cannot see the starting position, which could be any of the three. If I wire B to act at 1, a turn from 2 to 3 defeats B, A, B. Whichever position I choose, one possible turn misses it.
+
+How can I make sure B gets its chance? Take the dial through a full turn, sending B once at each position. Exactly one B will take effect. Three repetitions of **B then A** give me three flips of the data bit and four flips of the work bit. The data bit changes, the work bit returns to its original value and the dial comes back to where it started.
+
+**Back to method design.** You can use a predictable change in one property to control the effect of another action. An apparent need to change the tool can disappear when you vary the sequence. To invent the action, derive the response you need before looking for something that could produce it. Writing out the changes side by side may help you notice the property. Did you use the property to devise the operation, or did you first try sequences and then use the property to explain a success? To investigate a change of paradigm, follow what you try and how you justify your choices while the answer is still open on other tasks too.
+
+**Example of varying an explanation while preserving the evidence.** In two groups of three voters, the same chair took part in both votes. The other voters were different. Each person could vote either way, independently of the other voters and of any previous vote. Both groups recorded two votes in favour. Did the chair vote in favour at least once?
+
+You can reason this out without writing anything down. The totals are the observations to preserve. Whose votes they count is open. First give both favourable votes in each group to the other voters. Now exchange the chair’s vote with one favourable vote in just one group. Both histories fit the observations, and the answer changes.
+
+**Another way to reason in the same example.** Suppose you want a method for any number of such groups of any size, each including the chair. What is the greatest support a group can record if the chair never votes in favour? One less than its size. If any group voted unanimously in favour, the chair voted in favour at least once. If no one voted in favour in any group, the chair never did. In every other case the remaining voters can supply all the favourable votes in every group, and there is at least one vote to exchange with the chair’s. Freedom to vote anew makes these assignments possible together. If one vote binds several occasions, check that freedom again.
+
+**What carries over.** One method constructs rival accounts for a given report. The other derives a limit under one answer, then uses the rival accounts to establish exactly where the evidence runs out. The second line of reasoning tells you where to use the first. Finding both on this task gives you two methods to try elsewhere. To tell whether someone habitually generates methods in either way, you would need to see how they tackle other questions while the choice is open.
+
+**Example of a choice left open by a few words.** In my notebook I wrote “Find one setting that fits both observations.” The only values listed are 2 and 4. According to the instrument model, exactly the settings from 1 through 3 agree with the first observation and those from 3 through 5 with the second.
+
+What did I mean by *find*? If 2 and 4 are the only settings the instrument offers, the list is complete. Neither fits both observations. If I listed only the settings tried so far and am free to choose any setting from 1 through 5, I can derive a new candidate. To fit the second observation I need at least 3. To fit the first I need at most 3. The common value 3 fits both.
+
+**What did I take for granted when writing the note?** I could check how I obtained the list. Did I copy every setting from the instrument or just the entries in a trial log? What did the performer do with the note?
+
+Suppose the instrument takes any value from 1 through 5 and the task lets the performer choose any of them. The performer knows both facts. Will they treat the list as exhaustive or simply check familiar choices first? The two tests could be identical. Once both fail, the first approach leads to stopping. The second leaves room to derive a new setting. A task confined to the two listed settings would give the performer a reason to stop either way.
+
+**Back to the method.** Under what circumstances does the familiar operation settle the question? One successful test can establish that a suitable choice exists. To rule out every choice by testing a list, first establish that the list covers them all. That gives me an occasion to reconsider, just before I conclude that nothing works. In my notes I can distinguish the settings I tried, the ones the instrument offers and the ones the task allows. If I already recognize the need to devise another candidate but cannot derive it, I can practise combining bounds. To see which change helps, try the same reasoning on unfamiliar work.
 

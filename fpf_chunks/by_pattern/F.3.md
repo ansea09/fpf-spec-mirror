@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.3.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
-line_start: 128669
-line_end: 128927
+line_start: 129020
+line_end: 129278
 dependencies:
   - "A.11"
   - "A.7"

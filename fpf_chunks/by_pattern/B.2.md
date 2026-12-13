@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
-line_start: 45278
-line_end: 45682
+line_start: 45307
+line_end: 45711
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,7 +74,7 @@ Typical moments:
 **Not this pattern when.**
 
 - If the claim is ordinary part-whole construction, use `B.1`, `A.14`, and `C.13`.
-- If the claim is a whole-level characteristic change, use `C.16` and the measurement or evaluation pattern.
+- If the claim is a change in a characteristic of the whole, use `C.16` and the measurement or evaluation pattern.
 - If the claim is capability without whole reidentification, use the capability and characteristic patterns.
 - If the claim is transformation or work, use `A.3.4` for the change and `A.15.1` for the Work; use `A.12` when the acting side needs recovery and `A.15` when alignment across the neighboring objects is the question.
 - If the claim is only wording repair for emergence-family language, use `B.2.P` first.
@@ -82,7 +82,7 @@ Typical moments:
 
 ### B.2:1 - Problem Frame
 
-A Meta-Holon Transition is a whole-reidentification claim about a holon recognized through A.1 construction, identity, part relations, whole-level characteristics, and a kind-specific pattern.
+A Meta-Holon Transition is a whole-reidentification claim about a holon recognized through A.1 construction, identity, part relations, characteristics of the whole, and a kind-specific pattern.
 
 The B.2 comparison determines whether the receiving use can continue with the old whole or requires a newly identified whole; retain the old whole when its identity rule accommodates the change and it meets that use. The candidate new whole can be recognized as a `U.System`, `U.Episteme`, `U.Method`, `U.Work`, `U.Discipline`, or another holon kind only after `E.24.UK` has admitted that public kind and the candidate satisfies A.1 plus the kind-specific criterion.
 
@@ -331,7 +331,7 @@ Use `B.2.4` when capability or functioning changes raise a whole-reidentificatio
 
 On the machining order, the lathe cuts the workpiece to the specified profile. The run record identifies the turning Method used on this piece, and measurements before and after the cut establish its change in shape. These facts support both the performed Work and the transformation it produced. A mark found on a clamped piece, without that history, leaves open how it arose. B.2 becomes current when changes in the manufacturing arrangement raise a consequential question about retaining or reidentifying the existing whole.
 
-If the comparison establishes that a new whole is needed, recover the proposed candidate—for example, a production cell with constituents, obtaining coordination and supervision relations, a governed assembly, an objective, a whole-level capability, and its reidentification rule—and show why the earlier arrangement cannot meet the receiving use while retaining its identity.
+If the comparison establishes that a new whole is needed, recover the proposed candidate—for example, a production cell with constituents, obtaining coordination and supervision relations, a governed assembly, an objective, a capability of the whole, and its reidentification rule—and show why the earlier arrangement cannot meet the receiving use while retaining its identity.
 
 A.1 recognition additionally requires the cell's boundary, interfaces, relevant characteristics, and identity-preservation conditions to fit at least one applicable governed construction method or rule under which the cell can remain a constituent of a larger production system.
 

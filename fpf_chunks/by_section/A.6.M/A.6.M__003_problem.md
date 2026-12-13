@@ -6,12 +6,12 @@ section_id: "A.6.M:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__003_problem.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:2 — Problem"
-line_start: 23958
-line_end: 23974
+line_start: 23987
+line_end: 24003
 dependencies:
   - "A.10"
   - "A.20"

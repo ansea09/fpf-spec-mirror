@@ -6,12 +6,12 @@ section_id: "F.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__006_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:4 — Solution"
-line_start: 129643
-line_end: 129784
+line_start: 129994
+line_end: 130135
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -158,7 +158,7 @@ The assignment, system-role kind, capability, Method, and MethodDescription do n
 | Does the holder count under its system-role kind? | `A.2`, C.3.2 | Classification is not supplied by attribution. |
 | Does the assignment satisfy a state predicate? | `A.2.5` | State has its own predicate, relation, window, assertion, and evidence. |
 | Can the holder perform the Work? | `A.2.2` capability and fit | Ability is not actual performance. |
-| Which Systems actually performed a top-level or child Work occurrence? | Use `A.13` for the Systems whose contributions the question asks you to identify, at the scale of the claimed Work. Use `A.15.1` for the actual occurrence and F.6 for each precise attribution to a performer's obtaining assignment. | A commission can ask about the team's Work as a whole or about each member's part. A lead's signature alone cannot establish which members supplied the findings. Every child Work keeps its own A.13 performer basis, A.15.1 admission, and Work-part relation; assignment and F.6 are added only for an expressly consumed attribution. Missing or failed attribution alone leaves independently admitted child Work intact; a finding that invalidates a consumed admission premise requires the separate recheck in section 4.2. |
+| Which Systems actually performed the Work as a whole or one of its constituent Work occurrences? | Use `A.13` for the Systems whose contributions the question asks you to identify, at the scale of the claimed Work. Use `A.15.1` for the actual occurrence and F.6 for each precise attribution to a performer's obtaining assignment. | A commission can ask about the team's Work as a whole or about each member's part. A lead's signature alone cannot establish which members supplied the findings. Every child Work keeps its own A.13 performer basis, A.15.1 admission, and Work-part relation; assignment and F.6 are added only for an expressly consumed attribution. Missing or failed attribution alone leaves independently admitted child Work intact; a finding that invalidates a consumed admission premise requires the separate recheck in section 4.2. |
 | Did a passive test article participate in Work? | the domain rule that defines passive participation; if no such rule is current, `A.6.RCD` returns `missing-governor` | Holding a test-subject assignment does not make the article a performer or establish passive participation. |
 | Which Method did the Work enact? | `A.15.1`, `A.3.1`, and A.3.2 only for a separate description-membership question | Method, description, and assignment do not become performers. |
 | What supports the attribution assertion? | `A.10` or the direct evidence relation | Support concerns knowledge or use, not relation obtaining. |

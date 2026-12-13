@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TC.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
-line_start: 51367
-line_end: 51570
+line_start: 51396
+line_end: 51599
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

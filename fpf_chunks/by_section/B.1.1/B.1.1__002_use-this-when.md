@@ -6,12 +6,12 @@ section_id: "B.1.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__002_use-this-when.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:0 — Use This When"
-line_start: 43006
-line_end: 43030
+line_start: 43035
+line_end: 43059
 dependencies:
   - "A.1"
   - "A.10"
@@ -35,7 +35,7 @@ Use this pattern when an aggregation, architecture, assurance, or construction c
 
 Typical moments:
 
-- a dependency diagram is used to justify a whole-level claim;
+- a dependency diagram is used to justify a claim about the whole;
 - a graph mixes parthood, mapping, order, time, resource, and boundary-crossing relations;
 - a project needs to know whether a relation is part-whole, dependence, representation, influence, source use, publication use, or evidence relation;
 - a selected dependency structure will be expressed with a graph, table, matrix, or another mathematical or representation lens.

@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__013_sota-echoing.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:11 — SoTA-Echoing"
-line_start: 11311
-line_end: 11318
+line_start: 11318
+line_end: 11325
 dependencies:
   - "A.10"
   - "A.15.8.MS"

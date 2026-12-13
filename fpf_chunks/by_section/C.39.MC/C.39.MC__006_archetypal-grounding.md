@@ -6,12 +6,12 @@ section_id: "C.39.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__006_archetypal-grounding.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:5 — Archetypal Grounding"
-line_start: 90271
-line_end: 90306
+line_start: 90603
+line_end: 90638
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

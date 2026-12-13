@@ -6,12 +6,12 @@ section_id: "C.37.MM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__013_relations.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:12 — Relations"
-line_start: 87404
-line_end: 87407
+line_start: 87454
+line_end: 87457
 dependencies:
   - "B.5.MR"
   - "C.2.1"

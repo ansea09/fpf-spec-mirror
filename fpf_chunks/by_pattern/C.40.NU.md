@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NU.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
-line_start: 92645
-line_end: 92847
+line_start: 92977
+line_end: 93179
 dependencies:
   - "C.17"
   - "C.18"

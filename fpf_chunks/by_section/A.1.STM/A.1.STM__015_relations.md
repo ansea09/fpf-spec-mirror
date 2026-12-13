@@ -6,12 +6,12 @@ section_id: "A.1.STM:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__015_relations.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:13 — Relations"
-line_start: 4640
-line_end: 4659
+line_start: 4646
+line_end: 4665
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -45,7 +45,7 @@ keywords:
   - `A.3.4` and the patterns for dynamics, interaction, causality, participation, assignment, Method, and Work claims in runtime change and system participation.
   - `A.2` and `A.2.1` for system-role-kind interpretation and assignment.
   - `A.3.1`, `A.12`, the A.15 family, `A.15.PROD`, `A.15.5`, and `A.21` for Method, Work, production, identity, readiness, and gates.
-  - `E.18` and `E.18.NET` for TFS and project-level network selection.
+  - `E.18` and `E.18.NET` for TFS and selection of a network for the project.
   - `A.15.6` for the minimal case recovery and closure boundary.
   - `A.10` and `B.3` for evidence and assurance.
   - `A.1.CSD` when the missing answer is which other Systems may undergo relevant changes.

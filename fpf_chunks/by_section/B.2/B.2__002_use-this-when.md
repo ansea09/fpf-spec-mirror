@@ -6,12 +6,12 @@ section_id: "B.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__002_use-this-when.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:0 — Use This When"
-line_start: 45284
-line_end: 45312
+line_start: 45313
+line_end: 45341
 dependencies:
   - "A.1"
   - "A.10"
@@ -69,7 +69,7 @@ Typical moments:
 **Not this pattern when.**
 
 - If the claim is ordinary part-whole construction, use `B.1`, `A.14`, and `C.13`.
-- If the claim is a whole-level characteristic change, use `C.16` and the measurement or evaluation pattern.
+- If the claim is a change in a characteristic of the whole, use `C.16` and the measurement or evaluation pattern.
 - If the claim is capability without whole reidentification, use the capability and characteristic patterns.
 - If the claim is transformation or work, use `A.3.4` for the change and `A.15.1` for the Work; use `A.12` when the acting side needs recovery and `A.15` when alignment across the neighboring objects is the question.
 - If the claim is only wording repair for emergence-family language, use `B.2.P` first.

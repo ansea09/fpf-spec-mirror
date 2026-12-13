@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SMS.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
-line_start: 87963
-line_end: 88132
+line_start: 88261
+line_end: 88462
 dependencies:
   - "C.36"
   - "C.39"
@@ -49,7 +49,7 @@ A community may preserve a way to choose among methods even as it replaces the i
 
 ### C.39.SMS:4 - Solution
 
-**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What objects and relations do the choices depend on? → Which principles recover earlier results and yield a new choice? → What lines of reasoning can practitioners now follow, and where will they need a specialist method? → When the task changes, who can tell what to revise, and on what grounds?
+**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What objects and relations do the choices depend on? → What will practitioners follow in these terms, and how will they reason about it? → Which principles recover earlier results and yield a new choice? → What lines of reasoning can practitioners now follow, and where will they need a specialist method? → When the task changes, who can tell what to revise, and on what grounds?
 
 #### C.39.SMS:4.1 - Discover the work the synthesis has to explain
 
@@ -63,6 +63,12 @@ Treat this family of tasks and its subject as proposals. Check which original ta
 
 Look for combinations. An author can bring together improvements made in separate communities. Successive users can change a design and retain a way of choosing that its author never supplied. Recover that choice as an achievement in its own right. Keep a plausible reconstruction of how to obtain the result separate from claims about the history of its invention.
 
+**Who supplied what the schools take for granted?** Pick a choice that matters to the result. What could the practitioner already rely on when facing that choice? Vary where that contribution could have come from. Which accounts would describe the outcome equally well yet send you to different sources for the method? When a method fits its task, ask which was selected or adapted to suit the other. Both might have changed, or the fit might have arisen without anyone choosing it. For example, a practitioner may have recognized when to use a technique, or someone else may have selected suitable cases in advance. Seek evidence where the accounts differ, while the choice is still open.
+
+Follow the choice back to the work that made it possible. If a source explains how to choose, recover the method with [A.3.1.DR](https://fpf.tools/A.3.1.DR:4). If the account is silent but practitioners succeed, look for the decision in their work with [A.3.1.MR](https://fpf.tools/A.3.1.MR:4). Ask what they could tell at the time and what would have led them to choose differently. A recollection can suggest a cue to look for in records of the decision. Use [RMP.10](https://fpf.tools/RMP.10:4) when the question warrants a study of practice.
+
+Now change who has to make the choice. Can that agent obtain the same grounds in time? If earlier work supplied a result the agent now has to obtain, include the method for producing it in the inquiry. If the new practitioner has to make a choice that nobody faced before, seek methods for making it or develop one in §4.3. You can work out a new way to choose while the history of the earlier success remains open.
+
 **Reopen the search.** Try the strongest rival account of the problem. Would its achievements qualify under your present search terms and selection rules? Ask what those rules would have hidden if the rival were right. Follow the resulting lead in the rival's terms. F.1 and G.2 help locate and compare traditions. Give priority to an unanswered question that could change the method or its reach. Use C.11.DUA to decide how far to pursue it. State what is still in doubt when a choice cannot wait.
 
 #### C.39.SMS:4.2 - Build the common ontology around the choices
@@ -74,6 +80,12 @@ Distinguish a method, an occasion of doing the work by that method and a descrip
 When a contribution seems to have no place in the common account, let its practitioners restate the task in their terms. Trace what they actually act on, what they change and how someone uses the result. This can reveal a different subject or an error in your first boundary. Include the relation you have discovered and reconsider the identities and distinctions on which the other comparisons depend.
 
 Try to express the strongest earlier recommendations and the reasons for them in these terms. Where a reason disappears, locate the choice that lost it. The ontology may merge things on which two different actions depend, the model may omit a connection, or the search may have excluded the practice that made the connection visible. Repair that choice and follow the consequences for the other achievements.
+
+**Choose how practitioners will reason with the common ontology.** Recover a decision that each contributing school knows how to make. What does the practitioner follow across changes, what operation do they perform on it and what makes the answer trustworthy? Compare the answers in the schools’ own terms before choosing common names. When a borrowed term suggests a familiar operation, look for a case in which that operation would give the wrong answer. Try a different name for the same relation, then a view in which practitioners can follow something else they know how to identify (F.18:4.3.2). Starting from either practice, reconstruct the joint decision. Where do you need the other practice’s contribution? How can you obtain it, and what has to be learned to make the switch?
+
+For example, in a synthesis of methods for comparing models, a school that orders specifications by refinement supplies a way to ask what a model still permits. A school that decomposes systems supplies a way to identify constituents. An engineer can refine the specification of the whole without choosing any decomposition, or list its parts while leaving the same alternatives open for the property at issue. Calling both moves “going down a level” obscures the choice. Ask which systems at which scales matter and which alternatives their models can leave open (C.39.SA, B.5.MR).
+
+Take the resulting questions back to the practitioners’ long mantras (§4.5). A practitioner entering through one school needs to recognize when to use the other’s operation and how to obtain what it needs. If neither account can express a distinction that changes the decision, develop it in the synthesis and recheck the earlier results.
 
 #### C.39.SMS:4.3 - Derive a principle that changes a decision
 
@@ -93,6 +105,12 @@ These inquiries can lead into one another. To propose a principle, state how cha
 
 Use the principle in both directions. Recover each sound earlier achievement under its own conditions. Then derive a decision the strongest available methods, including known ways of combining them, left open. What can a practitioner now design, explain, rule out or revise? The gain can be a way to generate a suitable method for a new task. A limit on what any arrangement can achieve can also settle the question.
 
+**What did the synthesis add?** Once you have devised an operation, look again for schools you may have missed (§4.1). Who uses this operation for a different purpose? Who achieves your purpose another way? [F.1:4.4](https://fpf.tools/F.1:4.4) helps you look under unfamiliar names.
+
+Ask what the strongest earlier methods and their known combinations can already achieve. Compare how a practitioner could reach it with each approach, including the synthesis. Start each time with the same task, information and means (§4.6). If the task is to devise an operation, supplying its name can turn invention into looking up a technique. If the task is to find the technique, naming its school can settle the very question at issue. Show how to make any choice the earlier methods still leave open. Where an earlier method already guides the choice, use it directly.
+
+**What can each agent change along the way?** If the method under study includes choosing tasks to learn from, fixing a single training sequence for all agents takes that choice away. Let each method determine how its training tasks are chosen. Include the work of choosing them in the cost of developing the method. For a promised improvement on the original task, bring each result back to that task ([C.40.CD:4.4](https://fpf.tools/C.40.CD:4.4)). If the claim is that one approach gains more from additional resources, compare their results and costs at matched budgets across the range that matters ([C.19.1](https://fpf.tools/C.19.1:2)).
+
 **How far does the argument reach?** Recover the range of tasks from the work practitioners are to accomplish. Compare it with the tasks selected by the search. Which properties did the argument use throughout that range, and which choices remained free? A common dependence can cover many tasks at once. If you divide the range into regimes, explain why they cover the possibilities and what happens where several apply. A working design establishes feasibility under its conditions. To rule out a class of designs, find what defeats every design in that class.
 
 **Could practitioners actually choose?** If they rely on a guarantee, ask what they will know when they have to act. When the available information still fits several situations, seek a move that works in all of them or a way to distinguish them in time. For a guarantee of completion, follow the choices still available after each possible outcome. If the guarantee fails, change the method or explain which part of the original task remains open. For a decision about risk, work out which outcomes matter, what the available evidence warrants about their likelihoods and how much risk the decision maker is prepared to bear. A guaranteed result and a judgement about risk can warrant different actions.
@@ -110,6 +128,10 @@ Several mantras can belong to one synthesis. Recover the strongest way to work w
 A single method can serve several syntheses. Even two mantras that share a whole line of reasoning can depend elsewhere on different principles. Where one principle links the first two mantras and a different principle links the second and third, ask what follows from the interaction of the principles. Retain the overlap until you can explain that further connection and what a practitioner can derive from it.
 
 #### C.39.SMS:4.6 - Reopen the method when the task or the practice changes
+
+**Name the method you use and the method you are developing.** In a synthesis for a particular field, use the method of synthesis to develop a method for work in that field. Practitioners can then use the resulting method to solve a problem there. To improve the method of synthesis itself, apply it to the ways in which researchers construct syntheses. Which choice in their work needs a better basis? Use the current method to build a proposed revision, then try that revision on a synthesis where the choice matters. Compare what an author can derive with each version.
+
+For example, researchers can use the method of synthesis to develop a method for choosing what a controller needs to observe. A control designer uses the new method to select observations. The controller uses those observations to select an action. If constructing the synthesis exposed a way to find a missing school, ask whether it also helps authors studying another field. That finding can lead back to a revision of the method of synthesis. The work of developing a method, using it and revising it can thus be connected without making any method a constituent of itself. Where the question spans several flows of work, use [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) to describe the connections.
 
 **When the question changes**, establish what the next practitioner is trying to accomplish, which choices are still open and what would settle them. What can the earlier conclusions supply? They may all hold and still leave a new decision open. Develop the missing argument. Reconsider the subject and the search itself if the task calls for achievements the old inquiry could never have selected.
 
@@ -129,13 +151,19 @@ Leave the next author the grounds that support each choice, the conditions under
 
 #### C.39.SMS:5.1 - Applying the method to the synthesis of methods of synthesis
 
-How can an author find an achievement the original search would have missed? Interfield theorizing asks what relation between phenomena could answer a question left open within one field. In *best fit* framework synthesis, authors can revise the categories and deliberately seek findings that challenge the result. In critical interpretive synthesis they can revise the question itself and search neighbouring fields. Try all three moves together. What achievement would lead us to change the question, and where could we find evidence of it?
+**An example of revising the method of synthesis itself.** How can an author find an achievement the original search would have missed? Interfield theorizing asks what relation between phenomena could answer a question left open within one field. In *best fit* framework synthesis, authors can revise the categories and deliberately seek findings that challenge the result. In critical interpretive synthesis they can revise the question itself and search neighbouring fields. Try all three moves together. What achievement would lead us to change the question, and where could we find evidence of it?
 
 **The choice to investigate.** Suppose an author wants to recover how a community came to choose between methods. Everyone entrusted with a task has used an appropriate technique. In one history, practitioners learnt to recognize when to use each technique. In another, a specialist assigned each practitioner only tasks suited to the technique they knew. The two histories can agree on every reported execution, including successes and failures. A complete comparison of how the techniques performed on assigned tasks would still leave open who learnt to choose.
 
 **What changes in the synthesis?** Treat selection of the technique as a contribution in its own right. Trace a decision at which several techniques were still possible. Who could recognize the occasion to switch, who had access to the alternatives and who determined which one was used? Follow assignments and the transmission of the grounds for choosing. If the sources already cover these decisions but the model attributes every choice to the inventor, revise the categories of comparison. If they cover only execution, seek the missing decisions in the practice of those who assigned the work. Both changes may be needed.
 
 This is how the inquiry into cultural evolution changes the author's method in §4.1. Before settling on the sources, vary where a decisive choice could have been made and ask which accounts would look the same under those rival histories. The result tells us which contribution to seek and whose work could reveal it. An earlier synthesis that has already identified and explained the choice supplies this part of the method. Use it directly.
+
+For example, to find out who recognized the need to switch, compare the cases offered to a practitioner with the cases that practitioner accepted. If only suitable cases arrived, trace how they were routed. If the practitioner referred some cases elsewhere, find out what prompted the referrals. Either inquiry can uncover a method of selection. Its place in the synthesis depends on who will face that choice next.
+
+**What can we credit to the synthesis?** We can now look for a particular operation in other fields. Who reconstructs a decision by asking where rival histories would leave different evidence? Researchers do this in *process tracing* (§11). Try process tracing and the synthesis with the same question and records. How did each task come to be done with a suitable technique? Reconstruct the sequence of events. If the records show how a specialist used knowledge of the practitioners’ techniques to assign the tasks, take that finding straight into the synthesis.
+
+Suppose instead that both inquiries start with just the reports of completed work. How could an author think of looking for an earlier choice? The reports tell us that the task and the technique fit. If we take the task as given, we ask how the practitioner picked a suitable technique. Take the available technique as given instead. Who could have selected suitable tasks before they reached the practitioner? Find out whether anyone knew the practitioners’ techniques and could direct the work accordingly. This gives the author a specific hypothesis to investigate, even if the history remains open. If tracing the process already suggested it, credit that method. In another synthesis, look for a choice hidden in what a school treats as given.
 
 For a historical attribution, seek evidence of the actual decisions. For a new design, the author might derive a sound way to choose independently from what the techniques can accomplish and under which conditions. That can settle the design even while the history remains open.
 
@@ -179,7 +207,11 @@ A method makes some choices and relies on others. Each school may have good grou
 
 ### C.39.SMS:11 - SoTA-Echoing
 
-[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question. Section 5.1 adds a way to direct them. Vary who could have made the choice while holding observed performance fixed. Seek evidence where the rival explanations predict different decisions. Recovering earlier decisions can be expensive. Pursue them when their history matters or when the choice still needs grounds that other sources cannot supply. Reopen the comparison if an existing approach already explains the choice or the proposed distinction leaves the rival explanations indistinguishable.
+[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question.
+
+[Litvin, *Function-Oriented Search*](https://www.metodolog.ru/triz-journal/archives/2005/08/04.pdf#page=2), steps 4–6, looks for industries where the function sought is particularly important. Section 4.4 also uses a clue that becomes available once you have a design. The operation you devised may be familiar to people pursuing a different end.
+
+[Ricks and Liu, *Process-Tracing Research Designs*](https://doi.org/10.1017/S1049096518000975), steps 1–4, 6 and 7, develop rival hypotheses, reconstruct the sequence of events, consider alternatives at a decision and seek evidence for the competing accounts. Section 5.1 uses this practice and asks how the author could have generated a rival explanation from the match between a task and a technique. For the history of a change in professional practice, [RMP.11:4.1](https://fpf.tools/RMP.11:4.1) develops the comparison of accounts. Recovering earlier decisions can be expensive. Pursue them when their history matters or when the choice still needs grounds that other sources cannot supply. Reopen the comparison if an existing approach already explains the choice or the proposed distinction leaves the rival explanations indistinguishable.
 
 [Le Masson, Hatchuel and Weil, *C–K Design Theory*](https://www.tmci.minesparis.psl.eu/wp-content/uploads/2021/01/1.2.pdf) distinguish what the designer can already establish from a concept whose feasibility is open. A new concept directs inquiry and new knowledge can change the concept. Section 4.3 uses this movement to develop a contribution missing from the methods at hand.
 

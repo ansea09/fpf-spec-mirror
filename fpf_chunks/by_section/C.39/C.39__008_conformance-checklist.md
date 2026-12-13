@@ -6,12 +6,12 @@ section_id: "C.39:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__008_conformance-checklist.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:7 — Conformance Checklist"
-line_start: 87893
-line_end: 87905
+line_start: 88170
+line_end: 88183
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -36,6 +36,7 @@ keywords:
 - The sought local result and a distinction between attainment and failure are recoverable.
 - An adequate existing Method or result can finish the use without invented alternatives.
 - Source operations and target differences are inspected before transfer is asserted.
+- When the way depends on a choice during use, the performer can obtain the grounds for choosing in time. A claim about a family of methods explains what can be built, how to obtain a method for each task the construction is meant to cover and where the argument stops.
 - A proposed connection explains its inputs, contribution and defeating condition.
 - Further refinement is tied to a result-, feasibility- or burden-changing gap.
 - The returned explanation, unresolved support and actual realization remain distinguishable.

@@ -6,12 +6,12 @@ section_id: "B.1.5:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__013_relations.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:12 — Relations"
-line_start: 44435
-line_end: 44458
+line_start: 44464
+line_end: 44487
 dependencies:
   - "A.1"
   - "A.15"
@@ -75,7 +75,7 @@ B.1.5.CM constructs the prospective whole, constituent contributions, joins and 
 - Uses `A.22` when the receiving use needs a selected organization and its four identity discriminators are established. Ordinary comparisons can finish without that claim; a dated selection occurrence has its separate Work grounds.
 - Uses `C.13` only after B.1.5 supplies Method parts, whole-forming facts and constraints, and the whole reidentification rule; C.13 consumes those facts but does not create them or require one relation kind per fact.
 - Keeps A.14 structural-component parthood distinct from Method composition; uses `B.3.5` only when its additional assurance profile is elected for the structural claim.
-- Uses `B.2` when a separate higher-level reidentification or emergence-family explanation is current; ordinary composite-Method identity still needs its B.1.5 rule.
+- Uses `B.2` when a separate reidentification of the whole or emergence-family explanation is current; ordinary composite-Method identity still needs its B.1.5 rule.
 - Uses `G.5` when a Method-family registry, selector, fallback, or candidate-set decision is current but no whole construction is claimed.
 - Use `C.29` for an unresolved mathematical representation, correspondence or transfer question; an adequate local calculation can suffice. Use `A.6.1` for a needed law-governed operation declaration or application binding, and `E.20` when a proposed change affects mechanism meaning, suite semantics, wiring, governing-definition assignment or citeable-token meaning.
 - Uses `E.10` for method, step, process, workflow, ownership/stewardship, requirement, and source wording precision recovery.

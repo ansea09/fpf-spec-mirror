@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 88119
-line_end: 88126
+line_start: 88445
+line_end: 88456
 dependencies:
   - "C.36"
   - "C.39"
@@ -24,7 +24,11 @@ keywords:
 
 ### C.39.SMS:11 - SoTA-Echoing
 
-[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question. Section 5.1 adds a way to direct them. Vary who could have made the choice while holding observed performance fixed. Seek evidence where the rival explanations predict different decisions. Recovering earlier decisions can be expensive. Pursue them when their history matters or when the choice still needs grounds that other sources cannot supply. Reopen the comparison if an existing approach already explains the choice or the proposed distinction leaves the rival explanations indistinguishable.
+[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question.
+
+[Litvin, *Function-Oriented Search*](https://www.metodolog.ru/triz-journal/archives/2005/08/04.pdf#page=2), steps 4–6, looks for industries where the function sought is particularly important. Section 4.4 also uses a clue that becomes available once you have a design. The operation you devised may be familiar to people pursuing a different end.
+
+[Ricks and Liu, *Process-Tracing Research Designs*](https://doi.org/10.1017/S1049096518000975), steps 1–4, 6 and 7, develop rival hypotheses, reconstruct the sequence of events, consider alternatives at a decision and seek evidence for the competing accounts. Section 5.1 uses this practice and asks how the author could have generated a rival explanation from the match between a task and a technique. For the history of a change in professional practice, [RMP.11:4.1](https://fpf.tools/RMP.11:4.1) develops the comparison of accounts. Recovering earlier decisions can be expensive. Pursue them when their history matters or when the choice still needs grounds that other sources cannot supply. Reopen the comparison if an existing approach already explains the choice or the proposed distinction leaves the rival explanations indistinguishable.
 
 [Le Masson, Hatchuel and Weil, *C–K Design Theory*](https://www.tmci.minesparis.psl.eu/wp-content/uploads/2021/01/1.2.pdf) distinguish what the designer can already establish from a concept whose feasibility is open. A new concept directs inquiry and new knowledge can change the concept. Section 4.3 uses this movement to develop a contribution missing from the methods at hand.
 

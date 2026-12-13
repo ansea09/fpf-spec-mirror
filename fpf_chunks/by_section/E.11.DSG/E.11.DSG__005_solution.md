@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 112619
-line_end: 112797
+line_start: 112953
+line_end: 113131
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -57,9 +57,9 @@ Establish publication, availability, currentness and maintenance only to the ext
 
 Explain the working problems served by the whole, the contributions of its constituents and the connections that make their use coherent. State the shared assumptions, combination conditions and limitations that are not recoverable from one constituent alone. Include the alternatives and tradeoffs that help a reader choose or adapt the arrangement, the source synthesis and SoTA grounds behind it, and representative cases in which a whole condition changes the next action.
 
-Use the substantive questions in E.11.PFP:4.7 for a framework account; at another assembly level retain the questions that its promised use needs. A short entry and exact constituent returns can spare a familiar reader repetition, but a locator does not supply an unwritten shared explanation.
+Use the substantive questions in E.11.PFP:4.7 for a framework account; for a different whole retain the questions that its promised use needs. A short entry and exact constituent returns can spare a familiar reader repetition, but a locator does not supply an unwritten shared explanation.
 
-Place the account at the assembly level of the whole it explains, then choose its carrier. In a one-file framework, embed that framework's architectural reference as a named unit. In a multi-file language, provide the account at that language's assembly level and make the constituent accounts reachable.
+Identify the whole the account explains, then choose where to publish it. In a one-file framework, embed that framework's architectural reference as a named unit. In a multi-file language, give readers an account of the language as a whole and make the constituent accounts reachable.
 
 For example, an Engineering Suite Architectural Reference explains the Suite's composition; the FPF Library Architectural Reference explains its relations to other Suites and standalone DPFs.
 
@@ -79,7 +79,7 @@ An explanation of an already described Method can remain in its pattern or the a
 
 Organize the account around the architectural questions that matter to users of this language. A reader may need to understand a boundary before choosing a Method. The same explanation can let that reader challenge the boundary and propose a change; it need not teach the work of developing the next framework edition.
 
-Give such a decision a recognizable title and section address. Connect related decisions: a choice of field boundary can determine which Methods are constituents, which are suppliers and what a whole-level Method still has to obtain. A list of isolated decisions cannot replace the account of that whole.
+Give such a decision a recognizable title and section address. Connect related decisions: a choice of field boundary can determine which Methods are constituents, which are suppliers and what a Method for the whole still has to obtain. A list of isolated decisions cannot replace the account of that whole.
 
 For a decision needed to understand, combine or revise the language, make these answers recoverable:
 

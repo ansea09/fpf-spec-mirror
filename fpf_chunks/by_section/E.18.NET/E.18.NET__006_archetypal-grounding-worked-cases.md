@@ -6,12 +6,12 @@ section_id: "E.18.NET:5"
 section_title: "Archetypal Grounding — worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__006_archetypal-grounding-worked-cases.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:5 — Archetypal Grounding — worked cases"
-line_start: 121265
-line_end: 121378
+line_start: 121612
+line_end: 121727
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -90,6 +90,8 @@ For the compiler-and-application use, identify five TFS values by the questions 
 These names designate independently identified TFS values, not lifecycle kinds. They assert no transformation of a not-yet-existing compiler or application. Use E.18 for each TFS, A.15.1 for any current Work occurrence, A.3.4 for a change of a continuing referent, A.15.PROD for production or identity inception, and the applicable relation pattern for each cross-member occurrence used here.
 
 The compiler-producing contribution of `BootstrapCompilerBuildTFS` and the application-producing contribution of `ApplicationBuildTFS` occupy different functional layers in this build-the-builder account. Their connection runs through the produced compiler and its participation in application-building Work.
+
+**Two views of the compiler example.** In the performer view, identify the build system that produced the executable compiler. Which system ran that compiler to translate the application source? In the method view, distinguish the method used to build the compiler from the translation method the compiler implements. The executable produced by the first build connects these accounts when it is run in the application build. A second build system could run the same compiler. Conversely, the original system could run a different compiler that uses another translation method. To find out what actually translated the application, trace the executable used in that build. The name of a system or a method alone leaves that connection open.
 
 The nested networks below instead group members for successively broader questions. Their four depths are not four functional layers or four levels of a modular structure.
 

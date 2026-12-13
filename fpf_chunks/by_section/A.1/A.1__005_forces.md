@@ -6,12 +6,12 @@ section_id: "A.1:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__005_forces.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:3 — Forces"
-line_start: 2649
-line_end: 2659
+line_start: 2655
+line_end: 2665
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -42,6 +42,6 @@ keywords:
 | Identity vs composition | A thing can be individuated before FPF knows whether it has parts or belongs to a larger whole. |
 | Acting vs claim-bearing | Systems can be classified by local system-role kinds, perform Work, and participate in separately governed system-role-assignment, Method-enactment, plan-use, publication, citation, comparison, or reliance relations. Changed claim content identifies another episteme under C.2.1. |
 | Open-world modeling vs premature completion | A holon slot can be relevant even when not yet filled; omission means "not current or not recovered", not absence in the world. |
-| Collection usefulness vs collective agency | Collections can have whole-level characteristics without being acting systems. |
+| Collection usefulness vs collective agency | Collections can have characteristics of the whole without being acting systems. |
 | Architecture usefulness vs math-lens drift | Graphs, algebras, matrices, and embeddings can describe structures; they do not become the structure or holon by spelling. |
 

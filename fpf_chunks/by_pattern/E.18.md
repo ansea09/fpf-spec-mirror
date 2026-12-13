@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.md"
-commit_sha: "0ddb71c2e35f03633dfeccb6be32635bbc7c81ad"
+commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
 heading_path:
   - "E.18 — Transformation Flow Structure"
-line_start: 118675
-line_end: 119466
+line_start: 119009
+line_end: 119802
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -143,6 +143,8 @@ A gate may authorize or block an intended entry, but it neither creates a future
 #### E.18:5.1 - S1 - Selected Structure (conceptual)
 
 Start with the result the recipient must obtain or explain. Trace each needed contribution to the participant that makes or uses it. If the scope is open, use C.39.SA to select the parts and connections the use requires. Follow them only as far as a different arrangement could change the answer or its grounds. For example, a Method can call for a check, a technician can perform it during a job, and a report can state its outcome. To explain what happened, establish which performance produced the outcome used in this case. To design a repeatable arrangement, specify how the required check will be provided under the allowed conditions. A restriction shared by two contributions belongs in the account whenever their separate descriptions leave their joint use undecided.
+
+When a result from one independently identified flow is used in another, [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) shows how to follow that connection through the performers and the methods they use.
 
 Select S under A.22 by four discriminators:
 
