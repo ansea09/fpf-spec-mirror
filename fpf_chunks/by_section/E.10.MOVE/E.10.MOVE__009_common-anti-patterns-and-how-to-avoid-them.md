@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109213
-line_end: 109223
+line_start: 109379
+line_end: 109389
 dependencies:
   - "A.1.STM"
   - "A.10"

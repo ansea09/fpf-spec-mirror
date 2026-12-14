@@ -6,12 +6,12 @@ section_id: "C.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:7 — Conformance Checklist"
-line_start: 53628
-line_end: 53635
+line_start: 53682
+line_end: 53689
 dependencies:
   - "A.1"
   - "A.10"

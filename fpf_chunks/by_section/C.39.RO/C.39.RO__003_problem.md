@@ -6,12 +6,12 @@ section_id: "C.39.RO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__003_problem.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:2 — Problem"
-line_start: 89244
-line_end: 89249
+line_start: 89379
+line_end: 89384
 dependencies:
   - "A.3.1"
   - "A.3.2"

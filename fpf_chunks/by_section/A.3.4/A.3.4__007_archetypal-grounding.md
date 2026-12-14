@@ -6,12 +6,12 @@ section_id: "A.3.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__007_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:5 — Archetypal Grounding"
-line_start: 13775
-line_end: 13824
+line_start: 13807
+line_end: 13856
 dependencies:
   - "A.1"
   - "A.10"
@@ -80,7 +80,7 @@ A proof constructs a formal object and shows that a morphism preserves an invari
 
 #### A.3.4:5.5 - Architecture change
 
-An architecture team performs dated architecture `U.Work`. During the same interval, a selected structure undergoes a separately identified transformation: fewer requests from constituent services now miss the response deadline for the whole service, while peak load stays within bounds. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
+An architecture team performs dated architecture `U.Work`. During the same interval, the operating service undergoes a change in its routing structure. Its configuration history identifies the same service throughout and shows when two constituent services switched from one common queue to separate queues. Later observations show fewer missed response deadlines for the service as a whole, with peak load still within bounds. That difference alone would leave both the routing change and its effect on response times open. **Result:** the work and transformation are both present, but this sketch does not connect them. If that connection is needed, name both participants and apply the routes and stops in `4.2.4`. Characteristic evaluation, decision, and publication remain separate.
 
 #### A.3.4:5.6 - Functional transformer in a flow
 

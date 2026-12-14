@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.2.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
-line_start: 115656
-line_end: 116043
+line_start: 115822
+line_end: 116209
 dependencies:
   - "A.22"
   - "A.6.3"

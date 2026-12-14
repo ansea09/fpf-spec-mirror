@@ -6,12 +6,12 @@ section_id: "G.11:4"
 section_title: "Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__006_solution-rscr-driven-refresh-as-a-p2w-scoped-orchestration-kit.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:4 — Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
-line_start: 142682
-line_end: 142970
+line_start: 142889
+line_end: 143177
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -188,10 +188,10 @@ This closure states which conclusions need reconsideration; it neither performs 
 
 Apply the subject rules with available evidence. An affected branch may retain the same supported conclusion, acquire a narrower use, need refresh or require suspension; an independent result remains reusable on its own qualified basis.
 
-Interpret a B.3.4 trigger for the receiving claim and use. Age alone does not select a disposition. Stop when the present basis gives the warranted answer; keep only a limitation or reason that a later recipient needs. If a subject judgement reveals another consequential dependency, return it to the scope before planning dependent work.
+Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the decision, include it before planning the work.
 
 **4.3.3 Planning (P2W boundary).**
-Use C.11.DUA to compare further inquiry with the warranted answer already available. Select an attainable action for what it can change at the receiving horizon, including its full cost, delay and displaced work. C.11 and, where applicable, C.19.2 supply the choice; binding evidence and authority requirements remain in force. Produce `RefreshPlan@Context` only for the planned actions selected. Possible action forms include:
+For a scheduled review or rerun, establish who is responsible, which work counts and when it is due. Check what the applicable rule itself permits and whether any separate exception needed for this case has taken effect. For discretionary inquiries, use C.11.DUA to compare the answer already available with what further work can change, including cost, delay and displaced work. C.11 and C.19.2 support that choice. Keep the applicable evidence and authority conditions in force. Produce `RefreshPlan@Context` only for selected refresh work that needs planning. Select the actions that serve the affected use.
 
 * `RerunHarvest` (delegates to the selected harvesting or SoTA method, such as `G.2`; use `G.1` additionally only when its generator-kit cards or wiring must change)
 * `RerunParity` (delegates to `G.9`)

@@ -6,12 +6,12 @@ section_id: "F.14:7"
 section_title: "Levers"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__008_levers.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:7 — Levers"
-line_start: 133158
-line_end: 133195
+line_start: 133354
+line_end: 133391
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -59,7 +59,7 @@ keywords:
 | `SeniorReviewer` | a proposed system-role-kind name that may hide a qualifier, assignment-state condition, capability, or assurance claim | A.2, A.2.2, A.2.5, B.3, F.18 |
 | `RequestApproverSystemRole` | a system-role-kind bundle expression; a distinct kind only after independent admission | A.2.7 for the bundle; A.2 with C.3 for kind admission; F.8 for naming |
 | `AtRisk`, `Grace`, `PreValidated` | status value, window, confidence, or presentation label | F.10 or direct status pattern |
-| `EvidenceRole`, `RequirementRole`, `AccessRole` | first recover the exact claim: evidence reliance, an actual assurance claim, ambiguous description use, publication occurrence or form, or a requirement, standard, source, access, or policy use | A.10 for evidence reliance; B.3 only for an actual assurance claim; E.10.D2 only to recover description-use ambiguity; E.24.PUB for publication occurrence, form, or carrier; otherwise the pattern that directly defines, constrains, or tests the recovered claim, or `missing-governor` |
+| `EvidenceRole`, `RequirementRole`, `AccessRole` | first recover the exact claim: evidence reliance, an actual assurance claim, ambiguous description use, publication occurrence or form, or a request, clause, standard, source, access or policy use | A.10 for evidence reliance; B.3 only for an actual assurance claim; E.10.D2 only to recover description-use ambiguity; E.24.PUB for publication occurrence, form, or carrier; otherwise the pattern that directly defines, constrains, or tests the recovered claim, or `missing-governor` |
 | same spelling under two local-sense bases | two designations or an exact F.9 relation question | F.18, F.9; F.17 only at its public-row threshold |
 
 #### F.14:7.2 - Reuse before minting
@@ -72,7 +72,7 @@ Local-sense reuse does not imply sameness with another local sense; row reuse do
 
 If the use requires assignments to several kinds together, recover the A.2.7 bundle condition and its holder-allocation rule. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
 
-When checking actual assignments against one of these rules, identify their occurrences under A.2.1 and any applicable A.2.5 currentness condition. Use F.6 only when the receiving claim separately says that dated Work was performed under one of those assignments. If one kind can satisfy another requirement, recover exact substitution. The relation expression assigns no system and does not become a new kind by name.
+When checking actual assignments against one of these rules, identify their occurrences under A.2.1 and any applicable A.2.5 currentness condition. Use F.6 only when the receiving claim separately says that dated Work was performed under one of those assignments. When an assignment to one system-role kind may satisfy a condition written for another, use A.2.7:4.2 to establish in which direction and for which use that substitution holds. The relation expression assigns no system and does not become a new kind by name.
 
 #### F.14:7.4 - Use a status window before multiplying status families
 

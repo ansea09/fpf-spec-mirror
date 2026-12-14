@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.10"
-pattern_title: "Apply and Interpret Evidence, Standard and Requirement Statuses"
+pattern_title: "Apply and Interpret Evidence, Standard and Clause Statuses"
 section_id: "F.10:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
+  - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:3 — Forces"
-line_start: 131909
-line_end: 131920
+line_start: 132079
+line_end: 132090
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -29,8 +29,8 @@ dependencies:
   - "G.11"
   - "G.6"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
-  - "RequirementStatus"
   - "StandardStatus"
   - "direct result"
   - "governed target"
@@ -47,7 +47,7 @@ keywords:
 | --- | --- |
 | Local fidelity versus reuse | Status meaning is local to an effective ReferenceScheme, yet projects must explain or compare statuses across schemes. |
 | Compact label versus recoverable relation | A quick display is useful, while target, value, scope, window, source, rule, and use must remain recoverable before reliance. |
-| Evidence versus standard versus requirement | Evidence standing is epistemic; standard and requirement statuses are deontic in different ways. |
+| Evidence, standards and clauses | A finding about a claim, the standing of a standard and the application of a clause can change independently. |
 | Direct result versus status | A domain result may justify a status assertion, but the result and status remain different objects. |
 | Design stance versus runtime standing | Approval of a description or profile does not show what happened in one run. |
 | Cue versus actual use | Display and list membership aid retrieval but do not establish source, evaluation, currentness, status use, or downstream reliance. |

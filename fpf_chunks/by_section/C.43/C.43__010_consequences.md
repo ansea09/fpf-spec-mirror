@@ -6,12 +6,12 @@ section_id: "C.43:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__010_consequences.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:9 — Consequences"
-line_start: 96918
-line_end: 96923
+line_start: 97061
+line_end: 97066
 dependencies:
   - "A.12"
   - "C.11"

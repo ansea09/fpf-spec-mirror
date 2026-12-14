@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:1 — Problem frame"
-line_start: 40939
-line_end: 40953
+line_start: 40987
+line_end: 41001
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -39,7 +39,7 @@ keywords:
 ### A.19.SelectorMechanism:1 - Problem frame
 
 FPF’s Characterization (CHR) suite treats selection as a **mechanism boundary** within the suite (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set**; order has no semantics. Any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under suite obligations (`A.19.CHR:4.3`).
+Suite membership is a **set**; order has no semantics. Any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under suite conditions (`A.19.CHR:4.3`).
 
 Within the suite‑closed protocol, `SelectorMechanism` appears as the `select` stage (after admissible comparison; optional stages remain optional per `suite_protocols`). Under CN-Spec and CG-Spec, the declared `Select` operation:
 

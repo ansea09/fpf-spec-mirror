@@ -6,12 +6,12 @@ section_id: "B.4.1:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:3 — Forces"
-line_start: 48183
-line_end: 48190
+line_start: 48235
+line_end: 48242
 dependencies:
   - "A.15"
   - "A.16"
@@ -39,5 +39,5 @@ keywords:
 | **Early capture vs endpoint discipline** | Preserve low-articulation cues without collapsing route discipline. |
 | **Plural route set vs recorded selection** | Permit multiple candidate routes while requiring a selection record when selection occurs. |
 | **Useful publication vs extra kinds** | Make routes inspectable without introducing a new publication kind for every case. |
-| **Route content vs reader presentation** | Preserve the route-form requirements when selecting an MVPK face for the reader. |
+| **Route content vs reader presentation** | Preserve the meaning of the proposed routes and the grounds for choosing among them when selecting an MVPK face for the reader. |
 

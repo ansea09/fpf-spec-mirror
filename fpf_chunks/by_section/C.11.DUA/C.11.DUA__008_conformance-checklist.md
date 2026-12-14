@@ -6,12 +6,12 @@ section_id: "C.11.DUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:7 — Conformance Checklist"
-line_start: 60858
-line_end: 60872
+line_start: 60916
+line_end: 60930
 dependencies:
   - "A.10"
   - "C.11"
@@ -35,7 +35,7 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.1 | The receiving question and the action, delay, expenditure or inquiry demanded by the advice are clear enough to judge their contribution. |
 | CC-C11DUA.2 | The answer preserves what present evidence supports and its use boundary. Infeasible acquisition does not strengthen the claim. |
 | CC-C11DUA.3 | Appraise an optional inquiry by its attainable gain, cost, delay, displaced work and downside. For a binding inquiry, preserve what must be done and compare the permissible means when the choice matters. Qualitative comparison can suffice. |
-| CC-C11DUA.4 | When a requirement's merits are disputed, the appraisal addresses its governed quantity or activity, purpose, contribution and burden while keeping present force separate. |
+| CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
 | CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Inactive inquiry adds no placeholder, waiver or omission account. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
 | CC-C11DUA.7 | The stated continuation is feasible under the current conditions, or the answer identifies the impasse. Future authorization or evidence is not treated as obtained. |

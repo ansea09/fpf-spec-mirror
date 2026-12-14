@@ -6,12 +6,12 @@ section_id: "F.16:6"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__007_invariants.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:6 — Invariants"
-line_start: 133966
-line_end: 133977
+line_start: 134167
+line_end: 134178
 dependencies:
   - "A.10"
   - "A.15"
@@ -51,7 +51,7 @@ keywords:
 ### F.16:6 - Invariants
 
 1. **Claim first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
-2. **Actual subjects.** World, claim, evidence, status, and use assertions attach to actual values, not lexical cells or rows.
+2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
 3. **Direct relations.** Every substantive relation cites the pattern that defines or tests it; F.9 is conditional on a real local-meaning relation, and the word *proxy* never supplies an indicator relation.
 4. **Optional aids.** F.17 cells and F.7 tables appear only when they reduce reader effort; their presence or layout does not supply evidence.
 5. **Source precision.** Source and edition and the effective scheme are explicit where wording or interpretation changes the claim.

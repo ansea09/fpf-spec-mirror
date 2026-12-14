@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.10"
-pattern_title: "Apply and Interpret Evidence, Standard and Requirement Statuses"
+pattern_title: "Apply and Interpret Evidence, Standard and Clause Statuses"
 section_id: "F.10:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__011_rationale.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
+  - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:10 — Rationale"
-line_start: 132167
-line_end: 132174
+line_start: 132351
+line_end: 132358
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -29,8 +29,8 @@ dependencies:
   - "G.11"
   - "G.6"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
-  - "RequirementStatus"
   - "StandardStatus"
   - "direct result"
   - "governed target"
@@ -45,7 +45,7 @@ keywords:
 
 Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when target, direct result, local sense, scope/window, source, evaluation rule, and intended/actual use stay visible.
 
-The three status families—`EvidenceStatus`, `StandardStatus`, and `RequirementStatus`—support quick recognition without constituting a common result algebra.
+The three status families—`EvidenceStatus`, `StandardStatus`, and `ClauseStatus`—support quick recognition without constituting a common result algebra.
 
 F.17/F.18 govern local sense and designation; F.9 governs cross-local sense bridges; F.10 governs the status-use and interpretation questions; direct subject, evidence, work, result, assurance, gate, permission, and decision patterns retain their own objects.
 

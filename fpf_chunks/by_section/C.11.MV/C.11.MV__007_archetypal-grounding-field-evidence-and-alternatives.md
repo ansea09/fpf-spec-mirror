@@ -6,12 +6,12 @@ section_id: "C.11.MV:5"
 section_title: "Archetypal Grounding - Field Evidence and Alternatives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__007_archetypal-grounding-field-evidence-and-alternatives.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:5 — Archetypal Grounding - Field Evidence and Alternatives"
-line_start: 61063
-line_end: 61113
+line_start: 61123
+line_end: 61175
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -40,24 +40,26 @@ The Halogen case can supply evidence about project demands, practitioner skill s
 
 The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-In the constructed EC-417 case, the team must release a controller firmware and harness change on `D0`. Its software-integration slot is `D-21`, but signed supplier pinout evidence is expected at `D-8`. The present question is which proposed way to coordinate that release is worth pursuing under the current constraints.
+**Example of comparing changes to a Method when one participant would take over another’s work.** In EC-417 the project targets `D0` for releasing controller firmware and a harness change together. Software integration is scheduled for `D-21`. The team expects signed supplier pinout evidence at `D-8` and needs it before safety closure. Which way of coordinating this work is worth trying?
 
 [C.32.MWA.PP §5.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) supplies the timing and capacity comparison:
 
 | Alternative | Proposed way of working | Consequence for this decision |
 | --- | --- | --- |
-| A | Wait for signed supplier evidence before integrating the software; hold one final board. | With evidence arriving at `D-8`, the team misses the `D-21` slot. Arrival by `D-21` removes that timing disadvantage. |
+| A | Wait for signed supplier evidence before integrating the software; hold one final board. | With evidence arriving at `D-8`, the team misses the `D-21` integration slot. Arrival by `D-21` removes that timing disadvantage. |
 | B | Integrate at `D-21` from a versioned provisional edition and reconcile it with signed evidence at `D-8`. Keep the provisional edition, its uncertainty and its earlier use traceable. The safety engineer performs all `2.00 h` of preparation of the changes between editions. | Estimated peak safety demand is `4.40 h`, above the `3.20 h` limit in an eight-hour day. |
-| B2 | Use B's integration and reconciliation order and retain the same evidence history, but allocate `1.60 h` of that preparation to the supplier-configuration role and `0.40 h` to the safety engineer. | Estimated peak safety demand is `2.80 h`, within the same limit; the supplier's preparation remains part of the total burden. |
+| B2 | Use B's integration and reconciliation order and retain the same evidence history, but allocate `1.60 h` of that preparation to the supplier-configuration role and `0.40 h` to the safety engineer. | The work counted so far takes an estimated `2.80 h` of the safety engineer’s time that day. About `0.40 h` remains for other work within the `3.20 h` limit. |
 | Stop or next slot | Stop the proposed change or defer the release to an authorized later slot when the required conditions cannot be met. | State the delay or foregone result and the condition needed to reconsider. |
 
-B2 moves preparation work to another role. Verify that its holder can absorb the 1.60 hours in the required window, is qualified to prepare the difference, and can access the relevant evidence under the supplier's confidentiality conditions. Include the work that allocation displaces and how project, user and provider Systems exchange, check and recover the records through the repository, PLM and CI systems. Three A.15.8.MS support tasks establish only the results observed on those tasks. A three-release WorkPlan describes intended work.
+On these estimates, B2 frees `1.60 h` of the safety engineer’s time by transferring that much work to the supplier configuration specialist. Check who has undertaken the preparation, their ability to do it, the time available and access to both editions under the supplier agreement. Include displaced work and the effort to exchange, check and recover records through the repository, PLM and CI systems. Charge any further verification and rework to the participants and days on which it falls. For example, if the safety engineer needs another hour that day, B2 also exceeds the limit.
 
-Keep `C-EC-Release-v2` as a candidate. Preserve the missing A.22 selection basis, untested AI-provider and feedback branches, and unsupported `CUR-EC417-CadenceEffect-1`.
+The WorkPlan covers up to three trials. `C-EC-Release-v2` remains a candidate account. Use the observed results of the three support tasks within their scope (§16.9.9.3). The support arrangement remains a proposal. If a decision calls for a selected structure, check its basis under A.22 for that use. The observed tasks leave AI-provider use and feedback untested. The proposed effect of the timing change, `CUR-EC417-CadenceEffect-1`, remains `unsupported`.
 
-With evidence at D−8, A misses the original slot. B exceeds the safety engineer's limit. B2 reduces the estimated demand on that engineer from 4.40 to 2.80 hours, within 3.20 hours. Recommend at most three trials if B2 also meets the supplier and trial-entry conditions. The responsible holder can select a trial on those grounds. If it cannot proceed, defer or stop, or seek a decision to change the slot for A. Arrival of signed evidence by D−21 would reopen A for the original slot.
+With evidence expected at `D-8`, A would miss the integration slot. B already exceeds the safety engineer’s allowance. Recommend a bounded trial of B2 only if the full peak workload fits, the supplier can undertake its share and the other entry criteria hold. If the evidence is ready by `D-21`, reconsider A before entry. If neither route is available, stop or seek an authorized later slot.
 
-An actual release or trial entry still needs every applicable capability, assignment, permission and authority condition. If the question is demonstrated release worth, return the missing performed-release and alternative evidence. The observed support-task results, with the tailoring operation still undefined and its permission/authority stop untested, do not establish that stronger result.
+For EC-417, `SafetyReviewer-17` judges the entry evidence. `ReleaseDecider-17` decides whether to enter B2 under `AUTH-ReleaseDecision-17` and later whether to release, withhold or move to the next slot. Check the scope, window and recorded decision for each exercise of authority (§16.9.5). `AD-EC417-B2-Trial-1` allows selection of up to three trials. Establish coverage for each subsequent release.
+
+Apply the capability, assignment, permission and authority checks at entry and release. The comparison above can guide a trial decision. Judging what the project actually gained from release still calls for evidence about the release and the alternatives. Even for the narrower support question, the tailoring task still lacks its full definition and a test of the stop for missing permission or authority.
 
 #### C.11.MV:5.2 - Use situated evidence in another Method-repertoire decision
 

@@ -6,12 +6,12 @@ section_id: "C.19.2:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__011_consequences.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:9 — Consequences"
-line_start: 65208
-line_end: 65211
+line_start: 65278
+line_end: 65281
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.19.2:9 - Consequences
 
-The pattern makes cheap use a first-class result. Teams can apply one current method without ceremony, yet repeated or consequential uses can justify configuration or a real choice. The cost is naming the result, guarantee, applicable condition or predicate, and enough work economics to support the path. That bounded burden prevents apparatus display from replacing practical return.
+An existing result can settle a decision while the cost or value of an additional application remains open. The practitioner can now state what would justify another run or a change in setup and compare that contribution with the work involved. Repeated use or a stronger guarantee can favour a different configuration.
 

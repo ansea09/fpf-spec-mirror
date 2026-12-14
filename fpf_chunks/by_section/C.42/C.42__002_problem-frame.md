@@ -6,12 +6,12 @@ section_id: "C.42:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:1 — Problem frame"
-line_start: 96069
-line_end: 96082
+line_start: 96212
+line_end: 96225
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -32,7 +32,7 @@ The working reader is a practitioner responsible for improving a way of obtainin
 
 **Practical gain.** The method helps the reader construct a worthwhile reduction instead of accelerating unwanted output, moving the burden to somebody else, or removing a condition of later success. Its result can also be a warranted decision to keep the present way.
 
-**Ordinary non-use.** When an adequate known correction or domain Method already supplies the whole answer at acceptable burden, use it. If the only question is whether one proposed requirement contributes anything, A.11.OP supplies that test. If the main problem is a missing way to obtain the needed result, C.39 develops that construction. Return here when the question is which avoidable work to remove and how to make that reduction hold in the receiving work.
+**Ordinary non-use.** When an adequate known correction or domain Method already supplies the whole answer at acceptable burden, use it. If the only question is what the work would lose if a proposed step were omitted, A.11.OP supplies that test. If the main problem is a missing way to obtain the needed result, C.39 develops that construction. Return here when the question is which avoidable work to remove and how to make that reduction hold in the receiving work.
 
 An immediate protective action follows the applicable safety and authority rules. A broad improvement inquiry is not a prerequisite for protection whose grounds are already sufficient.
 

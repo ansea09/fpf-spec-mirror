@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.EFP.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
-line_start: 116679
-line_end: 117270
+line_start: 116845
+line_end: 117436
 dependencies:
   - "A.10"
   - "A.15"
@@ -213,7 +213,7 @@ The fuller field vocabulary below opens only when ambiguity or load-bearing use 
 - `claimContinuityClass`;
 - `microtheoryContinuityClass`;
 - `onticContinuityClass`;
-- `bridgeRequirement`;
+- `bridgeUseCondition` (formerly `bridgeRequirement`, used when the explanation relies on a correspondence between source and receiving meanings under F.9);
 - `worldContactPolicy`;
 - `evidencePolicy`;
 - `gatePolicy`;

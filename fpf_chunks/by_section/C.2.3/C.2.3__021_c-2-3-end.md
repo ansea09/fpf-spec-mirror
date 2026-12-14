@@ -6,12 +6,12 @@ section_id: "C.2.3:End"
 section_title: "C.2.3:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__021_c-2-3-end.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:End — C.2.3:End"
-line_start: 56104
-line_end: 56105
+line_start: 56158
+line_end: 56159
 dependencies:
   - "A.16"
   - "A.18"

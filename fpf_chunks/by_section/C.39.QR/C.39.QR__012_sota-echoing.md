@@ -6,12 +6,12 @@ section_id: "C.39.QR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__012_sota-echoing.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:11 — SoTA-Echoing"
-line_start: 88683
-line_end: 88698
+line_start: 88818
+line_end: 88833
 dependencies:
   - "C.11.DUA"
   - "C.39"

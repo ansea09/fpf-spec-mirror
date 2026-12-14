@@ -6,12 +6,12 @@ section_id: "F.16:3"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__004_core-idea-didactic.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:3 — Core idea (didactic)"
-line_start: 133908
-line_end: 133922
+line_start: 134105
+line_end: 134123
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,11 +50,15 @@ keywords:
 
 ### F.16:3 - Core idea (didactic)
 
-A useful worked example is a compact case with nine visible parts:
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. A detail earns its place when it helps the reader make that judgement, test it or understand its limits.
 
-* **Question and gain** — the recognizable practical problem and what changes when it is solved.
-* **Claim** — one sentence that can be accepted, rejected, or qualified.
-* **Actual subjects** — the values and entities to which the worked claim applies, with their relevant kinds and relation positions.
+For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
+
+A compact worked example can make these nine contributions visible:
+
+* **Question and gain** — the difficulty the reader will learn to resolve and how the chosen field brings it out.
+* **Claim** — what follows in this case and how a reader can reach a conclusion in another case when transfer is the point.
+* **Actual subjects** — identify the particular objects by their kinds as you use them to make the inference.
 * **Direct patterns** — the patterns that define, constrain, or test each substantive value or relation.
 * **Source basis** — exact sources and editions and the passages or interpretation schemes that matter.
 * **Obtaining relations** — each named directly, with participants, direction, and limits.

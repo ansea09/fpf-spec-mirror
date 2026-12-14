@@ -6,12 +6,12 @@ section_id: "C.11.DUA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:1 — Problem frame"
-line_start: 60668
-line_end: 60679
+line_start: 60722
+line_end: 60733
 dependencies:
   - "A.10"
   - "C.11"
@@ -30,11 +30,11 @@ keywords:
 
 **Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out.
 
-An engineer reports that a discharge criterion was below the incoming background level. A colleague examining the criterion can use an attributed report and the distinction between total level and the operation's contribution. An archive search would add work without improving that answer. If the colleague intends to publish who imposed the criterion, a contemporary record may be worth seeking. An answer about which inquiry is worth making can be complete while the authorship of the criterion is still unknown.
+**What would a better answer let the recipient do?** The same uncertainty can justify different amounts of work. For example, an engineer recalls a discharge limit below the incoming background level. To explain what such a limit might govern, distinguish the total level from the contribution of the operation. To publish who set this limit, look for the record of that decision. The purpose of the inquiry determines which evidence is worth seeking.
 
-The broad activity is decision support through advice. This pattern addresses the branch in which advice turns uncertainty or a requirement into consequential work for its recipient. Its subject is the **advice statement or requirement being composed or examined**, including the action or inquiry it demands. An empirical claim, recommendation, method instruction and binding requirement retain their different meanings and force. The method recovers the demand, appraises it and returns a usable continuation.
+Examine the **advice, proposed criterion or rule** that calls for the work. An empirical claim may inform a choice. A recommendation proposes a course of action. An instruction may describe an operation needed to achieve the result by a particular Method. A rule or undertaking can make that operation binding for a particular participant. Establish which of these grounds apply before asking the recipient to act.
 
-**First useful result.** Give the supported answer or repaired advice, the continuation available to the recipient, and any limitation that changes its use. The result can be an explanation, recommendation, bounded inquiry, proposed requirement revision or an impasse. Ordinary prose is sufficient.
+**First useful result.** Give the best answer you can support for that use, revising the advice if necessary. Explain what the recipient can do now and which uncertainty could change the advice. The answer may be an explanation, a recommendation, a bounded inquiry, a proposal to change a rule or a reason why none of the available options works. Ordinary prose is sufficient.
 
 **Ordinary non-use boundary.** If the question, support and feasible answer are already clear, answer directly. Use `A.10` directly for a source-reliance question, `C.11` for an already adequate local choice, or `C.19.2` for economical application under an undisputed declaration. This composition adds value when somebody otherwise has to reconstruct the connection between those questions. Domain inference, experimental design, permission and enactment remain with their own methods and authorities.
 

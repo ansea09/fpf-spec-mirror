@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.10"
-pattern_title: "Apply and Interpret Evidence, Standard and Requirement Statuses"
+pattern_title: "Apply and Interpret Evidence, Standard and Clause Statuses"
 section_id: "F.10:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
+  - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:1 — Problem frame"
-line_start: 131878
-line_end: 131895
+line_start: 132048
+line_end: 132065
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -29,8 +29,8 @@ dependencies:
   - "G.11"
   - "G.6"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
-  - "RequirementStatus"
   - "StandardStatus"
   - "direct result"
   - "governed target"
@@ -45,7 +45,7 @@ keywords:
 
 **Use this when.** Use F.10 when a receiving use depends on a status word and its exact value, governed target, scope, window, source, rule, or use is still implicit.
 
-F.10 is especially useful when evidence, standard and requirement statuses are mixed: a dashboard says a service is ready, a standard says a method is approved, a measurement is cited as requirement satisfaction, a model card says a model is validated, or a requirement register says a clause is waived.
+Evidence can support a selection decision and still leave a question of fulfilment open. For example, a dashboard marks a service as eligible and the operator cites an approved monitoring method. What did the operator promise the customer? Which result would establish that the operator kept that promise?
 
 **Primary EntityOfConcern.** One status-use relation connects an admitted bearer and an admitted target, which may be the same governed object, with one local status value, one ClaimScope/use scope, one validity window and one intended receiving use. F.10 does not define or create the target and does not turn a display, source, list membership, approval act, evaluation rule, result, or evidence item into the status-use relation.
 
@@ -53,9 +53,9 @@ F.10 is especially useful when evidence, standard and requirement statuses are m
 
 Recover the rule application and result when they are used. Identify dated evaluation Work separately only when that history is current and independently admitted under A.13/A.15.1.
 
-**What goes wrong if missed.** One compact word does the work of domain result, evidence standing, standard approval, requirement satisfaction, gate passage, release readiness, permission, and assurance at once. A dashboard list or traffic-light cell is treated as actual status use. An F.9 Bridge or family edge is treated as the explanation or evaluation rule. Design approval becomes runtime satisfaction.
+**What goes wrong if missed.** One compact word does the work of domain result, evidence standing, standard approval, satisfaction of a clause, gate passage, release readiness, permission, and assurance at once. A dashboard list or traffic-light cell is treated as actual status use. An F.9 Bridge or family edge is treated as the explanation or evaluation rule. Design approval becomes runtime satisfaction.
 
-**What this buys.** Status words remain local, typed, comparable, and usable without hiding the target or the work that justified the status. Evidence status says only what evidential standing is being asserted for a claim; standard status says only what a named governing source sanctions; requirement status says what its rule warrants about an exact clause, including applicability, a completed evaluation, a waiver or a pending evaluation. Cross-local vocabulary and cross-modality interpretation remain explicit and loss-aware.
+**What this buys.** You can say how well the evidence supports a claim, which edition a body endorses and whether a particular clause applies or has been met. Each conclusion can change while the others stand. When two groups use the same label differently, you can explain what carries over.
 
-**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `G.11` for currentness; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, requirement, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
+**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `G.11` for currentness; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
 

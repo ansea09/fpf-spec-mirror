@@ -6,12 +6,12 @@ section_id: "C.19.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:1 — Problem frame"
-line_start: 65080
-line_end: 65085
+line_start: 65142
+line_end: 65147
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -36,7 +36,7 @@ keywords:
 
 ### C.19.2:1 - Problem frame
 
-A team can have a rich apparatus and still lack an economical way to use it. A maintenance group may need only one typed relation distinction for a one-off repair, an architecture team may need a configured model across hundreds of handoffs, and an assurance team may need a formal technique only after the required guarantee becomes stronger. In each case, displaying more apparatus is easier than proving that its setup work changes the result.
+An engineer can have several methods at hand and still be unsure whether to use an earlier result, run a method again or invest in a different configuration. A change in the way a result will be used can settle that question even when the request sounds the same. For example, a relation name that distinguishes two roles for one team may become ambiguous when two teams exchange records. Find out which distinction the new users rely on before choosing what to change.
 
 The concern is one bounded apparatus application for one declared use and horizon. The apparatus retains its direct kind; this pattern does not introduce a generic `U.Apparatus` kind. The application question is distinct from candidate generation, local choice, planning, performed work, and the domain result.
 

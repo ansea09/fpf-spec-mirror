@@ -2,7 +2,7 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `69df9e4bd94a70c5f8a8b01779f13821beaf8edd`
+Commit SHA: `c99c545ccf1c7bf3533be1189b6a61bf9458befa`
 
 Chunking method: `pattern-aware`
 
@@ -86,7 +86,7 @@ Patterns: `410`
 - [A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph](by_pattern/A.10.md)
 - [A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes](by_pattern/A.10.1.md)
 - [A.11 — Ontological Parsimony](by_pattern/A.11.md)
-- [A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement](by_pattern/A.11.OP.md)
+- [A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory](by_pattern/A.11.OP.md)
 - [A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What](by_pattern/A.12.md)
 - [A.13 — The Agential Role & Agency Spectrum](by_pattern/A.13.md)
 - [A.14 — Mereology: Components, Portions, Aspects & Phases](by_pattern/A.14.md)
@@ -278,7 +278,7 @@ Patterns: `410`
 - [C.39.MF — Choose and Reopen a Method Development Focus](by_pattern/C.39.MF.md)
 - [C.39.WI — Discover Worthwhile Method Improvements](by_pattern/C.39.WI.md)
 - [C.39.RP — Organize a Repertoire for Method Development](by_pattern/C.39.RP.md)
-- [C.39.RQ — Construct Situated Method Requirements](by_pattern/C.39.RQ.md)
+- [C.39.RQ — Derive Criteria for a Method in Use](by_pattern/C.39.RQ.md)
 - [C.39.MC — Continue Method Development from Changed Conditions](by_pattern/C.39.MC.md)
 - [C.40 — Develop Branching Search from Reusable Material](by_pattern/C.40.md)
 - [C.40.CD — Develop Problems and Ways of Solving Them Together](by_pattern/C.40.CD.md)
@@ -395,7 +395,7 @@ Patterns: `410`
 - [F.8 — Mint-or-Reuse Decision for a Name](by_pattern/F.8.md)
 - [F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)](by_pattern/F.9.md)
 - [F.9.1 — Bridge Stance Note — Clarify a Bounded Use](by_pattern/F.9.1.md)
-- [F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses](by_pattern/F.10.md)
+- [F.10 — Apply and Interpret Evidence, Standard and Clause Statuses](by_pattern/F.10.md)
 - [F.11 — Distinguish Method, MethodDescription, Work and Outputs](by_pattern/F.11.md)
 - [F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)](by_pattern/F.12.md)
 - [F.13 — Lexical Continuity & Deprecation](by_pattern/F.13.md)

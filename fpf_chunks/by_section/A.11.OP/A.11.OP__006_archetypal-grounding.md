@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "A.11.OP"
-pattern_title: "Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+pattern_title: "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
 section_id: "A.11.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__006_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:5 — Archetypal Grounding"
-line_start: 28913
-line_end: 28964
+line_start: 28961
+line_end: 29012
 dependencies:
   - "A.10"
   - "A.11"
@@ -25,6 +25,7 @@ dependencies:
   - "C.11"
   - "C.11.DUA"
   - "C.19.2"
+  - "C.42"
   - "E.11.PUA"
   - "E.11.PUR"
   - "E.13"
@@ -37,51 +38,51 @@ keywords:
 
 #### A.11.OP:5.1 - Duplicate status update and deterministic publication build
 
-A publication repair route asks for a second status update immediately before the repair decision. The update has the same possible values as the first one. None changes `repair`, `stop`, or `publish`, no receiver cites it, and removing it changes no assurance or recovery condition. The second update passes no branch, so the route removes it or leaves it as an optional convenience.
+**Example of judging a duplicate by its use.** A team proposes a second status update before a repair decision. The first update already reports the same current facts. The second would give the team no new observation on which to change its choice to repair, stop or publish. No other participant needs the second update for evidence or recovery. The team leaves it optional.
 
-The same route runs a deterministic build after the sources and publication form have been selected. The build has no decision-changing outcome by design, but it assembles the selected sources into the required publication. It passes selected realization and remains. Any claim about the assembled publication or its release still needs its direct owner.
+**Example of deciding when to repeat a necessary operation.** The team also prepares a publication. Given the selected sources and settings, a deterministic build produces that edition. When the edition is missing, the team keeps the build because it creates the publication. After a build, the team can compare the selected inputs, including the build tools and settings, with the recorded inputs and verify the resulting file. If the order calls only for the edition and the verified file meets the delivery terms, the team can use it. If the record omits a setting that affects the output, the team must establish the match another way or rebuild. When the order includes an independent rebuild to check reproducibility, the team performs it and compares the outputs. The first copy then serves as a basis for comparison. The publisher decides whether to release the edition.
 
 #### A.11.OP:5.2 - Exploration whose value appears in a later decision
 
-A maintenance team must choose next week between Method A and Method B for a recurring seal failure. A bounded probe performed today can return one of three observations: evidence favoring A, evidence favoring B, or an unresolved result that triggers a hold. Today's immediate action is unchanged, but every possible probe result has a named effect on the later Method-selection decision.
+**Example of a step whose value depends on a later choice.** A maintenance team is considering two methods for a recurring seal failure. Next week it can use Method A, use Method B or defer the repair. An investigation today could distinguish a fault that A addresses best, one that B addresses best, and a third case in which the team still cannot identify a suitable repair. The team would take the same immediate action on the equipment in all three cases.
 
-The probe passes the contribution screen. Its horizon ends at that named selection and window. The team still has to decide whether to obtain it.
+Would the findings change next week’s choice? Compare the team’s best decision now with the decision it could make after each finding.
 
-For a constructed comparison, suppose A, B and holding are all available within the applicable operating constraints. The team minimizes expected hours of later rework or deferral over the same maintenance horizon. Its current model gives three conditions with weights 0.4, 0.4 and 0.2:
+Suppose all three courses are available under the operating rules. The team wants to minimize expected hours of rework or deferral over the same period. In this illustration it assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
 
-| Selected continuation | Condition favoring A | Condition favoring B | Unresolved condition |
+| Decision | Fault best addressed by A | Fault best addressed by B | Repair remains uncertain |
 | --- | --- | --- | --- |
 | Method A | 0 hours | 10 hours | 5 hours |
 | Method B | 10 hours | 0 hours | 5 hours |
-| Hold | 4 hours | 4 hours | 4 hours |
+| Defer repair | 4 hours | 4 hours | 4 hours |
 
-These are illustrative planning inputs. On this basis, A and B each cost five expected hours; holding costs four. Suppose the probe distinguishes the three conditions in time. Choosing A, B or holding after its result costs 0.8 expected hours before probe effort.
+Without the investigation, A and B each cost five expected hours and deferral costs four. Suppose the investigation reliably identifies which column applies in time for the choice. Choose A in the first case, B in the second and defer in the third. The remaining expected cost is 0.2 × 4 = 0.8 hours. The information could therefore save 3.2 hours before counting the work to get it.
 
-At one hour for the whole probe, the total is 1.8 hours, so the team selects the probe and the stated conditional continuation.
+At one hour for the whole investigation, the expected total is 1.8 hours. The team investigates and uses the finding to choose.
 
-At five hours for the same probe, still available before selection, the total is 5.8 hours: the completed advice is to hold on the current basis. If the probe cannot return before selection, its information does not serve this horizon. The operating constraints and uncertainty remain visible in each answer.
+At five hours for the same investigation, the expected total is 5.8 hours. The team defers on the information it has. A finding that arrives after the decision also loses this use. The cost comparison applies within the stated operating rules.
 
-If instead the team establishes that every materially plausible observation leads to Method A and no other reliance changes, the probe fails even the contribution screen for that use. The team can choose A directly, without inventing a study and then recording why it was omitted.
+Now change the forecasts so that the team would choose A on every plausible finding. If nothing else depends on the investigation, choose A directly. The earlier comparison made the cost of inquiry decisive. Here the inquiry has lost its contribution to the decision.
 
 #### A.11.OP:5.3 - Assurance evidence with an unchanged operating decision
 
-A pressure-system release check is expected to confirm the current operating decision. The release authority nevertheless relies on its evidence, and omission changes the accepted exposure for release. The check passes assurance preservation even when its most likely result leaves the operating branch unchanged.
+**Example of preserving evidence while dropping duplicate work.** A release authority relies on evidence from a pressure-system check. The team expects the check to confirm its operating decision. Without the evidence the authority would lack grounds to accept the exposure associated with release. The check therefore contributes to assurance.
 
-`B.3`, the applicable evidence pattern, and the release authority set the assurance floor and disposition. A.11.OP returns only that the check is non-ceremonial for this named release reliance. A candidate check qualifies here only when the relying condition, exposure change, and direct owner are known.
+Establish the assurance needed for this release under the applicable rule, using `B.3` and the relevant evidence pattern. The release decision rests with the authority that uses that evidence.
 
-Now consider a local rule requiring a copy of the same accepted check record. In this constructed case, every relying reader already has the original, and retyping adds no independent verification. It consumes the technician's only hour available for correcting an identified defect. The local rule owner can amend this copying requirement today while retaining the required check and its accessible evidence. The useful amendment is to use the original record and recover that hour for correction. The protected people and pressure-system condition, the lost correction opportunity and the feasible authority to amend supply the comparison.
+A local rule also calls for retyping the accepted record. Everyone relying on it already has the original. Retyping adds no independent verification and would take the technician’s only hour available for correcting an identified defect. The body empowered to amend the rule can do so today. The team proposes accepting the original, keeping the check and using that hour for the correction.
 
-If the amendment cannot be obtained in time, the technician follows the applicable requirement or authorized hold route; a favorable merits comparison alone does not authorize omission.
+Once that change takes effect, the technician can use the original. If the change comes too late, the technician follows the current rule or uses an authorized procedure to put the release on hold.
 
 #### A.11.OP:5.4 - Recovery cue and discriminating language
 
-After an interrupted multi-part analysis, a small progress marker identifies the last closed item and the next item. Removing it can cause the practitioner to repeat completed work or resume from the wrong branch. The marker passes recovery preservation while that continuation use relies on it. If the task is short and the next item is already unambiguous, the marker becomes optional.
+**Example of a recovery aid.** After an interruption, a progress marker tells the analyst where to resume a long analysis. Without it, the analyst could repeat completed work or miss an unfinished part. On a short job where the analyst can already see where to resume, the marker is optional.
 
-In another case, a sentence must distinguish a reusable Method from dated Work that enacted it. The distinction changes whether the practitioner repairs a description claim or a performance claim. The requirement to preserve that distinction passes the decision-changing-result branch for this use. Other terminology remains informative unless a named interpretation or action depends on it.
+**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Did its instructions call for the check? Did the team perform it in the Work under review? If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
 
 #### A.11.OP:5.5 - Speculative compliance without a receiver
 
-A team proposes generating a compliance packet for possible future reuse. No applicable authority or named receiving use has been established for the packet, so it passes no branch and is not mandatory.
+**Example of a proposed rule without a known use.** A team proposes preparing a compliance packet on every job for unspecified future reuse. The team finds no applicable duty or decision, delivery, assurance or recovery that depends on the packet. It leaves preparation optional.
 
-If an applicable duty or relying receiver is later established, reopen the disposition under that direct authority. The earlier speculative possibility was not evidence that the duty already existed.
+Reconsider that choice if a participant identifies a use or an applicable duty. For a duty, check which jobs it covers and when it took effect.
 

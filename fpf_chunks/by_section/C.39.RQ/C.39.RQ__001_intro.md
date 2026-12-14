@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.RQ"
-pattern_title: "Construct Situated Method Requirements"
+pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__001_intro.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "C.39.RQ — Construct Situated Method Requirements"
+  - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:intro — Intro"
-line_start: 90229
-line_end: 90235
+line_start: 90364
+line_end: 90370
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -21,10 +21,10 @@ dependencies:
 keywords:
 ---
 
-## C.39.RQ - Construct Situated Method Requirements
+## C.39.RQ - Derive Criteria for a Method in Use
 
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Working result:** one **situational Method-criteria result** that states the receiving Work and result, required Method contributions, performer capabilities, technical and organizational conditions, allowable variation, non-negotiable conditions, burden limits, evidence needs, and acceptance or stop observations without selecting or admitting a Method. A question about one disputed criterion returns a supported recommendation to retain or change it, together with the criterion's current force and available amendment route.
+> **Working result:** Criteria for choosing a way of working in a particular situation. Each says what the recipient needs, what contribution would serve that use and where the condition comes from. Include the capacities, arrangements, acceptable costs and evidence that affect the choice. A disputed criterion may call only for a recommendation on whether to retain it and an account of who can change it.
 

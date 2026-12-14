@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 20276
-line_end: 20286
+line_start: 20310
+line_end: 20320
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"

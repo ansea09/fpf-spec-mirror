@@ -6,12 +6,12 @@ section_id: "D.2:3"
 section_title: "Recognition Matrix"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__006_recognition-matrix.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:3 — Recognition Matrix"
-line_start: 98003
-line_end: 98012
+line_start: 98148
+line_end: 98157
 dependencies:
   - "A.1"
   - "A.15"

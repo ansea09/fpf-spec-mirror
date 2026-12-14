@@ -6,12 +6,12 @@ section_id: "A.6.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:4 — Solution"
-line_start: 25213
-line_end: 25462
+line_start: 25249
+line_end: 25498
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -34,7 +34,7 @@ keywords:
   - "mechanism suite"
   - "planned baseline"
   - "spec pins"
-  - "suite obligations"
+  - "suite conditions"
 ---
 
 ### A.6.7:4 - Solution
@@ -47,10 +47,10 @@ Start with what the users must obtain and the conditions of use. To choose the m
 
 1. **Suite identifier:** a stable identifier for downstream citation.
 2. **Membership:** a finite set of distinct mechanism declarations.
-3. **Suite obligations:** state which conditions hold for each applicable member, which link one member’s operation to another’s, and which constrain a whole permitted combination. Two individually admissible operations may still be incompatible in the same use.
+3. **Conditions for joint use:** state which conditions hold for each applicable member, which link one member’s operation to another’s, and which constrain a whole permitted combination. Two individually admissible operations may still be incompatible in the same use.
 4. **Suite spec pins:** required citations/pins to governing spec refs and other “anchor” references.
 5. **Suite protocols, when needed:** allowed pipelines of use (permitted ordering and optional steps), expressed at the descriptive level.
-6. **Suite audit obligations, when needed by downstream use:** required audit/pin visibility (UTS/Path pins, crossing pins, guard pins), expressed as required anchors (not run-time values).
+6. **Conditions for an audit, when needed by downstream use:** required audit/pin visibility (UTS/Path pins, crossing pins, guard pins), expressed as required anchors (not run-time values).
 7. **Notes:** optional explanations or boundaries needed to interpret or use the suite.
 
 A minimal canonical form:
@@ -58,10 +58,10 @@ A minimal canonical form:
 ```
 MechSuiteId := Identifier  // PascalCase; stable citation handle. Versioning MAY be carried externally.
 
-SuiteObligation := declared suite-level obligation
+SuiteCondition := clause stating when or how the mechanisms can be used together
 // Canonical reusable names (not exhaustive):
-//   semantic_correspondence_requirements,
-//   independent_correspondence_requirements,
+//   semantic_correspondence_conditions,
+//   independent_correspondence_conditions,
 //   transport_declarative_only,
 //   penalties_route_to_r_eff_only,
 //   guard_decision_tristate(pass|degrade|abstain),
@@ -77,15 +77,15 @@ SuiteObligation := declared suite-level obligation
 //   actual_launch_facts_and_witness,
 //   implementation_export_discipline_when_cited
 
-SuiteObligations := { SuiteObligation[*] } // clause set; duplicates-free.
+SuiteConditions := { SuiteCondition[*] } // clause set; duplicates-free.
 
 MechSuiteDescription := ⟨
   mech_suite_id: MechSuiteId ,
   mechanisms: MechanismDeclarationRef[+] ,     // references to member declarations
-  suite_obligations: SuiteObligations ,
+  suite_conditions: SuiteConditions ,
   suite_spec_pins: SuiteSpecPins ,
   suite_protocols?: SuiteProtocol[*] ,
-  suite_audit_obligations?: SuiteAuditObligations ,
+  suite_audit_conditions?: SuiteAuditConditions ,
   suite_notes?: DidacticNotes
 ⟩
 ```
@@ -119,23 +119,23 @@ Changing declaration content, EntityOfConcern or effective reference scheme foll
 * **No mechanism semantics in the suite.**
   A suite is a **Description**, not a mechanism: it does not define `OperationAlgebra` and does not absorb gate logic.
 
-#### A.6.7:4.2 - SuiteObligations (canonical obligation vocabulary)
+#### A.6.7:4.2 - SuiteConditions (conditions for using mechanisms together)
 
-A MechSuiteDescription may state additional shared obligations within the member contracts and applicable FPF rules. The names in §4.1 are reusable examples, not an exhaustive inventory.
+A MechSuiteDescription may state additional shared conditions within the member contracts and applicable FPF rules. The names in §4.1 are reusable examples, not an exhaustive inventory.
 
-`SuiteObligations` SHOULD be written as an explicit, duplicates-free clause set. Select applicable clauses from the canonical vocabulary in §4.1 and state any additional obligations explicitly. The requirements below remain applicable under their stated conditions.
+Use `SuiteConditions` to state each applicable condition once. To choose the clauses, trace the work from one operation to the next. Which inputs, meanings and decisions about eligibility have to stay the same for the next operation to use this result? Which can change under a stated conversion or correspondence? Check the combination as well. Where operations share one input, check whether any one version of it works for all of them. When each can use a separate version, test the correspondence that the receiving decision relies on. Select the relevant clauses from §4.1 and state any additional conditions explicitly.
 
-**Obligation meanings (normative).**
+**How to interpret the clauses.**
 
-1. **`semantic_correspondence_requirements`.**
+1. **`semantic_correspondence_conditions`.**
    For an actual semantic correspondence between distinct recovered local senses, recover the F.17 endpoints and an obtaining F.9 Bridge, then the bounded-use and reliance claims required for this use. A suite creates none of those facts. A changed entity, reference scheme, plane or notation alone establishes no semantic crossing under A.6.4.
 
-   1.1. **`independent_correspondence_requirements`.**
+   1.1. **`independent_correspondence_conditions`.**
 
    * When both an F.9 semantic correspondence and a C.3.3 kind correspondence are claimed, establish each under its direct rule. Any separately claimed plane relation keeps its own governor. Changing the EntityOfConcern alone creates neither relation. Retain the separate use conditions and applicable penalty policy; do not invent a second Bridge from the change label.
 
    1.2. **`transport_declarative_only`.**
-   * Well-formedness constraint: suite obligations do not embed CL/Φ/Ψ/Φ_plane conversion or penalty tables. Transport obligations cite the applicable rules, pins and anchors; E.18 accounts for changed use bindings, and the applicable gate owns its decision. Distinct direct predicates retain their meanings and occurrence rules. Drawing an edge or declaring a suite obligation does not establish a relation, conversion or penalty.
+   * Well-formedness constraint: suite conditions do not embed CL/Φ/Ψ/Φ_plane conversion or penalty tables. Transport conditions cite the applicable rules, pins and anchors; E.18 accounts for changed use bindings, and the applicable gate owns its decision. Distinct direct predicates retain their meanings and occurrence rules. For each connection shown in a diagram, identify the relation it represents and the grounds for any conversion or penalty.
 
 2. **`penalties_route_to_r_eff_only`.**
    Well-formedness constraint: loss is assessed under the receiving-use rule and any tolerance it requires; a supported qualitative assessment can suffice. A numerical assurance penalty is used only when a named assurance claim consumes it under an applicable domain model in B.3:4.3–4.4, with the required dependency, calibration and unit assumptions. The selected model determines which result or results the penalty affects; apply an `R/R_eff`-only restriction only when that model establishes it. A penalty alone changes no legality, invariant or `U.ClaimScope` fact; those retain their own governing rules.
@@ -159,7 +159,7 @@ A MechSuiteDescription may state additional shared obligations within the member
    Well-formedness constraint: suite core does not publish acceptance thresholds (“passing scores” / hidden cutoffs). Thresholds belong to acceptance clauses / task signatures / gate profiles.
 
 9. **`crossing_visibility_required`.**
-   Well-formedness constraint: for each GateCrossing relevant to suite use, make its changed bindings, from/to values and establishing basis visible under E.18:5.1. Publish a `CrossingBundle` when a named downstream use relies on durable crossing evidence, including an applicable suite audit requirement under §4.5; that bundle can be cited as an audit anchor.
+   Well-formedness constraint: for each GateCrossing relevant to suite use, make its changed bindings, from/to values and establishing basis visible under E.18:5.1. Publish a `CrossingBundle` when a named downstream use relies on durable crossing evidence, including an applicable audit condition under §4.5; that bundle can be cited as an audit anchor.
    Apply E.18 only for an independently selected TransformationFlowStructure and its actual governed crossing; apply A.21 for a current work-entry gate. An edition, entity or notation change alone supplies neither that crossing nor a semantic Bridge.
    Suites may require `CrossingBundleRef` / UTS / Path pins and policy-id pins as anchors, and MUST NOT embed CL/Φ/Ψ/Φ_plane tables.
 
@@ -167,7 +167,7 @@ A MechSuiteDescription may state additional shared obligations within the member
     Any planned filling used as a baseline for suite use is content of an A.15.2 `U.WorkPlan`; A.15.3 applies only to independently declared members. These are intended values under the plan's conditions, preserved separately from later actual-use facts.
 
 11. **`actual_launch_facts_and_witness`.**
-   For an actual launch claim under E.18:5.6, establish one independently admitted A.15.1 Work occurrence and the actual launch values through independently obtaining direct relations or A.6.1 application bindings. A separate `FinalizeLaunchValues` episteme may then designate that occurrence and those facts. A plan or suite requirement supplies none of those actual facts by itself.
+   For an actual launch claim under E.18:5.6, establish one independently admitted A.15.1 Work occurrence and the actual launch values through independently obtaining direct relations or A.6.1 application bindings. A separate `FinalizeLaunchValues` episteme may then designate that occurrence and those facts. Use the plan and the suite conditions to identify what to check at launch.
 
 #### A.6.7:4.3 - SuiteSpecPins
 
@@ -215,9 +215,9 @@ ProtocolStep := ⟨
 ⟩
 ```
 
-#### A.6.7:4.5 - SuiteAuditObligations
+#### A.6.7:4.5 - SuiteAuditConditions
 
-A suite MAY require that downstream use provide audit anchors. These are **requirements**, not run-time values. A suite audit obligation MAY include:
+What will someone later need to establish about the joint operation? Specify which source references let that person reconstruct the inputs, decisions and results. Check the actual values when examining a run. The references can include:
 
 * required `UTS` + `Path` pins,
 * required crossing-surface visibility pins for any crossing relevant to suite use,
@@ -239,14 +239,14 @@ The case's independently stipulated specification editions are:
 
 | Reference | Content consumed in this use |
 | --- | --- |
-| `OfferCN@1` | Admits exactly offers A and B with complete cost and quality profiles on `OfferBasis@1`. Comparability is componentwise on those same positions and scales, with no normalization requirement. Both candidates meet acceptance; there is no additional acceptance threshold. |
+| `OfferCN@1` | Admits exactly offers A and B with complete cost and quality profiles on `OfferBasis@1`. Comparability is componentwise on those same positions and scales, so they can be compared directly. Both candidates meet acceptance; there is no additional acceptance threshold. |
 | `OfferCG@1` | Admits `OfferPareto@1` in ComparatorSet. SCP permits order comparisons on each declared scale and conjunction of those comparisons; it permits no cross-characteristic addition. MinimalEvidence requires both exact profile values and their common basis. |
 | `OfferPareto@1` | Lower cost and higher quality are better. X dominates Y iff X is no worse on both positions and strictly better on at least one. Equal profiles return parity; a trade-off returns the pair's incomparability token. No epsilon or tie-breaker applies. |
 | `OfferSelection@1` | Select every nondominated candidate. Compare every unordered pair once under OfferPareto@1. No singleton preference or hidden default applies. Missing required comparison, failed evidence or unknown value means abstain; no degrade branch is enabled. |
 
 These definitions are the cited case specifications, outside the suite description. `OfferBasis@1` gives position `cost` the price Characteristic and EUR ratio scale, and position `quality` the declared defect-free proportion Characteristic and a dimensionless ratio scale. The already admitted measure profiles are A=(10 EUR, 0.8), B=(12 EUR, 0.9). Both use these positions, with complete exact stipulated values.
 
-**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared obligations are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. The one protocol contains four required steps:
+**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared conditions are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. The one protocol contains four required steps:
 
 | Selected member | Operation | Required references |
 | --- | --- | --- |
@@ -255,7 +255,7 @@ These definitions are the cited case specifications, outside the suite descripti
 | Dsel | SelectEligibility | OfferCN@1, OfferCG@1, OfferSelection@1 |
 | Dsel | Select | the same three references |
 
-The protocol invariant requires both members to use the same admitted profiles, scope, slices, scheme, plane and evaluation point, and Select to consume the actual returned Compare binding. The audit obligation is to recover those effective arguments, eligibility judgments and output bindings, including token provenance. There is no public naming, semantic/kind/plane correspondence, flow crossing, gate, implementation export or planned-launch claim in this use, so it requires none of their conditional anchors. The description supplies no operation law or runtime output of its own.
+The protocol invariant requires both members to use the same admitted profiles, scope, slices, scheme, plane and evaluation point, and Select to consume the actual returned Compare binding. To audit that connection, recover those effective arguments, eligibility judgments and output bindings, including token provenance. There is no public naming, semantic/kind/plane correspondence, flow crossing, gate, implementation export or planned-launch claim in this use, so it requires none of their conditional anchors. The description supplies no operation law or runtime output of its own.
 
 **Application and result.** Outside the description, stipulate one completed application of each of the four selected operations, in the listed order. Each takes up the following arguments and ends at its own return; those four invocation episodes are distinct from the evaluation point they share. `OfferScope@1` delimits the comparison and selection of A and B for this offer question; `{OfferSlice@1}` is its selected A.2.6 context-slice set. Both members bind that scope and set, the CHR reference scheme, the concept reference plane, and evaluation point `2030-01-01T00:00Z` in UTC. No additional CharacteristicSpacePredicate or MinimalEvidence override is used. Normalization has no dependency because OfferCN@1 compares the original matched scales.
 
@@ -282,8 +282,8 @@ This is a level error: `MechFamilyDescription` is reserved for realizations of a
 **Example 3 (non-conformant).** Conflating suite conditions with decisions, governing rules or relation facts:
 
 * The suite declares `GateDecision` values or embeds a `DecisionLog`.
-* The suite defines acceptance thresholds (“pass score ≥ 0.7”) as part of suite obligations.
+* The suite defines acceptance thresholds (“pass score ≥ 0.7”) as part of suite conditions.
 * The suite embeds conversion or penalty tables, invents relation facts from a graph label, or treats referenced transport pins as an applied conversion or gate decision.
 
-Gate decisions remain at the gate; acceptance clauses, task signatures or gate profiles state thresholds; and the applicable specifications, policies and direct predicates govern conversions, penalties and relation facts. A suite states the requirements on their use.
+Gate decisions remain at the gate; acceptance clauses, task signatures or gate profiles state thresholds; and the applicable specifications, policies and direct predicates govern conversions, penalties and relation facts. A suite states when each applies.
 

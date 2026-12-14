@@ -6,12 +6,12 @@ section_id: "C.11.DUA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__007_bias-annotation.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:6 — Bias-Annotation"
-line_start: 60852
-line_end: 60857
+line_start: 60910
+line_end: 60915
 dependencies:
   - "A.10"
   - "C.11"
@@ -30,5 +30,5 @@ keywords:
 
 The recipient's urgency can make cheap action seem preferable even when a decisive check is available. Conversely, the advice issuer can enjoy the benefit of confidence while transferring investigation costs and delay to others. Compare those consequences explicitly where they differ across affected parties.
 
-An operational vocabulary can undervalue explanation and future options. State the receiving horizon and research gain before judging inquiry. A safety label can also suppress appraisal of a criterion, while a cost argument can hide its protective contribution. Preserve both the merits question and the requirement's current force.
+An operational vocabulary can undervalue explanation and future options. State the receiving horizon and research gain before judging inquiry. A safety label can also suppress appraisal of a criterion, while a cost argument can hide its protective contribution. Ask what the safeguard achieves and which rule applies today.
 

@@ -6,12 +6,12 @@ section_id: "C.32.PAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:4 — Solution"
-line_start: 84597
-line_end: 84702
+line_start: 84672
+line_end: 84796
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -64,7 +64,13 @@ keywords:
 
 ### C.32.PAD:4 - Solution
 
-Establish the decision relation with its exact composite project `U.Work`, candidate basis or binding condition, selected option, affected structures, any trade-offs, rationale, consequences and reopen conditions. Include the Method expectations and work split needed to guide its intended use. A single written account can develop and record these values; its form does not establish the decision.
+Identify who is entitled to decide what the project will build or change. Work back from the uses the project has agreed to support. Which relations among the parts make those uses possible? Which changes can one team make without consulting others?
+
+**Derive the limits of independent choice.** Follow a local change through the interfaces and shared resources it affects. For an exchange, establish what one party may supply and what the other can accept. For a shared resource, work out which demands can coincide and what capacity will then be available. Two changes can each work with the current design and fail when made together.
+
+To leave choices independent, show how the shared condition will hold across the combinations the teams are allowed to choose. At an interface, each receiving party has to handle the full range that can reach it. For a shared resource, check the combined demand against capacity, taking account of any rule that already prevents simultaneous use. If choices interfere, agree limits within which teams can still decide independently or specify who will coordinate the affected changes and before which decision.
+
+Distinguish what is feasible from what the parties have agreed. An estimate can change when capacity changes. A design that becomes feasible may still call for a change to an agreement. Record the affected structures, the basis of the choice, the losses accepted, what stays open and which findings would reopen the decision. When the commission is to recommend, identify who will decide and which consequences depend on adoption.
 
 Work in this order:
 
@@ -75,7 +81,7 @@ Work in this order:
 5. Record the architecture-characteristic trade-off, or why no live trade-off is needed. Reuse adequate criteria, readings and explanations. Use `C.32.ACS`, `C.32.ACE`, `C.16`, `C.25` or `C.31` for the particular missing criterion, evaluation, measurement, quality bundle or modularity/scale claim. Recover description correspondence and relevant loss through `C.30.AD`; use `C.29` when mathematical representation choice, transfer or reliance remains unresolved. None of these inputs decides the architecture by itself.
 6. Record the rationale and consequences. Identify any rejected options and the losses the project accepts. For organizational architecture, explain how the selected structure can provide the needed capability for the named products, which provision and cooperation it relies on, and who is entitled to accept a consequential change to their commitments. Keep expenditure, financing and expected product benefit distinguishable. A rejected option can remain useful as a stepping stone or archive item; do not turn it into a failure unless the receiving failure pattern is triggered.
 7. Relate the decision to architecture descriptions it uses. Use `C.30.AD` for architecture-description adequacy and `C.30.ASV` for selected-structure view adequacy. A diagram, model, file, or view can describe the decision basis; it does not become the decision relation.
-8. Bind the decision to method-use instructions when the architect needs developers to use a method, pattern, style, toolchain step, or work practice so the described or transformed-side holon is intended to gain or preserve the named structure. Use `A.15`, `A.15.1`, `A.15.2`, `A.15.5`, `A.6.M`, `E.8`, `E.11.PUR`, and `C.24` according to the live claim.
+8. Identify what the developers must preserve and which choices remain theirs. For a prescribed procedure, identify the rule, agreement or authorized decision that fixes it, the work it covers and what it is meant to achieve. If an implementation choice would break a shared condition, specify when to bring it back for a joint decision. Use `A.15`, `A.15.1`, `A.15.2`, `A.15.5`, `A.6.M`, `E.8`, `E.11.PUR`, and `C.24` according to the live claim.
 9. State the architecture-to-refinement boundary. Name selected structures fixed by the decision, refinement scopes left open, source-return conditions, readiness exits, and patterns for any later governance question. For creator development, carry the finite local result and the evidence needed to accept its promised capability into the work boundary. Remaining product-use uncertainty does not make that local work endless; local completion does not establish every later product effect. When level or whole-change wording leaves the boundary unclear, use `C.30.STRAT` or `B.2.P` to recover its meaning. Use `B.2` for a remaining question about retaining or reidentifying the whole; keep an existing-whole answer when its supported explanation is sufficient, and preserve unresolved grounds; cite the resulting claim in `holonTransitionOrBOSCTriggerRefs?` when needed.
 10. Use `C.32.ADR` when an ADR-like description is needed, and `E.24.PUB` for actual publication and audience availability. Add `E.17` when a source-backed face and source return are needed. The description must retain whether the decision is proposed, made or superseded.
 11. Add the evidence, assurance, gate or governance grounds required by the claims being made. Use the subject rule for evidence support, `A.10` for a needed replayable source-to-use account, `B.3` for assurance, `A.21` for a gate and the applicable governance rule for authority.
@@ -93,7 +99,9 @@ A creator-architecture decision uses the product-use, capability and local-resul
 
 #### C.32.PAD:4.2 - Constructive architecture decision path
 
-Some architecture decisions are constructive: they prescribe Methods that intended developer Systems are expected to use so that later work aims to produce or preserve intended structures. A decision may name intended Systems, local-kind requirements, separate classification requirements, assignment requirements, plans, commitments, permissions, or authority before any assignment or Work obtains. Admit that path only when the decision keeps those claims separate and names:
+Some architecture decisions prescribe a way of working to produce or preserve a structure. Check which procedures were already binding and which the project has adopted in this decision. When a proposed procedure would work, ask what would go wrong if a team chose another way to preserve the structure. If the project chooses a common procedure to coordinate work, explain what depends on that coordination and who made the choice. The authority to prescribe a procedure can differ from the authority to change the agreement it serves.
+
+A plan can name a prospective performer or leave the choice open. To report a current assignment, a permission or a commitment, find the act or rule and the facts that establish it. For the prescribed work identify the following:
 
 - the obtaining architecture relation and selected structure to be preserved, or the exact modal `ArchitectureClaim` stating the intended production or preservation effect;
 - the method description, architectural style, pattern use, or work practice to be used;
@@ -103,11 +111,11 @@ Some architecture decisions are constructive: they prescribe Methods that intend
 - the work-planning boundary and readiness or gate exit;
 - the source-return condition and reopen trigger.
 
-These requirements connect the architecture decision to work while keeping its expected structure effect distinct from any independently established actual effect.
+After the work, check which structures actually changed. A team can follow the prescribed procedure and still miss the intended effect. A team free to choose its procedure can achieve the effect by another route.
 
 #### C.32.PAD:4.3 - Minimum sufficient relation and slot-change impact
 
-A small complete PAD instance can be this short:
+**Example of a decision that fixes both an interface and a procedure.** In this project the platform team has authority under the Q3 project charter to decide how services exchange orders and how teams change the shared schema. The seller’s agreement with customers governs when it can accept an order. Changing the seller’s agreement falls outside the platform team’s authority. Here is a compact account of its decision.
 
 ```text
 ArchitectureDecisionRelation@OrderFlow:
@@ -131,13 +139,15 @@ ArchitectureDecisionRelation@OrderFlow:
       expectedGain: service replacement without order-flow rewrite
       acceptedLoss: additional schema-version coordination
       guardrailRef: version-skew eval band
+  rationaleRefs: Q3 charter and platform team decision to coordinate schema changes across independently deployed services
+  consequenceRows: retain the payment check before order acceptance and review schema changes across supported versions
   methodUseInstructions:
-    - methodDescriptionRefOrPatternRef: event-schema change method
+    - methodDescriptionRefOrPatternRef: Q3 joint review of schema changes before deployment
       expectedStructureEffect: compatible event schemas across service modules
-      intendedPerformerSystemRef: the named service-team System intended by the project decision
+      intendedPerformerSystemRef: Orders team, proposed in the Q3 plan
       intendedPerformerKindRef: ServiceTeamDeveloperSystemRole
-      intendedPerformerClassificationRef: the separate classification judgment, when it obtains
-      intendedAssignmentRequirementRef: decision content requiring a suitable service-team assignment before implementation Work
+      intendedPerformerClassificationRef: existing classification of the Orders team under ServiceTeamDeveloperSystemRole
+      plannedAssignmentRef: plan to assign the Orders team to the review before implementation starts
       workBoundaryRef: schema refinement left open inside the event boundary fixed by the decision
   architectDeveloperSplit:
     decisionFixedStructureRefs: [event boundary, payment exception]
@@ -146,23 +156,32 @@ ArchitectureDecisionRelation@OrderFlow:
   holonTransitionOrBOSCTriggerRefs?: [B.2.P: no new operational whole claimed for team-local schema refinement]
   architectureDescriptionRefs: [C.30.AD: event-flow view omits deployment and rollout structure; source-return keeps the model refs recoverable]
   publicationProjectionRef?: C.32.ADR:order-flow-adr
-  reopenConditions: [payment latency guardrail crossed, schema-version coordination cost guardrail crossed]
+  reopenConditions: [payment volume outside the assessed range, payment latency guardrail crossed, schema-version coordination cost guardrail crossed]
   status: acceptedForDeveloperWork
 ```
 
-For this decision a developer may add optional detail while preserving every order form the approved contract accepts. A newly required field can exclude a previously valid order even if the boundary, service name and version label stay the same. Check that ordinary and exception orders still have a feasible route through the new schema. When teams may choose their schemas independently, establish compatibility for the combinations permitted by those choices or provide an authorized way to coordinate them in time. A commission for one agreed pair can be met by establishing the compatibility of that pair. If the field changes a fixed commitment, return that change to its owner. Inspecting a deployment can establish the schema in use. To establish that it made service replacement easier, identify the replacement work and a supported comparison with the previous arrangement. The schema could already have been present before adoption.
+The decision fixes the joint review. A team may propose another way to check compatibility, but the platform team would have to amend its decision before the team could dispense with that review. The Q3 plan names a team for the review. Check the assignment in force before relying on that team to do the review.
+
+**Example of deriving a limit on local changes.** A developer may add optional detail while preserving every order form the approved contract accepts. A newly required field can exclude a previously valid order even if the service name and version label stay the same. Check that ordinary and exception orders still have a route through the new schema.
+
+Suppose the contract leaves the size of an internal note open. Today the sender emits at most 40 bytes and the receiver accepts up to 120. The sender proposes raising its limit to 100. The receiver proposes lowering its limit to 60. Each change works with the other service as it stands. Together they would let the sender issue an order with an 80-byte note that the receiver rejects.
+
+For independent deployment, agree how large a note every supported receiver will accept and keep every sender within that bound. A project that controls which versions can run together can instead check each permitted pairing. If the project will use only one agreed pair, checking that pair suffices for this compatibility question. Return any change to a fixed commitment to the party authorized to amend it.
+
+The decision determines what teams may change. Inspect the deployment to find which schema is in use. To judge whether adoption made service replacement easier, identify the replacement work and a supported comparison with the previous arrangement. The deployed schema could already have been present before adoption.
 
 When a filled field changes, repair the smallest declaration or claim record that carries the changed content:
 
 | Changed filled field | Immediate repair locus |
 |---|---|
 | `candidateBasisRefs` or `selectedArchitectureOptionRefs` | Use `C.32`, `C.32.MLAO`, comparison or selection inputs, then update PAD before ADR projection. |
+| `bindingConditionRefs`, `bindingConstraintRefs` or `feasibilityBasisRefs` | Check what the current rule or agreement still fixes and which choices it leaves open. If a resource or operating condition changes, reassess which options remain feasible and revisit decisions that relied on them. Where the best available option calls for an amendment, take it to those who can change the agreement. Use the terms in force until an amendment takes effect. |
 | `projectSystemOfInterestRef?`, `intendedProjectSystemClaimRef?`, `systemOfInterestKindRef?`, `systemOfInterestClassificationRef?`, `systemOfInterestAssignmentSpeciesRef?`, or `systemOfInterestAssignmentOccurrenceRef?` | Use A.15.6 for actual-versus-intended designation and the compound-selection stop, C.3/A.2 for the exact local kind and its separate classification judgment, and A.2.1 for the declared assignment species and its separately obtaining occurrence. Route unresolved role wording through `E.10.ROLE`. Keep every independently obtaining Work, change, and use fact; remove any reference the decision alone was being used to prove. |
 | `architectureInfluenceCorrespondenceRef?` | Use C.32.CONWAY. Keep a frame for modal or unresolved sides and cite an exact pair row only for the already obtaining direct occurrence and its exact C.30 architecture-relation participants. |
 | `transformationFlowStructureNetworkRef?`, `projectNetworkSelectionResultRef?`, or `architectureTransformationFlowStructureRelationRef?` | Use E.18.NET for exact network identity, A.15.6/C.2.1 for the project-question judgment, and C.30.TFS-REL for architecture use. Update or remove only the affected refs; do not copy or repair network members, relations, constraints, endpoints, or use frame inside PAD. |
 | `selectedStructureEffects` | Repair the architecture claim or selected-structure view in `C.30`, `C.30.AD`, or `C.30.ASV`; then update PAD consequences. |
 | `architectureCharacteristicTradeoffs` | Repair `C.32.ACS`, `C.32.ACE`, `C.25`, `C.16`, or comparison input before relying on the decision. |
-| `methodUseInstructions` or `architectDeveloperSplit` | Repair Method, plan, intended-System, local-kind, separate System-classification, assignment, actual-Work, readiness, and work-boundary claims through their subject patterns. Route unresolved role wording through `E.10.ROLE`; use `A.15`, `E.8`, `E.11.PUR`, or `C.24` only for the claim that pattern defines, constrains, or tests. |
+| `methodUseInstructions`, `plannedAssignmentRef` or `architectDeveloperSplit` | Identify who can revise the prescription and what stays fixed by other agreements. Repair Method, plan, intended-System, local-kind, separate System-classification, assignment, actual-Work, readiness, and work-boundary claims through their subject patterns. Route unresolved role wording through `E.10.ROLE`; use `A.15`, `E.8`, `E.11.PUR`, or `C.24` only for the claim that pattern defines, constrains, or tests. |
 | `holonTransitionOrBOSCTriggerRefs?` | Use `B.2.P` for wording and claim-kind recovery; use `B.2` only when the decision depends on whole reidentification. |
 | `structuralInformationLensUseRefs?` | Recheck the mathematical assumptions and relevant preservation or loss. Use C.29 when representation choice, transfer or reliance remains unresolved; return to source when a consequential loss changes. |
 | `publicationProjectionRef?` | Repair the projection through `C.32.ADR`, any source-backed face through `E.17`, and actual publication/availability through `E.24.PUB` as applicable; do not rewrite the decision by template pressure. |

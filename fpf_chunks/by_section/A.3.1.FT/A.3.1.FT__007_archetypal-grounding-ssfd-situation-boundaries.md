@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:5"
 section_title: "Archetypal Grounding - SSFD Situation Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__007_archetypal-grounding-ssfd-situation-boundaries.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:5 — Archetypal Grounding - SSFD Situation Boundaries"
-line_start: 11443
-line_end: 11464
+line_start: 11469
+line_end: 11492
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -38,7 +38,9 @@ The sustainable-design workshops supply bounded applications of The Natural Step
 
 The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-`C-EC-Release-v2` remains a candidate account. Ask what the three A.15.8.MS support-use Work occurrences establish for the proposed release. Records showing that its reviewers obtained the required material under the same access conditions can establish the access premise. For prospective applicability, carry that premise into the release decision with the other grounds for the proposed way of working, performers, inputs, authority, timing and joint operating conditions. These grounds can support a decision to use the proposal before the first release. For `fit-within[...]` attributed to an admitted Method, establish its identity under A.3.1 as well. To report what happened in a local release, establish the actual release Work, relevant performers and enacted Methods, support used, result and any burdens or deviations on which that report depends. Seek a held-out situation when an open premise calls for that evidence.
+**Example of deciding which observations carry over into a release.** The team is considering `C-EC-Release-v2`, a candidate account. In the three support tasks in §16.9.9.3, the trace reviewer retrieved the relevant edition, the safety reviewer rejected a stale edition in a test fixture and the release decision maker distinguished the branches and applied the B2 stops in a test. The retrieval and selection tasks passed. To rely on the same access for release, check which agent will need which edition, through which System and by when. Establish whether the tested access covers that work. The tailoring task still lacks a full description of its inputs, action and result. Its stop for missing permission or authority has yet to be tested in tailoring. A stop during branch selection settles a different question.
 
-Return `missing-performed-work` when the requested conclusion depends on a performance that has yet to be established, such as this local release or what it achieved. Return `missing-held-out-situation` when the selected boundary or transfer claim depends on that missing situation. Preserve the support results and the candidate branch. The three planned releases leave `CUR-EC417-CadenceEffect-1` open.
+Those findings can contribute to a decision before the first release. Establish the other grounds for the proposed work, including input availability, capability, authority, timing and whether the participants can meet these limits together. A `fit-within[...]` claim about an admitted Method also needs its identity under A.3.1. To report what happened in a release, establish the actual release Work, performers, enacted Methods, support used, result and any burdens or deviations on which the report depends.
+
+Return `missing-performed-work` when the requested conclusion depends on a performance that has yet to be established, such as this local release or what it achieved. Return `missing-held-out-situation` when the selected boundary or transfer claim depends on that missing situation. Preserve the support results and the candidate branch. The plan covers up to three trials. The claim about the effect of changing the timing, `CUR-EC417-CadenceEffect-1`, remains `unsupported`.
 

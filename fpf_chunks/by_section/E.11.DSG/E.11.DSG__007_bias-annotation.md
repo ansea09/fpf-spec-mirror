@@ -6,12 +6,12 @@ section_id: "E.11.DSG:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__007_bias-annotation.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:6 — Bias-Annotation"
-line_start: 113179
-line_end: 113185
+line_start: 113345
+line_end: 113351
 dependencies:
   - "C.2.1"
   - "C.2.P"

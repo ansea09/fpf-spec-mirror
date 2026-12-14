@@ -6,12 +6,12 @@ section_id: "A.19.CPM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:1 — Problem frame"
-line_start: 40558
-line_end: 40567
+line_start: 40606
+line_end: 40615
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,10 +25,10 @@ keywords:
 
 ### A.19.CPM:1 - Problem frame
 
-FPF's Characterization (CHR) suite treats comparison as a **distinct** mechanism stage (`compare`) with suite‑wide obligations that forbid hidden scalarization or totalization, require tri‑state guards, and enforce admissibility declarations for numeric operations. Comparison must therefore be described as:
+FPF's Characterization (CHR) suite treats comparison as a **distinct** mechanism stage (`compare`) with suite-wide conditions that forbid hidden scalarization or totalization, require tri‑state guards, and enforce admissibility declarations for numeric operations. Comparison must therefore be described as:
 
 * a **mechanism** (an operation declaration under `A.6.1`),
-* that is **suite‑conformant** (per CHR obligations and protocol closure in `A.19.CHR`),
+* that is **suite‑conformant** (per CHR conditions and protocol closure in `A.19.CHR`),
 * whose profile admission and comparability follow `CN-Spec`, and whose comparator admissibility follows `CG-Spec`.
 
 Within suite protocols, CPM appears as the explicit `compare` stage: it consumes admitted left and right profiles, including scores and folded measures when those upstream stages are present, and produces an admissible, replayable comparison result that downstream selection can consume without CPM smuggling selection or scoring semantics into comparison.

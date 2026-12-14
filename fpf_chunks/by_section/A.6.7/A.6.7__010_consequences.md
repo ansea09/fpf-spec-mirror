@@ -6,12 +6,12 @@ section_id: "A.6.7:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__010_consequences.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:9 — Consequences"
-line_start: 25538
-line_end: 25550
+line_start: 25574
+line_end: 25586
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -34,7 +34,7 @@ keywords:
   - "mechanism suite"
   - "planned baseline"
   - "spec pins"
-  - "suite obligations"
+  - "suite conditions"
 ---
 
 ### A.6.7:9 - Consequences
@@ -43,7 +43,7 @@ keywords:
 
 * Eliminates level confusion between “family of realizations” vs “bundle of mechanisms”.
 * Lets several protocols reuse one identified set of shared conditions.
-* Makes admissibility/transport/audit obligations shared and explicit, reducing semantic drift across member mechanisms.
+* Makes admissibility, transport and audit conditions shared and explicit, reducing semantic drift across member mechanisms.
 
 **Costs.**
 

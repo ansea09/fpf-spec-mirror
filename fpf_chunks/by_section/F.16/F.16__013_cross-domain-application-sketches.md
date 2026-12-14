@@ -6,12 +6,12 @@ section_id: "F.16:12"
 section_title: "Cross-domain application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__013_cross-domain-application-sketches.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:12 — Cross-domain application sketches"
-line_start: 134073
-line_end: 134098
+line_start: 134279
+line_end: 134304
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,13 +54,13 @@ These sketches select claims and routes for a later worked case. They become rep
 
 #### F.16:12.1 - OWL class and FCA formal concept
 
-**Situation and claim.** A product catalogue uses an OWL class named *Pump* and an FCA formal concept with a similar label. The example asks whether their covered products may be compared for one catalogue query.
+**Situation and claim.** To teach how to decide whether one classification can serve in place of another, start with what the recipient needs to retrieve. In a product catalogue, can a search using an FCA formal concept stand in for a query using an OWL class named *Pump*?
 
-Recover both exact local claims. State the actual relation, if any, between their extensions for this data set and the difference between OWL subclass semantics and FCA lattice order. A small comparison table may display the evidence and limits. Similar labels and table co-placement do not establish identity or class inclusion.
+Identify the products returned by each query under its own rules and match the product identifiers. If substitution permits extra results but no omissions, every product returned by the original query must appear in the replacement result. For exact replacement, check the reverse inclusion too. A match on this catalogue settles the comparison for these data. To extend it to future additions, explain how the OWL class definition and the attributes defining the FCA extent constrain newly added products. Keep OWL subclass semantics and FCA lattice order distinct.
 
 #### F.16:12.2 - System role and RBAC role
 
-**Situation and claim.** The same System performs Work under a local operator system-role assignment and also has permissions grouped by an RBAC role. The claim is that these are different subjects even when both use the word *role*.
+**Situation and claim.** To distinguish assignment of work from permission to act, ask who has been given the task and who is allowed to perform the operation. In this case the same System has an operator assignment and permissions grouped by an RBAC role. Trace what happens to each if a colleague takes over the work.
 
 Recover the local system-role kind under A.2 with C.3 and the exact assignment under A.2.1. For claimed dated Work, recover the performer's A.13 core and independently admit the Work under A.15.1; add F.6 only for precise attribution through that same obtaining assignment. F.4 supplies a kind description only when one is needed.
 
@@ -68,7 +68,7 @@ Use the access-control pattern for the permission grouping, E.10.ROLE and F.0.1 
 
 #### F.16:12.3 - Method description, Work, and service promise
 
-**Situation and claim.** A build MethodDescription contains a target duration; dated build Work occurs; observations report actual duration; a service promise is evaluated for a calendar week.
+**Situation and claim.** To teach how to choose the population for an evaluation, distinguish the target duration in a build MethodDescription from what the provider undertook. Does the weekly promise cover each accepted build request or only completed builds? Under the first promise an accepted request that never started still belongs in the population. Start with the accepted requests and match them to the dated build Work and observations of actual duration. Under the second, begin with completions. Use the agreed treatment of unfinished requests and the end of the week.
 
 Use A.3.2 for MethodDescription membership, A.15 and B.1.5 for delivery Work and any claimed evaluation Work or Method enactment, C.16 for observations and measured values, and A.2.3 with F.12 for promise evaluation. Use A.6.1 when the exact evaluation application and result binding are current; use A.10 for a descriptive account of independently established evidence relations and bounded reliance, and B.3 only for an actual named assurance claim.
 

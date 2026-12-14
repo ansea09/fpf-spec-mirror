@@ -6,12 +6,12 @@ section_id: "C.19.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65197
-line_end: 65207
+line_start: 65267
+line_end: 65277
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -38,7 +38,7 @@ keywords:
 
 | Anti-pattern | Repair |
 |---|---|
-| Configure everything because the basis is rich. | Name the useful-result threshold and retain only setup work with expected return. |
+| Configure everything because the apparatus is available. | Identify the conclusion or performance still needed and the setup that could supply it at worthwhile cost. |
 | Invent a rival to make the method look comparative. | Use the one-apparatus path until candidate or choice work is current. |
 | Call candidate generation a choice. | Use `C.39` to explain a missing way or `C.40` to vary and examine usable material; let `C.11` operate on the existing eligible set. Add `C.18` when the generation account or archive/front claim matters. |
 | Treat the apparatus-choice `ChoiceResult` as an application plan or the problem-facing result. | Keep selected object, plan, dated work, application note, and domain result separate. |

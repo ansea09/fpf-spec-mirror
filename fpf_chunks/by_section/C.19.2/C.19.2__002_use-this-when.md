@@ -6,12 +6,12 @@ section_id: "C.19.2:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__002_use-this-when.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:0 — Use this when"
-line_start: 65070
-line_end: 65079
+line_start: 65132
+line_end: 65141
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -36,9 +36,9 @@ keywords:
 
 ### C.19.2:0 - Use this when
 
-Use this pattern when one practical result matters and a relevant method, model, formalism, assurance technique, ontology, or other direct-kind apparatus is available, but the work needed to configure and apply it may cost more than the result warrants. Start here whether one apparatus is already selected or a real choice among available alternatives has become current.
+Use this pattern when a method, model, formalism, assurance technique, ontology or other apparatus is available and you need to decide how much work to put into configuring and applying it. You may already have selected one method or still have a choice among several.
 
-The first useful move is to name the practical use, result kind, claimed guarantee, constraints, and reuse horizon, then ask whether available results already meet those conditions. If the recipient needs more work, determine whether the next adaptation or application can supply it within the budget. This keeps a small, adequate path small while letting repeated or high-consequence use justify richer configuration.
+**First useful move.** What can you already establish for the present use? Identify the result needed, how dependable it must be, which constraints apply and how long or how often you expect to use it. Check what earlier work supplies. Identify any performance agreed in its own right. Estimate the work still needed and what further setup would buy over that period.
 
 **Not this pattern when.** If an adequate way to obtain the result is still unexplained, use `C.39`. If usable material needs feasible variation and examination, use `C.40`. Use `C.18` when the question concerns the generation account or archive/front stewardship. If the live question is a local choice over an existing option set, use `C.11`. If the blocker is an ontology conflation, use `A.7.1`; if it is a material conflict among FPF premises, use `A.7.2`.
 

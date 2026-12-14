@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 95957
-line_end: 95992
+line_start: 96100
+line_end: 96135
 dependencies:
   - "A.10"
   - "C.41"
@@ -22,19 +22,19 @@ keywords:
 
 ### C.41.QC:5 - Archetypal Grounding
 
-A team describes an importer as preserving item identifiers, reporting duplicate identifiers and retaining the previous catalogue when parsing fails. The description embodies assumptions about the team's use. A proposed generated check asks only whether an input file was accepted.
+**Example of deriving a criterion from how a result will be used.** A team asks, “Does the importer preserve item identifiers?” Retailers use the identifiers on earlier orders to retrieve the same items from the imported catalogue. The agreed format also calls for the original identifier in each stored item’s `catalogue_id` field. Two further checks concern reporting duplicates and keeping the previous catalogue intact when parsing fails.
 
-That check establishes none of the three described properties. A17 can become 1 during an otherwise successful import. A successful run also says nothing about duplicate reporting or the state after a parse failure.
+Try an item whose original identifier is `A17`. Suppose the importer stores `1` in `catalogue_id` and a separate index still lets a retailer retrieve the same item by `A17`. Lookup succeeds for this order. The stored field fails the agreed format check. If a different team relies only on lookup and accepts either storage scheme, checking for `A17` in that field as a condition of acceptance would rule out a usable alternative. To qualify a check, first establish which question it will answer.
 
-The team constructs these qualification cases:
+For the three properties in the description, a proposed check reports only that the input file was accepted. A file can be accepted even if `A17` is lost altogether. A successful import can also leave duplicate handling and recovery untested. The team constructs the following checks.
 
 | Case | Distinction to establish | Observation capable of supporting it |
 | --- | --- | --- |
-| Valid catalogue with identifier A17 | Identifier preserved, rather than replaced or normalized unexpectedly. | Compare the input identifier with the stored identifier for the corresponding item. |
+| Valid catalogue with identifier A17 | Original identifier retained in the agreed field. | Compare the input identifier with `catalogue_id` on the corresponding stored item. |
 | Two records with the same identifier | The described duplicate report occurs for that input. | Inspect the returned report and its association with the duplicate records. |
 | Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state before and after it. |
 
-These are three separate questions. A candidate checker that observes only an exit code cannot settle the third unless an independently established relation makes that code sufficient for the stated use.
+Check lookup separately by using the earlier order to retrieve the item and verifying which item was returned. Now consider the third property in the table. Before using an exit code to settle what happened to the earlier catalogue, establish what that code guarantees about the stored contents.
 
 The team tests its proposed before/after comparison against an altered catalogue and an unchanged one. If it passes both, it has failed the intended discrimination; if it distinguishes them, that supports the comparison for those cases.
 
@@ -52,7 +52,7 @@ For stored data, an adequate comparison of its values remains the cheaper starti
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 
-For the workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
+**Example of testing a proxy under the intended conditions of use.** For a workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
 
-Both examples are constructed probes. They illustrate how to challenge a claim, not measured checker performance.
+In both constructed examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
 

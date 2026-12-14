@@ -6,12 +6,12 @@ section_id: "A.6.7:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 25516
-line_end: 25537
+line_start: 25552
+line_end: 25573
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -34,7 +34,7 @@ keywords:
   - "mechanism suite"
   - "planned baseline"
   - "spec pins"
-  - "suite obligations"
+  - "suite conditions"
 ---
 
 ### A.6.7:8 - Common Anti-Patterns and How to Avoid Them
@@ -48,7 +48,7 @@ keywords:
    **Fix:** reserve `Pack` for publication/shipping bundling; use `Suite` for mechanism bundles.
 
 3. **Anti-pattern: “Suite contains admissibility tables”.**
-   Duplicating CG‑Spec or embedding CL/Φ/Ψ tables in suite obligations.
+   Duplicating CG‑Spec or embedding CL/Φ/Ψ tables in suite conditions.
    **Fix:** publish pins and references only; keep admissibility content in `...Spec` and policy registries; keep crossing realization in E.18/gate surfaces.
 
 4. **Anti-pattern: “Suite is a hidden gate”.**

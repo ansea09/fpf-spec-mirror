@@ -6,16 +6,18 @@ section_id: "C.39.SMS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:4 — Solution"
-line_start: 88287
-line_end: 88386
+line_start: 88387
+line_end: 88512
 dependencies:
+  - "B.5.MR"
   - "C.36"
   - "C.39"
   - "C.43"
+  - "E.24"
   - "E.4.CM"
   - "F.0.2"
   - "G.2"
@@ -24,7 +26,7 @@ keywords:
 
 ### C.39.SMS:4 - Solution
 
-**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What objects and relations do the choices depend on? → What will practitioners follow in these terms, and how will they reason about it? → Which principles recover earlier results and yield a new choice? → What lines of reasoning can practitioners now follow, and where will they need a specialist method? → When the task changes, who can tell what to revise, and on what grounds?
+**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What does each choice depend on, and how can we recognize the same subjects and relations across accounts? → What will practitioners follow in these terms, and how will they reason about it? → What can we derive once, what must each field supply and what can we now work out when a premise changes? → What lines of reasoning can practitioners now follow, and where will they need a specialist method? → When the task changes, who can tell what to revise, and on what grounds?
 
 #### C.39.SMS:4.1 - Discover the work the synthesis has to explain
 
@@ -48,15 +50,37 @@ Now change who has to make the choice. Can that agent obtain the same grounds in
 
 #### C.39.SMS:4.2 - Build the common ontology around the choices
 
-For each achievement, identify the things acted on, the agents and their means, the changes they can bring about, the properties by which anyone judges the result and the relations on which the explanation relies. What does each method leave free? What does another method assume about that freedom? Work out which subjects are the same, which differ and what connects them. Keep the original distinctions available through F.0.2 and Part F. Two fields may study different subjects whose interaction is exactly what the new method needs to explain.
+Begin with a decision each school can justify in its own terms. Identify what practitioners act on, who acts and by what means, what can change and how practitioners judge the outcome. What does each method leave free? What does another method assume about that freedom? Pick a conclusion you want to carry from one account to the other. Which subject would have to be the same for that inference to work? Often the two subjects differ and the needed contribution is a way to establish what connects them. Preserve the original distinctions through F.0.2 and Part F.
 
-Distinguish a method, an occasion of doing the work by that method and a description someone can transmit. For each whole involved, name its constituents and how they contribute. A submethod can govern which evidence reaches the encompassing method. An agent can select that method for an assignment. A community can transmit it. These relations answer different questions about the same practice. Use C.39.SA to choose the composition scales and the distinctions each model needs.
+**Build the shared argument from FPF ontics.** An ontic (E.24:4) ties a primary kind and its rule for identity, constitution or recognition to the smallest set of relations needed for the stated uses. For every concept you bring into the argument, find the rule that its users will rely on. How would a practitioner recognize the same instance in the other account? For a relation, identify the participants, what establishes the relation and what counts as one occurrence. Give each school’s terms for those participants and the facts that would warrant the inference there. A rule about what would suffice for a design and evidence of what actually happened answer different questions.
+
+Use an existing rule directly where it answers the question. When several are needed together, show which participant or result connects the claims and derive the conclusion for this use (E.24:4.5). If a connection is missing, try to derive it from established relations (A.6.RCD). Where several uses depend on keeping the same rules together, consider extending an ontic or introducing one under E.24. A new public kind is a further decision under E.24.UK. State what you can still conclude while a proposed connection remains open.
+
+**Find the basis another synthesis can use.** For a transdisciplinary principle (L3), identify the foundational construction (L4) in FPF and show how its objects and operations acquire the meanings the principle needs. State what makes the construction applicable. For a disciplinary synthesis (L2), identify the L3 principle and show which objects, relations and operations in the discipline let you use it. What extra law, evidence or technique supplies the field result? Follow the argument back to the point where another discipline would have to supply its own grounds. Where FPF lacks the needed basis, develop and test it there before relying on it across syntheses. Use B.5.MR:4.2–4.3 to distinguish these levels of model abstraction and to test a claim of refinement for a given question.
+
+**Follow the subject through a change of account.** To compare descriptions of a method, use the episteme ontic (E.24:5.1). Compare the full claims, what they concern and how their expressions are interpreted (C.2.1:4.1.1). Two descriptions can concern the same method while making different claims about it. To decide whether the method itself is the same, compare how practitioners act, what the participants contribute, where the method applies, the effect or property it secures and the variations it allows (A.3.1:4.7, A.3.2).
+
+For a claim that an agent can carry out that method, establish what the agent can achieve with the means available (A.2.2). For an occasion of actual work, recover who did what by which method (A.3, A.15.1). To credit that work with a change, identify the actual change and establish how the work brought it about (A.3.4:4.1 and A.3.4:4.2.4). Use the distinctions that can affect the choice.
+
+**Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee for a proposed family of controllers. What exactly was established, and for which controllers? First recover the claim using the episteme ontic. A bound on the mean absolute error over a run can hold despite a brief large error. A bound on the maximum absolute error over the run limits every such excursion. Read “error” in both accounts with its measure, interval and reference trajectory before reusing the argument.
+
+Now take the guarantee for the maximum absolute error. Suppose it holds for every controller of the original kind under the stated load and sensing assumptions. Use the ontic for subkind reasoning (E.24.UK:4.2.3, C.3.1:4.1). A subkind relation has two ordered participants, the proposed narrower kind and the original broader kind. Show from the membership criteria that every member of the proposed kind qualifies for the original kind under the same interpretation. For a deliberately closed finite domain, an exhaustive check can establish the inclusion there. The guarantee transfers within that reach when the load and sensing assumptions hold. If the team adds a new controller outside the closed domain, reopen the inclusion question. If it changes the error measure, reopen the claim.
+
+The two inferences meet at the kind of controller the claim is about. Across schools, recover both what the assertion means and which subjects it covers. Where coverage fails, seek a fresh argument for the additional subjects. Changing the wording cannot supply that argument.
+
+For each whole involved, name its constituents and how they contribute. For example, a submethod can govern which evidence reaches the encompassing method. An agent can select that method for an assignment. A community can transmit it. Composition, selection and transmission support different conclusions about the same practice. Use C.39.SA to choose the composition scales and the distinctions each model needs.
+
+**When schools describe functions and layers**, ask what their account lets the designer decide (A.6.F:4.3–4.6). A function may name a contribution the whole needs, a declaration of what a way of working is to provide or the method itself. If the school speaks of a signature, find out what it declares. For a reusable FPF signature, recover the vocabulary, laws and limits on use (A.6.0). A functional layer groups functions by their contribution in a particular architecture (C.30.STRAT:4.2). To decide whether the layers can work together, find the methods that realize the functions. Which result of one operation does another use, who supplies it, and what has to be available for either operation to start? A declaration that specifies the interaction may already rule out an arrangement. Otherwise recover or design that interaction (C.32.LCA:4.8). A further claim that one method is a constituent of another needs the composition argument in B.1.5.CM.
 
 When a contribution seems to have no place in the common account, let its practitioners restate the task in their terms. Trace what they actually act on, what they change and how someone uses the result. This can reveal a different subject or an error in your first boundary. Include the relation you have discovered and reconsider the identities and distinctions on which the other comparisons depend.
 
 Try to express the strongest earlier recommendations and the reasons for them in these terms. Where a reason disappears, locate the choice that lost it. The ontology may merge things on which two different actions depend, the model may omit a connection, or the search may have excluded the practice that made the connection visible. Repair that choice and follow the consequences for the other achievements.
 
-**Choose how practitioners will reason with the common ontology.** Recover a decision that each contributing school knows how to make. What does the practitioner follow across changes, what operation do they perform on it and what makes the answer trustworthy? Compare the answers in the schools’ own terms before choosing common names. When a borrowed term suggests a familiar operation, look for a case in which that operation would give the wrong answer. Try a different name for the same relation, then a view in which practitioners can follow something else they know how to identify (F.18:4.3.2). Starting from either practice, reconstruct the joint decision. Where do you need the other practice’s contribution? How can you obtain it, and what has to be learned to make the switch?
+**When the rules themselves disagree**, find a choice a practitioner would make differently under the two rules. Keep the available facts, means and aim the same. Work out what would happen under each recommendation. Which loss would one rule let the practitioner avoid? At what cost? Check the grounds against the subject, including when a familiar FPF rule is in question (E.24:4, B.5.TC). If each works for a different use, teach practitioners how to tell those uses apart. If the shared rule fails, correct it and revisit the choices it governed (§4.4).
+
+**Compare paradigms of thinking while developing the synthesis.** Take a question you are working on yourself. What do you take as given? Which objects can you follow, which operations can you perform, how do you generate alternatives and why would you trust one of them? Now try the other school's way of framing that same question. What can you construct or rule out with it that you had to guess before? A recurring way of framing problems, generating methods and justifying choices across tasks identifies a paradigm here (C.39:4.3.4). You can change how you reason while working alone and arrive at the same method. You can also change the notation while reasoning as before.
+
+**Choose how practitioners will reason with the common ontology.** Compare the operations in the schools’ own terms before choosing common names. When a borrowed term suggests a familiar operation, look for a case in which that operation would give the wrong answer. Try a different name for the same relation, then a view in which practitioners can follow something else they know how to identify (F.18:4.3.2). Starting from either practice, reconstruct the joint decision. Where do you need the other practice’s contribution? How can you obtain it, and what has to be learned to make the switch?
 
 For example, in a synthesis of methods for comparing models, a school that orders specifications by refinement supplies a way to ask what a model still permits. A school that decomposes systems supplies a way to identify constituents. An engineer can refine the specification of the whole without choosing any decomposition, or list its parts while leaving the same alternatives open for the property at issue. Calling both moves “going down a level” obscures the choice. Ask which systems at which scales matter and which alternatives their models can leave open (C.39.SA, B.5.MR).
 
@@ -78,11 +102,15 @@ These inquiries can lead into one another. To propose a principle, state how cha
 
 #### C.39.SMS:4.4 - Establish the gain and its reach
 
-Use the principle in both directions. Recover each sound earlier achievement under its own conditions. Then derive a decision the strongest available methods, including known ways of combining them, left open. What can a practitioner now design, explain, rule out or revise? The gain can be a way to generate a suitable method for a new task. A limit on what any arrangement can achieve can also settle the question.
+Recover each sound earlier achievement under its own assumptions. Now change a premise. Use the principle to work out which choices can stand, which have to change and how to obtain a workable variant or establish a limit. Compare what practitioners can derive with the best methods already available, including known ways of combining them. Distinguish two gains.
 
-**What did the synthesis add?** Once you have devised an operation, look again for schools you may have missed (§4.1). Who uses this operation for a different purpose? Who achieves your purpose another way? [F.1:4.4](https://fpf.tools/F.1:4.4) helps you look under unfamiliar names.
+**Which knowledge became more compact?** Set aside each school's separate explanation in turn. Recover its useful result from the shared argument and premises available in that field before the result was known. Which rule can practitioners now derive instead of learning and maintaining it separately? If the shared argument were removed, what would they have to work out again? Include the effort of learning the argument, recognizing when it applies and obtaining specialist help. This gain is possible even when every individual recommendation was already known.
 
-Ask what the strongest earlier methods and their known combinations can already achieve. Compare how a practitioner could reach it with each approach, including the synthesis. Start each time with the same task, information and means (§4.6). If the task is to devise an operation, supplying its name can turn invention into looking up a technique. If the task is to find the technique, naming its school can settle the very question at issue. Show how to make any choice the earlier methods still leave open. Where an earlier method already guides the choice, use it directly.
+**What new capability did the synthesis supply?** Identify a decision, construction or limit that the strongest earlier approaches left open. Show how practitioners can now reach it. They might be able to design a method for a new task, or to rule out every design of a proposed kind. When the earlier methods already give this answer, credit them. To claim both gains, show both.
+
+**Check the comparison.** Look again for schools you may have missed (§4.1). Who uses the operation you derived for a different purpose? Who achieves your purpose another way? [F.1:4.4](https://fpf.tools/F.1:4.4) helps you look under unfamiliar names.
+
+Compare how a practitioner could reach the stated result with each approach, including the synthesis. Start each time with the same task, information and means (§4.6). If the task is to devise an operation, supplying its name can turn invention into looking up a technique. If the task is to find the technique, naming its school can settle the very question at issue. Show how to make any choice the earlier methods still leave open. Where an earlier method already guides the choice, use it directly.
 
 **What can each agent change along the way?** If the method under study includes choosing tasks to learn from, fixing a single training sequence for all agents takes that choice away. Let each method determine how its training tasks are chosen. Include the work of choosing them in the cost of developing the method. For a promised improvement on the original task, bring each result back to that task ([C.40.CD:4.4](https://fpf.tools/C.40.CD:4.4)). If the claim is that one approach gains more from additional resources, compare their results and costs at matched budgets across the range that matters ([C.19.1](https://fpf.tools/C.19.1:2)).
 

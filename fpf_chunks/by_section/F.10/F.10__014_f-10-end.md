@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.10"
-pattern_title: "Apply and Interpret Evidence, Standard and Requirement Statuses"
+pattern_title: "Apply and Interpret Evidence, Standard and Clause Statuses"
 section_id: "F.10:End"
 section_title: "F.10:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__014_f-10-end.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "F.10 — Apply and Interpret Evidence, Standard and Requirement Statuses"
+  - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:End — F.10:End"
-line_start: 132193
-line_end: 132194
+line_start: 132377
+line_end: 132378
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -29,8 +29,8 @@ dependencies:
   - "G.11"
   - "G.6"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
-  - "RequirementStatus"
   - "StandardStatus"
   - "direct result"
   - "governed target"

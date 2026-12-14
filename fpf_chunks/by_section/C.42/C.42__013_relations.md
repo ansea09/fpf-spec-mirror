@@ -6,12 +6,12 @@ section_id: "C.42:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__013_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:12 — Relations"
-line_start: 96406
-line_end: 96416
+line_start: 96549
+line_end: 96559
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -25,7 +25,7 @@ keywords:
 ### C.42:12 - Relations
 
 - **A.3.1** supplies Method identity and the distinction from descriptions and performances.
-- **A.11.OP** tests one proposed requirement's contribution; **C.11.DUA** resolves consequential questions of advice or inquiry worth.
+- **A.11.OP** tests the contribution of one proposed step. **C.11.DUA** assesses the value of advice or inquiry.
 - **B.1.5.EW** recovers encompassing work; **B.1.5.RS** evaluates the compatibility of a constituent replacement with its affected uses.
 - **C.28.CM** constructs and challenges a causal explanation when that explanation changes the intervention or attribution.
 - **C.39** develops a missing obtaining operation or connection; **C.38** constructs whole alternatives when the available ingredients are not yet comparable.

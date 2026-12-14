@@ -6,12 +6,12 @@ section_id: "F.14:10"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__011_worked-cases.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:10 — Worked cases"
-line_start: 133237
-line_end: 133306
+line_start: 133433
+line_end: 133502
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ Result after that premise:
 * `night`, `remote`, and `on-call` are qualifiers in the proposed wording. Recover the claim each qualifies—for example, a schedule, location relation, `SystemRoleAssignmentStatePredicate`, WorkPlan, or policy condition—and use the pattern that defines, constrains, or tests that claim.
 * A new system-role kind is blocked unless A.2 with C.3 independently recovers a distinct local kind through its `U.System` candidate domain, operative work-facing membership condition, useful member/non-member boundary, and continuity rule.
 
-  Its criterion may use, for example, a capability, Work, or an assignment established separately, but assignment conditions, a Method, and Work implications are not universal requirements. A practice, source, suffix, or naming ReferenceScheme does not create the kind or its difference.
+  Its criterion may use, for example, a capability, Work, or an assignment established separately, but assignment conditions, a Method, and Work implications may be irrelevant to classifying a particular System. A practice, source, suffix, or naming ReferenceScheme does not create the kind or its difference.
 
 #### F.14:10.3 - SLO compliance labels
 
@@ -87,14 +87,14 @@ Result:
 * F.10 recovers status family, status value, status window, confidence, or deontic or policy use.
 * Presentation labels may stay local or be named by the direct status pattern. They do not become a system-role kind, `SystemRoleKindDescription`, or relation structure among system-role kinds.
 
-#### F.14:10.4 - Evidence and requirement suffixes
+#### F.14:10.4 - Evidence and clauses in proposed role names
 
 Candidate family: `EvidenceRole`, `RequirementRole`, `StandardRole`, `SourceRole`.
 
 Result:
 
 * No work-facing system-role kind is recovered from suffix alone.
-* Route each recovered claim separately: bounded evidence reliance goes to A.10; an actual named assurance claim goes to B.3; description-use ambiguity goes to E.10.D2 for recovery only; and publication occurrence, form, or carrier goes to E.24.PUB. A requirement, standard, source, access, or policy use goes to the pattern that directly defines, constrains, or tests that exact claim. If none exists, return `missing-governor`.
+* Route each recovered claim separately: bounded evidence reliance goes to A.10; an actual named assurance claim goes to B.3; description-use ambiguity goes to E.10.D2 for recovery only; and publication occurrence, form, or carrier goes to E.24.PUB. For `RequirementRole`, ask what the entry lets its reader conclude. In a register, “reply by Friday” could record a request or an accepted deadline. Find who requested a reply and who, if anyone, undertook to deliver it. Use E.10:0.2b.1 and the direct pattern for the request, commitment, standard, source, access or policy use. If none exists, return `missing-governor`.
 * A durable name may be admitted for the recovered relation, but not as a local system-role kind.
 
 #### F.14:10.5 - Same spelling across two local-sense bases

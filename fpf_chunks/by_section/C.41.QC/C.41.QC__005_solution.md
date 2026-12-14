@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 95897
-line_end: 95956
+line_start: 96040
+line_end: 96099
 dependencies:
   - "A.10"
   - "C.41"
@@ -26,15 +26,15 @@ A.10 governs evidence reliance; A.19.ULSAM governs a numerical aggregation. This
 
 #### C.41.QC:4.1 - Recover the claim, basis and intended reliance
 
-Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41---select-checklist-questions-for-a-work-result) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39rq---construct-situated-method-requirements) when the missing criterion concerns a Method contribution.
+Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41---select-checklist-questions-for-a-work-result) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39rq---derive-criteria-for-a-method-in-use) when the missing criterion concerns a Method contribution.
 
-Then name the checking means: a person applying a judgement, a comparison script, an observation tool or a model-based evaluator. What does it observe or consume? What answer does it produce? What will another person or system infer from that answer? Administrative claim-checking Methods supply the distinctions needed for that domain.
+Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain.
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
-Separate two uncertainties. A criterion can faithfully express the description while the description poorly serves the work. A checking means can also fail to apply that otherwise useful criterion. Investigate the uncertainty that changes the intended use.
+**Which judgement could be wrong?** Decide first what the recipient can do with the result, then what counts as meeting the agreed terms. Where the two judgements can differ, keep both. Test whether the proposed criterion answers the question entrusted to it. Then ask whether the checker can apply that criterion. A more accurate check of the wrong characteristic will leave the original question open.
 
-A cheap indirect signal can justify further examination without certifying the larger result when it passes. An obsolete edition label on the card box can prompt inspection of its contents; a current label alone does not establish that every card was replaced.
+For example, an obsolete edition label on a box can give the packer reason to inspect the cards. Would a current label also warrant accepting the contents? Find out whether someone can relabel a box while leaving the earlier cards inside. If so, even a current label leaves the contents in doubt.
 
 Name this intended inference and next move. Challenge both false reassurance and unnecessary alarms. If the visible signal can be produced while bypassing the substantive work, examine whether it remains informative for the intended use.
 
@@ -62,7 +62,7 @@ A selective rubric or pairwise judgement can help with an interpretive or relati
 
 Qualify that judging arrangement on cases whose consequential answers have adequate grounds independent of the checker being evaluated. Compare false passes, false failures and obtaining those grounds as well as the cost per judgement.
 
-Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Two evaluators can make independent judgements about the same drawing against the same tolerance. Establish how each reached their answer under the required conditions. Their agreement supplies two assessments and still only one drawing. A requirement for a second source observation calls for that observation.
+Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Two evaluators can make independent judgements about the same drawing against the same tolerance. Establish how each reached their answer under the required conditions. Their agreement supplies two assessments and still only one drawing. If the decision calls for a second observation at the source, arrange one.
 
 When work is repeatedly optimized against a score, compare earlier and later work results on consequential characteristics and suitable new cases. A rising score can reward surface changes while the intended result deteriorates. For the importer, a more persuasive success report leaves identifier loss unchanged. Inspect the proposed shortcut and obtain evidence beyond the optimized signal.
 

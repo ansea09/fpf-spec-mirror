@@ -6,12 +6,12 @@ section_id: "B.5.RA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 50533
-line_end: 50546
+line_start: 50587
+line_end: 50600
 dependencies:
   - "B.5"
   - "B.5.MPC"

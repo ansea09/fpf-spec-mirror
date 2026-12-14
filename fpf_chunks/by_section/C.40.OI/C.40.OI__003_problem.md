@@ -6,12 +6,12 @@ section_id: "C.40.OI:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__003_problem.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:2 — Problem"
-line_start: 92449
-line_end: 92462
+line_start: 92590
+line_end: 92603
 dependencies:
   - "A.15.9"
   - "B.5.PI"

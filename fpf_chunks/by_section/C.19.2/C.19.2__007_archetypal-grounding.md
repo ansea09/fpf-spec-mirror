@@ -6,12 +6,12 @@ section_id: "C.19.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__007_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:5 — Archetypal Grounding"
-line_start: 65158
-line_end: 65178
+line_start: 65226
+line_end: 65248
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -36,22 +36,24 @@ keywords:
 
 ### C.19.2:5 - Archetypal Grounding
 
-**Repeated audited handoffs.** A fleet has 400 maintenance handoffs each year. The required result is an audited maintenance-decision episteme with a fixed safety and interoperability guarantee. Candidate generation is complete: an ontology-backed Method and a lighter local decision Method are eligible; their descriptions are available. A spreadsheet macro is excluded because it cannot preserve required relation-occurrence identity.
+**Example of deciding when repeated use repays setup.** A fleet operator expects 400 maintenance handoffs in a year. At each handoff the receiving team must be able to tell which decision concerns which occurrence of maintenance, including repeated work on the same asset. It needs an audited record (an episteme) with agreed safety and interoperability guarantees. Two Methods meet those conditions, one based on an ontology and one using local records. Both have descriptions the team can use. A proposed spreadsheet macro merges occurrences that share the asset identifier. It fails the identity check before costs enter the comparison.
 
-In this constructed planning account, both eligible Methods satisfy the same guarantee and material non-time conditions. The complete expected setup and per-handoff effort are comparable person-hours, including the required learning, review and integration. Forty setup hours are available. The ontology-backed Method needs 40 hours initially and 6 minutes per handoff; the lighter Method needs 2 hours initially and 14 minutes per handoff.
+For this planning example, both eligible Methods satisfy the same guarantee and other constraints. The team can spend up to 40 hours on setup and chooses the Method with the lowest total expected effort over the handoffs. The estimates include learning, review and integration. The ontology-backed Method takes 40 person-hours initially and 6 minutes per handoff. The lighter local Method takes 2 hours initially and 14 minutes per handoff.
 
 | Horizon | Ontology-backed Method | Lighter Method |
 | --- | --- | --- |
 | 400 handoffs | 40 + 400 × 6/60 = 80 hours | 2 + 400 × 14/60 = 95 hours 20 minutes |
 | 100 handoffs | 40 + 100 × 6/60 = 50 hours | 2 + 100 × 14/60 = 25 hours 20 minutes |
 
-The setup difference is 38 hours and the per-handoff saving is 8 minutes: the methods tie at 285 handoffs. At the declared 400-handoff horizon, C.11 returns `choose now` for the ontology-backed Method on the supplied equal-guarantee basis, saving an expected 15 hours 20 minutes. If the feasible horizon falls to 100, the same basis favors the lighter Method. These are conditional estimates, not observed maintenance results; changed costs or guarantees reopen their respective questions.
+The extra 38 setup hours cost 2,280 minutes. At 8 minutes saved per handoff, both Methods take the same total effort at 285 handoffs. For 400 handoffs the team selects the ontology-backed Method (`choose now` under C.11), saving an estimated 15 hours 20 minutes. For 100 handoffs it would select the lighter Method.
 
-An admitted maintenance-information System performs the dated configuration and application Work using the selected ontology-backed Method. The account recovers the System's A.13 core and independently admits the Work under A.15.1. Because the current question is whether setup cost is repaid across the handoffs and consumes no assignment-bound attribution, this example does not open F.6 or expose assignment identity, species, participants, or attribution detail. A later attribution-bearing claim adds F.6 through the same obtaining A.13 assignment.
+**What can the team reuse from this calculation?** Suppose the planner revises the annual forecast to between 320 and 360 handoffs before either setup starts. If the same guarantees and effort estimates hold, even 320 handoffs repay the setup. The earlier calculation still settles which Method saves effort. For staffing, recompute the workload. The ontology-backed Method would take 72 to 76 hours including setup, down from 80. Now consider a forecast that spans counts both below and above 285. Each Method saves effort for part of that range. Find out whether a better forecast could change the choice enough to justify obtaining it (C.11.DUA). When the same team later considers switching after setup, compare the effort still ahead (C.42 §5.1).
 
-A separately admitted maintenance-decision System then performs decision Work using the selected Method. Its A.13 core and independent A.15.1 Work admission are recoverable; this setup-cost example consumes no assignment-bound attribution, so F.6 remains unopened. Under `A.6.1`, application `MaintenanceDecisionApplication-1` of operation `DecideMaintenance`, declared by `MaintenanceDecisionMechanism-E1`, returns `AuditedMaintenanceDecision-1` under result declaration `DecisionResult`; no Work-to-result or production claim is made. To check the forecast, compare actual setup and effort per audited handoff on comparable work and verify that the required guarantee still holds. Reconsider the application if the revised costs, guarantee or expected number of handoffs change which path is worth using.
+**What work does the cost estimate cover?** In this example a maintenance-information System performs the configuration and application Work. A maintenance-decision System separately performs the decision Work using the selected Method. For each claim about dated Work, assume the performing System has been identified under A.13 and the Work independently admitted under A.15.1. Include the staff time for both kinds of work in each estimate, counting any shared work once. The cost comparison needs no assignment details. For a later question about who acted in a particular assignment, use F.6 with that A.13 assignment.
 
-**One-off naming repair.** A team already has the typed-relation method for one local, reversible naming decision. No rival is live and the current method has a credible small path, so no option set or choice result is created. The team performs the minimal wording and typing work and returns a scoped terminology decision. Recurrence, integration, a failed result, or a stronger guarantee may later open candidate generation and choice.
+In the example’s account of the result under A.6.1, the team identifies `MaintenanceDecisionApplication-1` as an application of `DecideMaintenance` declared by `MaintenanceDecisionMechanism-E1`. The application returns `AuditedMaintenanceDecision-1` under `DecisionResult`. Establishing which Work produced a particular record would take evidence of that production. To check the savings forecast, compare the setup and effort per comparable audited handoff with the estimates and verify the promised guarantees. Revisit the choice if the evidence changes the comparison.
 
-**Non-use.** If the blocked result comes from missing telemetry while the method, state kinds, and action distinctions are already clear, return to measurement and evidence work. Apparatus selection cannot manufacture the missing observation.
+**Example of using one method for a local naming decision.** A team already distinguishes the agent that submitted a record from the agent that approved it. A column headed “owner” is used only to look up the submitter. The team verifies that the column identifies the submitting agent, including when another agent approved the record. The team labels the column “submitted by” in that view. This reversible change uses the existing distinction without opening a choice among methods. If another team later needs the approver too, check whether the records identify that agent independently. A new label can expose an existing distinction. Collecting a missing observation is a different job.
+
+**Example of when to stop configuring.** If the method, state kinds and actions are clear and the gap is a missing observation, return to measurement and evidence work. Determine whether the observation can still be obtained and what can be concluded without it.
 

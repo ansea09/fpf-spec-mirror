@@ -6,12 +6,12 @@ section_id: "A.19.CHR:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__011_rationale.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:10 — Rationale"
-line_start: 39071
-line_end: 39082
+line_start: 39119
+line_end: 39130
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -43,7 +43,7 @@ keywords:
   - "no hidden thresholds"
   - "planned baseline"
   - "set-return selection"
-  - "suite obligations"
+  - "suite conditions"
   - "tri-state guard decision"
 ---
 
@@ -51,7 +51,7 @@ keywords:
 
 The suite description records membership and shared conditions, while each member declaration supplies its own operation contract. This arrangement has four consequences:
 
-1. **Member contracts remain distinct.** The suite is a D-episteme that enumerates mechanisms and obligations. Each A.6.1 member declaration retains its arguments, results, laws and admission conditions.
+1. **Member contracts remain distinct.** The suite is a D-episteme that enumerates mechanisms and conditions for their joint use. Each A.6.1 member declaration retains its arguments, results, laws and admission conditions.
 
 2. **Spec refs remain centralized.** CN-Spec and CG-Spec state the applicable comparison, normalization, indicator-choice and numeric-admission conditions. The suite cites those specifications without copying their content.
 

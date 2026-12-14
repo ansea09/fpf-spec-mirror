@@ -6,12 +6,12 @@ section_id: "B.4.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:4 — Solution"
-line_start: 48191
-line_end: 48282
+line_start: 48243
+line_end: 48334
 dependencies:
   - "A.15"
   - "A.16"
@@ -54,7 +54,7 @@ The route publication should identify:
 - any **conditions that would change the candidate set or its selection**,
 - and any published **typed downstream publication**.
 
-An existing publication can serve the receiving question when its content, form and availability meet the publication requirements. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
+Use an existing publication if the intended users can obtain what they asked for in the agreed form. They may need one way to proceed, a comparison of alternatives, a recommendation with its grounds or an account of who selected a route and why. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
 
 For specialization-sensitive routes, state the declared task family or utility target, any budget condition that qualifies the proposed continuation, any unresolved fact needed for its use or selection, and the downstream subject pattern with its entry conditions.
 
@@ -94,7 +94,7 @@ The candidate route set may contain, among others:
   - `ActionInvitationRoute`
   - `ProblemAbductionRoute`
   - `MethodWorkRoute`
-  - `RequirementCommitmentRoute`
+  - `CommitmentInquiryRoute`. Use it to find out whether anyone undertook a commitment and what it covers. For an older `RequirementCommitmentRoute` entry, first recover the question under §15.4.
 - conditional extension routes for bounded specialization or corridor discovery:
   - `TaskFamilySpecializationRoute`
   - `AdaptationProbeRoute`

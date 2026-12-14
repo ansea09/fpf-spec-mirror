@@ -6,12 +6,12 @@ section_id: "C.32.LCA:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__003_problem.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:2 — Problem"
-line_start: 81012
-line_end: 81019
+line_start: 81082
+line_end: 81089
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

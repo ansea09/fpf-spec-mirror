@@ -6,12 +6,12 @@ section_id: "C.29.PO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:1 — Problem frame"
-line_start: 75002
-line_end: 75005
+line_start: 75072
+line_end: 75075
 dependencies:
   - "A.18"
   - "A.19"

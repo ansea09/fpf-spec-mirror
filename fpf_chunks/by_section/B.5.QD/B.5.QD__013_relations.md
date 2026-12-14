@@ -6,12 +6,12 @@ section_id: "B.5.QD:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__013_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:12 — Relations"
-line_start: 51830
-line_end: 51838
+line_start: 51884
+line_end: 51892
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

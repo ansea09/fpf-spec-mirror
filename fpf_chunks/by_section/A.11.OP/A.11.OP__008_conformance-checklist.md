@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "A.11.OP"
-pattern_title: "Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+pattern_title: "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
 section_id: "A.11.OP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:7 — Conformance Checklist"
-line_start: 28977
-line_end: 28993
+line_start: 29025
+line_end: 29041
 dependencies:
   - "A.10"
   - "A.11"
@@ -25,6 +25,7 @@ dependencies:
   - "C.11"
   - "C.11.DUA"
   - "C.19.2"
+  - "C.42"
   - "E.11.PUA"
   - "E.11.PUR"
   - "E.13"
@@ -37,14 +38,14 @@ keywords:
 
 | Check | Passing condition |
 | --- | --- |
-| `CC-A11.OP-1` Governed requirement | One proposed mandatory requirement, one declared use, and one nearest substantive horizon are recognizable. |
-| `CC-A11.OP-2` Substantive receiver | The justification reaches a named subject decision, receiving use, selected result, assurance use, or recovery use; the requirement's own route state is not its receiver. |
-| `CC-A11.OP-3` Three-branch comparison | Keeping and removing the requirement have been compared through decision-changing result, selected realization, and assurance or recoverability preservation. |
+| `CC-A11.OP-1` Proposed step | Which action or use of apparatus is under consideration, on what occasions and up to which decision, result, assurance or recovery? |
+| `CC-A11.OP-2` Substantive receiver | Identify the receiving use and what it depends on beyond recording that the step was completed. |
+| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
 | `CC-A11.OP-4` Material plausibility | Each claimed difference has the basis appropriate to its subject, evidence, risk, causal, decision, or assurance claim; bare logical possibility and information volume are insufficient. |
-| `CC-A11.OP-5` Deterministic realization | A required deterministic step is retained when it realizes the already selected result without fabricated outcome branches. |
+| `CC-A11.OP-5` Deterministic realization | Keep the step when it produces a needed result that would otherwise be missing. Check separately whether anyone undertook to perform it again. |
 | `CC-A11.OP-6` Delayed decision value | For an inquiry proposed for a later decision or reliance, at least one materially plausible result reaches that named use inside the horizon. This contribution is not sufficient to require acquisition; a live inquiry decision also establishes obtainability and worthwhile contribution under its direct owner. |
 | `CC-A11.OP-7` Assurance boundary | A retained assurance or recovery action names the relied-on condition, the rule setting the floor and the applicable evidence requirements. Where a further decision is needed, identify who is empowered to make it. |
-| `CC-A11.OP-8` Disposition boundary | Passing a branch establishes contribution only. The final disposition uses the applicable choice, realization, assurance or authority basis; appraisal of a requirement's merits remains separate from its current force. |
+| `CC-A11.OP-8` Disposition boundary | What would the team lose if the performer could choose another way? Identify the grounds for insisting on this step and any rule or undertaking in force. For a proposed change identify who can make it and when it could take effect. |
 | `CC-A11.OP-9` Light result | Ordinary use ends in a direct disposition with the basis needed for its use; a durable result uses an existing record kind required by a named later use. |
 | `CC-A11.OP-10` Direct-owner return | Each downstream claim remains with the direct pattern named in Relations and is obtained from that pattern by value. |
 | `CC-A11.OP-11` Reopen condition | The disposition names or makes recoverable which change in horizon, result, transformation, duty, reliance, or alternative can reopen it. |

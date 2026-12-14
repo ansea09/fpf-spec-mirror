@@ -6,12 +6,12 @@ section_id: "B.4.1:13"
 section_title: "Worked Route Sets"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__014_worked-route-sets.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:13 — Worked Route Sets"
-line_start: 48325
-line_end: 48346
+line_start: 48377
+line_end: 48400
 dependencies:
   - "A.15"
   - "A.16"
@@ -36,11 +36,13 @@ keywords:
 ### B.4.1:13 - Worked Route Sets
 
 #### B.4.1:13.1 - Multi-route operator case
+**Which question does a warning justify asking?** Find out what a recipient can change now. A question about immediate action calls for the available means and authority to act. A question about the cause calls for evidence that can distinguish explanations. A question about a duty calls for the rule or undertaking, the party it covers and the circumstances that bring it into effect. One warning can prompt all three inquiries.
+
 An operator is asked what a service-latency alert warrants. As a cue for investigating the delay, the rise recorded after the configuration change warrants asking what caused it. The response-time clause may apply to a particular service and incident window. To compare possible continuations for the recipients, the operator may publish a route set containing:
 
 - `ActionInvitationRoute`,
 - `ProblemAbductionRoute`,
-- and `RequirementCommitmentRoute`.
+- and `CommitmentInquiryRoute`.
 
 The investigator would need grounds for explaining the delay. The duty manager would need to know whether the clause applies and whether its trigger was reached within the window. An increase alone can occur entirely below a trigger. Use `A.2.8` for the resulting duty question. An authorized intervention can be appropriate before either the cause or the contractual duty is established.
 

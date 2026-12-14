@@ -6,12 +6,12 @@ section_id: "F.16:1"
 section_title: "Intent & applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__002_intent-applicability.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:1 — Intent & applicability"
-line_start: 133886
-line_end: 133897
+line_start: 134082
+line_end: 134093
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ### F.16:1 - Intent & applicability
 
-**Intent.** Provide a one-page worked-example shape that starts with a recognizable question and practical gain, names the actual values and obtaining relations, exposes exact sources and evidence, and leaves a clear boundary.
+**Intent.** Choose and develop a worked example that teaches a particular inference or way of working. The reader can see what the practitioner knew at the start, how the practitioner found what mattered and which part of the reasoning can be used again. For a decision about one case, make the grounds of that decision accessible.
 
 Optional lexical cells and comparison tables help navigation only when they reduce reader effort.
 

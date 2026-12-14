@@ -6,12 +6,12 @@ section_id: "E.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__006_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:4 — Solution"
-line_start: 125450
-line_end: 125971
+line_start: 125616
+line_end: 126139
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -51,6 +51,8 @@ For a dependent use requiring an adopted unit, establish the decision or applica
 `Action-facing` means that the connection among rules matters to what a practitioner can understand or do. To choose the relation set, work back from that use. Which wholes and constituents enter the question for each relevant kind of holon? What must the model distinguish at those scales? Consider what the individual rules already establish. If they allow situations with different answers, identify the dependency or condition that accounts for the difference. Show how the proposed rules together, with the facts of a particular use, warrant the needed inference. One existing rule can supply it in full. A question about organizing several practices may require only one new distinction, or may be solvable entirely with existing ones.
 
 A kind's independently justified membership rule also supplies no additional ontology unit by itself. When direct rules already close the named uses, record that no additional durable ontic is needed and select direct subject-pattern use, or bounded coordination when several claims must be read together. An empty relation set is not positive evidence of connected coordination, and adding a nearby relation merely to fill the set does not establish a contribution.
+
+**When two rules lead to different decisions**, recover the question each was designed to answer. Apply both to the same proposed action with the information available to the practitioner. Which cases would one rule group together that the other would distinguish? Work out whether the proposed action would still achieve its purpose in those cases. Preserve a distinction where losing it would change what the practitioner could safely do or infer. If the two rules serve different purposes, show when to use each. If they make conflicting claims for the same use, compare their grounds with how the subject works (B.5.TC). Correct an unsound rule where it is defined and reconsider the conclusions that used it. While the dispute is open, keep the conclusions that hold on either account and state what would settle the rest.
 
 Keep two layers explicit:
 

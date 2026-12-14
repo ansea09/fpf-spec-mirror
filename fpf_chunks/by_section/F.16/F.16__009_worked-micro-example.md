@@ -6,12 +6,12 @@ section_id: "F.16:8"
 section_title: "Worked micro-example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__009_worked-micro-example.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:8 — Worked micro-example"
-line_start: 133987
-line_end: 134040
+line_start: 134188
+line_end: 134245
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 #### F.16:8.0 - A complete constructed availability case
 
-**Question and gain.** Does the supplied June observation support the service promise's 99.9% availability threshold? The example separates the measurement and acceptance result from a runbook's approval.
+**Question and gain.** To teach how a promise determines what to observe, compare a promise about a whole period with one about each of its parts. First ask when different histories count as equally good under the rule. If only total available time matters, rearranging outages within the period leaves the verdict unchanged. If every day is judged separately, the distribution among days can decide the outcome. In this service example the period is June. What can the evaluator establish from a single monthly total?
 
 **Inputs and direct rules.** This is a constructed case, not a report of observed service performance. Take as independently admitted inputs the service-delivery Work `Delivery-June` and evaluation Work `Evaluation-July-1`, with their performers' A.13 cores and A.15.1 admissions already established.
 
@@ -64,29 +64,33 @@ The observation's subject, characteristic, window, unit and complete coverage ar
 
 **Application and result.** During `Evaluation-July-1`, the evaluator enacts the declared evaluation Method through the A.6.1 application `Availability-Application-June` with `availableMinutes=43160`, `totalMinutes=43200` and `threshold=0.999`. The application calculates `43160/43200 = 0.999074074...`, compares it with `0.999`, and returns `Met` on the declared acceptance scale.
 
-If a separately recovered F.10 rule maps `Met` to `RequirementStatus=Satisfied` for this clause and window, that status can be reported; the application result alone is already the worked conclusion.
+If a separately recovered F.10 rule maps `Met` to `ClauseStatus=Satisfied` for this clause and window, that status can be reported; the application result alone is already the worked conclusion.
 
 **Evidence and bounded use.** The descriptive A.10 account cites the exact observation-subject/measurement basis, promise-outcome fit, evaluation application and result-binding facts. Those independently established premises supply the evidence demanded by this acceptance rule, so `pass` is limited to explaining this June result. There is no separately named assurance claim, future-availability conclusion or permission claim.
 
-**Replay and boundary.** The available and unavailable minutes sum to 43,200. The 40 unavailable minutes are below the permitted 43.2, and the computed ratio exceeds 0.999. With 50 unavailable minutes the same rule would return `NotMet`.
+**Replay and boundary.** The available and unavailable minutes sum to 43,200. The 40 unavailable minutes are within the allowance of 43.2 minutes (at most 43 whole minutes), and the computed ratio exceeds 0.999. With 50 unavailable minutes the same rule would return `NotMet`.
 
-With missing observations, bound the unavailable time over the full window. Forty confirmed unavailable minutes and two unclassified minutes, with every other minute confirmed available, give at most 42 unavailable minutes. The threshold is met. Forty-four confirmed unavailable minutes already establish `NotMet`. If a qualifying and a failing history both fit the evidence, leave this threshold decision open. Apply any separately stipulated complete-trace or missing-data rule to the obligation it governs.
+**Variation for teaching how to handle missing observations.** The monthly rule allows 43.2 minutes of downtime. Start with 40 confirmed unavailable minutes. If two more minutes are unclassified and all others are known to be available, at most 42 minutes were lost. The threshold was met. With 44 confirmed unavailable minutes, the result is already `NotMet`.
 
-For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. Choose a fresh pair of histories that have the same monthly total and yield different daily verdicts. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Only the second meets 99.9% on every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
+Now suppose there are 40 confirmed unavailable minutes and four minutes with no observations. All remaining minutes were available. If service was available for at least one full minute of the gap, downtime was at most 43 minutes. If service was unavailable throughout the gap, it was 44. Suppose both outcomes fit the evidence. The evaluator can now ask whether other evidence establishes even one full minute of availability in the gap. That would suffice to establish that the threshold was met.
+
+**Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
+
+For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. To see what the monthly total leaves open, construct two new histories with the same thirty minutes of downtime in June. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Each 1,440-minute day permits 1.44 minutes of downtime. Only the second history meets 99.9% every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
 The following is an application sketch. Supply the named source passages, exact relations, observations and result before claiming it is a completed worked example.
 
-**Title and situation.** *An alarm log does not by itself prove monthly uptime.* Operations has an approved runbook and a month of IEC task and alarm logs; a service report must judge the exact ITIL promise-content claim.
+**Title and situation.** *Which records tell us whether users could connect?* The service team has an approved runbook and a month of equipment alarms and task logs. The report concerns the availability promised in the customer's agreement. Identify which records describe access to the service and which describe only the equipment.
 
-**Worked claim.** June uptime is judged from admissible observations of the promised service outcome over the stated population and window. Alarm and command records may contribute evidence only through explicit relations and coverage limits.
+**Worked claim.** An equipment alarm can coincide with continued service through a second channel. Find out which failures interrupt access, what the log would record during each of them and what it would record during normal service. Use that relation to decide which periods you can classify and whether the remaining uncertainty could affect the June verdict.
 
-**Actual subjects and routes.** The ITIL promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
+**Actual subjects and routes.** The agreed promise content and its promise-use, delivery, and fulfilment relations use A.2.3; the service-delivery Work and separate evaluation Work use A.15.1; the exact observations, availability characteristic, scale, and values use C.16; A.6.1 identifies the evaluation application and result binding; F.12 supplies the evaluation shape; A.10 describes the independently established evidence relations and qualifies the bounded reliance; and B.3 applies only when an actual named assurance claim is current.
 
 To recognize the runbook as a MethodDescription under A.3.2, identify its one admitted Method as its exact subject and a substantive claim about that Method as a way of doing. Name the edition here only when it changes the evaluation result or replay.
 
-**Source basis.** Cite the ITIL edition and promise passage, IEC edition and task and alarm passages, observation source and procedure, and any source-local meaning needed to interpret *availability* or *alarm*.
+**Source basis.** Cite the applicable agreement and its availability clause, the log definitions, and the observation procedure. Where a party has adopted an ITIL definition or an IEC convention, give the relevant edition and passage and show how it applies here. Identify which adoption or agreement gives it effect.
 
 **Relations and limits.** State which observations concern which Work. First ask whether the observation and its measurement model directly concern the promised availability characteristic. If they do, use C.16 and A.10 and add no proxy.
 
@@ -96,9 +100,9 @@ If the case uses an indicator, apply E.13 only when that indicator is optimized 
 
 **Result.** A System performs evaluation Work, enacts the evaluation Method, and applies the declared availability rule to June's in-scope observations. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
 
-Map the result to `RequirementStatus=Satisfied` or `RequirementStatus=Violated` only through the exact F.10 rule. When the available evidence permits both threshold outcomes, state what remains open. Report `EvidenceStatus=Inconclusive` or `RequirementStatus=Pending` only when the corresponding F.10 rule supports that status. Preserve any result the local acceptance scale prescribes.
+Map the result to `ClauseStatus=Satisfied` or `ClauseStatus=Violated` only through the exact F.10 rule. When the available evidence permits both threshold outcomes, state what remains open. Report `EvidenceStatus=Inconclusive` or `ClauseStatus=Pending` only when the corresponding F.10 rule supports that status. Preserve any result the local acceptance scale prescribes.
 
 Create a verdict episteme only if another use needs it. State whether the promise was met, was not met, or cannot yet be judged from the evidence. The approved runbook establishes none of these results or statuses.
 
-**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and RequirementStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
+**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
 

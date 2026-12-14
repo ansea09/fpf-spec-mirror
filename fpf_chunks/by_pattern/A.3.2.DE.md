@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.2.DE.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
-line_start: 12318
-line_end: 12504
+line_start: 12346
+line_end: 12532
 dependencies:
   - "A.3.2"
   - "C.37"

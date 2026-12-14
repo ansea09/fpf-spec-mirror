@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "A.11.OP"
-pattern_title: "Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+pattern_title: "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
 section_id: "A.11.OP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:1 — Problem frame"
-line_start: 28793
-line_end: 28828
+line_start: 28829
+line_end: 28866
 dependencies:
   - "A.10"
   - "A.11"
@@ -25,6 +25,7 @@ dependencies:
   - "C.11"
   - "C.11.DUA"
   - "C.19.2"
+  - "C.42"
   - "E.11.PUA"
   - "E.11.PUR"
   - "E.13"
@@ -35,30 +36,32 @@ keywords:
 
 ### A.11.OP:1 - Problem frame
 
-**Use this when.** Use this pattern when someone proposes making an action or apparatus mandatory and a plausible question remains: does this requirement change the subject work, or does it only make the route look controlled?
+**Use this when.** Someone proposes making a new or existing step compulsory. Who would lose which result, basis for a decision or means of recovery if the step were omitted? Would they lose it on every occasion or only in circumstances the performer can recognize in time?
 
-The primary `EntityOfConcern` is one proposed mandatory requirement under one declared use and one substantive horizon. The pattern screens the requirement for a substantive contribution. A contribution is necessary, but does not alone make the work obtainable, worthwhile or obligatory; *action*, *apparatus*, *requirement*, and *horizon* keep their ordinary meanings.
+The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Identify the nearest decision, result, assurance or recovery that depends on the step. This sets the horizon for judging its contribution. A rule about repeating work also calls for a look at what is already available.
 
-**First useful result.** Return one of two short answers:
+**First useful result.** Say where the step contributes and what that contribution warrants.
 
-- retain the requirement for this use and horizon because it has a named substantive contribution and its direct choice, realization, assurance or authority basis justifies requiring the work; or
-- remove the requirement or leave it optional because it has no such contribution, or because a contribution does not justify its burden for this use.
+- Propose a rule for the cases in which leaving the choice open would put a needed contribution at risk and the proposed step is feasible and worth its cost. Identify who can adopt the rule.
+- Elsewhere, leave the step optional or omit it within the discretion available. If another use relies on it, preserve that contribution before dropping the step.
+
+Apply a rule already in force on its own terms, including any exceptions (§4.4).
 
 For a proposed inquiry whose worth is still open, use `C.11.DUA` to compare what can be gained with feasible effort, delay, opportunity cost and downside; use `C.11` when a current chooser and options need a local choice. Finish with the supported answer and feasible continuation, which may retain the current action, narrow a claim or decline an unsupported use.
 
-Ordinary use needs no score or separate record. State the disposition together with the receiving decision, result, reliance, or recovery condition that justifies it.
+For ordinary use, a short explanation of the decision and what depends on it suffices. Keep a record when another participant needs one.
 
-**Three recognition cases.**
+**Examples of contributions to check before adopting a rule.**
 
 - A team has added a second status update before a repair decision. Every possible status leaves the same repair action, and no later user relies on the duplicate update.
 - A laboratory considers a bounded probe that leaves today's setup unchanged but can determine which of two methods will be used next week.
 - A release route contains both a deterministic build step that creates the selected publication and an assurance check whose evidence is consumed by the release decision.
 
-These are one recurring problem across unlike situations: mandatory effort can be ceremonial, immediately productive, decision-relevant only later, or necessary because another use relies on the assurance or recovery condition it preserves.
+For each proposal, identify which work depends on the step and how. That tells you where to look for the consequence of leaving it out, even if today’s decision stays the same.
 
-**What goes wrong if missed.** Requirements accumulate because each sounds prudent in isolation, while their possible results change no substantive choice and produce no selected result. The opposite error removes exploration, deterministic realization, safety evidence, recovery support, or a small discriminating cue merely because it does not change the next administrative state.
+**What goes wrong if missed.** Steps accumulate because each sounds prudent. They take time from the work they were meant to support. The opposite error removes exploration, deterministic realization, safety evidence, recovery support or a discriminating cue because the next administrative action stays the same.
 
-**What this buys.** The practitioner can remove ceremony without treating the fewest steps as the goal. Useful exploration, realization work, assurance, option preservation, and recovery remain when their receiving use is named.
+**What this buys.** A team can cut redundant work while preserving a needed result, a later choice, the evidence for a decision or a way to recover.
 
 **Not this pattern when.**
 

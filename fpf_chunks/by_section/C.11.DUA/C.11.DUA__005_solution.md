@@ -6,12 +6,12 @@ section_id: "C.11.DUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:4 — Solution"
-line_start: 60699
-line_end: 60782
+line_start: 60753
+line_end: 60840
 dependencies:
   - "A.10"
   - "C.11"
@@ -78,15 +78,19 @@ If presenting the advice has no proportionate basis, continue without presenting
 
 An existing obligation still constrains the available continuations. Examine its merits and possible revision through section 4.3 when that question is live.
 
-#### C.11.DUA:4.3 - Appraise a disputed requirement and its current force
+#### C.11.DUA:4.3 - Appraise a disputed criterion and establish which rule applies
 
-When the requirement itself is in question, identify the quantity, activity or claim it governs and the problem it is meant to address. Examine its basis and uncertainty, threshold, protective contribution, burden and distribution of error costs. Include delay and displaced risks: reducing one named risk may increase another.
+**What would change if the criterion changed?** Start with the decision in which it is used. Identify what the criterion is meant to protect and for whom. If the concern is called “safety” or “security”, find the particular hazard and how it could cause harm. What could the proposed action prevent or limit? Establish what is being judged and when. A limit on an activity, a test for admitting an option and an agreement to report the result of a test can all refer to the same measurement.
 
-Compare retaining, tightening, relaxing or replacing the requirement only where these are meaningful alternatives. Resolve labels such as “safety” or “security” to the particular hazard, exposure, action or evidence condition. Apply the same proportionality question to the evidence demanded to justify the requirement itself.
+For a disputed threshold, compare the current limit with a plausible alternative. Which cases would one rule admit and the other exclude? For those cases, what harm could result from admission and what benefit would exclusion forgo? Estimate how often such cases arise and who would bear each loss. Establish what supports the expected effect of acting on the measurement. If changing the limit would also change how participants prepare for the test, include those effects.
 
-A limit below background calls first for distinguishing the incoming background, the activity's attributable increment and the total resulting level. A total-exposure objective can justify reducing background too. Neither “below background” nor “required for safety” settles the merits without that contribution comparison.
+Check whether the available observations let the decision maker distinguish those cases in time (C.16.RM). If measurement uncertainty spans the limit, find out how the rule treats that uncertainty. A better measurement could settle which side of the limit a case falls on. To justify placing the limit there, compare the extra protection with the effort, delay and risks it introduces. Include any protection lost when the work consumes resources needed elsewhere. Identify whose judgement about those trade-offs governs the choice.
 
-Keep the merits judgement separate from the currently available action set. A binding requirement continues to govern until the relevant authority or agreement changes it. Advice can recommend a lawful exception, a revised criterion or another activity and identify the feasible route to that change. If the current requirement makes the proposed action unavailable and no acceptable alternative or timely revision is feasible, state that impasse.
+For an activity specified by a proposal or rule, compare what it adds to the protection already in place with what a different activity could supply. Consider retaining, tightening, relaxing, replacing or removing the safeguard where those choices make sense. Apply §4.2 to further evidence proposed for the appraisal itself.
+
+For example, a reported limit below the incoming background raises a question about **which quantity the criterion governs**. If it limits the increase attributable to an operation, estimate that increase. If it limits the total, account for the incoming background as well. Reducing the total can involve changing the incoming conditions. That distinction tells the engineer which effects to compare before judging the limit (§5.1).
+
+**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result in time, say so.
 
 When applying apparatus under `C.19.2`, compare eligible applications under the current result, guarantee and constraints. A cheaper method that drops a required guarantee is a different proposal. Resume under a revised declaration only when that revision is available through its governing authority or agreement.
 
@@ -96,7 +100,7 @@ Give the supported answer and available continuation in language the recipient c
 
 In a review, explain what the instruction would have its reader do and how that affects the reader’s purpose. A finding can suffice when the author is to devise the repair. If replacement wording is due, supply enough of the passage for the reader to carry out the intended work. A short local change may do this. A fuller replacement may save the author or reader from having to reconstruct the missing reasoning. Keep an evidence demand whose contribution warrants its burden.
 
-Follow the selected method through its completion requirements. Keep the recommendation or decision and its useful basis. An inactive inquiry creates no empty field, no waiver and no requirement to explain why checking was omitted. If a later recipient would otherwise overgeneralize the result, infer fresh evidence or miss a material limitation, retain the minimum explanation in that result. A short useful explanation alone need not instantiate a complete probe account.
+Follow the chosen Method to the point where the recipient can use the answer. Keep the grounds that support the recommendation or decision. If the choice is already settled, omit unused inquiry fields, waivers and explanations of omitted checks unless an applicable rule calls for them. Retain an explanation where a later user might otherwise apply the conclusion too broadly, assume a new observation was made or overlook a material limit.
 
 Apply the same appraisal to any prescribed record. If it has binding force, distinguish its usefulness from what the current procedure requires and use the available revision route. This appraisal does not grant permission to disregard it.
 

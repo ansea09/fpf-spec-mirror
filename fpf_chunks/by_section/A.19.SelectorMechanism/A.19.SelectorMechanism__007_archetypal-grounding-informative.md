@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__007_archetypal-grounding-informative.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:5 — Archetypal Grounding — informative"
-line_start: 41171
-line_end: 41217
+line_start: 41219
+line_end: 41269
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -40,33 +40,37 @@ keywords:
 
 #### A.19.SelectorMechanism:5.1 - Selection under partial comparisons
 
-When comparisons are partial or set-valued, selection must not pretend there is a single best candidate by default. `SelectorMechanism` makes selection explicit, policy-bound, and replayable: it returns a set, including a singleton when the criteria determine one candidate.
+**Which candidates does the rule tell you to retain?** Start with the intended use. Retaining every nondominated candidate, choosing one and forming a portfolio can call for different comparisons of the same candidates. Use `CriteriaSlot` and the applicable policy to identify the pairs needed and what to do if evidence is missing.
+
+For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If `CompareEligibility` returned `abstain` for any required pair, selection stops on this basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
+
+Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
 
 #### A.19.SelectorMechanism:5.2 - Deployment options
 
-**Scenario.** A platform team must pick a set of deployment options for a subsystem under multiple criteria: latency, cost, and regulatory risk. Comparisons are multi-criteria and do not induce a total order.
+**Example of excluding a candidate when evidence is missing.** A platform team is shortlisting deployment options for a subsystem. It compares latency, cost and regulatory risk. Under the declared rule, if one option lacks a risk attestation, exclude it from this shortlist when the evidence policy permits restricted use of the comparisons and all comparisons needed for the rest are covered. Retain every nondominated option among those remaining.
 
 * `CandidateSetSlot = {OptionA, OptionB, OptionC}`.
-* `CriteriaSlot` requires Pareto selection over the three unordered pairs `{A,B}`, `{A,C}`, and `{B,C}`, returns all non-dominated admissible candidates, and preserves the full selected set unless an explicit current criterion requires a singleton.
+* `CriteriaSlot` calls for Pareto selection over the three unordered pairs `{A,B}`, `{A,C}` and `{B,C}`. Keep all nondominated admissible candidates. Any instruction to return just one candidate would need an explicit criterion to determine which one.
 * The finite upstream comparison-application basis covers all three required pairs:
 
-  * `Compare(OptionA, OptionB, ...)` has `GuardDecision = pass`: OptionB is strictly better than OptionA on latency, while OptionA is strictly better than OptionB on cost under the declared comparator. Its `ComparisonResultSlot` records those strict opposite wins, so neither dominates the other;
-  * `Compare(OptionA, OptionC, ...)` has `GuardDecision = degrade` because OptionC lacks the required risk attestation. In this constructed case, the admitted comparator and partial-evidence policy define the empty token set as the lawful output for this restricted use; its output binding contributes no relation token about OptionC; and
-  * `Compare(OptionB, OptionC, ...)` has the same `degrade` basis and likewise contributes no relation token about OptionC.
+  * For `{A,B}`, `CompareEligibility` returns `pass`. `Compare` returns two relations in `ComparisonResultSlot`. OptionB has lower latency and OptionA costs less. Each has a strict advantage under the comparator, so neither dominates the other.
+  * For `{A,C}`, `CompareEligibility` returns `degrade` because OptionC lacks the risk attestation. In this example the comparator and evidence policy specify that `Compare` returns the empty set of tokens for this restricted use.
+  * For `{B,C}`, the same evidence rule applies. `CompareEligibility` returns `degrade` and `Compare` again returns the empty set.
 
   The Selector's `ComparisonResultSlot` argument is the union of those justified member outputs, so its two tokens both trace to the `{A,B}` CPM application. No equality, worse-than, or `abstain` token is fabricated for OptionC.
 * `MinimalEvidenceSlot?` is absent, so evidence is evaluated against `CGSpecSlot.MinimalEvidence`.
-* The selection application binds the three CPM applications and their pair, eligibility, and output bindings; the required-pair coverage and token trace; the deployment-option claim scope and selected regulatory `U.ContextSlice` members; the same predicate basis or explicit `none`; the reference plane and evaluation interval; and a `degrade` policy that permits exclusion of OptionC.
+* The selection application binds the three CPM applications and their pair, eligibility, and output bindings; the required-pair coverage and token trace; the deployment-option claim scope and selected regulatory `U.ContextSlice` members; the same predicate basis or explicit `none`; the reference plane and evaluation interval; and the `degrade` policy that excludes an option lacking this attestation when the remaining comparisons are complete.
 
 **Outcome.**
 
-* Under that bound `degrade` policy, `SelectEligibility` returns `degrade`. `Select` then excludes OptionC under that policy and returns `{OptionA, OptionB}`, bound to `SelectionSlot`.
-* If either required comparison involving OptionC instead had `GuardDecision = abstain`, that basis member would have no output binding, `SelectEligibility` would return `abstain`, and no selected-set value would be created. Neither guard value is a member of `ComparisonResultSlot` or `SelectionSlot`.
-* The selection or eligibility application, finite CPM application basis, policies and returned value or explicit absence preserve the branch taken. An A.10 provenance account is added for the bounded reliance at issue; any dated Work claim requires the independent grounds in §4.1.
+* `SelectEligibility` returns `degrade`. The attestation rule excludes OptionC from this shortlist. The comparison of A with B covers the remaining pair. Neither dominates the other, so `Select` returns `{OptionA, OptionB}` in `SelectionSlot`. The team can explain the exclusion without claiming that C has higher regulatory risk.
+* Suppose `CompareEligibility` instead returns `abstain` for either required pair involving OptionC. That pair has no `Compare` result. `SelectEligibility` returns `abstain` and there is no selected set. The two eligibility judgments remain separate from the comparison and selection results.
+* The selection or eligibility application, finite CPM application basis, policies and returned value or explicit absence preserve the branch taken. An A.10 provenance account is added for the bounded reliance at issue; any dated Work claim requires the independent grounds in §4.1. Before deploying a shortlisted option, identify who can authorize deployment and check the decision for that option.
 
 #### A.19.SelectorMechanism:5.3 - Analysis-method families
 
-**Scenario.** A methods group has four eligible analysis-method families. It wants the complete nondominated set for the agreed comparison, with diversity reported for that set. An order for a portfolio that actually covers different approaches would require a condition on the selected set.
+**Example of distinguishing a diversity report from a portfolio choice.** A methods group has four eligible analysis-method families. It wants the complete nondominated set for the agreed comparison, with diversity reported for that set. An order for a portfolio that actually covers different approaches would require a condition on the selected set.
 
 * `CandidateSetSlot` = `{Family1, Family2, Family3, Family4}`
 * The upstream CPM applications cover all six distinct pairs with `pass`, under the stated task, comparator and common use conditions. Their bound outputs establish that Family1 dominates Family3 and Family2 dominates Family4. Each of the other four pairs is incomparable. The Selector takes the union of the justified tokens from those applications.
@@ -78,7 +82,7 @@ When comparisons are partial or set-valued, selection must not pretend there is 
 
 **Outcome.**
 
-* `SelectionSlot` returns `{Family1, Family2}`. Each omitted family has a dominator, and none of the complete comparison results gives a dominator for either retained family. This set settles the selection. To deliver the requested diversity report, establish the relevant characteristics of both families under the declared diversity measure and report the result. If both use the same approach, retain the set and report that finding. If their approaches are unknown, the report is still open. If instead the group orders two complementary approaches, establish which families can supply each and which combinations are admissible, then select under the portfolio rule. The pairwise dominance results alone do not establish that coverage.
+* `Select` returns `{Family1, Family2}` in `SelectionSlot`. Each omitted family has a dominator, and none of the complete comparison results gives a dominator for either retained family. This set settles the selection. To deliver the requested diversity report, establish the relevant characteristics of both families under the declared diversity measure and report the result. If both use the same approach, retain the set and report that finding. If their approaches are unknown, the report is still open. If instead the group orders two complementary approaches, establish which families can supply each and which combinations are admissible, then select under the portfolio rule. The pairwise dominance results alone do not establish that coverage.
 * The `Select` application retains its `TaskSignatureRef.edition`, effective criteria and `SelectionSlot` bindings for later explanation. Add provenance and dated Work only under their independent grounds in §4.1.
 
 ---

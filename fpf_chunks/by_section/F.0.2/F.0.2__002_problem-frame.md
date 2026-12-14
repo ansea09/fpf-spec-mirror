@@ -6,12 +6,12 @@ section_id: "F.0.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:1 — Problem frame"
-line_start: 127736
-line_end: 127749
+line_start: 127904
+line_end: 127917
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 Use this pattern when what someone can conclude or do depends on how different source accounts fit together or disagree. The sources can address the same question or supply different premises needed to answer it. The recipient may need the comparison itself, a way to act that depends on it, or a contribution to a framework pattern.
 
-In this pattern, **conceptual synthesis** and **semantic synthesis** name the same work. It means comparing and developing claims through the concepts, relations and boundaries used by their sources. It can concern a theory of action or any other subject. When undertaken to construct or revise a method, this conceptual work is part of methodological synthesis. Its conclusions can also answer an inquiry in their own right.
+In this pattern, **conceptual synthesis** and **semantic synthesis** name the same work. It means comparing and developing claims through the concepts, relations and boundaries used by their sources. It can concern a theory of action or any other subject. It contributes to methodological synthesis when practitioners use the comparison to derive shared grounds for choosing or developing methods (§4.6). Its conclusions can also answer an inquiry in their own right.
 
 Begin with the question the recipient actually asked. What would two different answers to it lead them to believe or do? Use that difference to choose the source claims worth comparing. A familiar word can lead you to a passage about only one part of the subject. Recover its local meaning through F.0.1 when it matters, and use F.1 when the choice of sources needs justification.
 

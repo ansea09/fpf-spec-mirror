@@ -6,12 +6,12 @@ section_id: "F.16:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:2 — Problem frame"
-line_start: 133898
-line_end: 133907
+line_start: 134094
+line_end: 134104
 dependencies:
   - "A.10"
   - "A.15"
@@ -57,4 +57,5 @@ Cross-domain examples fail when:
 3. **Relations hide in prose.** “Basically the same”, “implements”, “uses”, or “governs” conceals several different relation families.
 4. **A table is asked to prove.** Co-placement or row membership becomes sameness, permission, or evidence.
 5. **Evidence and limits disappear.** The page reaches a result or status without showing the evaluation, observation, source, loss, or boundary that supports it.
+6. **The choice is given away.** The example opens with the right evidence, representation or design already selected. A reader can repeat the calculation and still have no way to make that selection in a new case.
 

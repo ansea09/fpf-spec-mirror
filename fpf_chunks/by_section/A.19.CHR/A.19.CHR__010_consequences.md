@@ -6,12 +6,12 @@ section_id: "A.19.CHR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__010_consequences.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:9 — Consequences"
-line_start: 39062
-line_end: 39070
+line_start: 39110
+line_end: 39118
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -43,7 +43,7 @@ keywords:
   - "no hidden thresholds"
   - "planned baseline"
   - "set-return selection"
-  - "suite obligations"
+  - "suite conditions"
   - "tri-state guard decision"
 ---
 

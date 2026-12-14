@@ -6,12 +6,12 @@ section_id: "C.39.QR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:1 — Problem frame"
-line_start: 88468
-line_end: 88475
+line_start: 88603
+line_end: 88610
 dependencies:
   - "C.11.DUA"
   - "C.39"

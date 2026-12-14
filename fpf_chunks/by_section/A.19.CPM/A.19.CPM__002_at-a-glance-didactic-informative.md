@@ -6,12 +6,12 @@ section_id: "A.19.CPM:0"
 section_title: "At a glance (didactic, informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__002_at-a-glance-didactic-informative.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:0 — At a glance (didactic, informative)"
-line_start: 40531
-line_end: 40557
+line_start: 40579
+line_end: 40605
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,9 +25,9 @@ keywords:
 
 ### A.19.CPM:0 - At a glance (didactic, informative)
 
-CPM is the CHR comparison kernel: it compares two admitted profiles under an explicit, admissibility‑gated comparator and returns a **set‑valued** comparison outcome.
+CPM is the CHR comparison kernel. `CompareEligibility` establishes whether the team can compare two admitted profiles under the declared rule. When it can, `Compare` returns a **set of relation tokens** justified for that use.
 
-**Purpose.** CPM answers: "Given two admitted profiles and an explicit comparator, what relation holds under the declared admissibility frame?" It does **not** answer: "Which one should we pick?" (selection) nor "What is the score?" (scoring).
+**Purpose.** What can we conclude about the relation between these profiles? Use scoring to obtain scores where the comparator needs them. Use selection to decide which candidates to retain.
 
 **Use this when.** Two admitted profiles must be compared under a declared rule. Recover their value meanings, select the admitted comparator and test its use conditions. Return only justified relation tokens when comparison proceeds; retain the eligibility judgment and withhold a comparison result when it must abstain. If this answers the receiving question, stop without adding selection or authorization.
 

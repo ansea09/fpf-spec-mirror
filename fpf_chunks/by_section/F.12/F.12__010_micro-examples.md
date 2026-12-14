@@ -6,12 +6,12 @@ section_id: "F.12:9"
 section_title: "Micro-examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__010_micro-examples.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:9 — Micro-examples"
-line_start: 132596
-line_end: 132615
+line_start: 132792
+line_end: 132811
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -52,18 +52,18 @@ keywords:
 #### F.12:9.1 - SaaS uptime
 
 * **Promise content:** availability ≥ 99.9% for the named service scope in June.
-* **Delivery Work population:** the in-scope service-delivery occurrences during June, connected to the promise through the applicable A.2.3 relations.
+* **Coverage:** Account for the agreed service hours in June, including intervals with no requests. Identify the delivery Work during those hours under A.2.3.
 * **Evidence:** synthetic-probe observations, with regions and outage-detection coverage stated. If their measurement model directly concerns the promised availability characteristic, no proxy is added; otherwise the distinct probe-to-user indicator relation needs a defining or testing pattern.
 * **Evaluation:** the evaluating System applies the rule to the June window. Verified good time gives a lower bound. Include any unclassified time that could still be good when finding the upper bound. Check whether either bound already settles the threshold, using the indicator relation and regional coverage above.
 * **Status or summary:** report whether the threshold was met, missed or remains open. Where a formal status is needed, apply the rule for that status and retain its basis.
 
 #### F.12:9.2 - Furnace temperature band
 
-The promise content states `[720,740] °C` during the soak phase. The delivery Work is the actual batch soak occurrence. Calibrated thermocouple observations either measure the product characteristic directly or use a separately defined sensor-location indicator relation.
+For a batch soak the promise covers the product throughout the soak phase, within `[720,740] °C`. The operator has readings from a thermocouple at one point. Which parts of the product and which times can those readings cover? Use the measurement model for that point. To use it as an indicator elsewhere, establish the relation between that point and the rest of the product.
 
-For this batch, evaluation Work applies the band rule and binds its result. An out-of-band result can support `RequirementStatus=Violated` under its F.10 rule. If the spatial evidence permits both outcomes, report the limit. Use an evidence status or a local acceptance result when its own rule applies.
+Suppose that throughout the soak the monitored point is known to stay between 724 and 736 °C, including uncertainty and the changes possible between readings. If the temperature anywhere in the product differs from that point by at most 3 °C, the whole product stays between 721 and 739 °C. This establishes compliance for the batch. A bound of 6 °C would leave the verdict open on these grounds. An established excursion anywhere in the covered product would settle it against compliance. Use F.10 for a separate clause or evidence status.
 
 #### F.12:9.3 - Incident restoration duration
 
-The promise content states restoration within 60 minutes per in-scope incident. Each incident-handling Work has observed start and restoration events. A separate evaluation Work occurrence applies the declared event and subtraction rule; its application binds those timestamps and returns the result. A playbook may be the selected evaluation MethodDescription when its edition changes that rule, but it is not the Work or proof of the duration.
+For a promise to restore service within 60 minutes of each notification, a notification starts an eligible case. The provider's two closed tickets show restoration after 20 and 35 minutes. The recipient's notification log identifies a third incident. For that case the service record shows continuous loss of access for 70 minutes after notification. That one incident defeats the promise. Suppose instead that the record ends at minute 40 while access is still down. The evaluator needs to know whether service returned by minute 60. A separate observation of restoration at minute 55 would settle that case. If the provider also promised the recipient a continuous record through restoration, check delivery of the record separately. The evaluation Work compares elapsed time from the agreed event with the limit for each incident. The playbook describes the procedure (A.3.2).
 

@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "A.11.OP"
-pattern_title: "Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+pattern_title: "Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
 section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: Test a Proposed Requirement"
+  - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 28849
-line_end: 28912
+line_start: 28887
+line_end: 28960
 dependencies:
   - "A.10"
   - "A.11"
@@ -25,6 +25,7 @@ dependencies:
   - "C.11"
   - "C.11.DUA"
   - "C.19.2"
+  - "C.42"
   - "E.11.PUA"
   - "E.11.PUR"
   - "E.13"
@@ -35,17 +36,21 @@ keywords:
 
 ### A.11.OP:4 - Solution
 
-Apply one bounded admission question before making the proposed action or apparatus mandatory.
+First establish what depends on the step. Then decide which cases justify a rule and whether you have the authority to adopt it.
 
-> **Admission rule.** An author or method designer **MUST NOT** make a proposed action or apparatus mandatory unless at least one materially plausible result can change a named substantive decision or branch within the declared horizon, the action realizes an already selected transformation or required subject result, or removing it changes a named assurance or recoverability condition on which the declared use relies.
+> **Admission rule.** An author or method designer **MUST NOT** make a step or the use of an apparatus mandatory unless it qualifies on at least one of these grounds (§4.2).
+>
+> - A materially plausible result could change a specified decision within the horizon.
+> - The step carries out part of the chosen transformation or supplies a needed result.
+> - Omitting the step would affect assurance or recovery on which a specified use relies.
 
-Passing one branch establishes only a substantive contribution for this use and horizon. It does not establish that the work can be obtained or is worth requiring. Complete any live worth or choice question through its direct owner before selecting the requirement.
+A contribution can justify keeping a step available. Before insisting on it, establish when the work is feasible, worth doing and within the authority of whoever sets the rule.
 
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
-1. Name the proposed requirement and the declared use for which mandatory status is being considered.
-2. End the horizon at the nearest named substantive decision, receiving use, selected transformation result, assurance use, or recovery use that can justify the requirement.
-3. Name the possible result or removal consequence that reaches that horizon. Do not use the requirement's own status, completion flag, receipt, or other administrative transition as its receiver.
+1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
+2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
+3. Ask what the participants could still do if they left the step out. Include results that are already available. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
 
@@ -57,43 +62,49 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 | **Selected realization** | The action performs a required part of an already selected transformation or obtains the required subject result. A deterministic step needs no fabricated rival outcomes. | This branch establishes the action's contribution to the selected result; it presupposes selection and leaves feasibility, authorization, actual Work, and result status to their direct owners. |
 | **Assurance or recoverability preservation** | Removing the action changes a named assurance or recoverability condition on which the declared use relies. | This branch preserves that condition; its required level and evidential basis come from the direct assurance or recovery owner. |
 
-Compare the situation with and without the requirement. A passing branch removes the objection that the work contributes nothing. Retain it only as far as its direct basis justifies requiring it. An already selected transformation or established reliance can supply that basis without another comparison.
+**Test the step and then the rule.** Compare the work with and without the step on the occasion in question. Check how far any earlier result still serves each affected use (C.19.2). For example, a stored calculation can settle a design choice while an agreement to repeat the calculation independently still calls for work. Establish what the agreement covers (§4.4).
+
+For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
+
+Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? A common way may itself matter when others rely on repeating the operation or comparing its results. C.42 §4.1 develops the change across all affected uses.
 
 When a proposed inquiry could matter but its worth remains open, apply `C.11.DUA` to the demand and receiving question. Identify the attainable observation, what it could change, and its whole cost within the receiving horizon. Compare available continuations through `C.11` when a local choice is needed. A useful possible result can still arrive too late, require unavailable means, or cost more than its contribution. Keep the presently supported answer or select a feasible alternative under its limits. Do not invent an OptionSet or an inquiry merely to certify that none is needed.
 
-If no branch passes, remove the requirement or leave it as an optional convenience. Convenience and prior investment do not supply the missing receiving difference.
+If the step makes no contribution in the cases under consideration, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
 
 #### A.11.OP:4.3 - Judge material plausibility through the subject claim
 
-*Materially plausible* means more than logical possibility and less than certainty. The direct owner of the claimed consequence supplies its standard of evidence. A low-probability result can remain material when its consequence changes exposure or the admissible policy. A large information volume is material only when some possible result changes a named receiving use.
+To judge whether a consequence is *materially plausible*, establish how omission could produce that consequence in this work. Assess the evidence by the standards of the practice involved. A rare outcome can matter if its consequences change which risks the participants can accept. For a proposed inquiry, ask what use would change with the finding, however much information the inquiry might collect.
 
-When the branches cannot be distinguished, name the claim and missing basis and return them to that claim's direct owner. Keep the qualified answer already supported. A bounded experiment is one possible continuation only when an attainable result and worthwhile contribution justify its whole burden under §4.2. Unresolved usefulness alone does not select an experiment or create permanent mandatory status.
+A step may contribute in several ways. If one contribution is uncertain, say which decision or use is in doubt and what evidence is missing. Keep the conclusions supported by the other contributions. Consider an experiment only when a finding you can obtain could improve the decision enough to justify the full cost (§4.2).
 
 #### A.11.OP:4.4 - Return authority and claims to their direct owners
 
-Apply this screen within the authority defined by the applicable rule or undertaking. Establish where the obligation and its evidence threshold come from. One body can set a requirement, another can apply it and a third can hear a dispute. Use a current rule or earlier decision when it settles the case. If a dispute remains, establish who may interpret, review, waive or amend the requirement under those terms.
+Start with the applicable rule or agreement. Who undertook to supply a result? Who undertook to carry out a particular operation, how often and for which cases? Check how fulfilment is judged and what evidence is accepted. A party that can accept a result may have no power to waive an agreed operation. When the current terms or an earlier decision settle the question, apply them. For a dispute identify who can interpret the terms, hear the dispute, grant an exception or change the rule.
 
-When the requirement itself is being appraised, use `C.11.DUA` to compare the protected bearer and interest, the threshold and horizon, the causal contribution claimed, and who bears the burden. Identify who can amend the requirement and whether that amendment is feasible in time. Keep its merits and present force distinct: neither a protective label nor a burdensome rule settles the merits, and an unfavorable appraisal supplies no unilateral waiver. The legal, ethical and domain claims remain with their direct owners.
+When appraising the rule, use `C.11.DUA`. Whom does it protect, against what and over what period? Which decisions would change under a proposed alternative and who bears the costs and risks? Establish whether those empowered to amend the rule could do so in time. Apply the terms in force until a change takes effect. Use the relevant legal, ethical and professional guidance to decide the questions within each field.
 
-A passing branch establishes only the named contribution. Every downstream claim remains with the direct pattern named in Relations; obtain the required result by value instead of treating this screen as its substitute.
+Use the patterns in Relations to establish the grounds for the choice, evidence or authorization still needed.
 
 #### A.11.OP:4.5 - Keep the result light and reopenable
 
-For ordinary use, a short answer can be:
+For an ordinary decision, identify the work affected and the grounds for retaining or omitting the step.
 
-> Keep `<requirement>` for `<declared use>` until `<nearest substantive horizon>` because `<named contribution and the basis for requiring this work>`.
+**Example of conditional reuse.**
 
-or:
+> Use the verified copy when it matches the selected sources and settings, the publisher accepts it and the order calls only for that edition. Otherwise check what needs building or verifying.
 
-> Remove or demote `<requirement>` for `<declared use>` because keeping and removing it produce the same substantive decision and result and change no relied-on assurance or recovery condition.
+**Example of an optional report.**
+
+> Leave the second report optional. The repair team sees the same current information in the first report, and everyone who needs an audit trail or a way to resume can use the first one too.
 
 If a proposed inquiry has a contribution but is unavailable or not worthwhile, finish with the current supported answer and selected continuation. Keep a short reason or limitation in that result when the recipient needs it; add no empty probe fields or separate omission account.
 
 Record the disposition in the existing record kind appropriate to a named later use when its recipient must cite, compare, audit or rely on it. Otherwise the supported answer is complete.
 
-Reopen the disposition when the horizon, plausible results, selected transformation, direct duty, assurance floor, recovery reliance, or burden-bearing alternative changes.
+Reconsider the decision when the work, available alternatives or costs change, when another use depends on the result, or when a rule, agreement or need for evidence or recovery changes.
 
 #### A.11.OP:4.6 - Keep framework layers distinct
 
-FPF owns this cross-domain admission principle. A Method Engineering DPF may use it when deciding which requirements should be mandatory in a named Method situation; that DPF still owns the Method-specific design. A local practice framework may bind the principle to its own execution and assurance mechanisms. Those mechanisms retain local scope, and the FPF admission condition must still be established for the declared use.
+FPF supplies the test for making a step mandatory. A Method Engineering DPF can explain which uses depend on a particular operation. A local practice framework can specify how participants perform and check it in one organization. Apply the test to the work covered by each proposal.
 

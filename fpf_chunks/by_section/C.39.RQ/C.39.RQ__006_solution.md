@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.RQ"
-pattern_title: "Construct Situated Method Requirements"
+pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__006_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "C.39.RQ — Construct Situated Method Requirements"
+  - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:4 — Solution"
-line_start: 90286
-line_end: 90347
+line_start: 90421
+line_end: 90488
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,22 +23,28 @@ keywords:
 
 ### C.39.RQ:4 - Solution
 
-C.11 governs a choice among available options, and C.11.DUA appraises a disputed demand and worthwhile inquiry. The construction here precedes that choice when the required Method contribution is unclear: connect the desired result and situation to criteria on the Method, its performers and its provision without treating them as one subject.
+**Find out what the recipient will do with the result.** Ask about the next decision or operation. Watch where the work depends on a result, including places where nobody has requested a change. What would become impossible, late or unreliable if that result were missing? Check the explanation with the participants. If they can already proceed another way, find out when that alternative works. This gives you a hypothesis about the need and a way to revise it.
 
-Build criteria from the receiving situation outward. State required contributions and conditions, assign each criterion to its subject, preserve allowed variation, and defer every fit or selection verdict to the pattern that evaluates the relevant subject or structure. For a disputed criterion, start with its existing context and the appraisal in §4.4; build or update other criteria only where that question needs them.
+**Derive the criterion from the use.** Trace the difficulty back to the contribution the work depends on. For instance, when someone will use the result to make a decision, ask which cases call for different answers. If the decision maker could receive the same evidence in both, look for a way to tell the cases apart or to prevent one of them from arising. Whatever the use, name the contribution that makes it possible. Where several contributions suffice, state when each works.
 
-Recognition is cheap: recurring Work, a changed constraint, or one plausible capability, access, authority, evidence, or burden failure is enough to expose a criterion question. Assurance is later and row-specific: the named observation, edition, and window must support satisfaction before qualification or architecture work may rely on that row.
+**What if every method you know includes the same step?** Find out why. The methods may all rely on the same tool, start from the same state or implement the same agreement. Keep the intended outcome and the limits on the choice fixed. Try changing how the work is arranged (C.39:4.3.4). Can another participant supply the result earlier? Can a different design avoid the problem that the step solves? If so, state where the step is needed and keep the other route open.
+
+To exclude every method without that step, identify the rule that prescribes it or explain what prevents the intended use even when the means change. If you know only why the methods examined need it, give that narrower conclusion. A project can also choose a common procedure for coordination. State who made that choice and where it applies.
+
+**Locate the reason a choice is limited.** A physical limit rules out an arrangement for as long as the relevant conditions hold. A prediction about use can change with better evidence. An allocation limits the resources available to this project. An agreement can reserve a decision for a particular party. A proposed design may introduce dependencies that disappear when the design changes. This tells you where to look for an alternative and what would have to change to admit it. Apply C.11.DUA to a disputed condition (§4.4) and C.11 to a choice among available options.
+
+One plausible failure of capability, access, authority, evidence or capacity can reveal a missing criterion. Before relying on a candidate to meet it, establish the contribution for the relevant occasion or range of uses. A criterion for the result can stay fixed while the conditions on its provision change.
 
 #### C.39.RQ:4.1 - Pattern-Use Unfolding
 
-1. **Bound the use of the criteria.** For one occasion, identify the intended or actual Work, the result due, who is affected and when the choice must be made. For several uses, establish their range and which differences could change a requirement. A commission to plan a method for repeated use needs grounds for that wider applicability. Use `A.15.6` when a project, process or case claim leaves its subject unclear. Attach a criterion to the plan, Method, Work, result or other subject it constrains. Several accounts concern one Work only when their claims support that reading.
-2. **Recover required contributions before assigning candidates.** Start from the professional result, available plans or instructions, and a relevant performed or anticipated case. Follow the receiving operation backward: what input, intermediate result or preserved condition must be available for it to succeed?
+1. **Bound the use of the criteria.** For one occasion, identify the intended or actual Work, the result due, who is affected and when the choice must be made. For several uses, establish their range and which differences could change a criterion. A commission to plan a method for repeated use needs grounds for that wider applicability. Use `A.15.6` when a project, process or case claim leaves its subject unclear. Attach a criterion to the plan, Method, Work, result or other subject it constrains. Several accounts concern one Work only when their claims support that reading.
+2. **Identify the contribution before naming a candidate.** Start from the professional result, available plans or instructions, and a relevant performed or anticipated case. Follow the receiving operation backward: what input, intermediate result or preserved condition must be available for it to succeed?
 
-   Then follow an available way forward to find where it supplies that contribution, needs support, or fails. C.39:4.2–4.3 develops this source recovery and backward/forward construction when the connection is missing. State the resulting requirement without prescribing a familiar candidate's procedure unless that feature is independently non-negotiable.
+   Follow one way of working forward. Where does it provide the contribution, rely on support or fail? Remove the proposed step in your account of the work. If the arrangement breaks down, identify what the next operation lacks. Now try supplying it another way or changing the operation that needs it. If the work still succeeds on the agreed terms, keep that option open. Use C.39:4.2–4.3 to recover the reasoning behind an existing way of working or to construct a missing connection.
 
    Recover a binding limit from the receiving commitment, applicable rule or authorized allocation that sets it; use available provision to determine what can meet it. Observed duration or resource demand can expose a mismatch, but does not set an acceptable limit by itself.
 
-   For example, a signed-approval requirement before closure makes obtaining that approval or returning a missing-approval stop a required contribution; it need not prescribe a particular review tool.
+   Suppose a review board will close a case only after a supplier has signed the decision. A review tool can change while the signature condition stands. If the signature is missing, report what prevents closure. That report completes an assignment to advise the board on readiness. A commission to secure the signature calls for further work or a decision by the parties about that commission.
 
    If the allowed deadline, protection or allocation is unknown, retain that criterion question and identify the agreement, authority or professional basis needed to settle it. Reuse an adequate existing criterion; seek additional information only when its attainable contribution warrants the burden.
 3. **Use source prompts without importing kinds.** Ask what goal, procedure, rationale, framing, mindset, intended use, representation, tool, scope, and adaptation conditions a source makes visible. Place the answer with its subject. A stated mindset may be description content; an obtaining capability or cultural relation needs separate evidence.
@@ -58,13 +64,13 @@ Use the rows that carry the present result. For a disputed criterion, retain the
 | Result position | Content for the present use |
 | --- | --- |
 | receiving use | The Work and result, decision, scope and window. For a family of uses, include the variations and exclusions that determine where the criteria apply. |
-| required contributions | Candidate-neutral Method contributions and the result or preserved condition each must support. |
-| criterion rows | Criterion ID, subject/relation, requirement or bound, allowed variation, non-negotiable status, and decision that uses the criterion. |
+| Method contributions | What the way of working needs to provide, which alternatives suffice and when. |
+| criteria | For each criterion give its subject, grounds, permitted variation, the decision it informs and what could change it. Which uses or designs does it cover? If a step appears indispensable, record what rules out other means or what remains to be established. |
 | capability, assignment, permission, and authority | Required performer capabilities; separate responsibility and access conditions; covering Work assignments; permission and decision-authority relations; and evidence for each. |
 | technical and organizational conditions | Inputs, support/provider conditions, evidence timing, reversibility, coordination, and other situated constraints. |
 | burden limits | Participant, Work scope, applicable time window, bound and its basis, how satisfaction can be determined, and any material transfer of burden. |
 | evidence and disposition | Required observation or record and the condition for `satisfied`, `failed`, or `unknown` in later use, without a fit or selection verdict. |
-| disputed requirement, when this question arises | Supported retention or change recommendation, the protection and burden that justify it, current force, and the available amendment route or limit needed by its recipient. |
+| disputed criterion, when this question arises | Supported retention or change recommendation, the protection and burden that justify it, current force, and the available amendment route or limit needed by its recipient. |
 | stop and reopen | Missing fact or failed non-negotiable that stops a route, adequate-next-use condition, and situation/source change that reopens the set. |
 
 #### C.39.RQ:4.3 - What Changes in Practice
@@ -73,13 +79,13 @@ Teams stop asking whether a methodology “fits the context” as one opaque que
 
 #### C.39.RQ:4.4 - Appraise a Disputed Criterion
 
-Use C.11.DUA §4.3 when the practitioner needs to decide whether a Method criterion or protective requirement is justified. Recover the person, system or receiving result it protects, the failure or exposure, the governed activity or quantity, the evidence and threshold basis, and the protection the requirement adds under these conditions. Compare that contribution with the burden, delay and displaced protective work. Use the relevant domain judgement and measurement or causal analysis where the question needs them; a label such as safety does not supply that basis.
+Use C.11.DUA §4.3 to appraise a disputed condition. What failure is it meant to prevent, for whom and under what circumstances? Compare the protection with and without it, taking account of other safeguards. Include the time, expense and attention it takes away from other work. Use domain judgement, measurement or causal analysis where they can resolve the choice.
 
-Return supported retention, tightening, revision, replacement or removal only among meaningful alternatives. Keep the requirement's current force and the authority and time needed to change it explicit where they determine the feasible continuation.
+Recommend keeping, tightening, revising, replacing or removing the condition on those grounds. Separate the judgement of its value from the question of who, if anyone, can change it and when.
 
 A recommendation can be complete while amendment remains unavailable.
 
-Continue under the current allowed options until the governing authority or agreement changes the requirement; if none meets the receiving need within the window, return that limitation. A later amendment does not restore an opportunity already lost.
+Revisit a prediction when the grounds change. For a limit imposed by the design, consider changing the design. If a rule or agreement binds the parties, work within it until an authorized change takes effect. When no available approach meets the need in time, tell the recipient which opportunity will be lost and when.
 
 Carry the useful reason and limit in the same criteria or recommendation result. Finish when it answers the present question at a supported strength. Choose a further study only when its obtainable result could change that answer enough to warrant the full burden.
 

@@ -6,12 +6,12 @@ section_id: "F.12:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:2 — Problem frame"
-line_start: 132462
-line_end: 132470
+line_start: 132646
+line_end: 132654
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -54,5 +54,5 @@ keywords:
 3. **Word ≠ measure.** *Availability*, *latency*, or *incident* is used without recovering its exact local meaning and characteristic.
 4. **Proxy by assumption.** Monitor output is called a proxy before asking whether the observation and measurement model already concern the promised characteristic directly; when they do not, the needed indicator relation has no defining or testing rule.
 5. **Evaluation disappears.** A verdict appears without the selected facts, acceptance rule, calculation or other application that supports its result. A claim about who performed the evaluation additionally needs its actual performance basis.
-6. **Status families collapse.** `Satisfied`, `Violated`, and `Inconclusive` are treated as one universal scale even though the first two are RequirementStatus values and the third is an EvidenceStatus value unless an exact local result scale says otherwise.
+6. **Status families collapse.** `Satisfied`, `Violated`, and `Inconclusive` are treated as one universal scale even though the first two are ClauseStatus values and the third is an EvidenceStatus value unless an exact local result scale says otherwise.
 

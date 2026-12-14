@@ -6,16 +6,18 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 88387
-line_end: 88420
+line_start: 88513
+line_end: 88554
 dependencies:
+  - "B.5.MR"
   - "C.36"
   - "C.39"
   - "C.43"
+  - "E.24"
   - "E.4.CM"
   - "F.0.2"
   - "G.2"
@@ -30,7 +32,7 @@ keywords:
 
 **The choice to investigate.** Suppose an author wants to recover how a community came to choose between methods. Everyone entrusted with a task has used an appropriate technique. In one history, practitioners learnt to recognize when to use each technique. In another, a specialist assigned each practitioner only tasks suited to the technique they knew. The two histories can agree on every reported execution, including successes and failures. A complete comparison of how the techniques performed on assigned tasks would still leave open who learnt to choose.
 
-**What changes in the synthesis?** Treat selection of the technique as a contribution in its own right. Trace a decision at which several techniques were still possible. Who could recognize the occasion to switch, who had access to the alternatives and who determined which one was used? Follow assignments and the transmission of the grounds for choosing. If the sources already cover these decisions but the model attributes every choice to the inventor, revise the categories of comparison. If they cover only execution, seek the missing decisions in the practice of those who assigned the work. Both changes may be needed.
+**What changes in the synthesis?** Treat selection of the technique as a contribution in its own right. Trace a decision at which several techniques were still possible. Who could recognize the occasion to switch, who had access to the alternatives and who determined which one was used? Follow assignments and the transmission of the grounds for choosing. To establish who learnt to choose, look for a change in what each participant could decide when the alternatives were available and the assignment left the choice open. A record of who made a particular decision can settle the historical attribution while leaving that change in ability open. If the sources already cover these decisions but the model attributes every choice to the inventor, revise the categories of comparison. If they cover only execution, seek the missing decisions in the practice of those who assigned the work. Both changes may be needed.
 
 This is how the inquiry into cultural evolution changes the author's method in §4.1. Before settling on the sources, vary where a decisive choice could have been made and ask which accounts would look the same under those rival histories. The result tells us which contribution to seek and whose work could reveal it. An earlier synthesis that has already identified and explained the choice supplies this part of the method. Use it directly.
 
@@ -48,11 +50,19 @@ For a historical attribution, seek evidence of the actual decisions. For a new d
 
 #### C.39.SMS:5.2 - Deriving two lines of reasoning in control
 
-A control designer wants to know when designing observation and action together adds something to using each specialty separately. For a guaranteed next action, what the controller has to distinguish depends on what it can do. Take an observation here to include all the information available at the time of choice, including earlier readings and actions where relevant. States that still look the same to the controller at the time of choice must admit a common command that achieves the intended result. Otherwise the controller would have to act differently in states that it cannot tell apart. Conversely, if each possible observation leaves a set of states with such a command, the controller can use that observation to choose one, provided the choice can be made and executed in time.
+**Example of a shared principle for choosing under incomplete information.** In the foundational construction (L4) used in [MMP.8:4.4](https://fpf.tools/MMP.8:4.4), the intersection of a nonempty family of sets keeps exactly the elements that belong to every set. Adding another set can remove elements from the intersection. It cannot add any. For the transdisciplinary question (L3), each set contains exactly the choices that would work in one situation. Include every situation still possible given what the agent can tell at the time of choice. Give a choice the same meaning throughout. Its feasibility and effects can vary by situation. To guarantee the immediate result, the agent needs a choice that works across all those situations. Otherwise any choice would fail in at least one of them. Losing information can leave more situations to cover, so with the goal and available actions fixed it can cost the agent a previously viable choice.
+
+First ask whether the agent could succeed in each situation if told exactly which one it was. If even one situation has no suitable choice, more information alone cannot restore the guarantee. Change what the agent can do, prevent that situation earlier or reconsider the intended result. If each situation admits a choice but none works throughout, ask which distinctions the agent needs in time or how to make one choice work across more situations. Even where such a choice exists, the agent needs a way to find and carry it out in time.
+
+In control design (L2), the agent is the controller, the choice is a command the controller can issue and the situations are the possible states consistent with the available information, including earlier readings and actions where relevant. The dynamics, actuator limits and intended result determine which commands work in each state. A control designer can now ask when designing observation and action together adds something to using each specialty separately. When several controllers act separately, check each controller's own information. A command chosen from combined readings may be impossible to select from the local readings its issuer receives (MMP.8:4.4).
 
 This principle yields two design mantras. **Given the plan**, where could the available commands cease to overlap? → What observation would separate the incompatible possibilities in time? → What if no such observation is available? **Given the observations**, what states could still be possible together? → Which plan leaves a usable command in each such set? → What would that command make possible next?
 
-The connection gives the designer an additional choice. A change of plan that leaves a common command available can take the place of a more discriminating observation if the revised plan still serves the purpose. Here the plan fixes the intended result for the next action. A method for assessing observations supplies the remaining sets of possible states. A method for designing actions supplies the commands that work in each state. If any single state admits no usable command, more precise sensing cannot repair that state. Change the plan, the available actions or an earlier decision that made the state reachable. Where every state admits a command, test the whole set left by the observation. Pairwise overlap can coexist with an empty intersection. For a longer guarantee follow the possible successor states and the remaining choices. C.43:4.9 develops the encompassing control reasoning. CAD.5:4.6–4.8 develops this design question.
+The connection gives the designer an additional choice. A change of plan that leaves a common command available can take the place of a more discriminating observation if the revised plan still serves the purpose. Here the plan fixes the intended result for the next action. A method for assessing observations supplies the remaining sets of possible states. A method for designing actions supplies the commands that work in each state. Check all the states left possible by one observation together. Even when every pair of states shares a command, there may be no command common to all of them. For a longer guarantee, exclude a command now if any of its possible outcomes would leave the controller unable to secure the remaining result with the information it would then have (C.32.LCA:4.8). C.43:4.9 develops the encompassing control reasoning. CAD.5:4.6–4.8 develops this design question.
 
-Compare an operations manager who can supply a strategist with the feasible combinations of commitments. If this is all the strategist needs from operations, that transfer finishes the contribution. The grounds for valuing one future above another still belong to strategy. See OPS.23:4 and STR.18:4.
+**Example of reuse across syntheses.** Return to the community in §5.1. The choice is now a technique. Which tasks could the practitioner receive once the specialist stops routing the work? Some may previously have gone only to other teams. Group the possible tasks by everything the practitioner can obtain and use in time under the proposed arrangement, including the results of their own observations. Identical requests can still be distinguishable by then. For each group, check first that every task is manageable, then whether one available technique will work throughout. If so, make sure the practitioner can identify and use it in time. Where individually manageable tasks still call for incompatible choices, find out how the practitioner could distinguish them or who could retain that part of the decision.
+
+The same argument now identifies when agents need more information to make a guaranteed choice independently, given the actions open to them. Control theory supplies the effects of commands. Practitioners must establish what each technique can achieve on the tasks in question. To explain how a community came to retain or lose the ability to choose, investigate actual opportunities to choose, transmission and selection across the population (C.36). The argument about independent choice can identify which part of the practice to investigate.
+
+**Example of the limit of synthesis.** An operations manager can supply a strategist with the feasible combinations of commitments. If this is all the strategist needs from operations, that transfer finishes the contribution. The grounds for valuing one future above another still belong to strategy (OPS.23:4, STR.18:4). Use a shared result directly when each specialist can make the remaining choices independently (§4.5).
 

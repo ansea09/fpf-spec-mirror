@@ -6,12 +6,12 @@ section_id: "C.29.PO:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__011_rationale.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:10 — Rationale"
-line_start: 75123
-line_end: 75132
+line_start: 75193
+line_end: 75202
 dependencies:
   - "A.18"
   - "A.19"

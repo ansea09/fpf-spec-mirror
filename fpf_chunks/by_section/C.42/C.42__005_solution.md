@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 96103
-line_end: 96261
+line_start: 96246
+line_end: 96404
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -52,7 +52,7 @@ Separate three conclusions:
 - The contribution is needed, but this action does not supply anything further: remove or replace the redundant action while preserving the contribution.
 - The contribution is needed and this action currently supplies it: construct another adequate way before withdrawing it.
 
-A.11.OP supplies the contribution test for one proposed mandatory requirement. A positive contribution does not establish that its burden is worthwhile; C.11.DUA helps resolve that further question.
+Use A.11.OP to test what depends on one proposed step and when to make it mandatory. To decide whether an inquiry that could change the outcome is worth its cost, use C.11.DUA.
 
 Apply the obligation on its current terms, including any expiry, alternative or agreed condition that ends it. Where a further change needs a decision or agreement, establish who can make it and when it takes effect. A proposal on its merits can go to the recipient while the earlier obligation is still in force.
 

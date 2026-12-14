@@ -6,12 +6,12 @@ section_id: "C.32.ADR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__006_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:5 — Archetypal Grounding"
-line_start: 84946
-line_end: 84955
+line_start: 85040
+line_end: 85049
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,11 +44,11 @@ keywords:
 
 ### C.32.ADR:5 - Archetypal Grounding
 
-**Software ADR.** A team records a choice of event-carried integration. The developer must retain the event identity across consumers and may choose the local storage layout. To assess another permitted layout, the developer needs the identity requirement, applicable exceptions and access to their grounds. A separately commissioned notice of adoption can be complete once it identifies the effective decision and its scope.
+**Example of recording a choice left to developers.** A team adopts event delivery. The decision fixes how consumers recognize the same event across consumers and retries. Developers choose the local storage layout. To assess another layout, they need to recover which identifier survives a retry, where the rule applies and any exceptions. They can then check whether a change to storage could make a repeated delivery look like a new event. A separately commissioned notice of adoption can be complete once it identifies the effective decision and its scope.
 
 **Manufacturing trade-study record.** A fixture decision is published as an engineering trade-study memo rather than a Markdown ADR. The memo carries candidate fixture variants, selected universal-fixture scope, accepted setup-time loss, cell-design method instruction, evidence links, and reopen threshold. C.32.ADR admits the memo because it projects the decision description for the intended reader.
 
 **Certification rationale.** A regulated product records a safety-architecture decision in a certification rationale. The record carries the decision outcome, rationale, evidence refs, architecture-description refs, and confirmation path, while evidence validity retains its direct grounds and assurance uses `B.3`. Use `A.10` when the source-to-use account needs recovery or replay.
 
-**Method-use record.** A project decision requires reviewers to use an evidence handoff pattern before final review. The ADR-like record cites the Method description and expected evidence-structure effect; the instruction does not by itself establish performed review Work.
+**Example of recording a prescribed method.** Under its project charter the review board adopts an evidence handover procedure for all final reviews in the release. The record cites the decision and the Method description. It explains how the procedure keeps each finding linked to the evidence the next reviewer will need. A team proposing a different procedure takes it to the board for approval. To report what a reviewer actually did, recover the review Work and its result.
 

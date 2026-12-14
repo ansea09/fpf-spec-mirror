@@ -6,12 +6,12 @@ section_id: "F.12:11"
 section_title: "Extended worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__012_extended-worked-examples.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:11 — Extended worked examples"
-line_start: 132634
-line_end: 132657
+line_start: 132830
+line_end: 132853
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -51,15 +51,15 @@ keywords:
 
 #### F.12:11.1 - CDN latency by region
 
-Promise content: p95 end-user latency ≤ 200 ms per region per month. Delivery Work population: delivery occurrences per region in that month. Evidence: response-time observations tagged by region and path. If probes measure the promised characteristic directly, use C.16 and A.10 without a proxy. If they indicate a distinct user-experience characteristic, name the exact probe-to-user relation, its defining or testing pattern, and last-mile loss.
+Promise content: p95 end-user latency ≤ 200 ms per region per month. For each region establish which requests count, including how to treat requests that received no response. Match those requests to the delivery Work in that month. Evidence: response-time observations tagged by region and path. If probes measure the promised characteristic directly, use C.16 and A.10 without a proxy. If they indicate a distinct user-experience characteristic, name the exact probe-to-user relation, its defining or testing pattern, and last-mile loss.
 
 Evaluation Work applies the regional rule to its observations. A numerical p95 needs a nonempty population with the required measurement basis. If the population was empty, use the contract’s specified empty-region treatment. Missing observations alone do not establish an empty region. A single region that breaches its threshold suffices to reject a promise made to every region. To accept it, the evidence must cover them all. A separate promise about the pooled population uses that population’s latency distribution and can give a different answer.
 
 #### F.12:11.2 - Stroke care door-to-needle
 
-Promise content: at least 90% of in-scope ischemic-stroke episodes achieve door-to-needle ≤ 30 minutes in the quarter. Delivery Work population: patient-episode care occurrences. Evidence: observations of defined door and needle events. Evaluation Work binds those events and divides the qualifying count by the eligible count when the denominator is positive. For an established empty eligible population, use the stipulated empty-population treatment or report that the percentage is undefined.
+Promise content: at least 90% of in-scope ischemic-stroke episodes achieve door-to-needle ≤ 30 minutes in the quarter. The eligible population consists of the episodes specified in the agreement. Include eligible episodes even if the promised intervention never occurred. Evidence: observations of defined door and needle events. Evaluation Work binds those events and divides the qualifying count by the eligible count when the denominator is positive. For an established empty eligible population, use the stipulated empty-population treatment or report that the percentage is undefined.
 
-If missing triage tags or ambiguous events leave both threshold outcomes possible, identify what remains unresolved. A formal evidence status, requirement status or local acceptance result needs its own applicable rule.
+If missing triage tags or ambiguous events leave both threshold outcomes possible, identify what remains unresolved. A formal evidence status, clause status or local acceptance result needs its own applicable rule.
 
 #### F.12:11.3 - Cold-chain warehouse
 
@@ -69,5 +69,5 @@ Apply the promise to the entire in-scope day. For equally weighted minutes, the 
 
 #### F.12:11.4 - SaaS incident restoration duration
 
-Promise content: restoration within 60 minutes for each in-scope incident. Delivery Work: each incident-handling occurrence. Use the start event named by the contract and the observed restoration event. If notification at 10:00 starts the clock and service returns at 11:15, the interval is 75 minutes. Starting repair at 10:40 gives a different, 35-minute interval. Apply the declared duration rule per incident. Quarterly reporting aggregates those results or their separately warranted statuses.
+Promise content: restoration within 60 minutes for each in-scope incident. Delivery Work: each incident-handling occurrence. Use the start event named by the contract and the observed restoration event. If notification at 10:00 starts the clock and service returns at 11:15, the interval is 75 minutes. This incident misses the agreed limit by 15 minutes. The 35 minutes from the start of repair at 10:40 to restoration at 11:15 exclude the first 40 minutes after notification. Apply the declared duration rule per incident. Quarterly reporting aggregates those results or their separately warranted statuses.
 

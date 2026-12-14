@@ -6,12 +6,12 @@ section_id: "F.16:14"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__015_acceptance-tests.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:14 — Acceptance tests"
-line_start: 134113
-line_end: 134134
+line_start: 134319
+line_end: 134341
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,14 +53,14 @@ keywords:
 #### F.16:14.1 - Static conformance
 
 * **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
-* **SCR-F16-S02 (actual subjects).** No cell, row, label, or record substitutes for an actual value.
+* **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
 * **SCR-F16-S03 (direct relations).** Every substantive relation names its exact participants and cites the pattern that defines or tests it; use A.6.RCD `missing-governor` for a proposed indicator when no rule defines or tests its relation.
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.
 * **SCR-F16-S05 (source and evidence).** Exact sources and editions and the A.10 evidence-use basis are visible where they affect the claim; B.3 appears only for an actual named assurance claim.
 * **SCR-F16-S06 (optional aids).** Cells and tables are omitted when they do not reduce reader effort; their presence or layout is not treated as evidence.
 * **SCR-F16-S07 (time and agency).** Windows, Work, System, assignment, and attribution are explicit when material.
 * **SCR-F16-S08 (one-page parsimony).** Each item helps the reader establish the worked claim or use the promised operation. A split case preserves access to its joint premises and conclusion.
-* **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, RequirementStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.
+* **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, ClauseStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.
 
 #### F.16:14.2 - Regression
 
@@ -69,4 +69,5 @@ keywords:
 * **RSCR-F16-E03 (sense split).** A changed local claim leaves no ambiguous F.17 address or table entry.
 * **RSCR-F16-E04 (window change).** Changed cadence or population creates an explicit new evaluation boundary.
 * **RSCR-F16-E05 (plain-language guard).** Repairing ontology does not replace readable sentences with avoidable symbolic or bureaucratic language.
+* **RSCR-F16-E06 (choice).** Withhold the particular solution and the author's choice of inputs. Starting with the information the practitioner had, what in the explanation would guide that choice? If the lesson promises only execution with supplied inputs, assess that operation on its own terms.
 

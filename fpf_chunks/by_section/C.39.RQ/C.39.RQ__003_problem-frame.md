@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.RQ"
-pattern_title: "Construct Situated Method Requirements"
+pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "C.39.RQ — Construct Situated Method Requirements"
+  - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:1 — Problem Frame"
-line_start: 90263
-line_end: 90268
+line_start: 90398
+line_end: 90403
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -25,5 +25,5 @@ keywords:
 
 Situational Method Engineering asks practitioners to fit a way of working to its context. Engineering-design research adds useful questions about a Method's goal, procedure, rationale, framing, mindset, intended use, representation, tool, and ecosystem. A project also faces domain constraints that do not belong inside the Method: protected information, performer capability, authority, shared capacity, evidence timing, reversibility, and the acceptance conditions of the receiving result.
 
-When these unlike claims are placed in one “method requirements” list, description content becomes a Method part, culture becomes a performer property, authority becomes skill, and product requirements become proof of Method fit. A useful criteria result keeps the connected situation visible while returning each claim to its subject.
+When these unlike claims are placed in one “method requirements” list, description content becomes a Method part, culture becomes a performer property, authority becomes skill, and an agreed product specification is taken to establish that a particular Method will deliver it. A useful criteria result keeps the connected situation visible while returning each claim to its subject.
 

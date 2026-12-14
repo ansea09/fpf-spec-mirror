@@ -6,12 +6,12 @@ section_id: "C.32.ADR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:4 — Solution"
-line_start: 84904
-line_end: 84945
+line_start: 84998
+line_end: 85039
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ Work in this order:
 5. Carry the candidate basis. Record candidate options from `C.32` or the reason no candidate-set question is live. Do not invent options in the ADR after the decision.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.
 7. Carry rationale, accepted losses, and consequences. Include architecture-characteristic trade-offs and guardrails, not only benefits.
-8. When the decision guides implementation, state what it fixes and which choices remain with the developer. Where the developer can choose among implementations, try a different permitted one. For a fully specified implementation, trace that one. Can its developer recover the obligation and any applicable exception in time to act? Include the required relation or provide access to its grounds.
+8. When the decision guides implementation, state what it fixes and which choices remain with the developer. For a fully specified implementation, trace that one. Where the developer can choose another implementation, try one. Can the developer recover the limits on that choice and any exception in time to act? If teams can act independently, show what keeps their choices compatible or when they have to agree on a change. Give the grounds in the record or make them accessible.
 9. Carry the confirmation, evaluation or violation-detection conditions needed by the decision's use. Use `C.32.ACE` for evaluation framing, `C.16` for measurement, `A.10` for a needed replayable source-to-use account, and `B.3`, `A.21` or the governance rule for the respective assurance, gate or authority claim. Preserve the support each claim requires.
 10. Carry the applicable publication and source-return boundaries. Use `E.24.PUB` for publication occurrences and audience availability, `E.17` when a source-backed face and source return are needed, and `C.30.AD` for architecture-description claims.
 11. Carry status, supersession, and update conditions. Old records remain useful as history when superseded; the active decision relation tells which one governs current work.
@@ -73,7 +73,7 @@ Select the following functions by the declared reader use, retaining what is nee
 | Decision outcome | The option still under consideration or the option adopted, its affected structures, and what the reader can act on at this status. |
 | Rationale | Why this outcome is acceptable now, including accepted losses and protected guardrails. |
 | Consequences | Expected effects on structures, methods, teams, costs, risks, evidence, operation, and later change. |
-| Method-use instruction | Required style, pattern use, method description, or work practice, when the decision changes developer work. |
+| Method-use instruction | Which effects the teams must preserve, where they choose the means and which procedure, if any, is prescribed. For a prescription, name its source, who issued it, who can change it and the work it covers. |
 | Work split | Prospective allocation or instruction content through the plan, policy, commitment, permission, decision, responsibility, authority, or other direct relation that states it. If no applicable predicate is admitted, record the missing governor; keep an unresolved application premise distinct. Also show readiness or gate exits and the source-return condition. Professional titles are audience cues, not ownership predicates. |
 | Confirmation or eval exit | How the decision can be checked, evaluated, monitored, or found violated. |
 | Publication boundary | Links to architecture descriptions, views, evidence, assurance, and source material without making the ADR the source object. |

@@ -6,12 +6,12 @@ section_id: "A.19.CPM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__014_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:12 — Relations"
-line_start: 40886
-line_end: 40911
+line_start: 40934
+line_end: 40959
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -29,7 +29,7 @@ keywords:
 
 * `A.6.1` (operation declarations and application/binding rules)
 * `A.6.1 §4.2` (operation-local argument/result meanings and binding rules; SlotIndex projects those declarations)
-* `A.19.CHR` (suite membership + obligations + `suite_protocols`; CHR SlotKind lexicon)
+* `A.19.CHR` (suite membership + conditions + `suite_protocols`; CHR SlotKind lexicon)
 * `A.15.2` for the edition/policy baseline on P2W paths; `A.15.3` plus `A.19.CHR:4.7.2` for typed filling of independently declared positions.
 * `A.19` for `CharacteristicSpace` and the optional by-value `CharacteristicSpacePredicate` used by one comparison
 * `A.2.6` for `U.ClaimScope` identity and `U.ContextSlice` membership

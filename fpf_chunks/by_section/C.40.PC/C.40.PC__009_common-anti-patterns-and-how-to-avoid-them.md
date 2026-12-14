@@ -6,12 +6,12 @@ section_id: "C.40.PC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 93331
-line_end: 93341
+line_start: 93472
+line_end: 93482
 dependencies:
   - "A.15.9"
   - "A.2.3"

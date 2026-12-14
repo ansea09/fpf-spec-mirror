@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.UA.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
-line_start: 95544
-line_end: 95686
+line_start: 95687
+line_end: 95829
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -103,7 +103,7 @@ At 10:15, the facilitator changes the comparison description to v3, replacing on
 | S may have been replaced; current wording is not known. | **Unknown.** The old observation no longer settles current content. | Inspect the affected content or obtain another adequate current result. |
 | The affected card has been replaced and compared with v3; sufficient grounds remain for the other cards. | **Yes**, for the wording question on those combined grounds. | Examine whether handling also affected count, readability or assembly. |
 
-In this constructed case, the facilitator decides to keep v3 and replace the affected card. Replacement is the selected work. A subsequent comparison establishes the new answer. If opening the set and changing a card could leave it incomplete, recounting is useful. If the remaining cards were protected and their wording unchanged, repeating every wording comparison adds no corresponding gain.
+In this constructed case, the facilitator keeps v3 for the exercise. Once the amendment adopting v3 takes effect for this delivery, the facilitator chooses to replace the affected card. Replacement is the selected work. A subsequent comparison establishes the new answer. If opening the set and changing a card could leave it incomplete, recounting is useful. If the remaining cards were protected and their wording unchanged, repeating every wording comparison adds no corresponding gain.
 
 The v2 answer remains a historical answer to its question. Recording the v3 answer later does not alter when the earlier observation occurred, and neither observation alone establishes when a condition first became true.
 

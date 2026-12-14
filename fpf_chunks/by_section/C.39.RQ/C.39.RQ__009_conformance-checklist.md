@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.RQ"
-pattern_title: "Construct Situated Method Requirements"
+pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__009_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "C.39.RQ — Construct Situated Method Requirements"
+  - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:7 — Conformance Checklist"
-line_start: 90423
-line_end: 90438
+line_start: 90564
+line_end: 90579
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -26,11 +26,11 @@ keywords:
 Apply these questions to the criteria being established or appraised and to the present use of the result. Existing relevant context can supply the answer.
 
 - [ ] The criteria identify the receiving Work, result, decision and occasion or range of uses for which they must hold. Where the commission covers several cases, the stated range and relevant variation support applying the criteria to those cases.
-- [ ] Required Method contributions are stated before candidate assignment.
+- [ ] Can the reader trace each proposed contribution to its use and tell which alternatives can supply it? Where a step is indispensable, what rules out dispensing with it across the stated range?
 - [ ] Every criterion names its subject or relation rather than hiding it under “method fit”.
 - [ ] Method/account content, MethodDescription, performer capability, responsibility, support/access, covering Work assignment, permission relation, decision-authority relation, performed Work, decision result, culture, and receiving-result claims remain distinct.
 - [ ] Capability, assignment, permission, and decision authority imply none of one another; an assignment or authority relation does not prove performed Work or its decision result.
-- [ ] Allowable variation and non-negotiable conditions are explicit.
+- [ ] What limits the choice in this case? What would reopen it? Separate a changed prediction or design from a change to an agreement, allocation or rule.
 - [ ] When a criterion's justification is disputed, the recommendation compares its protective contribution and burden and distinguishes that judgement from current force and the feasible amendment route.
 - [ ] Every burden limit names its participant, Work scope, applicable time window, bound and basis, and how satisfaction can be determined. A measured burden retains its measurement method and conditions; a stipulated or derived bound retains its governing or derivation basis.
 - [ ] Every decision-changing row names evidence and `satisfied | failed | unknown` observations.

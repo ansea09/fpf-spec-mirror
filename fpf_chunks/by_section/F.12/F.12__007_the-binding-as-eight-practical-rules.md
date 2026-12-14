@@ -6,12 +6,12 @@ section_id: "F.12:6"
 section_title: "The binding, as eight practical rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__007_the-binding-as-eight-practical-rules.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:6 — The binding, as eight practical rules"
-line_start: 132517
-line_end: 132558
+line_start: 132707
+line_end: 132754
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -50,18 +50,24 @@ keywords:
 ### F.12:6 - The binding, as eight practical rules
 
 **R1 — Match the promise to delivery.**
-Recover what the recipient was owed and identify the outcome that would discharge it. Was one service due for each recipient, or did the results have to work together? A signed receipt can settle a promise to deliver an existing report. A separately promised new review requires grounds that it took place. If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
+Identify the terms in force for the recipient on that occasion. Match the cases they cover to the actions and outcomes you can establish. Investigate unmatched cases. An incomplete work log and an unanswered request can leave the same gap. Was one service due for each recipient, or did the results have to work together? A signed receipt can settle a promise to deliver an existing report. A separately promised new review requires grounds that it took place. If the order leaves the method of judgement to the evaluator, select evidence that distinguishes the outcomes permitted by the terms. Keep the exact promise content, `PromiseContentUse`, delivery and fulfilment distinct under A.2.3. An abstract service label or lexical cell is not enough, and the later evaluation does not make those delivery-side relations obtain.
 
 **R2 — Establish what the evidence concerns.**
 Ask whether the evidence directly concerns the promised outcome in its window. A receipt naming the recipient and the promised edition may establish delivery. For a measured characteristic, check whether the observation and measurement model directly concern that characteristic. If they do, use C.16 for measurement and A.10 for evidence use. Commands, approvals and MethodDescriptions can establish a separately promised command, approval or document when the evidence supports it. A claim about a subsequent outcome needs grounds for that outcome.
 
 **R3 — Recover an indicator relation when one is needed.**
-If a distinct observed indicator stands in for the promised characteristic or outcome, name both participants and cite the pattern that defines or tests that exact relation. Use C.16.P to recover the construction and distortion risk. If no current rule supplies the relation, stop with A.6.RCD `missing-governor`; do not treat the word *proxy*, A.10 evidence use, or B.3 reliance as its substitute.
+If a distinct observed indicator stands in for the promised characteristic or outcome, name both participants and cite the pattern that defines or tests that exact relation. Use C.16.P to recover the construction and distortion risk. If no current rule supplies the relation, return A.6.RCD `missing-governor` for that inference. Look for direct evidence or an independent bound that settles the original question.
 
 Use E.13 only when the indicator is optimized or used as a target, incentive, gate, release argument, reputation signal, repair target, or decision driver.
 
 **R4 — Perform the evaluation.**
-Select the delivery facts, affected-state references and measured values required by the acceptance rule. Apply its comparison or aggregation with the specified population, exclusions, uncertainty treatment and result scale, then state the supported result. For example, an incident rule can bind observed start and restoration times and compare their difference with the allowed duration. If an input is missing, establish that at least one history fits the evidence. If all such histories give the same result under the rule, use it. Incompatible premises may need correction, or independent sufficient grounds may settle the verdict directly. An established bound may settle a threshold. One failure can defeat a promise made to every member. When different results remain possible, state what is unresolved. A separately required observation or procedure keeps its own fulfilment condition.
+Select the delivery facts, affected-state references and measured values that the acceptance rule uses. Apply its comparison or aggregation with the specified population, exclusions, uncertainty treatment and result scale. For example, an incident rule can compare the time from notification to restoration with the promised limit.
+
+**When a record is missing, read the terms before estimating what happened.** Apply any agreed rule for missing data to the calculation it governs. If the provider promised to supply the record or to perform a particular procedure, check that undertaking separately. For a question about the actual outcome, start with what the available evidence establishes.
+
+**Work back from the point at which the verdict would change.** For a promise covering every case, one confirmed failure can settle the question. For a minimum share of equally weighted cases, establish how many cases count and how many more successes would reach the threshold. Could the unclassified cases supply that many? How many successes can other evidence already guarantee? For weighted shares, compare the corresponding weights.
+
+Check that the facts you rely on can hold together. Resolve conflicts or use independent grounds that settle the question. If the entire range you can establish gives the same verdict under the rule, report it. If the range spans different verdicts, check which of them can really occur. A tighter bound may settle the question. If several verdicts still fit the evidence, report what you know and what you would still have to establish.
 
 When the claim or receiving use consumes a dated evaluation occurrence, establish the A.13 evaluator at the scale claimed and the Work that enacted the evaluation Method under A.15.1 and A.2.3:4.3. The committee's joint evaluation can answer for the committee. If the terms call for two separate expert judgements, establish both on those terms. Add F.6 only for precise assignment-bound attribution.
 
@@ -84,8 +90,8 @@ Use A.2.3 for promise use, delivery, and fulfilment; C.16 for observation and me
 One generic Bridge cannot establish clause–Work fit, measurement, indicator validity, evidence, evaluation, status, or fulfilment. A passing reliance disposition requires the evidence demanded by the acceptance claim and its direct rule; a descriptive path alone is insufficient.
 
 **R7 — Keep the window and population explicit.**
-A monthly verdict, a batch verdict, and an incident verdict are different claims. A new promise, monitor, or window does not rewrite an earlier verdict.
+Count eligible cases from the event the promise names. Compare that population with the one the records cover. Resolve omissions, exclusions and duplicates before relying on a count, or bound their effect. A monthly verdict, a batch verdict and an incident verdict answer different questions. Keep earlier verdicts with the promise, monitor and window used at the time.
 
 **R8 — Preserve result, status, and assertion boundaries.**
-Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, state the unresolved decision and its grounds. Assert a RequirementStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
+Keep the result on its declared acceptance scale. When the evidence leaves more than one fulfilment outcome open, state the unresolved decision and its grounds. Assert a ClauseStatus such as `Satisfied`, `Violated` or `Pending`, or an EvidenceStatus such as `Inconclusive`, only under its applicable F.10 rule. Create a verdict episteme when another use needs that durable assertion.
 

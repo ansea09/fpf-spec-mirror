@@ -6,12 +6,12 @@ section_id: "F.16:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__001_intro.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:intro — Intro"
-line_start: 133876
-line_end: 133885
+line_start: 134072
+line_end: 134081
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ## F.16 - Worked-Example Template (Cross-Domain)
 
-**“Show one claim, the actual values and relations that make it true or false, and enough evidence for a reader to replay the example.”**
+**“What should the reader learn to work out? Show how the question directs the search, how the practitioner recognizes the relevant objects and what warrants the answer.”**
 **Type:** Architectural pattern.
 
 > **Status:** Stable

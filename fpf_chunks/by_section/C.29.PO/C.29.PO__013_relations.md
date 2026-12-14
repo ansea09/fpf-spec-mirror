@@ -6,12 +6,12 @@ section_id: "C.29.PO:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__013_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:12 — Relations"
-line_start: 75139
-line_end: 75142
+line_start: 75209
+line_end: 75212
 dependencies:
   - "A.18"
   - "A.19"

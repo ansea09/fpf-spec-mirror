@@ -6,12 +6,12 @@ section_id: "C.29.BB:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__001_intro.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:intro — Intro"
-line_start: 74769
-line_end: 74774
+line_start: 74839
+line_end: 74844
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

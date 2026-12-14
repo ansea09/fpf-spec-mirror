@@ -6,12 +6,12 @@ section_id: "A.19.USCM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__001_intro.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:intro — Intro"
-line_start: 39883
-line_end: 39892
+line_start: 39931
+line_end: 39940
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

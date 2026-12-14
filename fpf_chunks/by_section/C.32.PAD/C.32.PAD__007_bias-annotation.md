@@ -6,12 +6,12 @@ section_id: "C.32.PAD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__007_bias-annotation.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:6 — Bias-Annotation"
-line_start: 84720
-line_end: 84730
+line_start: 84814
+line_end: 84824
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -69,7 +69,7 @@ keywords:
 | Record-before-decision drift | The account preserves the decision relation and its actual or proposed status; an ADR template does not make the decision. |
 | Description-as-decision drift | Architecture descriptions remain `C.30.AD` objects; PAD records the decision relation that may cite them. |
 | Metric-winner drift | Eval readings and metrics can inform trade-offs but do not select or decide by themselves. |
-| Method-structure collapse | Method-use instructions and intended target structures are both recorded and kept distinct. |
+| Method-structure collapse | Describe the intended structures separately from any instructions about how to obtain them. Identify choices left to the teams. |
 | Work-split loss | Structures fixed by the decision, refinement scopes left open, and source-return conditions are explicit. |
 | Evolution lock-in | Supersession and reopen conditions are part of the decision relation. |
 

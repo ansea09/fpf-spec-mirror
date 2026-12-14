@@ -6,12 +6,12 @@ section_id: "C.11.DUA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__010_consequences.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:9 — Consequences"
-line_start: 60885
-line_end: 60890
+line_start: 60943
+line_end: 60948
 dependencies:
   - "A.10"
   - "C.11"
@@ -28,7 +28,7 @@ keywords:
 
 ### C.11.DUA:9 - Consequences
 
-Advice becomes a usable answer to a receiving question. The practitioner can continue with qualified knowledge, select worthwhile inquiry, repair a requirement proposal or recognize an impasse. A reviewer can repair an external report without requiring FPF-formatted input.
+Advice becomes a usable answer to a receiving question. The practitioner can continue with qualified knowledge, select worthwhile inquiry, revise a proposed criterion or recognize an impasse. A reviewer can repair an external report without requiring FPF-formatted input.
 
 The method costs the attention needed to recover hidden work and compare its consequences. That cost is unnecessary for an already clear bounded answer. It also cannot make unavailable means available or settle domain evidence and authority questions by general reasoning alone.
 

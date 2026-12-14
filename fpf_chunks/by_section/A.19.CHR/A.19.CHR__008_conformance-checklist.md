@@ -6,12 +6,12 @@ section_id: "A.19.CHR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:7 — Conformance Checklist"
-line_start: 38964
-line_end: 39049
+line_start: 39012
+line_end: 39097
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -43,7 +43,7 @@ keywords:
   - "no hidden thresholds"
   - "planned baseline"
   - "set-return selection"
-  - "suite obligations"
+  - "suite conditions"
   - "tri-state guard decision"
 ---
 
@@ -71,24 +71,24 @@ Each member reference resolves to one declaration edition under §4.2.2, and eac
 **CC‑A67CHR‑3 (Governing spec refs are pins, not copies).**
 A conforming `CHRMechanismSuiteDescription` SHALL cite `CN‑Spec` and `CG‑Spec` as required spec refs and SHALL NOT duplicate them as “shadow specs”.
 
-**CC‑A67CHR‑3a (Planned-baseline requirement is pinned).**
+**CC‑A67CHR‑3a (Identify the planned baseline).**
 For a P2W path, a conforming suite cites the WorkPlan and baseline locator carrying its selected editions and references. Other uses resolve the editions without inventing a WorkPlan. A.15.3 typed filling is conditional on independently declared positions.
 
 **CC‑A67CHR‑4 (Crossing discipline is complete).**
-A conforming `CHRMechanismSuiteDescription.suite_obligations` SHALL include the complete clause set in §4.3, with each clause applied under its stated conditions.
+A conforming `CHRMechanismSuiteDescription.suite_conditions` SHALL include the complete clause set in §4.3, with each clause applied under its stated conditions.
 
 **CC‑A67CHR‑5 (Guard/gate separation).**
-A conforming `CHRMechanismSuiteDescription.suite_obligations` SHALL:
+A conforming `CHRMechanismSuiteDescription.suite_conditions` SHALL:
 1) enforce tri‑state guard decisions (`pass|degrade|abstain`),
 2) enforce `unknown_never_coerces_to_pass`,
 3) enforce guard–gate separation (no `GateDecision` / `DecisionLog` at mechanism/suite level; `block` remains gate‑only), and
 4) enforce guard lexeme reservations (`USM.CompareGuard` / `USM.LaunchGuard` are gate-level pins; mechanism predicates use `…Admissibility/…Eligibility`).
 
 **CC‑A67CHR‑6 (No hidden scalarization/totalization).**
-A conforming `CHRMechanismSuiteDescription.suite_obligations` SHALL include bans on silent scalarization of partial orders and silent totalization.
+A conforming `CHRMechanismSuiteDescription.suite_conditions` SHALL include bans on silent scalarization of partial orders and silent totalization.
 
 **CC‑A67CHR‑7 (No thresholds in core + single-source defaults).**
-A conforming `CHRMechanismSuiteDescription.suite_obligations` SHALL include `no_thresholds_in_suite_core`.
+A conforming `CHRMechanismSuiteDescription.suite_conditions` SHALL include `no_thresholds_in_suite_core`.
 If any suite protocol relies on defaults (e.g., `PortfolioMode`), the suite description and plan items SHALL cite those defaults from their single declared source (typically a TaskSignature or policy-id), and SHALL NOT introduce competing defaults in the suite.
 
 **CC‑A67CHR‑8 (Protocol explicitness + closure).**

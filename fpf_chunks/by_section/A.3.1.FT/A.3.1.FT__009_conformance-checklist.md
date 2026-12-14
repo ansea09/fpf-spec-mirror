@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__009_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:7 — Conformance Checklist"
-line_start: 11477
-line_end: 11489
+line_start: 11505
+line_end: 11517
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -29,7 +29,7 @@ keywords:
 - [ ] Any required discriminating situation is selected because its condition can expose a limit in the claim.
 - [ ] When situations are compared, matched, changed and unknown conditions are separate.
 - [ ] Adaptations are recorded, and reusable semantic change opens a variant question.
-- [ ] The conclusion follows from evidence about the conditions material to that use. A successful transfer needs grounds for carrying the relevant result into the receiving situation. An unmet necessary condition can settle failure within the stated conditions. When the needed comparison cannot be made, the conclusion identifies what is missing. Any causal explanation used in the decision has its own grounds.
+- [ ] The conclusion follows from evidence about the conditions material to that use. A successful transfer needs grounds for carrying the relevant result into the receiving situation. Does the finding exclude a particular arrangement, put this case outside the stated range or contradict a prediction for a case inside it? Give the grounds for each conclusion. When the needed comparison cannot be made, the conclusion identifies what is missing. Any causal explanation used in the decision has its own grounds.
 - [ ] The result is bounded by holder, situation, support, time, and evidence.
 - [ ] Fit is not overread as practical worth, general effectiveness, capability, or cultural adoption.
 

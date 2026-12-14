@@ -6,12 +6,12 @@ section_id: "D.5:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__014_rationale.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:9 — Rationale"
-line_start: 98735
-line_end: 98740
+line_start: 98901
+line_end: 98906
 dependencies:
   - "A.10"
   - "B.3"
@@ -32,5 +32,5 @@ keywords:
 
 Technical accuracy alone does not establish fairness for affected groups. Connect the audit question with its object and intended use, then use the evidence appropriate to that claim. Measurement, causal support and ethical assurance answer different questions; interpret their results accordingly.
 
-Audit depth follows what a claim or decision needs from the result. A compact account can carry a useful finding; a stronger audit or assurance conclusion needs its supporting evidence and the record required for that reliance. Material changes reopen the affected basis, and a disputed requirement remains open to substantive appraisal without losing its present force.
+Match the depth of the audit to the claim or decision. A compact account can carry a useful finding. For a stronger assurance conclusion, preserve the evidence and record on which reliance depends. After a material change, recheck the affected grounds. If a safeguard is disputed, distinguish the recommendation about its value from the rule that governs the decision today (C.11.DUA §4.3).
 

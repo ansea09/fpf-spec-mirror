@@ -6,12 +6,12 @@ section_id: "G.Core:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__013_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:12 — Relations"
-line_start: 137223
-line_end: 137247
+line_start: 137430
+line_end: 137454
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -40,7 +40,7 @@ keywords:
   * `E.10` lexical/ontological rules (strict distinction; twin naming; kind‑suffix discipline)
   * `E.18` CrossingBundle (crossing visibility bundle)
   * `E.19` conformance discipline
-  * `A.6.7` SuiteObligations + suite protocol pins (delegation support)
+  * `A.6.7` SuiteConditions + suite protocol pins (delegation support)
   * `A.15.2` WorkPlan content for the edition/reference baseline; `A.15.3` only for applicable typed planned fillings
   * `A.19.CN` CN‑Spec governance card
   * `G.0` CG‑Spec legality gate
@@ -51,7 +51,7 @@ keywords:
 
 * **Used by:**
 
-  * `G.0…G.13` patterns cite `G.Core` for the obligations they use (§4.2). A `Builds on: G.Core` entry can name that dependency. For checklist changes when a shared norm moves into `G.Core`, see §4.5.
+  * `G.0…G.13` patterns cite `G.Core` for the clauses they use (§4.2). A `Builds on: G.Core` entry can name that dependency. For checklist changes when a shared norm moves into `G.Core`, see §4.5.
 
 * **Constrains:**
 

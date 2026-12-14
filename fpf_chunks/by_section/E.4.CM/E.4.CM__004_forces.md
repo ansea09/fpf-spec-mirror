@@ -6,12 +6,12 @@ section_id: "E.4.CM:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:3 — Forces"
-line_start: 99904
-line_end: 99916
+line_start: 100070
+line_end: 100082
 dependencies:
   - "A.3.1"
   - "B.1.5"

@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 101292
-line_end: 101881
+line_start: 101458
+line_end: 102047
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -199,7 +199,7 @@ The input can be compact prose and a few selected structures. It is not a univer
 
 Keep the mapped objects distinct. A Method may be described by a MethodDescription, and a pattern may contain such a description only when `A.3.2` applies. Selected patterns and their material relations make up the pattern language; a framework edition contains one version of that language; an independently identified physical or digital carrier may yield a particular publication or access-facing expression under E.24.PUB, with any reusable form constraining that expression separately; and an access route may help a reader or System reach the edition or a named carrier. Publication, availability, and actual access remain separate claims.
 
-Semantic synthesis can support proposed claims and distinctions in the architecture. Methodological synthesis constructs the proposed ways of acting and their connections. Neither construction by itself establishes that a Method works or transfers.
+Semantic synthesis can support proposed claims and distinctions in the architecture. In methodological synthesis, derive the proposed ways of acting and their connections from shared grounds and the field's own methods (C.39:4.3.3, C.39.SMS:4.2). Establishing that a Method works or transfers takes evidence for the intended use.
 
 Use *product* here only as Plain management wording for a deliberately identified result or service boundary. It helps a team state intended use, identity or current state, access, later change and retirement rules, and any maintenance that obtains. It is not one FPF technical kind and it creates no `U.Product`.
 

@@ -6,12 +6,12 @@ section_id: "B.3.4:9"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__010_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:9 — Relations"
-line_start: 47539
-line_end: 47547
+line_start: 47591
+line_end: 47599
 dependencies:
   - "A.10"
   - "B.3"
@@ -27,7 +27,7 @@ keywords:
 - **B.3 and B.3.3:** define the assurance claim, receiving use and any justified local level profile.
 - **A.10 and C.27.TA:** supply evidence-use dependencies and qualified temporal claims.
 - **G.11:** schedules justified reconsideration or refresh over the affected dependency slice and conveys needed limitations to later recipients.
-- **C.11 and C.19.2:** support the choice of obtainable evidence work when its contribution can change the decision.
+- **C.11 and C.19.2:** support a choice about gathering evidence and the use of earlier results. **A.11.OP** examines whether to require a check and when to apply it. **A.2.8.PER** supplies the grounds for relying on a permission.
 - **B.4:** uses transition conditions; a debt indicator does not constitute its evolution gate.
 - **Part D and applicable domain rules:** govern protected interests, authority and exceptions; an assurance status change does not decide them.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
-line_start: 9873
-line_end: 10344
+line_start: 9881
+line_end: 10352
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -137,7 +137,7 @@ Leave quoted or explanatory *strategy* wording alone when it carries no FPF clai
 
 #### A.3.1:4.1 - Thin first-use method identification
 
-If a reusable way is needed but has yet to be designed, start with the result its recipient must be able to use. Identify what the performer will have at the start and which decisions the commission leaves to them. Ask what action, inference or arrangement could produce the result from those conditions. Where it requires an intermediate result, work back to what can supply it. Decide whether obtaining that result belongs to the Method or whether its user can rely on it as an available input. For several operations, relate their outcomes to the next inputs and check what must hold jointly, including common resources and choices that may vary independently. Try the proposed way forward on its permitted circumstances. Retain distinctions that can change the warranted action, result or explanation. This gives a candidate to identify, or a specific missing contribution. A single sufficient operation can be the whole way. C.39.RQ develops situated requirements and B.1.5.CM explains construction when several Methods must contribute together.
+If a reusable way is needed but has yet to be designed, start with the result its recipient must be able to use. Identify what the performer will have at the start and which decisions the commission leaves to them. Ask what action, inference or arrangement could produce the result from those conditions. Where it requires an intermediate result, work back to what can supply it. Decide whether obtaining that result belongs to the Method or whether its user can rely on it as an available input. For several operations, relate their outcomes to the next inputs and check what must hold jointly, including common resources and choices that may vary independently. Try the proposed way forward on its permitted circumstances. Retain distinctions that can change the warranted action, result or explanation. This gives a candidate to identify, or a specific missing contribution. A single sufficient operation can be the whole way. C.39.RQ derives criteria for its use and B.1.5.CM explains construction when several Methods must contribute together.
 
 For a supplied candidate or the one just constructed, use the least apparatus that lets another reader recognize the same method.
 
@@ -497,7 +497,7 @@ Use G.11 when a later decision depends on the freshness or edition of a cited me
 
 ### A.3.1:12 - Relations
 
-For constructive work beyond identity, C.39.MF selects the Method question and C.39.RQ develops its situated requirements. A.3.1.DR recovers documentary contributions; A.3.1.QM qualifies an individual contribution; A.3.1.WT constructs a work trial; A.3.1.CC checks a relied-on claim; A.3.1.FT qualifies transfer; and A.3.1.MV constructs and maintains a semantic variant. Their different results do not replace this identity test.
+For constructive work beyond identity, C.39.MF selects the Method question and C.39.RQ derives the criteria for that use. A.3.1.DR recovers documentary contributions; A.3.1.QM qualifies an individual contribution; A.3.1.WT constructs a work trial; A.3.1.CC checks a relied-on claim; A.3.1.FT qualifies transfer; and A.3.1.MV constructs and maintains a semantic variant. Their different results do not replace this identity test.
 
 * **Identity and meaning:** builds on `A.1`, `A.2`, `A.2.1`, `A.2.2`, and `C.2.1`; use `F.17` when a local sense matters and `G.11` when a comparison relies on source or edition currentness.
 * **Description, composition, and variation:** coordinates with `A.3.2` for method descriptions, `A.3.3` for dynamics, `B.1.5` for order-sensitive method composition, `B.2` for whole reidentification, and `G.5` for method families and selector outcomes.

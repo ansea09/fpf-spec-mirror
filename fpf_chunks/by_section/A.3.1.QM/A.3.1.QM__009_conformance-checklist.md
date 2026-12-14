@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__009_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:7 — Conformance Checklist"
-line_start: 10881
-line_end: 10891
+line_start: 10901
+line_end: 10911
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -27,10 +27,10 @@ keywords:
 
 - [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
-- [ ] Contribution, inputs/results, applicability, attributable burden, capability, support, authority/access, evidence, and source limits are checked as applicable.
+- [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
 - [ ] No subject receives credit for another Method or whole arrangement's result.
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.
 - [ ] Whole allocation, synchronization, composition, provider, and architecture questions remain explicit rather than hidden in individual verdicts.
-- [ ] The result states whether to stop, reject, retain, or enter C.32.MWA.PP.
+- [ ] Does the result say whether to stop, reject, retain or enter C.32.MWA.PP? If a result is missing, what calls for reconsideration, and what is still unknown?
 

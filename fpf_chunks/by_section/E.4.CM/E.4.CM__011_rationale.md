@@ -6,12 +6,12 @@ section_id: "E.4.CM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__011_rationale.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:10 — Rationale"
-line_start: 100334
-line_end: 100341
+line_start: 100500
+line_end: 100507
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -33,7 +33,7 @@ keywords:
 
 ### E.4.CM:10 - Rationale
 
-Pattern authoring and scientific Method development often perform methodological synthesis: they construct ways of acting and the conditions under which their operations and results can be combined. Semantic synthesis can supply or revise the claims and distinctions used in that construction. The two results can develop together; neither the presence of action words nor publication in one document makes them the same result.
+In pattern authoring and scientific Method development, a methodological synthesis can explain how to choose, combine or revise methods across a family of tasks. Its common principles let practitioners recover the particular methods under their own assumptions and work out what to change when an assumption fails (C.39.SMS:4.2–4.4). A particular arrangement of operations can also be useful in its own right. Semantic synthesis can supply or revise the claims and distinctions used in that construction. The two results can develop together; neither the presence of action words nor publication in one document makes them the same result.
 
 Composition is productive work because successful individual operations do not determine their joint conditions, suitable selection or response to change. The same need for construction arises among independently usable Methods. A new primitive operation is therefore neither necessary nor sufficient for a useful framework contribution.
 

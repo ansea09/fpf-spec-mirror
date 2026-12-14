@@ -6,12 +6,12 @@ section_id: "C.32.ADA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__006_archetypal-grounding.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:5 — Archetypal Grounding"
-line_start: 85249
-line_end: 85258
+line_start: 85343
+line_end: 85354
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,9 @@ keywords:
 
 ### C.32.ADA:5 - Archetypal Grounding
 
-**Developer-work readiness.** A service decision explains the candidate and trade-off, but the instruction “teams should use events” leaves the event boundary, Method, required capabilities and start conditions open. Its `MethodAndWorkDockingAdequacy` for the intended implementers is `2 partiallyExpressedForDeclaredUse`. The decision can prescribe how a future shift should implement a change before its members are assigned. For an instruction to start now, establish who can and may perform it. If the report goes on to claim actual Work or its performance under a particular assignment, establish those occurrences under A.13/A.15.1 and F.6 as applicable. Any claim of responsibility has its own domain predicate.
+**Example of assessing the freedom to choose a method.** A service decision explains the candidate and trade-off. Its instruction “teams should use events” leaves the event boundary, the work each team can undertake and the start conditions open. For implementers this supports `2 partiallyExpressedForDeclaredUse` on `MethodAndWorkDockingAdequacy`. They know the intended means of exchange but cannot decide when they can change it.
+
+Now suppose the decision identifies the boundary, the range of messages each party agrees to handle and who can authorize an exception. If developers can use those limits to choose compatible implementations, leaving the method to them is a supported choice. If the decision prescribes a procedure, check that the team can recover it and its basis. For either arrangement, distinguish instructions for a future shift from readiness to start now. A future assignment may still be open. Starting now depends on who can and may do the work. For a report of actual Work or its performance under a particular assignment, establish those occurrences under A.13/A.15.1 and F.6 as applicable. Any claim of responsibility has its own domain predicate.
 
 **ADR-publication readiness.** The manufacturing trade-study memo omits status and supersession, so its readers cannot establish which instruction is in force from this copy. For that use the projection merits `2 partiallyExpressedForDeclaredUse`. Open the decision or another authoritative record if the task also asks how adequately the underlying decision sets out its reopen conditions. A complete decision with an incomplete memo and a decision that itself lacks those conditions require different repairs. Until the relevant decision content is available, leave its coordinate unresolved. When it is available, assess that content and repair the memo through C.32.ADR.
 

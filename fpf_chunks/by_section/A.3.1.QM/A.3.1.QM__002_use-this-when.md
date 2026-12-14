@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__002_use-this-when.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:0 — Use This When"
-line_start: 10778
-line_end: 10798
+line_start: 10786
+line_end: 10806
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -25,9 +25,9 @@ keywords:
 
 ### A.3.1.QM:0 - Use This When
 
-Use this pattern when a project has one or more Methods identified under `A.3.1`, candidate Method accounts, and situational criteria, but it does not know which subjects are individually usable for the bounded result. Use it before a several-structure comparison when an individual condition can settle whether the subject remains a candidate for the receiving use.
+Use this pattern when deciding whether to rely on one way of working for a particular contribution. You may have several identified Methods, proposals whose Method identity is still open, or both. An individual check can sometimes rule out an option before the project compares whole arrangements.
 
-Begin with one Method or candidate account, its status, the contribution it is expected to make, and the criteria that matter for that contribution. Address allocation, synchronization, composition and compatibility for the method as a whole when combining individual results.
+Start with the work that will use the contribution. What does it need from this Method? What can the performer and the available support provide? Which question can you settle for one Method before you know how the rest of the work will be organized? Use the criteria for this situation and the subject’s status under `A.3.1`.
 
 The first useful result says one of the following: an identified Method is qualified or not qualified for the bounded use; a candidate account is retained or excluded while its Method-identification question remains open; or a local connection claim is supported, unsupported, or unresolved independently of a whole synthesis.
 

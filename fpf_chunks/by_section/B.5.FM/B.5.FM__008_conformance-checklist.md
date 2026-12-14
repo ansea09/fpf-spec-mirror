@@ -6,12 +6,12 @@ section_id: "B.5.FM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:7 — Conformance Checklist"
-line_start: 50983
-line_end: 50992
+line_start: 51037
+line_end: 51046
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

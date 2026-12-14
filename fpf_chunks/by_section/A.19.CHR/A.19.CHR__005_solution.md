@@ -6,12 +6,12 @@ section_id: "A.19.CHR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:4 — Solution"
-line_start: 38577
-line_end: 38935
+line_start: 38625
+line_end: 38983
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -43,7 +43,7 @@ keywords:
   - "no hidden thresholds"
   - "planned baseline"
   - "set-return selection"
-  - "suite obligations"
+  - "suite conditions"
   - "tri-state guard decision"
 ---
 
@@ -51,7 +51,7 @@ keywords:
 
 Select the six declarations, cite one CN-Spec and CG-Spec baseline, and state the protocol under §§4.2–4.5. Check the arguments and result of each used operation against that baseline. Record planned editions in A.15.2 when a P2W path is involved; add A.15.3 typed filling only for an independently declared position. For a launch claim, establish the Work occurrence and its launch facts under E.18:5.6; any `FinalizeLaunchValues` witness is a separate episteme about those facts.
 
-The suite contains membership, shared obligations, references and permitted protocols. It supplies no operation result or gate decision.
+The suite contains membership, shared conditions, references and permitted protocols. It supplies no operation result or gate decision.
 
 #### A.19.CHR:4.0 - Resolve the contract before use
 
@@ -64,12 +64,12 @@ A usable step names the selected member declaration, its operation and the gover
 A `MechSuiteDescription` instance whose role is to:
 
 * enumerate the canonical CHR mechanisms (as `MechanismDeclarationRef`s),
-* declare suite‑level obligations/invariants,
+* declare conditions that hold across the suite,
 * declare suite‑level spec pins (refs only),
 * declare admissible suite protocols (Uses pipelines),
 * require an edition/reference baseline in WorkPlanning on P2W paths; add typed planned fillings only when their independently declared positions are current.
 
-A.6.7 supplies the general suite form. This pattern selects the six CHR roles and their shared obligations, with the P2W baseline specified below.
+A.6.7 supplies the general suite form. This pattern selects the six CHR roles and their shared conditions, with the P2W baseline specified below.
 
 ##### A.19.CHR:4.1.2 - Planned baseline and conditional typed filling
 
@@ -103,7 +103,7 @@ CHRMechanismSuiteDescription.mechanisms :=
 **Membership semantics note (normative).**
 `mechanisms` denotes a duplicates-free **set** of declaration epistemes; order carries no semantics. The displayed `…IntensionRef` labels are retained citation names for those declarations. In a suite baseline, each resolves to one selected edition under A.6.7 §4.1. They are not references to a newly defined operation-family kind. Any intended ordering is expressed only in `suite_protocols`.
 
-**Rationale.** The shared CN-Spec and CG-Spec define the comparison and admission basis; the suite adds the common obligations for using its member operations together. Transport and crossing obligations apply when those relations are used.
+**Rationale.** The shared CN-Spec and CG-Spec define the comparison and admission basis; the suite adds the common conditions for using its member operations together. Check the conditions for transport or crossing wherever the suite relies on either relation.
 
 ##### A.19.CHR:4.2.1 - CHR SlotKind Lexicon (suite‑wide minimum)
 
@@ -163,12 +163,12 @@ Each `…IntensionRef` resolves through its governing pattern below to one A.6.1
 - `CPM.IntensionRef` → `A.19.CPM`
 - `SelectorMechanism.IntensionRef` → `A.19.SelectorMechanism`
 
-#### A.19.CHR:4.3 - Suite obligations
+#### A.19.CHR:4.3 - Conditions for using the suite
 
-`CHRMechanismSuiteDescription.suite_obligations` MUST be written using the **canonical obligation vocabulary** from A.6.7:4.2 and MUST include the following clauses (duplicates-free set semantics; order carries no meaning):
+Use A.6.7:4.2 to state which conditions apply when the mechanisms work together. Which candidates does the selector still have to distinguish, and by which comparisons? Check that the available results cover those comparisons and that their scales support the decision. Trace which result each operation consumes and check that the producer and consumer agree on its meaning. Where the meanings differ, identify the correspondence and decide whether it preserves the comparison. The `CHRMechanismSuiteDescription.suite_conditions` set includes the following clauses once each, in any order:
 
-`{ semantic_correspondence_requirements,
-   independent_correspondence_requirements,
+`{ semantic_correspondence_conditions,
+   independent_correspondence_conditions,
    transport_declarative_only,
    penalties_route_to_r_eff_only,
    guard_decision_tristate(pass|degrade|abstain),
@@ -186,9 +186,9 @@ Each `…IntensionRef` resolves through its governing pattern below to one A.6.1
 
 ##### A.19.CHR:4.3.1 - Crossings, visibility, and penalties
 
-* **`semantic_correspondence_requirements`:** for a semantic correspondence between different local interpretation bases, recover the F.17 endpoint cells, the obtaining F.9 Bridge, and the bounded-use/reliance basis required for this use.
-* **`independent_correspondence_requirements`:** a C.3.3 kind correspondence retains its own endpoints, obtaining and receiving-use conditions. If an F.9 correspondence is also used, establish it independently. EntityOfConcern change alone supplies neither relation. Plane-only claims stay under their governor.
-* **`transport_declarative_only`:** the suite does not embed CL/Φ/Ψ/Φ_plane conversion or penalty tables. It states the refs, pins and anchors consumed by its obligation; applicable rules and E.18 crossings or gate decisions remain with their owners. Distinct governed relation kinds may participate in the selected structure. A graph label or suite obligation supplies neither an obtaining relation nor a hidden conversion, penalty or gate decision.
+* **`semantic_correspondence_conditions`:** for a semantic correspondence between different local interpretation bases, recover the F.17 endpoint cells, the obtaining F.9 Bridge, and the bounded-use/reliance basis required for this use.
+* **`independent_correspondence_conditions`:** a C.3.3 kind correspondence retains its own endpoints, obtaining and receiving-use conditions. If an F.9 correspondence is also used, establish it independently. EntityOfConcern change alone supplies neither relation. Plane-only claims stay under their governor.
+* **`transport_declarative_only`:** the suite does not embed CL/Φ/Ψ/Φ_plane conversion or penalty tables. It states the refs, pins and anchors consumed by its clause; applicable rules and E.18 crossings or gate decisions remain with their owners. Distinct governed relation kinds may participate in the selected structure. For a relation shown on a diagram, establish where it holds and which rule, if any, specifies a conversion, penalty or gate decision.
 * **`penalties_route_to_r_eff_only`:** apply the model-bound condition in A.6.7:4.2(2). Its applicability and result meaning come from the selected assurance model; the same clause governs loss assessment and separation from legality, invariant and claim-scope judgments.
 * **`crossing_visibility_required`:** an E.18 crossing in an independently selected TransformationFlowStructure retains any CrossingBundle required for a named downstream use of durable crossing evidence under E.18:5.1; an A.21 work-entry gate retains its applicable gate anchors. A changed edition pin triggers the recheck required by its receiving use, but does not itself create a crossing, Bridge or gate.
 
@@ -210,7 +210,7 @@ Each `…IntensionRef` resolves through its governing pattern below to one A.6.1
 
 * **Edition/reference baselines use A.15.2 WorkPlan content. Typed planned filling uses A.15.3 only for independently declared positions.**
 * **Launch facts.** Under E.18:5.6, establish an independently admitted A.15.1 Work occurrence and the obtaining relations or A.6.1 application bindings that establish its launch values.
-* A separate `FinalizeLaunchValues` episteme may designate that Work occurrence and those facts. Preserve the planned baseline; neither the suite requirement nor a planned value establishes launch facts.
+* A separate `FinalizeLaunchValues` episteme may designate that Work occurrence and those facts. Preserve the planned baseline; check what was actually used at launch against that baseline.
 
 ##### A.19.CHR:4.3.5 - Thresholds and defaults
 
@@ -310,9 +310,9 @@ CHRMechanismSuiteDescription := ⟨
   mechanisms           : [UNM.IntensionRef, UINDM.IntensionRef, USCM.IntensionRef,
                           ULSAM.IntensionRef, CPM.IntensionRef, SelectorMechanism.IntensionRef],
 
-  suite_obligations    : SuiteObligations {
-                          semantic_correspondence_requirements,
-                          independent_correspondence_requirements,
+  suite_conditions    : SuiteConditions {
+                          semantic_correspondence_conditions,
+                          independent_correspondence_conditions,
                           transport_declarative_only,
                           penalties_route_to_r_eff_only,
                           guard_decision_tristate(pass|degrade|abstain),
@@ -338,7 +338,7 @@ CHRMechanismSuiteDescription := ⟨
 
   suite_protocols?     : SuiteProtocol[*],            // includes the canonical pipeline
   suite_notes?         : …,                            // didactic boundaries + anti-patterns
-  suite_audit_obligations? : …                         // UTS+Path pins, crossings visibility, guard governing-pattern assignment
+  suite_audit_conditions? : …                         // UTS+Path pins, crossings visibility, guard governing-pattern assignment
 ⟩
 ```
 
@@ -358,7 +358,7 @@ Preserve the cited baseline and its intended values. Operation applications and 
 
 **Situation and planned baseline.** A buyer asks whether either offer can be discarded without accepting a worse price or defect-free proportion. A separate commission specifies how to perform and report the comparison under the suite. For the latter, stipulate an A.15.2 WorkPlan `OfferReviewPlan@1`, local content locator `characterization`, selecting suite `OfferCHRSuite@1`.
 
-This case's suite has the six distinct member declarations in §4.2.2, each at its §4.1 content in the same publication edition as this example. Its stable `mech_suite_id` is `OfferCHRSuite`; its obligations are the §4.3 clause set. The full canonical protocol is available, with Fold_Γ optional. The selected path uses `apply → Indicatorize → Score → Compare → Select`, under the operations' own eligibility evaluations.
+This case's suite has the six distinct member declarations in §4.2.2, each at its §4.1 content in the same publication edition as this example. Its stable `mech_suite_id` is `OfferCHRSuite`; its clauses are the §4.3 clause set. The full canonical protocol is available, with Fold_Γ optional. The selected path uses `apply → Indicatorize → Score → Compare → Select`, under the operations' own eligibility evaluations.
 
 The plan pins `OfferCHR-CN@1`, `OfferCHR-CG@1`, the methods and policies below, and the point `2030-01-01T00:00Z` in UTC. The suite requires those same references and the `OfferReviewPlan@1#characterization` baseline. No typed filling is needed for this ordinary reference selection. These are planned references; no application or result is claimed by the plan.
 
@@ -373,7 +373,7 @@ The plan pins `OfferCHR-CN@1`, `OfferCHR-CG@1`, the methods and policies below, 
 | `QualityIdentity@1` | Configured ratio:scale method on quality values in [0,1]; n(q)=q. Bound coordinate set=`{quality}`. Preserves all values and their order. |
 | `BothPositions@1` | Select {cost,quality} from OfferCHRSpace@1, retaining position meanings and order for profile projection. The policy is evidence-gated and uses the CG default; missing either required value means abstain. |
 | `IdentityScore@1` | Description of the stipulated admitted identity-scoring Method: apply the identity to each normalized measure. Domain/codomain are price in [0,10000] EUR and quality in [0,1]; result cardinality is two measures. Preserve scales and polarities (lower price, higher quality). No aggregation or scalarization occurs. |
-| `OfferCHR-CG@1` | SCP permits the two declared ratio-scale normalizations, identity scoring and componentwise order comparisons. ComparatorSet contains OfferPareto@1. MinimalEvidence requires the two input values, basis, configured-method declarations and their algebraic preservation facts. CN normalization evidence uses the same requirement. No evidence override or degrade branch is selected. |
+| `OfferCHR-CG@1` | SCP permits the two declared ratio-scale normalizations, identity scoring and componentwise order comparisons. ComparatorSet contains OfferPareto@1. MinimalEvidence requires the two input values, basis, configured-method declarations and their algebraic preservation facts. The same evidence criteria apply to CN normalization. No evidence override or degrade branch is selected. |
 
 Both normalizer instances and their method descriptions are declared by the case CN-Spec, with validity window `[2030-01-01T00:00Z, 2030-01-02T00:00Z)`. Their positive scale factors establish the stated preservation facts. The profiles retain their bearer, basis positions and the resulting EUR/quality chart. No quotient, class representative or additional CharacteristicSpacePredicate is used.
 
@@ -388,7 +388,7 @@ Both normalizer instances and their method descriptions are declared by the case
 | `A.19.CPM §4.1 / Compare` | The A/B score profiles, case CN/CG, OfferPareto@1 and the common use arguments. CompareEligibility passes; normalization refs and preservation facts are retained. | Invocation `cCHR` returns {A ∥ B}. |
 | `A.19.SelectorMechanism §4.1 / Select` | CandidateSetSlot={A,B}; comparisonBasis=`{cCHR}`; requiredComparisons={(A,B,OfferPareto@1)}; tokenProvenance maps A ∥ B to cCHR's own returned binding. ComparisonResultSlot is its token union. CriteriaSlot retains all nondominated candidates, selectorPolicy=OfferSelection@1, and TaskSignatureSlot is absent. The same CN/CG and use arguments apply, with no predicate or evidence override. Select consumes its SelectEligibility pass result. | SelectionSlot={A,B}. Both offers survive because each is better on one criterion. |
 
-The suite's audit requirement is to recover these operation refs, effective arguments, guards and returned bindings, together with the baseline citation. Shared order and uncertainty obligations are satisfied without constructing a total score. There is no semantic, kind or plane correspondence, E.18 flow crossing, A.21 gate, implementation export or publication claim in this case; their conditional anchors are therefore inactive.
+To audit this comparison, recover these operation refs, effective arguments, guards and returned bindings, together with the baseline citation. The comparison preserves A’s price advantage and B’s quality advantage without combining them into one score. There is no semantic, kind or plane correspondence, E.18 flow crossing, A.21 gate, implementation export or publication claim in this case; their conditional anchors are therefore inactive.
 
 **Changed condition.** Move the evaluation point to `2030-01-03T00:00Z` with the pinned normalization methods now outside their validity window. UNM_Eligibility returns abstain. A result from that specified protocol at the new point requires a valid method baseline and new applications. For the buyer’s dominance question, establish the relevant price and quality orderings at the new point. The original values can supply them if still applicable, as can current bounds that establish the same orderings. When A costs less and B has the higher defect-free proportion, neither dominates. If the available grounds permit different answers for the new point, the earlier comparison still answers for the earlier point. A new suite execution stays due when separately ordered.
 

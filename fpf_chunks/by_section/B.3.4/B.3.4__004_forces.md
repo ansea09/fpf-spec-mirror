@@ -6,12 +6,12 @@ section_id: "B.3.4:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:3 — Forces"
-line_start: 47426
-line_end: 47434
+line_start: 47478
+line_end: 47486
 dependencies:
   - "A.10"
   - "B.3"
@@ -29,5 +29,5 @@ keywords:
 | Stable inference and changing premises | A valid derivation remains valid under its premises, while those premises may cease to describe the receiving situation. |
 | Needed review and finite capacity | A timely inspection can prevent harm; an unnecessary repeat can displace it. |
 | Visible warnings and alert noise | A recipient needs action-changing limits, not a warning for every old carrier. |
-| Requirements and their merits | A current institutional condition can bind the action even when there is a justified proposal to amend it. |
+| Present force and possible amendment | A reviewer can recommend changing a rule that still governs the work. |
 

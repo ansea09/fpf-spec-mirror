@@ -6,12 +6,12 @@ section_id: "F.16:10"
 section_title: "Didactic distillation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__011_didactic-distillation.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:10 — Didactic distillation"
-line_start: 134054
-line_end: 134057
+line_start: 134259
+line_end: 134262
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,5 +50,5 @@ keywords:
 
 ### F.16:10 - Didactic distillation
 
-> “Choose the case for the distinction the recipient needs to understand or use. Start with its practical question and show the claim it helps establish. Name the actual values involved and the pattern that defines each relation. Cite the exact source and evidence. Use a local-meaning cell only when you need a stable address; use a comparison table only when it makes the argument easier to read; use F.9 only when a real relation between local meanings is part of the case. State the result, its limits, and a few checks. The page displays the reasoning—it does not create it.”
+> “Name the difficulty the case will help resolve. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
 

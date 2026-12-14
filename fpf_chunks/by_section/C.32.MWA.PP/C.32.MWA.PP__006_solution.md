@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 83633
-line_end: 83882
+line_start: 83703
+line_end: 83952
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -215,7 +215,7 @@ Implementation and trial are separate Work choices. Retaining an adequate incumb
 
 #### C.32.MWA.PP:4.9 - Give the selected realization its contribution and conditions
 
-The architecture comparison explains what would have to hold for each serious option. A recommendation can identify which one fits the stated conditions. When a decision has been made, explain the grounds for the actual choice. It can finish the current work without a new implementation or trial. When further realization is selected, give its practitioner a complete receiving contribution and the conditions that remain to obtain. An organization chart or a request to "implement the architecture" does not carry that requirement.
+The architecture comparison explains what would have to hold for each serious option. A recommendation can identify which one fits the stated conditions. When a decision has been made, explain the grounds for the choice. The decision can finish the current work without a new implementation or trial. When the project decides to proceed, tell the agents who will carry out the change which result the project needs from them and what still has to be arranged.
 
 Begin with the result and its receiver. Explain which Methods and local actions contribute, what each receives and returns, and the conditions that matter for using the arrangement. Include significant exceptions, permitted variations, continuing work and support, and who may authorize a proposed attempt. Carry forward a rejected alternative or an accepted trade-off when it affects how the practitioner should proceed. Explain what would warrant reconsideration. Distinguish established conditions from those still to be secured.
 

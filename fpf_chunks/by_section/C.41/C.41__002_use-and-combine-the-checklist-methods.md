@@ -6,12 +6,12 @@ section_id: "C.41:0"
 section_title: "Use and combine the checklist Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__002_use-and-combine-the-checklist-methods.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:0 — Use and combine the checklist Methods"
-line_start: 95013
-line_end: 95079
+line_start: 95154
+line_end: 95220
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -48,11 +48,11 @@ A direct skilled question, conversation or observation can finish a simple use w
 
 What does a positive checklist answer establish? Compare the work result with the characteristic the question actually tests. To infer that the result will serve its user, establish why that characteristic matters for the intended use. For example, a seminar team can verify that all twenty cards with wording v2 were assembled for delivery. Readability and usefulness in the exercise require their own grounds. What to change depends on which check exposed the difficulty.
 
-When the result differs from its description, examine the item, the description and the intended use. A mismatch helps locate the problem. Whether the cards, their description or the exercise should change depends on that diagnosis and on the commitments in force. Legislative requirements, when applicable, retain their source and applicability. They are not the general meaning of a checklist criterion.
+When the result differs from its description, establish which description governs the delivery and what the user plans to do with the result. A mismatch can call for a change to the item, its description or the planned use. Which changes are available depends on the agreements in force and who can amend them. Where legislation applies, identify the relevant provision and the cases it covers.
 
 A criterion here is the condition or distinction used to interpret an answer. “All twenty described cards are present” and “The wording matches v2” are examples. Their grounds and useful coverage remain open to examination. Some questions use direct observation; others consume an already competent result or a reasoned judgement. Neither a blank field nor a plausible answer supplies missing evidence.
 
-This follows the distinction between a subject, an episteme about it and a selected use of that episteme in [FPF E.10.D2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e10d2---entityofconcern-description-episteme-and-specification-use-discipline). A template describes questions for reuse; a filled record describes answers from a use. People and technical systems can perform work. For descriptions, files and card sets, identify the relation: for example, a file describes the cards, the cards enter an exercise, and an observation supplies grounds for an answer.
+This follows the distinction between a subject, an episteme about it and a selected use of that episteme in [FPF E.10.D2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e10d2---entityofconcern-description-episteme-and-specification-use-discipline). A template describes questions for reuse; a filled record describes answers from a use. Human and technical agents can carry out the checks. For example, a file describes the cards. The facilitator uses the cards in an exercise. The packer inspects the set and reports what it contains.
 
 #### C.41:0.3 - Change, simultaneous work and the whole result
 

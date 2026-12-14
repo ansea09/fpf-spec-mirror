@@ -6,12 +6,12 @@ section_id: "B.3.4:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__002_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:1 — Problem Frame"
-line_start: 47410
-line_end: 47419
+line_start: 47462
+line_end: 47471
 dependencies:
   - "A.10"
   - "B.3"
@@ -26,9 +26,9 @@ keywords:
 
 **Use this when.** Decide whether earlier evidence can still support a named use, or design the way a recipient will notice and act on a consequential change. Start with the claim, the use and when the decision must be made. For a question about past reliance, distinguish the conditions that held then from what the decision maker could know at the time.
 
-A bridge's earlier assessment may remain applicable to its unchanged bounded use, while a new traffic load defeats that assessment before its scheduled review. A library result can remain applicable to unchanged dependencies yet fail to address a newly discovered relevant vulnerability. The age of either report does not distinguish these cases.
+**Examples of what can invalidate an earlier assessment.** A bridge assessment can cover years of traffic within its assessed load range. A heavier vehicle can fall outside that range before the next review is due. A software library can stay unchanged while a change to one dependency undermines a claim about the software. In both examples, trace which part of the earlier argument the intended use still needs.
 
 **Practical gain.** Reconsider the affected support in time to change the decision, while retaining useful results whose relevant premises still hold.
 
-**Ordinary boundary.** Do not open a new assurance procedure solely because a carrier is older. If available information already establishes applicability for the immediate use, continue on that basis without a renewal or skip-refresh certificate. A licence deadline, calibration qualification or promised-use window remains a condition of the use.
+**Ordinary boundary.** If the information you have still supports the claim and permits the intended use, keep the result. The age of the report alone calls for no new test or certificate. Check separately whether a review is due, whether an authorization or qualification has ended and whether someone has undertaken to perform another check.
 

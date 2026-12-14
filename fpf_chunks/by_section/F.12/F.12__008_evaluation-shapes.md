@@ -6,12 +6,12 @@ section_id: "F.12:7"
 section_title: "Evaluation shapes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__008_evaluation-shapes.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:7 — Evaluation shapes"
-line_start: 132559
-line_end: 132580
+line_start: 132755
+line_end: 132776
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -49,11 +49,11 @@ keywords:
 
 ### F.12:7 - Evaluation shapes
 
-The calculation shapes and examples below preserve the delivery Work or population and illustrate an explicit evaluation-Work account. Use that account when its history is current. For an ordinary result, apply the same population, measurement and acceptance conditions through R4 without separately identifying the evaluation occurrence.
+Choose the calculation by asking how a failure in one case affects the answer. A promise about each occurrence can fail on a single case. For a share, use the threshold and the eligible total to find how much failure, if any, the rule permits. With nine eligible deliveries, for instance, a promise to make at least 90% on time calls for all nine. Eight would give only 88.9% after rounding. For a percentile, use the agreed order and rank convention. A promise about a continuous interval calls for evidence that covers what could happen between readings. The examples include evaluation Work where its history matters.
 
 #### F.12:7.1 - Availability share
 
-Promise: availability is at least 99.9% for a calendar month. Delivery Work: the defined service-delivery occurrences or population during that month. Evidence: observations and measurement results for the promised availability characteristic. A System performs evaluation Work; its A.6.1 application binds the in-scope values and returns the declared result.
+Promise: availability is at least 99.9% for a calendar month. Identify the covered hours, including any during which service was absent. Identify any service-delivery Work that took place. Evidence: observations and measurement results for the promised availability characteristic. A System performs evaluation Work; its A.6.1 application binds the in-scope values and returns the declared result.
 
 If the observation model already concerns the promised characteristic, there is no proxy relation. If synthetic probes measure a different characteristic, identify the rule relating it to user experience. State which regions or degradations the probes leave uncovered and how that limits use of their evidence. Without a defining or testing rule return `missing-governor`. If the rule exists, apply it and limit the verdict to what the probe evidence supports.
 
@@ -63,9 +63,9 @@ Promise: p95 response latency is at most 120 ms for a stated request population 
 
 #### F.12:7.3 - Safety or quality band
 
-Promise: temperature remains within `[L,U]` during the batch phase. Evidence: calibrated temperature observations for the relevant EntityOfConcern and interval. Evaluation Work applies the stated sampling, uncertainty, and band rule; the exact application binds the values and returns a result on the declared scale. A RequirementStatus follows only through its own rule.
+Promise: temperature remains within `[L,U]` during the batch phase. Evidence: calibrated temperature observations for the relevant EntityOfConcern and interval. Evaluation Work applies the stated sampling, uncertainty, and band rule; the exact application binds the values and returns a result on the declared scale. A ClauseStatus follows only through its own rule.
 
 #### F.12:7.4 - Incident duration
 
-Promise: restoration occurs within 60 minutes for each in-scope incident. Delivery Work: each handling occurrence. Evidence: observations of the defined start and restoration events. Evaluation Work applies the elapsed-time rule to those bindings and returns its declared result. A BPMN design may be a MethodDescription under A.3.2, but it is not either Work occurrence or evidence of the result.
+Promise: restoration occurs within 60 minutes for each in-scope incident. Find all incidents from the agreed starting event. Match each to the handling Work, if any. Evidence: observations of the defined start and restoration events. Evaluation Work applies the elapsed-time rule to those bindings and returns its declared result. A BPMN design may be a MethodDescription under A.3.2, but it is not either Work occurrence or evidence of the result.
 

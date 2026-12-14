@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "C.39.RQ"
-pattern_title: "Construct Situated Method Requirements"
+pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__005_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
-  - "C.39.RQ — Construct Situated Method Requirements"
+  - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:3 — Forces"
-line_start: 90275
-line_end: 90285
+line_start: 90410
+line_end: 90420
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -26,7 +26,7 @@ keywords:
 | Force | Tension |
 | --- | --- |
 | Comparability | Shared questions help compare alternatives, while different subjects need different criteria and evidence. |
-| Situation specificity | The conditions of one project can settle its decision. A requirement intended for reuse must also cover the variations that matter in its declared range. |
+| Situation specificity | The conditions of one project can settle its decision. A criterion intended for reuse must also cover the variations that matter in its declared range. |
 | Candidate neutrality | Criteria should expose viable alternatives, while familiar candidates can be smuggled into the wording. |
 | Flexibility | Professional Work must adapt, while non-negotiable safety, evidence, authority, and burden bounds must hold. |
 | Clarity | Source-side content prompts reveal omissions, while they can be mistaken for universal Method parts. |

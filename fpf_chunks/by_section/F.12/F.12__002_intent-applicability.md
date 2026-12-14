@@ -6,12 +6,12 @@ section_id: "F.12:1"
 section_title: "Intent & applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__002_intent-applicability.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:1 — Intent & applicability"
-line_start: 132452
-line_end: 132461
+line_start: 132636
+line_end: 132645
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -49,7 +49,7 @@ keywords:
 
 ### F.12:1 - Intent & applicability
 
-**Intent.** Return the result supported by the agreed acceptance rule. Start with the outcome promised to the recipient. Use that promise to select the delivery Work or population, window and evidence that could establish the outcome. For a measured characteristic, recover the observations, measurement basis and values the judgement uses.
+**Intent.** Establish which promise applies, what it covers and how the agreed rule judges fulfilment. A recipient can be owed an action, a result or the continued availability of a service. Use that distinction to choose what to inspect. For a measured characteristic, recover the observations, measurement basis and values the judgement uses.
 
 Recover a separate dated evaluation Work when the claim or receiving use consumes that performance history. Map the result to F.10 status when needed, and identify a durable verdict episteme when another use needs that assertion. Keep these objects and relations distinct so a reader can see what would change the result.
 

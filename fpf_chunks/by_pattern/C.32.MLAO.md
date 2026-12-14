@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MLAO.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
-line_start: 83075
-line_end: 83337
+line_start: 83145
+line_end: 83407
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -185,7 +185,7 @@ Work in eight steps:
 
 Before relying on a candidate for residual reduction, answer the working questions: which scope and selected structure change, which architecture characteristic or Q-Bundle slot is at stake, what residual is expected to decrease, what structure is preserved or lost, and what new burden is expected or why none is currently identified. A provisional candidate can retain unanswered questions; it cannot supply the conclusions those answers would support.
 
-For a claim of improvement across scopes, identify what is being compared and for whom. Reviewer effort, author effort and elapsed time to acceptance can give different orderings even for one document. Use the work and availability in each candidate to determine the ordering the recipient needs (C.32:5.1). A count of recent exceptions can locate a burden. To attribute the change to a shared design, compare the admitted mix of products and check which obligations the design actually changes. A new mandatory check on every product can raise the count under either design.
+For a claim of improvement across scopes, identify what is being compared and for whom. Reviewer effort, author effort and elapsed time to acceptance can give different orderings even for one document. Use the work and availability in each candidate to determine the ordering the recipient needs (C.32:5.1). A count of recent exceptions can locate a burden. To attribute the change to a shared design, compare the product mixes and trace which checks each variant calls for under the applicable rules. If those rules also changed, distinguish their effect from the effect of the design. A new mandatory check on every product can raise the count under either design.
 
 | Candidate change family | Use when | Repair it provides |
 |---|---|---|

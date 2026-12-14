@@ -6,12 +6,12 @@ section_id: "F.12:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:3 — Forces"
-line_start: 132471
-line_end: 132479
+line_start: 132655
+line_end: 132663
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -51,7 +51,7 @@ keywords:
 
 | Force | Tension to resolve |
 | --- | --- |
-| **Promise and occurrence** | Promise content is stated in advance; fulfilment concerns actual Work and delivered outcome. |
+| **Promise and occurrence** | The promise determines which cases count. Delivery records may cover only the cases someone acted on. |
 | **Local meaning and integration** | Sources use different words, while the judgement must join their claims without a generic Bridge. |
 | **Parsimony and realism** | One compact pattern must cover thresholds, percentiles, shares, counts, and bands. |
 | **Evidence and feasibility** | Evidence must bear on what was promised. A measured indicator can leave the promised outcome undetermined. |

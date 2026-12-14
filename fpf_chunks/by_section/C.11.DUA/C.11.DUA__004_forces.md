@@ -6,12 +6,12 @@ section_id: "C.11.DUA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__004_forces.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:3 — Forces"
-line_start: 60688
-line_end: 60698
+line_start: 60742
+line_end: 60752
 dependencies:
   - "A.10"
   - "C.11"
@@ -32,7 +32,7 @@ keywords:
 | --- | --- |
 | Truthful support and useful continuation | The present evidence may support a narrower answer than the requested one; scarce resources do not strengthen that evidence. |
 | Inquiry and commitment | Information or computation can improve a choice, while delay, opportunity cost and investigation risk can worsen it. |
-| Requirement merits and present force | A requirement may deserve revision while continuing to constrain what the recipient can presently do. |
+| Value of a rule and its current force | A rule can warrant revision while it still constrains what the recipient can do. |
 | Immediate and later value | Operational action, explanatory progress, better models and future options can all matter at different horizons. |
 | Protective contribution and distributed burden | A cheap measure for the issuer can be costly for its recipient or shift risk to another affected party. |
 | Useful basis and unnecessary accounting | A decision needs its supporting basis; a record of an inactive check needs an actual receiving use. |

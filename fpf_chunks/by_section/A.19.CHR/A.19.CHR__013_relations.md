@@ -6,12 +6,12 @@ section_id: "A.19.CHR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__013_relations.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:12 — Relations"
-line_start: 39099
-line_end: 39121
+line_start: 39147
+line_end: 39169
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -43,7 +43,7 @@ keywords:
   - "no hidden thresholds"
   - "planned baseline"
   - "set-return selection"
-  - "suite obligations"
+  - "suite conditions"
   - "tri-state guard decision"
 ---
 
@@ -51,7 +51,7 @@ keywords:
 
 #### A.19.CHR:12.1 - Builds on
 
-* **A.6.7 `MechSuiteDescription`** (the base suite description kind and obligations surface)
+* **A.6.7 `MechSuiteDescription`** (the base suite description kind and conditions for use)
 * **A.15.2 WorkPlan** for edition/reference baselines; **A.15.3** for conditional typed planned filling
 * **A.6.1 `U.Mechanism`** (operation-local argument/result declarations, their derived SlotIndex, and the comparison tests in §4.8)
 * **A.19.CN CN-Spec** and **G.0 CG-Spec** (comparison and admission conditions)

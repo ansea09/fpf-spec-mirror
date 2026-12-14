@@ -6,12 +6,12 @@ section_id: "G.11:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__002_use-this-when.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:0 — Use this when"
-line_start: 142623
-line_end: 142652
+line_start: 142830
+line_end: 142859
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -52,7 +52,7 @@ Use this pattern when a changed premise or condition may alter whether a shipped
 
 #### G.11:0.1 - What goes wrong if missed
 
-A team may rerun unrelated work, continue using an unsupported result or publish a currentness report without repairing the affected use. First determine what the changed basis permits; select and perform upkeep only where it is needed.
+A team may repeat unrelated work, keep using an unsupported result or report a change without correcting the affected use. Trace which conclusions relied on the changed premise. Check what the team can still use and what review, if any, remains due.
 
 #### G.11:0.2 - What this buys
 
@@ -64,9 +64,9 @@ When a later or replacement source may change a claim and the receiving uses mus
 
 #### G.11:0.3 - First output
 
-When a structured currentness line is useful for a loop, harness, workflow-store or DPF seed artifact, name its currentness object: for example, the source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. The line can state currentness, source decay, edition change, telemetry and scoped refresh refs. Its subject pattern determines whether the artifact improved.
+Identify the object whose currentness matters. For example, a change to a benchmark can affect a comparison while leaving a source pack intact. The object may be a source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. When a loop, harness, workflow store or DPF seed uses a structured line, it can state currentness, source decay, edition change, telemetry and scoped refresh refs. The subject pattern determines whether the artifact improved.
 
-First establish whether the current conditions and available basis already support the receiving use. If they do, retain that result without a new currentness line, WorkPlan, waiver or skip-refresh certificate.
+Check whether the available evidence supports the claim for its intended use. If it does, retain the result. Check separately whether the terms call for another review or a new run. If nothing else is due, reuse by itself calls for no new currentness line, WorkPlan, waiver or certificate explaining why work was skipped.
 
 When a later recipient needs a changed limit or retained reason, keep the minimum useful content with the existing result or publication; a `RefreshCurrentnessLine@Context` can express it when a structured line is useful. Produce a `RefreshPlan@Context` only for selected planned refresh.
 

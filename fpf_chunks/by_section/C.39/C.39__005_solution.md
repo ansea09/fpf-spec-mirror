@@ -6,12 +6,12 @@ section_id: "C.39:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:4 — Solution"
-line_start: 87717
-line_end: 88017
+line_start: 87813
+line_end: 88117
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -116,11 +116,15 @@ Keep an unavailable domain operation visible. General guidance can identify a re
 
 ##### C.39:4.3.3 - Build and revise a methodological synthesis
 
-Use this when established methods work in their own settings and another practitioner needs a common basis for choosing or developing a method. What should that practitioner be able to work out that the best existing methods still leave open? If using their results together already settles the question, explain that use. To build a methodological synthesis, recover what makes each earlier method work, construct a relation that answers the new question, then use it in both directions. Derive earlier actions with their conditions and a choice for the changed situation. A sound recommendation that drops out tells you where to reconsider the construction.
+Use this when established methods work in their own settings and another practitioner needs a common basis for choosing or developing a method. What could that practitioner derive from one principle? Which decisions, if any, do the best existing methods still leave open? If using their results together already settles the question, explain that use. To build a methodological synthesis, recover what makes each earlier method work, construct a relation that answers the new question, then use it in both directions. Derive earlier actions with their conditions and a choice for the changed situation. Show what the practitioner can now learn once and reuse. For a claim of new capability, also establish what the best previous combination left open (C.39.SMS:4.4). A sound recommendation that drops out tells you where to reconsider the construction.
 
 If you start with a few schools that appear to share a subject, which achievements should guide the inquiry? Who else might have solved a part of the problem? When a description starts with the method already chosen, investigate who selected it and how. That skill may be the very achievement the next practitioner needs. Use [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) to reconsider the subject and the search, develop shared principles and derive the lines of reasoning practitioners need. Return here for the construction from established contributions.
 
-**Construct a common account.** Recover an achievement worth preserving from each source, on its own material. What could its practitioner decide or do, what made that action appropriate, and where does the reasoning stop? Bring the contributions to the new question. One method may explain what another takes as given. They may work in different regimes, or independent results may jointly satisfy a condition that matters to their user. For instance, two entrances can use separate stocks of admission tokens while the combined stock must respect one room capacity. Establish the relation needed for the conclusion. A direct argument can settle it. When plausible accounts recommend different actions, develop a serious rival and use a case, observation or argument that can distinguish them. If the proposed link has no basis, retain the contributions in the settings where they work. [B.5.2:4.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b5242---four-step-micro-cycle) develops the comparison of hypotheses.
+**Construct a common account.** Recover an achievement worth preserving from each source, on its own material. What could its practitioner decide or do, what made that action appropriate, and where does the reasoning stop? Bring the contributions to the new question. One method may explain what another takes as given. They may work in different regimes, or independent results may jointly satisfy a condition that matters to their user. Establish the relation needed for the conclusion. A direct argument can settle it. For a synthesis in FPF, use the ontics and the rules for its subjects and relations (C.39.SMS:4.2, E.24:4).
+
+For example, how can two entrances issue admission tokens independently without exceeding one room capacity? Give each entrance its own stock. Limit the combined stock to the room capacity and keep one distinct token assigned to every occupant throughout their stay. At any time there can be at most as many occupants as tokens. If an entrance can reissue a token before its holder leaves, that argument fails. The assignment of a token to an occupant, including when the assignment ends, is what lets a limit on one count govern the other.
+
+When plausible accounts recommend different actions, develop a serious rival and use a case, observation or argument that can distinguish them. If the proposed link has no basis, retain the contributions in the settings where they work. [B.5.2:4.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b5242---four-step-micro-cycle) develops the comparison of hypotheses.
 
 **Use the account in both directions.** Under the original conditions, recover the earlier action and its grounds. Under a changed condition, derive a choice, a limit or a further question from the proposed connection. Compare that result with what the strongest source could already supply. If an established result drops out, check its original grounds. A sound result can call for a local branch that preserves its special condition, or for a change to the common relation itself. Seek a case in which those repairs give different answers. Carry a change to the common relation back through the other methods that use it. If the source claim fails on its own grounds, correct it. A common account may succeed over part of the intended range; give that result with its conditions. Where the choice is still open, say what both accounts support and what would distinguish them.
 
@@ -328,7 +332,7 @@ Distinguish doing the same Method again with permitted inputs from changing the 
 
 Construct the missing adaptation through section 4.3, or use a qualified alternative. For a constituent replacement, B.1.5.RS compares the affected encompassing uses, including shared or simultaneous demands. Do not infer that a local improvement preserves the whole or merely moves its burden elsewhere. If the changed result can alter which problem is worth pursuing, C.40.CD develops that question with the way.
 
-Follow the proposed change through a complete affected use. Reuse a calculation, observation or earlier judgement only while its inputs, meanings, conditions and claim remain applicable. A numerical bound may remain valid yet be too loose to justify a use with a tighter tolerance. In that case, look for a sharper bound or a reason why no available method can meet the tolerance. Retain uses whose grounds still hold.
+Follow the proposed change through a complete affected use. Reuse a calculation, observation or earlier judgement only while its inputs, meanings, conditions and claim remain applicable. A numerical bound may remain valid yet be too loose to justify a use with a tighter tolerance. Ask whether a sharper bound or direct evidence could settle the question. To reject the proposed method, establish why it cannot meet the tolerance. To reject all available methods, show what excludes each of them. Retain uses whose grounds still hold.
 
 Update the explanation that later work uses: the changed action or relation, the reason, its supported conditions and what calls for another return. A reader should be able to reconstruct the changed case from that account. If no adequate replacement is available, name the unresolved operation, return a useful narrower result or justify stopping. Development can finish with that answer; it does not guarantee invention.
 

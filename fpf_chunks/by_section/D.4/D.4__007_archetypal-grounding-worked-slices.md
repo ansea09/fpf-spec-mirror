@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 98461
-line_end: 98493
+line_start: 98615
+line_end: 98651
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -36,13 +36,15 @@ keywords:
 
 **Fair-share case.** A service outage plan can protect hospitals, households, or industrial customers, but not all at once. The `D.3` conflict description connects each affected scope and value concern to its consequence and horizon. To develop a recommendation, trace what each feasible allocation would protect for hospitals, households and industrial customers, and who would bear the remaining loss. Compare those consequences under the applicable commitments. Consider a changed allocation when it could provide protection that the stated options leave out. Return the recommendation and its grounds to its intended recipient. Apply a standing rule when it settles the allocation. Where a choice remains, identify who has authority to make it under the applicable terms. A request about a decision already made can use the authoritative account and its effective terms. No assignment or Work is asserted merely because the plan names intended action. If the account reports execution, establish the Work occurrence and its performers at the scale reported. Add an assignment-bound attribution when that further claim is made. A mathematical allocation Method may have a separate C.29 representation or lens-use assertion, but the allocation formula is not the ethical decision, assignment, or responsibility relation.
 
-**Override case.** An assurance review says a release has the required technical assurance relation, but the `D.3` description shows unresolved harm for a subgroup. Determine which protection the technical review establishes, whose interests remain affected and who can authorize the proposed terms. Ask whether a feasible change would avoid the harm and what evidence would distinguish that change from proceeding as proposed. Use C.28 if the comparison depends on a causal claim. These grounds can support refusal, a condition, further inquiry or an authorized release with a stated residual. An unresolved required condition leaves that release unsupported.
+**Example of deciding whether to proceed after technical review.** A release passes the technical review. The `D.3` account identifies a subgroup still exposed to harm. Ask what the review covered, whether a feasible change would avoid the harm and what evidence could settle that comparison. Use C.28 if it depends on a causal claim. The answers can support refusal, a change to the proposal, further inquiry or a recommendation to proceed with a stated risk.
+
+Suppose a board authorized a trial confined to volunteers and accepted the remaining risk on those terms. The board left each participant free to decline. Check who opted in before proceeding. A wider release would expose other members of the subgroup. For that release, establish who can decide, on what grounds and with whose agreement. If an essential safeguard is missing, identify which use must wait. Keep the recommendation, any authorization in force and the remaining harm visible at their respective scopes.
 
 #### D.4:4.1 - Change the means, then reconsider when another constraint changes
 
-A team wants colleagues to find an available specialist, while staff want private calendar details to remain private. The initially proposed means publishes every calendar detail to the whole organization. Turning the service off protects those details but loses the intended availability information.
+**Example of a conflict introduced by the proposed means.** Colleagues need to find a specialist willing to answer a question. Staff want control over what others learn about their appointments. One proposal publishes full calendars across the organization. Turning the service off protects the details but leaves colleagues to find help on their own.
 
-The D.3 tension concerns staff information and the team's coordination, not two interchangeable scores. Recover the needed contribution: finding somebody available for a question requires neither an appointment title nor its other participants. Suppose an existing feature lets each member publish an availability window without exposing the underlying events; the team has permission and support to offer this voluntary feature. This supplies a third available option.
+Ask what the requester needs to know before contacting a specialist. A free interval can be reserved for other work. What matters for this purpose is an offer to take questions. The specialist can publish such an offer without identifying an appointment or its participants. In this case an existing feature lets staff offer consultation windows, the organization permits that use and specialists are willing to offer times. The objection to the original proposal concerned disclosure of other appointments. The revised proposal leaves that information with the specialist.
 
 For this constructed decision, the participants' stated orderings are:
 
@@ -51,17 +53,19 @@ For this constructed decision, the participants' stated orderings are:
 | Useful access to a willing specialist | Voluntary availability windows | Full calendar publication | Service off |
 | Staff control of private event details | Voluntary availability windows | Service off | Full calendar publication |
 
-Both orderings prefer the voluntary option to either original alternative. The team can recommend it on this basis without adding the ordinal ranks or deciding how much privacy one unit of access is worth. The judgement concerns these supplied preferences and feature conditions. The technical feature, the permitted voluntary arrangement and each participant's choice are separate contributions to its use.
+The voluntary option ranks first under both orderings. The team can recommend it on this basis without adding the ordinal ranks or deciding how much privacy one unit of access is worth. If even an availability window would expose sensitive information, ask whether the requester can send a question privately and let the specialist propose a time. Include the time spent handling those requests and any new disclosure in the comparison. The technical feature, the permitted voluntary arrangement and each participant's choice are separate contributions to its use.
 
-Now suppose the team instead needs guaranteed coverage of a required shift. Voluntary windows do not guarantee that contribution. The previous recommendation remains an answer to finding a willing specialist, but does not answer the changed staffing question. Return to the staffing arrangement and its affected commitments. A new assignment, another resource or a changed service promise may be needed.
+Now keep the same request to find a willing specialist, but suppose the team has also promised to cover every hour of a shift. Voluntary offers can help meet that promise. Match the hours specialists have agreed to cover to the shift. Which hours remain unfilled? What happens under the agreement if someone is absent? The team can recommend voluntary publication for finding a specialist and still need another arrangement to cover the shift. It can seek an additional assignment, arrange other support or ask the parties to revise the promise.
 
 If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
 
+To reuse a recommendation, check whether its grounds still hold. To act on an earlier decision, check whether it covers the new use and which choices remain with those affected.
+
 #### D.4:4.2 - Keep a useful decision when a stronger claim is unavailable
 
-A comparison has two feasible options under an agreed value frame: retain the current arrangement or make a reversible change. The available basis bounds the change's net benefit between 2 and 4 units for every scenario retained in the comparison; all relevant constraints and affected concerns are already included in this stipulated example. The present question is which option is preferable under that basis, not what its precise effect will be.
+**When is more precision worth obtaining?** First ask whether a more precise answer could change the decision under the value judgements the parties accept. For example, suppose the parties agree on how to value the consequences of a reversible change relative to continuing as before. Both options are feasible and meet the applicable constraints. The parties put the net gain from the change between 2 and 4 units in every scenario under consideration. All affected interests have been taken into account on those agreed terms.
 
-The change is preferred throughout the supplied range. A study costing 5 of the same units solely to select between these options cannot improve their choice: its possible refinements within that range leave the selected option unchanged and impose that cost. C.11.DUA therefore supports the bounded recommendation without the study. The conclusion retains its conditional range and makes no precise-effect claim.
+Even the lowest gain favours the change. A proposed study would narrow that interval at a cost of 5 of the same units. Every answer the study could give would leave the choice unchanged. The parties can decide now and save the 5 units. Use C.11.DUA to consider what else the study could contribute if another decision depends on it.
 
-If a newly identified consequence can reverse that preference, or the intended use now needs a supported precise effect, the question changes. Examine that missing contribution and the feasible investigation that could supply it. The earlier decision does not authorize a stronger claim or ignore a newly affected party.
+A newly identified consequence might reverse the preference. Another use might call for a precise estimate of the effect. In either case, identify what the earlier comparison leaves open, whose interests are affected and which inquiry could settle the new question.
 

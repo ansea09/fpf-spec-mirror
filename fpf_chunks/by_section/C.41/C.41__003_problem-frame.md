@@ -6,12 +6,12 @@ section_id: "C.41:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__003_problem-frame.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:1 — Problem frame"
-line_start: 95080
-line_end: 95087
+line_start: 95221
+line_end: 95228
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.41:1 - Problem frame
 
-**Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. An organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
+**Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. For example, an organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
 
 The Method selects a bounded question set for a stated use. Start with the intended work result and one omission that can prevent it. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
 

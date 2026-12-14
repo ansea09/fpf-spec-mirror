@@ -6,12 +6,12 @@ section_id: "F.12:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__005_core-idea-didactic.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:4 — Core idea (didactic)"
-line_start: 132480
-line_end: 132501
+line_start: 132664
+line_end: 132691
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -35,9 +35,9 @@ dependencies:
   - "F.9"
   - "U.PromiseContent"
 keywords:
+  - "ClauseStatus"
   - "EvidenceStatus"
   - "PromiseContent"
-  - "RequirementStatus"
   - "declared result scale"
   - "delivery Work"
   - "evaluation Work"
@@ -49,10 +49,16 @@ keywords:
 
 ### F.12:4 - Core idea (didactic)
 
-For an ordinary evaluation, the delivery facts, adequate observations, acceptance rule and supported result may suffice. Recover the evaluation’s performance history when it is claimed or used. Recover the following content as needed to justify the result:
+**Start with what would count even if nobody acted.** Find the rule or agreement that makes a promise apply to this recipient and occasion. A.2.3 supplies the content of the promise. For a claim that a particular party undertook it, establish the commitment under A.2.8. A service offer and the customer's request can differ from the terms they eventually accepted.
+
+**Choose the population before looking for delivery records.** What makes a case eligible? If it is an event in the recipient's work, look for those events, including any that went unanswered. If it is a period of service, account for the time with no activity. If the promise concerns only work actually performed, use the specified occurrences. This choice matters whenever the provider can omit a case and leave every completed job looking satisfactory.
+
+**Choose the check from the promise.** Ask which fact would settle whether the promised act occurred or the outcome held. If a record is missing, check what the terms say about that record. It may be evidence about delivery, an input to the acceptance calculation or something the provider separately promised to supply. The same record can serve all three purposes. For the outcome itself, ask how much the gap could change the result. Recover a dated evaluation Work when its performance is itself in question.
+
+Use the following details as needed to justify the result:
 
 1. the exact **`U.PromiseContent` claim** being evaluated;
-2. the actual **Work occurrence or defined Work population** whose delivery is in question;
+2. the eligible case, population or period, and any delivery Work that took place;
 3. the promised outcome or characteristic and its scope;
 4. the **evidence** bearing on that outcome, including scale and unit for the measured values used;
 5. the explicit **window** and population boundary;
@@ -61,11 +67,11 @@ For an ordinary evaluation, the delivery facts, adequate observations, acceptanc
 8. the acceptance rule and the result scale it declares; examples include Boolean, trichotomous, graded, `N/A`, and `Inconclusive`-including scales; and
 9. the PromiseContentUse, delivery, fulfilment, measurement, evidence-use, any separately defined indicator or proxy, reliance, and status relations that connect these claims.
 
-The operation returns a value on its declared scale. A separate F.10 rule may warrant a RequirementStatus or EvidenceStatus for that result and use. If the evidence leaves the threshold open, say so. `Inconclusive` can itself be a local acceptance result when the scale provides for it.
+The operation returns a value on its declared scale. A separate F.10 rule may warrant a ClauseStatus or EvidenceStatus for that result and use. If the evidence leaves the threshold open, say so. `Inconclusive` can itself be a local acceptance result when the scale provides for it.
 
 When the receiving decision concerns acceptance of a commissioned result, ask what effect the arrangement gives this evaluation. A passing value settles acceptance if the agreement makes it decisive and the other required conditions hold. A customer empowered to accept a disclosed deviation can accept an item whose measured value still misses the target. The terms determine what the acceptance covers and whether correction is still due. For several linked undertakings, use A.6.C:4.1.
 
-A plain summary may say **met**, **not met**, or **cannot judge** while distinguishing the result on its declared scale, the standing of the evidence and the status of the requirement.
+A plain summary may say **met**, **not met**, or **cannot judge** while distinguishing the result on its declared scale, the standing of the evidence and the status of the clause.
 
 A SchemeSenseCell addresses a local meaning. The evaluation concerns what was promised and delivered, the supporting evidence, the conclusion the rule permits and any status that depends on it. A comparison table can display that argument.
 

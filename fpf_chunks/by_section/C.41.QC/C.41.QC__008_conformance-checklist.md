@@ -6,12 +6,12 @@ section_id: "C.41.QC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__008_conformance-checklist.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:7 — Conformance Checklist"
-line_start: 95999
-line_end: 96008
+line_start: 96142
+line_end: 96151
 dependencies:
   - "A.10"
   - "C.41"
@@ -24,7 +24,7 @@ keywords:
 
 Inspect the qualification's claim and probes:
 
-- Are criterion, checking means, subject and receiving inference separately recoverable?
+- Which conclusion is needed about the subject? What does the criterion settle, and what can the checker actually establish?
 - What grounded comparison, subject rule or counterexample warrants reliance over the intended cases?
 - Have false passes, false failures and unresolved observation been interpreted at their costs?
 - Which contributions must be independent, and what establishes that independence for the observations, the evaluators’ judgements or both?

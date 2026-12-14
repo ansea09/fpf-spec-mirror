@@ -6,12 +6,12 @@ section_id: "C.11.MV:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__002_use-this-when.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:0 — Use This When"
-line_start: 60928
-line_end: 60953
+line_start: 60986
+line_end: 61011
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -30,7 +30,7 @@ The first useful result is a practical-worth comparison for the named Method or 
 
 Here *practical worth* is Plain practice wording for the situated judgment that a Method-related course is worth keeping, changing, replacing, branching, or stopping relative to named alternatives. It is not a universal score, Method admission, fit result, causal attribution, or organization-wide adoption decision.
 
-Use C.11.DUA §4.3 directly when the whole question is a requirement’s justification; C.39.RQ §4.4 applies it to a situated Method criterion. Return to C.11.MV when a Method-related course also needs comparison. Do not use this pattern when no current alternative or decision receiver is named.
+Use C.11.DUA §4.3 directly to judge why a particular safeguard, limit or demand for evidence is in place and whether to keep it. C.39.RQ §4.4 applies that appraisal to a criterion for a Method in a particular use. Compare courses of action here when there is a choice to make and someone to act on it.
 
 Conformance, familiarity, one favourable occurrence or Method popularity alone does not establish comparative worth. A.3.1.QM qualification, A.3.1.CC coherence and A.3.1.FT fit can inform the present comparison; each retains its own scope. A missing stronger empirical result can limit this decision without erasing an independently supported current choice.
 

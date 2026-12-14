@@ -6,12 +6,12 @@ section_id: "E.4.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__005_solution.md"
-commit_sha: "69df9e4bd94a70c5f8a8b01779f13821beaf8edd"
+commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:4 — Solution"
-line_start: 99917
-line_end: 100214
+line_start: 100083
+line_end: 100380
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -192,7 +192,7 @@ This account develops the connections among the existing recovery, allocation, d
 
 **Inputs and applicability.** Start with a named receiving practice and use, inspectable source contributions, their roles and limits, and the relevant current FPF/DPF supply. Recover the source's connected explanation before selecting its Method contributions.
 
-**When the source methods leave the subject open**, use [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) to develop the common grounds for choosing and revising methods across schools and practices. Give the reader the reasoning from a difficulty to a choice, with access to each specialist operation at the point of use. Explain a shared principle where a practitioner can use and revise it. Follow a change in the principle through each line of reasoning that relies on it. A change confined to a specialist technique can leave the other lines intact.
+**When the source methods leave the subject open**, use [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) to develop the common grounds for choosing and revising methods across schools and practices. Give the reader the reasoning from a difficulty to a choice, with access to each specialist operation at the point of use. Explain a shared principle where a practitioner can use and revise it. Follow a change in the principle through each line of reasoning that relies on it. A change confined to a specialist technique can leave the other lines intact. For a synthesis in FPF, show how the ontics used in the shared argument let practitioners recognize what their own school deals with and decide which results transfer. State what the field has to supply before a practitioner can act on the conclusion.
 
 **When the methods you draw on are themselves methods of synthesis, use [C.39:4.3.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39433---build-and-revise-a-methodological-synthesis) on their work as authors.** For instance, interfield theorizing helps an author propose a relation between two aspects of a phenomenon and derive a question about their connection. In *best fit* framework synthesis, findings that fall outside an initial model can change its categories and their relationships. Taken together, these moves give a framework author something to do when a sound recommendation disappears from a proposed general method. Treat the lost recommendation as a clue to a dependence that the shared explanation leaves out. If more than one revision could recover the recommendation, derive an action on which they disagree and compare their grounds. A direct explanation of the loss can already determine which revision is needed. Put the resulting rule in the pattern whose users need it across cases, and return the specialist technique and its conditions to the field method. Leave competing accounts available when the source material cannot distinguish them. The [account in FPF.Reference:16.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1682---production-and-situated-use-are-different-contributions) follows the change of method in a published study. [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) · [Carroll and colleagues, *“Best fit” framework synthesis: refining the method*](https://doi.org/10.1186/1471-2288-13-37)
 
