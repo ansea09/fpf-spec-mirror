@@ -6,12 +6,12 @@ section_id: "C.43:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__001_intro.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:intro — Intro"
-line_start: 96562
-line_end: 96567
+line_start: 97318
+line_end: 97323
 dependencies:
   - "A.12"
   - "C.11"

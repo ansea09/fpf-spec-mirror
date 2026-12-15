@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SMS.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
-line_start: 88361
-line_end: 88597
+line_start: 89073
+line_end: 89332
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -51,7 +51,7 @@ A community may preserve a way to choose among methods even as it replaces the i
 
 ### C.39.SMS:4 - Solution
 
-**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What does each choice depend on, and how can we recognize the same subjects and relations across accounts? → What will practitioners follow in these terms, and how will they reason about it? → What can we derive once, what must each field supply and what can we now work out when a premise changes? → What lines of reasoning can practitioners now follow, and where will they need a specialist method? → When the task changes, who can tell what to revise, and on what grounds?
+**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What does each choice depend on, and how can we recognize the same subjects and relations across accounts? → What will practitioners follow in these terms, and how will they reason about it? → What can we derive once, what must each field supply and what can we now work out when a premise changes? → Which long mantras let practitioners recover those lines of reasoning? → Where can they learn the shared argument and each specialist operation? → When the task changes, who can tell what to revise, and on what grounds?
 
 #### C.39.SMS:4.1 - Discover the work the synthesis has to explain
 
@@ -155,6 +155,22 @@ Several mantras can belong to one synthesis. Recover the strongest way to work w
 
 A single method can serve several syntheses. Even two mantras that share a whole line of reasoning can depend elsewhere on different principles. Where one principle links the first two mantras and a different principle links the second and third, ask what follows from the interaction of the principles. Retain the overlap until you can explain that further connection and what a practitioner can derive from it.
 
+**When the synthesis will enter a pattern language, decide where practitioners can recover each long mantra.** Take a recurring difficulty from the work. Starting there, can a practitioner find the whole argument, recognize the same subject as it passes between schools (§4.2), obtain the specialist result and use it in the next inference? Locate the first choice that still requires the practitioner to invent the connection. Put the explanation where that choice arises. Keep a shared inference in one place and show how to reach it from every line of reasoning that needs it.
+
+**How can I tell whether the missing piece is a way in or a way to reason?** Start from the judgement a specialist can already make. What would the specialist have to decide with it? Try supplying the best direct references to the existing methods. If the specialist can now obtain and revise the answer, offer those references at the point of use. Otherwise try to find two situations where that judgement is the same but the next decision has to differ. If you find them, which relation would distinguish them? Show how to establish it in time and which earlier conclusions would need revision if it changed. If you cannot find such a pair, try deriving the decision from the first judgement. Where does the argument stop? Where another specialist supplies a premise, try the account in reverse, starting from what that specialist can already establish. If the missing relation is already explained elsewhere, lead the practitioner there with the question it answers.
+
+Complete an existing pattern if that gives its users the promised result. When the connection itself solves a distinct recurring problem, give practitioners a pattern for that problem ([E.4.CM:4.5](https://fpf.tools/E.4.CM:4.5)). A reference can help them find the method. Try revising a premise shared by two mantras, then a premise confined to one. Can you tell which explanations and decisions change in each case? If you can find all the parts but still have to devise the passage between them, the synthesis is missing from the account.
+
+##### C.39.SMS:4.5.1 - Can I recover the question without already knowing the answer?
+
+**Before shortening a line of reasoning, try entering it twice.** Start with what a practitioner can establish in one field. Which answer from another field would change the decision? Now start with that second field’s result. How can its practitioner find out where that result matters? Keep the dependence in the short wording. A list of the two fields gives no reason to turn from one to the other.
+
+Take away the part of the demonstration that selects the next question. Starting with the facts and means then available, which question would you ask? Try a change that makes a different question useful. What could you notice before you had to choose? If you cannot tell in time, find a question that will help in either case or change how you obtain the evidence ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). When the subject calls for doing several things together, test whether taking them in the order of the sentences would lose that possibility.
+
+**Try omitting a phrase.** Could a practitioner still find the grounds for changing course, from the remaining words, the full account and what they already know? Try to combine the beginning of one sound argument with the end of another. Could the short wording invite that combination even though the second argument relies on a different subject, time or assumption? Recover what must stay the same across the two parts. If the dependence is missing from the explanation, develop it. If the explanation supplies it but the turn is hard to notice, give the relevant phrase a place where the choice is still open ([A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1)). Let the practitioner follow a different sound route when the use allows it.
+
+**Try a later return.** With the same earlier conclusion, change just the grounds on which it was reached. What would now make you reconsider it? Can you recover the part of the argument that would change? A compact question can direct you to an earlier calculation or agreement. The source still has to be available and interpretable. To find out whether the reminder actually helps, compare what the intended practitioners notice and do with the assistance they will have ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
+
 #### C.39.SMS:4.6 - Reopen the method when the task or the practice changes
 
 **Name the method you use and the method you are developing.** In a synthesis for a particular field, use the method of synthesis to develop a method for work in that field. Practitioners can then use the resulting method to solve a problem there. To improve the method of synthesis itself, apply it to the ways in which researchers construct syntheses. Which choice in their work needs a better basis? Use the current method to build a proposed revision, then try that revision on a synthesis where the choice matters. Compare what an author can derive with each version.
@@ -211,9 +227,15 @@ This principle yields two design mantras. **Given the plan**, where could the av
 
 The connection gives the designer an additional choice. A change of plan that leaves a common command available can take the place of a more discriminating observation if the revised plan still serves the purpose. Here the plan fixes the intended result for the next action. A method for assessing observations supplies the remaining sets of possible states. A method for designing actions supplies the commands that work in each state. Check all the states left possible by one observation together. Even when every pair of states shares a command, there may be no command common to all of them. For a longer guarantee, exclude a command now if any of its possible outcomes would leave the controller unable to secure the remaining result with the information it would then have (C.32.LCA:4.8). C.43:4.9 develops the encompassing control reasoning. CAD.5:4.6–4.8 develops this design question.
 
+**Testing the two reminders in this example.** Suppose two states are possible. Did the old rule need the observation to select its command? If that observation is lost, can the controller still secure the result? One command may work in both states even if the old rule chose a different command for each. If no such command exists, look again at what else the controller could observe or change in time. Try shortening both mantras to “Check the signal, then choose a command.” It is possible to follow those words and miss the option of changing the plan to make that signal unnecessary. “Which possibilities still fit this signal? Which command works in all of them? Could I change the plan so one would?” restores that choice. To recover the other direction, ask “Which possibilities would the plan force me to tell apart, and by when?” The designer can start from either end.
+
 **Example of reuse across syntheses.** Return to the community in §5.1. The choice is now a technique. Which tasks could the practitioner receive once the specialist stops routing the work? Some may previously have gone only to other teams. Group the possible tasks by everything the practitioner can obtain and use in time under the proposed arrangement, including the results of their own observations. Identical requests can still be distinguishable by then. For each group, check first that every task is manageable, then whether one available technique will work throughout. If so, make sure the practitioner can identify and use it in time. Where individually manageable tasks still call for incompatible choices, find out how the practitioner could distinguish them or who could retain that part of the decision.
 
 The same argument now identifies when agents need more information to make a guaranteed choice independently, given the actions open to them. Control theory supplies the effects of commands. Practitioners must establish what each technique can achieve on the tasks in question. To explain how a community came to retain or lose the ability to choose, investigate actual opportunities to choose, transmission and selection across the population (C.36). The argument about independent choice can identify which part of the practice to investigate.
+
+**Continue the example with several practitioners.** Suppose two pairs of teams coordinate in different ways. Each pair works well together. Can the teams exchange partners freely? Keep what each team learned fixed and change which teams can be paired. [C.36:4](https://fpf.tools/C.36:4) shows how to recover the combinations the practice can produce. For a combination that fails, which local choices would we have to forbid, and which useful collaborations would we lose? [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) gives that argument. If success depends on identifying the partner’s choice, change when that information arrives. [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) lets the designer derive what can remain open until then. If one participant now chooses for the others, return to the practice. Where will the others still get to learn that choice?
+
+**Back to synthesis.** The inference worth sharing here concerns which combinations remain possible after a change. The history of who acquired what and the means of coordinating action supply different premises. A new account of who taught the teams can revise the history without changing which actions work together. A new way to combine contributions can change the design before anyone has adopted it. Keep both ways into the reasoning.
 
 **Example of the limit of synthesis.** An operations manager can supply a strategist with the feasible combinations of commitments. If this is all the strategist needs from operations, that transfer finishes the contribution. The grounds for valuing one future above another still belong to strategy (OPS.23:4, STR.18:4). Use a shared result directly when each specialist can make the remaining choices independently (§4.5).
 
@@ -228,6 +250,7 @@ Publication favours achievements an author can name. Starting from what groups a
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse, what does each field supply and which decision would expose a mistake in the shared rule?
 * What can practitioners now derive from one argument, and what still needs separate justification? If a new capability is claimed, where did the strongest earlier methods leave the choice open? What warrants the proposed reach, including when several circumstances apply together?
 * Can practitioners follow the reasoning from their own difficulty to a decision, obtain the specialist results it uses and reopen the right choice when their task changes?
+* Which long mantra lets the practitioner recover each distinct line of reasoning? Where the result is a pattern language, which pattern explains the common inference, where do the specialist methods enter, and from which working difficulty can a practitioner find the whole? Change a shared premise and follow the consequences through the affected mantras. Could the practitioner find the turn without the author's choice of the next question?
 * For a claim about how a method evolved, what establishes the variants, the population and the way transmission or selection changed it? For a design proposal, who could try it and on what grounds would they revise it?
 
 ### C.39.SMS:8 - Common Anti-Patterns

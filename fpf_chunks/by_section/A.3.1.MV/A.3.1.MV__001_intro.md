@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__001_intro.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:intro — Intro"
-line_start: 11560
-line_end: 11564
+line_start: 11570
+line_end: 11574
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

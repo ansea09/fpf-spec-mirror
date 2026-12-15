@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:4 — Solution"
-line_start: 44576
-line_end: 44638
+line_start: 44741
+line_end: 44803
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"

@@ -6,12 +6,12 @@ section_id: "A.11.OP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__013_relations.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:12 — Relations"
-line_start: 29086
-line_end: 29097
+line_start: 29174
+line_end: 29185
 dependencies:
   - "A.10"
   - "A.11"

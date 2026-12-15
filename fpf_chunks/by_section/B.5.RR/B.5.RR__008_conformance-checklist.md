@@ -6,12 +6,12 @@ section_id: "B.5.RR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:7 — Conformance Checklist"
-line_start: 50790
-line_end: 50798
+line_start: 50955
+line_end: 50963
 dependencies:
   - "B.5"
   - "B.5.MPC.R"

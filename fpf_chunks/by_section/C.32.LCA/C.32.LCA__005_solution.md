@@ -6,12 +6,12 @@ section_id: "C.32.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:4 — Solution"
-line_start: 81102
-line_end: 81320
+line_start: 81460
+line_end: 81707
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -61,6 +61,8 @@ Specify the state, transition account and future input assumptions used by the p
 
 Use **A.3.3.PI** when the retained information needs construction or repair. Compare two admissible situations that the proposed description merges, under the same future inputs and change rule. If their decision-relevant continuations differ, preserve the missing distinction, use sufficient history, or propagate a set or distribution of possibilities. A bound can settle the decision without identifying the exact state.
 
+A forecast and a choice can need different information. If two possible states give the same record and lead to different outcomes under the same input and change rule, that record alone cannot determine the outcome. A single action might still secure the intended result in both states. To establish a guarantee, find an action that works across the entire group of states the decision maker still has to allow for (C.43:4.2).
+
 Date an observation by when it describes the subject, not only when its message arrived. Bring it to the decision time using the known intervening actions and dynamics, or retain the uncertainty those missing facts create. If a model requires information that cannot arrive in time, compare a different observation arrangement, a more conservative action, another model or a different decision allocation.
 
 Construct the forecast for the use. A one-step predictor repeatedly applied, a direct longer-horizon predictor and an upper bound can support different conclusions. The model used for planning may differ from the model needed to qualify rapid correction, but the correspondence between their inputs, outputs and retained distinctions must be explained.
@@ -71,15 +73,42 @@ Internal simulation and actual intervention supply different returns. A simulate
 
 Start with a feasible incumbent or an account of the whole control problem. A division into layers drawn in a model can become a design alternative when the proposed participants can realize it. Ask which decisions need which observations, available actions, resources and time. Group decisions when their strong interaction makes separate choice costly or unreliable. Separate them when different information or response demands make one undivided computation or authorization path impractical.
 
-Determine the scales of control before proposing functional layers. A brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
+Identify the controlled systems and their part–whole relations before attributing control functions to different scales. For example, a brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
 
-For every proposed separation, recover the dependence it removes from local consideration. Suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
+For every proposed separation, recover the dependence it removes from local consideration. For example, suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
 
 Where the work permits different allocations or times, possible constructions include a shared allocation decision, fixed compatible reservations, a request-and-grant interaction, or staggered work. They have different waiting, utilization and change costs.
 
 If both devices must draw 8 kW simultaneously, no allocation fits the 10 kW supply; change the available supply, the demand or the simultaneity requirement.
 
-The same question applies to planning and tracking. A planner that ignores actuator effort or response delay can select references that its tracker cannot realize. The joining contribution must restrict the references, supply a feasible trajectory, change the tracking arrangement, or revise the demand. Merely adding a feedback arrow leaves that work undone.
+The same question applies to planning and tracking. A planner that ignores actuator effort or response delay can select references that its tracker cannot realize. Work back from the tracking error and actuator limits to the changes of reference the planner can request. Then work forward from the intended motion to the commands the tracker would actually receive. If they do not fit, compare changing the command, the tracking method or the requested motion. When changing the update interval, decide whether to keep the change per command or the rate of motion of the reference over time. Shortening the interval can raise the peak input the actuator must supply in the first comparison and lower it in the second (Library.Reference:6.3, [CAD.4:5.1](https://fpf.tools/CAD.4:5.1)).
+
+**Can the participants make these decisions separately?** Identify the result the participants have to secure. If they promise delivery, follow the assignment through to who can actually deliver and by when. For each situation, find the combinations of actions that would secure that result. Can each participant select their part by a rule that uses only what they know at the time? Include prior agreements, past actions and messages received in time. A fixed rule gives that participant the same choice in situations they cannot tell apart, even when a colleague can.
+
+For one decision with finitely many situations and actions, try one workable combination per situation. Include every possible set of reports in the situations you consider. Wherever a participant would have to act differently on identical information, try the other workable combinations. Look for one assignment that resolves these conflicts for everyone at once ([MMP.8:4.4](https://fpf.tools/MMP.8:4.4)). A conflict rules out the proposed combination of choices. To rule out the division itself, show why every permitted assignment would fail with that information. A single unavoidable conflict can settle this.
+
+**How much choice can remain with each participant?** A rule prescribing one workable action may close a choice you meant to delegate. Ask *what must still be possible, for whom, after which earlier decisions?* For a single decision by each of two participants, put the first participant’s options in rows and the second’s in columns. Mark the pairs that work. Which choices do you intend to retain? If a first choice you have to support has no suitable response, even knowing that choice cannot help. Resolve that conflict before comparing arrangements for the remaining choices.
+
+* **Agree in advance, then let both choose freely.** Under each agreement, give each participant a list. Every pair they can make from those lists must work. Every pair you want to retain must be available under at least one agreement. Use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) to group the pairs and to test whether you could use fewer agreements. Establish who can arrange the agreement and how both will know which one applies.
+* **Let the first choose, then leave every compatible response to the second.** Suppose the first sends a single message determined by that choice. The second has only this message and an agreed rule for finding the full list of responses. Compare two rows. If a response works in just one of them, one message for both would either offer an unsuitable response or suppress a suitable one. Give each distinct list its own message. This suffices and gives the minimum number of messages to distinguish under these assumptions. If only one suitable response is needed, rows can share a message whenever the entire group has a response in common.
+
+**Example of the difference in a workshop.** A team can use the west, middle or east bay. Another team dispatches a cart before it can see the bay. All three carts are available and only reach matters. Cart 1 reaches the west and middle bays, cart 2 all three, and cart 3 the middle and east bays.
+
+| Bay | Carts that can serve it |
+| --- | --- |
+| West | 1, 2 |
+| Middle | 1, 2, 3 |
+| East | 2, 3 |
+
+If the first team chooses freely and one workable response suffices, always bring cart 2. No message about the bay is needed.
+
+To keep all seven pairs available across jobs, the teams could agree before each job to use either the west and middle bays with carts 1 and 2, or the middle and east bays with carts 2 and 3. Within the chosen arrangement either team can choose without consulting the other. One such arrangement cannot keep both the west bay with cart 1 and the east bay with cart 3. It would also allow cart 3 at the west bay. Two suffice. Both allow cart 2 at the middle bay.
+
+Now let the first team choose any bay. Leave the second team free to choose **any cart that reaches that bay** after the bay is chosen. At the middle bay, either earlier agreement would have ruled out a cart that works. To offer the full choice, the second team needs to distinguish three lists. A timely message naming the bay suffices. If the message arrives after dispatch and no other information is available, only cart 2 is sure to reach the chosen bay. The job is still possible, but the second team has lost the promised choice.
+
+**Back to the design.** Check who can still make the promised choice at the last useful moment. When information can already be inferred from the assignment, a participant’s own observations or a remembered agreement, include it before counting messages. When participants change, establish how the next team can recognize and use the same agreement ([C.36:4](https://fpf.tools/C.36:4)).
+
+**What would restore a workable division?** Who could distinguish the cases? Could that participant make the affected choice or supply the missing information before the choice falls due? Compare the delay and cost with changing the allocation so the local choice can stay the same. If a joint decision is proposed, establish how the necessary information reaches the joint decision maker and the resulting instructions reach the participants in time. For later choices, account for what each action changes in the system and what each participant can learn (§§4.6–4.8).
 
 Recover functional contributions before assigning their bearers. Estimating state, choosing among goals, constructing a trajectory or work plan, correcting a deviation and handling an exception can each contribute without requiring a separate module, department or person. State the effect each must obtain, the inputs and initial conditions it needs, and the conditions it must preserve.
 

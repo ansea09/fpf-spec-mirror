@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.18.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
-line_start: 135548
-line_end: 136561
+line_start: 136553
+line_end: 137572
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -649,6 +649,12 @@ For the systems-thinking use of *scaleless*, the decisive question is what the a
 In ordinary speech a team can say “the local model is more concrete about where the check may take place” and name the choice it has fixed. *Refining a model* and *abstracting a model* name the work of constructing or selecting one. The comparative adjectives describe the models once a strict difference has been established.
 
 F.17:12.6 gives the three citable rows and the exact sense cells for this comparison. Source-specific uses of concretization, idealization and lifting retain their own definitions.
+
+Try the proposed name in a contrast the user must be able to make. For example, “At the same composition scale, refine the model. In the refined model, turn from the whole to its parts.” *Move to another level* erases which operation comes first. *Change the model* fits only the first instruction when the parts were already represented. *Change the composition scale* fits the second. The second can leave the model unchanged.
+
+For a second example, ask “Which result must one activity receive from the other before it can start?” Then ask “What would both activities need at the same time?” The second question changes the relation you investigate. *Change of grade* would send the practitioner looking for a scale. Name the change in terms that preserve what to do next. [Tracking structural coordinates in reasoning](https://fpf.tools/Library.Reference:7.3.2) gives the names and their competing readings together.
+
+**Try the names with different agents.** For example, “The engineer reasons with several structural coordinates. The editor tracks those coordinates to show where the engineer has changed the comparison.” The engineer can draw a sound conclusion without explicitly tracing the changes. The editor can track a single difficult change. Substituting *tracking* for the first activity would attribute a further operation to the engineer. Keep distinct names where the two activities can vary separately. Test *several structural coordinates* by asking which values on which scales are needed together. For example, following the composition of a machine and then its power supply can involve two relations without any scale. Use the names of the relations in that account. When several partial orders matter, *multilevel* could send the practitioner looking for one hierarchy, and *multistructural* leaves open how the comparisons affect one another.
 
 ### F.18:5 - System-Role-Kind, Assignment, Slot, and Status Naming Settlement
 

@@ -6,12 +6,12 @@ section_id: "A.15.8:12"
 section_title: "Didactic quick card"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__013_didactic-quick-card.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:12 — Didactic quick card"
-line_start: 33422
-line_end: 33430
+line_start: 33586
+line_end: 33595
 dependencies:
   - "A.1"
   - "A.10"
@@ -41,7 +41,8 @@ keywords:
 
 ### A.15.8:12 - Didactic quick card
 
-- **What is the commission?** Design for a service and its allowed disruptions, assess actual dated Work, or assess the intended performance described by a present WorkPlan.
+- **Is remembering the difficulty?** Go to §4.2.1. Can you recover what happened? Will you notice when an intention falls due, recall it and know when it has been fulfilled?
+- **For a service, what is the commission?** Design for a service and its allowed disruptions, assess actual dated Work, or assess the intended performance described by a present WorkPlan.
 - **Who can do the work?** In a design, choose how to provide the contributions the service needs. For a particular plan, identify its intended performers. For actual Work, establish the performers and any assignment-bound attribution on which the conclusion depends.
 - **What supports?** Separately identified Systems and values through relations.
 - **What must survive?** The minimum state and the bearer, carrier, update/use, currentness and return conditions needed for continuation.

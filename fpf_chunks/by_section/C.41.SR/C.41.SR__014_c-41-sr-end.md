@@ -6,12 +6,12 @@ section_id: "C.41.SR:End"
 section_title: "C.41.SR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__014_c-41-sr-end.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:End — C.41.SR:End"
-line_start: 96008
-line_end: 96009
+line_start: 96764
+line_end: 96765
 dependencies:
   - "A.10"
   - "B.1.5"

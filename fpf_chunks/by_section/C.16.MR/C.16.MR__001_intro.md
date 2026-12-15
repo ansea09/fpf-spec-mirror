@@ -6,12 +6,12 @@ section_id: "C.16.MR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__001_intro.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:intro — Intro"
-line_start: 61898
-line_end: 61903
+line_start: 62071
+line_end: 62076
 dependencies:
   - "A.3.3"
   - "B.5.FM"

@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 86480
-line_end: 86576
+line_start: 86908
+line_end: 87014
 dependencies:
   - "A.1"
   - "A.10"
@@ -62,6 +62,16 @@ keywords:
 ### C.36:5 - Archetypal Grounding
 
 For example, consider a dance school deciding how a festival’s feedback could change what students practise. Earlier feedback gives the editor an opportunity to change the syllabus. Instructors must then have access to the adopted revision in time to use it. What students practise depends on the tasks the instructors actually set. Each link suggests a different intervention if the preceding link already works.
+
+**Example of choosing where to intervene in transmission.** A music school wants new ensemble leaders to be able to bring players in silently at a concert. The method uses a preparatory gesture that lets the players anticipate the beat on which they enter. In rehearsal a spoken count also works. Six of twelve leaders use the gesture in their recorded rehearsals. Should the school change which rehearsals trainees observe, change the teaching or keep the present arrangement?
+
+Suppose the school gives trainees recordings of the twelve rehearsals. If the camera shows only the players, it leaves the six silent cues out of view. Check what other opportunities they have to see the leader. With only those recordings, changing the camera angle can make the gesture available. That change addresses access. It still leaves the school to find out what the trainees can do.
+
+Suppose instead that all twelve recordings show the leaders clearly. In a trial with the players, trainees imitate the downbeat but omit the preparation. The players enter late. In this account, the trainees saw the complete cue and reproduced only its final movement. Have them compare entries with and without the preparation, then conduct a new entrance and listen to the result.
+
+Now suppose all twelve leaders can already bring players in silently, and a rehearsal director assigned a spoken count to six and a gesture to six. The observed split then reflects the assignments. If the trainees also succeed in their concert work and can demonstrate the method to their successors, keep the arrangement for that purpose. If the next leaders must choose the cue themselves, let them decide with the performance setting known and the cue left open. If an experienced director will keep making that decision for them, the ability to carry it out may suffice.
+
+The count of six was consistent with all three accounts. To choose an intervention, establish which part of the practice the successors need, how it could reach them and what they would still have to supply. For a claim about the effect of a change, compare what the successors achieved with what they could have achieved under the earlier arrangement.
 
 The engineering-product-family and music-and-dance slices below show how unlike projects recover Methods, Work, variants, memory epistemes, recognition or selection relations, mediating Systems, and refresh without inventing one root culture kind.
 

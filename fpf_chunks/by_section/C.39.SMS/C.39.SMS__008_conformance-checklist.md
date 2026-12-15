@@ -6,12 +6,12 @@ section_id: "C.39.SMS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:7 — Conformance Checklist"
-line_start: 88559
-line_end: 88567
+line_start: 89293
+line_end: 89302
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -31,5 +31,6 @@ keywords:
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse, what does each field supply and which decision would expose a mistake in the shared rule?
 * What can practitioners now derive from one argument, and what still needs separate justification? If a new capability is claimed, where did the strongest earlier methods leave the choice open? What warrants the proposed reach, including when several circumstances apply together?
 * Can practitioners follow the reasoning from their own difficulty to a decision, obtain the specialist results it uses and reopen the right choice when their task changes?
+* Which long mantra lets the practitioner recover each distinct line of reasoning? Where the result is a pattern language, which pattern explains the common inference, where do the specialist methods enter, and from which working difficulty can a practitioner find the whole? Change a shared premise and follow the consequences through the affected mantras. Could the practitioner find the turn without the author's choice of the next question?
 * For a claim about how a method evolved, what establishes the variants, the population and the way transmission or selection changed it? For a design proposal, who could try it and on what grounds would they revise it?
 

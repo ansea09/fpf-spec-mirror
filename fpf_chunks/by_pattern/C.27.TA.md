@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.TA.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
-line_start: 71128
-line_end: 71414
+line_start: 71302
+line_end: 71589
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -83,6 +83,7 @@ Open the fuller statement only when the receiving use also depends on measuremen
 - If the question is work planning or dated work, use `A.15.2` or `A.15.1`.
 - If the question is measurement construction, rate construction, scale, score, or metric comparability, use `C.16` and related characterization patterns.
 - If the question is causal use of an intervention or policy, use `C.28`.
+- If a fact could be current yet arrive too late for action, [C.27.RTA](https://fpf.tools/C.27.RTA:4.4) relates the opportunity to act to the time needed to obtain and use the evidence.
 - If the temporal phrase is ordinary prose and no practical use changes, do not introduce a C.27.TA statement.
 
 ### C.27.TA:1 - Problem Frame

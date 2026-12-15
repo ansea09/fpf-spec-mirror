@@ -6,12 +6,12 @@ section_id: "C.42:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__013_relations.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:12 — Relations"
-line_start: 96549
-line_end: 96559
+line_start: 97305
+line_end: 97315
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

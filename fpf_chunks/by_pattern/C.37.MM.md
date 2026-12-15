@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 87454
-line_end: 87555
+line_start: 87896
+line_end: 87997
 dependencies:
   - "B.5.MR"
   - "C.2.1"

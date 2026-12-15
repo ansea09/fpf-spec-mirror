@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 57390
-line_end: 57437
+line_start: 57559
+line_end: 57608
 dependencies:
   - "A.17"
   - "A.18"
@@ -58,7 +58,9 @@ The reader is an engineer familiar with durable writes and replicas. Select thes
 
 Both expressions expose the same claims; the described architecture is unchanged. Compare recovery with the same three-minute budget and source access. The diagram's presence alone establishes no advantage.
 
-Suppose a reading trial recovers three selected relations from the prose and all four from the combined expression. Report that bounded observed difference and identify the additional relation. If a source paragraph was supplied only before the second reading, the comparison also changed assistance. If the same reader encountered both forms, previous reading may contribute. These conditions prevent attributing the whole difference to form alone.
+**Example of a limit on the comparison.** “Reports read the Replica” identifies the source. Someone could say this after following the diagram alone and have no idea why the engineers rejected a direct query to the Store. If the reason matters, ask what failure the design was intended to prevent. Look for the link between bursts of report traffic and delays to writes. To see whether readers notice that issue on their own, leave the choice of what to investigate to them.
+
+**Return to the comparison.** Suppose readers demonstrate three of the selected relations with the prose and all four with the combined expression. Report that bounded observed difference and identify the additional relation. If a source paragraph was supplied only before the second reading, the comparison also changed assistance. If the same reader encountered both forms, previous reading may contribute. These conditions prevent attributing the whole difference to form alone.
 
 A reader unfamiliar with replication may need a prerequisite explanation. Adding its substantive claims changes the account as well as its expression. If the design requirement changes to one-second freshness, the account supplies reconsideration of the replica update design. It does not supply a replacement architecture. C.33 can record this captured structure and the source return needed for the next design question.
 

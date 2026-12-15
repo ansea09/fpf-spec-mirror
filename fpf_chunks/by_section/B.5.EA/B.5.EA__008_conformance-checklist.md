@@ -6,12 +6,12 @@ section_id: "B.5.EA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:7 — Conformance Checklist"
-line_start: 49029
-line_end: 49036
+line_start: 49194
+line_end: 49201
 dependencies:
   - "B.5"
   - "B.5.4"

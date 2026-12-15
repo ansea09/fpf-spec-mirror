@@ -6,12 +6,12 @@ section_id: "B.5.SD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__007_bias-annotation.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:6 — Bias-Annotation"
-line_start: 53503
-line_end: 53508
+line_start: 53668
+line_end: 53673
 dependencies:
   - "A.3.1"
   - "B.5.RA"

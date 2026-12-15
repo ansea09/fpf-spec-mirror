@@ -6,12 +6,12 @@ section_id: "C.32.LCA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__012_sota-echoing.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:11 — SoTA-Echoing"
-line_start: 81448
-line_end: 81465
+line_start: 81846
+line_end: 81867
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -28,6 +28,10 @@ keywords:
 The additional work here is justified when a consequential dependency remains unresolved; :5 shows a changed command interface and an authority-dependent deadline. These are conditional constructions, not measured enterprise benefits. Retain a sufficient incumbent and reopen this choice if its extra analysis cannot change the receiving decision.
 
 **Adopt joint design rather than independent layer tuning.** Matni, Ames and Doyle's [2024 treatment, §§2–3 and 4.5](https://arxiv.org/html/2401.15185) supports reasoning from a whole control problem to interacting layers. This changes :4.4 and :4.8: a removed consistency condition becomes an obligation to construct the connection. The source develops a research programme, not a universal optimal layer count. The common method adapts that question beyond its technical constructions; a claimed transfer still needs the receiving dynamics, conditions and evidence. Reopen when the proposed separation has no supported interface or a simpler controller answers the same demand.
+
+**Check what each participant can know when choosing.** [Dave, Venkatesh and Malikopoulos, *On Decentralized Minimax Control with Nested Subsystems*, §II, equations (2)–(3)](https://arxiv.org/pdf/2109.06328) construct each agent’s action from its observations and memory and assess the resulting strategy by a shared worst-case cost. Section 4.4 uses the information restriction to test a proposed division of decisions. The finite test in §4.4 derives from the local choices in MMP.8:4.4 and allows other arrangements for communication. For a comparison by expected loss, [Moeller and Krishnamachari, *Too Late to Coordinate*, §II and Table I](https://anrgusc.github.io/TINA/lcss-letter/paper.pdf) distinguish fresh local measurements, delayed shared information and their combination. Use those alternatives when the cost of waiting matters. Their Gaussian tracking model leaves future observations unaffected by actions. Recompute what the participants will learn when an intervention changes that process (C.43:4.3).
+
+**When must two messages differ?** [Dürr, Rapaport and Theyssier, *Cellular automata and communication complexity*, Fact 1, proof in the first direction of communication](https://theyssier.perso.math.cnrs.fr/data/tcs04.pdf#page=6) use identical rows to group inputs. In §4.4 the question for each possible response is whether it works. Distinguishing all answers recovers the entire list. Count distinguishable messages here. Their encoding, delay and reliability depend on the means of communication.
 
 **Adapt quantitative architectural co-design within its class.** [Verhoek et al., 2026, §§2, 5 and 7](https://arxiv.org/html/2610.20900v1) make model order, sampling ratio and controller parameters joint design variables for a two-layer LTI construction with compute constraints. Compared with fixed rate heuristics, this supports the whole comparison in :4.7–:4.10. The accepted cost is a demanding optimization and qualification problem. This is a bounded preprint result; general composition and several extensions remain open. Use a simpler qualified design when sufficient, and reopen on a changed plant, observation regime or implementation premise.
 

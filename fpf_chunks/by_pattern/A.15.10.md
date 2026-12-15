@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.10.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.10 — Resume Work"
-line_start: 34001
-line_end: 34213
+line_start: 34166
+line_end: 34378
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -85,7 +85,7 @@ Preserve the contributions that are at risk:
 
 Keep these in the working material when possible. A short comment beside a calculation may do more than a separate summary. A pointer to a method is useful only if the returning performer can reach and interpret the needed instructions.
 
-Arrange the return cue where it will be encountered: on reopening the work, at the relevant event, or through an agreed reminder. A saved file that the performer will not know to open does not supply that cue.
+Arrange the return cue where it will be encountered: on reopening the work, at the relevant event, or through an agreed reminder. A saved file that the performer will not know to open does not supply that cue. Distinguish noticing the occasion from recalling what you intended and whether you have already done it. A.15.8:4.2.1 helps decide which contribution needs support, including during uninterrupted work.
 
 Use a time reminder only when time is the relevant trigger. Avoid copying sensitive material into a reminder when an accessible protected source can supply it.
 

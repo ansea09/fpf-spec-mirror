@@ -6,12 +6,12 @@ section_id: "A.15.11:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__010_consequences.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:9 — Consequences"
-line_start: 34417
-line_end: 34422
+line_start: 34582
+line_end: 34587
 dependencies:
   - "A.15"
   - "A.15.7"

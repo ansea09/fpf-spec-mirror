@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 52212
-line_end: 52275
+line_start: 52377
+line_end: 52440
 dependencies:
   - "A.10"
   - "A.16"

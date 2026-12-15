@@ -6,12 +6,12 @@ section_id: "B.5.RA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__013_relations.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:12 — Relations"
-line_start: 50647
-line_end: 50656
+line_start: 50812
+line_end: 50821
 dependencies:
   - "B.5"
   - "B.5.MPC"

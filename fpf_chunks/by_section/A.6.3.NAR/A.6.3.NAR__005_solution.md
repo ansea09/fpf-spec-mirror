@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 20442
-line_end: 20622
+line_start: 20487
+line_end: 20708
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -49,7 +49,7 @@ For authorship, develop the account the reader needs. For assessment or repair, 
 2. Point to the source material and select only the structures needed for that use. Say why those structures matter.
 3. State temporal posture or mediation only when it changes the ordering or the trust boundary.
 4. Choose an ordering and connective account: event, causal, discovery, didactic, tension, traversal, or another explicit rule.
-5. Develop the narrative until the reader can follow the path from the problem through the selected structure to the promised conclusion. A short account can do this when the needed connections are already apparent. For technical prose, use F.19 for plain-language repair.
+5. Develop the narrative until the reader can follow the path from the problem through the selected structure to the promised conclusion. A short account can do this when the needed connections are already apparent. For technical prose, use F.19 for plain-language repair. Use C.39:4.3.5 to track structural coordinates in reasoning and §4.3.1 to signal where the reader needs to change what they follow.
 6. Compare the draft back to the source material. Record what it preserves and foregrounds, what it omits or weakens, and which connective or interpretive statements are not source claims.
 7. State the supported narrative use. When omitted structure or a changed question requires return, identify the source to restore or the stronger claim-specific question and its governing pattern. Any excluded use follows F.19:4's full guard test.
 
@@ -176,6 +176,8 @@ Keep every selection, coarsening, abstraction, omission, ordering, and correspon
 
 In either route, identify temporal posture when it affects interpretation. A historical reconstruction, live commentary, prospective project narrative and fictional continuation have different source claims, uncertainty and ordering conditions. A dated narrative-construction Work claim remains separately governed by A.13 and A.15.1, with F.6 only for precise assignment-bound attribution.
 
+**When a change of subject sounds like a change of date**, ask whose activity each clause follows. You can describe a creator in operation and a product in the making at the very same instant (A.1.STM). Mark the new subject where carrying on with the old one would change the inference. A time expression can locate both activities yet leave that shift invisible. On returning, restore the premise that the reader needs from the earlier account (C.39:4.3.5).
+
 #### A.6.3.NAR:4.3 - Ordering rationale
 
 The ordering rationale is the structure-to-sequence rule.
@@ -192,6 +194,45 @@ Common ordering rationales:
 | Traversal rule | The source material presents a graph, architecture, relation set, or option field and the narrative follows a declared path through it. |
 
 If the source material only changes carrier form, file format, export layout, OCR extraction, or byte order, this pattern is not open. Carrier serialization alone is not narrative rendering.
+
+##### A.6.3.NAR:4.3.1 - Show where the reader needs to change what they follow
+
+Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). Recover the trajectory of the reasoning and decide which shifts need marking. Now choose an order of presentation. What could the reader carry over from the preceding sentence that no longer applies? Mark the shift before the first affected operation or inference and show where the new reading ends. Look back for an earlier step that could discard a distinction needed here. If there is one, show what to keep at that step. A change of branch can call for a return to earlier assumptions. A change of relation can call for new evidence about the very same participants. If another telling, a formal record or an image would show the same structure, [compare what each lets you reconstruct](https://fpf.tools/A.6.3.RT.OE:4.3.1). A more conspicuous signal may help the reader use information already present. A missing observation calls for a source.
+
+**Which earlier result do I need here? What connects it to this question? Where else will I need it?** Ask these questions when writing for yourself as well as for another reader. For example, you may be following a component through an assembly, the effects of a change through a network and the grounds for a decision through an argument. The reader needs to know when the question changes, even within a sentence.
+
+**Work back from the choice, conclusion or method you want the reader to recover.** Try connecting the same statements differently. Could the result refer to another part, another date or another alternative? Would you arrive at a different conclusion or reach the same conclusion by a different route? If the route matters, show which operation makes the difference. Look for what settles that difference. It may be the identity of an object across two accounts, a correspondence between different objects, a rule for combining effects or a fact still to be obtained. If the work permits several alternatives, show who can choose among them.
+
+**Follow the connection in use.** Start from the result you just needed. What other question could get a different answer if the result changed? At each use say what follows there and on what grounds. A premise shared by two conclusions can settle one and leave the other waiting for a second premise. For several pending questions see C.39.QR:4.6.
+
+| What the reader has to do | What to make recoverable at the transition |
+| --- | --- |
+| Move from a whole to a part and back | Which part contributes what, how the contributions interact and what justifies the claim about the whole. Following an effect to a neighbour may take you outside that whole. |
+| Compare two models | Which question they share, how to read the answers in the same terms and what each specifies. For refinement, show a way to satisfy the revised model and why every way of satisfying it preserves the earlier assertions. For strict refinement, identify an answer the earlier model allowed and the revision excludes (B.5.MR:4.2). |
+| Use a case to illustrate a general account | Signal the turn into the example. Show what plays each relevant role, what the application needs from this case and what to establish afresh in another (E.7:4.1). |
+| Extend a conclusion to the requested range | What the question covers, which cases or contributions the argument reaches and what justifies the extension. A new case can be within the method's scope while still missing from the investigation. |
+| Follow an unfolding structure | Which continuations are available, what makes each possible, who can choose and what they will know in time. Use A.22.CGUS:4.1 to distinguish one course of events from the choices open before it occurred. |
+| Change from finding a cause to supporting a claim or choosing a means | A cause helps explain how something happened. Evidence bears on what to believe. A purpose helps compare possible ways to achieve it. For “why?”, make clear which of these questions the next passage answers. |
+
+**What order does the work impose?** Identify the relation before putting things in sequence. For example, if one operation needs a result from another, find out when that result becomes available. For each order you offer, find a way to complete the work with the available time, performers and means. To offer overlap, also find when the combined needs of the operations can be met throughout their overlap. Compare them with what is available at each time. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1). When work recurs, distinguish successive occurrences before assigning precedence. To establish that neither operation has to come first, check both directions of the comparison (C.29.PO:4.1–4.2).
+
+**Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
+
+**Example of an order the prose can accidentally impose.** An analyst checks survey estimates against the data. A custodian checks permission to release those data. Compare two accounts of the same prerequisite for publishing estimates with data.
+
+> Before publication with the data, obtain both approvals. Have the analyst check the estimates. Then have the custodian check permission.
+
+A reader can take “then” to mean the custodian has to wait. The report identifies the data for both checks. Each reviewer has access from the outset and neither needs a result from the other. Both have enough time for either order. To decide about overlap, find what each needs while working. Suppose both are available together and can use separate authorized copies with all other means available. Now the account can offer all three choices.
+
+> Before publication with the data, obtain both approvals. The analyst checks the estimates and the custodian checks permission. The checks can overlap or run in either order. We explain the estimate check first.
+
+Change just the access arrangement. Suppose one terminal must be occupied throughout either check and admits only one user at a time. Either order still works. Now write “Use the terminal for one check at a time, in either order.” The precedence question and the joint use of a resource call for different operations.
+
+If instead the analyst alone can identify the data and the custodian needs that list, name the handover. Once the list arrives, this prerequisite is satisfied. With separate access and both reviewers available as before, the custodian can begin while the arithmetic is still under review.
+
+Now suppose a correction changes the data used for one estimate. Which calculations used the affected values? Which approvals extend to the corrected version? The first question follows a dependency, the second the scope of an approval. Identify the version at both uses. Return to the general operation. Find what each activity must receive, then compare what the activities would need at the same time. Express each restriction where it affects the choice.
+
+**Test what the account lets you infer.** Change the order of explanation while keeping the same information available at each choice. Can the reader still recover what is possible and who chooses? Keep the order and change one consequential connection. Give the reader the changed fact when it would become available in the work. Can the reader now revise each affected conclusion and keep the others? If disclosing information earlier changes a decision, the disclosure itself is part of the method to examine. In an exercise, preserve the learner's chance to discover a connection before showing it.
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 

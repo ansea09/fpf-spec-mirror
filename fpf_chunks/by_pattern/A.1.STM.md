@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.STM.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
-line_start: 4236
-line_end: 4675
+line_start: 4242
+line_end: 4685
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -102,6 +102,10 @@ Keep these connected questions available while reasoning about the project. Begi
 | Grounds and revision | What supports the answers relied on together, what remains unknown, and what changed condition sends us back? | Use section 4.3.1 to compare whole proposals and revise affected answers. Use A.10 when evidence support is the question and B.3 for a named assurance use. |
 
 First follow the anticipated contribution **toward receiving use** at the operating time. If the contribution depends on how the system works as part of a larger whole, establish that whole and the contributions of the other parts. With that basis available, reason **backward along the providing flow** to what must be obtained, and **from the required functioning to a possible construction** that could supply it. A creator can provide a system that will operate as part of another whole. Test the proposed causal connections forward, then follow actual results as they become available. Reasoning direction, subject relations and planned or performed Work order remain distinct.
+
+**Whose operating time?** Ask first how the system of interest is to work in use. During *creation and development*, follow what its creators do to bring that about or change it. The same work can be part of a creator’s own operation. In *methodological time*, ask who creates or develops those creators and how they acquire or improve the methods and capabilities they need. The same question can arise again for each creator in the network (E.18.NET). At each change of subject keep the intended effect in use in view. On the way back, show how the changed capability affects what a creator can do and how that affects the system in use. [C.27.RTA](https://fpf.tools/C.27.RTA:4.1) helps you work out when a capability has to become available and how the next participant can know in time to use it.
+
+These questions can concern overlapping periods. Any one of them can concern a short interval or many years (C.27.TA). Use [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) when the reader might mistake a change of question for the next event.
 
 **When actual relations or a network are the question.** A proposal can be compared before it has been realized. An actuality claim needs the facts for that claim. For an actual runtime change, identify the environment or input referent that changed under A.3.4 separately from the existing system's functioning, causal, interaction or participation claim. Add an assignment, Method or Work claim only when it is needed and independently supported. A required effect or an observed output alone does not establish that change or those system-side relations.
 

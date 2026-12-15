@@ -6,12 +6,12 @@ section_id: "C.36:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__012_sota-echoing.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:11 — SoTA-Echoing"
-line_start: 86637
-line_end: 86651
+line_start: 87075
+line_end: 87093
 dependencies:
   - "A.1"
   - "A.10"
@@ -63,6 +63,10 @@ keywords:
 
 | Source or source family | Adopted FPF move | Rejected overread | Field or boundary used |
 |---|---|---|---|
+| Alex Mesoudi, [Cultural selection and biased transformation](https://doi.org/10.1098/rstb.2020.0053), 2021 | Compare which variants contribute to later work with how recipients transform what they obtain. Both processes can change the distribution. | Every increase in frequency identifies a preferred variant. | In §4 distinguish the sources that contributed, what recipients reconstructed and the opportunities for choice. |
+| Michael Chimento and Lucy M. Aplin, [Understanding the Role of Naive Learners in Cultural Change](https://doi.org/10.1086/730110), 2024 | Their model separates the composition of repertoires from how agents that know both behaviours value them. | A rate of participant replacement from a simulation prescribes how to staff a project. | In §4 compare the alternatives available to each chooser and the choices made when several were available. The model's results depend on its learning and network assumptions. |
+| Koçak and Warglien, [organizational codes in triads](https://doi.org/10.1186/s41469-020-00078-9), 2020, Tables 4 and 7. Mohan and Biro, [conventions in human pairs](https://doi.org/10.1371/journal.pone.0341532), 2026, Discussion. | Investigate whether a convention holds across partners and whether one participant follows a visible choice. In the latter experiment most pairs that had coordinated kept doing so when visibility changed. For three pairs that lost coordination when they could no longer see each other’s choices, the authors suggest that one partner had been copying the other. | The same explanation or frequency applies to a different community. | In §4 vary the partners and access to their actions separately where continuation depends on either. |
+| Hu et al., [Other-Play](https://proceedings.mlr.press/v119/hu20a.html), 2020. Wolski et al., [evaluation across implementations](https://arxiv.org/abs/2608.03644), 2026, preprint. | Test cooperation between independently trained agents. Identify which differences among partners the comparison covers. The later study found similar performance across training seeds and across the implementation variations it tested for Other-Play. | Every new partner or implementation will cause a loss, or agreement on these tests assures cooperation with any future partner. | In §4 and C.36.MC:4.6 select changes of partner that could affect the practice and keep the contribution of training separate from help during use. |
 | Brinkmann et al., `Machine Culture`, arXiv:2311.11388; DOI `10.1038/s41562-023-01742-2`. | Treat intelligent systems as possible mediators or generators of cultural variation, transmission, and selection. | AI agents, recommenders, platforms, or toolchains are only external aids. | `MediationSystemOrArchitectureRefs`, recognition and selection regimes, transmission, memory, and canon refs stay visible in `CulturalEvolutionCaseCard@Context`. |
 | Czaplicka, Baumann and Rahwan, [algorithmic mediation and cumulative culture](https://arxiv.org/abs/2410.00780) | Use the model to identify how social learning and algorithmic mediation can interact under different network conditions. | Its simulated effect is assigned to an actual platform on the strength of a resemblance. | The model supplies a mechanism to examine. A claim about a particular platform needs evidence that the relevant exposure, choices and transmission occurred there. |
 | Yaman, Tian, and Lindstrom, semantic knowledge and cultural evolution, arXiv:2510.12837; DOI `10.1073/pnas.2530750123`. | Keep method families, work families, characteristic spaces, canon or memory epistemes, and recognition regimes explicit. | Culture is shared vocabulary, random variation alone, or a genre tree. | Recover the families, canon or memory and characteristics on which the semantic-knowledge claim depends; add references when their identities matter. |

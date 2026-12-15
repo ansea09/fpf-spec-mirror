@@ -6,12 +6,12 @@ section_id: "B.5.FM:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__007_bias-annotation.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:6 — Bias-Annotation"
-line_start: 51031
-line_end: 51036
+line_start: 51196
+line_end: 51201
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 90624
-line_end: 90842
+line_start: 91380
+line_end: 91598
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

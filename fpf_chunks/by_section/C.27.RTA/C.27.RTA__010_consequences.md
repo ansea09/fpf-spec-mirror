@@ -1,0 +1,39 @@
+---
+chunk_kind: "child"
+pattern_id: "C.27.RTA"
+pattern_title: "Relate the Timing of Work across a System and Its Creators"
+section_id: "C.27.RTA:9"
+section_title: "Consequences"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.27.RTA/C.27.RTA__010_consequences.md"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+heading_path:
+  - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
+  - "C.27.RTA:9 — Consequences"
+line_start: 71745
+line_end: 71748
+dependencies:
+  - "A.1.STM"
+  - "A.15.8"
+  - "A.22.CGUS"
+  - "A.6.P.RI"
+  - "C.27.TA"
+  - "C.39"
+  - "C.43"
+  - "E.18.NET"
+keywords:
+  - "anticipation"
+  - "creation and development time"
+  - "creator network"
+  - "delayed observation"
+  - "methodological time"
+  - "operating time"
+  - "prospective memory"
+  - "system in use"
+  - "temporal reference"
+---
+
+### C.27.RTA:9 - Consequences
+
+A missed deadline can call for a change in observation, decision authority, preparation or the creator's method even when individual actions were fast enough. Establishing every time exactly can be expensive. Stop refining the timing once all remaining values support the same answer for the use in question. Keep any uncertainty that still matters for a different use.
+

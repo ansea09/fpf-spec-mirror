@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.17.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
-line_start: 134378
-line_end: 135547
+line_start: 135381
+line_end: 136552
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -1110,6 +1110,8 @@ For a source that says “level”, “scale” or “layer”, use these model 
 Start with the term sheet when tracing a name to its meaning. The rows cite no F.9 Bridge between distinct local meanings. Where a proposed name sends the reader to a different drawing, task or model, compare the candidates in complete instructions under F.18. Bring the selected name and its meaning back to the sheet. A citation to the same meaning can survive a change of ordinary wording. When another writer needs to distinguish the whole scheme from one position in it, give the two meanings separate rows. For example, a causal ladder and its interventional rung support different references. A particular question is an occupant of that rung. Library.Reference:6.2.2 records the qualified protocol, deployment, causal, rank and degree senses. Use C.29.PO:4.3.1 to compose a passage across them. For an expression such as “at the scale of a submethod”, cite the position and the Method relation separately when both matter. In the sentence itself give both participants their kinds and state the relation. C.39.SA:4.3 shows how an L2 assertion can retain the L3 typing. For a refinement claim compare models for the same inquiry under B.5.MR. For an architectural claim about coverage, use C.39.SA:4.2 to establish the cases the promise covers.
 
 The adjective *scaleless* has several uses in Library.Reference:6.2.2. Cite the row for cross-scale reasoning when the argument explains how a constraint or effect at one scale matters at another (C.39.SA:4.1). Cite scale invariance when a relation keeps its form under a specified physical transformation in a stated regime (C.29.PO:4.4).
+
+When citing a change within one order or between structures, identify what the practitioner follows. [Library.Reference:7.3.2](https://fpf.tools/Library.Reference:7.3.2) distinguishes reasoning with several structural coordinates from the method of tracking them. Cite the position in the reasoning, the coordinate on a named scale, the operation that changes what is in view or the marker that makes the change apparent. Identify the objects and relation of the inquiry.
 
 ### F.17:12.5 - Bias-Annotation
 

@@ -6,12 +6,12 @@ section_id: "E.4.CM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__002_problem-frame.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:1 — Problem frame"
-line_start: 100052
-line_end: 100063
+line_start: 101055
+line_end: 101066
 dependencies:
   - "A.3.1"
   - "B.1.5"

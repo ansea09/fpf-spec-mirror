@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:4 — Solution"
-line_start: 20078
-line_end: 20187
+line_start: 20088
+line_end: 20227
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -101,6 +101,36 @@ Choose the arrangement from the operation:
 An arrangement can reveal several possible analyses. Keep the one needed now available without destroying another analysis required by the next operation. The Euclidean case below uses the same segments in two radius comparisons and then in the triangle.
 
 A useful relation may require an intermediate expression. Expand a shorthand, introduce a temporary name or separate a compound into parts when that makes the operation executable. Keep the rule relating the intermediate form to its source.
+
+##### A.6.3.RT.OE:4.3.1 - Express and reconstruct a line of reasoning
+
+**I can recover the structure. Could I work out how to reason with it?** Use this method if keeping the objects, the relations and even the answer could still lose how to reach, justify or revise the answer. You may be preparing a representation for your own next thought. Where any sound way of getting the answer will do, leave the choice open.
+
+**When expressing a line of reasoning.** *What question will still be open? → What must I be able to work out for myself? → Which ways through the same structure matter, even if they give the same answer? → Where does each distinction arise, when will I need it and where will I return to it? → What does this form show, hide or put in sequence? → Where might I carry on as before? → How will I show the turn, its reach and the return? → Could I still follow the argument if I began elsewhere or a premise changed?*
+
+**When reconstructing it.** *What am I following and taking for granted? → Where do I first need another operation? → On what objects and under which relation? → What shows me that, and what did I supply myself? → What other structure fits these signs? → Even on this structure, whose starting point, direction, operation or grounds could differ? → Would that change how I obtain or revise the result? → What should I ask for, show in another view or leave open? → Which questions should I now revisit?*
+
+**Find the first place where the difference matters.** Start from the work as it stood before the answer was known. Use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5) to identify the positions, the operations between them and the assumptions still in force. A branch can change with no change of grade. For example, compare replacing part A alone with replacing part B alone. The count stays at one. Neither set of replacements includes the other. Return to the original assembly before considering B, or you may be evaluating a two-part replacement. Here the alternatives differ under the same comparison.
+
+The relation itself can also change. For example, stay with one part at the same scale and switch from its place in an assembly to its part in supplying power. Which assembly contains it? Which other parts could lose power without it? Here the starting object stays the same and the relation determines which connections to follow.
+
+At a change of branch, try carrying forward an assumption peculiar to the previous branch. At a change of relation, try continuing under the old relation. Where would that lose a possibility, admit a spurious one or give the right answer on the wrong grounds? Work back to the first place that could lose the distinction, even if the effect comes much later.
+
+**Choose what the expression will do at that place.** Show which participant, value or earlier choice stays the same. Show what now varies, who can vary it and how long that freedom lasts. If the operation changes, make its starting point and direction recoverable. If the grounds change, supply the new grounds or leave the question open. An extra marker helps when the needed relation is already available but the change is easy to miss. Omit it when the expression and the conventions already show the turn in time.
+
+**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Set aside what the person could consult or interpret only later. Which different situations would still look alike then? Could the same operation serve them all and leave a way to finish? If so, you can postpone the distinction provided you keep what you will need to make it later. Otherwise, work back from [the last opportunity to choose](https://fpf.tools/C.27.RTA:4.4). Where could the person first recover the distinction from this expression? Move an available clue forward, give access to an earlier source or change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use the clue. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
+
+| Form | What could disappear or slip into the reading? | How to construct and read back the expression |
+| --- | --- | --- |
+| A sequence of signs encoding a structure | The order in which entries are written may be mistaken for precedence. Two references to one object may be read as two objects. | Give repeated references a recoverable identity. Express precedence in the notation meant for it. Parse the result and vary the order of entries where the syntax permits. Which operations would still be allowed? If a particular traversal matters, show its starting point and rule separately. |
+| A view rendered from a scene or model | A hidden part can appear absent. An apparent contact may come from alignment along the line of sight. | Choose a viewpoint where the alternatives differ. If a second view is needed, establish which parts correspond and what stayed fixed between views. Identify what can still vary behind the visible surfaces. |
+| An account unfolding in time | The order of telling can sound like the order of work. A change of viewpoint can let later knowledge enter an earlier choice. | Mark whose question is open and what is known then. Signal the change before it affects a choice. On returning, restore the earlier assumptions and identify which later findings can now be used (A.6.3.NAR:4.3.1). |
+
+**Would another view settle it?** If two different histories give exactly the same record, applying the same rule to that record alone will give the same new view for both. Rearranging it may make a relation easy to see or a calculation affordable. To tell those histories apart, go back to a source that retained the difference or obtain another observation. Ask what connects the new evidence to the same subject at the relevant time. If you had to invent a missing step, test it as a proposed method. Its success alone cannot tell you how the earlier answer was obtained.
+
+**Example of preserving the graph while losing the reasoning.** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each person strictly ranks the distinct outcomes. To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose everyone will choose the outcome they prefer at each decision, taking the later choices into account. Begin at the last decisions. At each one, retain the outcome preferred there by the person choosing there. Carry those outcomes back to the preceding decision and compare them by *that* person's preferences. Continue to the root. A serial record can preserve every branch and outcome while omitting who chooses at each decision. Drawing the tree again cannot supply that information. If it is present, writing “Work back from the last choices. At each fork use the preferences of whoever chooses there” can be enough to expose the operation. If the players cannot tell which fork they have reached, the rule might prescribe different choices where they cannot distinguish the two situations. Check the information available before using the rule.
+
+**Return to the method.** Keep three questions separate. Can I recover the structure? Can I construct the intended argument on it, including the choices left open? What would establish that someone actually used that argument? Trace one complete line through the representation and look for other readings that it also permits. Check in the other direction for legitimate paths it rules out. Adjacent steps can each make sense and still draw on incompatible branches. If the task calls for all alternatives, account for the whole range, including how choices fit together.
 
 #### A.6.3.RT.OE:4.4 - Check what the arrangement says
 

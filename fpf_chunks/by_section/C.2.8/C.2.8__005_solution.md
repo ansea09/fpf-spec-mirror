@@ -6,12 +6,12 @@ section_id: "C.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:4 — Solution"
-line_start: 57294
-line_end: 57389
+line_start: 57459
+line_end: 57558
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,7 +38,7 @@ keywords:
 
 #### C.2.8:4.1 - Recover the structural question
 
-Begin with what the reader must decide, do or explain. If the structure to assess is given, use it. When the selection is yours, work back from the required answer to the distinctions and connections that support it. Could readers recover every proposed relation and still miss a condition that changes their decision or its grounds? Include that condition and the connection through which it matters. A dependency may determine the order of two actions, for example, and a change of conditions may reverse a design choice. If readers must choose what to model, identify the reasoning they need to recover to choose the relevant parts and distinctions for themselves. A study of structural information may select a structure family for its research question without assigning task utility.
+Begin with what the reader must decide, do or explain. If the structure to assess is given, use it. When the selection is yours, work back from the required answer to the distinctions and connections that support it. Could readers recover every proposed relation and still miss a condition that changes their decision or its grounds? Include that condition and the connection through which it matters. A dependency may determine the order of two actions, for example, and a change of conditions may reverse a design choice. If readers must choose what to model, identify the reasoning they need to recover to choose the relevant parts and distinctions for themselves. Where the method of reaching an answer matters, select the relations that guide it. Which participant faces the choice? From where and in which direction should the reader follow the dependency? What warrants the operation there? [Express and reconstruct a line of reasoning](https://fpf.tools/A.6.3.RT.OE:4.3.1) helps find where the same structure admits different ways of reasoning. A study of structural information may select a structure family for its research question without assigning task utility.
 
 Identify the account and the expression being used. State only the conditions that could change the comparison: relevant concepts and notation the reader can use, available inference or inspection operations, accessible sources and help, and the effort or computation budget. A qualification or course title may locate evidence of preparation; it does not specify the usable knowledge by itself.
 
@@ -92,7 +92,11 @@ A missing observation, unspecified denominator or unresolved criterion is missin
 
 A design walkthrough, an actual reading and a formal-model estimate can concern the same characteristic. State which grounds the assertion and the conditions at which it applies.
 
-An observed response establishes the structure recovered in that trial and can ground an estimate of what is extractable. One success does not establish a maximum or reliability for a population; one failure does not establish impossibility. A computational procedure can support an exact bounded result when its operation and selected structure make that result derivable.
+**What does the response show?** Take a relation you are about to count. Could the reader have given this answer without recovering it? Compare the answer with what someone could do by following a different relation or by using a result already supplied. If the evidence supports only part of the relation, say which part. Leave the rest open. Distinguish a relation the reader demonstrably missed from one the response gives you no way to assess.
+
+If the difference matters, find the first choice at which the readings would diverge. Look for evidence of that choice in the work already done. If necessary, vary a premise so the readings would lead to different revisions and let the reader make the choice. If either method serves the purpose, preserve that freedom. A new demonstration supplies evidence about the new occasion. To identify the method used earlier, seek evidence from that occasion.
+
+One success does not establish a maximum or reliability for a population; one failure does not establish impossibility. A computational procedure can support an exact bounded result when its operation and selected structure make that result derivable.
 
 For robustness or transfer, use a pertinent earlier comparison or a derivation that covers the claimed variation. Obtain another reading when the available grounds leave the question open or a new performance is commissioned. Preserve the first response before a change or further help when the claim depends on what the reader could discern unaided. Success under the new condition strengthens the corresponding changed-condition claim; it does not add structure to the original result by itself.
 

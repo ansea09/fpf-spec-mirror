@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
-line_start: 20041
-line_end: 20375
+line_start: 20051
+line_end: 20420
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -37,7 +37,7 @@ An **operative expression** is an expression prepared for a specified use: calcu
 
 **First useful move.** Select one attainable operation, even provisionally, then identify the parts of the content that must be examined together. When the final question is unknown, compare two available cases or separate their observed events; use what this attempt reveals to develop that question. To compare the sides of a constructed triangle, keep each segment recognizable both as a triangle side and as a radius of the circle used to construct it.
 
-The result is a usable expression and the interpretation needed for its next use. A representation change can also need A.6.3.RT's comparison with the source. Any new subject result obtained while using the expression has its own construction or argument.
+The result is a usable expression and the interpretation needed for its next use. A representation change can also need A.6.3.RT's comparison with the source. Any new subject result obtained while using the expression has its own construction or argument. When the structure is clear but how to reason with it could be lost, start with [Express and reconstruct a line of reasoning](https://fpf.tools/A.6.3.RT.OE:4.3.1).
 
 The examples require their stated geometric, grammatical or rhythmic conventions. Use an existing expression directly when the intended operation is already straightforward. Choose another representation language when the available one cannot express a needed distinction. Designing new notation rules or learning a subject operation remains separate work when either is missing.
 
@@ -137,6 +137,36 @@ Choose the arrangement from the operation:
 An arrangement can reveal several possible analyses. Keep the one needed now available without destroying another analysis required by the next operation. The Euclidean case below uses the same segments in two radius comparisons and then in the triangle.
 
 A useful relation may require an intermediate expression. Expand a shorthand, introduce a temporary name or separate a compound into parts when that makes the operation executable. Keep the rule relating the intermediate form to its source.
+
+##### A.6.3.RT.OE:4.3.1 - Express and reconstruct a line of reasoning
+
+**I can recover the structure. Could I work out how to reason with it?** Use this method if keeping the objects, the relations and even the answer could still lose how to reach, justify or revise the answer. You may be preparing a representation for your own next thought. Where any sound way of getting the answer will do, leave the choice open.
+
+**When expressing a line of reasoning.** *What question will still be open? → What must I be able to work out for myself? → Which ways through the same structure matter, even if they give the same answer? → Where does each distinction arise, when will I need it and where will I return to it? → What does this form show, hide or put in sequence? → Where might I carry on as before? → How will I show the turn, its reach and the return? → Could I still follow the argument if I began elsewhere or a premise changed?*
+
+**When reconstructing it.** *What am I following and taking for granted? → Where do I first need another operation? → On what objects and under which relation? → What shows me that, and what did I supply myself? → What other structure fits these signs? → Even on this structure, whose starting point, direction, operation or grounds could differ? → Would that change how I obtain or revise the result? → What should I ask for, show in another view or leave open? → Which questions should I now revisit?*
+
+**Find the first place where the difference matters.** Start from the work as it stood before the answer was known. Use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5) to identify the positions, the operations between them and the assumptions still in force. A branch can change with no change of grade. For example, compare replacing part A alone with replacing part B alone. The count stays at one. Neither set of replacements includes the other. Return to the original assembly before considering B, or you may be evaluating a two-part replacement. Here the alternatives differ under the same comparison.
+
+The relation itself can also change. For example, stay with one part at the same scale and switch from its place in an assembly to its part in supplying power. Which assembly contains it? Which other parts could lose power without it? Here the starting object stays the same and the relation determines which connections to follow.
+
+At a change of branch, try carrying forward an assumption peculiar to the previous branch. At a change of relation, try continuing under the old relation. Where would that lose a possibility, admit a spurious one or give the right answer on the wrong grounds? Work back to the first place that could lose the distinction, even if the effect comes much later.
+
+**Choose what the expression will do at that place.** Show which participant, value or earlier choice stays the same. Show what now varies, who can vary it and how long that freedom lasts. If the operation changes, make its starting point and direction recoverable. If the grounds change, supply the new grounds or leave the question open. An extra marker helps when the needed relation is already available but the change is easy to miss. Omit it when the expression and the conventions already show the turn in time.
+
+**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Set aside what the person could consult or interpret only later. Which different situations would still look alike then? Could the same operation serve them all and leave a way to finish? If so, you can postpone the distinction provided you keep what you will need to make it later. Otherwise, work back from [the last opportunity to choose](https://fpf.tools/C.27.RTA:4.4). Where could the person first recover the distinction from this expression? Move an available clue forward, give access to an earlier source or change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use the clue. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
+
+| Form | What could disappear or slip into the reading? | How to construct and read back the expression |
+| --- | --- | --- |
+| A sequence of signs encoding a structure | The order in which entries are written may be mistaken for precedence. Two references to one object may be read as two objects. | Give repeated references a recoverable identity. Express precedence in the notation meant for it. Parse the result and vary the order of entries where the syntax permits. Which operations would still be allowed? If a particular traversal matters, show its starting point and rule separately. |
+| A view rendered from a scene or model | A hidden part can appear absent. An apparent contact may come from alignment along the line of sight. | Choose a viewpoint where the alternatives differ. If a second view is needed, establish which parts correspond and what stayed fixed between views. Identify what can still vary behind the visible surfaces. |
+| An account unfolding in time | The order of telling can sound like the order of work. A change of viewpoint can let later knowledge enter an earlier choice. | Mark whose question is open and what is known then. Signal the change before it affects a choice. On returning, restore the earlier assumptions and identify which later findings can now be used (A.6.3.NAR:4.3.1). |
+
+**Would another view settle it?** If two different histories give exactly the same record, applying the same rule to that record alone will give the same new view for both. Rearranging it may make a relation easy to see or a calculation affordable. To tell those histories apart, go back to a source that retained the difference or obtain another observation. Ask what connects the new evidence to the same subject at the relevant time. If you had to invent a missing step, test it as a proposed method. Its success alone cannot tell you how the earlier answer was obtained.
+
+**Example of preserving the graph while losing the reasoning.** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each person strictly ranks the distinct outcomes. To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose everyone will choose the outcome they prefer at each decision, taking the later choices into account. Begin at the last decisions. At each one, retain the outcome preferred there by the person choosing there. Carry those outcomes back to the preceding decision and compare them by *that* person's preferences. Continue to the root. A serial record can preserve every branch and outcome while omitting who chooses at each decision. Drawing the tree again cannot supply that information. If it is present, writing “Work back from the last choices. At each fork use the preferences of whoever chooses there” can be enough to expose the operation. If the players cannot tell which fork they have reached, the rule might prescribe different choices where they cannot distinguish the two situations. Check the information available before using the rule.
+
+**Return to the method.** Keep three questions separate. Can I recover the structure? Can I construct the intended argument on it, including the choices left open? What would establish that someone actually used that argument? Trace one complete line through the representation and look for other readings that it also permits. Check in the other direction for legitimate paths it rules out. Adjacent steps can each make sense and still draw on incompatible branches. If the task calls for all alternatives, account for the whole range, including how choices fit together.
 
 #### A.6.3.RT.OE:4.4 - Check what the arrangement says
 
@@ -291,6 +321,7 @@ The cases favor expressions whose participating parts can be inspected directly 
 - **CC-RT.OE-5 - Executable use.** The intended operation can be followed, or the missing contribution and its consequence are identified.
 - **CC-RT.OE-6 - Result status.** A newly obtained subject result retains its construction or argument.
 - **CC-RT.OE-7 - Useful return.** The expression and necessary qualifications support the next use.
+- **CC-RT.OE-8 - Line of reasoning.** Where the route matters, the intended operations and their grounds can be recovered on the same structure. Legitimate alternatives remain open. A proposed reconstruction can be distinguished from evidence of what someone actually did.
 
 ### A.6.3.RT.OE:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -340,6 +371,10 @@ Choose those additional cues when locating that relation is the current difficul
 David Kirsh's [analysis of external representations in problem solving](https://link.springer.com/article/10.1007/s00146-010-0272-8) supports making operations possible through external arrangements; Shipman and Marshall's [analysis of premature formality](https://people.engr.tamu.edu/shipman/formality-paper/harmful.html) supports allowing structure to develop with the work. These are conceptual and historical grounds for the construction, not comparative efficacy evidence for the tables.
 
 The sufficient existing log remains the lower-burden alternative when it already supports the same operation.
+
+For §4.3.1, the [RDF distinction between a graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) and [Rendel and Ostermann on printing and parsing](https://www.informatik.uni-marburg.de/~rendel/unparse/rendel10invertible.pdf) support comparing what can be reconstructed with what was expressed. [From Graph to Text and Back (2026)](https://aclanthology.org/2026.acl-industry.140/) uses graph recovery as a check on generated accounts. To explain a method, also try different operations on that same graph. The example uses [backward induction](https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_lecture_2_refinements.pdf#page=9) under perfect information.
+
+[Recent Trends in Inverse Rendering (2026)](https://doi.org/10.1111/cgf.70592) discusses different scenes consistent with a single image and the use of additional observations. [eRST](https://aclanthology.org/2025.cl-1.3/) and [DM Doppelgangers (2026)](https://aclanthology.org/2026.codi-1.6/) distinguish discourse relations from explicit or inferred ways to signal them. Across these practices ask which readings a form permits and what would distinguish them. The means of distinguishing them differ. A syntax rule can settle a grouping. To establish what lies behind an occluding surface you may need another observation. For a reader's actual use, check what the reader could recover under the conditions of that use (C.2.8).
 
 These are conceptual and practice-specific sources for the chosen construction, with the common sequence developed by synthesis. Reopen the choice when an available expression supports the same operation with less preparation, a local repair fails because notation rules are inadequate, or use reveals a consequential relation that the current expression hides.
 

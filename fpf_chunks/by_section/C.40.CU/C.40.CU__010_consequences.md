@@ -6,12 +6,12 @@ section_id: "C.40.CU:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__010_consequences.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:9 — Consequences"
-line_start: 92214
-line_end: 92219
+line_start: 92970
+line_end: 92975
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"

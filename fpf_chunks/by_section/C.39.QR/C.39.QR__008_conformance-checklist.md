@@ -6,12 +6,12 @@ section_id: "C.39.QR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:7 — Conformance Checklist"
-line_start: 88785
-line_end: 88796
+line_start: 89537
+line_end: 89550
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -29,6 +29,8 @@ At the relevant occasion in section 4.6, answer from the work and its grounds:
 3. What does the partial result warrant, and what grounds permit the returned inference?
 4. Does that warranted result supply the original use, including necessary connections and shared conditions?
 5. What constructive continuation follows from any gap, and has that contribution or responsible transfer occurred?
+6. If several questions shared a premise, which answers did you reconsider, which changed and what warrants retaining the rest?
+7. Could the whole intention have been fulfilled and still missed part of the request? What shows whether coverage changed when the work was chosen, when it was taken up again or when the conclusion was passed on?
 
 A maintained aid uses these questions with the needed subject criteria. C.41.QC applies when the questions or means of answering them remain doubtful.
 

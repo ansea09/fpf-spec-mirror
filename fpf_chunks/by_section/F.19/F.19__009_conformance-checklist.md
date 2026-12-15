@@ -6,12 +6,12 @@ section_id: "F.19:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__009_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:7 — Conformance checklist"
-line_start: 136898
-line_end: 136929
+line_start: 137926
+line_end: 137959
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -63,4 +63,6 @@ These questions guide one connected reading; they do not require separate record
 | `CC-F19-23` Coordination and foregrounding | The span makes recoverable the proposition or action served by a series, its scope, membership semantics and needed closure. The relation between examples and the general claim is clear in the chosen order of explanation. Shortening or removing the series preserves that claim, its needed grounds and the distinctions required for use. Coordination and modifiers contribute without postponing the governing message. |
 | `CC-F19-24` Plain result | Using the material actually supplied, a cold intended reader can recover each explanation and action required by the commission, including their connection when both are needed. Apply F.19:4's selected evidence basis and coverage. Where the reader is to choose how to proceed, check what the wording and available assistance leave for that reader to choose. Keep an adequate passage. If it needs repair, return the repaired text or identify the unresolved meaning. No form or ledger is mandatory. |
 | `CC-F19-25` Local revalidation | Reread changed wording or syntax with the passages on which its meaning depends and check directly affected uses. Reuse an earlier semantic judgement only for unchanged text whose meaning and use remain unaffected. |
+| `CC-F19-26` Connected reasoning | Where conclusions share a premise, the reader can recover the connection at each needed use. The wording preserves the choices the method leaves open. A change in the premise leads the reader to reconsider the affected conclusions. |
+| `CC-F19-27` Recover a shift in reasoning | Starting from unmarked prose, can the recipient locate the first operation or inference that calls for a different reading and tell how far it extends? Compare with a change that is already clear. Restore a choice made for the reader and mark any example through the last use of its assumptions. Test which combinations could disappear between two correct statements. |
 

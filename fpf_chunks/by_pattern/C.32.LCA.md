@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 81052
-line_end: 81478
+line_start: 81410
+line_end: 81880
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -110,6 +110,8 @@ Specify the state, transition account and future input assumptions used by the p
 
 Use **A.3.3.PI** when the retained information needs construction or repair. Compare two admissible situations that the proposed description merges, under the same future inputs and change rule. If their decision-relevant continuations differ, preserve the missing distinction, use sufficient history, or propagate a set or distribution of possibilities. A bound can settle the decision without identifying the exact state.
 
+A forecast and a choice can need different information. If two possible states give the same record and lead to different outcomes under the same input and change rule, that record alone cannot determine the outcome. A single action might still secure the intended result in both states. To establish a guarantee, find an action that works across the entire group of states the decision maker still has to allow for (C.43:4.2).
+
 Date an observation by when it describes the subject, not only when its message arrived. Bring it to the decision time using the known intervening actions and dynamics, or retain the uncertainty those missing facts create. If a model requires information that cannot arrive in time, compare a different observation arrangement, a more conservative action, another model or a different decision allocation.
 
 Construct the forecast for the use. A one-step predictor repeatedly applied, a direct longer-horizon predictor and an upper bound can support different conclusions. The model used for planning may differ from the model needed to qualify rapid correction, but the correspondence between their inputs, outputs and retained distinctions must be explained.
@@ -120,15 +122,42 @@ Internal simulation and actual intervention supply different returns. A simulate
 
 Start with a feasible incumbent or an account of the whole control problem. A division into layers drawn in a model can become a design alternative when the proposed participants can realize it. Ask which decisions need which observations, available actions, resources and time. Group decisions when their strong interaction makes separate choice costly or unreliable. Separate them when different information or response demands make one undivided computation or authorization path impractical.
 
-Determine the scales of control before proposing functional layers. A brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
+Identify the controlled systems and their part–whole relations before attributing control functions to different scales. For example, a brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
 
-For every proposed separation, recover the dependence it removes from local consideration. Suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
+For every proposed separation, recover the dependence it removes from local consideration. For example, suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
 
 Where the work permits different allocations or times, possible constructions include a shared allocation decision, fixed compatible reservations, a request-and-grant interaction, or staggered work. They have different waiting, utilization and change costs.
 
 If both devices must draw 8 kW simultaneously, no allocation fits the 10 kW supply; change the available supply, the demand or the simultaneity requirement.
 
-The same question applies to planning and tracking. A planner that ignores actuator effort or response delay can select references that its tracker cannot realize. The joining contribution must restrict the references, supply a feasible trajectory, change the tracking arrangement, or revise the demand. Merely adding a feedback arrow leaves that work undone.
+The same question applies to planning and tracking. A planner that ignores actuator effort or response delay can select references that its tracker cannot realize. Work back from the tracking error and actuator limits to the changes of reference the planner can request. Then work forward from the intended motion to the commands the tracker would actually receive. If they do not fit, compare changing the command, the tracking method or the requested motion. When changing the update interval, decide whether to keep the change per command or the rate of motion of the reference over time. Shortening the interval can raise the peak input the actuator must supply in the first comparison and lower it in the second (Library.Reference:6.3, [CAD.4:5.1](https://fpf.tools/CAD.4:5.1)).
+
+**Can the participants make these decisions separately?** Identify the result the participants have to secure. If they promise delivery, follow the assignment through to who can actually deliver and by when. For each situation, find the combinations of actions that would secure that result. Can each participant select their part by a rule that uses only what they know at the time? Include prior agreements, past actions and messages received in time. A fixed rule gives that participant the same choice in situations they cannot tell apart, even when a colleague can.
+
+For one decision with finitely many situations and actions, try one workable combination per situation. Include every possible set of reports in the situations you consider. Wherever a participant would have to act differently on identical information, try the other workable combinations. Look for one assignment that resolves these conflicts for everyone at once ([MMP.8:4.4](https://fpf.tools/MMP.8:4.4)). A conflict rules out the proposed combination of choices. To rule out the division itself, show why every permitted assignment would fail with that information. A single unavoidable conflict can settle this.
+
+**How much choice can remain with each participant?** A rule prescribing one workable action may close a choice you meant to delegate. Ask *what must still be possible, for whom, after which earlier decisions?* For a single decision by each of two participants, put the first participant’s options in rows and the second’s in columns. Mark the pairs that work. Which choices do you intend to retain? If a first choice you have to support has no suitable response, even knowing that choice cannot help. Resolve that conflict before comparing arrangements for the remaining choices.
+
+* **Agree in advance, then let both choose freely.** Under each agreement, give each participant a list. Every pair they can make from those lists must work. Every pair you want to retain must be available under at least one agreement. Use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) to group the pairs and to test whether you could use fewer agreements. Establish who can arrange the agreement and how both will know which one applies.
+* **Let the first choose, then leave every compatible response to the second.** Suppose the first sends a single message determined by that choice. The second has only this message and an agreed rule for finding the full list of responses. Compare two rows. If a response works in just one of them, one message for both would either offer an unsuitable response or suppress a suitable one. Give each distinct list its own message. This suffices and gives the minimum number of messages to distinguish under these assumptions. If only one suitable response is needed, rows can share a message whenever the entire group has a response in common.
+
+**Example of the difference in a workshop.** A team can use the west, middle or east bay. Another team dispatches a cart before it can see the bay. All three carts are available and only reach matters. Cart 1 reaches the west and middle bays, cart 2 all three, and cart 3 the middle and east bays.
+
+| Bay | Carts that can serve it |
+| --- | --- |
+| West | 1, 2 |
+| Middle | 1, 2, 3 |
+| East | 2, 3 |
+
+If the first team chooses freely and one workable response suffices, always bring cart 2. No message about the bay is needed.
+
+To keep all seven pairs available across jobs, the teams could agree before each job to use either the west and middle bays with carts 1 and 2, or the middle and east bays with carts 2 and 3. Within the chosen arrangement either team can choose without consulting the other. One such arrangement cannot keep both the west bay with cart 1 and the east bay with cart 3. It would also allow cart 3 at the west bay. Two suffice. Both allow cart 2 at the middle bay.
+
+Now let the first team choose any bay. Leave the second team free to choose **any cart that reaches that bay** after the bay is chosen. At the middle bay, either earlier agreement would have ruled out a cart that works. To offer the full choice, the second team needs to distinguish three lists. A timely message naming the bay suffices. If the message arrives after dispatch and no other information is available, only cart 2 is sure to reach the chosen bay. The job is still possible, but the second team has lost the promised choice.
+
+**Back to the design.** Check who can still make the promised choice at the last useful moment. When information can already be inferred from the assignment, a participant’s own observations or a remembered agreement, include it before counting messages. When participants change, establish how the next team can recognize and use the same agreement ([C.36:4](https://fpf.tools/C.36:4)).
+
+**What would restore a workable division?** Who could distinguish the cases? Could that participant make the affected choice or supply the missing information before the choice falls due? Compare the delay and cost with changing the allocation so the local choice can stay the same. If a joint decision is proposed, establish how the necessary information reaches the joint decision maker and the resulting instructions reach the participants in time. For later choices, account for what each action changes in the system and what each participant can learn (§§4.6–4.8).
 
 Recover functional contributions before assigning their bearers. Estimating state, choosing among goals, constructing a trajectory or work plan, correcting a deviation and handling an exception can each contribute without requiring a separate module, department or person. State the effect each must obtain, the inputs and initial conditions it needs, and the conditions it must preserve.
 
@@ -293,7 +322,7 @@ Carry the change through its direct consumers. A new estimate can change the adm
 
 #### C.32.LCA:5.1 - Retain a qualified loop and change how it receives targets
 
-Consider a constructed discrete model, in normalized units,
+**Example of deciding what the planner can ask of a tracker.** For one axis of a robot, suppose the sampled position $x_k$ and the applied displacement $u_k$ obey the following simplified model in normalized units.
 
 $$
 x_{k+1}=x_k+u_k,\qquad
@@ -316,7 +345,9 @@ u_k=\tfrac12\operatorname{clip}(g_k-x_k,-0.12,0.12).
 $$
 Thus the actuator condition holds. The next state lies between $x_k$ and $g_k$, so an initial state in $[-1,1]$ stays there. This establishes the stated discrete constraints for this model. It does not establish intersample physical safety or a prescribed arrival time.
 
-For the constant goal $0.7$, the first three applied targets are $0.62,0.68,0.7$; the corresponding inputs are $0.06,0.06,0.04$, and the resulting states are $0.56,0.62,0.66$. The limiter uses the loop's remaining action capability and returns a different progress forecast to the planner. It is a state-dependent governor construction, not a reason to add a new tracking layer.
+For the constant goal $0.7$, the first three applied targets are $0.62,0.68,0.7$. The corresponding inputs are $0.06,0.06,0.04$, and the resulting states are $0.56,0.62,0.66$. The planner can predict this progress from the starting state, the two rules and the model of motion. If it relies on the tracker to report progress, specify what the tracker returns and when.
+
+Could the tracker make the same adjustment itself? With the same state, goal and timing, limiting the computed displacement $0.5(g_k-x_k)$ to $[-0.06,0.06]$ before issuing the command gives exactly the input above. The two computations produce the same sampled motion. A separate governor lets a designer keep an existing tracker unchanged. Combining the operations in the tracker can save an exchange if the tracker can use the goal directly. The equivalence depends on what each operation knows and when it acts.
 
 Now request $x_2\geq0.68$ from $x_0=0.5$. Under the actuator bound, even an arbitrary control law can increase the state by at most $2(0.06)=0.12$, giving $x_2\leq0.62$. That requirement is impossible under the stated model and limit. The next choice concerns the deadline, attained position or available actuation; faster planning alone cannot obtain it. The participant authorized to change the demanded result must receive this bound.
 
@@ -330,7 +361,7 @@ This example derives the governor interface, proves the stated bound and identif
 
 #### C.32.LCA:5.2 - Obtain a timely organizational decision
 
-An exhibition panel must be installed by 16:00. Under a constructed operating arrangement, the following bounds are available:
+**Example of deciding where authority and information are needed to meet a deadline.** An exhibition panel must be installed by 16:00. Under a constructed operating arrangement, the following bounds are available:
 
 | Contribution | Upper duration and its conditions |
 | --- | --- |
@@ -357,6 +388,14 @@ The timing implication is mathematical under its premises. The premises about pe
 
 The same hour-long bound can cover another panel presented on its own if the path from the content change to physical installation includes all its work and waiting, with the same upper bounds, authority and available capacity. An added wait for material to set can break the bound even if the four operations take the same time. A promise to confirm completion needs a bound through confirmation. To promise two installations with overlapping windows, account for the shared editor and printer across both. One approval can serve both panels only when it covers both and arrives in time for each. Place the shared work and the remaining work on the joint schedule.
 
+**Example of testing a proposed division of decisions.** Return to one panel. Two authorized print shops receive the approved file. Exactly one must accept the order by 15:35 and that shop must print and install the panel by 16:00. A ready shop can do this in 25 minutes. A shop that is unavailable cannot meet the deadline. At least one will be ready. Either may be the only one ready, and both may be ready. They decide simultaneously, each knowing only its own readiness.
+
+If the only aim were a single acceptance, the first shop could always accept and the second always decline. To guarantee installation as well, each shop has to accept when it alone is ready. When both are ready, each sees exactly what it would see if it alone were ready. Both would accept. No pair of rules based only on these separate observations can ensure that exactly one shop accepts and can deliver on time. An authorized coordinator who learns both shops’ readiness and can assign the work in time could choose one ready shop.
+
+Try giving the first shop priority. It accepts if ready, declines otherwise and sends its binding decision to the second. The second accepts if and only if it receives an explicit refusal in time. In that case the second must be ready because at least one shop is ready. This works if readiness holds and the second can act on the message by 15:35. Silence could conceal an acceptance. If the exchange including the second shop’s decision adds five minutes to the serial work, allow 65 minutes in all. The latest content change covered by the new bound moves from 15:00 to 14:55.
+
+To secure the deadline the shops need to coordinate their choices. In this arrangement the first shop’s binding decision gives the second shop all the extra information it needs. Compare the cost and timing of that exchange with sending both reports to a coordinator and waiting for an assignment.
+
 #### C.32.LCA:5.3 - The smaller sufficient result
 
 A machine already has an applicable controller, command range, state estimate, timing qualification and recovery procedure. The proposed change only redraws their representation for a maintenance team. Use C.30.LCA to make the obtaining relations and limits recoverable. Do not repeat architecture synthesis unless that reading exposes a consequential missing or changed relation.
@@ -377,6 +416,7 @@ A successful demonstration can overfavor its observed conditions. Keep the opera
 - [ ] The candidate explains observation, decision and intervention dependencies, including the consequential return.
 - [ ] The retained information supports the needed prediction or bound at the decision time.
 - [ ] The proposed separation preserves shared constraints through a constructed interaction or allocation.
+- [ ] For a guarantee when participants choose separately, each can make its own choice from the information available to it in time, and the choices together secure the promised result. If a choice belongs to a participant, check which options that participant still has after the others act.
 - [ ] Alternatives include retaining an adequate arrangement or changing the dependency itself.
 - [ ] Timing accounts for waiting, resources, authority and the last useful action, not only message or computation speed.
 - [ ] Initial conditions and continuation are jointly possible; component claims are not silently promoted to whole guarantees.
@@ -423,6 +463,10 @@ The current arrangement can itself become the subject of a slower development ac
 The additional work here is justified when a consequential dependency remains unresolved; :5 shows a changed command interface and an authority-dependent deadline. These are conditional constructions, not measured enterprise benefits. Retain a sufficient incumbent and reopen this choice if its extra analysis cannot change the receiving decision.
 
 **Adopt joint design rather than independent layer tuning.** Matni, Ames and Doyle's [2024 treatment, §§2–3 and 4.5](https://arxiv.org/html/2401.15185) supports reasoning from a whole control problem to interacting layers. This changes :4.4 and :4.8: a removed consistency condition becomes an obligation to construct the connection. The source develops a research programme, not a universal optimal layer count. The common method adapts that question beyond its technical constructions; a claimed transfer still needs the receiving dynamics, conditions and evidence. Reopen when the proposed separation has no supported interface or a simpler controller answers the same demand.
+
+**Check what each participant can know when choosing.** [Dave, Venkatesh and Malikopoulos, *On Decentralized Minimax Control with Nested Subsystems*, §II, equations (2)–(3)](https://arxiv.org/pdf/2109.06328) construct each agent’s action from its observations and memory and assess the resulting strategy by a shared worst-case cost. Section 4.4 uses the information restriction to test a proposed division of decisions. The finite test in §4.4 derives from the local choices in MMP.8:4.4 and allows other arrangements for communication. For a comparison by expected loss, [Moeller and Krishnamachari, *Too Late to Coordinate*, §II and Table I](https://anrgusc.github.io/TINA/lcss-letter/paper.pdf) distinguish fresh local measurements, delayed shared information and their combination. Use those alternatives when the cost of waiting matters. Their Gaussian tracking model leaves future observations unaffected by actions. Recompute what the participants will learn when an intervention changes that process (C.43:4.3).
+
+**When must two messages differ?** [Dürr, Rapaport and Theyssier, *Cellular automata and communication complexity*, Fact 1, proof in the first direction of communication](https://theyssier.perso.math.cnrs.fr/data/tcs04.pdf#page=6) use identical rows to group inputs. In §4.4 the question for each possible response is whether it works. Distinguishing all answers recovers the entire list. Count distinguishable messages here. Their encoding, delay and reliability depend on the means of communication.
 
 **Adapt quantitative architectural co-design within its class.** [Verhoek et al., 2026, §§2, 5 and 7](https://arxiv.org/html/2610.20900v1) make model order, sampling ratio and controller parameters joint design variables for a two-layer LTI construction with compute constraints. Compared with fixed rate heuristics, this supports the whole comparison in :4.7–:4.10. The accepted cost is a demanding optimization and qualification problem. This is a bounded preprint result; general composition and several extensions remain open. Use a simpler qualified design when sufficient, and reopen on a changed plant, observation regime or implementation premise.
 

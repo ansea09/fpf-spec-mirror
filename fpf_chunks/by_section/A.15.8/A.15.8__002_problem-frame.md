@@ -6,12 +6,12 @@ section_id: "A.15.8:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__002_problem-frame.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:1 — Problem frame"
-line_start: 33181
-line_end: 33205
+line_start: 33271
+line_end: 33297
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,6 +40,8 @@ keywords:
 ---
 
 ### A.15.8:1 - Problem frame
+
+**When the difficulty is remembering**, go directly to §4.2.1. What can you recall about the past? What help will you need to remember an intention while you are busy with something else? Use that branch on its own, including when work has continued uninterrupted. You can check your recollection, arrange to recover past information later or make it easier to act on an intention in time.
 
 **Use this when.** A recipient needs a service to continue or recover after interruption, handoff, delay, support loss or replacement. To design its arrangements, begin with the service due, the allowed disruptions and the time for recovery. Work back to the contributions, access and state needed under those conditions (§4.2). This can yield a reusable design before a particular shift has a plan. To assess an arrangement for a particular performance, choose the relevant branch:
 

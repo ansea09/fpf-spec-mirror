@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 81321
-line_end: 81394
+line_start: 81708
+line_end: 81791
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -25,7 +25,7 @@ keywords:
 
 #### C.32.LCA:5.1 - Retain a qualified loop and change how it receives targets
 
-Consider a constructed discrete model, in normalized units,
+**Example of deciding what the planner can ask of a tracker.** For one axis of a robot, suppose the sampled position $x_k$ and the applied displacement $u_k$ obey the following simplified model in normalized units.
 
 $$
 x_{k+1}=x_k+u_k,\qquad
@@ -48,7 +48,9 @@ u_k=\tfrac12\operatorname{clip}(g_k-x_k,-0.12,0.12).
 $$
 Thus the actuator condition holds. The next state lies between $x_k$ and $g_k$, so an initial state in $[-1,1]$ stays there. This establishes the stated discrete constraints for this model. It does not establish intersample physical safety or a prescribed arrival time.
 
-For the constant goal $0.7$, the first three applied targets are $0.62,0.68,0.7$; the corresponding inputs are $0.06,0.06,0.04$, and the resulting states are $0.56,0.62,0.66$. The limiter uses the loop's remaining action capability and returns a different progress forecast to the planner. It is a state-dependent governor construction, not a reason to add a new tracking layer.
+For the constant goal $0.7$, the first three applied targets are $0.62,0.68,0.7$. The corresponding inputs are $0.06,0.06,0.04$, and the resulting states are $0.56,0.62,0.66$. The planner can predict this progress from the starting state, the two rules and the model of motion. If it relies on the tracker to report progress, specify what the tracker returns and when.
+
+Could the tracker make the same adjustment itself? With the same state, goal and timing, limiting the computed displacement $0.5(g_k-x_k)$ to $[-0.06,0.06]$ before issuing the command gives exactly the input above. The two computations produce the same sampled motion. A separate governor lets a designer keep an existing tracker unchanged. Combining the operations in the tracker can save an exchange if the tracker can use the goal directly. The equivalence depends on what each operation knows and when it acts.
 
 Now request $x_2\geq0.68$ from $x_0=0.5$. Under the actuator bound, even an arbitrary control law can increase the state by at most $2(0.06)=0.12$, giving $x_2\leq0.62$. That requirement is impossible under the stated model and limit. The next choice concerns the deadline, attained position or available actuation; faster planning alone cannot obtain it. The participant authorized to change the demanded result must receive this bound.
 
@@ -62,7 +64,7 @@ This example derives the governor interface, proves the stated bound and identif
 
 #### C.32.LCA:5.2 - Obtain a timely organizational decision
 
-An exhibition panel must be installed by 16:00. Under a constructed operating arrangement, the following bounds are available:
+**Example of deciding where authority and information are needed to meet a deadline.** An exhibition panel must be installed by 16:00. Under a constructed operating arrangement, the following bounds are available:
 
 | Contribution | Upper duration and its conditions |
 | --- | --- |
@@ -88,6 +90,14 @@ The installer checks the panel in place and reports completion or a problem to t
 The timing implication is mathematical under its premises. The premises about people, authority, resources and duration need organizational support and observation; they are not supplied by the equation. In actual use, distinguish a committed service bound, an empirical estimate and a planning assumption.
 
 The same hour-long bound can cover another panel presented on its own if the path from the content change to physical installation includes all its work and waiting, with the same upper bounds, authority and available capacity. An added wait for material to set can break the bound even if the four operations take the same time. A promise to confirm completion needs a bound through confirmation. To promise two installations with overlapping windows, account for the shared editor and printer across both. One approval can serve both panels only when it covers both and arrives in time for each. Place the shared work and the remaining work on the joint schedule.
+
+**Example of testing a proposed division of decisions.** Return to one panel. Two authorized print shops receive the approved file. Exactly one must accept the order by 15:35 and that shop must print and install the panel by 16:00. A ready shop can do this in 25 minutes. A shop that is unavailable cannot meet the deadline. At least one will be ready. Either may be the only one ready, and both may be ready. They decide simultaneously, each knowing only its own readiness.
+
+If the only aim were a single acceptance, the first shop could always accept and the second always decline. To guarantee installation as well, each shop has to accept when it alone is ready. When both are ready, each sees exactly what it would see if it alone were ready. Both would accept. No pair of rules based only on these separate observations can ensure that exactly one shop accepts and can deliver on time. An authorized coordinator who learns both shops’ readiness and can assign the work in time could choose one ready shop.
+
+Try giving the first shop priority. It accepts if ready, declines otherwise and sends its binding decision to the second. The second accepts if and only if it receives an explicit refusal in time. In that case the second must be ready because at least one shop is ready. This works if readiness holds and the second can act on the message by 15:35. Silence could conceal an acceptance. If the exchange including the second shop’s decision adds five minutes to the serial work, allow 65 minutes in all. The latest content change covered by the new bound moves from 15:00 to 14:55.
+
+To secure the deadline the shops need to coordinate their choices. In this arrangement the first shop’s binding decision gives the second shop all the extra information it needs. Compare the cost and timing of that exchange with sending both reports to a coordinator and waiting for an assignment.
 
 #### C.32.LCA:5.3 - The smaller sufficient result
 

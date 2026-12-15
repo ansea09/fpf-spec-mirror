@@ -6,12 +6,12 @@ section_id: "A.15.10:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:7 — Conformance Checklist"
-line_start: 34144
-line_end: 34154
+line_start: 34309
+line_end: 34319
 dependencies:
   - "A.15"
   - "A.15.5"

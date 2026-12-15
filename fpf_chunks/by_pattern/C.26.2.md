@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.2.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
-line_start: 69904
-line_end: 70251
+line_start: 70077
+line_end: 70424
 dependencies:
   - "A.10"
   - "A.15"

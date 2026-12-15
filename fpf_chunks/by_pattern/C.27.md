@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
-line_start: 70652
-line_end: 71127
+line_start: 70825
+line_end: 71301
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -83,6 +83,7 @@ Dyn0, Dyn1, and Dyn2 classify authored claims. They do not classify Systems, tea
 
 - The temporal wording is ordinary explanation and changes no practical use.
 - The result needed is only a positive temporal-aspect claim. Use C.27.TA.
+- To reconstruct what someone could have known in time to choose or to prepare for a future choice, use [C.27.RTA](https://fpf.tools/C.27.RTA:4).
 - The question is measurement construction or comparability. Use C.16.
 - The question is a transition law, simulation, prediction, or control model. Use A.3.3.
 - The question is a bounded transformation. Use A.3.4.

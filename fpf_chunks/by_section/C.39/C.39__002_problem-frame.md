@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 87783
-line_end: 87796
+line_start: 88225
+line_end: 88240
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -40,6 +40,8 @@ The working reader is anyone developing a way of acting for a practical use. No 
 Begin with the sought change and what would distinguish its attainment. Reuse an adequate Method or result where one is available. Otherwise recover operations from relevant practice or theory, follow them on target material, construct the missing connection, and explain enough for the intended use. When that use includes later application or adaptation, keep the reasons, conditions and conditional returns available as well as the actions.
 
 To develop a way of working, include the conceptual work its operations require. Use **methodological synthesis** (§4.3.3) when practitioners need common grounds for deriving, choosing or revising methods across tasks. Determine what each operation acts on, what its result means for the next operation and what counts as success. Use concepts that already settle those choices. If the sources attach different meanings to an input, result or condition, F.0.2 helps establish what their claims support. Use a common premise where the accounts agree. A supported difference can change which action applies. If a premise remains open, change how the evidence will be obtained or limit the conclusion that relies on it. A conceptual synthesis can also be the complete result of a separate inquiry into what the sources warrant.
+
+If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5).
 
 The first result can be one sufficiently explained candidate, a recovered applicable Method, or a precise unsolved operation and a worthwhile next question. A connected account can extend that result when several uses need it. This transdisciplinary guidance does not supply missing professional knowledge, instruments, skill or permission, and a conditional construction does not establish empirical effectiveness.
 

@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:5 — Archetypal Grounding"
-line_start: 96920
-line_end: 97028
+line_start: 97708
+line_end: 97824
 dependencies:
   - "A.12"
   - "C.11"
@@ -25,25 +25,33 @@ keywords:
 
 ### C.43:5 - Archetypal Grounding
 
-#### C.43:5.1 - A measurement is useful only through an available response
+#### C.43:5.1 - When is a measurement worth taking for a decision?
 
-A workshop can run a batch quickly or cautiously. For a constructed comparison, suppose an agreed net outcome score is 100 for fast operation in a good material state, −20 for fast operation in a bad state, and 40 for cautious operation in either. The two material states initially have equal probability. These are illustrative decision values after the included operating costs, not observed production data or interpersonal utility measurements.
+**Example of how the purpose of a choice changes the value of information.** A workshop can run a batch quickly or cautiously. Suppose the workshop uses these illustrative scores after operating costs and before any testing fee. It scores 100 for fast operation in a good material state, −20 for fast operation in a bad state, and 40 for cautious operation in either. The two material states initially have equal probability.
 
-Without another observation, either action has expected score 40. A test costing 5 has accuracy 0.8 in each state and does not change the material or delay the decision. A good test result gives probability 0.8 of good material: fast operation then has expected score 76. After a bad test result, its expected score is 4, so cautious operation is preferable at 40. Each result has probability one half. The conditional continuation obtains 0.5 × 76 + 0.5 × 40 − 5 = 53, a gain of 13.
+Suppose the operator wants to guarantee a net score of at least 40. Cautious operation secures it in both material states. The operator can choose it immediately. Now keep the same actions and material states and ask which plan gives the highest expected net score, with no minimum score to guarantee.
 
-The construction uses more than the test's accuracy. It uses the conditional future choice. If the future action is fixed before the test, either fixed action gives 40 − 5 = 35. If testing instead consumes the only fast-operation window, the available post-test action is cautious and again gives 35. The same informational accuracy then has a different practical value because the continuation changed.
+Without another observation, either action has expected score 40. A test costing 5 has accuracy 0.8 in each state and does not change the material or delay the decision. After a good report, the probability of good material is 0.8. Fast operation then has an expected score of 76 before the fee. After a bad test result, its expected score is 4, so cautious operation is preferable at 40. Each result has probability one half. Using the report to choose the operating method gives an expected net score of 0.5 × 76 + 0.5 × 40 − 5 = 53, a gain of 13.
 
-Now suppose outsourcing the batch is feasible, gives 55 under the same basis, and remains available after the test. Without testing, outsourcing is the best available continuation. With testing, choose fast operation after a good result and outsource after a bad one: 0.5 × 76 + 0.5 × 55 − 5 = 60.5. The net informational gain is now 5.5 relative to the best available continuation, not 20.5 relative to current cautious operation. Adding a feasible alternative changes both the conditional policy and the value of testing.
+Testing pays when the workshop chooses by expected score. For a guarantee, consider what can happen on bad material. Even after a good report the material can be bad. Running fast then scores −25 after the test fee. Cautious operation scores 35. With these two operating choices, paying for the test would put a guaranteed 40 out of reach.
 
-If the outsourcing offer instead expires before the test returns, that combined policy is unavailable; compare its immediate 55 with the original test-based 53.
+Return to the expected score. If the workshop has to choose how to run the batch before it sees the report, either fixed choice gives an expected net score of 40 − 5 = 35. If testing instead consumes the only fast-operation window, the available post-test action is cautious and again gives 35. The same informational accuracy then has a different practical value because the continuation changed.
 
-During use, the operator checks the assumption that test delay leaves both actions available and that the observed test characteristics apply to this material. If either premise changes, revise the dependent comparison. The result does not require redesigning the workshop's control architecture.
+Return to the case where both operating choices remain open when the report arrives. Now suppose outsourcing the batch is feasible, gives 55 under the same basis, and remains available after the test. Without testing, outsourcing is the best available continuation. With testing, choose fast operation after a good result and outsource after a bad one. The expected net score is 0.5 × 76 + 0.5 × 55 − 5 = 60.5. The net informational gain is now 5.5 because the workshop could already earn 55 by outsourcing. Comparing 60.5 with the 40 from cautious operation would wrongly attribute the benefit of outsourcing to the test. Adding a feasible alternative changes both the conditional policy and the value of testing.
+
+If the outsourcing offer instead expires before the test returns, that combined policy is unavailable. Compare its immediate 55 with the original test-based 53.
+
+The value of the test depends on the aim and the choices still open when the result arrives. During use, the operator checks the assumption that test delay leaves both actions available and that the observed test characteristics apply to this material. If either premise changes, revise the dependent comparison. The result does not require redesigning the workshop's control architecture.
 
 #### C.43:5.2 - A feasible local correction can defeat the next commitment
 
-A service team has one qualified specialist available from 09:00 to 15:00. Under the stated conditions the repair takes four hours and the team’s other accepted obligation takes three. Each is ready to start and can be completed on its own in that window. If their work is distinct and the specialist is needed throughout, seven hours are required. The team cannot deliver both by 15:00.
+**Example of distinguishing a shortage of capacity from a delay in learning which action to take.** A service team has one qualified specialist available from 09:00 to 15:00. Under the stated conditions the repair takes four hours and the team’s other accepted obligation takes three. Each is ready to start and can be completed on its own in that window. If their work is distinct and the specialist is needed throughout, seven hours are required. The team cannot deliver both by 15:00.
 
-Now suppose both durations include the same one-hour inspection. Its result meets both recipients’ acceptance conditions, and the remaining work is distinct. The specialist can inspect from 09:00 to 10:00, complete the repair from 10:00 to 13:00 and use the last two hours for the other obligation. If material for those last two hours arrives only at 14:00, six hours of capacity in total no longer secures both deliveries. If four and three hours are only lower bounds, subtracting the shared hour gives a six-hour minimum. For a promise covering uncertain durations, establish how the deadline can be met throughout the promised range. With the stipulated durations and the material ready by 13:00, the exhibited schedule works. Suppose the repair must start at 10:00 and the common inspection identifies one of two procedures by then. The specialist is equipped and qualified for either, and each fits the three hours reserved. A team authorized to commit to the deliveries can give that promise before the inspection. If the procedures require different starts at 10:00 and the finding reaches the specialist at 10:15, that schedule no longer supports the promise.
+Now suppose both durations include the same one-hour inspection. Its result meets both recipients’ acceptance conditions, and the remaining work is distinct. The specialist can inspect from 09:00 to 10:00, complete the repair from 10:00 to 13:00 and use the last two hours for the other obligation. If material for those last two hours arrives only at 14:00, six hours of capacity in total no longer secures both deliveries. If four and three hours are only lower bounds, subtracting the shared hour gives a lower bound of six hours. For a promise covering uncertain durations, establish how the deadline can be met throughout the promised range. With the stipulated durations and the material ready by 13:00, the exhibited schedule works.
+
+Suppose the repair must start at 10:00. By 10:00 the specialist can receive and interpret the inspection report and choose the right one of two procedures. The specialist can carry out either in the three hours reserved. With these timings, an authorized team can promise both deliveries before the inspection.
+
+Now suppose the two procedures need incompatible first operations at 10:00 and only the inspection report can tell the specialist which to use. If the report arrives at 10:15, the specialist has time for either procedure and no reliable way to choose at 10:00. The team could arrange for the specialist to receive and interpret the finding before starting. Alternatively, could both procedures begin with the same work? Check whether that work would allow time to receive the finding at 10:15, interpret it and choose while still leaving enough time to finish either repair by 13:00. The useful deadline for the finding depends on when the work has to diverge and how long the specialist needs to act on the information.
 
 When the distinct work requires seven hours, possible changes include obtaining another qualified hour usable on the work in time, agreeing with the affected recipient on a different scope or deadline, or asking the authorized participant to choose which consequence to accept.
 
@@ -51,7 +59,7 @@ If another qualified specialist becomes available, the resource conflict can clo
 
 #### C.43:5.3 - Comparing explanations of an organism's response
 
-A researcher observes rapid corrections of a person's hand movement and wants to distinguish a response to delayed visual position from a response that also predicts the consequences of recent motor commands. The result sought is an explanation of the obtaining control, not a recommendation that the person perform the researcher's algorithm. Use **C.28.CM:4.3–4.6** to construct alternative mechanisms, derive their different consequences and qualify the evidence that could distinguish them.
+**Example of distinguishing a control response from its proposed internal organization.** A researcher observes rapid corrections of a person's hand movement. Does the correction depend on the displayed hand position alone? If recent motor commands also matter, how could information about them reach the mechanism selecting the next correction? Use **C.28.CM:4.3–4.6** to derive contrasting predictions and identify the evidence each question needs.
 
 Consider two simplified hypotheses for a hand moving along one axis toward a target at zero. Positive positions and commands are rightward. The display supplies an earlier position `y`; let `c` be the net displacement that the second model predicts from the motor commands issued since that displayed position was sampled.
 
@@ -62,17 +70,17 @@ The hypotheses share a corrective gain `k = 0.5` and a next command expressed as
 | Response to the delayed visual position alone | Use the displayed deviation: `u = -k*y` | Request `-1 cm`, a further leftward correction. |
 | Prediction using the visual position and recent commands | Estimate current position as `x_hat = y + c`, then use `u = -k*x_hat` | Estimate `-1 cm` and request `+0.5 cm`, a rightward correction. |
 
-The display is the same, but the proposed information-to-action relations predict opposite signs. The difference follows from the intermediate state estimate. With no predicted intervening displacement, both command `-1 cm`; that condition alone cannot distinguish them.
+The display is the same in both accounts. The second model uses the history of motor commands to predict how far the hand has moved since the displayed sample. Here the predicted motion would carry the hand past the target, reversing the sign of the correction. With no predicted intervening displacement, both command `-1 cm`.
 
-The useful experimental contrast therefore combines a controlled display delay with a qualified history of intervening movement, while observing the direction and timing of the ensuing correction. Increasing delay without constructing those different predictions would leave the research question unanswered.
+To distinguish these response rules, look for a command history large enough to reverse the predicted sign at the same displayed position. Establish that history and the prediction of `c` independently of the correction being explained. Solving `c = -u/k - y` from the observed correction would fit any command. If the history is unknown, the prediction remains conditional. Relate each proposed command to the direction and timing of a measurable correction. Account for motion already under way. A hand can keep moving left while the new command acts to turn it back.
 
-Suppose a rightward correction is observed under the contrasting conditions. It disagrees with the visually driven model's leftward prediction and is compatible with the second model.
+Suppose the measured correction indicates a rightward command under these assumptions. The first rule predicted a leftward command. The second predicted the observed sign.
 
-Before attributing the response to internal prediction, examine how the commands and observations were established and what other information the person could use.
+**Which information was used?** A third explanation is that the person sensed the position of the limb through proprioception. If that information already places the hand left of the target, it too can explain a rightward correction. Look for a case where actual displacement and the displacement predicted from command history differ. For example, suppose an unexpected force leaves the hand to the right of the target while the command history alone still predicts a crossing. A proprioceptive estimate that tracks the actual position would put the hand on the right. The two pure accounts would then predict opposite corrections. Check when the effects of the force could reach the correcting mechanism and allow for a response combining sensory and predictive information. A failure of the assumed movement model calls for reconsidering that prediction.
 
-A third model that uses current proprioceptive information can also produce a rightward correction. That alternative requires a further discriminating condition or leaves the internal mechanism unresolved; merely fitting the second model cannot remove it. Conversely, an inaccurate command-to-movement model can defeat this predictor without defeating prediction as a whole class of explanation.
+**Where would internal feedback enter?** Suppose information about previous commands returns to the process that estimates position. This is a proposed path inside the controller. The observation of the moving hand supplies a different return through the controlled limb. The prediction model separates estimating position from using the estimate to correct the movement. Yet a rule that combines the two contributions directly, `u = -k*y - k*c`, gives exactly the same command for every `y` and `c` in this comparison. The calculation of the command alone cannot locate a separate position estimate.
 
-The common Method has supplied a connected research result: two proposed observation-and-action arrangements, a condition under which their consequences differ, an observable contrast and the remaining alternative that changes the inference. The subject investigation determines which relations obtain. This application uses the same control construction with an evidential conclusion instead of an instruction to the organism.
+To test the proposed division, seek a position estimate available before the correction. Ask whether it changes with command history at fixed sensory input and whether the correcting process actually uses that change. Compare the predictions of a mechanism in which the two contributions meet only in the command. When several mechanisms still fit, report which influences on the response the evidence supports and which internal connections remain open. This is the return from an observed response to the mechanism in §4.1.
 
 #### C.43:5.4 - Develop a capability rather than repeat a successful delivery
 

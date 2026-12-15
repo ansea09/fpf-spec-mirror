@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:End"
 section_title: "A.3.2.DE:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__015_a-3-2-de-end.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:End — A.3.2.DE:End"
-line_start: 12531
-line_end: 12532
+line_start: 12541
+line_end: 12542
 dependencies:
   - "A.3.2"
   - "C.37"

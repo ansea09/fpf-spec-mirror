@@ -6,12 +6,12 @@ section_id: "C.2.3:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__010_consequences.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:9 — Consequences"
-line_start: 55963
-line_end: 55971
+line_start: 56128
+line_end: 56136
 dependencies:
   - "A.16"
   - "A.18"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 88598
-line_end: 88844
+line_start: 89333
+line_end: 89600
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -150,16 +150,33 @@ The work ends for this occasion when that decision is supported at the requested
 
 #### C.39.QR:4.6 - Put the return into ordinary work
 
-Use the questions where a difference in their answers can change the work:
+**When you choose the work.** *If I carry out this plan perfectly and on time, what could I still miss?* Work this out from the original words, the agreed changes and the use each recipient has for the result. Which subjects and situations does the request cover? What do you need to establish about each? If the answer has to hold for every case, could your plan miss a single exception? Which differences might disappear when you divide the work or choose a representation? What do you have to establish about the parts *together*? Can the same separate findings hold when that connection fails? Would you reject another way to meet the request just because it differs from your plan?
 
-- Before a consequential decomposition or representation choice, recover the original question and the contribution expected from the smaller work.
-- At a scope-changing inference or handover, establish what the partial result warrants and what the recipient still needs.
-- Before a whole-result judgement, compare content and joint conditions with the original requirement.
-- After an interruption or a changed condition, recover the affected connection and continue from it.
+When you deliberately take on only part of the work, settle who will use the answer, how they will connect it to what remains and what they will do if no answer comes. Keep a separately requested observation even if you can already reach the larger conclusion. If knowing what you suspect would change the observation, keep your own unfinished inference where *you* can recover it when the result arrives.
+
+**What would make you stop?** Imagine every item on the list marked complete. Would that establish the result for every case the recipient asked about, including what the parts must achieve together? A useful partial plan can become a mistaken reason to stop even when you remember it perfectly. Restore the missing work or the connection to whoever will finish it. To find out whether repeating the plan helps or hinders, [compare the effects of reminders](https://fpf.tools/A.15.8:4.2.1).
+
+**When several questions remain open.** Which change could make an answer matter elsewhere? If you could act on it once you saw it, but would have to abandon the other inquiry just to find out whether anything changed, [arrange how you will know where to look](https://fpf.tools/C.44:4.2).
+
+**How will I remember to use the answer?** What will come to your attention during the other work, while you can still act? Connect that occasion to the original request, the unfinished inference and what you decided to do next. If a late or missing answer could cost you the opportunity, arrange to check earlier (C.27.RTA:4.4). When the occasion comes, recover the decision and check it against the request as it stands now. Has anything already been done, revised or cancelled? Which earlier inference needs this particular result? If you cannot recover what you originally decided, you can still choose well now. Keep that fresh decision distinct from what you can establish about your earlier intention (A.15.8:4.2.1).
+
+**Before using or reporting the answer.** For each recipient, could all the observations stand and the conclusion they will take from your words still be false? Check the heading as well. Could someone have supplied the decisive step from their own experience even though the method you are assessing leaves it out? Then work in the other direction. Even if every sentence is true, which part of their question remains unanswered? Establish the missing connection, qualify the conclusion or reopen the work. Who will finish the work that remains? Carry the answer into the decision or action it supports. Stop when you have delivered what was asked for.
+
+**What else can I settle with this result?** You can return to the last question you put aside when the questions nest, each answer belongs to the question immediately enclosing it and earlier decisions can wait. Independent answers may arrive in any order. Find the questions each answer bears on and how long each decision can wait. If questions share a premise, follow that premise. Where did you rely on the same observation, choice or assumption? Match by what each refers to, including its version and time where they matter. Look for different names for the same subject. Follow intermediate conclusions into the decisions that used them.
+
+To check coverage, work back from the decisions in the original request as well. Which of their grounds can this result change? If this brings another use to light, follow it too. If you can check only some uses, say which. At each affected decision, work out what still follows. A conclusion can survive on its previous grounds or on independent evidence, need revision or have to wait.
+
+**Example of one result returning to two decisions.** You need to know whether a proposed revision affects both the conclusions of a study and a comparison that cites it. The authors correct the number of observations in one group. The study uses that number to weight the groups. The comparison uses just the reported group means, which the authors confirm are unchanged. Recalculate the weighted result. Keep the comparison on its checked basis. If the comparison weighted each study by a total that includes the corrected count, recalculate those weights too. Following the citation identifies a possible use. Following the calculation tells you what to revise.
+
+**Where did the loss occur?** Compare the original request with the work chosen, the intention with what happened when it fell due, and the grounds obtained with the conclusion used. A promptly fulfilled intention can have been too narrow from the start. Change the choice of work in that case. If the intention was adequate, check whether the occasion was noticed and whether the participant recovered what they intended. If the work was done as intended, check the inference to each recipient's conclusion. Correct the first faulty choice and follow its effects into later decisions. Check for further losses even where you have found one. The same final answer can arise in all three ways. To distinguish them, seek evidence from when the work was chosen, when it fell due and when the result was used.
+
+**Example of locating a loss in the two decisions above.** You learn that the study has been recalculated. Suppose you planned to revisit only the study. Even perfect recall of that plan leaves the comparison out. If you had planned to check both, look for evidence that you remembered the second check when the correction arrived and could still perform it. If you checked both but reported that the correction changes *both* conclusions, the unchanged means used for the comparison refute that part of the report.
+
+**Back to your own work.** What would distinguish those possibilities in your case? When the evidence is insufficient, restore the missing work and leave the cause open. To explain the connections, see A.6.3.NAR:4.3.1.
 
 C.41.OF arranges the occasion, access and competent participation. C.41.UA connects obtaining an answer, deciding what to do and performing the action. Keep the subject material and these operations available at that occasion; a remembered slogan may be insufficient when several relations are being traversed.
 
-Use another competent reader when independence or an unprompted initial judgement is needed. Give that reader the original question and necessary subject grounds before earlier verdicts or a suggested defect. Freshness can expose an inherited narrowing; domain competence supplies the grounds for the expectation. Select the arrangement by the judgement required, and reuse sound prior results within their scope.
+**When another person is involved, distinguish independent appraisal from unaided performance.** To assess the whole commission independently, a reviewer needs the original request and grounds for judging the result (E.22:4.0). To find out whether someone notices a difficulty unaided, a trial designer may have to withhold the very question that would reveal it (A.3.1.WT:4.1). Preserve what the performer would normally have. As organizer, retain the original question yourself. What would the same response tell you about the performer and about the method or material under study? Decide what you can infer about each. Reuse earlier observations where the grounds and the question still match.
 
 For recovery after interruption, A.15.10 returns the purpose, operative method, established results, unfinished work and changed conditions to a useful continuation. For people and AI agents, examine separately recognition of this difficulty, performance of the relevant operations, and benefit in the receiving work. Reopen the aid when it repeatedly fails to expose a consequential loss or creates work without improving the answer.
 
@@ -215,6 +232,8 @@ At the relevant occasion in section 4.6, answer from the work and its grounds:
 3. What does the partial result warrant, and what grounds permit the returned inference?
 4. Does that warranted result supply the original use, including necessary connections and shared conditions?
 5. What constructive continuation follows from any gap, and has that contribution or responsible transfer occurred?
+6. If several questions shared a premise, which answers did you reconsider, which changed and what warrants retaining the rest?
+7. Could the whole intention have been fulfilled and still missed part of the request? What shows whether coverage changed when the work was chosen, when it was taken up again or when the conclusion was passed on?
 
 A maintained aid uses these questions with the needed subject criteria. C.41.QC applies when the questions or means of answering them remain doubtful.
 
@@ -250,6 +269,8 @@ An alternative is a competent practitioner's direct composition of C.39, the rel
 The trade-off is another description to learn and maintain. The selected arrangement keeps the detailed whole-account construction in C.39.WA and uses subject methods for questions in their domains. Section 4.6 places the short questions at consequential returns; it does not add an independent check to every local operation. Its logical distinctions and operations are inspectable in the text; reduced omissions, learning effort and useful effect require evidence from use.
 
 Kahneman and Frederick describe how a readily judged attribute can supply an answer to a harder question in human judgement. In professional work, compare the question the answer actually settles with the one the recipient asked. Establish the origin of a recurring substitution from evidence of the practice where it occurs. [Kahneman and Frederick, *Representativeness Revisited*](https://www.cambridge.org/core/books/abs/heuristics-and-biases/representativeness-revisited-attribute-substitution-in-intuitive-judgment/AAB5D933A3F944CFB5CB02265D376C8F)
+
+[Xu and colleagues, ComplexIF, §3 and Figure 2](https://arxiv.org/pdf/2611.29775#page=6) assess compliance with individual constraints and with tasks as a whole. A condition lost before choosing the criteria can escape both checks. Section 4.6 therefore starts from the work each recipient needs. Testing an agent on a given set of constraints leaves open whether that set represents the commission.
 
 Frigg and Nguyen's [DEKI and the Mislocation of Justification](https://romanfrigg.org/wp-content/uploads/writings/deki_justification.pdf) distinguishes derivational correctness from justified claims about a target. This distinction is adapted in sections 4.2–4.3; a semantic account of representation leaves empirical justification to the relevant practice. This Method adds the distinct comparison with the originating assignment and a constructive continuation.
 

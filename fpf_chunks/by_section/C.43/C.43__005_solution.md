@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 96605
-line_end: 96919
+line_start: 97361
+line_end: 97707
 dependencies:
   - "A.12"
   - "C.11"
@@ -46,6 +46,8 @@ A useful continuation is not always movement toward a fixed target. It can prese
 Relate the change being considered to the means of influencing it. Recover both why an input or rule is set in relation to the relevant outcome and how its execution can affect that outcome. The rule can be embodied in a mechanical arrangement, physiological mechanism, program or agreement. It need not represent alternatives explicitly or employ a conscious chooser.
 
 In an explanatory inquiry, the proposed regulated characteristic and its relation to the mechanism are claims to investigate. Compare what would happen under a changed reference, observation, available intervention or disturbance. This gives the account explanatory content beyond describing a trajectory after it happened.
+
+**Does the system actually divide the work this way?** An analyst can split a rule into two functions and describe the result of one as the input of the other. If you infer the intermediate result from the response, check what else could establish its value. Otherwise the proposed mechanism may fit every response by construction. Try deriving the same response without producing that intermediate result separately. If the two accounts agree on every observed response, ask where and when the proposed result would have to be available, what would use it and what would change if it arrived late or differed. Seek evidence at that connection. An explanation of the overall response can be adequate while the internal organization remains open (§5.3).
 
 Keep three questions available. **Description** recovers the relations that obtain, their participants and the consequential gaps. **Explanation** derives what those relations do under the stated conditions, including an unwanted result. **Design** compares changes that could make the continuation more suitable. A descriptive or explanatory inquiry can finish without prescribing a new arrangement. In design, an intelligible description of the incumbent supplies a comparison basis, not a reason to retain it.
 
@@ -119,9 +121,17 @@ Separate the situation from what the decision maker can know about it. Identify 
 
 Choose the representation by the decisions it must support. A point estimate can suffice when its remaining uncertainty cannot change the response. A set of compatible situations is useful when one action must remain acceptable across them. Probabilities are useful when the evidence and decision justify comparisons of expected consequences. A causal explanation, a production schedule and a physiological model retain different distinctions because different actions depend on them.
 
-Recover what the retained information allows you to infer. If two possible situations require incompatible actions, a representation that treats them as identical is insufficient for that choice. The response can be to obtain a distinguishing observation, retain uncertainty explicitly, select an action acceptable in both, or change the requested outcome. More detailed modeling is only one possibility.
+**What must the decision maker be able to tell apart?** Start with the result the next action has to secure. Use the records of observations and past actions to work out which situations the decision maker still has to allow for. If none fits, check the records and the assumptions used to interpret them. To see whether the decision maker can guarantee the result, first suppose the actual situation were known. Which actions could secure the result in time in that situation? Ask this for each situation still possible.
 
-Check the information needed at the moment of action. Prediction can permit a justified action before a delayed measurement arrives, or compensate for some consequences of that delay. Retain the delay and the model assumptions that make this response possible. Preserve the effects of actual inputs and relevant history when they affect what the current observation means. Use **C.30.LCA** to recover an unclear control structure and **C.29** to choose a suitable mathematical representation. Neither a mathematical vocabulary nor a detailed model supplies missing observations.
+* If any situation leaves no such action, identifying it would still leave the result out of reach. Change the means, prevent that situation earlier or reconsider the intended result.
+* If the decision maker can select and carry out one action that works throughout, the guarantee is within reach without further observation. It can still pay to find out which action would give a better result (§4.4).
+* If each situation allows a successful action and none works throughout, check whether the original records already distinguish situations that the working model groups together. Recover a useful distinction if it is available in time. Otherwise, consider a new observation or a change of plan that makes a common action possible.
+
+A common action can exist and still take too long to find. Try preparing a rule in advance or moving the choice to a participant who can make it in time. Check that the rule covers the situations at hand and that the needed information, authority and means reach everyone who has to act. If a search simply ran out of time, the existence of a common action can still be an open question (C.32.LCA:4.2).
+
+**Would the proposed observation suffice?** For each possible report, ask which situations the decision maker would still have to allow for when the action falls due. Include the possibility of receiving no report by then if that can happen. Check that the decision maker can find and carry out one action in time for the entire group of situations left by each report. An action shared by each pair may differ from pair to pair (C.39.SMS:5.2). Include the time and resources spent obtaining the report. When participants decide separately, a choice made from their combined information may be impossible for them to carry out locally. Use C.32.LCA:4.4 to check whether each can select its own part and the parts will work together.
+
+Check the information needed at the moment of action. Prediction can permit a justified action before a delayed measurement arrives, or compensate for some consequences of that delay. Retain the delay and the model assumptions that make this response possible. Preserve the effects of actual inputs and relevant history when they affect what the current observation means. Use **C.30.LCA** to recover an unclear control structure and **C.29** to choose a suitable mathematical representation. Neither a mathematical vocabulary nor a detailed model supplies missing observations. To find the last useful opportunity for an observation, [work back from the effect and check forward through the participants who can act on it](https://fpf.tools/C.27.RTA:4.4).
 
 #### C.43:4.3 - Construct possible continuations, including conditional future actions
 
@@ -137,7 +147,17 @@ A continuation can contain an immediate action, a planned sequence, a rule that 
 
 A fixed sequence is adequate when relevant future differences do not alter it. A conditional policy is needed when later choices should depend on information not yet available. Replanning after each observation can implement such responsiveness, but a present comparison must also anticipate that future responsiveness when it changes the value of the action chosen now.
 
-Include action that obtains information. Its consequences can be both physical and informational: a trial can produce an item, expose a failure mode, consume capacity and change subsequent choices. Explain which possible observation would change which later action, and whether that action will still be available. This is the constructive connection between exploration and control.
+**How will acting now affect the next choice?** Include actions worth taking for what they could reveal. For each candidate, ask what can happen to the system and what the next decision maker could learn about it in time. For a guarantee over several decisions, repeat the test in §4.2 with the time and means left after acting. Group the possible outcomes by what the participants could tell apart at the next choice. Within each group, can they choose a common next action and still secure the promised result by its deadline? They may switch to another permitted plan as information becomes available. Rule out the first action if it can leave them unable to meet the commitment. A bound can settle the question if it covers both the promised result and its timing. Being able to take another step indefinitely can still leave the goal unreached (C.32.LCA:4.8).
+
+For example, a trial can produce an item, expose a failure mode and consume the capacity needed to correct it. Trace which later choice the trial could improve and whether that option would still be available. Use §4.4 to compare the plans with and without the trial.
+
+**When one participant acts on what another has done, who can tell which action was taken?** Try a rule for each earlier choice. Follow those rules from every possible starting situation through the outcomes they can still produce. At the next decision, bring together all the histories that look alike to the participant who has to act, including histories in which someone else acted differently. That participant needs one response for the whole group. If several participants decide separately, check their rules together ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). Changing an earlier rule can change both the histories that can occur and what each participant can learn from them. Rebuild the affected groups.
+
+For example, one operator must route a load to one of two lines according to a local reading. Another must start just the receiving line. A “ready” signal arrives in both cases. In a diagram the two routes lead to different start commands. With only that signal the second operator cannot choose between them. Identifying the line in the signal could suffice if the signal still refers to the right load and arrives before the start decision.
+
+To decide what to communicate, find which responses the recipient could use across the situations that remain possible. What could the sender distinguish and convey in time? Try the proposed messages as actions in the same comparison. Include any effect of sending them on the rest of the work. A different division of work can also remove the need to communicate.
+
+**Who keeps the choice?** A plan can give the right response every time by always prescribing the same action. If the participant needs discretion, try exercising it after the earlier decisions in the plan. Which responses are still available, and which can the participant recognize as suitable? [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) shows when preserving a choice until that moment takes more information than making every combination available by advance agreement.
 
 Avoid demanding a complete tree of all futures. Begin with contingencies capable of changing the decision, the constraints that protect continuation, and an adequate response to a remaining range of uncertainty. A bounded robust action can be preferable to a costly attempt to identify the exact situation. Conversely, an inexpensive discriminating observation can avoid an unnecessarily restrictive response. The comparison in **C.11.DUA** determines whether further inquiry can earn its burden for this receiving decision.
 
@@ -156,7 +176,7 @@ This distinction changes which interventions are worthwhile and when. Cheap comp
 Value information through the decisions it can improve, together with any separately justified use of the knowledge. For one decision maker with a specified probability model, a fixed finite set of available actions A, integrable utility u, and current information I, the gross instrumental value of a signal Y can be written as:
 
 $$
-\mathbb E_Y\negthinspace\left[\max_{a\in A}\mathbb E[u(a,\theta)\mid I,Y]\right]
+\mathbb E_{Y\mid I}\negthinspace\left[\max_{a\in A}\mathbb E[u(a,\theta)\mid I,Y]\right]
 -\max_{a\in A}\mathbb E[u(a,\theta)\mid I].
 $$
 
@@ -174,7 +194,7 @@ Check what each action needs from a shared machine, specialist, reserve or decis
 
 Choose the organization of decisions where it is unresolved. One rapid feedback response may protect the system while a slower plan is revised. Alternatively, the relevant decisions may need to be made together. Two frequencies in operating records can come from one controller making both decisions. To establish a division of decisions in operation, recover who or what made each decision and the information and interventions it used. In a design, a deadline warrants a proposed split only when the resulting arrangement can meet the requirement and the comparison supports that choice. An analyst may group the fast and slow variables into two layers of a model to investigate their interaction. Establish actual update rates from the implementation and its conditions of use. Use **C.32.LCA** to construct or change the observation, decision and intervention arrangement when those relations are the limiting condition.
 
-At the pumping station a pressure gauge has a **sampling interval** of 100 ms (10 Hz). The regulator’s **command-update period** is 200 ms (5 Hz). The station requires the drive to start slowing within 250 ms **from the pressure crossing the limit to the start of deceleration**. Assume immediate processing and actuation, and keep the pressure above the limit until detected. With samples at 0, 100, 200, … ms and command slots at 0, 200, 400, … ms, a sample usable in the coincident slot gives a wait of at most 200 ms. Move the slots to 80, 280, … ms. A crossing at 1 ms is now sampled at 100 ms and acted on at 280 ms, 279 ms after the crossing. The same two rates support different answers. For the actual installation include transmission, computation and drive response in the bound. An event-triggered trip can act on detection and have a maximum response delay without a fixed command period.
+For example, to see how the timing of observations and commands limits response speed, consider the pumping station. Its pressure gauge has a **sampling interval** of 100 ms (10 Hz). The regulator’s **command-update period** is 200 ms (5 Hz). The station requires the drive to start slowing within 250 ms **from the pressure crossing the limit to the start of deceleration**. Assume immediate processing and actuation and that the pressure stays above the limit until detected. With samples at 0, 100, 200, … ms and command slots at 0, 200, 400, … ms, a sample usable in the coincident slot gives a wait of at most 200 ms. Move the slots to 80, 280, … ms. A crossing at 1 ms is now sampled at 100 ms and acted on at 280 ms, 279 ms after the crossing. The same two rates support different answers. For the actual installation include transmission, computation and drive response in the bound. An event-triggered trip can act on detection and have a maximum response delay without a fixed command period.
 
 A two-second pressure time constant, if supported by a first-order model in this operating mode, describes how the pressure responds to a change in input. To specify settling time, say when the change starts and how close to the final pressure the response must come and stay.
 
@@ -195,6 +215,8 @@ A condition-triggered response depends on a functioning detector and enough capa
 Combine these arrangements where their contributions justify the cost. Specify what continues between updates, which events take precedence when they coincide, and when an update changes the reference used by later work. Neither the word feedback nor the control mantra selects one universal schedule.
 
 Construct the coupling that is required. Keep each contribution's needed timing while relating its preparation, execution and recovery to the other contributions and their shared means.
+
+When the person or agent who needs to notice a change is also keeping another activity going, [derive what to bring to their attention and when](https://fpf.tools/C.44:4). Check which observation can guide the decision to switch while both results remain attainable.
 
 For periodic work, the period says how often an event recurs; its phase says where it occurs relative to a reference. An action at another phase need not wait for the next regular event. Conversely, adding that action must leave the resources and time required for the regular continuation.
 
@@ -233,7 +255,15 @@ The common account makes theories comparable through the questions they answer. 
 
 **Compact improvement, decision and learning cycles.** First establish whether the source prescribes a way, offers an explanatory heuristic or reminds a prepared practitioner of a known way. Relate a prescription to its operations, actual or proposed performance, provision and authority. Use a heuristic to investigate the relationships it explains before selecting an intervention. One performer may supply several control contributions, and several performers may share one. For a functional layer in a control arrangement, identify what its members contribute. An observation layer can supply estimates without setting another controller’s rule. For a claim of supervisory control, identify the reference, limit or rule the supervisor sets and how this can affect the other controller’s action. For a feedback claim, also identify the returned observation and how it can change that setting. B.5.MR compares what models of those decisions specify or leave open.
 
-[Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements) develops the family connections, a sufficient short choice and the returns caused by changed conditions. Use an already adequate method; expand the arrangement where a missing dependency requires it.
+**What can we settle in advance, and what must we decide on the spot?** Work back from the last moment an intervention can still have its effect. Which observations could change the choice by then? Compare making the decisions together with setting a goal, limit or rule in advance and deciding how to meet it locally. For each arrangement, allow time for observation, choice, communication and execution. A joint decision can use information from several sources but may arrive too late. A prior agreement can save that delay. What would the local controller have to know and be able to do for the agreement to work?
+
+Test that division before relying on it. Suppose the same setting reaches the local controller in two situations. With what it can observe locally, can it choose an action that secures the result? Where it cannot tell the situations apart and the actions they need conflict, find out who could tell them apart soon enough to change the setting. Try a different setting or allocation if necessary. For a guarantee, check all the situations still indistinguishable at each choice (§4.2) and the combined effects of the local choices (C.32.LCA:4.4).
+
+**When is new information needed?** While a setting is being revised, compare what the controller could do under each possible update, including a missed update. Look for work that can start now and still leave a way to deliver in every case. For each choice that depends on the update, work back from the time its effect is due, allowing for communication and execution. Which choice needs the information first? If the information might arrive too late, compare making a prior allocation with keeping an alternative available. If a case leaves the full result out of reach, establish what can still proceed and which commitment or goal to reconsider.
+
+If both joint and local decisions work, compare response times, the cost of keeping local rules current and the scope they leave for action. Group functions into layers by what they contribute and identify what each layer supplies to the others (C.30.STRAT:4.2). To explain an existing system, trace which of those connections it actually uses (§4.1.1).
+
+[Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements) applies this comparison to current work, the rule for choosing an action and the evidence for changing that rule. One contribution can change while the others still serve their purpose.
 
 **Control engineering.** A state-space model specifies how state changes with input and disturbance and how observations depend on state. An estimator supplies a decision-relevant account from observations and applied inputs. A controller selects input; constraints and continuation conditions determine which choices remain permissible. Linear dynamics, bounded disturbances and a specified observation model can support set-based state reconstruction and robust feasibility calculations. These assumptions make a technical construction possible; they leave goal legitimacy, unknown mechanisms and unmodeled interference outside that construction.
 
@@ -333,6 +363,8 @@ To explain how an existing control arrangement can behave, recover the installed
 **Assess the situation → construct possible continuations → compare and choose → realize the action → examine what happened → revise the continuation.**
 
 Each phrase recalls a relation developed above. Assessment is sufficient relative to the choice. Alternatives include future conditional actions. Comparison includes the consequences and means of the whole continuation. Realization connects a decision to a change in the subject. Examination supplies evidence for the next use. Revision follows the dependency whose basis changed.
+
+If the plan works while a particular team is in place, what enables its members to act together? Which options can each still choose? What makes their choices fit? When someone else takes over, follow that dependence through what the successors learn, change and pass on ([C.36:4](https://fpf.tools/C.36:4)). Bring the actual possibilities for cooperation back to the assessment of the situation. Reconsider the plan if a contribution can no longer be obtained in time.
 
 When offering advice is one possible intervention, ask what following it would make possible, whose work it would require or displace, and when the recipient could use it. If you still need to decide whether that work is worthwhile or when to suggest it, use **C.11.DUA** with §4.3–4.4.
 

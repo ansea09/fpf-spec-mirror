@@ -6,12 +6,12 @@ section_id: "C.39.MC:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__010_consequences.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:9 — Consequences"
-line_start: 90806
-line_end: 90811
+line_start: 91562
+line_end: 91567
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

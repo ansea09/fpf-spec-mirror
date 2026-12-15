@@ -6,12 +6,12 @@ section_id: "A.15.8:5"
 section_title: "Precision restoration"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__006_precision-restoration.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:5 — Precision restoration"
-line_start: 33297
-line_end: 33313
+line_start: 33453
+line_end: 33469
 dependencies:
   - "A.1"
   - "A.10"
@@ -47,7 +47,7 @@ Recover the object or relation before relying on the umbrella word.
 | --- | --- | --- |
 | *extended performer* | For a service design, establish which contributions would let it operate and under what conditions they can work together. For actual Work, establish the performer Systems and claims of assignment or attribution under their governing rules. For a WorkPlan, identify its intended performers in the declaration-local plan content. In each use, distinguish the supporting Systems and relations on which the result depends. | Coupled things form one System, Agent, mind, performer, or capability holder. |
 | *attention* | Identify the observation, sensing, selection, prioritization, monitoring, search, checking, or capability claim on which the proposed service, specified Work or current WorkPlan depends. | One scalar resource or mechanism is shared by a person, model, robot, organization, and collective. |
-| *memory* | Recover the holder capability, internal state, model state, record or episteme, persistent runtime state, cultural-continuation claim, or retrieval, update, and forgetting relation that is current. | Storage, retrieval, capability, knowledge, model state, and cultural continuation are one value. |
+| *memory* | For recall and remembering to act, start at §4.2.1. Recover the holder capability, internal state, model state, record or episteme, persistent runtime state, cultural-continuation claim, or retrieval, update, and forgetting relation that is current. | Storage, retrieval, capability, knowledge, model state, and cultural continuation are one value. |
 | *computation* | Recover the operation, Method, performed Work, performing System, inputs, outputs, and resource relation when each is current. | A model, calculator, or service performs the containing Work merely because it computes. |
 | *checking* | Recover the observation, monitoring, evaluation, verification, validation, assurance, or decision and its separately governed result. Identify dated Work only when that occurrence is part of the claim. | A checklist or score performs checking, supplies authority, or proves fitness. |
 | *work state* | Recover the minimum world-side states, claims, intermediate results, commitments, configuration values, bearers, carriers, update/use relations, and currentness conditions needed for the named continuation. | A record is identical to world state, or persistence proves resumability. |

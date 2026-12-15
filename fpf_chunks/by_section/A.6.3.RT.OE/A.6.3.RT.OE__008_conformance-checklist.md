@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__008_conformance-checklist.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:7 — Conformance Checklist"
-line_start: 20300
-line_end: 20309
+line_start: 20340
+line_end: 20350
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -33,4 +33,5 @@ keywords:
 - **CC-RT.OE-5 - Executable use.** The intended operation can be followed, or the missing contribution and its consequence are identified.
 - **CC-RT.OE-6 - Result status.** A newly obtained subject result retains its construction or argument.
 - **CC-RT.OE-7 - Useful return.** The expression and necessary qualifications support the next use.
+- **CC-RT.OE-8 - Line of reasoning.** Where the route matters, the intended operations and their grounds can be recovered on the same structure. Legitimate alternatives remain open. A proposed reconstruction can be distinguished from evidence of what someone actually did.
 

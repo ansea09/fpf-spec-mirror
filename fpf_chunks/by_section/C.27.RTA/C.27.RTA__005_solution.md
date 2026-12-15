@@ -1,0 +1,121 @@
+---
+chunk_kind: "child"
+pattern_id: "C.27.RTA"
+pattern_title: "Relate the Timing of Work across a System and Its Creators"
+section_id: "C.27.RTA:4"
+section_title: "Solution"
+source_path: "FPF-Spec.md"
+output_path: "by_section/C.27.RTA/C.27.RTA__005_solution.md"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+heading_path:
+  - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
+  - "C.27.RTA:4 — Solution"
+line_start: 71617
+line_end: 71702
+dependencies:
+  - "A.1.STM"
+  - "A.15.8"
+  - "A.22.CGUS"
+  - "A.6.P.RI"
+  - "C.27.TA"
+  - "C.39"
+  - "C.43"
+  - "E.18.NET"
+keywords:
+  - "anticipation"
+  - "creation and development time"
+  - "creator network"
+  - "delayed observation"
+  - "methodological time"
+  - "operating time"
+  - "prospective memory"
+  - "system in use"
+  - "temporal reference"
+---
+
+### C.27.RTA:4 - Solution
+
+**When reconstructing what happened.** *Whose work am I considering and what is it to achieve in use? → If this depends on a creator, what must they already be able to do? → Which episode is described, from whose position and relative to what time? → What had happened by then and who could know it? → What did I conclude only later? → Where should I signal the change of time or viewpoint? → Back at the system in use, what difference does this make?*
+
+**When preparing to act.** *What effect am I coming back for? → Given what I know, what could still be happening? → What can I do in time that leaves a way to finish in every case I still cannot tell apart? If we decide separately, can our ways of choosing work together? → If I cannot, what must I be able to tell apart, and by when? → What can I anticipate or prepare, what must I still observe and who will notice it? → Even if I know what is happening, is it time to act? → How will I recover what I decided and whether it still stands? → What will I do, how will I check the effect, what else should I revisit and when can I stop responding?*
+
+#### C.27.RTA:4.1 - Find the work whose timing matters
+
+Start with a system in use. Which capability matters at the time of use? Follow the work that gives it that capability. When that work in turn depends on developing a creator or its method, follow the same question to the creator (A.1.STM, E.18.NET). On returning, show how the capability became available to the next participant. Distinguish what the creator can already do from what it may learn by doing the work.
+
+**Which work does the time refer to?** In *operating time*, follow the system as it works in its environment. In *creation and development time*, follow the work that brings that system into being or changes it. In *methodological time*, follow the creation and development of the creators themselves, including how they acquire their methods. Ask the same question again for a creator when you need to establish where its capability comes from.
+
+One operation can be part of a creator's own functioning and part of the creation of another system. The date, duration and grammatical tense can all stay the same when you switch between these accounts. Conversely, you can change from the user's viewpoint to the creator's and still be discussing the very same operation in use. Establish which capability has to be available for which particular operation. Following that dependency back from future use to an earlier choice does not reverse the order of events.
+
+Keep the same occurrence identifiable when its role changes. To tell a repeated activity from another description of the same episode, recover the participants, what changed, the relevant interval and what connects the records (A.15.1). Establish order only where you can. A shared date permits both overlap and succession. A required order of operations need not be the order in which their reports arrive.
+
+#### C.27.RTA:4.2 - Recover the position from which time is expressed
+
+Find the event or state, who is speaking or recording it, whose experience or judgement is being described and who will use the account. For a relative expression such as “our next shift”, recover **whose position** gives the words their reference (A.6.P.RI). Locate the time of speaking or recording and the time from which the episode is viewed. These can differ from one another and from the time of reading. For a prediction, keep the occasion of making it separate from the period it describes.
+
+**Read what the form contributes.** Use tense, aspect, adverbs, reported speech and the surrounding account together. Try continuing from the preceding viewpoint. What would “already”, “still” or “next” refer to? Try the viewpoint of the person being reported. Does a later sentence silently keep that person's “now”? Follow each reading until the account restores the earlier position or another one becomes necessary.
+
+For example, “At noon the engineer said the pump was running” can report operation at noon. The past tense alone does not establish that the pump had stopped before the engineer spoke. “By the time we received the report, the pump had stopped” gives a different point of reference. It still leaves open what the engineer knew at noon. Suppose the engineer recorded the observation at noon and the operator first received it at 12:10. Could the operator have relied on that report at 12:05? Receipt after the choice rules that out. The operator may still have had an independent observation.
+
+**Whose words continue across the break?** If the boundary of a quotation or report is missing, put it first before the disputed sentence and then after it. Keep the words and the events fixed. Work out which date, observation or decision follows under each reading. Where they differ, look for evidence of authorship and timing. Preserve both possibilities if you cannot tell.
+
+For example, a supervisor forwards a method developer's Monday note to the production team on Tuesday. Everyone uses the same local time. The recipient cannot see where the note ends and the supervisor's comments begin.
+
+> Monday, from the developer. The crew is checking the first batch. We expect to be able to switch tomorrow.
+
+If the last sentence continues the note, the developer reports that the group expects to be able to switch on Tuesday. If the supervisor added it on Tuesday, the same words concern Wednesday. Check the original note for who wrote the sentence and establish who “we” refers to. A forecast of readiness leaves open the decision to switch. For the team deciding whether to switch, the outcome of the check and the authority to proceed are separate questions.
+
+Now keep the developer's Monday report fixed and change the language. “The developer said the crew **was checking** the first batch” and «Разработчик сообщил, что смена **проверяет** первую партию» can both describe a check in progress when the developer spoke. The Russian verb is in the present tense. The English verb is in the past. Change the report to “**had checked**” or «**проверила**» and it can place the completed check before the report. Completion still leaves the outcome open.
+
+When returning to the work, restore **who now has to act** and what they have learned since the report. Mark the end of the other person's account if readers might otherwise carry that person's “now” or knowledge into this choice.
+
+**Separate four repairs.** An omitted time may be recoverable from the event referred to. A phrase such as “recently” can have a clear point of reference and a vague boundary. A decision may need a validity rule that ordinary usage cannot supply. Even with that rule, the time of the last observation or of its arrival can be missing. Recover the reference, establish the boundary needed for the task, obtain the fact or establish timely access, according to what changes the inference. Stop refining the interval if the answer holds throughout it.
+
+To express the change, show whose time matters **before** the first inference that uses it. For example, “As the designer knew then” needs grounds for the designer's knowledge. “According to the record then available to the designer” says less. “We learned later” separates the later finding. “During that same operation, consider the team developing the method” changes the work under consideration without moving the date. In each case, mark the return when carrying the new viewpoint forward would distort the next inference (A.6.3.NAR:4.3.1).
+
+#### C.27.RTA:4.3 - Reconstruct what could guide the choice
+
+At each choice, separate what happened from the production of evidence, access to it, recognition of its significance and use in the decision. A record may support one of these without the others. If clocks differ, use a justified conversion or an order you can establish from the events themselves. Keep any uncertainty that could reverse the answer.
+
+Put aside what became known only later. For the participant in question, which courses of events still fit the evidence available by then? Include delay, silence or a stale report where possible. Silence rules out an event only to the extent that the event would have produced a detectable sign by that time. Which earlier observations, actions and agreements could the participant still recover and use before deciding? Different histories can leave the same usable evidence. Allow time to find and interpret a record, including when an AI agent resumes with a new context. Check what the participant could infer with the methods, help and time then available. A reconstruction that shows what they *could* have concluded leaves open what they *did* conclude.
+
+For your own earlier reasoning, first ask which question you are answering. To establish what happened, consult the best evidence you now have. To establish what you previously thought, compare what you can recall before seeing the record with what you recorded or did then. If you have already seen the record, allow for its influence on what comes to mind. A sound answer worked out afresh is useful but does not establish what you remembered (A.15.8:4.2.1). Keep the earlier judgement available when correcting it.
+
+#### C.27.RTA:4.4 - Work back from the effect, then forward with the evidence
+
+**When is action still useful?** Find the latest opportunities to produce the effect. When does the participant have to commit to one alternative? Work common to several alternatives may start before the choice. A reservation or an instruction can also rule out an alternative before work starts. Allow for preparation, execution, transmission, uptake and the response of the system. Subtract durations along a single sequence only where the steps really have to follow one another. For work that can overlap, share a resource or recur, trace the actual dependencies and feasible combinations (A.22.CGUS). There can be several separate opportunities. Establish whether acting at the boundary still works.
+
+**What must I distinguish by then?** For a guarantee, start with the evidence the participant can still use at a choice (§4.3). Can the participant make one choice in time that works for **all the cases still indistinguishable to them** and leaves a way to finish? After that choice, repeat the inquiry for every possible next observation, including no report where that is possible. Keep the effects of earlier choices on what can be observed. Check that the participant can find and apply the rule in time (C.43:4.2). Planning separately for each completed history can give them advance knowledge of the outcome.
+
+**If you cannot find a way, check feasibility and access separately.** Suppose you knew in advance which case would occur. Keep the actual means, authority and durations. If even then the action would come too late, change the means, timing or intended effect. A plan for each known case establishes only that much. Restore the limits on what each participant can know.
+
+- **One participant chooses.** Look for cases that still look alike at the choice but admit no common action with suitable continuations. Even if every pair shares an action, the whole group may share none. Which observation would divide the group so that each resulting group permits a common choice?
+- **Several participants choose separately.** For each case, find the combinations of actions that would work. Can you pick one combination per case so that each participant takes the same action wherever **that participant** cannot tell the cases apart? Satisfy these connections for everyone at once ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). Each participant's action may fit some successful combination in every case yet the separate rules may be incompatible. At later choices include what earlier actions change about what each participant can learn.
+
+If a distinction is missing, who can obtain, recognize and use it soon enough? Include the time to communicate it. Try an earlier sign, prepare an option that keeps alternatives open, move a decision to a participant with access or change the promised result. If a rule exists but takes too long to work out, try preparing it in advance.
+
+If the task allows risk, compare the consequences of the alternatives under uncertainty (C.11). Include the cost of a mistaken forecast. To decide how much evidence to obtain before advising someone, use C.11.DUA.
+
+**Look forward again.** Start before the distinguishing observation. Can someone actually arrange it then, with the capability available at that point? Follow the result through each recipient to the effect in use. A capability due to be developed later cannot justify the first step that would create it. If a missing capability is the difficulty, work on the creator or the method (C.39).
+
+#### C.27.RTA:4.5 - Decide what to prepare and what to remember
+
+You may need to imagine possible futures, forecast which are likely, prepare for an event or remember to act on an earlier decision. Try changing one of these contributions while keeping the others available.
+
+- **Explore possibilities.** Simulate the effects of different actions, including how they change what you can learn next. Test the assumptions before treating an imagined course of events as a prediction.
+- **Predict and prepare.** Say what you expect to observe, when and under what action. A discrepancy can prompt a change in the prediction or an investigation of the observation. You can prepare in advance for several outcomes without predicting which one will occur.
+- **Remember.** Even when only one outcome is possible, you can miss the occasion to act. Before settling on a plan, ask what it could leave out even if you carried it through ([C.39.QR:4.6](https://fpf.tools/C.39.QR:4.6)). Decide what you will need to recover. What will you actually encounter during the other work, and how will it bring you back to the decision in time? If a report might never arrive, arrange an earlier check while another option remains. On returning, recover the decision, check for amendment, fulfilment or cancellation and determine what is still to be done. A newly recognized opportunity can call for action without any previous intention (A.15.11).
+- **Check the contribution.** Keep the circumstances fixed and change the earlier intention. Then vary when the cue becomes accessible, keeping the intention, the events and the opportunity to act fixed. If someone notices the cue and still misses the opportunity, check whether there was time to recover the intention and act. Try a direct reminder while time remains. Check separately what the person or AI agent retained, what a record or service supplied, who recognized the occasion and what changed in the work (A.15.8:4.2.1).
+
+**What does the agent expect from its own action and how does it use that expectation?** To explain a response or decide how to change the work, compare ways of acting that fit what you observed. Where could you tell them apart? Before the result arrives, look for a change in readiness, in what the participant watches or in when they start preparing. Once it arrives, check how they interpret and respond to it.
+
+1. **Follow the action.** What did the agent do? Who received the command or a signal derived from it? Keep the action and external observations fixed. Vary access to that signal. If preparation changes, both a fixed response to the command and a prediction of its effects may still explain the change.
+2. **Separate the forecast from the command.** With the same command, intention and external evidence, vary the forecast of what the command will cause or when that effect is expected. Look for a forecast under which the rival explanations predict different preparation or different responses to the same feedback. If preparation stays the same, follow the response in step 4. Then test separately what happens without access to the model that produces the forecast. Can another source supply it? If feasible, supply the forecast directly and see what that restores.
+3. **Separate the intention from its record.** At the same forecast, first keep the intention in force and vary access to its record. Separately change or cancel the intention and make that change known. Who still prepares, who acts and who stops? Losing the record can impair recall while leaving the work to be done.
+4. **Follow the actual feedback.** Compare a match with a mismatch. With the same incoming signal, vary the expected effect of the same command. Does this change what the participant attributes to their own action, what they detect or how they respond? Two participants can prepare alike and use the prediction differently on receipt.
+5. **Follow a discrepancy forward.** Who can detect the difference between what was predicted and what happened? At the next opportunity, look separately for a revised estimate of the present state, a change in how effects are predicted, a different time to prepare, a new action or a revised intention. Test the explanation by asking where else that particular change would matter.
+
+For example, an AI agent requests a result. Two seconds after the request, the agent starts preparing for the reply. One rule starts preparation two seconds after every request. Another starts one second before the predicted reply, currently expected after three seconds. Both rules can fail if the agent loses the signal that it sent the request. Replay the same request with the same intention and no reply for at least six seconds. Change only the forecast from three to five seconds. The first rule still gives two seconds. The second now gives four. Observe when preparation starts. If replies begin arriving earlier in service, the fixed delay may need shortening. With the second rule, first check whether the forecast has changed and reaches the agent in time.
+
+The general test is to vary what the rival explanations say should make a difference, at the point where they predict different results. To locate the capability, trace who produced and used the prediction. A service may schedule the preparation while the neural model never receives the forecast. For a person, vary the timing they have learned to expect and check for preparation before the event. To test a proposed internal mechanism, trace the command, the signal derived from it, the predicted effect, the feedback received and what the comparison changes. Behaviour alone may leave the neural mechanism open. If the alternatives still make the same observable predictions, keep both open. You may still be able to choose an arrangement that works under either.
+

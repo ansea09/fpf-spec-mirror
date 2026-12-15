@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:0 — Use this when"
-line_start: 136579
-line_end: 136616
+line_start: 137590
+line_end: 137629
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -35,6 +35,8 @@ keywords:
 ### F.19:0 - Use this when
 
 Use `F.19` when a bounded piece of technical prose is hard to use or when a reader can follow it clearly and still answer a different question from the one the work calls for.
+
+**Where could I carry on reading in the same way and go wrong?** Follow the reasoning before polishing the words. Has the author changed the whole under consideration, what its model specifies, the range of cases, the branch, or the relation to follow? If the text teaches how to think, could someone get the right result yet miss the intended operation? An instruction may have selected the very object or operation the reader was to find. Use [Tracking structural coordinates in reasoning, C.39:4.3.5](https://fpf.tools/C.39:4.3.5) to locate the first affected operation or inference, recover the operation and decide what needs marking. An abrupt change can already be clear.
 
 The sentence may be grammatical and every isolated statement may be true, yet the reader still has to invent a missing operand, accept an implausible relation, guess what a pronoun or relational noun refers to, interpret a list with no stated purpose, or wait through caveats and ornament before reaching the governing message.
 

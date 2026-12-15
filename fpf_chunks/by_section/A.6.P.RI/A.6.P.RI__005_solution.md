@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__005_solution.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:4 — Solution"
-line_start: 21634
-line_end: 21692
+line_start: 21722
+line_end: 21780
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -70,7 +70,7 @@ If the interpretation or action depends on the recipient's position, establish h
 
 Then interpret the account or derive the instruction under the purpose selected in §4.3. Recompute relative descriptions when necessary. When a message is only being quoted, preserve its original attribution rather than making the quoting recipient its speaker.
 
-Before acting, retain the receiving work's requirements for authority, capability and resources. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method.
+Before acting, retain the receiving work's requirements for authority, capability and resources. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method. Even after you establish which occasion “then” refers to, you may need to reconstruct [what the participant could know and still do at that time](https://fpf.tools/C.27.RTA:4.3).
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 

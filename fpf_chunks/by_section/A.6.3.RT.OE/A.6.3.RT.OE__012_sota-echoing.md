@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__012_sota-echoing.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:11 — SoTA-Echoing"
-line_start: 20335
-line_end: 20360
+line_start: 20376
+line_end: 20405
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -47,6 +47,10 @@ Choose those additional cues when locating that relation is the current difficul
 David Kirsh's [analysis of external representations in problem solving](https://link.springer.com/article/10.1007/s00146-010-0272-8) supports making operations possible through external arrangements; Shipman and Marshall's [analysis of premature formality](https://people.engr.tamu.edu/shipman/formality-paper/harmful.html) supports allowing structure to develop with the work. These are conceptual and historical grounds for the construction, not comparative efficacy evidence for the tables.
 
 The sufficient existing log remains the lower-burden alternative when it already supports the same operation.
+
+For §4.3.1, the [RDF distinction between a graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) and [Rendel and Ostermann on printing and parsing](https://www.informatik.uni-marburg.de/~rendel/unparse/rendel10invertible.pdf) support comparing what can be reconstructed with what was expressed. [From Graph to Text and Back (2026)](https://aclanthology.org/2026.acl-industry.140/) uses graph recovery as a check on generated accounts. To explain a method, also try different operations on that same graph. The example uses [backward induction](https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_lecture_2_refinements.pdf#page=9) under perfect information.
+
+[Recent Trends in Inverse Rendering (2026)](https://doi.org/10.1111/cgf.70592) discusses different scenes consistent with a single image and the use of additional observations. [eRST](https://aclanthology.org/2025.cl-1.3/) and [DM Doppelgangers (2026)](https://aclanthology.org/2026.codi-1.6/) distinguish discourse relations from explicit or inferred ways to signal them. Across these practices ask which readings a form permits and what would distinguish them. The means of distinguishing them differ. A syntax rule can settle a grouping. To establish what lies behind an occluding surface you may need another observation. For a reader's actual use, check what the reader could recover under the conditions of that use (C.2.8).
 
 These are conceptual and practice-specific sources for the chosen construction, with the common sequence developed by synthesis. Reopen the choice when an available expression supports the same operation with less preparation, a local repair fails because notation rules are inadequate, or use reveals a consequential relation that the current expression hides.
 

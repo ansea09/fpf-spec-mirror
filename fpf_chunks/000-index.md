@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `c99c545ccf1c7bf3533be1189b6a61bf9458befa`
+Commit SHA: `7b1cfa187ad55cf6bb5b61606d10d23748367816`
 
 Chunking method: `pattern-aware`
 
-Patterns: `410`
+Patterns: `412`
 
 ## Patterns
 
@@ -224,6 +224,7 @@ Patterns: `410`
 - [C.26.3 — Viability-Envelope Boundary Regulation](by_pattern/C.26.3.md)
 - [C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change](by_pattern/C.27.md)
 - [C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness](by_pattern/C.27.TA.md)
+- [C.27.RTA — Relate the Timing of Work across a System and Its Creators](by_pattern/C.27.RTA.md)
 - [C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability](by_pattern/C.28.md)
 - [C.28.CM — Construct and Challenge a Causal Model](by_pattern/C.28.CM.md)
 - [C.28.MR — Derive an Intervention Consequence by Mechanism Replacement](by_pattern/C.28.MR.md)
@@ -303,6 +304,7 @@ Patterns: `410`
 - [C.41.QC — Qualify Checklist Criteria and Checking Means](by_pattern/C.41.QC.md)
 - [C.42 — Reduce Work While Preserving the Needed Result](by_pattern/C.42.md)
 - [C.43 — Connect Observation, Choice and Action in Control](by_pattern/C.43.md)
+- [C.44 — Engineer Attention Control for Work with Multiple Demands](by_pattern/C.44.md)
 - [C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action](by_pattern/C.36.P.md)
 - [C.36.RP — Sustain and Renew Shared Ways of Working](by_pattern/C.36.RP.md)
 - [C.36.MC — Qualify and Develop a Method Culture](by_pattern/C.36.MC.md)

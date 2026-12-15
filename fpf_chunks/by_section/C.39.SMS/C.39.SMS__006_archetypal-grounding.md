@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "c99c545ccf1c7bf3533be1189b6a61bf9458befa"
+commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 88513
-line_end: 88554
+line_start: 89241
+line_end: 89288
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -60,9 +60,15 @@ This principle yields two design mantras. **Given the plan**, where could the av
 
 The connection gives the designer an additional choice. A change of plan that leaves a common command available can take the place of a more discriminating observation if the revised plan still serves the purpose. Here the plan fixes the intended result for the next action. A method for assessing observations supplies the remaining sets of possible states. A method for designing actions supplies the commands that work in each state. Check all the states left possible by one observation together. Even when every pair of states shares a command, there may be no command common to all of them. For a longer guarantee, exclude a command now if any of its possible outcomes would leave the controller unable to secure the remaining result with the information it would then have (C.32.LCA:4.8). C.43:4.9 develops the encompassing control reasoning. CAD.5:4.6–4.8 develops this design question.
 
+**Testing the two reminders in this example.** Suppose two states are possible. Did the old rule need the observation to select its command? If that observation is lost, can the controller still secure the result? One command may work in both states even if the old rule chose a different command for each. If no such command exists, look again at what else the controller could observe or change in time. Try shortening both mantras to “Check the signal, then choose a command.” It is possible to follow those words and miss the option of changing the plan to make that signal unnecessary. “Which possibilities still fit this signal? Which command works in all of them? Could I change the plan so one would?” restores that choice. To recover the other direction, ask “Which possibilities would the plan force me to tell apart, and by when?” The designer can start from either end.
+
 **Example of reuse across syntheses.** Return to the community in §5.1. The choice is now a technique. Which tasks could the practitioner receive once the specialist stops routing the work? Some may previously have gone only to other teams. Group the possible tasks by everything the practitioner can obtain and use in time under the proposed arrangement, including the results of their own observations. Identical requests can still be distinguishable by then. For each group, check first that every task is manageable, then whether one available technique will work throughout. If so, make sure the practitioner can identify and use it in time. Where individually manageable tasks still call for incompatible choices, find out how the practitioner could distinguish them or who could retain that part of the decision.
 
 The same argument now identifies when agents need more information to make a guaranteed choice independently, given the actions open to them. Control theory supplies the effects of commands. Practitioners must establish what each technique can achieve on the tasks in question. To explain how a community came to retain or lose the ability to choose, investigate actual opportunities to choose, transmission and selection across the population (C.36). The argument about independent choice can identify which part of the practice to investigate.
+
+**Continue the example with several practitioners.** Suppose two pairs of teams coordinate in different ways. Each pair works well together. Can the teams exchange partners freely? Keep what each team learned fixed and change which teams can be paired. [C.36:4](https://fpf.tools/C.36:4) shows how to recover the combinations the practice can produce. For a combination that fails, which local choices would we have to forbid, and which useful collaborations would we lose? [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) gives that argument. If success depends on identifying the partner’s choice, change when that information arrives. [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) lets the designer derive what can remain open until then. If one participant now chooses for the others, return to the practice. Where will the others still get to learn that choice?
+
+**Back to synthesis.** The inference worth sharing here concerns which combinations remain possible after a change. The history of who acquired what and the means of coordinating action supply different premises. A new account of who taught the teams can revise the history without changing which actions work together. A new way to combine contributions can change the design before anyone has adopted it. Keep both ways into the reasoning.
 
 **Example of the limit of synthesis.** An operations manager can supply a strategist with the feasible combinations of commitments. If this is all the strategist needs from operations, that transfer finishes the contribution. The grounds for valuing one future above another still belong to strategy (OPS.23:4, STR.18:4). Use a shared result directly when each specialist can make the remaining choices independently (§4.5).
 
