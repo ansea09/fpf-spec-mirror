@@ -6,12 +6,12 @@ section_id: "C.18.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 64617
-line_end: 64620
+line_start: 64651
+line_end: 64654
 dependencies:
   - "C.16"
   - "C.17"

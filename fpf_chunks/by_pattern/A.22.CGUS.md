@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.CGUS.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
-line_start: 42637
-line_end: 43004
+line_start: 42657
+line_end: 43024
 dependencies:
   - "A.10"
   - "A.15"

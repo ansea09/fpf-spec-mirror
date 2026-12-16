@@ -6,12 +6,12 @@ section_id: "C.41.UA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:4 — Solution"
-line_start: 96473
-line_end: 96512
+line_start: 96703
+line_end: 96744
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -28,15 +28,17 @@ A.15.10 supplies changed-premise recovery. The operation here uses that boundary
 
 #### C.41.UA:4.1 - Bind the question to this subject and occasion
 
-Identify what is being checked, which description or criterion applies, and the relevant time or condition. If every admissible reading warrants the same action on sufficient grounds, give that answer. Resolve any difference that still affects the work, including an order to identify the exact subject. A file name can refer to a different edition; “the cards” can refer to another box.
+Identify what is being checked, which description or criterion applies, and the relevant time or condition. If the question is what to do, can you justify the same action under every interpretation the evidence leaves open? If so, recommend it. If the question is what happened, give only the facts the evidence settles. Different events can call for the same action. Resolve any difference that still affects the work, including an order to identify the exact subject. A file name can refer to a different edition; “the cards” can refer to another box.
 
 Recover prior answers or competent results that might already settle the question. Administrative claim-checking Methods supply useful distinctions; apply the competent examination for the present domain. Record-maintenance Methods supply record-use distinctions when the answer is retained for later reliance. Decide whether the subject, criterion, observation and conditions supporting those results still apply. When those grounds still apply, the earlier result can answer the subject question now. If the terms also require a fresh check, a particular participant's own observation or an independent assessment, establish that work under the stated conditions.
 
 After an interruption, recover what the checks were to support and whether that work is still due. Resume the first unfinished operation that can change the remaining work, with the content already established. A marker at card seven helps only if the next person knows which cards were compared, with which description, and what remains unresolved. Reconsider any changed subject or basis before resuming. Retain only the context needed for that continuation; a position marker is neither a completed answer nor proof that earlier grounds still apply.
 
-Use a position cue alone when the performer can already recover the question, basis and unfinished work unambiguously. Otherwise retain the missing content alongside it. Compare the effort of recovering adequate prior grounds with obtaining a fresh observation. Observe again when the earlier basis no longer applies, or when recovering it would cost more than obtaining adequate current grounds. A new observation can also be the commissioned work even when the earlier answer is sufficient. When only the answer is due and that answer is established, return it.
+Use a position cue alone when the performer can already recover the question, basis and unfinished work unambiguously. Otherwise retain the missing content alongside it. Compare the effort of recovering adequate prior grounds with obtaining a fresh observation. If the question concerns the present state, observe again when the earlier basis no longer applies or when recovering it would cost more than an adequate new observation. To recover what happened then, seek evidence of that occasion (A.15.8:4.2.1). A new observation can also be the commissioned work even when the earlier answer is sufficient. When only the answer is due and that answer is established, return it.
 
 A changed description can settle a new comparison immediately. It does not automatically make all prior facts unknown. A changed subject can instead remove the basis for a current answer while leaving the historical answer intact.
+
+**What if you kept only the answer?** Recover the question asked then and the rule used to answer it. What did that answer rule out? Find one way the subject could have earned the recorded answer. Try changing a fact that matters to today's question while keeping the old answer and the other known facts the same. If that changes today's answer, look for the missing observation. If you can show why today's answer is the same in every remaining case, you can use it without recovering every detail. This inference depends on the earlier check being sound. If you only know which box someone ticked, you may have evidence of their report alone.
 
 Keep evidence of effort and evidence of the intended result separate. A packer's report of two hours spent preparing cards does not settle their count or wording; inspect or reuse grounds for those conditions. The result described in a report is also distinct from the report's own completion.
 

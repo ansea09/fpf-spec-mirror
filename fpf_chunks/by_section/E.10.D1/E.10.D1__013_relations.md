@@ -6,12 +6,12 @@ section_id: "E.10.D1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D1/E.10.D1__013_relations.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
   - "E.10.D1:12 — Relations"
-line_start: 111287
-line_end: 111300
+line_start: 111585
+line_end: 111598
 dependencies:
   - "A.1.1"
   - "A.2.6"

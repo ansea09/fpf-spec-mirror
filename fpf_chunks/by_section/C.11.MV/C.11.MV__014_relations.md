@@ -6,12 +6,12 @@ section_id: "C.11.MV:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__014_relations.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:12 — Relations"
-line_start: 61413
-line_end: 61421
+line_start: 61441
+line_end: 61449
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"

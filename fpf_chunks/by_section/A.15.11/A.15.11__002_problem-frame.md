@@ -6,12 +6,12 @@ section_id: "A.15.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__002_problem-frame.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:1 — Problem frame"
-line_start: 34385
-line_end: 34398
+line_start: 34405
+line_end: 34418
 dependencies:
   - "A.15"
   - "A.15.7"

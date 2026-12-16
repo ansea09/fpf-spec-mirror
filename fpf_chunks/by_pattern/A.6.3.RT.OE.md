@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
-line_start: 20051
-line_end: 20420
+line_start: 20057
+line_end: 20434
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -154,7 +154,9 @@ At a change of branch, try carrying forward an assumption peculiar to the previo
 
 **Choose what the expression will do at that place.** Show which participant, value or earlier choice stays the same. Show what now varies, who can vary it and how long that freedom lasts. If the operation changes, make its starting point and direction recoverable. If the grounds change, supply the new grounds or leave the question open. An extra marker helps when the needed relation is already available but the change is easy to miss. Omit it when the expression and the conventions already show the turn in time.
 
-**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Set aside what the person could consult or interpret only later. Which different situations would still look alike then? Could the same operation serve them all and leave a way to finish? If so, you can postpone the distinction provided you keep what you will need to make it later. Otherwise, work back from [the last opportunity to choose](https://fpf.tools/C.27.RTA:4.4). Where could the person first recover the distinction from this expression? Move an available clue forward, give access to an earlier source or change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use the clue. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
+**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Set aside what the person could consult or interpret only later. Which situations would still look alike then? To guarantee completion, try an action the person can take in all of them. At the next choice, group the possible situations by what the person can tell then. Include earlier observations only if the person can still use them. For each group, find one action that works for the whole group. The actions can differ between groups. Repeat the comparison at each choice, including any branches that become indistinguishable again. If a later choice fails, try changing an earlier action. You can postpone a distinction if you still have a way to finish and can recover the distinction by the time you need it.
+
+If the distinction would come too late, work back from [the last opportunity to choose](https://fpf.tools/C.27.RTA:4.4). Where could the person first recover the distinction from this expression? Move an available clue forward, give access to an earlier source or change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use the clue. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
 
 | Form | What could disappear or slip into the reading? | How to construct and read back the expression |
 | --- | --- | --- |
@@ -164,7 +166,13 @@ At a change of branch, try carrying forward an assumption peculiar to the previo
 
 **Would another view settle it?** If two different histories give exactly the same record, applying the same rule to that record alone will give the same new view for both. Rearranging it may make a relation easy to see or a calculation affordable. To tell those histories apart, go back to a source that retained the difference or obtain another observation. Ask what connects the new evidence to the same subject at the relevant time. If you had to invent a missing step, test it as a proposed method. Its success alone cannot tell you how the earlier answer was obtained.
 
-**Example of preserving the graph while losing the reasoning.** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each person strictly ranks the distinct outcomes. To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose everyone will choose the outcome they prefer at each decision, taking the later choices into account. Begin at the last decisions. At each one, retain the outcome preferred there by the person choosing there. Carry those outcomes back to the preceding decision and compare them by *that* person's preferences. Continue to the root. A serial record can preserve every branch and outcome while omitting who chooses at each decision. Drawing the tree again cannot supply that information. If it is present, writing “Work back from the last choices. At each fork use the preferences of whoever chooses there” can be enough to expose the operation. If the players cannot tell which fork they have reached, the rule might prescribe different choices where they cannot distinguish the two situations. Check the information available before using the rule.
+**Example of preserving the graph while losing the reasoning.** A finite decision tree shows which choices can follow which. Each fork belongs to one decision maker who knows the branch reached. There are no chance events. All preferences are known and each person strictly ranks the distinct outcomes.
+
+To trace a recorded performance, follow the choices forward from the root. To recommend the first choice, suppose each person will choose the alternative with the outcome they prefer, taking subsequent choices into account. What outcome could the first decision maker expect on a branch they passed over? The record of the performance can leave that question open even when it shows exactly the choice you would recommend.
+
+Where can you already compare the outcomes? At the last decisions. At each one, carry the outcome preferred by the person choosing there back to the preceding fork. Once you have an outcome for each alternative at that fork, compare them using *that* decision maker’s preferences. Continue to the root. If several choices give the preferred outcome, keep them all when the question calls for all the choices.
+
+A serial record can preserve the whole tree of alternatives and outcomes while omitting who chooses at each fork. Try assigning a fork to someone with different preferences. Would the recommendation at the root change? Drawing the same record again cannot settle who chooses. When the tree already identifies each decision maker, “Work back from the last choices. At each fork use the preferences of whoever chooses there” can be enough. If the players cannot tell which fork they have reached, the rule might prescribe different choices where they cannot distinguish the situations. Check what each player knows before using the rule.
 
 **Return to the method.** Keep three questions separate. Can I recover the structure? Can I construct the intended argument on it, including the choices left open? What would establish that someone actually used that argument? Trace one complete line through the representation and look for other readings that it also permits. Check in the other direction for legitimate paths it rules out. Adjacent steps can each make sense and still draw on incompatible branches. If the task calls for all alternatives, account for the whole range, including how choices fit together.
 

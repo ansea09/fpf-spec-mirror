@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__004_forces.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:3 — Forces"
-line_start: 12915
-line_end: 12925
+line_start: 12921
+line_end: 12931
 dependencies:
   - "A.17"
   - "A.18"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.35.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
-line_start: 86272
-line_end: 86586
+line_start: 86432
+line_end: 86746
 dependencies:
   - "A.22"
   - "A.6.M"

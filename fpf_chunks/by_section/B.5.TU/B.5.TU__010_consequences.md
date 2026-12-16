@@ -6,12 +6,12 @@ section_id: "B.5.TU:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__010_consequences.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:9 — Consequences"
-line_start: 51573
-line_end: 51578
+line_start: 51593
+line_end: 51598
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"

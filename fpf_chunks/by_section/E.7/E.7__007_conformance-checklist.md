@@ -6,12 +6,12 @@ section_id: "E.7:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__007_conformance-checklist.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:6 — Conformance Checklist"
-line_start: 105240
-line_end: 105248
+line_start: 105538
+line_end: 105546
 dependencies:
   - "E.6"
 keywords:
@@ -19,7 +19,7 @@ keywords:
 
 ### E.7:6 - Conformance Checklist
 
-| ID | Requirement | Purpose |
+| ID | Conformance criterion | Purpose |
 |----|-------------|---------|
 | **CC‑AG.1** | Every architectural pattern **SHALL** contain an *Archetypal Grounding* section under E.8's heading rules. | Readers can find the application beside its rule. |
 | **CC‑AG.2** | The grounding **MUST** show what allows the reader to answer the commissioned question for the kinds and relations it concerns. Use a contrast when it reveals an otherwise unresolved choice or limit. | For a rule that teaches reasoning, use §4.1. A reader can point to the author’s words assigning each consequential object its role and each relation or law its local meaning, and can follow their use in the inference. |

@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 97002
-line_end: 97160
+line_start: 97240
+line_end: 97398
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

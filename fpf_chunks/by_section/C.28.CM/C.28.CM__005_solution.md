@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 72593
-line_end: 72673
+line_start: 72627
+line_end: 72723
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -97,6 +97,22 @@ Compare the consequence with a relevant observation, contrasting case, or argume
 Distinguish a contradicted implication, an untested implication and compatibility with the inspected material. A graph with no relevant testable implication cannot acquire support merely from an absence of contradiction. Conversely, failure to reject an implied independence does not establish the graph. Deterministic constraints, measurement error, missing cases and sampling uncertainty can all change the interpretation.
 
 Revise only as far as the finding warrants. Preserve a valid observation when its causal interpretation fails. Restore a rival when its rejected premise changes. If an additional study could change the answer, C.28:4.8 helps specify the evidence question and C.11.DUA helps choose whether to obtain it. A useful model may end with an unresolved distinction.
+
+##### C.28.CM:4.6.1 - What can the response still tell us about the past?
+
+*What do I want to change? What do I want to learn about the way things were? If I make that change, what could I still find out?*
+
+**Try the change in the model first.** Consider two accounts that give different answers about the past. In each, work out what the intervention changes, what persists and what the investigator could observe during and after it. Include the evidence the investigator will still have from before it. Could both accounts leave the investigator with exactly this evidence? If so, it cannot decide between those answers with certainty. A result possible in both accounts can still favour one if there are grounds for comparing its likelihood.
+
+Start with a change to one fact about the past. What else would that change? Include records that will arrive later. If a total would give the change away, try varying the contributions together while keeping that total fixed. Check whether each account is possible under the mechanisms and evidence. To establish a definite answer, check that it holds across the whole range of accounts that fit. First establish that at least one does.
+
+**Can a later investigation recover the difference?** If both accounts predict the reading you obtain, that reading alone cannot settle the question. Look for a surviving difference that another observation could reveal. This can be outside the changed system. Someone may have kept a specimen, a record or an independent observation. Check what it establishes about this occasion and who can still get it.
+
+**When can we show that waiting would lose the answer?** Check what each later investigation can reach. Suppose the two histories leave identical records and everything you can still examine in the same state. What tests can you perform? What can each test show, and in what state can it leave the system? Suppose you can establish from the mechanisms that the available tests depend only on the current state. Suppose also that this state and the test determine which readings are possible and, for each reading, which states can follow.
+
+Now choose a test. You can perform it in either history and obtain the same reading with the same resulting state. After that result you face the same problem again. Even choosing each test in light of all the earlier answers cannot guarantee a distinction. This argument needs a reason why the two histories can stay indistinguishable through **any available test**. Identical readings from a single test do not by themselves establish this.
+
+**Go back to the last choice before the loss.** Which observation could you make then? Could you change the order of the work so that the response itself reveals the difference? Try each possible report, including an inconclusive one if that can happen. At each choice, check that one course still works for all the cases the person choosing cannot yet distinguish ([C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4)). If you have to explain a past event as well as restore a function, follow both questions through to the end. Identifying an earlier state still leaves you to establish how it contributed to the event (§4.7).
 
 #### C.28.CM:4.7 - Return the model with the use it can support
 

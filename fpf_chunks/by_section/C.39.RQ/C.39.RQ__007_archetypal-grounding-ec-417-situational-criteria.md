@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — EC-417 Situational Criteria"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-ec-417-situational-criteria.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — EC-417 Situational Criteria"
-line_start: 91245
-line_end: 91308
+line_start: 91473
+line_end: 91538
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -73,15 +73,17 @@ Preserve independently supported alternatives. Reopen when the change class, sup
 
 #### C.39.RQ:5.1 - Retain Approval and Question a Duplicate Trace Record
 
-Consider two disputed conditions in the same release situation. The supplier's signed approval establishes which pinout the supplier endorses; the provisional file alone leaves a material possibility of implementing an unendorsed connection. That protective contribution supports retaining the approval condition for release. A cheaper trace procedure does not supply the missing supplier decision, and the present release authority withholds release when the required approval is absent.
+Consider two disputed conditions in the same release situation. The supplier's signed approval establishes which pinout the supplier endorses. The provisional file alone leaves a material possibility of implementing an unendorsed connection. Even if the project could change its rule on signatures, the reviewer would still need to establish which pinout the supplier endorses. A cheaper procedure for recording trace links would supply no evidence of that decision. Retain signed approval for this release. Under the present rule, the release decision maker withholds release when the approval is missing.
 
-In this variation, under both A and B2, the project team makes a second, manual copy of every trace link. What would the reviewer lose if the team stopped copying? In this example the authoritative, versioned record already exposes the same links and failed correspondences. Copying adds no check or independent information and consumes time needed to inspect a revised safety clause.
+In this variation, under both A and B2, the project team makes a second, manual copy of every trace link. `SC-TRACE-01` allows different formats. How many copies are needed? First ask what the reviewer would lose if the team stopped copying. What can the reviewer retrieve while inspecting a revised clause and later when tracing the release decision? Suppose the reviewer retains access to the authoritative record for both uses. It preserves the links and failed correspondences for each revision. Here copying adds no check, information or access. It takes time away from inspecting the revised safety clause.
 
-If the team copied the links only out of habit, the reviewer could ask for the trace and leave the means open. Here the project’s trace-record rule expressly calls for a second copy. The team must supply the copy while the rule applies. The criteria author can recommend removing that provision while preserving the trace and review that detect the defect.
+If the team copied the links only out of habit, the reviewer could ask for the trace and leave the means open. Here the project’s trace-record rule expressly calls for a second copy. Keep supplying it while the rule applies. Recommend dropping the copying provision while preserving the trace and review. The rule on approval would still apply.
 
-If a second check independently detects a consequential omission, ask which part of the check provides that protection. That finding could justify retaining the check even if the project dispenses with the copy.
+**What would change that recommendation?** Suppose the person making the copy also compares each clause with the implementation and detects omissions that copying the existing links alone would miss. Test whether the comparison can still be made and acted on in time without copying. If so, retain the check when proposing to drop the copy.
+
+Return to the case where nobody uses copying as a check. Change only the reviewer's access to the original. Suppose that access ends before the later review and the second copy will then be the only source of the links. Before proposing to dispense with it, find another way for the reviewer to recover the links in time. Check separately that the reviewer can still establish which verification results apply to the release (`SC-TRACE-01`).
 
 In the recommendation, name the rule and identify who can amend it. The release decider can change the rule only if the decider also holds that authority.
 
-If timely amendment is unavailable, the rule remains in force and the release arrangement must use a permissible continuation or a later slot. The present recommendation and its limit are complete; a new experiment is selected only if an obtainable result could change the appraisal enough to warrant its full burden.
+If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Choose a further investigation only if what it could reveal would change the judgement enough to justify its full cost.
 

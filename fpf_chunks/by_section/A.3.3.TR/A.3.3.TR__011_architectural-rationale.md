@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__011_architectural-rationale.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:10 — Architectural Rationale"
-line_start: 13312
-line_end: 13319
+line_start: 13318
+line_end: 13325
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"

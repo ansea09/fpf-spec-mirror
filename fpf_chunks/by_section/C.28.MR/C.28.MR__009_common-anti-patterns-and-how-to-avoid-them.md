@@ -6,12 +6,12 @@ section_id: "C.28.MR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 72948
-line_end: 72958
+line_start: 73006
+line_end: 73016
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"

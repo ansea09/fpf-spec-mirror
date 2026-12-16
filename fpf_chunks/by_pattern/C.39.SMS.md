@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SMS.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
-line_start: 89073
-line_end: 89332
+line_start: 89247
+line_end: 89514
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -180,6 +180,14 @@ For example, researchers can use the method of synthesis to develop a method for
 **When the question changes**, establish what the next practitioner is trying to accomplish, which choices are still open and what would settle them. What can the earlier conclusions supply? They may all hold and still leave a new decision open. Develop the missing argument. Reconsider the subject and the search itself if the task calls for achievements the old inquiry could never have selected.
 
 **When a premise changes**, trace which conclusions and mantras relied on it. Revisit those choices and retain the conclusions whose grounds still hold. Ask who will now make the choice, what they can observe in time and what they can change.
+
+**Can one argument cover several uses?** Take a conclusion that may have to change. Before repeating the work for each application, find out what the receiving methods used from it. What did they need to be true *together* about the same subject, occasion or participant? Keep the original claim and try changing one use. Then keep the use and change the claim. Where do the answers first differ? Also try both changes together. Each change on its own can leave enough ways to proceed, yet leave different ones.
+
+Work back from that first difference. Can the new method supply, whenever needed, something that meets all the premises the earlier arguments used together? If so, carry those arguments over within that scope. If you find no such replacement, ask whether a particular use actually needs everything you tried to preserve. To show that a capability has been lost, find a job in the promised range that the old method could do and establish why the new one cannot.
+
+For example, to keep a team's ability to act, it can suffice to turn new readings into a combination of old readings that was possible in the same situation. For a team deciding separately, each person must be able to do their part of that conversion. [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1) derives a job that would expose a failure of this test if the promise covers every job in the stated class. A request for evidence of what the instruments actually recorded changes the premise. A possible reading cannot establish that fact.
+
+**Back to the synthesis.** Locate the question in each mantra at which someone uses the shared inference. Give the argument once and show how to obtain its premises in each field. Where only one application adds a new premise, develop its consequences there. When another field can no longer supply an assumption of the common argument, reconsider its reach and give the affected practitioners a way to decide which argument now applies.
 
 **Which contributions can the next practitioner use together?** Work back from the choice to the operations, specialist judgements and alternatives needed before it becomes irreversible. Trace who can supply each contribution, who can obtain it in time and who has the authority to act. The same prevalence of two methods can mean that the same groups know both or that separate groups know one each and never exchange results. Establish how the contributions can reach a single decision, then justify how to combine them.
 

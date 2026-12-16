@@ -6,12 +6,12 @@ section_id: "C.27.RTA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__006_archetypal-grounding.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:5 — Archetypal Grounding"
-line_start: 71703
-line_end: 71722
+line_start: 71737
+line_end: 71756
 dependencies:
   - "A.1.STM"
   - "A.15.8"

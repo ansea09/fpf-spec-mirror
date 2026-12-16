@@ -6,12 +6,12 @@ section_id: "C.16.RM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:4 — Solution"
-line_start: 62538
-line_end: 62605
+line_start: 62566
+line_end: 62635
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -65,6 +65,8 @@ A difference measurement is useful when the target changes between two observati
 Prefer an available comparison or a small reversible change when it can settle the repair choice. If two explanations predict the same indication under every condition of the proposed test, a deterministic reading cannot distinguish them. For probabilistic predictions compare likelihoods for the recorded value, or the probabilities assigned to its reported interval or category, as appropriate. A result possible under both explanations can still favor one. Use C.11.DUA to compare the gain from an attainable observation with its effort and delay.
 
 The needed conclusion sets the reach of diagnosis. Replacing a defective assembly and obtaining the required response may restore the measurement without identifying which internal component failed. Retain the unresolved cause if later reliability, maintenance or causal explanation depends on it. Use C.28 when the required result is a causal attribution.
+
+**Will the comparison still be possible after the change?** Imagine taking the new readings. Could two different old errors give those same readings? If the present value suffices, you may be able to proceed. To correct an earlier result, first find what relates the two measurements. Look for an unchanged reference, a retained reading or a comparison you can still make with both arrangements. Work out which earlier results it would let you correct. If you need a comparison under the old conditions, secure it while they still hold. To find out why a reading changed, account for effects on both the subject and the instrument ([C.28.CM:4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
 
 #### C.16.RM:4.4 - Carry the selected repair through the measurement
 

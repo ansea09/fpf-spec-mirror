@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.3.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
-line_start: 46435
-line_end: 46690
+line_start: 46455
+line_end: 46710
 dependencies:
   - "A.1"
   - "A.10"

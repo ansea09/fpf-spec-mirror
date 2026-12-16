@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 97361
-line_end: 97707
+line_start: 97599
+line_end: 97951
 dependencies:
   - "A.12"
   - "C.11"
@@ -135,17 +135,19 @@ Check the information needed at the moment of action. Prediction can permit a ju
 
 #### C.43:4.3 - Construct possible continuations, including conditional future actions
 
-When you cannot yet formulate relevant alternatives or the conditions that would distinguish them, B.5:4.1.2 develops that basis from available material, a subject relation and a revealing consequence or trial. Use that construction here. An unknown condition of a described continuation differs from not yet having a useful continuation to describe; a classification of conditions alone cannot supply the latter.
+If you already have a course of action in mind, what could tell you whether it will work? Sometimes you still lack a useful alternative or a way to tell the alternatives apart. Use B.5:4.1.2 to find a relation in the available material, follow it to a consequence and devise a comparison or trial that could change your proposal.
 
-Construct alternatives from the available situation and from what must be obtained. Reason backward from the required result to the contributions it needs, and forward from available means to the results they could produce. Where the accounts fail to meet, obtain the missing contribution through **C.39**, revise the proposal, or retain the incompatibility as an explicit limit.
+Work back from the intended result. What would have to happen to bring it about? Then work forward from the means at hand. How much of that result could you obtain? Where the two accounts fail to meet, use **C.39** to obtain the missing contribution, revise the proposal or state which part remains out of reach.
 
-A recommendation or evidence demand can leave that alternative partly unspecified. Recover what following it would require, who could perform the work and which receiving result it could improve. "Validate the model" may hide a study that finishes after the response window, while a narrower check could support a useful action.
+A request for evidence can itself leave you with a choice. For example, a colleague asks you to validate a model. A full study would finish after the last opportunity to intervene. Which uncertainty could still change the action? A narrower check might settle it in time.
 
-Use **C.11.DUA:4.1–4.4** when this connection is missing: recover the demanded work, compare its attainable contribution and burden, and return the warranted advice. Bring the resulting proposal, sufficient present answer or impasse into this control account. A binding requirement continues to constrain the available continuations until its authority or agreement changes it.
+For a request or recommendation, identify who could do the work, what difference it could make to the decision and what it would cost (**C.11.DUA:4.1–4.4**). Bring the supported advice back to the choice of action. You may already know enough to act, have a reason to seek more evidence or be able to show where the proposal fails.
 
-A continuation can contain an immediate action, a planned sequence, a rule that selects later actions from later information, or a change that makes new actions available. These have different uses.
+**When action depends on authority**, find the rule or agreement that applies to this participant and action. Who undertook to deliver which result (A.2.8:4.2)? What may the performer decide and do (A.2.8.PER:4.1)? If permission depends on a separate grant, establish who could grant it and whether it took effect (A.2.8.PER:4.4). A single agreement may settle both questions for different periods. Which event determines whether each provision still applies? If the plan depends on a change of terms, establish who can make it effective and whether the performer can learn of it in time ([C.32.LCA:4.6](https://fpf.tools/C.32.LCA:4.6)–4.8). Compare what the participants can do under the terms in force with what the change would allow.
 
-A fixed sequence is adequate when relevant future differences do not alter it. A conditional policy is needed when later choices should depend on information not yet available. Replanning after each observation can implement such responsiveness, but a present comparison must also anticipate that future responsiveness when it changes the value of the action chosen now.
+**What can you decide now?** A continuation can contain an immediate action, a planned sequence, a rule that selects later actions from later information, or a change that makes new actions available.
+
+A fixed sequence can work if no relevant change calls for a different action. Otherwise plan how to respond to what you will learn. You could choose again after each observation. When comparing alternatives now, account for what each would let you do then.
 
 **How will acting now affect the next choice?** Include actions worth taking for what they could reveal. For each candidate, ask what can happen to the system and what the next decision maker could learn about it in time. For a guarantee over several decisions, repeat the test in §4.2 with the time and means left after acting. Group the possible outcomes by what the participants could tell apart at the next choice. Within each group, can they choose a common next action and still secure the promised result by its deadline? They may switch to another permitted plan as information becomes available. Rule out the first action if it can leave them unable to meet the commitment. A bound can settle the question if it covers both the promised result and its timing. Being able to take another step indefinitely can still leave the goal unreached (C.32.LCA:4.8).
 
@@ -158,6 +160,10 @@ For example, one operator must route a load to one of two lines according to a l
 To decide what to communicate, find which responses the recipient could use across the situations that remain possible. What could the sender distinguish and convey in time? Try the proposed messages as actions in the same comparison. Include any effect of sending them on the rest of the work. A different division of work can also remove the need to communicate.
 
 **Who keeps the choice?** A plan can give the right response every time by always prescribing the same action. If the participant needs discretion, try exercising it after the earlier decisions in the plan. Which responses are still available, and which can the participant recognize as suitable? [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) shows when preserving a choice until that moment takes more information than making every combination available by advance agreement.
+
+**Will new instruments preserve what the team can do?** Start with the last choice each participant can still change. What combinations of readings could reach them in time, with the delays, shared sources and possible outages of this installation? For example, two stations may report more often yet drop the time stamps you used to associate their reports with the same event.
+
+**Compare arrangements.** If the participants each choose once without further exchange, use [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1) to find out which guarantees they could lose. If you restore coordination by sending another signal, include the work and delay of sending it. Follow any change in later observations through the subsequent choices.
 
 Avoid demanding a complete tree of all futures. Begin with contingencies capable of changing the decision, the constraints that protect continuation, and an adequate response to a remaining range of uncertainty. A bounded robust action can be preferable to a costly attempt to identify the exact situation. Conversely, an inexpensive discriminating observation can avoid an unnecessarily restrictive response. The comparison in **C.11.DUA** determines whether further inquiry can earn its burden for this receiving decision.
 

@@ -6,12 +6,12 @@ section_id: "E.5.2.L:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__013_relations.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:12 — Relations"
-line_start: 104930
-line_end: 104933
+line_start: 105208
+line_end: 105211
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

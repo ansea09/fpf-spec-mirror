@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 81708
-line_end: 81791
+line_start: 81834
+line_end: 81919
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -82,6 +82,8 @@ Compare three changes to the arrangement.
 1. **Shorten detection to five minutes.** If every other premise remains true, the bound becomes 45 minutes. This helps changes that occur by 15:15. It adds observation effort and does not repair a missing decision right.
 2. **Authorize a defined local exception in advance.** If the current change needs an extra expenditure outside the editor's authority, the ten-minute decision premise fails. An effective limited authorization, available reserve and competent decision maker can restore a bounded path. A proposal to delegate does not do so until those conditions hold.
 3. **Retain central authority and change the commitment or work.** Obtain an available central decision window, agree to freeze content earlier, use an already accepted substitute panel, or omit the affected panel where the receiving commitment permits it. Compare the changed result, delay and cost; these are not equivalent ways to meet the unchanged promise.
+
+**Which event has to occur in time?** Consider the editor's authority in the second alternative. Suppose it covers extra expenditure on changes the editor receives by 15:30. A change received at 15:25 qualifies even if the editor sends the approved file at 15:35. Now suppose instead that the authority covers expenditure approved by 15:30 and the editor approves it on sending the file. To allow the full ten minutes, the editor needs the change by 15:20. With the same detection and delivery bounds, that moves the latest change covered by these bounds from 15:00 to 14:55. A particular change received at 15:25 could still qualify if the editor can approve and send the file in five minutes.
 
 A forecast of a likely change can allow reversible preparation before approval. Establish which materials or capacity may be reserved, what another job loses, and how the reservation is released if the forecast changes. Printing an unapproved final panel is a different action with different consequences.
 

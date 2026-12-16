@@ -6,12 +6,12 @@ section_id: "E.11.DSG:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__011_rationale.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:10 — Rationale"
-line_start: 114392
-line_end: 114397
+line_start: 114690
+line_end: 114695
 dependencies:
   - "C.2.1"
   - "C.2.P"

@@ -6,12 +6,12 @@ section_id: "C.39.QR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__001_intro.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:intro — Intro"
-line_start: 89333
-line_end: 89337
+line_start: 89515
+line_end: 89519
 dependencies:
   - "C.11.DUA"
   - "C.39"

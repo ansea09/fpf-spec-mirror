@@ -6,12 +6,12 @@ section_id: "C.41.UA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__006_archetypal-grounding.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:5 — Archetypal Grounding"
-line_start: 96513
-line_end: 96532
+line_start: 96745
+line_end: 96770
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -38,7 +38,13 @@ In this constructed case, the facilitator keeps v3 for the exercise. Once the am
 
 The v2 answer remains a historical answer to its question. Recording the v3 answer later does not alter when the earlier observation occurred, and neither observation alone establishes when a condition first became true.
 
-A spill can make already checked cards unreadable while their wording and the completed printing work remain unchanged. Observed damage supports a current negative answer to readability; it does not erase the earlier work. In another branch, the workshop is cancelled while every physical-set answer remains true. The decision about further preparation then uses the changed occasion and value of the work, rather than trying to turn the physical answers negative.
+**Example of what an earlier answer preserves.** Return to the time before the replacement. Suppose the cards have stayed the same since the comparison with v2 and that the check covered the entire wording accurately. Suppose the only surviving result is “Yes, matches v2”. The descriptions themselves are still available. Wherever v3 differs from v2, those cards must differ from v3. Now vary the example. A different set received “No, does not match v2”. It could already carry exactly v3, or it could have a spelling error in an unchanged phrase. Both explain that No. The negative result alone leaves the comparison with v3 open. Recover the actual wording or compare the set with v3.
 
-For an importer, the agent's message “error handling implemented” reports work. To decide what happened in a particular failed import, use an adequate comparison of the catalogue before and after that run. If the only observation tool failed and the later state is unknown, the question stays open. A confirmed change to the state that should have been preserved settles it in the negative. One such failure within the promised range refutes the claim that the importer preserves the catalogue on every failed import. If preservation is required, this run violated that requirement. Apply the terms in force to the breach and to any later import. They may already suspend further imports or reserve a decision for the catalogue owner. An unchanged catalogue settles the question for that run. Extending that success to other inputs calls for grounds that cover them. A further run is due when separately commissioned or needed for an outstanding question.
+**Back to the original set.** A spill can make already checked cards unreadable while their wording and the completed printing work remain unchanged. Observed damage supports a current negative answer to readability; it does not erase the earlier work. In another branch, the workshop is cancelled while every physical-set answer remains true. The decision about further preparation then uses the changed occasion and value of the work, rather than trying to turn the physical answers negative.
+
+**Example of a check on a past event.** For a catalogue importer, the developer's message “error handling implemented” reports work. What did the supplier promise to preserve on failure? Suppose the promise was to leave the catalogue as it found it. Consider a run known to have failed, with no other writers. Compare reliable records of the relevant content immediately before and after that run. If observation failed and the final state is unknown, the question stays open. A confirmed difference attributable to the import shows the supplier failed to keep that promise. It also refutes the claim of preservation on every failed import in any range that includes this run. Apply the terms in force. They may suspend further imports or reserve that decision for the catalogue owner.
+
+Matching content settles the final-state comparison for that run. Now strengthen the promise in the example. No intermediate change may become visible to readers either. The importer could have published an edit and then undone it. Look for evidence of what readers could see during that interval. Testing the importer again can help assess its behaviour, while leaving the history of the earlier run open.
+
+**On returning to your own check**, distinguish what you can establish about one occasion, what supports a claim over other uses and which work remains due under the agreement. To extend a successful result, establish how it covers the other cases. Perform another run if the parties ordered one or if an outstanding question calls for it.
 

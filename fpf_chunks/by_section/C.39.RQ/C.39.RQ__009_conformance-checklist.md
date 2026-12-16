@@ -6,12 +6,12 @@ section_id: "C.39.RQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__009_conformance-checklist.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:7 — Conformance Checklist"
-line_start: 91320
-line_end: 91335
+line_start: 91550
+line_end: 91565
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -26,7 +26,7 @@ keywords:
 Apply these questions to the criteria being established or appraised and to the present use of the result. Existing relevant context can supply the answer.
 
 - [ ] The criteria identify the receiving Work, result, decision and occasion or range of uses for which they must hold. Where the commission covers several cases, the stated range and relevant variation support applying the criteria to those cases.
-- [ ] Can the reader trace each proposed contribution to its use and tell which alternatives can supply it? Where a step is indispensable, what rules out dispensing with it across the stated range?
+- [ ] Who uses each contribution, and when? What alternatives can supply it? If several steps change together, what still supplies it? Where a step is indispensable, what rules out dispensing with it across the stated range?
 - [ ] Every criterion names its subject or relation rather than hiding it under “method fit”.
 - [ ] Method/account content, MethodDescription, performer capability, responsibility, support/access, covering Work assignment, permission relation, decision-authority relation, performed Work, decision result, culture, and receiving-result claims remain distinct.
 - [ ] Capability, assignment, permission, and decision authority imply none of one another; an assignment or authority relation does not prove performed Work or its decision result.

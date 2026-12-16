@@ -6,12 +6,12 @@ section_id: "E.11.DSG:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__003_problem.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:2 — Problem"
-line_start: 114103
-line_end: 114108
+line_start: 114401
+line_end: 114406
 dependencies:
   - "C.2.1"
   - "C.2.P"

@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__012_rationale.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:10 — Rationale"
-line_start: 11342
-line_end: 11347
+line_start: 11348
+line_end: 11353
 dependencies:
   - "A.10"
   - "A.15.8.MS"

@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__009_conformance-checklist.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:7 — Conformance Checklist"
-line_start: 45218
-line_end: 45228
+line_start: 45238
+line_end: 45248
 dependencies:
   - "A.3.1"
   - "B.1.5"

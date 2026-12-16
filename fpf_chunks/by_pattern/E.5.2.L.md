@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.2.L.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
-line_start: 104832
-line_end: 104935
+line_start: 105110
+line_end: 105213
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

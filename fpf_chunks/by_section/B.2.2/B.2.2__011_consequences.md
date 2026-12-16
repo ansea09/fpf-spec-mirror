@@ -6,12 +6,12 @@ section_id: "B.2.2:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__011_consequences.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:8 — Consequences"
-line_start: 46393
-line_end: 46406
+line_start: 46413
+line_end: 46426
 dependencies:
   - "A.1"
   - "A.10"

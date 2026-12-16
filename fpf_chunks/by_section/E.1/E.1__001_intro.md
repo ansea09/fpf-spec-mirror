@@ -6,12 +6,12 @@ section_id: "E.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__001_intro.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:intro — Intro"
-line_start: 99930
-line_end: 99934
+line_start: 100208
+line_end: 100212
 dependencies:
   - "E.2"
 keywords:

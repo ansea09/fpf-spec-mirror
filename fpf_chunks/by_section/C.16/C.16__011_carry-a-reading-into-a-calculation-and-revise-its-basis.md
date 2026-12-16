@@ -6,12 +6,12 @@ section_id: "C.16:12"
 section_title: "Carry a reading into a calculation and revise its basis"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__011_carry-a-reading-into-a-calculation-and-revise-its-basis.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:12 — Carry a reading into a calculation and revise its basis"
-line_start: 61940
-line_end: 61949
+line_start: 61968
+line_end: 61977
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,12 +6,12 @@ section_id: "B.5.EA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:4 — Solution"
-line_start: 49094
-line_end: 49149
+line_start: 49114
+line_end: 49169
 dependencies:
   - "B.5"
   - "B.5.4"

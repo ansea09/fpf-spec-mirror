@@ -6,12 +6,12 @@ section_id: "A.22:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__013_relations.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:12 — Relations"
-line_start: 42622
-line_end: 42634
+line_start: 42642
+line_end: 42654
 dependencies:
   - "A.1"
   - "A.1.1"

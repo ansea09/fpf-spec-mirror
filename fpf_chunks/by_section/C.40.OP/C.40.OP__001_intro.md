@@ -6,12 +6,12 @@ section_id: "C.40.OP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__001_intro.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:intro — Intro"
-line_start: 94739
-line_end: 94746
+line_start: 94969
+line_end: 94976
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

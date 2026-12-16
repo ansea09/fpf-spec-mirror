@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 84105
-line_end: 84354
+line_start: 84237
+line_end: 84496
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -104,7 +104,7 @@ At a revealing moment, explain what larger work, if any, is being performed thro
 
 Describe the current way at the grain needed for this decision. Use an actual representative occurrence where available; for a new use, begin with a prospective case and recover the existing means on which it would rely. Include competent informal help when it is available, and its burden. An empty baseline makes any new service look valuable; an idealized baseline makes needed support look unnecessary.
 
-Follow one consequence into each receiving whole that could reverse the choice. An expert's review can support a learner's progress, product assurance and the expert's own professional practice at once. A proposed use of that hour can therefore change several contributions. It does not create three independently available hours.
+What else depends on the contribution you propose to change? Follow it into each activity it serves. For example, an hour of expert review can help a learner, help establish the quality of a product and give the expert practice. Reassigning that hour could affect all three results. Count the hour once and follow each consequence that could change the choice.
 
 Recover demands that the proposal might hide:
 
@@ -114,7 +114,7 @@ Recover demands that the proposal might hide:
 - local participation, explanation, disagreement and authorization;
 - continuing production or service during the change.
 
-Ask the contributors and recipients which condition could make the proposed arrangement fail. Their knowledge can change a candidate without giving every participant identical decision rights. Keep unknown voices and evidence material to the choice visible; do not treat a senior sponsor's description as the whole work.
+Ask the contributors and recipients what could prevent the proposed arrangement from working. For example, a senior sponsor may know what the organization promised while only the people doing the work know who helps when a difficulty arises. For your decision, whose account is missing, and what could it change? The people who supply this knowledge can differ from those authorized to make the decision.
 
 Locate the difficulty. If a result is late, determine whether it waits for a scarce judgement, missing input, permission, incompatible priority or an unnecessary handover. These explanations imply different architecture changes. Attribute a capability gap to a performer only when the evidence identifies the missing operation.
 
@@ -122,9 +122,11 @@ For human capability, qualify the actual task and permitted help; obtain a separ
 
 #### C.32.MWA.PP:4.5 - Generate whole alternatives by changing an operative relation
 
-Construct alternatives from the recovered difficulty by developing grouping, allocation, information, decisions and support together. For a stable result, C.38 constructs comparable complete human, AI, internal, external and combined obtaining ways. When different result families or a revised remit remain in question, retain those differences and return the proposed change to the purpose and choice owner; the arrangement cannot authorize a different promise by itself.
+To change an existing arrangement, start where it falls short. Which contribution is missing, late or too costly? Who could provide it, what would they have to know and what decisions would they need to make? For a fixed result, use C.38 to compare ways of obtaining it through people, AI, internal or external provision and combinations of these. If the result itself would change, put the alternatives to whoever can revise the commission.
 
-To generate a materially different candidate, change a premise of the obtaining mechanism:
+**Look for a part of the work that can move.** When access to a specialist or facility limits the work, find out which task takes up that time. Which part actually needs that skill or equipment? Work back from it to the preparation and forward to the checks and follow-up. Which result could another participant deliver without taking over the specialist’s decision? Find out what that person can establish with the information available to them and what the recipient would still have to verify. Keep any decision with its authorized holder unless the authority changes too. A proposal that leaves the specialist repeating the preparation may save no time (§4.7).
+
+Here are some ways to vary the arrangement, depending on what limits the work.
 
 - When frequent mutual adjustment is limiting, bring the necessary contributors into closer work, or change the result/interface so that less adjustment is needed.
 - When scarce subject expertise is limiting, retain a specialist contribution and improve its access, timing or reuse; alternatively develop another holder or obtain a qualified provider result.
@@ -141,7 +143,7 @@ Similarly construct **AI-based arrangements as whole alternatives**. Qualified a
 
 A common carrier can be responsible for making help obtainable while independent providers perform it. Complete that candidate with how a question reaches a qualified provider, how the receiver recognizes a usable response, who handles refusal or failure, and what keeps access available. A portal with an unfilled request queue supplies only a portal.
 
-When an architecture comparison is warranted, compare at least two serious syntheses whose proposed direct relations differ.
+When a comparison of architectures is warranted, compare at least two serious arrangements. Identify a direct relation that differs between them.
 
 For a decision on an assignment, distinguish the options the brief provided from the construction needed to make them workable. A practitioner who chooses a supplied service on the stated criteria may have completed the selection. To credit the design of a different arrangement, identify a changed handover, allocation or dependency that the practitioner established and explain how it meets the receiving need. Use the same distinction when the purchaser commissions a design from an agent or a supplier.
 
@@ -161,11 +163,13 @@ For each claimed gain, perform three connected inquiries.
 
 **Challenge the combined mechanism.** Hold the stated conditions fixed and ask whether the candidate can obtain all its promised results. Follow a consequential case, including a plausible exception. If a needed contribution is removed, what fails? If local results are obtained, what makes their combination sufficient for the receiving result? Trace the required intermediate results, their receiving operations, interactions and shared conditions. Construct or obtain the missing connection through C.39, and use C.40.JF for unresolved joint reachability. A list of necessary parts does not establish that their combination is sufficient. Keep the whole claim unresolved while its obtaining connection is missing, preserving the supported contributions.
 
-Then construct a repair that changes the proposed obtaining relation, not just the wording. Keep a causal hypothesis distinct from a qualified causal conclusion; C.28 governs any causal reliance used in the decision. Possible repairs include altering timing, distributing a decision, adding or replacing a qualified contribution, changing an interface, reserving shared capacity, separating conflicting roles, reducing simultaneous commitments, or revising the remit with its owner. Follow the repair through the same receiving wholes. An extra approval can reduce one error while adding a delay that defeats the useful result.
+Change the arrangement and try the work again in thought. Could the participants meet their commitments by changing when they act, who decides or what one supplies to another? Consider reserving shared capacity, separating conflicting roles or obtaining another qualified contribution. A change in what to promise needs agreement from whoever can revise it. Follow the effects through the same work. For example, an extra approval could reduce one error yet add a delay that defeats the purpose. A proposal can rest on a hypothesis. Use C.28 to establish what causal claims the evidence supports when a decision relies on them.
 
-For example, a local manager is asked to meet a production deadline and release the only qualified worker for the same two-hour development episode. Both commitments may be individually reasonable; together they are unavailable. Naming a development office does not create another qualified worker. The comparison must change a deadline, supply another qualified performer, alter the episode or defer a commitment. Who may authorize each change matters.
+**Can the commitments really clash?** For example, a manager has promised to finish production by noon and release the only qualified operator for two hours of training. When does production actually need the operator? If the last operation takes two hours of the operator’s full attention and cannot start before 10 am, it occupies the operator from 10 am to noon. If training also needs that attention from 10 am to noon, the manager cannot keep both promises. If the operator and trainer are free from 8 to 10 am and training can take place at the workstation, moving it to those hours could keep both promises.
 
-Also compare time horizons. Training a second mentor may reduce present help while removing a recurring future bottleneck. Include both periods under the same scenario. Do not count the new mentor's future capacity before qualification or count the training hours as available client support. Conversely, do not reject the investment merely because a one-week comparison excludes its intended return.
+When the conflict is real, ask who can authorize a change of time, qualify a substitute, alter the work or defer a commitment. To credit a new development office with resolving such a conflict, show which change it could actually bring about.
+
+**What changes over time?** For example, training a second mentor can reduce the help available today and remove a recurring shortage later. Allow for the training time now and count on help from the new mentor only once qualified. Compare both periods when the decision concerns the longer term.
 
 C.32.MWA:4.1(7) supplies the moved-burden question. C.11.CRC:4 supplies the finite configuration, horizons, result and resource coordinates, interactions and future-option effects. Use qualitative explanation where it settles the choice. A multi-scale picture is useful only when it makes a decision-changing relation clearer.
 
@@ -177,19 +181,25 @@ For a small case, place the required work in actual windows and compare it with 
 
 1. Which contribution can be shared once, and which must recur for each participant or case?
 2. Which demands can be combined in one episode, and which compete for the same performer, device or information access?
-3. Which result must exist before another action begins, and when can the receiver use it?
+3. Which part of the work first needs each result? When can its recipient use it? What can start earlier?
 4. Which qualification or authority prevents apparently spare capacity from substituting?
 5. What current contribution or later option is displaced by the proposed schedule?
 
 Count common preparation once at the declared scale. Count recurring performance and support wherever they occur. If one group episode obtains several results, credit them only where each required participant contribution and receiving condition is preserved. Neither multiplying shared preparation by every user nor assuming all group learning is free counts the demand correctly.
 
-A necessary capacity inequality can expose failure cheaply: total demand for one qualified resource in a window cannot exceed its available capacity. It does not establish an executable schedule. Precedence, simultaneous work, locality, recovery and incompatible access can defeat the candidate. For a fixed booking, find a feasible allocation. For a promise about future requests, establish which requests may coincide, who can allocate the resource and what they can know before committing it. The allocation rule must serve the permitted cases the promise covers. For a rate or forecast, evaluate the population and conditions specified in that commission.
+**Can the work fit at all?** Compare the total demand on each qualified person or resource in the period with the capacity available then. An excess rules out the arrangement. Even when the totals fit, try placing the work in time. Check order, simultaneous commitments, location, recovery and access. For a fixed booking, find a feasible allocation. For a promise about future requests, establish which requests may coincide, who can allocate the resource and what they can know before committing it. The allocation rule must serve the permitted cases the promise covers. For a rate or forecast, evaluate the population and conditions specified in that commission.
 
-For an overload, construct the alternatives: reduce starts, stagger work within a still-useful window, obtain another qualified supplier, combine compatible performance, change the Method or change the promised result. Recalculate the affected recipients and periods. A transfer to another team is unavailable if that team already spends the same capacity elsewhere.
+**How much time would a transfer have to save?** Take a person whose work exceeds the time available in this period. By how much? Try moving a contribution identified in §4.5. How much of the original work would disappear from that person's schedule? Subtract any extra time that person would spend briefing, checking or correcting during the same period. If the saving falls short of the excess, this transfer alone cannot remove the overload. If several transfers together appear sufficient, calculate the saving for the combined arrangement from the original schedule. Two proposals may both claim to save the same hour.
+
+Build the other participant's schedule with their own preparation, commitments and capacity. Estimate how long the work takes them with the means they can use. Check that the result can reach the recipient by the time it is first needed. For work moved to a different period, check both periods. Other options include staggering starts, combining compatible contributions, changing the method or renegotiating how much work to take on.
 
 Make the required commitment precise enough for its owner to judge. Name what is to be supplied, when and under what acceptance and failure conditions, which resources would be reserved, and which decisions would be delegated or retained. For an already available arrangement, recover the actual commitments rather than requesting them again. A budget owner, subject assessor, line manager, community participant and service provider can hold different rights. An attractive design is not their agreement.
 
 If the candidate needs changed authority or a new agreement, include the obtainable route and delay in its transition. A future arrangement can be compared on explicit conditional premises before those relations exist. Its dependent enactment cannot begin until the conditions are effective. If a participant may refuse and no contribution is secured, keep that dependency conditional or select a surviving arrangement. Willingness to discuss the proposal is not provision.
+
+**When would a late contribution change the decision?** Work back from each use. Which part of the work has to wait for the contribution? What can the recipient do in advance? How long will it then take to check the contribution and act on it? By when would somebody have to notice a delay to keep another option open? A later check can still prevent a decision based on unchecked work. It may come too late to save the original plan.
+
+Who will notice in time, even while doing something else? Find an occasion they will encounter even if no message arrives. What will bring the decision back to their attention then? Allow time to check, respond and resume the other work. To examine the decision later, find what the person actually had available and what they used. A record useful for that inquiry might never come to their attention at the time (§5.3).
 
 #### C.32.MWA.PP:4.8 - Compare complete changes at proportionate effort
 

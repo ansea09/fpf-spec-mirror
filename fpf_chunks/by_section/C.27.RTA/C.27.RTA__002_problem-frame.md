@@ -6,12 +6,12 @@ section_id: "C.27.RTA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__002_problem-frame.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:1 — Problem frame"
-line_start: 71596
-line_end: 71603
+line_start: 71630
+line_end: 71637
 dependencies:
   - "A.1.STM"
   - "A.15.8"

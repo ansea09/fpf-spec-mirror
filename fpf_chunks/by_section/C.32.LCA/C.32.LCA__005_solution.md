@@ -6,12 +6,12 @@ section_id: "C.32.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__005_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:4 — Solution"
-line_start: 81460
-line_end: 81707
+line_start: 81518
+line_end: 81833
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -126,6 +126,66 @@ For control, connect the source of the reference or input to the decision, the p
 
 For each candidate, explain how a local result becomes usable by the next participant and how a consequential limitation returns. The result is a candidate arrangement with an operating mechanism, not a collection of independently desirable boxes.
 
+##### C.32.LCA:4.4.1 - Can the team still do every job it could guarantee before?
+
+A new instrument, reporting rule or division of access may work for today's job. You may also be choosing equipment on which the team will take jobs you cannot yet list. What can you promise about the whole range?
+
+**First decide what has to survive.** If you know the jobs, use §4.4 on each. Include their combined demands if the team must do several at once. Use the comparison below when you want to keep the ability to meet *every* guarantee of the following kind.
+
+* Keep the participants and possible situations fixed. For each job, specify what each participant can choose and which combinations of their actions succeed in each situation. Compare the old and new ways of observing on the same job. A job can have several successful combinations in a situation.
+* The team knows the job when agreeing on its rules. Each participant then makes one choice using only their own information. Call everything they can distinguish in time their **reading** here. Include what they can recall and infer, and any messages already received. Within each arrangement keep the possible readings in each situation fixed across jobs. A rule may use the agreed job, but choosing a rule cannot change which readings arrive. Participants cannot confer after these readings arrive.
+* Consider finite sets. Allow any local rule assigning one action to each reading. A guarantee means success for every possible combination of readings in every situation. When comparing across jobs, allow the sets of actions and the combinations that count as success to vary.
+
+**Work backwards from a rule that used to succeed.** What could we give it in place of its former inputs? We need only inputs on which the rule was guaranteed to work in the actual situation. If we can design the conversion before we know which rule we will be using, we can serve a whole class of jobs.
+
+1. For each situation, list the combinations of readings that could occur together under the old arrangement. Do the same for the new one. Include every possibility, including a missing report if that can happen. Check that both arrangements cover every situation in the comparison.
+2. Make a row for each situation and possible new combination in it. Give each participant a column. For each distinct new reading in a column, leave a blank to fill with an old reading. Link all occurrences of the **same blank** for that participant across the rows, even across situations. The other participants might see something different there.
+3. In each row allow just the old combinations for that situation. Try filling a row with one of them. Follow each filled blank to the other rows that use it. Cross out combinations there that disagree. If a row runs out of combinations, undo that trial and try another. A complete filling gives a conversion each participant can make locally. To establish impossibility, rule out all fillings. Stopping a search early may leave the question open.
+
+**Why does this settle so many jobs?** If the blanks can be filled, give each participant their conversion and their former rule for the job. Whatever happens, together they will use a combination of inputs on which the old rules succeeded in that situation. They need never know which situation it is. The converted inputs are for choosing actions. To establish what the old instruments actually reported, you would need evidence of the past.
+
+**What could we lose if the blanks cannot be filled?** Construct one job. Each participant must output a value from their old set of readings. In each situation accept just the combinations the old instruments could have produced together there. Under the old arrangement everyone could simply repeat their own reading. Under the new one, any successful rules would fill the blanks. Thus this very job is lost. If the work you care about excludes that job, you may still be able to keep every guarantee you need. Return to the actual jobs before rejecting the change.
+
+**Example of a loss that neither local checks nor a central check reveal.** Two technicians set the ends of a connection. Each chooses 0 or 1. A straight connection needs matching settings, a crossed one needs different settings. Each technician sees just the bit at their end. The first bit in a pair is what the first technician sees.
+
+| Connection | Possible old pairs | Possible new pairs |
+| --- | --- | --- |
+| Straight | 00, 11 | 00, 01, 10 |
+| Crossed | 01, 10 | 11 |
+
+Previously each technician could copy the local bit. With either system someone seeing both bits could tell which connection was in place. Each technician alone sometimes knows more now. Seeing 0 establishes a straight connection, whereas neither old bit alone ever settled the question.
+
+Try to keep the settings equal on 00, 01 and 10. From 00 to 01 the first technician sees no change, so the second must choose the same setting for both readings. From 00 to 10 the same argument fixes the first technician's choice. They must therefore match on 11 too. This job is the test job itself.
+
+**Does either arrangement cover everything the other can do?** Try the reverse comparison in this example. Suppose both technicians must choose 1 on a crossed connection, and at least one must choose 0 on a straight one. With the new instruments they can copy their bits. With the old instruments each might see either bit on a crossed connection. Both would have to choose 1 whatever they saw. Each arrangement supports a job the other cannot guarantee.
+
+Return to the job of matching or differing. If the second bit can reach the first technician in time, have the second always choose 0 and the first choose 1 only on 11. The resulting settings 00 and 10 also serve as possible old inputs. This one change restores the guarantee for the whole class. It settles the second technician's setting for this job in advance.
+
+**Back to the architecture.** When a conversion fails, use the repeated readings that forced a conflict to locate a choice worth moving or a difference worth communicating. Try the revised arrangement across all rows. If the old arrangement gave just one combination of readings per situation, each participant need only recover their own old reading. With several possible combinations, the dependence between them can decide the result.
+
+If everyone retains access to their actual old readings in time and only gains further information, simply ignore the extra information to keep the guarantee. In the example the new instruments replaced the old ones. We also saw why the reverse comparison can give a different answer. With the same participants and situations, conversions can be composed. Mutual conversion groups arrangements that support the same guarantees in this class ([C.39:4.3.5](https://fpf.tools/C.39:4.3.5)). Recheck actual time, authority, equipment and load before relying on the proposed rules. For expected performance, recover the frequencies as well. If a participant can change what another will observe next, follow the possible histories through the later choices ([C.43:4.3](https://fpf.tools/C.43:4.3)).
+
+**Could one message restore the guarantee?** Choose a sender and a recipient. Suppose a single reliable message can arrive before the recipient chooses. Allow only the sender's reading to determine the message. First suppose the recipient can also see the sender's reading in full. Keep every other participant's information unchanged. Repeat the test with the recipient given one blank for each distinct pair of readings. If even that fails, no message computed solely from the sender's reading can do better under the same conditions.
+
+If it works, how much does the recipient need to hear? Take one successful filling. Compare two sender readings. Could both occur with the same recipient reading yet call for different entries in the recipient's column? If so, give them different messages. Group sender readings so that no such pair shares a message. This suffices because for each possible message and recipient reading the entry is now unambiguous. The same calculation works for a specific job with actions in place of old readings.
+
+Compare alternative fillings too. Permitting another suitable response may let the sender combine groups. For a small problem, try grouping the sender's readings first. Allow the recipient to use the group and their own reading. Repeat the original test, starting with one group and trying every grouping of that size before increasing the number. The first success gives the minimum number of distinct messages in one reliable transmission. A single group needs no transmission. Check the time, cost and permission to send each proposed message.
+
+**Example of the cost of leaving a choice open.** Return to the two technicians with the new instruments. One message can go from the second to the first. For the original job, send the second bit. This takes just two possible messages. The failure without communication showed why one would not suffice.
+
+Now let the second technician freely choose either setting after seeing the local bit. The message can follow that choice, in time for the first technician to respond. The sender can now use both the local bit and the chosen setting. What must the message convey? Write the first technician's required response for each of the two bits they might see.
+
+| Second bit | Setting freely chosen at the second end | First must choose on seeing 0 | First must choose on seeing 1 |
+| --- | --- | --- | --- |
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 0 |
+
+No two rows can share a message. Pick a column in which they differ. On that reading, the first technician would need different settings on identical information. Four messages suffice by sending the row. If the second technician sends the message before making a free choice, even a longer message cannot reveal that later choice.
+
+**Back to design.** Decide whose options you intend to keep and until when. Then compare paying for an earlier agreement, changing the channel and moving the decision. If a channel closes before a choice is made, sending faster still cannot convey that choice.
+
 #### C.32.LCA:4.5 - Compare architectural alternatives
 
 Retain alternatives that change the mechanism, not just the labels. The following are recurring choices, not an exhaustive classification.
@@ -186,9 +246,13 @@ $$
 
 Each bound must cover its whole contribution under the compared conditions. Periodic observation contributes the worst wait until the next observation as well as the observation work. A computation bound must include the resource arrangement under which it can be achieved. A decision bound must include the availability of a participant with the required authority.
 
-This sum applies to the stated serial path. For parallel or returning work, construct the timing from its dependencies and resource occupations. Identify when each required input and permission can be available, which resource each action occupies, and when it releases that resource. Reconcile different names for the same person, device or capacity before assigning intervals. A machine may continue a cycle after its operator is free; an allocation must reflect that occupation rather than charging both for the whole elapsed cycle.
+This sum applies to the stated serial path. For work that overlaps or returns to the same resource, follow the actual occupations. Reconcile different names for the same person, device or capacity before assigning intervals. For example, a machine may continue a cycle after its operator is free. Reserve the machine for the whole cycle and the operator for the time they attend it.
 
-Construct a candidate schedule by placing each action after its required inputs and authorizations, in intervals where all the resources it needs are jointly available. Preserve any required uninterrupted duration, overlap, synchronization and recurring demand. At a join requiring all outputs, the receiving action can start only after the latest required output is available; its own duration still contributes to final completion. Use **C.32.MWA.PP:4.7** for the joint workload and commitment construction.
+**When can you release a resource still in use?** Work back from when it has to be ready for the new job. Allow time to reach a stopping point, preserve the unfinished work, transfer the resource and prepare it for use. Check when the interrupted job can resume and what it can still deliver ([OPS.8.2:4.2](https://fpf.tools/OPS.8.2:4.2)–4.5).
+
+**Which part of the work needs to wait?** For each input and permission, find the first operation that depends on it. Is it needed to begin, to continue past a particular point or to release the result? At a join that needs all the outputs, allow time for the joining operation itself after the last of those outputs becomes available. Earlier work can proceed if the participants are free to do it and can still complete the job. [OPS.10.2:4.2](https://fpf.tools/OPS.10.2:4.2) shows how the answer changes the schedule.
+
+Place the operations in intervals when the people and means they need are available together. Preserve any uninterrupted duration, overlap, synchronization and recurring demand the work depends on. Use **C.32.MWA.PP:4.7** to check the combined workload and commitments.
 
 A failed placement rejects that schedule; it does not prove that a different order or allocation is impossible. A necessary bound can establish a stronger rejection: required occupation exceeding the available qualified capacity in the same window cannot be repaired by rescheduling within that window.
 
@@ -218,7 +282,11 @@ For a modeled controller interconnection, derive or obtain the joint dynamics ra
 
 For example, an invariant error bound can justify a margin in a planner constraint while leaving the question of reaching its goal unresolved. A continuous inequality proved only in a region applies until the first exit unless remaining in that region is established separately. Under mode switching, one invariant set respected by every allowed transition is a sufficient condition; different invariant sets for individual modes do not establish safe transitions between them.
 
-Organizational continuation needs a different construction. An accepted commitment must have a capable participant, available means, compatible other commitments and the right to perform the promised action. Establish how an unavailable input, refusal, changed priority or missed window is handled. A promise can be part of the plan's basis without becoming a mathematical guarantee of performance. If the plan needs a deterministic deadline, justify the duration bounds and availability it relies on; otherwise retain the appropriate scenario, uncertainty or conditional promise.
+**Can the team rely on a promise?** In an organization, identify who undertook to supply the result and who would actually perform the work. Can the performer do the work with the means available and within their authority (§4.6)? What other commitments could this work jeopardize? A promise can still stand when the means to keep it have been lost.
+
+**Now take the performer's place.** What will you know when you have to decide? Try an action you could take then. Could you have exactly that information and yet lack permission to act, miss a deadline or prevent the team from delivering? If so, try another action or find out what would let you tell the cases apart in time. A standing rule may let you decide as soon as you recognize the case. If someone else must grant permission, work back through their decision and the time to learn its outcome (§4.7). For separate decisions, test everyone's rules together against the promised result (§4.4).
+
+Establish how the team will handle a missing input, a refusal, a changed priority or a missed opportunity. To guarantee a deadline, justify the bounds on duration and the availability of the people and means. Otherwise say when the plan can work and what remains uncertain.
 
 Choose the fallback for the protected result. Keeping a previous command can work only while its qualifying conditions remain true. Escalation can work only if the recipient can decide in time. A replacement performer can work only with the required competence, access and capacity. Compare these as continuations, not names in an exception list.
 

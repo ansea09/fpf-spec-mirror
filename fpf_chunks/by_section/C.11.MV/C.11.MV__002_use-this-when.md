@@ -6,12 +6,12 @@ section_id: "C.11.MV:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__002_use-this-when.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:0 — Use This When"
-line_start: 61159
-line_end: 61184
+line_start: 61187
+line_end: 61212
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"

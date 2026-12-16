@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ADA.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
-line_start: 85532
-line_end: 85838
+line_start: 85692
+line_end: 85998
 dependencies:
   - "A.1.1"
   - "A.10"

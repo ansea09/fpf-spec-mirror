@@ -6,12 +6,12 @@ section_id: "B.5.MR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__001_intro.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:intro — Intro"
-line_start: 51272
-line_end: 51276
+line_start: 51292
+line_end: 51296
 dependencies:
   - "B.1"
   - "B.5.FM"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.RTA.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
-line_start: 71590
-line_end: 71772
+line_start: 71624
+line_end: 71806
 dependencies:
   - "A.1.STM"
   - "A.15.8"

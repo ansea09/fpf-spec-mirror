@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__001_intro.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:intro — Intro"
-line_start: 45064
-line_end: 45070
+line_start: 45084
+line_end: 45090
 dependencies:
   - "A.3.1"
   - "B.1.5"

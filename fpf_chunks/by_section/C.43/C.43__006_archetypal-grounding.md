@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:5 — Archetypal Grounding"
-line_start: 97708
-line_end: 97824
+line_start: 97952
+line_end: 98068
 dependencies:
   - "A.12"
   - "C.11"
@@ -55,7 +55,7 @@ Now suppose the two procedures need incompatible first operations at 10:00 and o
 
 When the distinct work requires seven hours, possible changes include obtaining another qualified hour usable on the work in time, agreeing with the affected recipient on a different scope or deadline, or asking the authorized participant to choose which consequence to accept.
 
-If another qualified specialist becomes available, the resource conflict can close without changing the goal. If the client withdraws the obligation, the goal and commitment basis changes even with no forecasting error. If neither remedy can be arranged inside the decision window, the team may need a different standing allocation or authority arrangement. The changed dependency selects the different return.
+If another qualified specialist becomes available in time, the team may be able to keep the original promise. If the client can release the team from one of the obligations and does so, reconsider the goal even if the forecast was correct. If neither remedy can take effect in time, reconsider the standing allocation of work or the authority to change it.
 
 #### C.43:5.3 - Comparing explanations of an organism's response
 

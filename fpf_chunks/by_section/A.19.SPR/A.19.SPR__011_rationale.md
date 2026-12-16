@@ -6,12 +6,12 @@ section_id: "A.19.SPR:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__011_rationale.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:9 — Rationale"
-line_start: 37425
-line_end: 37430
+line_start: 37445
+line_end: 37450
 dependencies:
   - "A.10"
   - "A.16"

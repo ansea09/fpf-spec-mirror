@@ -6,12 +6,12 @@ section_id: "C.39.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__006_solution.md"
-commit_sha: "7b1cfa187ad55cf6bb5b61606d10d23748367816"
+commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:4 — Solution"
-line_start: 91177
-line_end: 91244
+line_start: 91395
+line_end: 91472
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,9 +23,15 @@ keywords:
 
 ### C.39.RQ:4 - Solution
 
-**Find out what the recipient will do with the result.** Ask about the next decision or operation. Watch where the work depends on a result, including places where nobody has requested a change. What would become impossible, late or unreliable if that result were missing? Check the explanation with the participants. If they can already proceed another way, find out when that alternative works. This gives you a hypothesis about the need and a way to revise it.
+**Find out what the recipient will do with the result.** Start with the next use and follow the result to later decisions that depend on it. Watch where the work depends on a result, including places where nobody has requested a change. What would become impossible, late or unreliable if that result were missing? Check the explanation with the participants. If they can already proceed another way, find out when that alternative works. This gives you a hypothesis about the need and a way to revise it.
 
-**Derive the criterion from the use.** Trace the difficulty back to the contribution the work depends on. For instance, when someone will use the result to make a decision, ask which cases call for different answers. If the decision maker could receive the same evidence in both, look for a way to tell the cases apart or to prevent one of them from arising. Whatever the use, name the contribution that makes it possible. Where several contributions suffice, state when each works.
+**Derive the criterion from the use.** Trace the difficulty back to the contribution the work depends on. For example, suppose a decision maker needs to guarantee a result. Which situations could look the same to that person when the choice is due? For that whole group, is there one action the person could take that would guarantee the result? Repeat for each combination of evidence the person might have. Include what they can still recall or look up in time (C.39:4.3.4).
+
+If each situation admits a successful action but the group has none in common, look for an observation that could distinguish the cases in time. Could you change the work so that one action would succeed throughout the group? Could an earlier choice prevent some of those situations from arising? If even a recognized situation defeats every available action, look for a new way to act or a way to prevent it.
+
+After changing the work, check that you can still do every job you agreed to take on. At each choice, group the situations again by what the decision maker can tell at that time. Test the guarantee for each group that could still arise.
+
+Whatever the use, name the contribution that makes it possible. Where several contributions suffice, state when each works.
 
 **What if every method you know includes the same step?** Find out why. The methods may all rely on the same tool, start from the same state or implement the same agreement. Keep the intended outcome and the limits on the choice fixed. Try changing how the work is arranged (C.39:4.3.4). Can another participant supply the result earlier? Can a different design avoid the problem that the step solves? If so, state where the step is needed and keep the other route open.
 
@@ -38,15 +44,17 @@ One plausible failure of capability, access, authority, evidence or capacity can
 #### C.39.RQ:4.1 - Pattern-Use Unfolding
 
 1. **Bound the use of the criteria.** For one occasion, identify the intended or actual Work, the result due, who is affected and when the choice must be made. For several uses, establish their range and which differences could change a criterion. A commission to plan a method for repeated use needs grounds for that wider applicability. Use `A.15.6` when a project, process or case claim leaves its subject unclear. Attach a criterion to the plan, Method, Work, result or other subject it constrains. Several accounts concern one Work only when their claims support that reading.
-2. **Identify the contribution before naming a candidate.** Start from the professional result, available plans or instructions, and a relevant performed or anticipated case. Follow the receiving operation backward: what input, intermediate result or preserved condition must be available for it to succeed?
+2. **Identify the contribution before naming a candidate.** Start from the professional result, available plans or instructions, and a relevant performed or anticipated case. Work back from each use. What inputs or intermediate results does the recipient need, and when? What has to stay true until then?
 
-   Follow one way of working forward. Where does it provide the contribution, rely on support or fail? Remove the proposed step in your account of the work. If the arrangement breaks down, identify what the next operation lacks. Now try supplying it another way or changing the operation that needs it. If the work still succeeds on the agreed terms, keep that option open. Use C.39:4.2–4.3 to recover the reasoning behind an existing way of working or to construct a missing connection.
+   Follow one way of working forward. Where does it provide the contribution, rely on support or fail? Imagine omitting a step. Follow the change until the last use it could affect. What would someone miss, and when would that first matter? Try supplying the missing contribution another way or changing the operation that needs it. Keep alternatives that satisfy the agreed terms.
 
-   Recover a binding limit from the receiving commitment, applicable rule or authorized allocation that sets it; use available provision to determine what can meet it. Observed duration or resource demand can expose a mismatch, but does not set an acceptable limit by itself.
+   If the work still succeeds, ask how. Has another participant already supplied what the step would provide? Will that help still be available? When two steps can substitute for each other, try the proposed changes together. Either step alone may suffice. Dropping both could lose the contribution. Use C.39:4.2–4.3 to recover the reasoning behind an existing way of working or to construct a missing connection.
 
-   Suppose a review board will close a case only after a supplier has signed the decision. A review tool can change while the signature condition stands. If the signature is missing, report what prevents closure. That report completes an assignment to advise the board on readiness. A commission to secure the signature calls for further work or a decision by the parties about that commission.
+   Find the commitment, applicable rule or authorized allocation that sets a binding limit. Compare the time and resources the work takes with what is available and with what the parties allow. When the deadline follows from a later use, work back from the latest time the recipient can use the result. Allow for the time to deliver it. The time the work usually takes helps you judge whether you can meet the deadline.
 
-   If the allowed deadline, protection or allocation is unknown, retain that criterion question and identify the agreement, authority or professional basis needed to settle it. Reuse an adequate existing criterion; seek additional information only when its attainable contribution warrants the burden.
+   Check which result the limit governs. For example, a review board will close a case only after a supplier has signed the decision. The board asks an adviser to tell it today whether the case is ready to close and, if it is not, what is missing. If the signature is missing, the adviser can still finish today by reporting what prevents closure. A commission to secure the signature calls for further work or a decision by the parties about that commission. Changing the review tool leaves the board’s rule in force.
+
+   Return to the decision you are preparing. If a deadline, protection or allocation remains unsettled, identify the agreement, authority or professional judgement that could settle it. Reuse an adequate existing criterion. Seek further information when its expected contribution warrants the effort.
 3. **Use source prompts without importing kinds.** Ask what goal, procedure, rationale, framing, mindset, intended use, representation, tool, scope, and adaptation conditions a source makes visible. Place the answer with its subject. A stated mindset may be description content; an obtaining capability or cultural relation needs separate evidence.
 4. **Recover conditions around enactment.** State performer capabilities, technical and organizational conditions, inputs, support/provider access, responsibility, covering Work assignments, permission and decision-authority relations, evidence timing, reversibility, and other Work or result constraints. Keep these conditions distinct from one another and from the performed Work and its decision result.
 5. **Separate fixed conditions from choices the work leaves open.** Retain the non-negotiable conditions needed for this result and the permitted branches, substitutions, timing ranges or adaptations that affect its use. One occasion can itself admit several ways to proceed. A fully specified case may require only its fixed conditions.
@@ -80,6 +88,8 @@ Teams stop asking whether a methodology “fits the context” as one opaque que
 #### C.39.RQ:4.4 - Appraise a Disputed Criterion
 
 Use C.11.DUA §4.3 to appraise a disputed condition. What failure is it meant to prevent, for whom and under what circumstances? Compare the protection with and without it, taking account of other safeguards. Include the time, expense and attention it takes away from other work. Use domain judgement, measurement or causal analysis where they can resolve the choice.
+
+**What could a change to the rule settle?** If a rule calls for a particular step, imagine lifting just that provision. What protection would the work still need? Now put that provision back and imagine another way of providing the same protection. Would the rule allow the substitution? Check whether it specifies the result, the means or both.
 
 Recommend keeping, tightening, revising, replacing or removing the condition on those grounds. Separate the judgement of its value from the question of who, if anyone, can change it and when.
 
