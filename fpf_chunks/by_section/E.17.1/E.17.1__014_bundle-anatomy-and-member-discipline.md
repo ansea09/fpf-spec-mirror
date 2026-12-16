@@ -6,12 +6,12 @@ section_id: "E.17.1:13"
 section_title: "Bundle Anatomy and Member Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__014_bundle-anatomy-and-member-discipline.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:13 — Bundle Anatomy and Member Discipline"
-line_start: 116913
-line_end: 116950
+line_start: 117081
+line_end: 117118
 dependencies:
   - "A.16.0"
   - "A.22"

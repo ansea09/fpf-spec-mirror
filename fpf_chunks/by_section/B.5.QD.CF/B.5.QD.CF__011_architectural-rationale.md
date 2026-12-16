@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__011_architectural-rationale.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:10 — Architectural Rationale"
-line_start: 52251
-line_end: 52258
+line_start: 52311
+line_end: 52318
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"

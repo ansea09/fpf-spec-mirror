@@ -6,12 +6,12 @@ section_id: "C.32.ACS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__002_problem-frame.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:1 — Problem frame"
-line_start: 82742
-line_end: 82831
+line_start: 82827
+line_end: 82916
 dependencies:
   - "A.1.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "G.12:End"
 section_title: "G.12:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__014_g-12-end.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:End — G.12:End"
-line_start: 144923
-line_end: 144924
+line_start: 145127
+line_end: 145128
 dependencies:
   - "A.19"
   - "A.2.6"

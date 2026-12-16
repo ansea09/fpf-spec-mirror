@@ -6,12 +6,12 @@ section_id: "C.29.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 74433
-line_end: 74445
+line_start: 74517
+line_end: 74529
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

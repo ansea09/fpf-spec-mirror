@@ -6,12 +6,12 @@ section_id: "D.3:End"
 section_title: "D.3:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__016_d-3-end.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:End — D.3:End"
-line_start: 99766
-line_end: 99767
+line_start: 99924
+line_end: 99925
 dependencies:
   - "A.1"
   - "A.10"

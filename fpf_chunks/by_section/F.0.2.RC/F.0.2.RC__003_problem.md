@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__003_problem.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:2 — Problem"
-line_start: 129630
-line_end: 129635
+line_start: 129798
+line_end: 129803
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

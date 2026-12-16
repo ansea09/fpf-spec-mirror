@@ -6,12 +6,12 @@ section_id: "C.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__006_archetypal-grounding.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:5 — Archetypal Grounding"
-line_start: 53853
-line_end: 53860
+line_start: 53913
+line_end: 53920
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "C.41.QC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__011_architectural-rationale.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:10 — Architectural Rationale"
-line_start: 97160
-line_end: 97165
+line_start: 97318
+line_end: 97323
 dependencies:
   - "A.10"
   - "C.41"

@@ -6,12 +6,12 @@ section_id: "F.10:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__001_intro.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:intro — Intro"
-line_start: 133343
-line_end: 133348
+line_start: 133511
+line_end: 133516
 dependencies:
   - "A.10"
   - "A.15.1"

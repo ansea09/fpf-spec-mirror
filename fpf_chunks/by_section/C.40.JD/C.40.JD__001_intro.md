@@ -6,12 +6,12 @@ section_id: "C.40.JD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__001_intro.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:intro — Intro"
-line_start: 95744
-line_end: 95749
+line_start: 95902
+line_end: 95907
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

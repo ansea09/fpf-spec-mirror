@@ -6,12 +6,12 @@ section_id: "C.37.MM:End"
 section_title: "C.37.MM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__014_c-37-mm-end.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:End — C.37.MM:End"
-line_start: 88156
-line_end: 88157
+line_start: 88241
+line_end: 88242
 dependencies:
   - "B.5.MR"
   - "C.2.1"

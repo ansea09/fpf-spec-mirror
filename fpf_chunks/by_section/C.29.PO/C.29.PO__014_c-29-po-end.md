@@ -6,12 +6,12 @@ section_id: "C.29.PO:End"
 section_title: "C.29.PO:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__014_c-29-po-end.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:End — C.29.PO:End"
-line_start: 75629
-line_end: 75630
+line_start: 75714
+line_end: 75715
 dependencies:
   - "A.18"
   - "A.19"

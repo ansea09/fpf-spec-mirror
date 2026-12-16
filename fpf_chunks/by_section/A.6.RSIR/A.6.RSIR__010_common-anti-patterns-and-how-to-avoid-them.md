@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 22971
-line_end: 22981
+line_start: 23031
+line_end: 23041
 dependencies:
   - "A.10"
   - "A.15"

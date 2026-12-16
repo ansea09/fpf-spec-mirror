@@ -6,12 +6,12 @@ section_id: "C.29.1:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__011_architectural-rationale.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:10 — Architectural Rationale"
-line_start: 74456
-line_end: 74489
+line_start: 74540
+line_end: 74573
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -33,7 +33,7 @@ The receiving question determines which preservation is useful. Reconstructing a
 
 #### C.29.1:10.2 - Why representative independence is constructive
 
-When a summary merges cases, the key question is whether the desired answer is constant among those cases. This yields both a proof method and a method of discovery. Rewriting the query can construct its receiving form; a conflicting pair can identify the information the summary lacks.
+When a summary merges cases, try expressing the answer in terms of what remains. Two cases with the same summary and different answers expose a necessary distinction. Several different observations may supply it. The test in §4.4 shows which distinctions suffice for the question at hand. A later operation can expose a further difference, as in §5.1.
 
 An invertible coordinate change supports complete reconstruction of a source state within its domain. Many useful transfers need less. Requiring an inverse for available stock would defeat the purpose of the summary. Conversely, a map's usefulness for one query does not establish that nothing has been lost. Query-specific preservation states the useful result without that stronger claim.
 

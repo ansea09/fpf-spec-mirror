@@ -6,12 +6,12 @@ section_id: "C.40.OC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__003_problem.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:2 — Problem"
-line_start: 93839
-line_end: 93853
+line_start: 93997
+line_end: 94011
 dependencies:
   - "C.11.CRC"
   - "C.16"

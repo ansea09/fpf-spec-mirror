@@ -6,12 +6,12 @@ section_id: "B.5.QD:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__011_architectural-rationale.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:10 — Architectural Rationale"
-line_start: 52039
-line_end: 52048
+line_start: 52099
+line_end: 52108
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

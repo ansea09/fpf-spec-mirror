@@ -6,12 +6,12 @@ section_id: "B.5.WN:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__008_conformance-checklist.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:7 — Conformance Checklist"
-line_start: 49463
-line_end: 49473
+line_start: 49523
+line_end: 49533
 dependencies:
   - "A.15.10"
   - "A.15.11"

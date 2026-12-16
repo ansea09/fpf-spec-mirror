@@ -6,12 +6,12 @@ section_id: "C.28.CM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__001_intro.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:intro — Intro"
-line_start: 72593
-line_end: 72598
+line_start: 72653
+line_end: 72658
 dependencies:
   - "A.15.9"
   - "B.5.2"

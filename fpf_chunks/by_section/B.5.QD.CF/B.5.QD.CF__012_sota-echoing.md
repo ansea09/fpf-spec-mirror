@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__012_sota-echoing.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:11 — SoTA-Echoing"
-line_start: 52259
-line_end: 52272
+line_start: 52319
+line_end: 52332
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"

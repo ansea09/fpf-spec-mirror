@@ -6,12 +6,12 @@ section_id: "A.15.PROD:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__003_problem.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:2 — Problem"
-line_start: 34709
-line_end: 34716
+line_start: 34769
+line_end: 34776
 dependencies:
   - "A.1"
   - "A.10"

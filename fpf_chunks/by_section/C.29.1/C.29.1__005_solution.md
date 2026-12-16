@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 74131
-line_end: 74269
+line_start: 74191
+line_end: 74349
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -56,7 +56,7 @@ Choose a source domain X and a receiving domain Y. Construct a map F from the al
 
 A correspondence can use several maps. An operation may take one kind of input and return another, so its input map and output map can differ. For an operation with several inputs, establish which tuples are allowed in the source. If inputs describe constituents of one whole, ask what makes them parts of the same admissible arrangement. Map those combinations into the receiving account. Taking all combinations of the separate summaries can introduce arrangements with no source counterpart. A guarantee proved on this larger set holds on the represented subset when the property carries back. To return a feasible arrangement, recover one compatible source combination with the required properties. Where the intended account relates one case to several possible representations, use that relation explicitly. Selecting one representation for each source case defines another construction; establish that the selection supports the intended conclusion.
 
-Construct the correspondence by asking what the receiving question needs. Identify a candidate variable, relation or operation that carries that information. Compute its value on source cases. Determine which cases it combines. Try to express the receiving operation using only what remains. If the expression still depends on an omitted quantity, either retain that quantity or establish why it cancels for this use.
+Construct the correspondence by asking what the receiving question needs. Identify a candidate variable, relation or operation that carries that information. Compute its value on source cases. Determine which cases it combines. Try to express the receiving operation using only what remains. If an omitted quantity still appears in the expression, see whether it cancels. If changing it can change the result while the summary stays the same, find which cases you need to distinguish (§4.4). You may be able to retain a comparison or a difference in place of the quantity itself.
 
 For a change of coordinates, construct the inverse when the receiver needs the complete source state. For a summary, identify the source cases compatible with each receiving value. It can give the exact answer to one question while leaving other properties open. Moving from a part to its whole changes what the account describes. To compare levels of abstraction of models, fix the question and interpretation and compare the possibilities each model admits for it (B.5.MR). For the transfer of a particular conclusion, establish the direction and the property it uses.
 
@@ -109,11 +109,31 @@ F(x₁) = F(x₂)  implies  q(x₁) = q(x₂).
 
 If g exists, both source answers equal g of the same receiving value. Conversely, if the source answer is the same for every case represented by y, define g(y) to be that common answer. Choosing another representative then changes nothing.
 
-Use this as a construction, not only as a test. First try to rewrite q in terms of the retained variables. If the unwanted variables disappear, derive the resulting g. If they remain, look for two permitted source cases with the same representation and different q values. That pair proves that the requested answer cannot be recovered from that representation alone. One such pair is enough to refute the proposed function. Failure to find a pair is not a proof of independence.
+First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
 
-For an update, ask whether cases sharing the current summary have the same required next summary. For a summary that is also to decide availability, compare the operation conditions across those cases. For a prediction after several steps, compare what the permitted continuations can do. The relevant comparison follows the requested result; it does not require preserving every property of the original object.
+**What extra information would suffice?** Take the cases that give the same summary. Sort them by their answers to the question. To recover q, you can leave all the cases in any one group together. Two cases in different groups have to be distinguishable, since giving the same answer for both would be wrong in at least one. For a yes or no question, even a long list of possible histories splits into at most two groups. What could you tell about the histories on one side that rules out all those on the other?
 
-The requested result may instead be one acceptable action. For a reachable summary y, take the source cases compatible with y and consider the actions allowed and sufficient in each. To return one action with a guarantee on y, choose one the recipient can carry out that meets the requirement in every such case. The complete sets of acceptable actions may differ. Even if every pair of cases shares some action, the whole group may have none in common. If the work permits a decision after further information arrives, construct the rule at that later decision point using what its performer can then know and do. MMP.8:4.2–4.3 develops that formulation. When only the mathematical existence of a choice was asked for, the corresponding existence argument can suffice.
+**How could you obtain that distinction?** If you still have the inputs, try computing the answer now and keeping it. If you have only traces of the original work, take two cases that still fit and would give different answers. Where do the cases differ? Who could have observed that difference or recorded a consequence of it? Try each possible finding. Which accounts of the work would it leave open? For a finding you already have, check that at least one account fits and that every account that fits gives the same answer. For a procedure that promises an answer every time, repeat the test for every finding that could occur, including a missing reading if that is possible.
+
+**To choose what to record**, look for pairs you would still confuse. For each pair with the same summary and different answers, could the two cases also give you the same extra evidence? If so, revise what you collect or limit what you claim. If no such pair remains, all cases compatible with any one report agree on q. Two readings together can distinguish cases even if neither can do so alone. Compare the combinations that can actually occur. [SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1) shows how to do this with records of earlier work.
+
+**What could I leave out because I will learn something later?** I can make one mark now. When I give an exact answer I will still have the mark and whatever report has reached me by then. I know which reports are possible with each observation. I cannot influence what I will receive. Count silence as a possible report if I might hear nothing. Suppose I have a finite table of what I can observe now, which report I might receive and what answer would be right in each case. The mark can depend only on what I see now. The mark does not affect the report or the answer.
+
+1. Try keeping the entire observation. Can the same observation and report require different answers? If so, nothing I can mark from that observation alone will suffice.
+2. Take two observations. Could the **same later report** accompany either and require different answers? If so, separate them now. Find all such pairs.
+3. Give the observations marks that separate every such pair. To read back, take all rows compatible with the mark and the report. When you find a matching row, use its answer. If any two gave different answers, step 1 or 2 would have caught them. When no row fits, check the record and assumptions.
+
+Suppose the full observation and the report suffice. Draw an edge between each pair of observations that need different marks. The marks form a **proper colouring** of this graph. Each valid rule for marking gives such a colouring and conversely. If you can assign marks freely, the smallest number you need is the graph's chromatic number. For a proposed limit, try assigning marks without putting the same one at the ends of an edge. If you get stuck, try revising earlier assignments. A successful assignment gives an upper bound on the number of marks needed. To prove a lower bound, rule out all smaller assignments. For instance, five observations with an edge between every pair need five distinct marks.
+
+For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
+
+**What if you have to update the summary?** Take two cases with the same summary. After the same operation, allowed in both cases, do they still give the same summary? If you have to report which operations are available, check that these agree too. For a prediction several steps ahead, check which results can follow from each starting case.
+
+**Which distinctions will matter later?** Try a sequence of operations allowed in both cases. Could the answer you need at some point differ even though you have received exactly the same information along the way? To guarantee the right answer in both cases you would have to distinguish them at the start. A fresh observation that reliably tells the cases apart in time can change what you need to retain.
+
+If you have to decide whether the next operation is allowed, a difference in availability matters. If you only record the effects of operations already performed, it may be harmless. [MATH.2 §4.3.1](https://fpf.tools/MATH.2:4.3.1) shows how to find the smallest number of groups of states you need to distinguish for the following task. You learn the starting state, which can be any state in the model. From then on you learn only the names of the operations performed. **At the start and after every step**, you must answer the specified questions exactly and report which operations are available. The sets of states and operations are finite. Each available operation takes the current state to a single next state.
+
+**What if you can choose any one acceptable action?** For a reachable summary y, take the source cases compatible with y and consider the actions allowed and sufficient in each. To return one action with a guarantee on y, choose one the recipient can carry out successfully in every such case. The complete sets of acceptable actions may differ. Even if every pair of cases shares some action, the whole group may have none in common. If the work permits a decision after further information arrives, construct the rule at that later decision point using what its performer can then know and do. MMP.8:4.2–4.3 develops that formulation. When only the mathematical existence of a choice was asked for, the corresponding existence argument can suffice.
 
 Distinguish defining a value on a merged class from changing the question. “The cost of this route” requires the chosen route's cost. “The least cost among these routes” combines several costs by taking a minimum. The second is a new, potentially useful function; it does not make the first independent of its representative.
 
@@ -149,7 +169,7 @@ If the comparison fails, use the failure to choose the next construction.
 
 | What the comparison reveals | Useful next move |
 |---|---|
-| An omitted variable changes the needed answer | Retain that variable, or retain a derived quantity sufficient for the question. |
+| An omitted variable changes the needed answer | Find which cases with the same summary give different answers (§4.4). Try retaining a comparison that separates them, or keep the variable if that is easier. |
 | The receiving operation admits a step unavailable in the source | Retain its enabling condition, restrict the receiving operation, or use the enlarged problem only for the bound it supports. |
 | Two representatives give different values | Change the representation or ask for a class property, such as a minimum or interval, and establish that new property's use. |
 | Agreement holds only on part of the domain | State and use that restriction if it includes the intended cases; otherwise seek another correspondence. |

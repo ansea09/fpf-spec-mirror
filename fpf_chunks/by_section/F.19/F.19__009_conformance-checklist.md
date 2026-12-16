@@ -6,12 +6,12 @@ section_id: "F.19:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__009_conformance-checklist.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:7 — Conformance checklist"
-line_start: 138232
-line_end: 138265
+line_start: 138436
+line_end: 138469
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -36,7 +36,7 @@ keywords:
 
 These questions guide one connected reading; they do not require separate recorded answers. `KindPreservationCheck` names the comparison required of every rewrite. Its separate result form is optional under F.19:4.1.
 
-| Check | Requirement |
+| Check | Criterion |
 |---|---|
 | `CC-F19-1` | The repair starts from the reader’s commissioned use. The selected span includes the words on which the reader’s inference or action depends. A named local wording problem may determine that span directly. |
 | `CC-F19-2` | The repair separates apparatus from content by the values named in `KindAndClaimMap`, `ActionGuidingClaimDetails`, and `FlowPosition`; lexical dislike is not enough. Role- and function-shaped wording remains content until the connected reading or, for an unresolved claim, `E.10.ROLE` or `A.6.F` recovers it. |

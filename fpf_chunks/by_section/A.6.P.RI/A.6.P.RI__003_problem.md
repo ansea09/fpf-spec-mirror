@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__003_problem.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:2 — Problem"
-line_start: 21724
-line_end: 21731
+line_start: 21784
+line_end: 21791
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

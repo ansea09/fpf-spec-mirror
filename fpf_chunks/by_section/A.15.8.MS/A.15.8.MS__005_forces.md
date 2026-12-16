@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__005_forces.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:3 — Forces"
-line_start: 33660
-line_end: 33670
+line_start: 33720
+line_end: 33730
 dependencies:
   - "A.15.8"
   - "A.19"

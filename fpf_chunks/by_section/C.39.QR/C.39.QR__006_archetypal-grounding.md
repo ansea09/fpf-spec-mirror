@@ -6,12 +6,12 @@ section_id: "C.39.QR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__006_archetypal-grounding.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:5 — Archetypal Grounding"
-line_start: 89676
-line_end: 89712
+line_start: 89828
+line_end: 89868
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -47,13 +47,17 @@ Now suppose C's access becomes unavailable from 11:00. The available person-hour
 
 #### C.39.QR:5.3 - Obtain a warranted population claim and use it for the agreed decision
 
-An audit lead is asked whether this month's completed records meet an agreed criterion for commissioning a cause investigation. The criterion is a defect proportion above 5%, supported by a two-sided 95% confidence interval whose lower limit exceeds 5%. The commissioned decision concerns that population and criterion.
+An audit lead is asked whether this month’s completed records meet an agreed criterion for commissioning a cause investigation. The rule authorizes the owner to commission it exactly when the lower limit of a two-sided 95% Wilson confidence interval for the proportion of defective records exceeds 5%.
 
-An analyst supplies a correct calculation: 40 defective inspections among 400, or 10%. Before returning it to the decision, the audit lead establishes what the inspected records represent. The register is reconciled with all completed records for the month. The selection log shows 400 independent uniform draws with replacement from that register. Every selected record was accessible. Inspectors applied the agreed defect definition, resolving ambiguous classifications against the records. In this constructed case these conditions are established; together they supply the sampling and measurement grounds that the ratio alone did not carry.
+An analyst reports that 40 of 400 draws returned a defective record, or 10%. What population does that figure tell us about? The audit lead checks the register against all records completed that month. The selection log shows 400 independent uniform draws with replacement from that complete register. A record drawn twice counts twice. Inspectors had access to every selected record and applied the agreed defect definition, resolving ambiguous classifications against the records. In this example those findings supply the sampling and measurement grounds that the ratio alone did not carry.
 
 Each draw therefore has the same defect probability: the unknown fraction of defective records in the fixed target population. The analyst applies the [Wilson interval for a binomial proportion](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm). For 40 of 400, its nominal 95% interval is approximately 7.43%–13.33%. The returned population claim is an estimate with that qualification, supported by the selection process and measurement. The confidence qualification belongs to the statistical procedure's repeated-sampling performance.
 
 The audit lead then makes the second judgement. The agreed criterion compares the interval's lower limit with 5%; 7.43% exceeds it. The owner receives the population, estimate, interval, sampling basis and criterion comparison, and commissions the investigation under the existing authority. The statistical result and the task's decision rule have supplied different contributions to this completed answer.
 
-Changing the decision rule would leave the population inference intact while changing its use for the task. For example, a rule requiring the same interval's lower limit to exceed 8% would not authorize commissioning on this evidence: 7.43% is below that threshold. The estimate and interval would remain the same. Conversely, a selection log covering only one office would change the population inference itself and require a return to the sample design. The two returns have different objects and useful continuations. The established relation, the permissible inference and the receiving requirement determine which work to retain and which to reopen.
+**Change the rule in this example.** Suppose the rule for this decision instead calls for the lower limit to exceed 8%. The estimate and interval stand. The lower limit of 7.43% falls short, so this rule gives the owner no authority to commission the investigation on that evidence.
+
+**Change the sample instead.** Keep the 5% rule and the reported numbers. Suppose the sampling register omitted every office but one, although the decision covers all offices. The calculation still supports an estimate for that office if the register covers its completed records and the sampling and measurement assumptions hold there. To answer for the whole population, establish what warrants extending the estimate to the missing offices or obtain evidence covering them.
+
+Return to the decision you face. Which conclusion depends on the way you obtained the evidence? Which depends on the rule for using it? Reopen each at the premise that changed.
 

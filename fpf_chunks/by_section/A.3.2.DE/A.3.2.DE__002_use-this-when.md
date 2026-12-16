@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__002_use-this-when.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:0 — Use This When"
-line_start: 12367
-line_end: 12385
+line_start: 12369
+line_end: 12387
 dependencies:
   - "A.3.2"
   - "C.37"

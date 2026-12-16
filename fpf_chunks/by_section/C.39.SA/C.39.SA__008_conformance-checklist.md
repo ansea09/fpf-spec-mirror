@@ -6,12 +6,12 @@ section_id: "C.39.SA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__008_conformance-checklist.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:7 — Conformance Checklist"
-line_start: 90305
-line_end: 90310
+line_start: 90463
+line_end: 90468
 dependencies:
   - "B.1"
   - "B.5.MR"

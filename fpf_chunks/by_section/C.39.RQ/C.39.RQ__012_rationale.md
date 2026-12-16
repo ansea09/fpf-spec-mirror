@@ -6,12 +6,12 @@ section_id: "C.39.RQ:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__012_rationale.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:10 — Rationale"
-line_start: 91582
-line_end: 91587
+line_start: 91740
+line_end: 91745
 dependencies:
   - "A.3.1"
   - "C.11"

@@ -6,12 +6,12 @@ section_id: "C.39.MC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__013_relations.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:12 — Relations"
-line_start: 91817
-line_end: 91824
+line_start: 91975
+line_end: 91982
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

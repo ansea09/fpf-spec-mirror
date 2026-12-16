@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 66679
-line_end: 66839
+line_start: 66739
+line_end: 66899
 dependencies:
   - "A.15"
   - "C.19.1"

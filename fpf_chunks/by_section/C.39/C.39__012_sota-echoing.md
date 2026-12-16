@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 89177
-line_end: 89225
+line_start: 89309
+line_end: 89361
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -56,6 +56,8 @@ For the choice of operations in §4.3.4, [Dijkstra, *Guarded commands*, §§3.3�
 
 [Sakcak et al., *Minimally sufficient structures for information-feedback policies*](https://arxiv.org/abs/2502.13852) relate sensing and retained information to the existence of a policy for a task. **Adapt** the question in both directions. A proposed action affects what you will need to remember. A limit on what you can learn or remember gives a reason to redesign that action. The test for one action that works in all the cases the performer cannot tell apart concerns the next choice. A claim about continued success also needs grounds for what remains possible after each choice.
 
+[Liffiton, Previti, Malik and Marques-Silva, *Fast, flexible MUS enumeration*, §2](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) relate minimal conflicts, minimal corrections and maximal satisfiable subsets. In §4.3.4 each optional constraint says that the same way of preparing and responding will also support this option. Keep the prior commitments fixed. The transfer depends on preserving feasibility when an optional constraint is removed. The parties still decide which offer to prefer and who may revise an obligation.
+
 [McFassel and Shell](https://cse-robotics.engr.tamu.edu/dshell/papers/ijrr2022abs.pdf#page=1) derive sensing needs from plans, including when the response depends on history. [Javdani and colleagues](https://proceedings.mlr.press/v33/javdani14.html) choose tests to narrow the possibilities to a region in which one decision will serve. **Adapt** the overlapping regions in §4.3.4 to derive the connection an operation could establish between its effects and the observations it makes possible. Counting the responses needed at one choice gives a lower bound. Feasibility also depends on which connections you can realize and use in time.
 
 For §4.3.4.2, [Javdani et al., pp. 431–434](https://proceedings.mlr.press/v33/javdani14.pdf#page=2) use groups of hypotheses that cannot be settled by one decision to guide the choice of tests. [Alur, Radhakrishna and Udupa, §§2–3](https://arjunradhakrishna.github.io/publications/tacas2017.pdf#page=2) construct expressions that work on parts of a problem and use predicates to select between them. **Adapt** the connection in both directions. From the effects of candidate operations derive groups that one course cannot handle. Use those groups to choose among observations, then return to the cases the chosen observations leave together and construct a course for each. The least-cost argument here concerns fixed, reliable observations with unchanged means of acting. It carries no guarantee about the cost of adaptive testing under a probability distribution.
@@ -77,6 +79,8 @@ The alternative is retrieval of an already adequate Method; it wins when it retu
 For §4.3.5, [Gentner on structure mapping](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf) motivates matching a system of relations across accounts. [Ainsworth’s DeFT](https://doi.org/10.1016/j.learninstruc.2006.03.001) distinguishes the work of relating representations from what each offers alone. [Zeldes and colleagues on eRST](https://aclanthology.org/2025.cl-1.3/) show how several discourse relations and their signals can coexist. [Zwaan, Langston and Graesser](https://doi.org/10.1111/j.1467-9280.1995.tb00513.x) study how readers relate narrated events along several dimensions. [Grosz and Sidner](https://aclanthology.org/J86-3001/) distinguish focus of attention, discourse purposes and linguistic structure. [Speer and Zacks](https://bpb-us-w2.wpmucdn.com/sites.wustl.edu/dist/e/952/files/2017/09/speermemlang05-20ut2xs.pdf) studied shifts in narrated time. Use these distinctions to ask what remains active and where to return. The comparison of engineering activities at a fixed date is a separate application of A.1.STM. [Ganter, Rudolph and Stumme, §3.2](https://iccl.inf.tu-dresden.de/w/images/4/49/IntroFCA-RW2019.pdf#page=7) give the two derivation operators of formal concept analysis. Applying them in succession explains why the return from common methods can include additional situations. This result uses a fixed relation and the test “all” in each direction. The comparison of coordinates and the test of what a practitioner can still infer come from the task and the structures modeled here. **Adapt** these contributions by taking away a premise supplied by the account and deriving the operation the practitioner would need to supply it. Test the result against the subject, since a recoverable discourse relation can still misstate what the work allows.
 
 [Clarke and colleagues, §4.3.1](https://cse.usf.edu/~haozheng/lib/verification/abstraction/cegar-smc.pdf#page=21) test whether a path in an abstract model has a corresponding path through the original states. [König and colleagues (2025)](https://arxiv.org/abs/2504.08617) investigate this question for graph transformations. §4.3.5 adapts the idea of retaining what is reachable along the particular path. To use it in reasoning, first establish which assumptions persist and which choices can be reopened. An account may invite a deliberate change of branch. The test can expose a missing distinction without establishing what a person actually thought.
+
+[*Logic and Games*, §§3–4](https://plato.stanford.edu/entries/logic-games/) describes how a choice in a first-order semantic game can depend on earlier choices and why exchanging the players needs care under imperfect information. In §4.3.5 we use a challenge to recover the order of choices in a proof. The information available to someone acting in the world comes from a separate account of the work. The bound on the number of situations needed to exclude a finite list follows by removing at least one answer each time.
 
 Reopen this line when a current direct Method supplies the entire use with less effort, when target applications expose a missing constructive operation, or when the explanation burden exceeds what the next decision can use.
 

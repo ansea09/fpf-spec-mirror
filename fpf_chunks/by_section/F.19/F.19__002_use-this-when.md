@@ -6,12 +6,12 @@ section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:0 — Use this when"
-line_start: 137888
-line_end: 137927
+line_start: 138062
+line_end: 138101
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -65,7 +65,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 
 - If only one already-visible FPF word or head has an unresolved technical use, follow the `E.10` entry for that use.
 - If the question is a durable reusable name, use `F.18`. When accurate words still suggest the wrong operation, use `F.18:4.3.2` to decide whether the reader needs another expression, another way to follow the subject or a distinction missing from the account.
-- If clear advice still demands work whose contribution, feasibility or requirement merits are unresolved, use `C.11.DUA` to repair that advice. Return here for any wording repair it needs.
+- If the advice is clear but you still cannot tell what the proposed work contributes, whether the recipient can do it or what warrants asking for it, use `C.11.DUA` to examine the advice. Return here for any wording repair it needs.
 - If source prose is only being observed and not admitted into governed technical prose, keep the observation source-side.
 - If evocation, rhythm, ambiguity, or parallelism is the declared work of a poem, quotation, ceremonial passage, or other expressive genre, do not flatten it into technical instruction. Apply `F.19` only to the technical claim or action that must remain recoverable.
 - If a language-specific grammar or idiom remains after the common semantic repair, use the applicable language profile.

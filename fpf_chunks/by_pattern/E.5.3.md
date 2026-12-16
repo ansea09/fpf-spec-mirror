@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.3.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "E.5.3 — Unidirectional Dependency between FPF Families"
-line_start: 105214
-line_end: 105295
+line_start: 105372
+line_end: 105453
 dependencies:
   - "E.4"
   - "E.5"

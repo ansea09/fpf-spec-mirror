@@ -6,12 +6,12 @@ section_id: "C.27.RTA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__012_sota-echoing.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:11 — SoTA-Echoing"
-line_start: 71787
-line_end: 71797
+line_start: 71847
+line_end: 71857
 dependencies:
   - "A.1.STM"
   - "A.15.8"

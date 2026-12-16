@@ -6,12 +6,12 @@ section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:5 — Archetypal Grounding"
-line_start: 138179
-line_end: 138219
+line_start: 138381
+line_end: 138423
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -65,11 +65,13 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Required long set | A legal set, interface signature, inventory, or safety checklist has many members. | Retain the full series when its kind, membership or governing rule, and closure are declared and each member changes use. |
 | Expressive parallelism | “By day they sailed, by night they sang” in a discussion of poetic form. The repeated construction carries the rhythm. | Retain only where evocation or rhythm is the declared work. In a technical message, rhythm does not earn repeated pairs or a delayed governing claim. |
 
-**Illustrative case — expert preparation and public wording.** A production-planning guide says, “Use their exact result for the plan; it is not a completion certificate.” A private briefing identifies the result as the forecasting team's demand estimate in Report R for 1–7 June under scenario S. The planner must compare that demand with available production capacity; a changed period or scenario requires an applicable estimate before comparison.
+**Illustrative case — expert preparation and public wording.** A production-planning guide says, “Use their exact result for the plan; it is not a completion certificate.” A private briefing identifies the result as the forecasting team's demand estimate in Report R for 1–7 June under scenario S. The planner is to compare the estimate with production capacity for that period under the same scenario. For a different period or scenario, the planner needs figures that apply to that comparison.
 
-An expert who knows the briefing can reconstruct this operation. The public sentence still leaves the result, comparison operands and change condition unstated, and the case supplies no reason for its reader to expect a completion certificate.
+An expert who knows the briefing can supply the missing comparison. The public sentence leaves the planner to guess which result to use, what to compare it with and when to reconsider either figure. Nothing in the case gives the reader reason to expect a completion certificate.
 
-Repair: “Compare the demand estimate in the forecasting team's Report R with available production capacity for 1–7 June under scenario S. If the period or scenario changes, obtain an estimate for the applicable period and scenario before comparing.”
+Here is one way to give the instruction.
 
-The repair makes the result, operands, applicability and action order public. It removes the empty intensifier and unsupported certificate alternative. The expert's reconstruction from private preparation and recovery from this repaired public instruction have different reading conditions.
+> Take the forecasting team’s demand estimate for 1–7 June under scenario S from Report R. Compare it with available production capacity for the same week and scenario. If the period or scenario changes, check which figures still apply. Replace any that no longer do before comparing.
+
+The revised wording tells the planner which figures to compare and when to check them again. If finding the capacity figure is also part of the lesson, the planner still needs a way to establish it. The intensifier and the warning about a certificate contributed nothing. In your own review, set aside what the private briefing let you supply. Which choices can the reader make with the material they will actually have?
 

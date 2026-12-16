@@ -6,12 +6,12 @@ section_id: "C.27.RTA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 71770
-line_end: 71778
+line_start: 71830
+line_end: 71838
 dependencies:
   - "A.1.STM"
   - "A.15.8"

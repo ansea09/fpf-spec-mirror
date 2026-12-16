@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.NAR.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
-line_start: 20435
-line_end: 20892
+line_start: 20491
+line_end: 20952
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -268,7 +268,7 @@ Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39
 
 **Work back from the choice, conclusion or method you want the reader to recover.** Try connecting the same statements differently. Could the result refer to another part, another date or another alternative? Would you arrive at a different conclusion or reach the same conclusion by a different route? If the route matters, show which operation makes the difference. Look for what settles that difference. It may be the identity of an object across two accounts, a correspondence between different objects, a rule for combining effects or a fact still to be obtained. If the work permits several alternatives, show who can choose among them.
 
-**Follow the connection in use.** Start from the result you just needed. What other question could get a different answer if the result changed? At each use say what follows there and on what grounds. A premise shared by two conclusions can settle one and leave the other waiting for a second premise. For several pending questions see C.39.QR:4.6.
+**Follow the connection in use.** Start from the result you just needed. What other question could get a different answer if the result changed? At each use check what follows there and how the reader can tell. A premise shared by two conclusions can settle one and leave the other waiting for a second premise. For several pending questions see C.39.QR:4.6.
 
 | What the reader has to do | What to make recoverable at the transition |
 | --- | --- |
@@ -276,12 +276,16 @@ Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39
 | Compare two models | Which question they share, how to read the answers in the same terms and what each specifies. For refinement, show a way to satisfy the revised model and why every way of satisfying it preserves the earlier assertions. For strict refinement, identify an answer the earlier model allowed and the revision excludes (B.5.MR:4.2). |
 | Use a case to illustrate a general account | Signal the turn into the example. Show what plays each relevant role, what the application needs from this case and what to establish afresh in another (E.7:4.1). |
 | Extend a conclusion to the requested range | What the question covers, which cases or contributions the argument reaches and what justifies the extension. A new case can be within the method's scope while still missing from the investigation. |
-| Follow an unfolding structure | Which continuations are available, what makes each possible, who can choose and what they will know in time. Use A.22.CGUS:4.1 to distinguish one course of events from the choices open before it occurred. |
+| Follow an unfolding structure | Which continuations are available, what makes each possible, who can choose and what they will know in time. If you show the reader information from several participants, can the one who acts make that choice without seeing what only the others know? Use A.22.CGUS:4.1 to distinguish one course of events from the choices open before it occurred. |
 | Change from finding a cause to supporting a claim or choosing a means | A cause helps explain how something happened. Evidence bears on what to believe. A purpose helps compare possible ways to achieve it. For “why?”, make clear which of these questions the next passage answers. |
 
-**What order does the work impose?** When one operation needs a result from another, locate the dependency within each operation. When does the result become available to the recipient? If it arrives late, which parts of the work can still begin? Which have to wait, and at what point? Trace each use separately when several activities need the result. Could the result reach the recipient while the operation that produces it is still under way? Tell the reader what has to be available by which point. When work recurs, distinguish successive occurrences.
+**What order does the work impose?** When you read “first” or “then”, try reversing the operations. What would prevent that? An order agreed by the participants can apply even when neither operation needs a result from the other (B.1.5:4.2). Check what the agreement covers. If you are reporting what happened, distinguish the order on that occasion from any restriction on doing the work another way.
 
-For each order you offer, find a way to complete the work with the available time, performers and means. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1). To establish that neither operation has to come first, check both directions of the comparison (C.29.PO:4.1–4.2).
+When one operation needs a result from another, locate the dependency within each operation. When does the result become available to the recipient? If it arrives late, which parts of the work can still begin? Which have to wait, and at what point? Trace each use separately when several activities need the result. Could the result reach the recipient while the operation that produces it is still under way? Tell the reader what has to be available by which point. When work recurs, distinguish successive occurrences.
+
+Name the points you are comparing (C.29.PO:4.1–4.2). For example, take “A before B” to mean that A has to finish before B starts. A feasible schedule where B starts while A is still under way rules that out. The same schedule also rules out having to finish B before starting A. It leaves open whether either operation could run entirely before the other.
+
+For each arrangement you offer, find a way to complete the work with the available time, performers and means. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
 **Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
 
@@ -289,7 +293,7 @@ For each order you offer, find a way to complete the work with the available tim
 
 > Before publication with the data, obtain both approvals. Have the analyst check the estimates. Then have the custodian check permission.
 
-A reader can take “then” to mean the custodian has to wait. The report identifies the data for both checks. Each reviewer has access from the outset and neither needs a result from the other. Both have enough time for either order. To decide about overlap, find what each needs while working. Suppose both are available together and can use separate authorized copies with all other means available. Now the account can offer all three choices.
+A reader can take “then” to mean the custodian has to wait. Suppose the publication agreement leaves the order open. The report identifies the data for both checks. Each reviewer has access from the outset and neither needs a result from the other. Both have enough time for either order. To decide about overlap, find what each needs while working. Suppose both reviewers are available together and can use separate authorized copies with all other means available. Now the account can offer all three choices.
 
 > Before publication with the data, obtain both approvals. The analyst checks the estimates and the custodian checks permission. The checks can overlap or run in either order. We explain the estimate check first.
 
@@ -299,9 +303,9 @@ Return to separate access. This time the report omits the file list. Only the an
 
 Suppose instead that the custodian can already check the terms of the survey agreement. The list first matters when the custodian matches the files to the agreement. Now write “The custodian can check the agreement right away. To approve release, the custodian also needs to confirm that the agreement covers every file on the analyst’s list.” Requiring the list at the start would exclude work the custodian could do while the analyst prepares it.
 
-Now suppose a correction changes the data used for one estimate. Which calculations used the affected values? Which approvals extend to the corrected version? The first question follows a dependency, the second the scope of an approval. Identify the version used for each calculation and the version each approval covers.
+Now suppose a correction changes the data used for one estimate. Which calculations used the affected values? Which approvals extend to the corrected version? The first question follows a dependency, the second the scope of an approval. Identify the version used for each calculation. Before releasing the corrected report with its data, find out whether both approvals cover that combination. Who can tell if they do? If each reviewer knows only their own decision, show how the person releasing the report can obtain both decisions in time and match them to the proposed release.
 
-**Return to the general operation.** For each handover, identify when the result can reach the recipient and where each activity first needs it. Check separately what the activities would need at the same time. Give each restriction where it affects the choice.
+**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and where each activity first needs it. Check separately what the activities would need at the same time. If a choice depends on several contributions, show how the participant making it can tell that they apply together. Give each restriction where it affects the choice.
 
 **Test what the account lets you infer.** Change the order of explanation while keeping the same information available at each choice. Can the reader still recover what is possible and who chooses? Keep the order and change one consequential connection. Give the reader the changed fact when it would become available in the work. Can the reader now revise each affected conclusion and keep the others? If disclosing information earlier changes a decision, the disclosure itself is part of the method to examine. In an exercise, preserve the learner's chance to discover a connection before showing it.
 

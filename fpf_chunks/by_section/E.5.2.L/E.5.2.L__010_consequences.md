@@ -6,12 +6,12 @@ section_id: "E.5.2.L:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__010_consequences.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:9 — Consequences"
-line_start: 105196
-line_end: 105199
+line_start: 105354
+line_end: 105357
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

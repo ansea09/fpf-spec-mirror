@@ -6,12 +6,12 @@ section_id: "C.39.QR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__012_sota-echoing.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:11 — SoTA-Echoing"
-line_start: 89754
-line_end: 89771
+line_start: 89910
+line_end: 89929
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -23,6 +23,8 @@ keywords:
 ### C.39.QR:11 - SoTA-Echoing
 
 Stanley and Szabó examine how the conversational setting can restrict the domain of a literal quantifier. McCarthy and Carter's corpus study distinguishes exaggeration in conversation through the surrounding turns and the speaker's purpose. Section 4.1.1 uses these observations to recover the commitment before testing it. Its echo question is a practical prompt. [On Quantifier Domain Restriction](https://doi.org/10.1111/1468-0017.00130) · [“There's millions of them”](https://doi.org/10.1016/S0378-2166(03)00116-4)
+
+[Virginia Tech’s module on quantification](https://math.vt.edu/proofs-project/Instructional_Modules/Module_3.html) separates producing a counterexample from stating exactly what a negation means. [Kosterna and colleagues (2026), §§3–6](https://aclanthology.org/2026.findings-emnlp.985/) study how well language models match preferred readings as formal cues and access to background knowledge vary. In §4.1.1 we use the work under discussion to construct a reply that would settle one reading and leave another open. A preference for a reading cannot establish which arrangement the parties agreed to.
 
 The practice question is how to preserve an encompassing question through partial work and warranted appraisal at a burden suitable for repeated use. The selected line is the explicit connection in section 4 of question recovery, typed inference, adequacy comparison, constructive return and attention at consequential occasions.
 

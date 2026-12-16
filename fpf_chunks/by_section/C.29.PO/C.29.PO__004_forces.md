@@ -6,12 +6,12 @@ section_id: "C.29.PO:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__004_forces.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:3 — Forces"
-line_start: 75496
-line_end: 75499
+line_start: 75581
+line_end: 75584
 dependencies:
   - "A.18"
   - "A.19"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.M.md"
-commit_sha: "07202077edcab313f0f4e8643e0c6d3b1c7a3109"
+commit_sha: "627369164f4146035489c3687837f2a439311797"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
-line_start: 24066
-line_end: 24474
+line_start: 24126
+line_end: 24534
 dependencies:
   - "A.10"
   - "A.20"
