@@ -6,12 +6,12 @@ section_id: "C.26.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__001_intro.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:intro — Intro"
-line_start: 70171
-line_end: 70176
+line_start: 70181
+line_end: 70186
 dependencies:
   - "A.10"
   - "A.15"

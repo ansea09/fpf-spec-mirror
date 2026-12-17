@@ -6,12 +6,12 @@ section_id: "C.27.TA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__001_intro.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:intro — Intro"
-line_start: 71396
-line_end: 71401
+line_start: 71406
+line_end: 71411
 dependencies:
   - "A.10"
   - "A.15.1"

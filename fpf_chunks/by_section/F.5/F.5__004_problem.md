@@ -6,12 +6,12 @@ section_id: "F.5:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__004_problem.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:2 — Problem"
-line_start: 131319
-line_end: 131333
+line_start: 131415
+line_end: 131429
 dependencies:
   - "A.10"
   - "A.15"

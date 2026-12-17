@@ -6,12 +6,12 @@ section_id: "C.41.UA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__012_sota-echoing.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:11 — SoTA-Echoing"
-line_start: 96964
-line_end: 96973
+line_start: 97003
+line_end: 97012
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,12 +6,12 @@ section_id: "C.37.CF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__012_sota-echoing.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:11 — SoTA-Echoing"
-line_start: 88122
-line_end: 88129
+line_start: 88132
+line_end: 88139
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

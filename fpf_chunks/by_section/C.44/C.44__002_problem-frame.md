@@ -6,12 +6,12 @@ section_id: "C.44:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__002_problem-frame.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:1 — Problem frame"
-line_start: 98317
-line_end: 98324
+line_start: 98365
+line_end: 98372
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -26,5 +26,5 @@ keywords:
 
 Start at a choice someone could still change. What would they have to notice to choose well? **How would they know where to look in the first place?** Try following your own proposed instruction while keeping the other work going. If the instruction assumes you have already spotted the very thing you tend to miss, it leaves the first choice to you.
 
-Use this method to construct, try and revise an arrangement for noticing and acting in time. You may decide to change what the work itself makes perceptible, protect an uninterrupted action, arrange help or develop a skill. If people already notice what matters and can use it together, leave that part of the work alone. For a known occasion and an intention you need to recall, [A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1) may suffice. If a known action is already due and compatible with the rest of the work, do it.
+Use this method to construct, try and revise an arrangement for noticing and acting in time. You may decide to change what the work itself makes perceptible, protect an uninterrupted action, arrange help or develop a skill. If the participants already notice what matters and can act on it together, leave that part of the work alone. For a known occasion and an intention you need to recall, [A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1) may suffice. If a known action is already due and compatible with the rest of the work, do it.
 

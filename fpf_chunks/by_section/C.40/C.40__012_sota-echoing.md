@@ -6,12 +6,12 @@ section_id: "C.40:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__012_sota-echoing.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:11 — SoTA-Echoing"
-line_start: 92856
-line_end: 92903
+line_start: 92895
+line_end: 92942
 dependencies:
   - "C.11"
   - "C.18"

@@ -6,12 +6,12 @@ section_id: "C.23:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__006_archetypal-grounding.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:5 — Archetypal Grounding"
-line_start: 68191
-line_end: 68243
+line_start: 68201
+line_end: 68253
 dependencies:
   - "A.10"
   - "B.3"

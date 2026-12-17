@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.17.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
-line_start: 63855
-line_end: 64270
+line_start: 63861
+line_end: 64276
 dependencies:
   - "A.1.1"
   - "A.10"

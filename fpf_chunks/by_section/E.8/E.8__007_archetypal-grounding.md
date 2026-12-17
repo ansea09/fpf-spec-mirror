@@ -6,12 +6,12 @@ section_id: "E.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__007_archetypal-grounding.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:5 — Archetypal Grounding"
-line_start: 106620
-line_end: 106655
+line_start: 106706
+line_end: 106741
 dependencies:
   - "E.10"
   - "E.10.MOVE"

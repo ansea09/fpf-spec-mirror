@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.11.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
-line_start: 34459
-line_end: 34710
+line_start: 34465
+line_end: 34716
 dependencies:
   - "A.15"
   - "A.15.7"

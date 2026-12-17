@@ -6,12 +6,12 @@ section_id: "C.40.DC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__013_relations.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:12 — Relations"
-line_start: 94900
-line_end: 94912
+line_start: 94939
+line_end: 94951
 dependencies:
   - "A.3.1"
   - "A.3.2"

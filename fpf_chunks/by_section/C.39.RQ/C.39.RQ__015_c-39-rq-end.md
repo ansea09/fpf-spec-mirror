@@ -6,12 +6,12 @@ section_id: "C.39.RQ:End"
 section_title: "C.39.RQ:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__015_c-39-rq-end.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:End — C.39.RQ:End"
-line_start: 91766
-line_end: 91767
+line_start: 91805
+line_end: 91806
 dependencies:
   - "A.3.1"
   - "C.11"

@@ -6,12 +6,12 @@ section_id: "C.39:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__006_archetypal-grounding.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:5 — Archetypal Grounding"
-line_start: 89116
-line_end: 89263
+line_start: 89151
+line_end: 89300
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -117,6 +117,8 @@ The author has constructed an instruction and shown its conditional application.
 **Example of predicting what I will try and deciding how to prepare.** Two ways of devising methods could have led me to the common cut. Do I usually look first for an operation that will act on both strips together? Or do I start by working out how far apart the finished lengths could be?
 
 I need a change that leaves the common cut available but puts my reason for trusting it in doubt. Suppose the new cutter feeds both strips under tension, and the materials stretch differently. On the first account I would try to align the strips as they enter the cutter. On the second I would estimate the mismatch after release even with perfect alignment. My first sketches and trials could help distinguish these accounts even if both led me to change the feed.
+
+**What if the question came with the job?** Suppose a colleague has already asked me to bound the mismatch after release. My estimate now tells you how I answer that question. To see whether I would think of asking it, look for an earlier occasion when I knew about the tension, had yet to choose a cut and had received no such suggestion.
 
 **How the same comparison helps me prepare.** When choosing where to align the strips, I can ask *when will the lengths be compared?* For a match after release, I need to allow for how the materials recover. If I have the measurements, I can put the stretched and relaxed lengths side by side in my sketch. Otherwise I could try the feed on offcuts. If the difference would spoil the match, could I change the feed to support the strips without tension or work out a separate allowance for each?
 

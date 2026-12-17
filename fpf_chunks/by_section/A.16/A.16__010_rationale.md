@@ -6,12 +6,12 @@ section_id: "A.16:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__010_rationale.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:9 — Rationale"
-line_start: 35530
-line_end: 35533
+line_start: 35536
+line_end: 35539
 dependencies:
   - "A.13"
   - "A.15.1"

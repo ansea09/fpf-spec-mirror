@@ -6,12 +6,12 @@ section_id: "C.40.PC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__013_relations.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:12 — Relations"
-line_start: 94651
-line_end: 94661
+line_start: 94690
+line_end: 94700
 dependencies:
   - "A.15.9"
   - "A.2.3"

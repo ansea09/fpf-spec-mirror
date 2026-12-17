@@ -6,12 +6,12 @@ section_id: "C.39.WI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__012_sota-echoing.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:11 — SoTA-Echoing"
-line_start: 91243
-line_end: 91283
+line_start: 91282
+line_end: 91322
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

@@ -6,12 +6,12 @@ section_id: "B.5.WN:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__006_archetypal-grounding.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:5 — Archetypal Grounding"
-line_start: 49445
-line_end: 49516
+line_start: 49451
+line_end: 49522
 dependencies:
   - "A.15.10"
   - "A.15.11"

@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 97757
-line_end: 98109
+line_start: 97805
+line_end: 98157
 dependencies:
   - "A.12"
   - "C.11"
@@ -222,7 +222,7 @@ Combine these arrangements where their contributions justify the cost. Specify w
 
 Construct the coupling that is required. Keep each contribution's needed timing while relating its preparation, execution and recovery to the other contributions and their shared means.
 
-When the person or agent who needs to notice a change is also keeping another activity going, [derive what to bring to their attention and when](https://fpf.tools/C.44:4). Check which observation can guide the decision to switch while both results remain attainable.
+When the agent who needs to notice a change is also keeping another activity going, [derive what to bring to their attention and when](https://fpf.tools/C.44:4). Check which observation can guide the decision to switch while both results remain attainable.
 
 For periodic work, the period says how often an event recurs; its phase says where it occurs relative to a reference. An action at another phase need not wait for the next regular event. Conversely, adding that action must leave the resources and time required for the regular continuation.
 

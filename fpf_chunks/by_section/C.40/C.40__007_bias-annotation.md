@@ -6,12 +6,12 @@ section_id: "C.40:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__007_bias-annotation.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:6 — Bias-Annotation"
-line_start: 92805
-line_end: 92808
+line_start: 92844
+line_end: 92847
 dependencies:
   - "C.11"
   - "C.18"

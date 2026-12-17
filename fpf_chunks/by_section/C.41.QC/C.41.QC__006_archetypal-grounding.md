@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 97252
-line_end: 97287
+line_start: 97295
+line_end: 97334
 dependencies:
   - "A.10"
   - "C.41"
@@ -52,7 +52,11 @@ For stored data, an adequate comparison of its values remains the cheaper starti
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 
+**Example of qualifying the findings for repair.** Keep the requirements for both storage and lookup. This time the stored identifier is `1` and lookup by `A17` fails as well. In one installation the lookup index is rebuilt from the stored identifiers after each correction. In the other, changing the stored item leaves the old key in the separate index until the team requests an update. The team has access to both the stored item and the index in each installation. The checker rejects both imports and tells the team to restore `A17` in the stored item.
+
+Suppose the wrong key is the only obstacle to lookup. In the first installation the usual rebuild restores lookup. In the second the team can follow the advice and correct the stored field, yet the retailer still cannot retrieve the item using the earlier order. One way to close the gap is to ask the team to restore lookup by `A17` as well. The team could correct the separate entry or arrange to regenerate it. Try retrieving the item from the earlier order as well as inspecting the stored field. To qualify advice for repair, vary what the correction reaches even when the failures look the same.
+
 **Example of testing a proxy under the intended conditions of use.** For a workshop display, “readable” may be judged from a desktop preview while participants will read the projected content from the back of a room. Qualification varies the viewing condition relevant to the exercise and asks a representative participant to interpret the content. A font-size threshold can be a useful local proxy only if its basis supports that use. Reconsider that proxy if glare or contrast makes text unreadable despite the chosen size.
 
-In both constructed examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
+Across these examples, a proposed check can give a dependable answer to a narrower question. Establish what connects that answer to the intended use before relying on it for the broader decision.
 

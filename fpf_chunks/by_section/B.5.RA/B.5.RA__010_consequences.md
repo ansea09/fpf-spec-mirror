@@ -6,12 +6,12 @@ section_id: "B.5.RA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__010_consequences.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:9 — Consequences"
-line_start: 50846
-line_end: 50851
+line_start: 50852
+line_end: 50857
 dependencies:
   - "B.5"
   - "B.5.MPC"

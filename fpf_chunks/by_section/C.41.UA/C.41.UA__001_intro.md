@@ -6,12 +6,12 @@ section_id: "C.41.UA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__001_intro.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:intro — Intro"
-line_start: 96831
-line_end: 96836
+line_start: 96870
+line_end: 96875
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,12 +6,12 @@ section_id: "A.10:4"
 section_title: "Solution — recover the objects before drawing the path"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__005_solution-recover-the-objects-before-drawing-the-path.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:4 — Solution — recover the objects before drawing the path"
 line_start: 28110
-line_end: 28376
+line_end: 28382
 dependencies:
   - "A.10"
   - "A.13"
@@ -228,6 +228,12 @@ Add producing or interpreting `U.Work`, each performer's A.13 core, independent 
 
 
 #### A.10:4.6b - Local evidence-use classifier and `RelianceDisposition` for source-bearing carrier or display reliance
+
+**Which part of the work does this record establish?** Choose the action or conclusion that depends on the record. Could the same entry be present if the work you rely on had gone differently? Find the observation or rule that distinguishes those possibilities. A narrower claim can suffice when the distinction makes no difference to the intended use.
+
+For example, the repair team receives a report about one fault and finds a second fault in the same material. Was the second fault present in the version the checker saw? Compare the delivered report with the findings recorded during that check. An earlier finding about the second fault can establish that the checker identified it even if the report omits it. Silence in the report alone leaves that question open. Whether the reported correction also remedies the second fault is a further question. Check the affected use or obtain other adequate evidence of the result.
+
+For a check intended to guide repair, C.41.QC:4.2 shows how to test whether the findings convey enough to act on.
 
 Use this subsection when a visible carrier, publication face, selected source `U.Episteme` ref, `EpistemePublicationRelation` occurrence ref when availability is material, source relation ref, or display is being relied on for a named claim or act. First recover the claim kind, the pattern or source rule that defines or tests the claim, the source/provenance path, and the bounded use. Broad words such as `source`, `metric`, `confidence`, `conformant`, `safe`, `ready`, `certified`, `approval`, or `permission` are recovery prompts, not relation names.
 

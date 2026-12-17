@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:1.1"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__004_forces.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:1.1 — Forces"
-line_start: 76925
-line_end: 76935
+line_start: 76935
+line_end: 76945
 dependencies:
   - "A.1"
   - "A.10"

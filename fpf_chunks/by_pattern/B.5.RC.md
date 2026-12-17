@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RC.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
-line_start: 50326
-line_end: 50514
+line_start: 50332
+line_end: 50520
 dependencies:
   - "A.6.3.RT"
   - "B.5"

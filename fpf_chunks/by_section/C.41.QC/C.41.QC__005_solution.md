@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 97192
-line_end: 97251
+line_start: 97231
+line_end: 97294
 dependencies:
   - "A.10"
   - "C.41"
@@ -28,7 +28,7 @@ A.10 governs evidence reliance; A.19.ULSAM governs a numerical aggregation. This
 
 Name the criterion, the question it interprets and the subject of that question. Recover the description and the assumption connecting it to useful work. When the criterion needs construction, use [C.41](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41---select-checklist-questions-for-a-work-result) §§4.1–4.2 to obtain a consequential work question and its basis. Use [C.39.RQ](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39rq---derive-criteria-for-a-method-in-use) when the missing criterion concerns a Method contribution.
 
-Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain.
+Identify the agent, procedure or tool used for the check. What does it observe? What answer does it give? What conclusion will the recipient draw from that answer? For a judgement, recover what the judge uses to reach it. For a script, instrument or model, establish which inputs it actually receives. Administrative claim-checking Methods supply the distinctions needed for that domain. If the recipient must put the work right, what will they need to learn even when they already know it failed?
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
@@ -45,6 +45,10 @@ Choose a challenge whose answer could change the proposed reliance. Use cases wi
 Predict which answers those differences support before inspecting the checker output. Then compare the outputs with adequate grounds for those expected distinctions. A false pass and a false failure can have different costs; inspect both where they affect the work.
 
 Where a rubric may drive the verdict independently of the subject, also hold the subject facts fixed and change the question. Establish what answer the new predicate supports before asking the checker. A reversed condition can call for the opposite answer; if only wording changes and the question stays the same, the expected answer stays the same. This distinction tests responsiveness to meaning without requiring every wording change to reverse a result.
+
+**Would the same verdict leave different work to do?** One sufficient objection can settle whether to return an item. When the recipient must correct all the faults in scope from the findings, start with a case that already warrants return. Work out one way to correct the first fault. Add a second fault that would survive that correction. The expected verdict stays the same. Before seeing the report, work out what the recipient must now be able to find and correct. If detection itself is under test, leave the location and number of faults for the checker to discover.
+
+Try the repair using only the findings and the resources the recipient will have. Recheck each affected use. Could the recipient follow the advice and still leave a necessary correction undone? In a second test, keep the repair assignment, the team's resources and the visible failures fixed. Vary which failures the same correction removes. One recommendation can suffice for several faults if following it remedies them all. Accept a different repair that meets the same obligations. If the check falls short, distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient could do with it (A.10:4.6b).
 
 When a decision about the judging arrangement depends on whether an alternative would give adequate answers with less effort or interference, compare the alternatives on the grounded cases. A question about whether the existing arrangement can be relied on may already be settled by its observations or by a known failure.
 

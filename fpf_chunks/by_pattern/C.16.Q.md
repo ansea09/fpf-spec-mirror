@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.Q.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
-line_start: 63038
-line_end: 63854
+line_start: 63044
+line_end: 63860
 dependencies:
   - "A.10"
   - "A.16"

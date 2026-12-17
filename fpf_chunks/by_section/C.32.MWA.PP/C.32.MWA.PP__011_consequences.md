@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__011_consequences.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:9 — Consequences"
-line_start: 84850
-line_end: 84859
+line_start: 84860
+line_end: 84869
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

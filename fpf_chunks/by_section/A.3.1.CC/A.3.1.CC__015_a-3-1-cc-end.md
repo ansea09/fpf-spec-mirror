@@ -6,7 +6,7 @@ section_id: "A.3.1.CC:End"
 section_title: "A.3.1.CC:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__015_a-3-1-cc-end.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:End — A.3.1.CC:End"

@@ -6,12 +6,12 @@ section_id: "C.41.SR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__002_problem-frame.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:1 — Problem frame"
-line_start: 96988
-line_end: 96995
+line_start: 97027
+line_end: 97034
 dependencies:
   - "A.10"
   - "B.1.5"

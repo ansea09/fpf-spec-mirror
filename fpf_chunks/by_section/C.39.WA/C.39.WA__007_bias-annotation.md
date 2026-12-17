@@ -6,12 +6,12 @@ section_id: "C.39.WA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__007_bias-annotation.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:6 — Bias-Annotation"
-line_start: 90169
-line_end: 90174
+line_start: 90206
+line_end: 90211
 dependencies:
   - "C.20"
   - "C.39.QR"

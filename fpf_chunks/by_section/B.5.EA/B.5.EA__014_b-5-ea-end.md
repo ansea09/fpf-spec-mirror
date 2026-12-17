@@ -6,12 +6,12 @@ section_id: "B.5.EA:End"
 section_title: "B.5.EA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__014_b-5-ea-end.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:End — B.5.EA:End"
-line_start: 49324
-line_end: 49325
+line_start: 49330
+line_end: 49331
 dependencies:
   - "B.5"
   - "B.5.4"

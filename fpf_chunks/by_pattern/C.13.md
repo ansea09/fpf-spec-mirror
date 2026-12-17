@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.13.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
-line_start: 61512
-line_end: 61782
+line_start: 61518
+line_end: 61788
 dependencies:
   - "A.1"
   - "A.14"

@@ -6,12 +6,12 @@ section_id: "A.15.10:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__011_rationale.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:10 — Rationale"
-line_start: 34417
-line_end: 34428
+line_start: 34423
+line_end: 34434
 dependencies:
   - "A.15"
   - "A.15.5"

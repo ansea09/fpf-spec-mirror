@@ -6,12 +6,12 @@ section_id: "C.29.PO:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__010_consequences.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:9 — Consequences"
-line_start: 75690
-line_end: 75693
+line_start: 75700
+line_end: 75703
 dependencies:
   - "A.18"
   - "A.19"

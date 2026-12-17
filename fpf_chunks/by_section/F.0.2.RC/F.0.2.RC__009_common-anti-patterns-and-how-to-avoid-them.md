@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 129921
-line_end: 129930
+line_start: 130017
+line_end: 130026
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

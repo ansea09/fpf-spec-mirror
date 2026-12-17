@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.QD.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
-line_start: 51899
-line_end: 52139
+line_start: 51905
+line_end: 52145
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

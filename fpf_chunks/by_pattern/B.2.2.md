@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.2.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
-line_start: 46273
-line_end: 46514
+line_start: 46279
+line_end: 46520
 dependencies:
   - "A.1"
   - "A.10"

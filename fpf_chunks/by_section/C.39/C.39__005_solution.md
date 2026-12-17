@@ -6,12 +6,12 @@ section_id: "C.39:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__005_solution.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:4 — Solution"
-line_start: 88502
-line_end: 89115
+line_start: 88512
+line_end: 89150
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -136,7 +136,9 @@ When plausible accounts recommend different actions, develop a serious rival and
 
 **How can I devise and revise a family of methods of thought or action?** You may have no idea where to begin. Or every method you try runs into the same obstacle. If you have yet to put the difficulty into words, notice what you adjust even when work goes well. What would happen if you stopped making that adjustment? What could you do if the need for it disappeared? See [B.5:4.1.2](https://fpf.tools/B.5:4.1.2).
 
-**Try this for yourself.** What would count as success? What do I work out afresh each time? Why do I trust the result? What change would leave me able to do the same work but give me reason to doubt the result? Would I notice in time? How could you check the result in the new situation? Try devising an operation that secures the very property you would check. What can it settle once for a whole family of tasks? What must you still be able to learn or do in each one? When you try the method, reconsider the choices that depended on anything that turned out differently.
+**Try this for yourself.** What would count as success? What do I work out afresh each time? Why do I trust the result? What change would leave me able to do the same work but give me reason to doubt the result? Would I notice in time?
+
+**Devise an operation from the grounds for accepting the result.** How would you check the result in the new situation? Pick a property you would check. What could vary without spoiling it? Look for an operation that lets you make just such changes, or one that establishes the property in the first place. Which part of the argument now holds for a family of tasks? What must you still learn or do in each one? In [§5.5](https://fpf.tools/C.39:5.5) a maker uses the way two lengths will be compared to devise a way of cutting the material. When you try the method, reconsider the choices that depended on anything that turned out differently.
 
 **Before I try again, what would even a successful attempt leave me unable to do?** Imagine having exactly what you are trying to obtain. Try using it for the purpose that led you to seek it. Include what you could still do or find out then.
 
@@ -158,9 +160,9 @@ You can compare what the tasks call for even before you have either method. Wher
 
 For example, “How can I decide every case?” can lead you to discard any test that leaves a case open. Where would it help just to rule some options out? Ask what every successful outcome needs. Look for a way to detect when it is missing. To accept some options, look instead for something you can establish that would suffice for success. If you owe a decision in every case, find a way to settle the cases still open. B.5.QD:4.2 works through a design example.
 
-**Return to how you develop methods.** Before the next task, predict what you would now try that you used to rule out. Follow what you devise, how you justify it and what you change when a prediction fails. Compare those choices across tasks before you conclude that your way of thinking has changed.
+**Try a stronger claim while keeping your original task.** When you need one method that works, ask whether *every* method you can generate would work. If one fails, what feature might explain the failure? If you can show that every method with that feature must fail under the same conditions, you can rule out a whole family at once. Try building a method without that feature. What else could still go wrong? Avoiding the feature is necessary. To finish, show that your construction meets the original test.
 
-**Work back from the grounds for accepting a result.** What would let you tell that it worked? Use the answer to look for an operation that secures the property you would otherwise have to check afterwards.
+If every way you can generate works, what have you built into the way you generate them? Which choices can you now leave to the performer? Check that at least one of those ways is available in each task you intend to cover.
 
 **Find something you can change.** Imagine a satisfactory result. Change one thing that would spoil it. Keeping that change, what else could you change to make the result good again? Look for an operation that produces both changes together. Once you know how to preserve the relation, what freedom have you left? Try using it to fit the whole. How far can one adjustment take you before you spoil the relation or run into another limit? If you cannot yet picture a result, start with something you can already do. Which effects come together when you do it? Which part of your problem could that solve? Where even that operation is missing, look for someone who obtains one of the effects you need (§4.2).
 
@@ -176,7 +178,7 @@ When the same choice comes up several times, try changing it in just one place. 
 
 Work back through the argument. What would have to change for it to stop applying? You might separate two effects that always came together, secure a relation by the way things fit together, or postpone a choice until you can observe what matters. Look for a skill, physical interaction or operation on a representation that could do this. Try to obtain its contribution with your old means too. You might already have been able to do it, at a cost you could not afford or by a route you had no reason to try.
 
-**From designing an algorithm to devising a way to change something in the world.** When designing an algorithm, ask which operations you can take as given and what you can compute with them. What makes the answer correct and what will it cost to obtain? Carry those questions over. What can the system doing the work actually change or detect? Which interaction with the subject will bring about the change? If the work has to be repeated, what will leave the system able to do it again? A computer can calculate how to bring about a change. Trace what uses that answer to produce the change itself (A.3.4:4.7).
+**Arrange for someone or something to carry out the method.** When designing an algorithm, ask which operations you can take as given and what you can compute with them. What makes the answer correct and what will it cost to obtain? Carry those questions over to a change in the world. What can the system doing the work actually change or detect? Which interaction with the subject will bring about the change? If the work has to be repeated, what will leave the system able to do it again? A computer can calculate how to bring about a change. Trace what uses that answer to produce the change itself (A.3.4:4.7). In the cutting example in [§5.5](https://fpf.tools/C.39:5.5), follow the drawing to what keeps the strips aligned during the cut.
 
 Decide when and how to establish the relation you need. Could an interaction secure a relation that you now calculate each time? Could you work it out once and express a rule for choosing during performance? Conversely, does the information arrive so late that you need to leave the choice to the performer? Compare the costs of arranging, using and revising each way. A change of the physical means may make a familiar operation affordable, or give you a new operation from which to build a different family.
 
@@ -198,7 +200,7 @@ Check how the performer can use the connection in time, which outcomes the new a
 
 **Design the action and the grounds for continuing together.** Ask both questions. *If I do this now, what will I need to know when I next choose? Given what I can learn and keep, what can I do now that will still let me make that choice?*
 
-* Start with a possible first action. At the next choice, which situations could still look alike to you? If you need a guarantee, find an action that works in every situation you cannot yet tell apart. Agreement for each pair can leave the whole group without a common choice. Include any grounds you will need to give for your choice. For a decision about risk, compare the consequences, their likelihoods and the risk you can accept instead (C.11.DUA).
+* Start with a possible first action. At the next choice, which situations could still look alike to you? If you need a guarantee, find an action that works in every situation you cannot yet tell apart. Agreement for each pair can leave the whole group without a common choice. For the construction by observation, including observations subject to error, see [MMP.8:4.4](https://fpf.tools/MMP.8:4.4). Include any grounds you will need to give for your choice. For a decision about risk, compare the consequences, their likelihoods and the risk you can accept instead (C.11.DUA).
 * Which earlier observations would help you choose? Try keeping the same mark for two or more of them. For each later observation, find a continuation that works in **all** cases compatible with that mark and that observation. If these are your only clues, you will have to choose alike in those cases. If you can choose and carry out such a continuation for every combination you may encounter, you have a rule you can use. If a group has no common choice, split it where the early observations allow. You may still be able to keep some cases together. With limited memory you may have to undo one grouping to try another.
 * Even keeping everything you could observe earlier may leave you unable to choose. Change what you observe, make the outcomes easier to distinguish, or try a first action that makes a common continuation possible. Derive afresh what you have to keep. For a sequence of choices, check that each choice leaves a way to finish or to keep going for as long as needed.
 
@@ -236,6 +238,25 @@ Suppose one final choice remains. You have finite lists of possible outcomes of 
 
 **On returning to the proposed device or procedure, reopen the choice of actions.** Even the smallest selection that covers all the outcomes one at a time can fail on the groups the device leaves you unable to distinguish. A larger selection of entirely different actions can work with that very device. Rebuild the rule for its actual signals by the first test above. If observing takes time, changes the subject or takes away an opportunity to act, use what you could achieve afterwards. [Library.Reference §7.3.3](https://fpf.tools/Library.Reference:7.3.3) shows both directions. If you are still building the methods you could choose between, use failed attempts to decide what to observe (§4.3.4.2).
 
+**What if the same signal can call for different actions?** When I make a short note for myself, I may know which job it concerns. When I use the note, I may also have a list that I could not see when I wrote it. Counting the different actions I might take can now overstate the number of marks I need. Try giving each mark a **rule for choosing an action** from what I will know then.
+
+* Begin at use. What will I still be able to tell then? Include what I will remember. For this comparison assume one decision, finite alternatives and reliable marks with meanings agreed in advance. Writing the mark leaves the later observations and the available actions unchanged. For each observation I could make when writing, keep together the possible combinations of job and later observation that fit it. A combination possible after one early observation may be impossible after another.
+* Try giving several early observations the same mark. For each later observation that can go with that mark, I need an action that works for **all** the cases that still fit both. The action can change with the later observation. The choices together give one rule. When each case has exactly one correct answer, [C.29.1:4.4](https://fpf.tools/C.29.1:4.4) shows which early observations must have different marks.
+* To invent the marks, try building the rules first. For each rule, which early observations does it cover? It covers one if it gives a suitable action for every combination still possible on that observation. Find enough rules to cover all the early observations. When writing, choose the mark for any rule that covers what I observe. If the meanings are fixed for me, first check which rules I can convey. Check the time and means to make and use the mark.
+
+**Example of deriving the rules.** Three jobs each require a different tool. I learn which job I have and can send one of two marks to the store before I leave. Only the store will see the final shortlist, which includes my job. The store must pack one tool using just the agreed rule, the mark and the shortlist. Either job on each possible list could be mine. We agree to number the tools by the jobs they serve. Suppose only the following two lists are possible.
+
+| Shortlist at the store | Tool for a circle | Tool for a cross |
+| --- | --- | --- |
+| Jobs 1 and 2 | 1 | 2 |
+| Jobs 2 and 3 | 3 | 2 |
+
+I built the columns by asking which jobs must have different marks. Job 2 can occur alongside either of the others, so I give it a cross. Jobs 1 and 3 never occur together, so both can take a circle. Two rules suffice for three jobs. Now allow a third list with jobs 1 and 3. Every pair can occur together. Any two marks would leave two jobs sharing a mark and the store could receive precisely their list. The store needs a third mark or another way to tell. If I too learn the list before sending the mark, two marks suffice again. I can indicate the first or second job in numerical order.
+
+**What if I know only part of what determines the job?** For example, I see the colour on a plug and the store sees the colour on its socket. Each can be blue or green, in any combination. Matching colours call for one tool and different colours for another. Either tool might be needed for either plug colour. If I simply list the possible tools, my observation appears useless. Keep the combinations. For a blue plug, a blue socket requires the first tool and a green socket the second. For a green plug the rule reverses. I can send the plug colour without knowing which tool the store will pack.
+
+**Back to developing my method.** What can the recipient tell when using the mark that the writer could not tell when choosing it? Try changing what a mark lets the recipient work out, who selects it or when a distinction becomes available. If the message changes what someone observes, try the possible preparations. For each preparation and each of its possible outcomes, could the next participant still finish with what they would know then (§4.3.4.1)? To find out what the recipient still needs to discover independently, try using the message without making that discovery ([C.44:4.6](https://fpf.tools/C.44:4.6)).
+
 **Which choices can I keep open?** Before you know which question you will pursue, you may have to decide what to measure and what to keep. Sometimes someone else will choose which result to ask of you. If you cannot keep every option open, how can you find the alternatives while you can still change the preparation?
 
 * **Start with one way of preparing.** Who makes the later choice? When does it become binding? When can you tell what was chosen, and which of your own decisions can you still change then? Suppose you will learn the choice in time to finish. List the options you can still carry out after that preparation. For a different preparation make a fresh list. Throughout, keep only plans that honour earlier commitments.
@@ -266,7 +287,7 @@ Even if you cannot reuse a result from a previous job, you may be able to use th
 
 Compare with the best way already available (C.38). Include what it takes to prepare, find, carry out, check and change each method. In use, check what you could actually observe and do at each choice and whether the means remain available. If the outcome surprises you, trace how it arose (C.32.MWA). Distinguish a physical limit on the transformation, a cost of computing an answer under a particular model, and what this agent can manage with the means and skills available. Revisit the part of your argument that depended on what changed.
 
-**Why do I keep devising the same kinds of methods?** What did you vary from one design to the next? What did you take for granted? Pick a feature the methods you chose have in common. What does it secure, where and when? Compare that with where and when you actually need the effect. If the task calls for the feature itself, keep it and look for a choice you still have.
+**Why do I keep devising the same kinds of methods?** What did you vary from one design to the next? What did you take for granted? Pick a feature the methods you chose have in common. What does it secure, where and when? Compare that with where and when you actually need the effect. If the task calls for the feature itself, keep it and look for a choice you still have. In [§5.5](https://fpf.tools/C.39:5.5) the maker predicts what to try first when a familiar cut becomes unreliable.
 
 Did you think of a method without that feature? If so, what became of it? If all you have are the final answers, several explanations remain open. You might have stopped at the first success. Even if you kept looking, you could have missed an alternative or dismissed it. In your next attempt, pay attention to what you consider, what you dismiss and when you stop.
 
@@ -306,9 +327,13 @@ Compare the development work each approach would still take, including what you 
 
 If you gain a skill, tool or representation, try your familiar approach with it too. Which operations cost less? Which can you now justify leaving out? What new methods do you think of trying? Include what it takes to learn the operation and turn its result into something you can use.
 
-**What changed in your thinking?** For the same task, try producing alternatives first and testing which ones work. Then start from what would justify accepting any of them and devise operations that secure that property as you build. Both approaches can use experiments and proofs. They differ in how you generate methods and what leads you to rule one out before trying it. You can use the second approach for one property and test another on the results.
+**Compare two ways of generating alternatives.** On the same task, first generate candidates and test them. Then try building a candidate from the property you need, as at the start of this section. What could you devise or rule out each way? Both approaches can use experiments and proofs. You can secure one property by construction and test another on the result.
 
 **Which methods am I likely to overlook?** Pick an operation you take for granted in devising a method. By the time you finish it, what have you already decided about the alternatives? Find the fact you rely on when you accept its result. Imagine a task where you can still perform that operation but the fact no longer holds. Even if you end up keeping the method, what now needs a fresh argument?
+
+**Who chose the question that led to this operation?** Recover the question you needed to settle at the time, even when working alone from your own notes. Did the task call for it? Did you choose it to help you invent a method, or had someone already posed it? Follow what you did with the answer. For example, a counterexample can finish a request to refute a rule. When you need a working method, the same counterexample can suggest a property to secure in every design. Which property did you actually use to generate the next design?
+
+To compare ways of answering an intermediate question, hold it fixed across attempts. To find out whether you would think of asking it and why, leave that choice open on fresh work. Look for the first proposal each question helps you build or reject. A new operation can serve an old line of inquiry. Two lines of inquiry can also work together when one tells you which cases to examine by the other.
 
 **Predict what you will try.** Try explaining an earlier choice in two ways. Would you always have started with that operation, or did you choose it because you had grounds to trust it then? On each account, what would you notice, build or rule out on the new task? Where would your reasons or actions first diverge? You might start the same way and differ only in when you consider the work done. Before attributing a choice to habit, establish what the task leaves the agent free to decide, which possibilities the agent knows about and which are within reach. For evidence about your own habits, look at what you tried while the choice was still open. To see what an agent notices independently, look at what the agent tries on unfamiliar work before anyone suggests an alternative. Compare that with what the agent can do once the alternative has been pointed out.
 

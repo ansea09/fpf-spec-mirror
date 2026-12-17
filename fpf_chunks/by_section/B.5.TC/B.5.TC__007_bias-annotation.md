@@ -6,12 +6,12 @@ section_id: "B.5.TC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__007_bias-annotation.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:6 — Bias-Annotation"
-line_start: 51834
-line_end: 51839
+line_start: 51840
+line_end: 51845
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

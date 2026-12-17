@@ -6,12 +6,12 @@ section_id: "C.16.RM:End"
 section_title: "C.16.RM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__014_c-16-rm-end.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:End — C.16.RM:End"
-line_start: 62832
-line_end: 62833
+line_start: 62838
+line_end: 62839
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"

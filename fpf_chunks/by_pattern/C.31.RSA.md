@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.RSA.md"
-commit_sha: "627369164f4146035489c3687837f2a439311797"
+commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
-line_start: 80252
-line_end: 80682
+line_start: 80262
+line_end: 80692
 dependencies:
   - "A.10"
   - "A.19"
