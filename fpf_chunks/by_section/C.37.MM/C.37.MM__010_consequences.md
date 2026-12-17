@@ -6,12 +6,12 @@ section_id: "C.37.MM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__010_consequences.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:9 — Consequences"
-line_start: 88235
-line_end: 88238
+line_start: 88321
+line_end: 88324
 dependencies:
   - "B.5.MR"
   - "C.2.1"

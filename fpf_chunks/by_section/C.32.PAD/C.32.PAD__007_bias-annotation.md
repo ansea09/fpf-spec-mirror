@@ -6,12 +6,12 @@ section_id: "C.32.PAD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__007_bias-annotation.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:6 — Bias-Annotation"
-line_start: 85471
-line_end: 85481
+line_start: 85557
+line_end: 85567
 dependencies:
   - "A.1.STM"
   - "A.10"

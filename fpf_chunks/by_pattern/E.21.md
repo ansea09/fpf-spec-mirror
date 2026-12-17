@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.21.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
-line_start: 124752
-line_end: 125426
+line_start: 124909
+line_end: 125583
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"

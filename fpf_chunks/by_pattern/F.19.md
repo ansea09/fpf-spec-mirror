@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.19.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
-line_start: 138141
-line_end: 138657
+line_start: 138322
+line_end: 138846
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -164,6 +164,14 @@ Read from the opening question to the decision, instruction or conclusion. What 
 For example, an engineer writes “We can't guarantee completion by noon.” I shorten it to “We can't finish by noon.” Suppose an early delivery would let us finish by noon, and a late one would defeat every available plan. These are the two possible arrival times. Showing how we can finish by noon with the early delivery overturns my rewrite. To overturn the engineer's conclusion I would need a plan that copes with either delivery. With those facts I can write “We can finish by noon if the delivery comes early. If it comes late, none of our available plans can meet the deadline.”
 
 **Back to the wording.** Keep the choice or uncertainty on which the conclusion turns. If the grounds establish only that the plans tried so far failed, say how far the inquiry got. To teach someone to settle the question, show how to find what a successful reply would have to cover ([C.39.QR:4.1.1](https://fpf.tools/C.39.QR:4.1.1)).
+
+**Could two readings agree in the example and lead to different actions elsewhere?** What would make a reader act on one reading and hold back on the other? Work out what each reading requires for that result. Could those facts hold together? See [C.39:4.3.5](https://fpf.tools/C.39:4.3.5).
+
+For example, return to the test reports in §4.3. Each test run has one final verdict. The same revision can pass one run and fail another. Two reports both say that the same run passed. Should I flag a conflict? Whether I group by run or by revision, I find none. Change one report to “failed” and both groupings give a conflict. Start again with two passes and change just the run number on one report. Neither grouping gives a conflict.
+
+When would grouping by revision give a false alarm? The reports would need to give opposite verdicts on the same revision. For both reports to be right, they would also have to concern different runs. “Flag opposite verdicts reported for the same revision” could now lead me to challenge two accurate reports. “Flag opposite verdicts reported for the same run” keeps the intended rule.
+
+**Return to the assignment.** When the performer needs the rule, give it. To find out how they choose a grouping, leave the run identifiers and other evidence available. The words “Find conflicting reports” leave the grouping open. “Group by run” settles it. Check what the heading, selection and arrangement of the reports already suggest. Either grouping gives the right answers in the first three cases. The fourth case distinguishes the two rules. To find out how the performer actually decided, examine their work.
 
 **Find an example before anyone has labelled it.** For a passage that teaches a general method, cover up each new instruction in turn. Do the same where an assertion introduces an object as if the reader had already identified it. Could you tell which object to inspect, which relation to use and what to do from the preceding account? Uncover the words. What has the writer silently chosen? Try another instance to which the method applies. If the passage assumes something peculiar to one instance, find the earliest words that depend on it, including the verb or the definite noun inside a command.
 

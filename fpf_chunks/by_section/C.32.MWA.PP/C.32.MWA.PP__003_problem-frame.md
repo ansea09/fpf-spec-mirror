@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__003_problem-frame.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:1 — Problem Frame"
-line_start: 84294
-line_end: 84303
+line_start: 84380
+line_end: 84389
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

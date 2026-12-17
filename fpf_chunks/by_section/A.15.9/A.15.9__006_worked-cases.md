@@ -6,12 +6,12 @@ section_id: "A.15.9:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__006_worked-cases.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:5 — Worked cases"
-line_start: 34153
-line_end: 34180
+line_start: 34208
+line_end: 34241
 dependencies:
   - "A.10"
   - "A.13"
@@ -20,10 +20,12 @@ dependencies:
   - "A.15.7"
   - "A.2.1"
   - "A.2.2"
+  - "A.2.8"
   - "A.2.9"
   - "C.11.DUA"
   - "C.2.1"
   - "C.38"
+  - "C.39"
   - "E.18.1"
   - "F.6"
 keywords:
@@ -36,6 +38,10 @@ keywords:
 An administrator asks whether moving one contractor submission from Thursday to Friday will miss the current pay run. The existing Thursday submission is already admissible under the contractor arrangement; only the proposed later date is unresolved. Before requesting new payroll Work, the administrator finds a dated payroll result covering the same payroll entity, cutoff, and calendar edition. The source is current for employee payments but explicitly excludes the contractor batch.
 
 The answer about Friday is still open. The employee calendar would read the same whether the contractor cutoff was Thursday or Friday. If that answer is needed to decide on the move, obtain the rule for this contractor and this pay run while the choice is still available. For a recipient who only needs one date already known to make the current run, Thursday answers the question. An agreement to retain Thursday can close the scheduling decision.
+
+**When would a summary settle feasibility and still leave the date open?** Consider a different scheduling request. Two groups must submit on the same day. Of three possible dates, each group can use exactly two. Each rules out only one date, so at least one of the three must work for both. Yet either group could rule out the particular date the administrator names. To schedule the submission, the administrator can ask payroll to confirm a date for both groups. Now change the summary. If one group can use all three dates, a date confirmed for the other group suffices.
+
+**Who devised the check?** In this example, a worksheet that already counts eligible groups for each date gives the specialist a way to find a common day. A count of two identifies a common day. The specialist can independently verify the counts against the calendars. To find out how the specialist would devise a check, give the scheduling requirement and access to the calendars before offering the worksheet. In any such request, identify the choice you need the specialist to make and check whether you have made it in preparing the material.
 
 #### A.15.9:5.2 - A heat-pump choice needs one acoustic result
 
@@ -55,5 +61,7 @@ A case worker receives a generated summary labelled *verified legal review*. The
 
 The case worker returns: “The generated summary can help locate sources, but is not qualified for this eligibility decision in this jurisdiction. That decision remains blocked on the missing legal basis.”
 
-A dated legal-result request becomes a continuation only if the obtainable contribution warrants acquisition for this case. If later evidence supports the tool or another Agent as the performer of bounded legal-research Work, those facts do not create legal authority or make the receiving administrative decision.
+Suppose the case worker can choose whether to seek a dated assessment. Apply §4.1 step 3 to the contribution it could make and the cost of obtaining it. Now keep the same summary, expected answer and cost. Suppose instead that an authorized officer has already commissioned a fresh assessment and the responsible service has accepted the order under a rule that makes it binding. Arrange that assessment or obtain an authorized change to the order. Here the case worker retains the eligibility decision. An applicable assessment can supply grounds for it.
+
+In either case, evidence that the tool or another Agent performed a particular piece of legal research would support that attribution. Authority to assess the case or decide eligibility needs separate grounds.
 

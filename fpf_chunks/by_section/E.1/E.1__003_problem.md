@@ -6,12 +6,12 @@ section_id: "E.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__003_problem.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:2 — Problem"
-line_start: 100463
-line_end: 100465
+line_start: 100592
+line_end: 100594
 dependencies:
   - "E.2"
 keywords:

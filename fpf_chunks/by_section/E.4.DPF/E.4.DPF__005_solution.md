@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 102983
-line_end: 103572
+line_start: 103112
+line_end: 103701
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -223,7 +223,7 @@ A combined presentation carrier stays neutral. Each constituent keeps its identi
 
 When recurring domain wording prevents reliable use of the DPF patterns, apply the shared restoration method in `E.10.ARCH` and keep the domain entry beside the patterns that use it. Identify a separate local profile only when several entries have a named maintained use. A filled table can express the profile. Its reusable layout rules supply the publication form. A DPF with no demonstrated recurring wording problem needs neither.
 
-Use `E.4.DPF` for the authoring route and its optional proposal or dependency branches, `E.4.PFAD` for framework-decision content, `E.8` to author patterns, and `E.4.PFR` only when a named maintenance use needs a relation or edition record. Use `E.11.PFP` for the common framework publication form, `E.24.PUB` for publication occurrence, form, carrier, audience, bounded use, availability, and access, `E.11` for practical entry, and `E.17` for a source-backed publication face. Use `E.4.DPF.DA` and `E.21` for package and pattern evaluation, `E.23` for improvement, and `G.11` for currentness. Each result or relation follows the predicate and evidence in its owning pattern.
+Use `E.4.DPF` for the authoring route and its optional proposal or dependency branches, `E.4.PFAD` for framework-decision content, and `E.8` to author patterns. If two passages appear to define the same relation, compare them under `E.4.PFR` §3.1. Add a relation or edition record only when a named maintenance task needs one. Use `E.11.PFP` for the common framework publication form, `E.24.PUB` for publication occurrence, form, carrier, audience, bounded use, availability, and access, `E.11` for practical entry, and `E.17` for a source-backed publication face. Use `E.4.DPF.DA` and `E.21` for package and pattern evaluation, `E.23` for improvement, and `G.11` for currentness. Each result or relation follows the predicate and evidence in its owning pattern.
 
 If one receiving use needs reusable conditional unfolding, select one exact `A.22.CGUS` `ConstraintGovernedUnfoldingStructure` separately from this MethodDescription. Recover its A.22 identity, separately identified constituents and obtaining relations, applied constraints, more than one admissible continuation, and explicit stops or returns; keep any demonstrative walkthrough as a separate C.2.1 episteme. Otherwise keep the route Plain.
 
@@ -393,7 +393,7 @@ For access-facing carriers and routes, keep the same framework edition identity,
 
 When an implementation uses a skill pack, MCP service, endpoint, retrieval or search route, or assistant integration, classify it through those same predicates. If the route returns a generated or discovered result for architecture use, apply `C.35` to that result; if it performs Work or triggers tools, use `A.15` and the pattern that defines the local tool or Work relation; if it claims currentness, evidence, assurance, or decision authority, retain the direct rule and grounds for that claim.
 
-Use `G.11` for currentness, `A.10` for an implicit or required-replayable source-to-use account, `B.3` for a named assurance claim, and `E.9` for a decision that needs its rationale record. Take the DPF architecture from the accepted architecture answer and the framework episteme. Use `E.4.PFR` only when a named maintenance use needs a stable relation representation.
+Use `G.11` for currentness, `A.10` for an implicit or required-replayable source-to-use account, `B.3` for a named assurance claim, and `E.9` for a decision that needs its rationale record. Take the DPF architecture from the accepted architecture answer and the framework episteme. Use a record under `E.4.PFR` only when a named maintenance task needs a stable representation of the relation.
 
 Starter evaluation characteristics for a principle-framework improvement loop:
 

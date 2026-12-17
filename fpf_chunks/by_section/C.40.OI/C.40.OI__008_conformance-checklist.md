@@ -6,12 +6,12 @@ section_id: "C.40.OI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__008_conformance-checklist.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:7 — Conformance Checklist"
-line_start: 93939
-line_end: 93955
+line_start: 94058
+line_end: 94074
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -32,7 +32,7 @@ A conforming use or companion account:
 3. **MUST** distinguish the inquiry's return time, available effort and relevant change or consequence horizon.
 4. **MUST** expose protected conditions before candidate selection.
 5. **MUST** distinguish qualified grounds, explicit hypotheses, supplier promises, and search leads.
-6. **MUST** select an inquiry budget from attainable contribution, whole burden, available means and permissions, or use a sufficient existing answer.
+6. **MUST** account for work already due and select any additional inquiry budget from attainable contribution, whole burden, available means and permissions. Reuse a sufficient existing answer where it fulfils the task.
 7. **MUST** identify the selected result, its owner or next pattern, and what makes the return sufficient for the present use.
 8. **MUST NOT** present the inquiry as a recommendation, choice, programme, Guide, performed Work, observed effect, or intervention authority.
 9. **MUST** preserve independent Construction and Advising entry; no PatternID order may be presented as a mandatory lifecycle.

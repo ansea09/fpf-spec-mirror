@@ -6,12 +6,12 @@ section_id: "E.9:4"
 section_title: "Solution — state the decision before distributing it"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__006_solution-state-the-decision-before-distributing-it.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:4 — Solution — state the decision before distributing it"
-line_start: 107451
-line_end: 107605
+line_start: 107596
+line_end: 107756
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -94,8 +94,8 @@ A nontrivial DRR must also make the following parts of the decision available fo
 | **Naming, ontology, and wrong-carrier-confusion account** | Head/branch/object/move/outside-work separation, tempting wrong-pattern assignment or wrong non-pattern FPF kind-reference assignment, and any load-bearing `F.18` naming obligation needed to keep the selected answer truthful by value. | Problem frame, Decision, and Rationale. |
 | **Reusable content-disposition when triggered** | Whether a potentially reusable selected non-pattern FPF kind-reference pair remains local, is generalized now, is rejected, or is placed outside the current decision with named pattern, selected non-pattern FPF kind-reference pair, or decision record. | Decision and Rationale. |
 | **Loss and recoverability template when source-loss or scope narrowing is declared** | Preserved distinctions, dropped distinctions, admissible use, non-admissible downstream use, recoverability class, and reopen/stop rule. | Decision and Consequences. |
-| **Selected locus and related-pattern boundary account** | Why the selected loci carry the content, which tempting selected loci stay outside, and which patterns govern the claims, relations, or boundaries left outside. | Decision and Rationale. |
-| **Convergence and overlap account when several content-decision branches touch the same carrier set** | Whether overlap is valid convergence or an architecture problem requiring reconsideration, what agreement across selected loci must hold, and whether the decision selects or refuses a new pattern or selected non-pattern FPF kind-reference pair. | Decision and Consequences. |
+| **Selected locus and related-pattern boundary account** | Why the selected loci carry the content, why other candidates stay outside and where to find the definitions, constraints or tests for the claims, relations and boundaries left outside. | Decision and Rationale. |
+| **Convergence and overlap when several choices within or across decisions affect the same carriers or appear to set the same rule for one use** | Whether overlap is valid convergence or an architecture problem requiring reconsideration, what must agree across the affected loci, what can change separately, and whether the decision selects or refuses a new pattern or selected non-pattern FPF kind-reference pair. For two apparent definitions of one rule, compare the effects of revising each in turn. | Decision and Consequences. |
 | **Selected-answer stability boundary** | Which elements of the selected answer are fixed now for later FPF drafting, and which later elaborations may strengthen wording, examples, source-use rows, or validation evidence without reopening the selected answer. | Decision and Consequences. |
 | **Impact, practical gains, and remaining validation evidence obligation** | Affected patterns and selected non-pattern FPF kind-reference pairs, practical gains/costs, authority or release consequences when they follow from the content decision, and the remaining validation evidence obligation that constrains later authoring or landing. | Consequences. |
 | **SoTA and competitive-positioning account when load-bearing** | Current best-known problem-solving source anchors and source-derived moves under E.8 that discipline the decision, what problem-owning domain or practice they answer to, which official, popular, or legacy alternatives they reject or bound when relevant, and what unresolved uncertainty would materially change the selected answer. | Problem frame, Rationale, and Consequences. |
@@ -125,6 +125,12 @@ The DRR episteme lives **outside** normative Core. A separately governed accepta
 Once realization is separately authorized, authors apply the selected answer to its loci in dated authoring work. The changed Core content, authoring work, result claims, checks, witnesses, publications, and any landing or release record remain distinct; apply the relevant pattern to each claim. The DRR remains external provenance and temporary convergence support; after realization, the enduring semantics must be available in Core.
 
 Authors using a separately accepted selected answer may elaborate examples, SoTA-Echoing, recognition sections, local wording, and neighboring fit inside its declared stability boundary. A change to the selected answer, selected loci, outside boundary, reusable-content disposition, or loss/recoverability regime requires a successor decision result and DRR episteme rather than a silent edit to downstream prose.
+
+**Which change would count?** When two passages appear to set the same rule for the same use, suppose their drafts disagree. Under each account, which text should the author use to correct the other? Where can the author change the rule? Try an amendment in the first passage alone, then in the second alone. What else has to happen before the change takes effect? Where the rule affects a decision, try a case in which the proposed change would alter that decision. Which answer would apply before and after adoption? Correcting a quotation leaves the quoted rule intact. A reference to a fixed edition can still require the earlier answer.
+
+If the two instructions for changing the rule cannot both hold, there is an architecture conflict even when the current answers agree. For example, each team might claim that only its definition settles the question. A single passage can define the rule while both teams share responsibility for approving a revision. When the claims conflict, state them and settle where to define the rule, what the other passage contributes and which uses to reconsider together. If the terms are missing, identify the decision still needed. Establish separately who may make it.
+
+**What if the answer stayed the same?** Identify what the changed premise justified. Follow it to each instruction or example that relied on it, including those whose wording still fits ([C.39.QR:4.6](https://fpf.tools/C.39.QR:4.6)). At each use, what can the reader still conclude, on what grounds and for which cases? Try the next case that the old explanation covered. Independent evidence may recover one result while leaving the general instruction unsupported. Use that difference to decide whether to change the example, the instruction or the content decision itself.
 
 Improvement work may apply E.23 to a DRR episteme. That work, its method applications, quality-result claims, and witnesses are separate from the DRR and do not turn the record into a pattern draft. When a successor decision relies on SoTA, its result must show what changed in the selected answer, locus obligation, boundary, example, validation obligation, or reopen condition; otherwise the source use remains rationale-only or lineage-only.
 

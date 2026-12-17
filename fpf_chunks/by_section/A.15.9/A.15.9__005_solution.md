@@ -6,12 +6,12 @@ section_id: "A.15.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:4 — Solution"
-line_start: 34106
-line_end: 34152
+line_start: 34155
+line_end: 34207
 dependencies:
   - "A.10"
   - "A.13"
@@ -20,10 +20,12 @@ dependencies:
   - "A.15.7"
   - "A.2.1"
   - "A.2.2"
+  - "A.2.8"
   - "A.2.9"
   - "C.11.DUA"
   - "C.2.1"
   - "C.38"
+  - "C.39"
   - "E.18.1"
   - "F.6"
 keywords:
@@ -36,14 +38,20 @@ Begin with the result the recipient is owed or the decision the outside contribu
 #### A.15.9:4.1 - Follow the nine-step bounded-result sequence
 
 1. **Name the receiving decision or Work.** Who needs the result, for which action, explanation or commissioned assessment, and by when? If its use depends on another contribution, identify the condition they must satisfy together.
-2. **Establish who can use the available result and when.** Establish what must be independent and which material the assessor may use. For a blind or unprompted judgement, withhold the earlier conclusion until the assessor has made their own. An assessor may also know that conclusion and be commissioned to reach a judgement on their own grounds. When the task is to examine the first assessor’s reasoning, supply the argument itself. Identify the result or claim, its subject, conditions, source, date or window, qualification, and intended use. Apply `A.10` only to the evidence, currentness, provenance, and bounded reliance needed. Use the result where adequate and retain the limit that matters.
+2. **Establish who can use the available result and when.** Ask what must be independent and which material the assessor may use. For a blind or unprompted judgement, withhold the earlier conclusion until the assessor has reached their own. An assessor may also know that conclusion and be commissioned to reach a judgement on their own grounds. When the task is to examine the first assessor’s reasoning, supply the argument itself.
 
-   Check whether the result applies to this claim and configuration. A narrower result can settle the use when the receiving decision only needs that result. If the requested answer could still differ, state what remains unresolved. If the order also requires a new performance, delivery or signed decision, an existing answer may supply a premise. Complete the outstanding work under the agreement.
+   Identify the result or claim, its subject, conditions, source, date or window, qualification, and intended use. Apply `A.10` only to the evidence, currentness, provenance, and bounded reliance needed. Use the result where adequate and retain the limit that matters.
+
+   Check whether the result applies to this claim and configuration. When you have only a summary, try changing the facts behind it while keeping the summary true. Can the answer to today's question change? If the recipient must choose now and needs a guarantee, which action, if any, works in every case that fits the summary and the other evidence? Even a conclusive answer about feasibility can leave that choice open. Work back from the choice. What could rule out the action you propose? If that evidence is available, recover just enough to support a choice. Otherwise identify what remains unresolved. Use step 3 to decide whether to request that evidence or ask a specialist to settle the question. See `C.39:4.3.4.1` when further choices depend on what will become known later.
+
+   A narrower result can settle the use when the receiving decision only needs that result. If the order also requires a new performance, delivery or signed decision, use the existing answer as a premise where permitted and complete the outstanding work under the agreement.
 3. **Determine what must be obtained.** For a new contribution owed under the agreement, identify the required work, performer, independence and timing as applicable. When a further inquiry is discretionary, use `C.11.DUA` to compare an obtainable calculation, interpretation, limit, objection, observation, decision, or other contribution with the present answer, narrower action, alternative, deferral, or stop. Include formulation, qualification, delivery, supplier Work, interpretation and use, delay, displaced work, and downside within the receiving horizon.
 
    For a discretionary inquiry, ask how its return could change what the recipient may decide, do or justify. Weigh that gain against the burden. Frame the request around the contribution required. A supported answer, a bounded objection or a stated obstacle may each guide the next move. A second independent opinion can still be owed when its conclusion is already known.
 4. **Bound the subject and use.** Specify the situation, relevant interval and what counts as fulfilling the order. Is the supplier to report a fact, recommend a choice, or decide within a mandate? Establish who holds the choice at the point an action becomes binding and which decisions remain with the client.
-5. **Recover what the supplying practice is to choose or perform.** Apply the agreed or mandated Method when the commission specifies it. When the supplier is entrusted with the choice, preserve its discretion within the stated conditions. Establish what conclusion or disposition the supplier is authorized to give and who owns the decision that uses it. If a required Method or source is unknown, identify what is missing. Use step 3 for discretionary further inquiry.
+5. **Recover what the supplying practice is to choose or perform.** Apply the agreed or mandated Method when the commission specifies it. Leave the supplier the choices entrusted to them within the stated conditions. Establish what conclusion or disposition the supplier is authorized to give and who owns the decision that uses it. If a required Method or source is unknown, identify what is missing. Use step 3 for discretionary further inquiry.
+
+   If the supplier must devise a check independently, try doing it from the materials you plan to send. Which comparison did you already choose in selecting the cases or arranging the figures? Could the supplier make a different comparison from what you supplied? Give the supplier the question and constraints, access to the evidence they may use and time to choose. Keep required safeguards in place. Where the order calls for an unprompted choice, obtain the supplier's approach before showing yours. If the material has already been seen, establish which choices remained open. An independent judgement using a prescribed calculation can still fulfil an order for that judgement.
 6. **Recover performer and authority only when reliance needs them.** A small exchange may not need either. When they matter, establish capability, access, conflict, assignment, permission, authority, responsibility, and commitment under the patterns governing them.
 
    When the receiving claim identifies a dated supplier Work, recover each performer through `A.13`, let `A.15.1` independently admit the dated Work, and use `F.6` afterward only if the receiving use also needs to say under which assignment the Work was performed.
@@ -57,7 +65,7 @@ The sequence is logical, not a compulsory workflow. Step 2 can close a useful na
 
 #### A.15.9:4.2 - Return the first result in ordinary language
 
-For a small reversible use, give the result and what the recipient needs to use it. Who is to make the choice? A payroll specialist asked for an eligible date can supply one. If also entrusted with choosing and booking that date, the specialist can complete the booking. Section 5.1 works through a proposed change of date when the available calendars cover different pay runs.
+For a small reversible use, give the result and what the recipient needs to use it. Who is to make the choice? For example, a payroll specialist asked for an eligible date can supply one. If also entrusted with choosing and booking that date, the specialist can complete the booking. Section 5.1 works through a change of date and the evidence needed to choose one.
 
 When acquisition has been selected under §4.1, a compact request may read:
 
@@ -73,6 +81,6 @@ Keep incompatible focuses separate. An account about the receiving decision is n
 
 #### A.15.9:4.4 - Separate recognition from assurance
 
-- **Recognition.** A title-, department-, document-, approval-, or tool-shaped request that cannot yet name the result and receiving use is enough to open `A.15.9`. One available-result check and a short answer with its use limit can finish the question. A new request is one possible selected continuation.
+- **Recognition.** Ask what the recipient needs when the request mentions only a title, department, document, approval or tool. Also check for work still owed when the answer seems settled. An available result and a short explanation of its limits can finish the question. Use §4.1 to establish what remains to be done.
 - **Assurance.** Safety-, release-, compliance-, irreversible-, or high-impact use adds the applicable domain Method, evidence, authority, independence, assurance, acceptance, and stop rules. A concise request does not lower those burdens, and a fluent answer does not satisfy them.
 

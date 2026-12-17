@@ -6,12 +6,12 @@ section_id: "C.30.LCA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__002_problem-frame.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:1 — Problem frame"
-line_start: 78662
-line_end: 78705
+line_start: 78748
+line_end: 78791
 dependencies:
   - "A.10"
   - "A.20"
@@ -79,9 +79,9 @@ Use either `selectedControlStructureRef` or a `structureGap`. A positive control
 
 Add a described holon, an architecture-relation occurrence or claim, rate bands, control-layer relations, boundaries, view and viewpoint-conformance facts, source return, representation, or publication only when they change the intended use. Add participating Systems, local classifications, assignments, Methods, Work, and F.6 attribution only when those neighboring facts are independently current.
 
-When either form includes control Work, each Work ref names an occurrence independently admitted under A.15.1 after every performer is recovered through A.13.
+A control diagram can show who receives a reading or sends a command without asserting that anyone performed Work. For each claim of actual Work, establish the performer System, its qualification for the local role and the assignment that held at the time (A.13). Establish the occurrence and the Method followed under A.15.1. A label on a diagram cannot supply these grounds.
 
-`assignmentRows` and `actualControlWorkAttributionRefs` remain optional: include them only when the note, view, or receiving use expressly represents precise assignment-bound attribution. Any present attribution ref resolves through F.6 to the same obtaining A.13 assignment; absence or failure of attribution alone leaves independently admitted Work intact.
+What the view displays is a separate choice. Include `assignmentRows` when the view needs to show assignments. Use `actualControlWorkAttributionRefs` for precise attribution of a contribution to an assignment. Resolve each such reference through F.6 to the same assignment established under A.13. Both fields can be absent in a view that relies on independently established Work. Failure to establish an F.6 attribution alone leaves that Work intact. Failure to establish a required performer assignment calls the Work claim itself into question.
 
 If the same finding invalidates an admission premise, recheck that premise and the conclusions that used it. The note or view creates none of these facts.
 

@@ -6,12 +6,12 @@ section_id: "C.39.MF:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__009_conformance-checklist.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:7 — Conformance Checklist"
-line_start: 90876
-line_end: 90886
+line_start: 90974
+line_end: 90984
 dependencies:
   - "A.15.6"
   - "A.3.1"

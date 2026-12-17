@@ -6,12 +6,12 @@ section_id: "E.4.FPF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__013_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:12 — Relations"
-line_start: 102408
-line_end: 102417
+line_start: 102537
+line_end: 102546
 dependencies:
   - "C.33"
   - "C.34"
@@ -41,7 +41,7 @@ keywords:
 
 - **Specializes:** `E.4` for work on the form of FPF.
 - **Builds on:** `E.2` Pillars through `E.2.DA` for whole-FPF adequacy.
-- **Coordinates with:** `E.4.PFR` when a named maintenance consumer needs a reusable relation, edition, dependency, publication, access, deprecation, or supersession record. Otherwise state the relation.
+- **Coordinates with:** `E.4.PFR` §3.1 to compare two passages that appear to define the same relation. State the relation directly. Only add a reusable relation, edition, dependency, publication, access, deprecation, or supersession record when a named maintenance task needs one.
 - **Coordinates with:** `E.4.DPF` and `E.4.DPF.DA` as sibling patterns for domain and local frameworks, not as FPF-level substitutes.
 - **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11`, `E.17` for first entry, projection, and publication or access use.
 - **Coordinates with:** `G.2`, `G.11`, `C.33`, `C.34`, and `C.35` for source, currentness, structural preservation, and admission of generated or discovered results for architecture use.

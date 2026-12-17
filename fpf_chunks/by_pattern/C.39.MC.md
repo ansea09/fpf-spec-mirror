@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 91807
-line_end: 92025
+line_start: 91905
+line_end: 92123
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -34,7 +34,7 @@ keywords:
 
 Start by asking: **Which Method-architecture result do we need now, and what fact could change that need?** For example: “We can review the candidate description, but cannot yet claim that its proposed Methods form one whole. Which result should we obtain, and what stays valid when the missing evidence arrives?”
 
-The first useful answer can be spoken: “Review these unchanged claims through A.3.1.QM; keep the whole claim unresolved under B.1.5.CM; publication remains blocked by its separate condition. Reopen the whole claim when its missing relation basis arrives.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and names the intended performer and any feedback condition needed for that continuation.
+The first useful answer can be spoken: “Review these unchanged claims through A.3.1.QM; keep the whole claim unresolved under B.1.5.CM; publication remains blocked by its separate condition. Reopen the whole claim when its missing relation basis arrives.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and identify any feedback needed. State who will act or when that choice can be made.
 
 The practical gain is continuity across Method-development questions. Each new fact returns to the result it can change; the practitioner need not restart qualification, comparison, description, and support work together or reconstruct their boundaries from a reading sequence.
 
@@ -90,7 +90,7 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
 1. **Carry the result boundary forward.** In ordinary language name the Method, candidate account, proposed relation, description, or other subject under decision. Retain which claims are established, proposed, contradicted, or unresolved and which source or result supports them.
 2. **Expose only relevant continuations.** For each alternative state the result it could obtain, the condition it needs, the facts known now, and whether it is available, blocked, or unknown. Name the first missing fact or rule. Do not add alternatives merely to make the account branch.
 3. **Keep material relations readable.** State a prerequisite result, local order, alternative, conflict, support condition, check, or return when it changes this use. Two nearby patterns can remain an unordered neighborhood. Use each relation's governor; a connecting arrow, contents order, or shared profile supplies no relation by itself.
-4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. That result names the chooser and, for a selected action, its intended performer, with any stop or feedback condition needed for the continuation; establish capability, access, permission, or authority only when the action needs it.
+4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. Identify the chooser. State who will act, jointly if necessary, or what the decision leaves for later allocation. Check that any later choice can still meet the commitment. Include the stop or feedback condition needed for the continuation. Establish capability, access, permission or authority when the action depends on it.
 
    If Work is blocked by a missing performer, support, or continuation-state relation, use A.15.8's actual-Work configuration branch before returning to choice. An assistant's recommendation is input to that choice.
 

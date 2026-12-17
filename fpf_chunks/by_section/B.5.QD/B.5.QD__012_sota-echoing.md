@@ -6,12 +6,12 @@ section_id: "B.5.QD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__012_sota-echoing.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:11 — SoTA-Echoing"
-line_start: 52115
-line_end: 52134
+line_start: 52193
+line_end: 52212
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

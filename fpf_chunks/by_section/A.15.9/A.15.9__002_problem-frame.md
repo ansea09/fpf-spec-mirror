@@ -6,12 +6,12 @@ section_id: "A.15.9:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__002_problem-frame.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:1 — Problem frame"
-line_start: 34068
-line_end: 34085
+line_start: 34117
+line_end: 34134
 dependencies:
   - "A.10"
   - "A.13"
@@ -20,10 +20,12 @@ dependencies:
   - "A.15.7"
   - "A.2.1"
   - "A.2.2"
+  - "A.2.8"
   - "A.2.9"
   - "C.11.DUA"
   - "C.2.1"
   - "C.38"
+  - "C.39"
   - "E.18.1"
   - "F.6"
 keywords:
@@ -33,9 +35,9 @@ keywords:
 
 **Plain name.** Use the outside-practice result the recipient needs. Obtain a new contribution when it is owed or worth obtaining for the decision.
 
-**Use this when.** An agreement requires an outside contribution, or a decision or piece of Work can change because of a legal interpretation, safety limit, tax consequence, privacy condition, calculation, objection, observation, or another result governed by a different practice. The available source or request instead names a department, title, document, meeting, approval, provider, or tool, so the receiver cannot tell what result is needed or how it may be used.
+**Use this when.** An agreement requires an outside contribution, or a decision or piece of Work can change because of a legal interpretation, safety limit, tax consequence, privacy condition, calculation, objection, observation, or another result governed by a different practice. A title, department, document, meeting, approval, provider or tool may be all the request identifies. Even with the answer in hand, you may need to establish who must examine the matter independently or who can act on the result.
 
-**Reader.** The person, team, organization or other System responsible for obtaining or using the outside contribution. When acquisition is selected, seek a supplier able to return the needed result from the applicable practice; neither *supplier*, *specialist*, *profession*, nor *professional result* is a new FPF kind.
+**Reader.** The person, team, organization or other System responsible for obtaining or using the outside contribution. When you need a supplier, look for a System capable of producing the result under the rules of the supplying practice. The words *supplier*, *specialist*, *profession* and *professional result* introduce no new FPF kinds.
 
 **First useful result.** Give the useful answer the present basis supports, with the limitation that changes its receiving use. A conditional conclusion or an available action can settle a commission that calls for it. If a related action remains possible while the requested fact is unknown, give that distinction to the recipient.
 

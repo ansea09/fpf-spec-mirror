@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.22 — Structure and Structural Views"
-line_start: 42200
-line_end: 42722
+line_start: 42278
+line_end: 42800
 dependencies:
   - "A.1"
   - "A.1.1"

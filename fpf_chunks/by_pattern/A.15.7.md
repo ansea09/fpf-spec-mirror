@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.7.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
-line_start: 33108
-line_end: 33346
+line_start: 33153
+line_end: 33395
 dependencies:
   - "A.10"
   - "A.13"
@@ -139,7 +139,11 @@ Reading this pattern, consulting a MethodDescription, following a plan, or recei
    When several live alternatives require comparison, pass the chooser, current `OptionSet` and comparison basis to `C.11`. Include an inquiry question only when it is live under C.11's conditions; an already supported choice needs no invented probe or omission account.
 6. **Keep choosing, authority, and acting separate.** Identify who makes the decision. For the selected action, establish any constraints on who may or can perform it. A decision can appoint a performer, authorize joint performance or leave allocation to a later choice. If timely availability is part of the promise, give grounds that such an allocation can work in time. If the choice depends on permission, responsibility, commitment, capability, or authority, establish that relation instead of inferring it from a system-role label or recommendation score.
 
-   If its factual basis is unknown, seek the needed information from an appropriate source, use a supported alternative, or stop.
+   **By when must someone know who will act?** Work back from the last moment the action can start. Allow for preparation and any earlier deadline for reserving a performer. What will the chooser know by the time the choice must be made? Which performers could still take it on, with the necessary authority, access and time? If the choice must cover several possibilities still open then, find an allocation that works across them (C.39:4.3.4). If acting together is allowed, check that the participants can make their contributions together in time.
+
+   For example, a team decides to have a second reviewer check a disputed reading. The assigned reviewer must inspect the original record. There are two possible laboratories of origin, each with a different reviewer. Only that laboratory’s reviewer can open the record in time, and only with a booking. The dispatcher can reserve just one reviewer. Suppose the dispatcher can learn the origin before booking and both reviewers will still be available in time for the check. The dispatcher can wait to choose. Now suppose the dispatcher learns the origin only after the booking deadline. Neither booking assures the check. The team could arrange for the dispatcher to learn the origin earlier. If the team can change the booking limit and reserve both reviewers, the dispatcher still needs the origin in time to route the reading and allow the reviewer to finish. If neither arrangement is possible, reconsider the promise. In general, keep the time of the allocation distinct from the time of the action.
+
+   If you do not know whether the required authority, access or other condition holds, seek the needed information from an appropriate source, use a supported alternative, or stop.
 
    If the required relation is known not to obtain, choose an admissible alternative, repair the relevant conditions under their governing rule, or stop. An obligation for another System to supply information or make the repair needs its own ground.
 7. **Return the supported answer and its continuation conditions.** When an action is selected, state the action, its grounds, any performer already chosen and any allocation still to be made under the decision. Include the stop, fallback, observation or return conditions the receiving use needs. If no action can yet be supported, state the blocker and the supported return or stop.
@@ -156,7 +160,7 @@ Reading this pattern, consulting a MethodDescription, following a plan, or recei
 | --- | --- | --- |
 | The domain Method already requires one action | Follow the Method or its selected description. | The required action and its existing stop; no steering or decision wrapper. |
 | One familiar live cue points to one response and a quick consequence check passes | Use the recognition branch in this pattern. | The decision, its live cue, any performer condition and any stop or feedback condition needed for the continuation. |
-| Several admissible actions remain and comparison can change the choice | Use `C.11`; add `A.19` kernels only when their comparison or selection result matters. | A `ChoiceResult` under the applicable constraints. Return a fixed action here for performer and feedback; keep any retained tie-set explicit, and follow a `reject current set`, `probe again`, or `reroute` result to its stated next question. |
+| Several admissible actions remain and comparison can change the choice | Use `C.11`. Add `A.19` kernels only when their comparison or selection result matters. | For an action selected under the applicable constraints, return to §4.2 steps 6–7 to establish who will act or how that choice can be made later, and what feedback is needed. If the task accepts a set, distinguish ties, incomparability and uncertain comparisons and identify who may choose an action. If a single choice is still open, state what would settle it and who can decide. Follow any next question named in the `ChoiceResult`. |
 | Adequate action candidates need to be developed | Use a subject-specific generation Method; use `C.18` only for an open-ended archive/front question. | New candidates or a failure to generate; no premature choice. |
 | The action is fixed but calls to tools or services must be planned | Use `C.24`. | A call plan and checkpoint return; the call plan is not the underlying choice. |
 | A changed condition or missing required support defeats an action-guiding claim | Keep the other qualified information; compare feasible, worthwhile refresh with a supported narrower action, the named safe fallback or stopping under §4.2. | Qualified information supports the selected continuation, with the affected limit stated. Age or a missing administrative time field alone does not invalidate an applicable claim. |
@@ -229,7 +233,7 @@ An AI system using a model proposes the next inspection action, but a sensor con
 | Anti-pattern | Repair |
 | --- | --- |
 | “The dashboard chose the next action.” | Name the deciding System; state which current dashboard claim it used and why that claim remained applicable. |
-| “We improvised.” | State the relevant domain-Method limits, current fact, chosen action, performer, and any applicable stop or feedback condition. |
+| “We improvised.” | State the limits of the domain Method, the current fact and the action chosen. What was decided about who would act? What would call for a stop or another look? |
 | “Every cue needs a decision dossier.” | Keep a reversible live cue in ordinary language unless another use relies on a durable claim. |
 | “The steering Method is obviously part of the domain Method.” | Assert composition only with the admitted Methods and an obtaining composition relation. A needed co-enactment claim instead requires two separately grounded enactments. If neither relationship is asserted or needed, retain the ordinary next-action answer without adding one. |
 | “The recommendation was recent enough.” | Establish that the action-guiding claims remain applicable. When a consumed premise is defeated, refresh it, use a supported alternative or safe fallback, or stop. |

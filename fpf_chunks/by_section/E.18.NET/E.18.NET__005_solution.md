@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 123147
-line_end: 123342
+line_start: 123300
+line_end: 123497
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -208,10 +208,12 @@ Resolve the record ref first, then match `crossFlowRelationRows[]` by the occurr
 
 **Which systems do the work, and how do they do it?** For a question spanning several flows, locate the result that connects them. Identify the work that produced it and the work in which it was used. At each end, recover the performer and the method it applied (A.3, A.15). The same connection can matter in two different accounts.
 
-* **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. Establish whether it performed the work, assisted another performer or supplied a resource.
-* **A view of the methods** shows how the result obtained by one method contributes to work by another. Say what the next method uses. It might use a value, a tool or a description from which a practitioner learns how to proceed. Where one method was used to devise another, name the method used and the one devised. To claim that one is a constituent of the other, identify the operation it supplies within that method (B.1.5).
+* **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. What, if anything, did the system perform? How, if at all, did another performer use it, its action or its result? Both contributions are possible (A.15 §4). For example, a system that carries out a test may also serve the reviewer who uses the warning to stop a release.
+* **A view of the methods** shows how the result obtained by one method contributes to work by another. Identify the operation in which the next performer uses a value, works with a tool or learns how to proceed from a description. Where one method was used to devise another, name the method used and the one devised. To claim that one is a constituent of the other, identify the operation it supplies within that method (B.1.5).
 
-Try replacing the performer while keeping the method, then changing the method while keeping the performer. Can you identify which work supplied the result and what the recipient did with it from the view alone? Return to the work and its participants for any missing link. Several systems can use one method, and one system can use several. A method description can reach a team that never uses the method.
+Try replacing the performer while keeping the method, then changing the method while keeping the performer. Can you identify which work supplied the result and what the recipient did with it from the view alone? Return to the work and its participants for any missing link. Several systems can use one method, and one system can use several. A method description can reach a team that never uses the method. To change views, keep the producing occurrence fixed while going from its performer to its method. Do the same at the receiving end. The two occurrences can be years apart. Follow the particular result from one to its use in the other. If the question is who chose the method, identify who still had alternatives, then trace the actual selection to the method used. If more than one participant could have made the choice and the evidence does not settle who did, leave that attribution open. The choice can precede construction of the system that carries it out.
+
+**Can you put the two accounts back together?** Try changing which work used which method, or which output reached which user, while keeping both accounts true (C.39:4.3.5). Would you still reach the same conclusion about the work? If the answer changes, find evidence that distinguishes the possible connections. You may need to identify the particular output used, even when you already know who made it and by which method.
 
 **Which part of the network?** In ordinary discussion name the flows and the relation of interest. For a position within a flow or a portion of that flow, use `FlowPositionRef` or `SubflowRef`, respectively (E.18:5.2b). For a connection across flows, name the result or participant and both positions it connects, keeping any other participants the relation needs (§4.5). Call a group of flows a *member network* when it has been identified as a network in its own right and selected as a member (§4.3). To locate a position exposed through nested members, follow the finite `memberPath[]` in its `ExposedFlowPositionRef` to the flow and its local position. A path in a drawing can help you find any of these. State what the path represents before drawing a conclusion about the work.
 

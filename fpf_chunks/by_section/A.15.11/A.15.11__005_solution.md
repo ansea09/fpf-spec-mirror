@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 34504
-line_end: 34587
+line_start: 34565
+line_end: 34652
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -34,13 +34,17 @@ Use what is already known before spending effort on the arrangement. Stop when t
 
 #### A.15.11:4.1 - Choose the work and the possible contribution
 
-Start from work someone does. State what could improve: a choice, a result, the range of situations the performer can handle, or the effort required. Identify who can arrange the opportunity and who would encounter it. The same person can prepare a cue for their own future work.
+Start with the work. Could the performer make a better choice, improve the result, handle a wider range of situations or save effort? Identify who can arrange the opportunity and who would encounter it. The same agent can prepare a cue and use it later.
 
 Identify how the selected action contributes to the encompassing work. When the proposed improvement depends on cooperating methods, recover the larger method and the constituent methods that make the action possible; they may be performed together in the same action. Use B.1.5.EW when that connection is unclear. Judge the improvement under the conditions of the encompassing work, including any missing capabilities or resources on which it depends.
 
 When no question has yet been raised, B.5.PI uses an ordinary work occasion to compare a result with its use and develop a question or retain an early cue. Arrange that opportunity without presupposing a particular error.
 
 When the useful contribution is uncertain, examine a small, permitted sample of the work with a relevant practitioner or source. Ask what an available alternative could make possible. C.40 and C.40.CD supply constructive inquiry where the question or method itself needs development. Do not install a standing prompt merely because a topic sounds relevant.
+
+**What can I leave until the cue appears?** Ask this when preparing a cue for your own work. Imagine that you notice it in time and follow it. What will you need to find out then? If the original evidence will still be available in time, a pointer may suffice. If that evidence might disappear, try the method on two cases that would then look alike. Where they call for different conclusions, find the last opportunity to tell them apart. You could make the comparison then, preserve evidence for later use or arrange to get it elsewhere.
+
+If several questions could come up, try answering each from what you propose to keep and what you will learn by then. If two cases still look alike but require different answers to one of the questions, change what you preserve or find out which question will matter before you lose the distinction. If neither is possible, identify which answers you cannot promise. [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) shows how to build a rule when several responses could work. Place the cue where you can still use the result (§4.3).
 
 #### A.15.11:4.2 - Explain the relevance relation
 
@@ -86,9 +90,9 @@ When a trial can change the arrangement decision and its result is not already a
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 
-Keep the intended aids available. If a coach adds an explanation during the trial, that explanation becomes part of what enabled the result. If an AI assistant receives additional context, its success applies to that context.
+Keep the intended aids available. If a coach adds an explanation during the trial, that explanation becomes part of what enabled the result. If an AI assistant receives additional context, its success applies to that context. To claim use without those aids, examine that different configuration separately.
 
-To claim use without those aids, examine that different configuration separately.
+**Did the performer devise the cue?** A service can display a question the recipient worked out earlier. If the origin matters, follow the question back to the work that prompted it. What did the performer notice then? Which questions did they consider and who selected this one? Who chose when it would appear? An earlier choice can be independent even when the later response relies on help. To assess the ability to devise such help, start while the choice of what to preserve is still open. To assess use of an existing aid, start with the aid available.
 
 Use E.23.CAE when distinguishing recognition, access, adaptation and capability change would alter the remedy. A bounded practical repair can proceed without a complete causal diagnosis. If the arrangement fails, locate the failure: no encounter, unclear relation, unavailable instruction, missing capability, inappropriate method or excessive burden.
 

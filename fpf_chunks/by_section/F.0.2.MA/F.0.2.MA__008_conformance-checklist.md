@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__008_conformance-checklist.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:7 — Conformance Checklist"
-line_start: 129827
-line_end: 129836
+line_start: 129992
+line_end: 130001
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

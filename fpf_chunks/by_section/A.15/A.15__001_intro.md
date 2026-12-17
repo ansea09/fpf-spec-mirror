@@ -6,12 +6,12 @@ section_id: "A.15:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__001_intro.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:intro — Intro"
-line_start: 30198
-line_end: 30248
+line_start: 30229
+line_end: 30279
 dependencies:
   - "A.10"
   - "A.13"
@@ -69,7 +69,7 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Use this pattern to coordinate future work or to establish who did what. For a future undertaking, start with what someone needs to receive and choose the contributions, Methods, intended performers and conditions that make it possible. For an occurrence, identify the performer and the Method enacted. A precise actual-performer claim reuses the A.13 core and A.15.1 independently admits the dated Work. F.6 uses that same obtaining assignment when precise assignment-bound attribution is required. An agency characteristic profile remains conditional on its receiving use.
+**At a glance.** Use this pattern to coordinate future work or to establish who did what. For a future undertaking, start with what someone needs to receive and choose the contributions, Methods, intended performers and conditions that make it possible. For an occurrence, identify the performer and the Method enacted. When one system acts through another, §4 shows how to establish each contribution. A precise actual-performer claim reuses the A.13 core and A.15.1 independently admits the dated Work. F.6 uses that same obtaining assignment when precise assignment-bound attribution is required. An agency characteristic profile remains conditional on its receiving use.
 
 **Use this when.** Use A.15 when a receiving decision needs to connect classification or assignment, Method, capability, planning and performed Work while keeping the claims distinct. Recover only the values and relations that decision consumes.
 
@@ -112,5 +112,5 @@ keywords:
 **Boundary to coarsened renderings.** A briefing, summary, redacted note, or coarsened rendering may orient work. Rely on it for an execution, approval, gate, or evidence question only when the sources and relations required by that use remain explicit and reopenable. Use `A.6.3.CSC` when coarsening itself changes what may be relied on.
 
 
-**Outside-practice result boundary.** When one receiving decision or piece of Work needs a bounded result governed by another practice, use `A.15.9` to inspect an already-available result before requesting anything new, ask only for the remaining gap, and preserve supplier Method and authority separately from the receiving decision. A.15 keeps the underlying Method, Work, performer, assignment, communication, result, and record distinctions unchanged.
+**Outside-practice result boundary.** When a decision or piece of Work depends on a result from another practice, use `A.15.9`. Establish which evidence the performer may see, what an existing result settles and what work is still due. Who selects the Method? Who must perform the Work and who can make the receiving decision? The agreement can assign several of these contributions to one agent. Keep the Method, Work, performer, assignment, communication, result and record distinct.
 

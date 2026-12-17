@@ -6,12 +6,12 @@ section_id: "E.4.PFR:1.1"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__003_problem.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:1.1 — Problem"
-line_start: 104308
-line_end: 104311
+line_start: 104437
+line_end: 104440
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -48,5 +48,5 @@ keywords:
 
 ### E.4.PFR:1.1 - Problem
 
-Two opposite failures are common. Flattening everything into "related patterns" or "dependency" hides relation function and change effect. Requiring a PFR row for every load-bearing relation turns a readable assertion into a record-first ontology and encourages the mistaken claim that one pattern contains the defining content for the other content or governs it.
+Calling two patterns “related” can hide which rule an author would have to revise and whose work would be affected. Two passages can even give identical advice while their authors disagree on which change would put a new rule into effect. Requiring a PFR row for every reference adds work and can encourage readers to mistake a reference for authority.
 

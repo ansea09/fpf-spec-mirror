@@ -6,12 +6,12 @@ section_id: "E.4.FPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:4 — Solution"
-line_start: 102128
-line_end: 102300
+line_start: 102257
+line_end: 102429
 dependencies:
   - "C.33"
   - "C.34"
@@ -111,7 +111,7 @@ Four related questions can be recovered without a separate selectable entry for 
 
 `LIVE-WORK-STEERING` and `METHOD-RECOVERY` are ordinary examples for the same reason: each begins at one direct pattern and may stop at its first useful result or blocker.
 
-`PROFESSIONAL-RESULT` is also ordinary: it starts with `A.15.9`, tests an already-available result before any new request, and can stop at bounded reuse, the smallest missing-result request, or a blocker without a cross-pattern mantra.
+`PROFESSIONAL-RESULT` is another ordinary entry. Starting with `A.15.9`, a reader can use an adequate answer, identify work still owed, choose a worthwhile further inquiry or explain what blocks the work. Each of these results is available without a cross-pattern mantra.
 
 `COMMUNICATION-FOR-USE` starts with the communication and its intended use. Its ordinary explanation distinguishes interpretation, response, later action and effect, then opens a wording, representation, evidence, causal or repair question only when that question is needed. The reader can stop at a supported use or an explicit blocker.
 
@@ -204,7 +204,7 @@ Choose the pattern for your question:
 | "Which public title and edition cue, unit order, logical index, and practical Readme entry form should this FPF publication use?" | `E.11.PFP` |
 | "How is this all-in-one FPF edition candidate rebuilt from its selected sources without changing unselected predecessor content?" | `E.4.FPF`; use `E.4.PFIP` when accepted-source integration or predecessor continuity is claimed |
 | "Does this whole-FPF object realize the Pillars for a declared use?" | `E.2.DA` |
-| "How do FPF, a DPF, and a local framework depend on one another?" | `E.4`. State the dependency. Use `E.4.PFR` only for a named maintenance consumer |
+| "How do FPF, a DPF, and a local framework depend on one another?" | `E.4`. State the dependency. Add a record under `E.4.PFR` only when a named maintenance task needs one. |
 | "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |

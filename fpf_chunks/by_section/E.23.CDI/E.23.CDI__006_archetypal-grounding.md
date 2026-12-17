@@ -6,12 +6,12 @@ section_id: "E.23.CDI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:5 — Archetypal Grounding"
-line_start: 126676
-line_end: 126715
+line_start: 126835
+line_end: 126880
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -54,7 +54,7 @@ Did the cell improve? Suppose that in the original 200 parts there were 78 easy 
 
 A time guarantee for later parts can have a different basis. Suppose the entire interval from entry to result delivery consists of two serial stages taking at most 18 and 25 seconds, plus at most two seconds for everything else, including transfer and waiting. If these bounds hold for every admitted part, each inspection finishes within 45 seconds. Check these bounds for the installed configuration. A shared controller with an unbounded wait would leave the guarantee open. Detection and false alerts retain their respective qualification conditions.
 
-**Acquisition choice — a rhythmic controller.** This constructed design case extends the A.2.2:6.5 contrast. The controller receives every pulse, including silent pulses, plus an onset indication, and must emit the hand assigned by pulse-wise alternation at each onset. With onsets 0,3,6, one correct first cycle leaves attack-wise and pulse-wise rules indistinguishable. A second cycle or a phase change supplies the missing distinction.
+**Acquisition choice — a rhythmic controller.** This example develops the choice in A.2.2:6.5. The controller receives every pulse and a signal at each attack. At each attack it must indicate the hand that alternation on every pulse, including silent pulses, would assign. Could alternation only on attacks give the same answer? Start both rules on the left and place the attacks at pulses 0, 3 and 6 in an eight-pulse cycle. Both give left, right, left. Repeat the cycle. Three attacks reverse the starting hand under attack-wise alternation. Eight pulses restore it under pulse-wise alternation. Observing the next attack distinguishes the two rules. A phase change can also expose the difference.
 
 If the requirement is a controller for this fully specified rule and installing an implementation is allowed, choose direct implementation and check its outputs at the required phase and cycle transitions. This obtains a capable configuration without a learning experiment. Its evidence supports the configured controller, not a human performer's coordination.
 
@@ -63,4 +63,10 @@ Now change the requirement: the System must learn changing rule families from ex
 For adaptive selection, the choice Method must define the observations and how they change later choices. Select it only when the additional effort is justified against the fixed sequence under the same resource boundary.
 
 Suppose a trial learner's training signal improves while it still produces the attack-wise answer at the second cycle. The next action is to check whether the supplied examples and feedback ever distinguish the silent-pulse transition, then add or change that contrast as needed. Keep separate receiving cases for the phase/cycle behavior the claim promises. A successful training update does not settle those cases; a passing case supports only its stated scope. If the holder must retain another rule as well, check that contribution rather than trading it away unnoticed. This comparison specifies a proposed learning use and a response to a stipulated failure; it reports no completed training result.
+
+**How to change the test when another rule fits.** Return to the eight pulses. Suppose the controller could alternate on attacks but restart with the left hand every cycle. Repeating the original cycle would never separate that rule from pulse-wise alternation. Start on pulse 0 and put one silent pulse between the first two attacks. At the second attack, two pulse intervals call for the starting hand again. Only one attack has passed, so the restart rule calls for the other hand.
+
+For example, with attacks at 0, 2 and 3 the two rules give left–left–right and left–right–left in each cycle. Observing the sequence distinguishes them. Counting left-hand attacks over two cycles gives four for both. If the count is all we can observe, keep the three attacks but choose how many land on even pulses. One attack on an even pulse gives two left-hand attacks in two cycles under pulse-wise alternation. Continuous attack-wise alternation gives three and restarting gives four. Attacks at 0, 1 and 3 meet that requirement.
+
+The count distinguishes the predictions of these three rules under the stated conditions. The controller could compute the hand from the pulse number at each attack. It could also replay a stored answer for that exercise. If we want to learn whether the test designer can choose the pulse positions, we need to leave that choice open.
 

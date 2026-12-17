@@ -6,12 +6,12 @@ section_id: "A.15.9:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__004_forces.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:3 — Forces"
-line_start: 34094
-line_end: 34105
+line_start: 34143
+line_end: 34154
 dependencies:
   - "A.10"
   - "A.13"
@@ -20,10 +20,12 @@ dependencies:
   - "A.15.7"
   - "A.2.1"
   - "A.2.2"
+  - "A.2.8"
   - "A.2.9"
   - "C.11.DUA"
   - "C.2.1"
   - "C.38"
+  - "C.39"
   - "E.18.1"
   - "F.6"
 keywords:
@@ -33,7 +35,7 @@ keywords:
 
 | Force | Tension |
 | --- | --- |
-| Reuse versus fresh Work | A current qualified result can be cheaper and safer than a new request; a narrower answer can remain useful when a stronger one is unsupported. Acquisition must earn its cost without treating a stale or wrong-configuration answer as adequate. |
+| Reuse versus fresh Work | Reusing a current result for the right configuration can be cheaper and safer than a second examination. A limited answer can remain useful when a fuller answer lacks support. Weigh the cost of an optional inquiry against its likely contribution. A fresh examination can also be due under the agreement. |
 | Small request versus useful boundary | The receiver needs a short request without omitting the subject, situation, use, and stop that make the answer meaningful. |
 | Supplier judgement and receiver authority | The commission and applicable rules determine who selects the Method, who must reach a judgement, and who can make the resulting decision. An agreed Method can still call for an independent examination and conclusion. |
 | Informal exchange versus recoverability | Two sentences may be enough for a reversible choice; consequential reliance may require exact sources, Work, evidence, authority, dissent, and currentness. |

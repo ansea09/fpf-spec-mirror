@@ -6,12 +6,12 @@ section_id: "C.41.OF:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__007_bias-annotation.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:6 — Bias-Annotation"
-line_start: 96817
-line_end: 96822
+line_start: 96940
+line_end: 96945
 dependencies:
   - "A.15.8"
   - "C.41"

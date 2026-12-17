@@ -6,12 +6,12 @@ section_id: "E.4.PFR:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:4 — Archetypal Grounding"
-line_start: 104556
-line_end: 104644
+line_start: 104689
+line_end: 104783
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -50,11 +50,17 @@ keywords:
 
 #### E.4.PFR:4.1 - Ordinary subject assertion without PFR
 
-In one CGUS position, `selectedConstituentRef` designates `result-42`. The exact C.11 `ChoiceResult` definition classifies that record from its stated disposition, selected option, comparison basis, rule, and stop-probing reason. A.22.CGUS constrains the position locator and selected-constituent reference.
+For example, suppose that `selectedConstituentRef` at a CGUS locus points to `result-42`. Check the locator, the membership of that result in the selected structure and its use at this locus under A.22.CGUS §4.2. To check whether it qualifies as a `ChoiceResult`, use C.11 §§4.2.3–4.2.5. Suppose a buyer asked for all nondominated offers, those for which no other offer is at least as good on every criterion and better on at least one. The chooser recorded `choose now` and explained, under the stated comparison rule, why exactly two offers qualify. One reference can point to the result of that comparison with both offers retained.
 
-The assertion about `result-42` is the first useful output. It adds no owner field, PFR row, actual-use predicate, or basis analysis.
+Correcting a misplaced reference leaves the comparison rule intact. Both judgements about `result-42` can stand as ordinary assertions. No owner field, PFR row, formal derivation claim or basis analysis is needed.
 
 If a later Core relation-function maintenance replay must enumerate every CGUS position whose constituent-kind assertion cites a defining ClaimGraph, add one compact row for this position with the governed use, subject assertion ref, and exact C.11 definition ClaimGraph ref. The named replay receiver needs a PFR row. The importance of the relation alone does not require one.
+
+**Example of a conflict about revision.** Consider a shortlist based on price and delivery. Suppose two teams each propose their own pattern as the sole place to define which offers to remove. Both would remove an offer if another costs no more, arrives no later and improves on at least one of those terms. Of two offers at the same price with delivery in two and three days respectively, buyers would retain only the two-day offer. Suppose only the first definition is amended to require improvement on both. For those same offers, buyers following the first proposal would now keep both. Those following the second would still keep only the two-day offer. The proposals already disagree on the effect of that single amendment.
+
+**Example with joint publication.** Suppose the rule takes effect only when the teams publish both passages together. One draft requires improvement on both terms. The other requires improvement on at least one with no loss on the other. The first team says to correct the second from the first. The second says to correct the first from the second. The editors face a conflict even while every buyer continues to use the previous edition.
+
+**Resolving the conflict.** Suppose the teams agree to define the rule in the first passage, use the second as an illustration and approve each revision jointly. Before joint publication, bring the illustration into line with the agreed definition. When the amendment takes effect, reconsider any shortlist that must meet the revised rule. A comparison made under a specified earlier edition can remain correct for that edition.
 
 #### E.4.PFR:4.2 - Framework edition dependency
 

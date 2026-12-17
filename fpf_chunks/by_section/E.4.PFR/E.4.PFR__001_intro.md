@@ -6,12 +6,12 @@ section_id: "E.4.PFR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__001_intro.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:intro — Intro"
-line_start: 104276
-line_end: 104301
+line_start: 104405
+line_end: 104430
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -52,9 +52,9 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative.
 
-**Use this when** a named framework-maintenance, edition-impact, comparison, publication/dependency-repair, or refresh task needs a stable row for a specific relation across patterns, framework editions, publication or access carriers, source packs, decisions, generated carriers, or quality results.
+**Use this when** you need to establish what two passages define or constrain for the same use, even if they currently give the same answer. You may also need a stable row for one relation when maintaining a framework, comparing editions, assessing a change, repairing a publication or dependency, or updating the work. The relation may concern patterns, framework editions, publication or access carriers, source packs, decisions, generated carriers or quality results.
 
-**Begin with the assertion.** State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. Stop there unless an identified maintainer or tool consumes standardized relation form.
+**Begin with the assertion.** State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. If two passages appear to set the same rule, compare their contributions (§3.1). Stop there unless an identified maintainer or tool consumes standardized relation form.
 
 **Primary object.** One already identified subject assertion, optionally represented by one `PatternFrameworkRelationRecord@Context` for a named framework-maintenance use.
 

@@ -6,12 +6,12 @@ section_id: "A.15.11:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__008_conformance-checklist.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:7 — Conformance Checklist"
-line_start: 34643
-line_end: 34657
+line_start: 34718
+line_end: 34733
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -35,6 +35,7 @@ For a consequential use, inspect the arrangement and the resulting work:
 - Is the cue encountered through the intended means, with the needed access and authority?
 - Does the next operation have its necessary capabilities and supports, or does the result identify what is missing?
 - Were any extra explanations or aids retained in the claim about what worked?
+- If the performer prepared the cue, what did they work out then and what did they still have to discover when they used it?
 - Does the comparison include the cue's burden and its effect on the encompassing task?
 - Can a useful dismissal, revision or removal count as success?
 - When a checklist carries the cue, can the user inspect its condition and continue when it is unmet, unknown or insufficient for the receiving use?

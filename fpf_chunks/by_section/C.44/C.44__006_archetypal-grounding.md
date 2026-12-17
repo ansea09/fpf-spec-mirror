@@ -6,12 +6,12 @@ section_id: "C.44:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:5 — Archetypal Grounding"
-line_start: 98506
-line_end: 98549
+line_start: 98635
+line_end: 98678
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

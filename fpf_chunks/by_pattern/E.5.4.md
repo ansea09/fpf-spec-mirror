@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.4.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
-line_start: 105540
-line_end: 105606
+line_start: 105679
+line_end: 105745
 dependencies:
   - "E.3"
   - "E.5"

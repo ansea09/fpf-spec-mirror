@@ -6,12 +6,12 @@ section_id: "E.18.NET:5"
 section_title: "Archetypal Grounding — worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__006_archetypal-grounding-worked-cases.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:5 — Archetypal Grounding — worked cases"
-line_start: 123343
-line_end: 123458
+line_start: 123498
+line_end: 123615
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -92,6 +92,8 @@ These names designate independently identified TFS values, not lifecycle kinds. 
 The compiler-producing contribution of `BootstrapCompilerBuildTFS` and the application-producing contribution of `ApplicationBuildTFS` occupy different functional layers in this build-the-builder account. Their connection runs through the produced compiler and its participation in application-building Work.
 
 **Two views of the compiler example.** In the performer view, identify the build system that produced the executable compiler. Which system ran that compiler to translate the application source? In the method view, distinguish the method used to build the compiler from the translation method the compiler implements. The executable produced by the first build connects these accounts when it is run in the application build. A second build system could run the same compiler. Conversely, the original system could run a different compiler that uses another translation method. To find out what actually translated the application, trace the executable used in that build. The name of a system or a method alone leaves that connection open.
+
+For example, the same build system produced two compiler executables by the same method. A fault affects only the first executable. Each of two application builds used one of the executables to translate its source. Each executable did this once. Lists of the systems and methods would be identical whichever application used the affected executable. To identify the build to recheck, look for the record of which executable translated the source in each build. To decide only whether *some* build used the affected executable, the stated use of both already settles the question.
 
 The nested networks below instead group members for successively broader questions. Their four depths are not four functional layers or four levels of a modular structure.
 

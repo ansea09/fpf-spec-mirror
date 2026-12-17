@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__009_conformance-checklist.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:7 — Conformance Checklist"
-line_start: 11120
-line_end: 11132
+line_start: 11148
+line_end: 11161
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -27,6 +27,7 @@ keywords:
 - [ ] The Method is admitted, or the proposed whole remains a candidate account throughout.
 - [ ] Every claimed enacted Method is independently admitted; no candidate whole is said to be enacted.
 - [ ] Situation-selection criteria are named, and every discriminating situation states the claim it can distinguish. If the performer must supply a selection, the instructions, material and ordinary assistance leave that selection open.
+- [ ] When comparing explanations, the design identifies which records the recipient could still get under conflicting answers and which findings would settle the question (§4.1.1).
 - [ ] For a design commission, the assigned participants can carry out their tasks and obtain the planned observations under the proposed conditions. For an order to conduct the trial, establish the specified performance and observations. For a simulation or demonstration, identify what was actually performed.
 - [ ] Each claimed Work occurrence independently satisfies the admission basis in §4.1(7).
 - [ ] Capability, System use, assignment, permission, authority, support, operation binding, and result relations are asserted only from their own bases.

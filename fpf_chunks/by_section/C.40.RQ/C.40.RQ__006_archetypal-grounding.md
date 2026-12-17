@@ -6,12 +6,12 @@ section_id: "C.40.RQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:5 — Archetypal Grounding"
-line_start: 95497
-line_end: 95544
+line_start: 95620
+line_end: 95667
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -38,7 +38,7 @@ The data steward supplies a qualified change: external processing of class B is 
 | Index as a stepping stone to broad retrieval | Reconsider that enabling claim. The independent manual contribution survives even if the broad retrieval connection is retired. |
 | Earlier advice to consider the broad evaluation probe | Return the changed permission and affected scope to the responsible advice owner for follow-up; recover any probe decision separately. |
 
-This result can finish with the manual arrangement preserved, the prohibited broad route retired, and the class-A direction conditional on its unqualified performance and transition. A class-A evaluation or finite transition result becomes a request to the AI or engineering practice only when its attainable contribution warrants the whole burden relative to continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
+For this update, preserve the manual arrangement, retire the prohibited broad route and leave class A conditional until performance and transition are established. Suppose a class-A evaluation is optional. Compare what it could establish with the full cost of adding it to the work of continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
 
 If a probe was already authorized or begun, the responsible operational owner applies the applicable permission and protection rules. The adviser does not infer continued authority from the earlier recommendation. If no decision or implementation evidence exists, those remain unknown.
 

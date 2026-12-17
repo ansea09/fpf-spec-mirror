@@ -6,12 +6,12 @@ section_id: "C.40.DC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:4 — Solution"
-line_start: 94741
-line_end: 94816
+line_start: 94860
+line_end: 94937
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -43,11 +43,13 @@ When a pattern is the proposed address, cite its complete current body and recov
 
 If the receiving claim depends on a Method or MethodDescription, preserve its established relation under [A.3.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) and [A.3.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md). A pattern is a MethodDescription only after A.3.2 establishes an already admitted Method as its EntityOfConcern and at least one substantive claim about that Method as a way of doing. Otherwise use its content as pattern guidance and leave that stronger relation unasserted. In neither case does reading or publishing the description establish the subject's capability.
 
-For a person, connect the contribution to representative later Work. “Use A.15.9 to formulate and rely on a bounded outside-practice result in evidence review” can specify a contribution; “finish A.15.9” cannot specify capability or transfer. A capability or transfer claim needs qualified evidence about this person, the later Work and permitted support; obtain that result from the relevant capability and subject practice before relying on it.
+To specify what an agent needs to learn, start with the contribution in later Work. The agent may have to perform a prescribed calculation on supplied data. If the task includes choosing what to examine, who will have to notice that a specialist result is missing? Who will identify the result that could settle the question? Evaluating a report selected by a colleague and finding the relevant report call for different evidence. Reading A.15.9 alone establishes neither ability. For a claim about capability or transfer, obtain evidence from the relevant capability and subject practices for this agent, the later Work and the support permitted there.
 
 #### C.40.DC:4.3 - Construct materially different directions
 
 Vary the change that could make the contribution possible. Useful contrasts include developing a capability, making an existing capability usable through access or support, obtaining a qualified external contribution, changing the work or interface, or changing the proposed contribution itself. They are prompts, not mandatory candidate families.
+
+Where a proposal depends on the performer's own judgement, trace the choice back from the result. What had someone already selected by the time the performer faced that choice? A tool may flag the relevant difference during the work. A performer may retrieve an earlier comparison of their own. Judging the highlighted difference can still take skill. To learn who first identified it, trace the selection back to its source. For example, when the task involves choosing evidence, keep the task fixed and compare access to the permitted sources, a selection made by a colleague and a comparison already made by the specialist. At which point would the work first stall without that help? The answer can suggest better access, practice in making the judgement or continuing specialist support. Where a direction combines several changes, establish what each must supply and whether they can work together.
 
 Distinguish two questions:
 

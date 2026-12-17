@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.CM.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
-line_start: 101571
-line_end: 102076
+line_start: 101700
+line_end: 102205
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -253,7 +253,7 @@ F.0.1/F.1/F.0.2 govern source meaning, selection and conceptual synthesis. F.0.2
 
 **Variation and identity.** Source order, source profiles, tools, reader entries and representations may vary while preserving the explained actions and their source/evidence discipline. A change to the required allocation, source-return discipline, language result, reconstruction obligation or dependency direction reopens the affected construction. When the use makes a claim about one Method and its changed whole action, A.3.1.QM/A.3.1.MV govern that identity question separately. Changing a description or publishing tool does not by itself create a Method variant.
 
-**Enactment boundary.** A prospective action description is not a dated Work occurrence or a WorkPlan. An account of a production attempt identifies its performers, conditions, support and observed results. During ongoing Work, A.15.7 supplies a separate next-action decision that names the chooser and performer. A.3.1.WT can obtain trial evidence; A.3.1.FT and C.11.MV separately judge transfer and worth. The constructed application below makes the description inspectable but does not supply those empirical results.
+**Enactment boundary.** A prospective action description is not a dated Work occurrence or a WorkPlan. An account of a production attempt identifies its performers, conditions, support and observed results. During ongoing Work, A.15.7 supplies a separate decision about the next action. Identify the chooser and what they settled about who will act. They may have left that allocation to a later decision. A.3.1.WT can obtain trial evidence; A.3.1.FT and C.11.MV separately judge transfer and worth. The constructed application below makes the description inspectable but does not supply those empirical results.
 
 ###### E.4.CM:4.8.4.2 - Make the joins between contributions usable
 

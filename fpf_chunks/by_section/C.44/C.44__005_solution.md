@@ -6,12 +6,12 @@ section_id: "C.44:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:4 — Solution"
-line_start: 98386
-line_end: 98505
+line_start: 98509
+line_end: 98634
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -118,7 +118,13 @@ Recover the functional layers from the contributions and the connections among t
 
 **Who selected what to attend to?** For example, suppose an AI agent asks to see the original order just before changing a delivery date. A service may already have put “check the original order” in the material passed to the agent. Or the agent may have requested the order after finding two different dates. A log of the request alone fits both accounts. Compare what reached the agent before the request and what it did with the reply. If a service selects the question and the agent uses the answer to devise a repair, credit each contribution where it occurred.
 
-To assess the combined arrangement, try the work with the service in place. To assess independent selection, leave access to the order available while withholding the suggested check on a comparable occasion. If the same aid also grants access, removing it changes both questions at once. A difference between attempts calls for an explanation. Establish what changed in the agent, its working materials or its support before concluding that it learned a new skill.
+In the same example, who arranged for the service to show that prompt? The agent might have noticed that on revision the system replaces the original delivery date. The agent might then have asked the service to display the instruction and link to the original order before each revision. Or a designer might have supplied that rule. The same prompt, request and correct repair fit both accounts. To establish who devised the safeguard, go back to the choice of what to keep, when to show it and why. [A.15.11:4.1](https://fpf.tools/A.15.11:4.1) shows how to work this out before the evidence changes.
+
+**Which choice do you want to observe?** To assess the combined arrangement, try the work with the service in place. To observe a fresh choice of what to check, leave access to the original order available while withholding the suggested check on a comparable occasion. If the aid also grants access, removing it changes both questions at once.
+
+To observe how the agent designs a safeguard, start earlier. For example, keep the need to justify a revised date. In one system the original order will remain accessible. In another, revision will erase the only copy unless the agent preserves it first. Leave the means of doing so available. Which loss does the agent anticipate? What does it arrange before revising the date? The same reminder to check the original after revision could work in the first system and come too late in the second.
+
+Return to the claim about the agent. A difference between attempts calls for an explanation. Establish what changed in the agent, its working materials or its support before concluding that it learned a new skill.
 
 **What can the performer tell before doing the work you want to observe?** Try skipping that operation. From the rule for offering help, what can the performer infer from which cases get help, what arrives and when? To use silence to rule out an event, the performer must know that the event would have produced a signal they would have noticed by now. Combine these clues with what the performer already knows. Which part of the choice or conclusion could they settle without that operation? A correct answer alone leaves open how they settled that part.
 

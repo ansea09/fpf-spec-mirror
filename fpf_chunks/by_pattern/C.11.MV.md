@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.MV.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
-line_start: 61246
-line_end: 61517
+line_start: 61330
+line_end: 61603
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -130,6 +130,8 @@ This also makes stopping constructive. A `stop` can protect scarce Work or avoid
 `Calibration-Team-A` is choosing how to review reports through day D30. Until now, reviewers have used a lightweight tolerance checklist (`ALT-L`) for both uniform-unit and mixed-source reports. Their current procedure permits a tolerance decision on the displayed numbers without first establishing common units. An admitted alternative, `M-Unit-Review-1` (`ALT-M`), requires the reviewer to establish common units, compare the normalized values against the declared tolerance and stop release if a mismatch remains unresolved. A manual conversion table is available. Use description edition 4 with the representation repair from A.3.1.CC. `ALT-S` keeps release on hold when neither review can support it. A difference in checklist wording alone would not establish a difference in the permitted review actions.
 
 The evidence for `ALT-M` includes the two earlier admitted A.3.1.WT occurrences of `M-Unit-Review-1` performed by the same qualified `Reviewer-17`: seven minutes on the ordinary same-unit report and twelve minutes plus one table lookup on the mixed-unit report; both decisions were correct and the mixed-unit release was stopped. A separate constructed matched replay of `ALT-L`, admitted as `W-L-Rep-1` and `W-L-Disc-1` under the same holder, team, report pair, and window, took five and six minutes. It accepted the ordinary report but failed to expose the mixed-unit mismatch.
+
+The missed mismatch shows why the team cares about the shortcut. Even if the reviewer had established common units on both reports, `ALT-L` would still permit the shortcut on the next one. Read the instruction in force to establish what the reviewer may do. To estimate how often reviewers take the shortcut, we would also need observations of their choices across the relevant reports (A.3.1.WT:4.1.1).
 
 The replay supplies no causal claim beyond these occurrences and no evidence about another holder or automated support route. The two earlier A.3.1.WT observations are not trials of the later representation repair in A.3.1.CC.
 

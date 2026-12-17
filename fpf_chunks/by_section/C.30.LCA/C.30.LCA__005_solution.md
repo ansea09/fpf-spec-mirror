@@ -6,12 +6,12 @@ section_id: "C.30.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:4 — Solution"
-line_start: 78721
-line_end: 78931
+line_start: 78807
+line_end: 79017
 dependencies:
   - "A.10"
   - "A.20"
@@ -208,16 +208,16 @@ The note gives a safety-triggered architecture move: find the loss-control struc
 | Source label | FPF recovery |
 |---|---|
 | Plant or controlled holon | `U.Holon` whose state evolves; reusable state-evolution claims use `A.3.3`. |
-| Regulator or controller | Recover the regulation or control relation and its participant meaning. If control Work is claimed, recover the performer System through A.13 and admit the Work independently through A.15.1 with its enacted Method. Add an assignment occurrence and F.6 only when the control account expressly consumes precise assignment-bound attribution. Add local classification only when relied on; assignment supplies none. |
+| Regulator or controller | Identify the regulation or control relation and what each participant contributes. For actual control Work establish the performer and assignment under A.13 and the Work and Method under A.15.1. Use F.6 to attribute a particular contribution to an assignment. An assignment alone cannot establish the System's qualification for the role. |
 | Planner | Recover the reference-provision, planning, or other direct relation. A planning System and planning Work are separate; for a plan, authority, or allowed-region result, use its own pattern. |
-| Observer or estimator | Recover the observation or estimation relation and participant meaning. If observation or estimation Work occurred, recover the performer System through A.13 and admit the dated Work and enacted Method independently through A.15.1. Add assignment and F.6 only when precise assignment-bound attribution is expressly consumed; a reading or evidence result remains separate. |
+| Observer or estimator | Identify the observation or estimation relation and what each participant contributes. For actual observation or estimation Work establish the performer and assignment under A.13 and the dated Work and Method under A.15.1. Use F.6 for precise attribution to the assignment. A recorded reading can also have come from an earlier observation. |
 | Supervisor | Recover the supervision or `B.2.5` supervisor-subholon relation. Use separate patterns for any constraining Work, policy change, authority, responsibility, gate, or control-mode change. |
 
 **Control-specific stratification gate.** `Layer`, `level`, `tier`, and `stack` enter C.30.LCA only after `C.30.STRAT` or the local sentence recovers a direct control relation, inter-layer control relation, rate band, or `B.2.5` supervisor-subholon relation. An assignment alone is insufficient, and the label by itself establishes neither control structure nor separation.
 
 **B.2.5 boundary.** Use `B.2.5` for the compound supervisor-subholon feedback assertion. The description cites its observation and returned-influence base relations in `feedbackRelationRefs` and the assertion in `feedbackClaimRefs`; it does not coerce an episteme into U.Relation. Keep the coupling rule and facts recoverable from the assertion. Use the relevant patterns for stability, safety, causality, evidence, gate and assurance claims.
 
-If a dated Work occurrence involving an episteme is claimed, recover the performing System through A.13 and admit the Work and enacted Method independently through A.15.1. Add an assignment occurrence and F.6 only when the account expressly consumes precise assignment-bound attribution; keep publication, source-to-use, and work-reliance relations separate.
+For dated Work involving an episteme, such as applying a rule from a description, identify the System and the assignment that held under A.13. Establish the occurrence and the Method under A.15.1. Use F.6 for precise attribution to that assignment. Distinguish publication, supply of the description and actual reliance on it (A.15 §4).
 
 **Transformation-flow boundary.** An `E.18` transformation-flow path slice may supply flow-structure, path, crossing, or transformation-flow-structure input to the control view when that relation is being used. The transformation-flow description may use a mathematical graph expression under `E.18.2`; the description is a `U.View` only when E.17.0 conformance obtains. The expression describes the selected organization. It can also participate in control when, for example, a running interpreter reads a function-block diagram to choose its output. Identify the loaded revision, its execution and the connection to the actuator for that second claim. A drawing prepared for review can retain the same appearance while a different revision controls the plant.
 
@@ -237,7 +237,7 @@ Systems, classifications, assignments, Methods, and Work are added only where in
 
 **Worked slice C - supervisor-subholon loop.** A subsystem is supervised by an external controller System. The C.30.LCA note cites the observation and returned-influence relations together with B.2.5's compound assertion and its coupling basis.
 
-If that System performs mode-change Work, recover it through A.13 and admit the Work and enacted Method independently through A.15.1. Add an assignment occurrence and F.6 only when this slice also expressly represents precise assignment-bound attribution; missing or failed F.6 attribution alone leaves the mode-change Work intact while its independent A.13/A.15.1 grounds still hold.
+If that System performs mode-change Work, establish its qualification and the assignment that held under A.13. Establish the Work and the Method under A.15.1. Use F.6 to attribute the change to a particular assignment. A missing attribution leaves independently established Work intact. A missing entry in this view alone tells you neither whether the assignment held nor whether the mode changed.
 
 Authority, responsibility, gate passage, safety, stability, and policy-constraint results remain separate claims under their own patterns; the supervisor relation establishes none of them.
 

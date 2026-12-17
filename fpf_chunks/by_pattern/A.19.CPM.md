@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CPM.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
-line_start: 40823
-line_end: 41212
+line_start: 40901
+line_end: 41290
 dependencies:
 keywords:
   - "ComparatorSet"

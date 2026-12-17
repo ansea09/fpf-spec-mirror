@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.PI.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
-line_start: 13354
-line_end: 13595
+line_start: 13385
+line_end: 13626
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"

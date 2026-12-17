@@ -6,12 +6,12 @@ section_id: "F.18:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__013_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:11 — Relations"
-line_start: 138118
-line_end: 138138
+line_start: 138299
+line_end: 138319
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -54,7 +54,7 @@ Coordinates with:
 - `A.6.P`, `A.6.P.WMR`, `A.6.RCD`, `A.6.REL`, `A.6.5`, `A.6.RSIR`, `A.6.0`, `A.6.M`, `A.6.F`, and `A.6.C` for relation-claim settlement, work/method-boundary relation recovery, relation-kind and occurrence boundaries, slot, signature, interface, port, and protocol names;
 - `A.2.4` or another direct subject pattern for evidence-use relations; `A.10` for their descriptive provenance and bounded reliance; `B.3` for an actual named assurance claim; `F.10`, `E.10.D2`, and `C.2.1` for status-use, source-use, and description-episteme names;
 - `E.17` for multi-view publication-face and publication-form use;
-- `F.17` only after its current entry accepts the exact F.18 value, kind, card, and sense result and, for reuse between different semantic-context projections, the separate obtaining Bridge, affirmative C.2.1 use claim, and current A.10 or B.3 reliance; otherwise the local NameCard remains sufficient and the public row stays pending;
+- `F.17:6` to try the citation. If it needs a term row, supply the exact F.18 value, kind, card and sense. For reuse between different semantic-context projections that relies on their correspondence, include the obtaining Bridge, affirmative C.2.1 use claim and current A.10 or B.3 reliance. Keep the card local and the required row pending until the entry meets §4.4.
 - `E.24.PUB` for the separate occurrence, form, carrier, audience, bounded-use, and currentness objects needed when an exact row-episteme edition is made available;
 - `C.16`, `C.18`, and Part G search patterns when candidate comparison uses Pareto or quality-diversity vocabulary.
 

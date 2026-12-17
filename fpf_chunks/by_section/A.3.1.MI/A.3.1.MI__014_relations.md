@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__014_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:12 — Relations"
-line_start: 12026
-line_end: 12036
+line_start: 12057
+line_end: 12067
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"

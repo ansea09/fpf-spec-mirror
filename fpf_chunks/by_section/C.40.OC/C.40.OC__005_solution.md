@@ -6,12 +6,12 @@ section_id: "C.40.OC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:4 — Solution"
-line_start: 94063
-line_end: 94194
+line_start: 94182
+line_end: 94313
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -98,7 +98,7 @@ Use the practice that owns the substantive characteristic:
 
 Record an available MethodDescription as a way a result might be obtained, not as the result. Mark a source-qualified unknown when measurement, access, or currentness is insufficient.
 
-When a reading was established for a different bearer or configuration, rely on it only when the practice that owns the receiving characteristic supplies a qualified transfer basis covering the receiving bearer and configuration, characteristic meaning, scale, intended use, evidence window, and uncertainty. Without that basis, keep the receiving reading `unknown` and limit the affected opportunity claim. This can finish a useful characterization. Use A.15.9 and C.11.DUA to select an evidence request only when its obtainable contribution warrants formulation, qualification, supplier Work, delivery, interpretation, delay, and displaced work.
+When a reading was established for a different bearer or configuration, rely on it only when the practice that owns the receiving characteristic supplies a qualified transfer basis covering the receiving bearer and configuration, characteristic meaning, scale, intended use, evidence window, and uncertainty. Without that basis, keep the receiving reading `unknown` and limit the affected opportunity claim. This may complete an account of what is known. If the commission calls for measuring the new configuration, that measurement is still due. For a proposed extension, use A.15.9 and C.11.DUA to weigh what the evidence would establish against the cost of specifying, obtaining, checking and using it, including delay and displaced work.
 
 #### C.40.OC:4.6 - Write the bounded characterization
 

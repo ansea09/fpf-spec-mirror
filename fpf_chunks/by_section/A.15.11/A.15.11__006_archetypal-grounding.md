@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 34588
-line_end: 34635
+line_start: 34653
+line_end: 34710
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -53,6 +53,16 @@ The assistant obtains the relevant modeling instruction. For that record, it eva
 If the documentation instead says that values below 5 are absent from the dataset, the receiving calculation changes. The cue has exposed a condition to investigate; the modeling method determines the calculation. If documentation is unavailable, the result is a missing fact, not a guessed observation procedure.
 
 The assistant's access to this question is part of the configured work. This case establishes neither parameter learning nor recognition without the provided question.
+
+**Example of preparing my own cue before evidence disappears.** Suppose I can inspect the original reports now. For each of three samples A, B and C the result is either “below 5” or exactly 5. The export I will use later shows 5 for both and I will lose access to the originals. At review I will be asked how many results in a specified pair were reported as bounds. I can have the review tool remind me to check. What would let me answer?
+
+If I know the pair now, I can record its count. Suppose the reviewer will choose between A with B and B with C later. Could I keep just the total for all three? Compare two possibilities. In one, only A was below 5. In the other, only C was. The total is one in both, yet the count for A and B changes from one to zero.
+
+I could keep each sample's original mark or compute both pair counts now and label them. The counts alone can leave open which samples carried the marks. With one bound in each pair, B alone could have carried it, or A and C could each have carried one. If I also need the overall total, I must preserve that distinction too. If instead I can reopen the originals at review, a link to them may suffice.
+
+Beside the export command I put the question “Which answers could I still give from the exported file alone?” When the pair counts suffice, I save them with the batch identifier and have the review tool open the counts for that batch. I check the link on a batch where a different pair would give a different answer.
+
+**Back to arranging the encounter.** Find where a useful question would first become unanswerable. Make the method available before that loss to whoever can still prevent it. A later cue can direct the recipient to the evidence saved then. Check that they can tell which question it answers.
 
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 

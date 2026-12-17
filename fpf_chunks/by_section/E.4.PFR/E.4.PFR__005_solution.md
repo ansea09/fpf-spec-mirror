@@ -6,12 +6,12 @@ section_id: "E.4.PFR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:3 — Solution"
-line_start: 104326
-line_end: 104555
+line_start: 104455
+line_end: 104688
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -54,7 +54,11 @@ Select the lightest lane that changes the named receiver's next action. Extra st
 
 Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and state the assertion’s polarity and the current facts or constituting history.
 
-A pattern id, heading, field, file, or carrier may locate that ClaimGraph but does not own the subject and creates no governance relation.
+A pattern identifier, heading, field, file or other carrier may help locate that ClaimGraph. None of these determines who can change the rule.
+
+**When two passages seem to define the same relation**, compare the participants, what makes the relation hold, what counts as the same occurrence and the use at issue. What does each passage settle? Distinguish a description from what it describes, a record format from the claim it carries, and the choice of a method from the result of applying it. For a specialization, identify the inherited rule and the narrower conditions. Follow a quotation to its source.
+
+If both still appear to set the rule for this use, suppose the passages diverge (E.9 §4.1). Under each proposal, which passage would guide a correction to the other? Where could a change to the rule originate? When would it take effect and which cases would a maintainer have to reconsider? If the two claims about what determines the rule cannot both hold, resolve that conflict in the architecture decision. Today's answers can agree while that dispute remains open. Defer only the change that depends on its resolution. If the rules themselves could require incompatible answers in an application, use A.7.2 §4.1.
 
 If no actual formal-premise use or criterion selection is claimed, omit Lane 3. In that case, stop after the subject assertion unless a named maintenance receiver needs Lane 2.
 
@@ -151,7 +155,7 @@ The form of FPF uses E.4.FPF and its `FPFEditionRebuildabilityRecord`. A manifes
 | --- | --- | --- |
 | Pattern-use recommendation | Recommends or sequences a candidate pattern use for a concern. Actual application remains separate. | `E.11.PUR` |
 | Specialization | Narrows parent content through exact inherited content plus child delta and stated use boundary. | parent content and `E.8` |
-| Framework-architecture answer: initial pattern-relation choices | Asserts each direct relation among selected initial patterns whose truth changes the selected architecture answer or its stated consequences, using the predicate that defines that relation. The one `E.9` answer records which choices were selected and why. Add a PFR row only when a named maintenance use needs a stable representation. | the pattern that defines or constrains each asserted relation, `E.9` for the selected answer, and `E.4.PFAD` for its framework-specific profile |
+| Framework-architecture answer: initial pattern-relation choices | Asserts each direct relation among selected initial patterns whose truth changes the selected architecture answer or its stated consequences, using the predicate that defines that relation. In the `E.9` DRR, state which relations were selected and why. Add a PFR row only when a named maintenance use needs a stable representation. | the pattern that defines or constrains each asserted relation, `E.9` for the selected answer, and `E.4.PFAD` for its framework-specific profile |
 | Publication relation | Makes selected content available through a publication occurrence, form, unit, view, carrier, readme, preface, card, or table of contents. | `E.11`, `E.17`, `E.24.PUB` |
 | Access relation | Describes bounded access to selected framework content or guidance through a skill pack, MCP-backed service, retrieval route, or assistant integration. | exact access claim plus `E.11`/`E.17`; `C.35`, `A.15`, `A.10`, `B.3`, `E.9`, or `G.11` only when their distinct output is current |
 | Framework edition dependency | States that one dependent edition's content or result for a named use requires exact content from one relied-on edition. Removing that content or changing it in a way relevant to the use would invalidate the dependent content/result or require that use to be reopened. The dependency assertion makes no compatibility claim. | E.4.PFR:3.4 for the defining predicate, `E.5.3` only for allowed direction and Core acyclicity, and `G.11` only for currentness and refresh |

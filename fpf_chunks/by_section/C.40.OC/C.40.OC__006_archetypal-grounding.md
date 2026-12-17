@@ -6,12 +6,12 @@ section_id: "C.40.OC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:5 — Archetypal Grounding"
-line_start: 94195
-line_end: 94218
+line_start: 94314
+line_end: 94337
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -28,7 +28,7 @@ keywords:
 
 Mira has four months to improve what an incident reviewer can hand on to the next reviewer. To choose characteristics, try two ways the later work could turn out. A gap found too late can delay the handoff. A gap found early but reported without giving the grounds may still leave the next reviewer unable to act. This leads Mira to look for the time taken to identify a material gap and for the adequacy of the explanation at handoff. The possibility of an unsupported model answer makes detection relevant. The service must also protect confidential data and keep review workload sustainable. Since the commission covers two representative incident classes, it matters whether the contribution carries to both. Each reading now has a use that the label “better at AI” left open.
 
-The current account has qualified examples for explanation quality and workload, but no comparable evidence for transfer or unsupported-output detection. Those readings remain unknown. The intended contribution is faster detection without worsening explanation quality, confidentiality, or sustainable workload. The applicable human-capability practice supplies the human demand, capability, support, and transfer evidence. The characterization returns those useful readings and unknowns; it supplies no course recommendation or transfer claim. Representative-Work evidence becomes a request only when the attainable contribution warrants acquisition for the next use.
+The current account has qualified examples for explanation quality and workload, but no comparable evidence for transfer or unsupported-output detection. Those readings remain unknown. The intended contribution is faster detection without worsening explanation quality, confidentiality, or sustainable workload. The applicable human-capability practice supplies the human demand, capability, support, and transfer evidence. The characterization returns those useful readings and unknowns; it supplies no course recommendation or transfer claim. If the commission calls only for this account, Mira can stop here. If it also calls for observing both incident classes, the observations are still due.
 
 #### C.40.OC:5.2 - Organization without one maturity score
 

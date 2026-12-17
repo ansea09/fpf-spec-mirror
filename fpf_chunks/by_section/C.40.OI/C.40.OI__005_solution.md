@@ -6,12 +6,12 @@ section_id: "C.40.OI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:4 — Solution"
-line_start: 93799
-line_end: 93897
+line_start: 93916
+line_end: 94016
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -69,7 +69,9 @@ Permission to inspect a source, interview a participant, or run a desk study doe
 
 #### C.40.OI:4.6 - Choose a worthwhile first result and enough inquiry
 
-Identify a result that could improve the answer or next inquiry. Depending on what is already known, it may be:
+Ask first what would still have to happen if you knew the answer now. A commission to find out whether a proposed change is feasible may be met by existing evidence. A commission to try the change under specified conditions may still require the trial. Establish who owes what, by when, and which means the agreement leaves open. If the work cannot proceed as agreed, report the obstacle to whoever can revise the undertaking.
+
+Then identify any further result that could improve the answer or next inquiry. Depending on what is already known, it may be:
 
 - a change-relevant characterization from `C.40.OC`;
 - materially different search leads from `C.40.NU`;
@@ -81,9 +83,9 @@ Say what plausible answers would change: the next question, a possible contribut
 
 Compare the attainable inquiry with what the present basis already supports. A narrower answer, smaller probe, different source, deferral or stop may serve the use better. Compare their whole burdens under §4.5 and the protections, not uncertainty alone. Use [C.11.DUA:4.1–4.4](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when the connection between the receiving question, evidence demand and worthwhile continuation needs development. Qualitative judgement is enough when it settles that choice.
 
-Select the affordable inquiry whose attainable contribution is worth that burden, or finish with the supported answer now. State what would be enough for this use before spending the selected budget: for example, one evidenced difficulty and a question that distinguishes two plausible contributions. This condition need not settle every unknown. If the inquiry cannot reach it within the permitted means, return the narrower supported result or gap; exhausting a budget supplies no missing evidence.
+When further inquiry is optional, select the affordable inquiry whose expected gain warrants the burden, or finish with the supported answer now. State what would be enough for this use before spending the selected budget: for example, one evidenced difficulty and a question that distinguishes two plausible contributions. This condition need not settle every unknown. If the inquiry cannot reach it within the permitted means, return the narrower supported result or gap; exhausting a budget supplies no missing evidence.
 
-For an outside-practice contribution, [A.15.9:4.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md), steps 2–3, connects reuse of an available answer with the decision to obtain more. When acquisition is worthwhile, its later steps bound the request and qualify the returned result for use. Asking for it does not supply it.
+Use [A.15.9:4.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a15941---follow-the-nine-step-bounded-result-sequence) to determine what an outside result settles, what is still due and what further work is worth requesting. Check the result when it arrives.
 
 Start at that selected contribution. Publication order does not require the earlier PatternIDs to be used.
 

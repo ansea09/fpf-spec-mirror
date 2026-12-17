@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SelectorMechanism.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
-line_start: 41213
-line_end: 41646
+line_start: 41291
+line_end: 41724
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"

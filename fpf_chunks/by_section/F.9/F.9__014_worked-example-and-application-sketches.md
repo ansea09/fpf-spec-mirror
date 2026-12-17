@@ -6,12 +6,12 @@ section_id: "F.9:12"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__014_worked-example-and-application-sketches.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:12 — Worked example and application sketches"
-line_start: 133042
-line_end: 133095
+line_start: 133211
+line_end: 133266
 dependencies:
   - "A.10"
   - "A.13"
@@ -65,13 +65,15 @@ Cell A is `<scheme A by value, high, value = 2>`; cell B is `<scheme B by value,
 
 Profile P declares `Narrower-than`, oriented A → B. Its relation condition is proper inclusion of the admitted values; it applies only to the two complete definitions printed above. The Boolean test is `{2} ⊂ {1, 2}`: `0` belongs to neither set, `1` only to B's set, and `2` to both. The closed domain and both membership rules are its required dependencies; an absent or unresolved rule stops the test. All dependencies are present and the test is true, so the exact Bridge b obtains for these cells and P.
 
-Now propose two uses. For the first, `u` is to explain that every A-high value is B-high; `d` is A → B; `r` is membership implication for each value in the closed domain; `t` permits no counterexample. The C.2.1 claim about b is affirmative.
+First try to carry a positive result in each direction. For the first, `u` is to explain that every A-high value is B-high; `d` is A → B; `r` is membership implication for each value in the closed domain; `t` permits no counterexample. The C.2.1 claim about b is affirmative.
 
 For the second use, `u` is to replace B-high by A-high in the same explanation; `d` is B → A; `r` again requires membership implication for every value; `t` again permits no counterexample. Value `1` defeats that rule, so this claim is negative while b remains unchanged.
 
+Now keep the direction B → A and ask what a finding of *not B-high* entails. Only `0` gives that result. It also fails the A test. For this third use, `u` is to explain why every value outside B's high set lies outside A's, `r` is implication between the two non-membership tests and `t` permits no counterexample. The claim about this use is affirmative. The conclusion about the value is negative.
+
 For reliance on this bounded explanation, the A.10 descriptive account cites the two exact glossary definitions, their independently established cell-basis relations, and the complete three-value comparison. Those inputs supply the evidence required by these membership rules; `pass` is limited to this explanation of the printed definitions. No actual named assurance claim is current.
 
-The result for this example is one obtaining Bridge and two separately warranted use claims, not a published glossary, an operational classification or performed Work. No Card is needed for this one-case explanation.
+The same Bridge supports the comparison of meanings throughout this example. Of the three proposed uses, two work, one in each direction. The failed use would carry a positive result in the wrong direction. The comparison concerns only the printed definitions. It needs no Card and establishes no publication, operational classification or performed Work.
 
 Sections 12.1–12.4 are application sketches. Their external source labels and profile placeholders must be replaced by exact cells, rules, dependencies and evidence before an actual positive Bridge or passing reliance is claimed.
 

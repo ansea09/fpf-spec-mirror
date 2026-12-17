@@ -6,12 +6,12 @@ section_id: "F.18:5"
 section_title: "System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__007_system-role-kind-assignment-slot-and-status-naming-settlement.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:5 — System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
-line_start: 137735
-line_end: 137864
+line_start: 137916
+line_end: 138045
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -64,7 +64,7 @@ A system-role-assignment name designates one already recoverable obtaining occur
 
 Assignment extent follows uninterrupted predicate truth; an assertion or occurrence-description episteme may state a known interval separately.
 
-A durable assignment name uses a `NameCard` whose `GovernedValueRef` resolves to that occurrence. If public or cross-context reuse is needed, apply section 4.4; until it passes, retain the card locally and mark the row pending. Neither a name, card, row, nor publication occurrence makes the assignment obtain.
+A durable assignment name uses a `NameCard` whose `GovernedValueRef` resolves to that occurrence. For public or cross-context reuse, apply §4.4. When a row is needed but a required input or the row is missing, keep the card local and mark the row pending. Neither a name, card, row, nor publication occurrence makes the assignment obtain.
 
 `Holder#Role:Context@Window` is source notation only. Recover the holder System, local system-role kind, assignment occurrence and its declared species when one exists, and any separately applicable context, schedule, interpretation, or Work relation. The source token is neither a Tech name nor proof of assignment, capability, or performed Work.
 

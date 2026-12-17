@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.BB.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
-line_start: 75350
-line_end: 75575
+line_start: 75436
+line_end: 75661
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

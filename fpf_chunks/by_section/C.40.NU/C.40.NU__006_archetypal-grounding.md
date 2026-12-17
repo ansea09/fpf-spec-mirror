@@ -6,12 +6,12 @@ section_id: "C.40.NU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__006_archetypal-grounding.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:5 — Archetypal Grounding"
-line_start: 94403
-line_end: 94432
+line_start: 94522
+line_end: 94551
 dependencies:
   - "C.17"
   - "C.18"
@@ -43,7 +43,7 @@ The team stops widening within its allowance because receiver inquiry can now di
 
 Mira has four months to explore a next contribution in engineering Work. She contrasts evidence review, where the receiver needs unsupported claim-to-test links found, with interface coordination, where specialists need incompatible assumptions surfaced. Reading technical documents occurs in both; their receiving results differ.
 
-She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. Either conditional lead can finish this inquiry; request further evidence only when its obtainable contribution warrants acquisition through A.15.9 and C.11.DUA. A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. Mira can stop with these questions without engaging an adviser.
+She also varies support. For evidence review, permitted examples exist but representative capability and transfer evidence are missing. For coordination, access to participants and competent feedback are not established. The two leads retain different missing premises. For a request to suggest one possibility, either lead can suffice. If asked to compare them, Mira should supply the comparison or report what prevents it. To decide whether to seek extra evidence, weigh the difference it could make against the work of obtaining and using it (A.15.9 and C.11.DUA). A course catalogue may suggest a resource, but cannot merge the contributions or fill either gap. If Mira is exploring possibilities for herself, she can stop here without engaging an adviser.
 
 #### C.40.NU:5.3 - An adequate facility set is reused
 

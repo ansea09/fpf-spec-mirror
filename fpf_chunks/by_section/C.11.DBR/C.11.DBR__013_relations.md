@@ -6,12 +6,12 @@ section_id: "C.11.DBR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__013_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:12 — Relations"
-line_start: 60966
-line_end: 60974
+line_start: 61050
+line_end: 61058
 dependencies:
   - "A.10"
   - "A.10.1"

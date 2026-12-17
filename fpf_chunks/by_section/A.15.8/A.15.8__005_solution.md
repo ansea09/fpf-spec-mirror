@@ -6,12 +6,12 @@ section_id: "A.15.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:4 — Solution"
-line_start: 33404
-line_end: 33538
+line_start: 33453
+line_end: 33587
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ An arrangement remains ordinary prose unless another use needs a `U.Structure` a
    If the receiving claim identifies a distinct test or later-performance Work occurrence, admit it through A.13 and A.15.1; an ordinary observation can remain within the current Work grain. A proposed condition stays in the plan or probe claim.
 6. **Establish recovery for the decision at hand.** Apply the relevant domain rule to the configuration. A dependency common to the allowed cases, a justified bound or adequate records can settle an assessment. One admissible loss that prevents the required service defeats a guarantee. Use a trial when its outcome would resolve a material uncertainty, or perform it when the order calls for that trial. Its setup, protected conditions, thresholds and observations come from the applicable domain Method.
 
-   When the account claims a distinct dated probe Work, recover each actual performer through A.13, admit that Work independently under `A.15.1`, and ground its enactment of the Method. Add A.2.1 and F.6 only when this probe account consumes assignment-bound attribution through the same obtaining A.13 assignment. A missing or failed attribution alone leaves independently admitted probe Work intact. If the finding also questions a premise of that admission, recheck that premise and its dependent claims.
+   When the account claims a distinct dated probe Work, establish each actual performer under A.13, including the assignment that held under A.2.1, admit that Work independently under `A.15.1`, and ground its enactment of the Method. Use F.6 when the question requires attributing the contribution to that same assignment. A missing or failed attribution alone leaves independently admitted probe Work intact. If the finding also questions a premise of that admission, recheck that premise and its dependent claims.
 
    When the probe remains prospective, keep it as a condition in the WorkPlan or probe claim.
 

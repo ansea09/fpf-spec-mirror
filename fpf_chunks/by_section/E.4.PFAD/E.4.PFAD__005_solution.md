@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:4 — Solution"
-line_start: 102478
-line_end: 102712
+line_start: 102607
+line_end: 102841
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -270,7 +270,7 @@ Keep the ordinary `E.9` grounds, sources, affected loci, rationale, and conseque
 
 When an initial pattern relation changes the selected architecture, state the relation and its participants as an ordinary assertion. For example: `Pattern A frames the recurring problem; Patterns B and C specialize its reusable move for two stated situations.` Use the pattern that defines or constrains each relation function.
 
-In the architecture answer, state what relation holds between the named participants. Use the predicate that defines that relation. Add an optional `E.4.PFR` row when a named maintenance use needs that representation.
+In the architecture answer, state what relation holds between the named participants. Use the predicate that defines that relation. If two patterns appear to define the same relation for the same use, establish how to reconcile divergent drafts and when a revision would take effect (`E.4.PFR` §3.1). Add an optional `E.4.PFR` row when a named maintenance use needs that representation.
 
 #### E.4.PFAD:4.4 - Keep the answer, DRR, authoring, and publication distinct
 

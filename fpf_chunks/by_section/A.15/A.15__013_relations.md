@@ -6,12 +6,12 @@ section_id: "A.15:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__013_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:12 — Relations"
-line_start: 30523
-line_end: 30535
+line_start: 30568
+line_end: 30580
 dependencies:
   - "A.10"
   - "A.13"
@@ -65,9 +65,9 @@ keywords:
 
 ### A.15:12 - Relations
 
-* `A.15.9` coordinates one receiving decision or piece of Work with one bounded result governed by another practice. It first tests an already-available result, requests only a remaining gap, and preserves supplier Method and authority separately from receiver decision authority; it creates no new alignment object or result kind.
+* `A.15.9` connects a receiving decision or piece of Work to a bounded result from another practice. It helps distinguish reliance on an existing answer, a performance still due and a further inquiry worth requesting. The same alignment objects and result kinds apply.
 
-* `A.15.7` supplies the situation-responsive steering Method after current Work, its domain Method, and relevant facts are known; it returns the selected action, intended performer, and stop or feedback condition without making the answer into Work.
+* Use `A.15.7` to choose the next action from current facts within the Method governing ongoing Work. Keep the decision, any allocation made or left open and the applicable stop or feedback condition separate from evidence of performance.
 
 
 * **Architecture-work boundary:** C.32.P2S and C.32.PAD may cite MethodDescriptions, pattern-use references, system-role assignments, separate responsibility or authority relations, readiness exits, and expected structure effects. C.32.ADR may publish those references. A.15 supplies only Method, description, plan, readiness, performed Work, and attribution distinctions.

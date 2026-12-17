@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.2.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
-line_start: 65399
-line_end: 65580
+line_start: 65485
+line_end: 65666
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -109,12 +109,12 @@ When a participant questions an existing or proposed guarantee or a restriction 
 
 Apply `C.11` to the current comparison. If the evidence or the holder’s priorities leave a requested choice open, return the supported comparison, the outstanding question and who can settle it. A completed `ChoiceResult` has one of four forms:
 
-- `choose now` names one selected option or a retained tie-set;
+- `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
 - `reject current set` returns to a named candidate-generation pattern or closes with no current application;
 - `probe again` retains one probe and its epistemic budget because it can still change the choice;
 - `reroute` names the neighboring question and its subject pattern.
 
-These four dispositions form the complete current `C.11` result set. “Configure the rich basis”, “adapt again”, and “use a lighter method” are option or plan contents, not extra choice-result values. A tie is not a hidden winner.
+These four dispositions cover the current `C.11` results. “Configure the rich basis”, “adapt again” and “use a lighter method” describe options or plans. When several ways remain, establish which one to use before relying on a particular application.
 
 #### C.19.2:4.4 - Perform the bounded application
 

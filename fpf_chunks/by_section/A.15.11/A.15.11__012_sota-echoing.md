@@ -6,12 +6,12 @@ section_id: "A.15.11:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__012_sota-echoing.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:11 — SoTA-Echoing"
-line_start: 34682
-line_end: 34703
+line_start: 34758
+line_end: 34781
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -37,6 +37,8 @@ These bounded tasks do not prescribe an example quota or establish transfer to a
 **Adapt cue placement and cost comparison.** Tsai and Gilbert's [Strategic reminder setting for time-based intentions](https://doi.org/10.3758/s13421-025-01708-x) (2025) examines short laboratory intentions, reminder effort and cue visibility. It informs §§4.3 and 4.6: an external cue changes both the remembering task and the ongoing work. The alternative is using the support already available.
 
 These experiments concern known intentions and cannot establish discovery of an unnoticed method. Use their contribution after identifying a candidate occasion; do not generalize their brief delays or participant exclusions into everyday guarantees.
+
+**Distinguish generating a cue from choosing one.** Participants in [Tullis and Fraundorf’s experiments](https://doi.org/10.3758/s13421-021-01245-3) (2022) generated several cues for a target. They recalled targets better with cues they selected than with cues observers chose from their suggestions. In §4.5 ask what the performer could choose from and who selected the cue. These results concern human recall. Whether the performer will notice a use for a method and how an AI agent would select a question require their own evidence.
 
 **Adopt separate questions about immediate assistance and later use.** Teo and colleagues' [AI Assistants Overassist](https://arxiv.org/html/2607.21306v1) (2026 preprint), §§3.1–3.5, separates intervention timing, immediate results and performance on a related problem under different retained contexts. It informs §4.5 and the comparison with no intervention in §4.6. A supplied answer may be the right immediate contribution, while development requires a different comparison.
 

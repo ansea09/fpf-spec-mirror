@@ -6,12 +6,12 @@ section_id: "C.39.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:4 — Solution"
-line_start: 91849
-line_end: 91926
+line_start: 91947
+line_end: 92024
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -49,7 +49,7 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
 1. **Carry the result boundary forward.** In ordinary language name the Method, candidate account, proposed relation, description, or other subject under decision. Retain which claims are established, proposed, contradicted, or unresolved and which source or result supports them.
 2. **Expose only relevant continuations.** For each alternative state the result it could obtain, the condition it needs, the facts known now, and whether it is available, blocked, or unknown. Name the first missing fact or rule. Do not add alternatives merely to make the account branch.
 3. **Keep material relations readable.** State a prerequisite result, local order, alternative, conflict, support condition, check, or return when it changes this use. Two nearby patterns can remain an unordered neighborhood. Use each relation's governor; a connecting arrow, contents order, or shared profile supplies no relation by itself.
-4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. That result names the chooser and, for a selected action, its intended performer, with any stop or feedback condition needed for the continuation; establish capability, access, permission, or authority only when the action needs it.
+4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. Identify the chooser. State who will act, jointly if necessary, or what the decision leaves for later allocation. Check that any later choice can still meet the commitment. Include the stop or feedback condition needed for the continuation. Establish capability, access, permission or authority when the action depends on it.
 
    If Work is blocked by a missing performer, support, or continuation-state relation, use A.15.8's actual-Work configuration branch before returning to choice. An assistant's recommendation is input to that choice.
 

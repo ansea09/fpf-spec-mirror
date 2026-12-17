@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MV.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
-line_start: 11578
-line_end: 11779
+line_start: 11609
+line_end: 11810
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -118,7 +118,7 @@ Local departures can remain Work evidence, descriptions can evolve without multi
 
 #### A.3.1.MV:4.4 - Constructed Variant Case
 
-Continue the temperature-sensor review chain. `M-Unit-Review-1` is admitted with reusable semantics: identify every source unit, normalize values, compare with declared tolerance, and stop on an unresolved mismatch. C.11.MV retained it for reports whose sources can use different unit systems.
+In the constructed case in C.11.MV:4.4, `Calibration-Team-A` adopted a rule for choosing the review procedure through D30. Its entry `APP-UnitReview-TeamA-D30` retains the light checklist where the source guarantees common units. Where units may vary or the guarantee is in doubt, the team chose `M-Unit-Review-1`. This admitted Method requires the reviewer to identify every source unit, normalize the values, compare them with the declared tolerance and stop on an unresolved mismatch. The team keeps release on hold if the reviewer cannot establish the units and the formal review cannot resolve them.
 
 A team proposes an approximation rule for missing conversion metadata: infer a likely scale from sensor range, mark the inference, and continue only when the tolerance decision is unchanged under both plausible scales. This is not merely a new checklist. It changes the reusable operation and stop conditions, so create candidate account `C-M-Unit-Review-Approx-1` derived from `M-Unit-Review-1`. Preserve identification, explicit normalization when metadata exists, tolerance comparison, and unresolved-mismatch stop; add the bounded inference operation and a two-scale invariance stop.
 

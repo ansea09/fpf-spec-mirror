@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.8.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
-line_start: 33347
-line_end: 33683
+line_start: 33396
+line_end: 33732
 dependencies:
   - "A.1"
   - "A.10"
@@ -54,14 +54,14 @@ keywords:
 
 **Use this when.** A recipient needs a service to continue or recover after interruption, handoff, delay, support loss or replacement. To design its arrangements, begin with the service due, the allowed disruptions and the time for recovery. Work back to the contributions, access and state needed under those conditions (§4.2). This can yield a reusable design before a particular shift has a plan. To assess an arrangement for a particular performance, choose the relevant branch:
 
-- **Actual-Work branch:** start from one dated `U.Work` occurrence already admitted under `A.15.1`. Name actual performers, assignments, and attribution only where the rules governing those claims pass.
+- **Actual-Work branch:** start from one dated `U.Work` occurrence already admitted under `A.15.1`. Name actual performers, assignments, and attribution only where the rules governing those claims pass. If the only starting point is a reminder, a service call or a report, first use A.15 §4 to establish what happened and who used what. A reminder of intended work may still belong with the plan.
 - **Present-WorkPlan branch:** start from one present `U.WorkPlan` under `A.15.2`. Intended performers and intended performance remain declaration-local plan content; they are not an existing future `U.Work`, obtaining assignment, or actual attribution.
 
 For an assessment of a particular performance or plan, the following two forms show how to state the conclusion.
 
-> **Actual Work:** For this admitted Work occurrence, these Systems performed it under the attribution rules; these other Systems or values supported it; this is where the state needed to continue lives; this is what the available evidence establishes about continuation or recovery; continue within the supported conditions, repair the affected relation, or stop as that result warrants.
+> **Actual Work.** These Systems performed this Work. Here is the attribution to particular assignments where required. These Systems or values supplied support, including any support from the performers themselves. This is where we can recover the state needed to continue. Given this evidence of continuation or recovery, we can proceed under the following conditions, must repair the identified connection or must stop.
 >
-> **Present WorkPlan:** For this present WorkPlan, these Systems are named as intended performers in its declaration-local content; these other Systems or values support the proposed configuration; this is where the state needed for intended performance would be recovered; this is what the plan and applicable evidence establish about the promised service under the specified changes; obtain a needed basis, revise the plan, continue within the supported conditions, or stop as that result warrants.
+> **Present WorkPlan.** The plan names these Systems as intended performers. These Systems or values would support the proposed arrangement. This is where we would recover the state needed for performance. Here is what the plan and the evidence establish about the promised service under the specified changes. On those grounds we need further evidence, must revise the plan, can proceed within the stated conditions or must stop.
 
 **What to return.** For a design, describe an arrangement that can maintain or restore the promised service, the conditions it covers and what it needs. If the design relies on a handoff, explain how the next performer can take up the work in time. For a particular Work or WorkPlan, identify the performers or intended performers, supports and continuation state relevant to the decision. Return the supported conclusion and the conditions that remain open.
 
@@ -122,7 +122,7 @@ An arrangement remains ordinary prose unless another use needs a `U.Structure` a
    If the receiving claim identifies a distinct test or later-performance Work occurrence, admit it through A.13 and A.15.1; an ordinary observation can remain within the current Work grain. A proposed condition stays in the plan or probe claim.
 6. **Establish recovery for the decision at hand.** Apply the relevant domain rule to the configuration. A dependency common to the allowed cases, a justified bound or adequate records can settle an assessment. One admissible loss that prevents the required service defeats a guarantee. Use a trial when its outcome would resolve a material uncertainty, or perform it when the order calls for that trial. Its setup, protected conditions, thresholds and observations come from the applicable domain Method.
 
-   When the account claims a distinct dated probe Work, recover each actual performer through A.13, admit that Work independently under `A.15.1`, and ground its enactment of the Method. Add A.2.1 and F.6 only when this probe account consumes assignment-bound attribution through the same obtaining A.13 assignment. A missing or failed attribution alone leaves independently admitted probe Work intact. If the finding also questions a premise of that admission, recheck that premise and its dependent claims.
+   When the account claims a distinct dated probe Work, establish each actual performer under A.13, including the assignment that held under A.2.1, admit that Work independently under `A.15.1`, and ground its enactment of the Method. Use F.6 when the question requires attributing the contribution to that same assignment. A missing or failed attribution alone leaves independently admitted probe Work intact. If the finding also questions a premise of that admission, recheck that premise and its dependent claims.
 
    When the probe remains prospective, keep it as a condition in the WorkPlan or probe claim.
 
@@ -359,7 +359,7 @@ Use these source contributions to identify relations and select probes while ret
 
 A.15.8.MS develops the way performers obtain and apply methodological material. A shared Method Base is one possible arrangement. When interruption or support loss matters, use A.15.8 to design for the promised service or assess the particular Work or WorkPlan that relies on the material.
 
-- **Builds on:** `A.1` and `A.13` for admitted Systems and actual-performer cores; `A.15.1` for independent actual-Work admission; `A.2.1` and `F.6` only for a consumed assignment-bound attribution; `A.15.2` for present WorkPlans and declaration-local intended-performance content; `A.6.REL` and the patterns defining obtaining relations; `A.6.RCD` for the `missing-governor`, `factually unsupported`, and `missing-information` split; and C.2.1 when a use needs an identified account episteme.
+- **Builds on:** `A.1` for Systems, `A.13` for actual performers and `A.2.1` for the assignments that held; `A.15.1` for independent actual-Work admission; `F.6` for precise attribution to an assignment; `A.15.2` for present WorkPlans and declaration-local intended-performance content; `A.6.REL` and the patterns defining obtaining relations; `A.6.RCD` for the `missing-governor`, `factually unsupported`, and `missing-information` split; and C.2.1 when a use needs an identified account episteme.
 - **Coordinates with:** `A.15.5` for work-entry readiness; `A.15.7` when the configuration is adequate and next-action selection during current Work remains open; `A.2.2`, `E.23.CAE`, and `E.23.CDI` for holder capability, the wider access/expression differential, and capability development; `A.22` and `C.30` for selected Structure and architecture; `C.27.TA` for temporal/currentness claims; `C.2.P.DR` and the patterns governing carriers and representations; `A.2.4` for first evidence-use classification and `A.10` for a needed replayable source-to-use account; `A.15.4` for appearance-based reliance repair; `C.11` for receiving decisions; domain patterns and Methods for probe mechanisms, thresholds, and safety rules; and subject patterns for authority and evidence. An `A.15.8` observation may support an `E.23.CAE` configuration disposition, while the Work/WorkPlan relation test remains here.
 - **Informs:** domain patterns for equipped or joint performance, human capability development, organizational coordination, operations and service recovery, human factors, robotics, software and distributed systems, and biological Work when they retain their own quantities, mechanisms, evidence, and stops.
 

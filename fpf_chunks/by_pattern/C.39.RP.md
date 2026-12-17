@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 91335
-line_end: 91534
+line_start: 91433
+line_end: 91632
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

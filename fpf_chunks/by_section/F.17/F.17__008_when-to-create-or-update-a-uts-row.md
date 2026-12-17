@@ -6,12 +6,12 @@ section_id: "F.17:6"
 section_title: "When to create or update a UTS row"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__008_when-to-create-or-update-a-uts-row.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:6 — When to create or update a UTS row"
-line_start: 136131
-line_end: 136142
+line_start: 136302
+line_end: 136315
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -50,6 +50,8 @@ keywords:
 ---
 
 ### F.17:6 - When to create or update a UTS row
+
+**Try the later citation.** Start with the designation and reference already available. Follow the reference with the access the intended reader will have. Can the reader recover the value and its kind, the rule that identifies or constrains it and as much of the naming decision as this use requires? If so, reuse them within their admitted use. If two practices can change what they mean by the same word independently, try changing just one interpretation. Which citations would lead to the wrong rule? A reader who needs a stable way to recover the selected name together with its meaning, grounds and limits may need a row for just one of the two decisions.
 
 Create or revise one row only when all entry objects are exact and at least one receiving need is current:
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 95378
-line_end: 95614
+line_start: 95501
+line_end: 95737
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -33,7 +33,7 @@ keywords:
 
 **Use this when** something relied on by an opportunity, direction, path, or advising engagement changes, and a practitioner needs to know what can still be used. The change may concern the subject, receiving use, horizon, characteristic, contribution, support, resource, permission, evidence, or an enabling step.
 
-Begin with the changed premise and the opportunity claim that used it. Compare the earlier and current conditions and return the useful result they support. Obtain new qualification only when the current use needs it and its attainable contribution warrants acquisition. The first useful result is an unchanged, narrowed, blocked, revised, or retired contribution for a stated use, with its affected downstream return.
+Begin with the changed premise and the opportunity claim that used it. Compare the earlier and current conditions and return the useful result they support. Identify any reassessment already required. Consider an additional check when its likely contribution warrants the cost. The first useful result is an unchanged, narrowed, blocked, revised, or retired contribution for a stated use, with its affected downstream return.
 
 This is application-specific requalification shared by Construction and Advising. A changed recommendation returns to its advice owner for the affected follow-up question; changed source-currentness or publication work retains its owner.
 
@@ -92,7 +92,7 @@ Follow an established dependency only while a receiving action or claim can chan
 
 #### C.40.RQ:4.3 - Obtain the result that changes the opportunity claim
 
-Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for the missing external result: inspect an adequate existing result first and qualify its supported use for the present subject, configuration, use, and window. Retain a useful narrowed or conditional answer. Select a request through A.15.9 and C.11.DUA only when its obtainable contribution warrants the full acquisition burden. The supplier retains its Method and conclusion.
+Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) to establish what available evidence covers for the present subject, configuration, use and time. Keep the narrower finding it supports. Has the change triggered a required reassessment? If so, establish what procedure or fresh judgement is due. For an optional request, weigh the expected gain against the full cost under C.11.DUA. Follow any prescribed procedure and leave the specialist the choices entrusted to them.
 
 Return to the opportunity contribution that the change affects. A changed receiving need may reopen C.40.PC's problem/contribution account. A changed support or finite configuration may require C.40.DC and C.40.JF. A defeated enabling relation may retire a C.40.OP stepping-stone claim while leaving the candidate's independent contribution useful. A changed recipient, conflict, consent, or disclosure condition reopens the advising engagement and its service boundary. Preserve an independently qualified domain result within its established scope, and reconsider a domain claim whose qualification itself depended on the changed condition.
 
@@ -156,7 +156,7 @@ The data steward supplies a qualified change: external processing of class B is 
 | Index as a stepping stone to broad retrieval | Reconsider that enabling claim. The independent manual contribution survives even if the broad retrieval connection is retired. |
 | Earlier advice to consider the broad evaluation probe | Return the changed permission and affected scope to the responsible advice owner for follow-up; recover any probe decision separately. |
 
-This result can finish with the manual arrangement preserved, the prohibited broad route retired, and the class-A direction conditional on its unqualified performance and transition. A class-A evaluation or finite transition result becomes a request to the AI or engineering practice only when its attainable contribution warrants the whole burden relative to continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
+For this update, preserve the manual arrangement, retire the prohibited broad route and leave class A conditional until performance and transition are established. Suppose a class-A evaluation is optional. Compare what it could establish with the full cost of adding it to the work of continuing from `S1`. C.40.JF qualifies the revised joint conditions when that question is pursued.
 
 If a probe was already authorized or begun, the responsible operational owner applies the applicable permission and protection rules. The adviser does not infer continued authority from the earlier recommendation. If no decision or implementation evidence exists, those remain unknown.
 

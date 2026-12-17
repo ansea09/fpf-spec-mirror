@@ -6,12 +6,12 @@ section_id: "C.40.OI:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__007_bias-annotation.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:6 — Bias-Annotation"
-line_start: 93930
-line_end: 93938
+line_start: 94049
+line_end: 94057
 dependencies:
   - "A.15.9"
   - "B.5.PI"

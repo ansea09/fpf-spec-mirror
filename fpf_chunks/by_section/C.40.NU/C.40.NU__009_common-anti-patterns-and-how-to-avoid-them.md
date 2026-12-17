@@ -6,12 +6,12 @@ section_id: "C.40.NU:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 94456
-line_end: 94466
+line_start: 94575
+line_end: 94585
 dependencies:
   - "C.17"
   - "C.18"
@@ -33,7 +33,7 @@ keywords:
 | --- | --- | --- |
 | Five brands, one possibility | The receiving use and mechanism remain unchanged. | Vary the contribution, characteristic, or support that could alter the inquiry. |
 | Idea-count target | Quantity says nothing about decision-bearing differences. | Name the difference each retained lead exposes and stop at useful coverage or a gap. |
-| Analogy as permission | Another configuration's demonstration supplies no local access or safety basis. | Retain the conditional lead; obtain the receiving practice's result when its attainable contribution warrants the burden. |
+| Analogy as permission | Another configuration's demonstration supplies no local access or safety basis. | Keep the lead conditional. Identify any required local assessment. Weigh the gain and cost of any additional inquiry. |
 | Protected constraint deleted | The attractive lead depends on an unauthorized change. | Keep the limit or investigate a separately authorized alternative. |
 | Infinite ideation | Generation postpones the receiver or evidence question. | State which answer would retain, narrow or reject the lead; obtain it when worthwhile, or finish with the conditional result or gap. |
 | Archive as value verdict | Retention is mistaken for a useful or non-dominated opportunity. | Name the archive's retention basis and keep worth and comparison separate. |

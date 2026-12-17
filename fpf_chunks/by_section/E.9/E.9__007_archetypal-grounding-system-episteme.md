@@ -6,12 +6,12 @@ section_id: "E.9:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__007_archetypal-grounding-system-episteme.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:5 — Archetypal Grounding (System / Episteme)"
-line_start: 107606
-line_end: 107643
+line_start: 107757
+line_end: 107796
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -70,7 +70,9 @@ A short decision account can now carry the useful result:
 
 These paragraphs supply the bounded content decision; they are not answers copied into every inspection row. Its exact grounds are the existing E.8 explanation, the stipulated supplier guarantees and the performed comparison. The related conversion operation remains unchanged. No new date kind, source-independent interpretation or general record schema is selected. A changed supplier guarantee reopens the affected interpretation; an actual reader failure would reopen the explanation or its support.
 
-Now South changes to mixed orders without row-level information. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent selecting a particular converted date. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to change that promise or stop the dependent decision.
+Now South changes to mixed orders without row-level information. Consider a new South row containing `03/04/2026`. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent choosing between March 4 and April 3 from this record alone. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to change that promise or stop the dependent decision.
+
+Suppose South then supplies a verified date of April 3 for that specific row. That is also the date the same characters gave in the earlier South files. What did the new evidence restore? The reader can use that date for this row. For the next South row with the same characters and no such evidence, either interpretation is still possible. The author can show how to use a separately confirmed result while keeping the instruction to stop an unresolved conversion. Restoring the old supplier-wide rule would give readers a way to make an unwarranted choice on the very next row.
 
 E.9's four components and inspection content remain stable aids for making the final selection recoverable. The provisional card is not preserved merely because it was the first form used. Its useful source-to-interpretation distinction survives in the selected account, while unnecessary per-row manual entries are removed. Here E.9 applies to the choice of support for an author: the working expressions helped form the question and select an answer; the record preserves that supported answer for the next author.
 

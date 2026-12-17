@@ -6,12 +6,12 @@ section_id: "C.40.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__005_solution.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:4 — Solution"
-line_start: 95415
-line_end: 95496
+line_start: 95538
+line_end: 95619
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -56,7 +56,7 @@ Follow an established dependency only while a receiving action or claim can chan
 
 #### C.40.RQ:4.3 - Obtain the result that changes the opportunity claim
 
-Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for the missing external result: inspect an adequate existing result first and qualify its supported use for the present subject, configuration, use, and window. Retain a useful narrowed or conditional answer. Select a request through A.15.9 and C.11.DUA only when its obtainable contribution warrants the full acquisition burden. The supplier retains its Method and conclusion.
+Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) to establish what available evidence covers for the present subject, configuration, use and time. Keep the narrower finding it supports. Has the change triggered a required reassessment? If so, establish what procedure or fresh judgement is due. For an optional request, weigh the expected gain against the full cost under C.11.DUA. Follow any prescribed procedure and leave the specialist the choices entrusted to them.
 
 Return to the opportunity contribution that the change affects. A changed receiving need may reopen C.40.PC's problem/contribution account. A changed support or finite configuration may require C.40.DC and C.40.JF. A defeated enabling relation may retire a C.40.OP stepping-stone claim while leaving the candidate's independent contribution useful. A changed recipient, conflict, consent, or disclosure condition reopens the advising engagement and its service boundary. Preserve an independently qualified domain result within its established scope, and reconsider a domain claim whose qualification itself depended on the changed condition.
 

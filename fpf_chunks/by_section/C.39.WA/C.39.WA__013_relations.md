@@ -6,12 +6,12 @@ section_id: "C.39.WA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__013_relations.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:12 — Relations"
-line_start: 90259
-line_end: 90271
+line_start: 90357
+line_end: 90369
 dependencies:
   - "C.20"
   - "C.39.QR"

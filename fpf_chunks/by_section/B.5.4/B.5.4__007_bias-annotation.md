@@ -6,12 +6,12 @@ section_id: "B.5.4:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__007_bias-annotation.md"
-commit_sha: "9c74e95a15bf8619eb75c05ceeaf1ebd1f13cd49"
+commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:6 — Bias-Annotation"
-line_start: 53316
-line_end: 53321
+line_start: 53394
+line_end: 53399
 dependencies:
   - "A.7.1"
   - "B.5"
