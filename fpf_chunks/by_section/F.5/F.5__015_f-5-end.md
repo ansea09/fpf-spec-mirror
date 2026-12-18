@@ -6,12 +6,12 @@ section_id: "F.5:End"
 section_title: "F.5:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__015_f-5-end.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:End — F.5:End"
-line_start: 131824
-line_end: 131825
+line_start: 131983
+line_end: 131984
 dependencies:
   - "A.10"
   - "A.15"

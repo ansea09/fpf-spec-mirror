@@ -6,12 +6,12 @@ section_id: "A.15.6:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__008_conformance-checklist.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:7 — Conformance Checklist"
-line_start: 33050
-line_end: 33067
+line_start: 33068
+line_end: 33085
 dependencies:
   - "A.1"
   - "A.1.STM"

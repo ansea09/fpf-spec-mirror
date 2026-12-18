@@ -6,12 +6,12 @@ section_id: "G.5:11"
 section_title: "SoTA-Echoing — return what the receiving use can actually select"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__013_sota-echoing-return-what-the-receiving-use-can-actually-select.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:11 — SoTA-Echoing — return what the receiving use can actually select"
-line_start: 142345
-line_end: 142358
+line_start: 142504
+line_end: 142517
 dependencies:
   - "C.11"
   - "C.18"

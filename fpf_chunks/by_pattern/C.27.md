@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
-line_start: 71015
-line_end: 71491
+line_start: 71111
+line_end: 71587
 dependencies:
   - "A.10"
   - "A.3.3"

@@ -6,12 +6,12 @@ section_id: "C.3.5:6"
 section_title: "Usage rules (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__007_usage-rules-normative.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:6 — Usage rules (normative)"
-line_start: 59335
-line_end: 59346
+line_start: 59412
+line_end: 59423
 dependencies:
   - "A.2.6"
   - "C.2.2"

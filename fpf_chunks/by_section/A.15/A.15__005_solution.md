@@ -6,12 +6,12 @@ section_id: "A.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:4 — Solution"
-line_start: 30321
-line_end: 30438
+line_start: 30339
+line_end: 30456
 dependencies:
   - "A.10"
   - "A.13"
@@ -75,13 +75,13 @@ If the means also performed Work, identify its own operation and Method. Establi
 
 **How did the work fit together?** For several performers of one Work occurrence, connect each contribution to that joint performance (A.15.1). For a separately identifiable part of a larger undertaking, establish each occurrence at the scale claimed and show how performing that operation did part of the larger job (B.1.5.EW). A performer can also draw on a result of outside work. For example, surveyors may have produced a map last year or made it as part of this year's route survey. Using the map to select a route establishes neither account of its production.
 
-For example, to distinguish performance from use, keep the same test run on a new revision and the same warning. In one case the reviewer uses the warning to stop a release. In the other it arrives after the decision and cannot have informed it. Conversely, a reviewer may rely on the same words from an earlier report without anyone running the check on the new revision. To settle who selected the check, identify who had alternatives and whose selection determined which test ran. If you have only the list of eligible selectors, leave the choice unattributed. A service that executes the test named by its caller need never have chosen the test. See A.15.9 for reliance on an outside result.
+For example, to distinguish performance from use, keep the same test run on a new revision and the same warning. In one case the reviewer uses the warning to stop a release. In the other the warning arrives after the decision. The reviewer could not have learned of the problem from that delivery. Whether the reviewer acted on the absence of an expected message is a separate question (C.27.RTA §4.3). Conversely, a reviewer may rely on the same words from an earlier report without anyone running the check on the new revision. To settle who selected the check, identify who had alternatives and whose selection determined which test ran. If you have only the list of eligible selectors, leave the choice unattributed. A service that executes the test named by its caller need never have chosen the test. See A.15.9 for reliance on an outside result.
 
 Trace the operation even when the outcome alone cannot reveal it. For example, keeping a spare shovel may have let a contractor accept a job. To say which shovel the worker used to lift the soil, follow the force applied to the soil. In another example, a controller can process a temperature reading within its dead band and leave the command unchanged. The same command could occur with the input disconnected. Check whether the reading entered the active control rule. In a network of transformations, take the contribution you have established into the two views in E.18.NET §4.7.
 
 **Can we leave the means out of the account?** For a statement about past work, check whether any history that fits the evidence makes the statement false. For a guaranteed result, can the performer choose and execute one action in time that works across all the cases still indistinguishable at this decision? Consider all possible outcomes of that action together. Group them by what the next decision maker can tell apart in time. Repeat the test within each group, with the time and means left, through to the promised result. A different successful plan for every hidden case may leave the performer unable to select one. Where the commitment allows risk, apply the agreed criterion for that risk (C.39.SA, C.43 §§4.2–4.4). Sometimes the recipient can act without knowing who did what. For example, the finished slope can meet a surveyor's acceptance criterion under both manual and automatic excavation. The same measurements cannot establish that the automatic controller passed its trial.
 
-**When designing or replacing the means**, start with what the next performer must still be able to do. Which operations will the means perform, which choices will its maker have made already, and which remain for the user? Trace how the needed force, information or authority can reach the operation in time. If a choice depends on a distinction the means no longer supplies, can the performer obtain it elsewhere before committing? If the promised guarantee fails for lack of a common action, restore the distinction, put the choice where it can be made or change the arrangement (C.43 §4.2). When support changes, test continuation under A.15.8.
+**When designing or replacing the means**, start with what the next performer must still be able to do. Which operations will the means perform, which choices will its maker have made already, and which remain for the user? Trace how the needed force, information or authority can reach the operation in time. If a choice depends on a distinction the means no longer supplies, can the performer obtain it elsewhere before committing? If the promised guarantee fails for lack of a common action, restore the distinction, put the choice where it can be made or change the arrangement (C.43 §4.2). If the replacement leaves enough information for someone to devise a successful rule, will the existing recipient still choose correctly? For a change in a constituent Method, test the rule in use under the proposed arrangement (B.1.5.RS §4.3). When support changes, test continuation under A.15.8.
 
 When wording about changing, producing, selecting, deriving, controlling or maintaining leaves its object unresolved, use `E.10.ARCH`. A workflow graph, process calculus, matrix, category, embedding or neural representation may describe or serve as a lens over a Method relation structure; its representation form alone establishes no Method, assignment, WorkPlan or Work occurrence.
 

@@ -6,12 +6,12 @@ section_id: "C.40.JF:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__003_problem.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:2 — Problem"
-line_start: 95095
-line_end: 95102
+line_start: 95250
+line_end: 95257
 dependencies:
   - "A.10"
   - "A.15.9"

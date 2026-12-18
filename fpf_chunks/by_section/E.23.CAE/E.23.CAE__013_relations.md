@@ -6,12 +6,12 @@ section_id: "E.23.CAE:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__013_relations.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:12 — Relations"
-line_start: 127246
-line_end: 127261
+line_start: 127405
+line_end: 127420
 dependencies:
   - "A.15.7"
   - "A.15.8"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
-line_start: 29633
-line_end: 29844
+line_start: 29651
+line_end: 29862
 dependencies:
   - "A.10"
   - "A.12"

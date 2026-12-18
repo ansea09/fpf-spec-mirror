@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__012_sota-echoing.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:11 — SoTA-Echoing"
-line_start: 45201
-line_end: 45216
+line_start: 45252
+line_end: 45269
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -27,6 +27,8 @@ keywords:
 [Mazo, Compton, Cohen and Ames](https://arxiv.org/html/2409.14902v1) formulate compositional contracts for layered control systems. Their contribution supports checking what adjacent functions assume and supply, including their different signal and timing models. This pattern uses that conditional-composition idea beyond the paper's system class; its formal guarantees are not generalized.
 
 The stable-sort case illustrates contextual preservation by an elementary algorithmic counterexample. The bounded-estimate case applies ordinary interval reasoning. These are constructed cases of the common Method, not evidence that every constituent requires a formal contract or a numerical error bound.
+
+[D’Amour and colleagues](https://jmlr.org/papers/v23/20-1335.html) show how predictors with comparable test performance can behave differently in deployment. [El-Yaniv and Wiener, §2.3](https://jmlr.org/papers/volume13/el-yaniv12a/el-yaniv12a.pdf#page=5) describe disagreement among classifiers consistent with the observations. Section 4.3 uses that idea to choose a trial when several rules fit the record. For replacement the question is whether the resulting actions meet the receiving requirements. Disagreement alone need cause no loss. The print example assumes a fixed controller with the stated inputs.
 
 For the practical question of substituting a constituent, a local performance benchmark is an alternative: it can reveal speed, cost and errors on its tested inputs. It does not establish that a replacement preserving totals also preserves arrival order, or that its error bound supports the required threshold decision.
 

@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 64255
-line_end: 64277
+line_start: 64332
+line_end: 64354
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "C.18"
   - "C.19"
   - "C.2.1"
+  - "C.40"
   - "E.10.LRN"
   - "F.18"
   - "F.6"
@@ -54,7 +55,7 @@ keywords:
 2. State the smallest supported difference and consequence; stop if that answers the question.
 3. When numbers matter, select the space and specification and build each coordinate through C.16 or C.2.1.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
-5. Pass generation or retention questions to C.18, pool-policy questions to C.19, selector-facing declarations to G.5, and choice questions to C.11, with the result references each needs.
+5. If the evaluation exposes a missing alternative, check whether you can recover it from earlier work. If you still need to produce it, apply the relevant generation Method or develop a variation with `C.40`. Use `C.18` for generation and retention claims, `C.19` for pool policy, `G.5` for a selector-facing declaration and `C.11` for a choice. Pass on the results each use requires.
 
 #### C.17:10.1 - Optional one-page comparison brief
 

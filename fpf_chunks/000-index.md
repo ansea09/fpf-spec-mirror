@@ -2,7 +2,7 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `ebd00b1713072e1492a91dca38f3d29d4bed6660`
+Commit SHA: `61422ebbcebd40e5d5b9b37b3e800fb8c12d4802`
 
 Chunking method: `pattern-aware`
 

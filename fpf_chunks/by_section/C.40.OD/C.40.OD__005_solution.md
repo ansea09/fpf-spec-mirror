@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 95781
-line_end: 95952
+line_start: 95936
+line_end: 96109
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -191,6 +191,8 @@ Compare what the construction promised with what it made possible. An improved e
 Show what the changed position makes newly attainable. Formulate a worthwhile next problem and name the means and support for a first attempt. For an inquiry, state what observation, argument or construction would establish its result. For a proposed practical change, identify who can choose it and what that choice depends on. A feasible continuation establishes an opportunity. To show self-development in action, identify the developing agent's own choice of problem, the work it initiated and the help it used. To establish growth beyond greater output on a familiar task, identify the new class of problems, the change in how candidates are generated or evaluated, or the improved means of making further improvements.
 
 Compare the proposed continuation with what was attainable before the change. State the new problem, the capability or understanding it calls for, and which retained method, representation, evidence or provision now makes an attempt feasible. When two ways yield the same present result, the useful difference may be the next change one can make while retaining a required capability. C.40:4.7 and :4.11 help locate the constraint. A novel proposal can justify an inquiry into feasibility. An attainable problem requires a warranted path to an attempt. An initiated investigation additionally requires a performer, means and work actually begun.
+
+**Which earlier refusal could we now reconsider?** Take the new capability back to the reason an attempt stopped. If we could not generate the candidate, can we now produce it? If it was screened out, can it now reach examination? If we could produce it but could not tell whether it worked, what can the new test distinguish? Follow that change forward again. Can the next developer recover the attempt, get it examined and use the result in time to change what they try next? Recover an excluded alternative through C.40 §4.2. Use B.5.2.1 §10 when the old decision ruled out a test of an explanation.
 
 Finite observations qualify particular transitions and the means available for continuation. Stop an exhausted or harmful branch, preserve useful knowledge and take up another worthwhile problem when conditions warrant it. A provider's bounded contract can end while the recipient or independent cultural carriers continue.
 

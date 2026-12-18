@@ -6,12 +6,12 @@ section_id: "C.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__006_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:4 — Solution"
-line_start: 64926
-line_end: 65215
+line_start: 65017
+line_end: 65310
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -23,6 +23,7 @@ dependencies:
   - "C.17"
   - "C.18"
   - "C.24"
+  - "C.40"
   - "E.10.LRN"
   - "E.17"
   - "E.24.PUB"
@@ -127,7 +128,7 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
 1) Identify the live pool. Read any C.18 archive/front account on which the treatment depends and retain its replay boundary; front or archive recomputation remains a C.18 question.
 2) Recover the governing lens and the continuation basis; use §4.0 when that basis still needs construction. Record the policy values used, such as `explore_share`, emitter-profile preference, `wild_bet_quota`, or an admitted heterogeneity constraint.
 3) Apply the conditions for the proposed treatment. For exploitation or a wider supported use, apply eligibility and `graduationConditionRef`, citing the bounded B.3 result when assurance is needed. For exploration or retention, assess the continuation basis and the whole pool's competing commitments. Return the supported `currentTreatment` from `widen | keep_frontier | narrow_to_subset | sunset_line` and state whether a retained line warrants active probing or only lower-burden retention. If a needed premise is unresolved, retain the supported account and identify the dependent treatment judgement that remains open.
-4) If that judgement requires fresh candidates, a changed emitter mix or temperature, archive insertion, or front recomputation, set `nextQuestionPatternLocator = C.18` and pass only the desired emitter profile, quota or constraint, and the generation/archive/front reason. Use §4.4 to obtain the needed generation, archive or front result.
+4) If that judgement requires fresh candidates, a changed emitter mix or temperature, archive insertion, or front recomputation, set `nextQuestionPatternLocator = C.18` and pass on only the applicable policy values (emitter profile, quota or constraint) and the reason for the request. For fresh candidates, see §4.4 for how to obtain them and establish what the generator did.
 5) If carrying out the treatment requires dated implementation, planning, staffing, or budget use, pass the policy record to the A.15 family; the policy record itself grants none of them.
 6) State the supported conclusion or the dependent question left open. When a reusable account of a settled treatment is needed, use `PoolPolicyResult` with `livePool`, `governingLens`, `currentTreatment`, `changeTrigger`, and the inputs required by the next subject pattern. A qualified open question is not recorded as a settled treatment.
 
@@ -323,7 +324,11 @@ If the question becomes the cultural-evolution case, use C.36. Result declaratio
 
 #### C.19:4.4 - Exit from pool treatment
 
-When fresh candidates, a changed emitter mix or temperature, archive insertion or front recomputation are needed, use C.18 with the desired policy values and the pool-policy reason. C.18 keeps the generation, archive and front claims distinct. If obtaining the variants requires construction or change of usable material, use the generation Method, with C.40 when that development is the missing contribution; a generation record does not perform it.
+**When the policy calls for fresh candidates or a change in emitter mix or temperature**, make the reason and requested settings available both to those who will run the generator and to those who will establish what it did (step 4, C.18 §4.3). To produce variants, identify the generation Method and make its required inputs available to the performer. Check which settings the performer can apply and which candidates the generator can produce. If a useful variation fails to appear, use C.40 §§4.2 and 4.11 to find out why and what would make that variation possible. If the way to produce it is missing, develop that operation with C.39.
+
+For example, a policy reserves half the trials for assemblies with joints. The design program can specify only single panels in various sizes. Changing how often it samples each panel size still produces single panels. To use the allocation the team needs a way to construct joints and check the resulting assemblies. C.40 §4.2 shows how to test the two operations separately.
+
+**After a generation request**, establish whether the generator ran, which settings it used and what it produced (C.18 §4.3). State which of these facts the evidence leaves open. Cite the applicable policy in the generation account. Use C.18 for archive insertion, front recomputation and claims about changes to the space of possibilities.
 
 When one evaluation suffices to answer whether one bearer or version should improve, use the applicable object evaluation, with `E.22` when its framing is needed. When the object version will be improved through repeated passes under a declared evaluation, use `E.23`. For either exit, pass the exact bearer or version, objective or criterion, evidence, and pool-policy reason that made improvement current. A C.19 treatment is neither a generation operation nor an improvement result.
 

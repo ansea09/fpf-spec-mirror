@@ -6,12 +6,12 @@ section_id: "C.19:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__014_relations.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:12 — Relations"
-line_start: 65284
-line_end: 65307
+line_start: 65379
+line_end: 65403
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -23,6 +23,7 @@ dependencies:
   - "C.17"
   - "C.18"
   - "C.24"
+  - "C.40"
   - "E.10.LRN"
   - "E.17"
   - "E.24.PUB"
@@ -61,7 +62,8 @@ Coordinates with:
 - `E.10.LRN` only for unresolved learning-family wording;
 - `A.10` for a replayable account of the needed evidence or source basis;
 - `C.22.PFR` for actual Problem identity;
-- `C.18` for generation, Archive, Front, and possibility-space change;
+- `C.40` for developing and examining new variants;
+- `C.18` for generation accounts, Archive, Front and possibility-space change;
 - `C.32.P2S`, `C.32`, and `C.35` for architecture-alternative carry-through and candidate admission;
 - `C.28` for causal-use support;
 - `C.17` and `G.9` for evaluation and parity inputs;

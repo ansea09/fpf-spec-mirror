@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 97885
-line_end: 98481
+line_start: 98042
+line_end: 98640
 dependencies:
   - "A.12"
   - "C.11"
@@ -172,6 +172,8 @@ Choose the representation by the decisions it must support. A point estimate can
 A common action can exist and still take too long to find. Try preparing a rule in advance or moving the choice to a participant who can make it in time. Check that the rule covers the situations at hand and that the needed information, authority and means reach everyone who has to act. If a search simply ran out of time, the existence of a common action can still be an open question (C.32.LCA:4.2).
 
 **Would the proposed observation suffice?** For each possible report, ask which situations the decision maker would still have to allow for when the action falls due. Include the possibility of receiving no report by then if that can happen. Check that the decision maker can find and carry out one action in time for the entire group of situations left by each report. An action shared by each pair may differ from pair to pair (C.39.SMS:5.2). Include the time and resources spent obtaining the report. When participants decide separately, a choice made from their combined information may be impossible for them to carry out locally. Use C.32.LCA:4.4 to check whether each can select its own part and the parts will work together.
+
+**Will the controller in service use that observation successfully?** A design may allow a good choice while the existing rule makes a poor one. Which combinations of timing and content can now reach the controller that never did before? If its past actions fit several rules, try a new combination on which the rules predict different outcomes for the controlled system. When replacing the way an observation is obtained, B.1.5.RS §4.3 shows how to check whether changing the input alone could suffice.
 
 Check the information needed at the moment of action. Prediction can permit a justified action before a delayed measurement arrives, or compensate for some consequences of that delay. Retain the delay and the model assumptions that make this response possible. Preserve the effects of actual inputs and relevant history when they affect what the current observation means. Use **C.30.LCA** to recover an unclear control structure and **C.29** to choose a suitable mathematical representation. Neither a mathematical vocabulary nor a detailed model supplies missing observations. To find the last useful opportunity for an observation, [work back from the effect and check forward through the participants who can act on it](https://fpf.tools/C.27.RTA:4.4).
 

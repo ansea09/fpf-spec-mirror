@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 29092
-line_end: 29165
+line_start: 29110
+line_end: 29183
 dependencies:
   - "A.10"
   - "A.11"

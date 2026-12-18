@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 89768
-line_end: 89779
+line_start: 89890
+line_end: 89901
 dependencies:
   - "B.5.MR"
   - "C.36"

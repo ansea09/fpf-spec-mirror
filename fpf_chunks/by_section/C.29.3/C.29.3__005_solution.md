@@ -6,12 +6,12 @@ section_id: "C.29.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:4 — Solution"
-line_start: 75124
-line_end: 75221
+line_start: 75222
+line_end: 75323
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -71,6 +71,8 @@ For shared operation, determine how the same resource or state is accessed. Excl
 
 For repeated or timed operation, include completion, reset and ordering where they affect the result. Two relative increments add only when both are executed under the intended rule. Repeating an absolute target ordinarily asks for the same target again. An ongoing physical process can require a temporal model rather than a sequence of instantaneous assignments.
 
+**Can execution start before the entire input is known?** Work back from the last operation. For a guarantee, take each possible input and identify the intermediate states from which the remaining operations can still deliver the required result in time. Keep a first command only if every outcome it can produce under the stated assumptions leaves a state from which the task can still be completed. Among inputs that the performer cannot yet tell apart, look for a command that works for all of them. The same command can leave different devices in different states. At the next choice, group the possibilities again by what the performer can distinguish at that point, including observations they still remember or can retrieve in time. For each group, can the performer choose a common next action and still finish in time in every case? Repeat through completion (C.43 §4.3). A separate successful program for each input may require information the performer lacks when execution must start.
+
 A physical evolution can itself perform the computation. Determine which initial preparation, controls and interval make its readout useful. A sampler may use a stationary law; a finite-time estimator may use a transient. Choose the evolution and reading rule for the requested result.
 
 A.3.3 supplies the construction of state and permitted continuations. A.6.1:4.6 supplies the realization relation when a reusable operation declaration needs it. Their contributions leave the circuit, physical interaction or operating procedure to its subject method.
@@ -116,6 +118,8 @@ When adapting the formulation and the apparatus together could improve the resul
 #### C.29.3:4.7 - Return the result at the strength obtained
 
 Give the usable realization and the conditions that make its result interpretable. For an execution order, prepare the specified input, perform the operations and return the interpreted result. When designing continuing service, establish how preparation, operation and readout remain available across the admitted histories and how service can resume within the promised time. When entrusted with operating it, use the available observations to act or secure the required response from its responsible operator in time. Establish whether the promised behavior continued or was restored. A claim about service already provided needs evidence from the period concerned. A question confined to the design can be settled from its operating conditions.
+
+When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? For example, a service can compute a count from a wheel radius supplied by its caller. The count alone leaves open who established that radius and whether the controller used this reply or a value it already held.
 
 A conditional design can finish before a device is built. An observed execution can establish a result under its conditions. An identified incompatibility can stop an unsuitable implementation and open another. Further information or assurance is obtained when the receiving use requires its contribution.
 

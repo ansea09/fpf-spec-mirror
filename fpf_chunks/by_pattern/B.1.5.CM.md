@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.CM.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
-line_start: 45228
-line_end: 45434
+line_start: 45281
+line_end: 45487
 dependencies:
   - "A.3.1"
   - "B.1.5"

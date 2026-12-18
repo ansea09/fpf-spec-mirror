@@ -6,12 +6,12 @@ section_id: "B.5.TC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__004_forces.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:3 — Forces"
-line_start: 51803
-line_end: 51812
+line_start: 51856
+line_end: 51865
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

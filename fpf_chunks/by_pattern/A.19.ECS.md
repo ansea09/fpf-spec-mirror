@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.ECS.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
-line_start: 37065
-line_end: 37343
+line_start: 37087
+line_end: 37365
 dependencies:
   - "A.17-A.19"
   - "C.16"

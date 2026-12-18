@@ -6,12 +6,12 @@ section_id: "C.39.GA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__006_archetypal-grounding.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:5 — Archetypal Grounding"
-line_start: 90399
-line_end: 90406
+line_start: 90521
+line_end: 90528
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

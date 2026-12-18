@@ -6,12 +6,12 @@ section_id: "B.2.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__003_problem-frame.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:1 — Problem Frame"
-line_start: 46385
-line_end: 46394
+line_start: 46438
+line_end: 46447
 dependencies:
   - "A.1"
   - "A.10"

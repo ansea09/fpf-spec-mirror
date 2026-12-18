@@ -6,12 +6,12 @@ section_id: "C.11.DBR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 61018
-line_end: 61027
+line_start: 61095
+line_end: 61104
 dependencies:
   - "A.10"
   - "A.10.1"

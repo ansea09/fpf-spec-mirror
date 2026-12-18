@@ -6,12 +6,12 @@ section_id: "C.39.RO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:4 — Solution"
-line_start: 90665
-line_end: 90722
+line_start: 90787
+line_end: 90851
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -72,7 +72,9 @@ Keep the conclusion at that supported scope. Choose further proof, model develop
 
 Use the argument for the commissioned range. Where its assumptions leave a consequential alternative open, choose a changed input that distinguishes it and interpret what the operation returns. Work through an additional use when the recipient needs the demonstration or has commissioned a trial. With stipulated physical conditions, a calculation can give a required setting, a bound or a prediction. To report what an apparatus actually delivered, use evidence from that run, such as a calibrated measurement of the delivery.
 
-Compare the obtained result with the receiving question. If the operation returns a failure witness, use it to change the proposed action or question. If an assumption fails, repair the dependent part or narrow the application conditions.
+Compare the result with what the recipient needs. If a premise no longer holds, repair the operation that depends on it or limit where you use it (§5.3). A single failed attempt can leave the rest of the family open.
+
+If the operation rules out a whole family of answers, which assumption did every member share? Could you keep the part of the construction that works and change where you use it? For instance, a rule that gives one answer for a whole run may still give the best answer within each part. You now need an operation for deciding where to divide the run. Check what happens at the joins. If the assumption is compulsory, use the impossibility result to reconsider the proposed action or the question.
 
 A worked changed case can expose a defect in the proposed operation. The scope of a general conclusion comes from its argument or empirical basis. B.5.RR supplies local revision of that reasoning; B.5.QD develops a new question when the result calls for one.
 
@@ -81,4 +83,9 @@ A worked changed case can expose a defect in the proposed operation. The scope o
 What will the next practitioner do with the operation? To apply it, the practitioner needs to know what the inputs mean, which conditions to check, how to obtain the output and what decision the output supports. Sometimes a justified bound or an impossibility result already settles that decision. Give the practitioner the grounds and the conditions under which they hold.
 
 To adapt the operation, the practitioner also needs to know why it works, which assumptions the new use affects and which parts can still be used. To establish who constructed it, identify which choices the practitioner made and which an example, tool or colleague supplied. Seeing a practitioner apply a supplied operation establishes that performance. Evidence of the practitioner independently making the construction choices can establish authorship. Another practitioner's proof can establish that the operation works over the required range. If the commission also asks the author to justify those choices, obtain the author's reasoning.
+
+**Would even a proof of the old result be enough?** Fix the next developer’s task. Vary the inputs while preserving everything the developer will receive, including the reason for the earlier refusal. What could the developer still guarantee?
+
+* Take each possible case as if fully known. Could the developer construct the required result with the available means in time? A proof of impossibility can settle a feasibility question. To obtain the result itself in that case, something in the work must change.
+* If each case allows a construction, can the developer choose and carry out one that works across the whole group? If so, the missing detail may be dispensable. Otherwise, look for observations that separate the cases in time to choose. Repeat the test on the entire group left open by each possible report (C.43:4.2). C.39:4.3.4.2 shows how to choose observations when each can be made in advance without changing the work. Where would it be easier to make the choice, and who there has the means and authority to act?
 

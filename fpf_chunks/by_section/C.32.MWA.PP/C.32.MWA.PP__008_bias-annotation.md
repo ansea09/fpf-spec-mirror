@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__008_bias-annotation.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:6 — Bias-Annotation"
-line_start: 84878
-line_end: 84897
+line_start: 84988
+line_end: 85007
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

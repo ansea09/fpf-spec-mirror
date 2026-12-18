@@ -6,12 +6,12 @@ section_id: "A.15.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:4 — Solution"
-line_start: 34155
-line_end: 34207
+line_start: 34173
+line_end: 34229
 dependencies:
   - "A.10"
   - "A.13"
@@ -59,6 +59,10 @@ Begin with the result the recipient is owed or the decision the outside contribu
    Failure of that attribution alone preserves independently admitted Work and separately supported results. If the finding also questions an admission or result premise, recheck that premise and its dependents.
 7. **Keep request, Work, communication, and result distinct.** State the request content separately from the act of requesting or communicating it. Identify a request episteme when the use needs that content separately referable. A WorkPlan, assignment, commitment, communicative Work, dated supplier Work, source or returned result, evidence, delivery, acceptance, and later effect each require their own basis. Sending a file or holding a meeting establishes none of the stronger facts by itself.
 8. **Assess and use the result.** Check the subject, conditions, provenance, evidence, uncertainty, qualification, dissent, currentness, and authority boundary that matter to this use. Rely within the supported limit, reject the unsupported use, or keep the blocker. Select any repair request or other new contribution through step 3. The supplier does not make the receiving decision merely by supplying the result.
+
+   For example, a supplier says it forwards every test report to the release officer. It also chooses which tests to run. Could it omit a test without anyone noticing? Start with the tests required for this revision and occasion. Establish who can change that list. A list the supplier can silently shorten may hide a missing test.
+
+   For each required test compare an independent record of runs and results with what the supplier actually sent and what the officer received by the deadline. If the record covers every run through the deadline and contains no run of that test, the test did not run by then. A recorded result missing from the material sent calls for examining how that material was selected. If it was sent in time but arrived late, investigate delivery. If it was dispatched too late, trace the delay back through preparation and testing. A missing report alone need not tell us which happened. For a gate, keep the requirement visible and apply the profile’s rule for missing results (A.21 §§4.2–4.4). Who still has the time and authority to intervene (C.27.RTA §4.4)?
 9. **Reopen locally.** Name the source, Method, subject configuration, use, capability, authority, conflict, evidence, or later observation whose change can alter the disposition. Reopen only the affected request, result, reliance, or receiving decision.
 
 The sequence is logical, not a compulsory workflow. Step 2 can close a useful narrower answer as well as full reuse. Step 3 opens when acquisition is live, and the later steps only when their qualification, request, return, or reliance question is current. Several independent contributions may proceed concurrently, and one receiver may use one result while another claim remains blocked.

@@ -6,12 +6,12 @@ section_id: "E.11.DSG:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__012_sota-echoing.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:11 — SoTA-Echoing"
-line_start: 115109
-line_end: 115118
+line_start: 115268
+line_end: 115277
 dependencies:
   - "C.2.1"
   - "C.2.P"

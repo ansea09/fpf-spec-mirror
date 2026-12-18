@@ -6,12 +6,12 @@ section_id: "C.27.RTA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:4 — Solution"
-line_start: 71807
-line_end: 71892
+line_start: 71903
+line_end: 71990
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -78,6 +78,8 @@ To express the change, show whose time matters **before** the first inference th
 At each choice, separate what happened from the production of evidence, access to it, recognition of its significance and use in the decision. A record may support one of these without the others. If clocks differ, use a justified conversion or an order you can establish from the events themselves. Keep any uncertainty that could reverse the answer.
 
 Put aside what became known only later. For the participant in question, which courses of events still fit the evidence available by then? Include delay, silence or a stale report where possible. Silence rules out an event only to the extent that the event would have produced a detectable sign by that time. Which earlier observations, actions and agreements could the participant still recover and use before deciding? Different histories can leave the same usable evidence. Allow time to find and interpret a record, including when an AI agent resumes with a new context. Check what the participant could infer with the methods, help and time then available. A reconstruction that shows what they *could* have concluded leaves open what they *did* conclude.
+
+**Which part of the report mattered?** What did the recipient expect by the deadline, and why? If every approval was sure to arrive by then, silence could already rule out approval. A later refusal may tell us nothing new about that choice. Could a rule that responds to arrival alone and one that reads the verdict have produced all the same decisions? Look for a case where the predicted responses differ (C.28.CM §§4.5–4.6). When changing delivery, try the distinction under the proposed timing (B.1.5.RS §5.4). To draw a conclusion about past use from a trial today, establish which rule operated then and what it could observe on that occasion.
 
 For your own earlier reasoning, first ask which question you are answering. To establish what happened, consult the best evidence you now have. To establish what you previously thought, compare what you can recall before seeing the record with what you recorded or did then. If you have already seen the record, allow for its influence on what comes to mind. A sound answer worked out afresh is useful but does not establish what you remembered (A.15.8:4.2.1). Keep the earlier judgement available when correcting it.
 

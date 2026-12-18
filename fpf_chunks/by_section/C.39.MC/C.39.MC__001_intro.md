@@ -6,12 +6,12 @@ section_id: "C.39.MC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__001_intro.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:intro — Intro"
-line_start: 91905
-line_end: 91911
+line_start: 92054
+line_end: 92060
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

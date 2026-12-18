@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.9.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
-line_start: 9258
-line_end: 9682
+line_start: 9262
+line_end: 9700
 dependencies:
   - "A.10"
   - "A.13"
@@ -132,6 +132,10 @@ Start with the intended receiving use, including later use by the producer. If t
 When participants use different professional languages, ask what each needs to do with the message. For a single exchange, use the recipient’s terms directly or obtain a translation. An actual instruction, decision or conversation can establish how that practice uses a term. For several audiences, carry the needed distinction into each language. A colleague, an AI assistant or a bilingual glossary can help at any of these points. If the participants will repeatedly make decisions together, consider who could usefully learn the others’ terms or a shared vocabulary. Compare the time and support this takes with the cost of continuing to translate and the consequences of a missed distinction.
 
 For example, a museum registrar can approve a loan before the conservator has cleared the object for travel. A courier asks whether the conservator has cleared an object for travel. If the registrar knows that clearance is still pending, that answers the question. If the status is unknown, ask the conservator or tell the courier which confirmation is missing. For regular exchanges between museums whose registers use “cleared” differently, show how each records those two decisions, or teach the distinction to the staff who arrange shipments. Try an approved loan still awaiting the conservator’s decision. Can each participant tell which clearance has been given and which is still due? If the partner needs to handle future cases independently, let them interpret one using the support they will actually have.
+
+**Did the recipient get the rule from this message?** First decide whether that matters. A correct instruction for one job can suffice. If the recipient must adapt the method, try to find two plausible rules that give the same instruction here. What change in the job would make those rules call for different actions? Can the recipient tell from the message which rule to use and why? Which choice did the recipient still have to make? Try the changed job with the help that will be available then.
+
+To find out where the recipient got the rule, go back to the first choice it could have changed. Recover the message as it reached the recipient then, what the recipient already knew and what they used. The recipient might have applied a supplied rule, recognized a use for a familiar rule or devised one from the facts. A later success can leave all three accounts open. The same holds when you return to your own notes (A.15.8:4.2.1). If the question concerns a reusable method, use A.3.1.DR for a method proposed in documentation and A.3.1.MR for what the evidence of performance supports. C.39:4.3.4 and C.40:4.2 show how to investigate the first new proposal.
 
 Repair the smallest thing that blocks the stated use—for example, wording, representation, prerequisites, medium, interaction, or a future receiving use—or stop. Judge earlier communicative Work against the use stated for that occurrence. A revised use applies to later communication or to a separately named reevaluation; it does not turn the earlier response into achievement of the earlier declared use. Authority, consent, permission, and ethical or institutional admissibility remain separate questions.
 
@@ -298,11 +302,21 @@ When a named receiving use is current, first state who should understand or do w
 
 When governance or gating depends on “someone said or did X”, first identify that saying or doing as `SA : U.SpeechAct` through the A.13-qualified performer, grounded communicative history, Method, extent, and containment required by A.15.1. Then, if the gate relies on the exact assignment under which it was performed, establish F.6 separately through the same A.13 assignment. Add a `SpeechActRecord` only to state relied-on claims about the already admitted act, and keep any MethodDescription, optional channel, utterance text, and carriers separate. If the occurrence institutes an obligation, recommendation-as-duty, or prohibition, cite a separately obtaining `U.Commitment`; if it institutes strong permission, cite a `GrantedPermissionRelation@Context`. The act institutes neither effect without an applicable policy or rule and independently satisfied conditions.
 
-**Receiving-use worked slice.** An engineer sends a threshold-change note to an operator. The named use is that the operator can identify the new threshold and the next safe action; the engineer should also be able to recover the reason for the change later. The operator replies “Got it” but updates the wrong parameter. That reply is evidence of a response, not achievement of the named use. The parameter update is a later action and world change; it does not by itself show that the note caused the change. Use A.10 when the evidentiary claim needs support and C.28 before claiming causal contribution.
+**An example with two uses for one note.** An engineer sends an operator a change to the review threshold for a queue that holds up to 25 jobs. Reaching the threshold triggers a request for review. The operator needs to identify the new threshold and the next safe action. The engineer also wants to recover the reason for the change later.
+
+**At the console.** The note says to set the review threshold to 20 and leave the dispatch setting alone. The operator replies “Got it” but changes the dispatch setting. The reply establishes a response. Did the operator misunderstand the note or select the wrong control despite understanding it? Ask the operator to identify the intended setting and the next action before suggesting either. That tells you what the operator can identify now. For the earlier choice, look for what the operator saw and selected then. Use A.10 to assess the evidence and C.28 before attributing the change to the note.
+
+**When the engineer returns.** Why 20? Requesting review with five places left and requesting it at four fifths of capacity both give 20. For a capacity of 40, the first rule gives 35 and the second 32. Someone who can repeat the old instruction may still have to invent a rule for the new queue.
+
+Look for the decision the engineer used when setting the threshold. A link added later might lead to a calculation that merely fits the value 20. Suppose the engineer recorded the reason when choosing 20. Up to five more jobs could arrive between the request and the start of the review, so the engineer subtracted five from the capacity to reserve those places. To use 35 today, check whether a reserve of five still suffices. If only 20 survives, a fresh calculation can justify a new setting while the earlier reason remains unknown.
+
+To make later recovery possible, give the engineer a way from the threshold entry to the decision behind that change. Try following it from the entry the engineer will actually see.
+
+**Return to the two uses.** A clearer threshold sentence or a changed table may help the operator. If permission to change the setting is missing, address that first. Check the operator’s use and the engineer’s ability to recover the reason separately. Recording that the notice was sent leaves both questions open.
 
 **Persistent observation-only record slice.** After A.13 supplies the performer basis and A.15.1 independently admits `SA-Threshold-Change-17 : U.SpeechAct`, a later review needs a durable observation that the threshold note occurred but makes no claim about the exact assignment under which it was sent. `SA-Threshold-Change-17-Record : SpeechActRecord` states the occurrence and actual-performer references, actual Method and containment references, act window, recognition taxonomy and scheme, act type, utterance-description locator, and carrier; it sets `reliancePosture = observationOnly` and omits `performedUnderAssignmentRef`. This record can preserve the observation and support receiving-use replay, but it cannot satisfy a guard, gate, or claim that depends on exact assignment-bound attribution. If that use later becomes current, establish F.6 for the already admitted act through the same obtaining A.13 assignment and add the resolving reference.
 
-The smallest repair may be a clearer threshold sentence or a changed table, followed by evidence that addresses the named use. If the operator lacks permission to make the change, return that blocker instead of repeating the message. If a later need adds audit use, apply it to later communication or a separately named reevaluation. It does not turn “Got it” into achievement of the earlier use.
+If an audit becomes necessary later, assess the earlier communication specifically for that new use. Keep the original judgement about each recipient's use at the time it was needed.
 
 
 #### A.2.9:5.2 — Change-Control Approval and Deployment

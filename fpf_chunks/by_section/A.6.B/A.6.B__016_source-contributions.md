@@ -6,12 +6,12 @@ section_id: "A.6.B:14"
 section_title: "Source contributions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__016_source-contributions.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:14 — Source contributions"
-line_start: 16095
-line_end: 16100
+line_start: 16113
+line_end: 16118
 dependencies:
   - "A.10"
   - "A.2.3"

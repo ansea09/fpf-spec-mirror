@@ -6,12 +6,12 @@ section_id: "A.15.10:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__001_intro.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:intro — Intro"
-line_start: 34313
-line_end: 34318
+line_start: 34335
+line_end: 34340
 dependencies:
   - "A.15"
   - "A.15.5"

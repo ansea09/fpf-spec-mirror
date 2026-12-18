@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.SCR.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
-line_start: 3683
-line_end: 3951
+line_start: 3687
+line_end: 3955
 dependencies:
   - "A.1"
   - "A.1.CSD"

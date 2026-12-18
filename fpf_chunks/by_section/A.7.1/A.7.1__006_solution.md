@@ -6,12 +6,12 @@ section_id: "A.7.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__006_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:4 — Solution"
-line_start: 27201
-line_end: 27268
+line_start: 27219
+line_end: 27286
 dependencies:
   - "A.11"
   - "A.7"
@@ -39,7 +39,7 @@ The analysis described here narrows C.19.2's method claims to consequence-guided
 
 The normal short path uses the already selected A.7.1 analysis method as its one apparatus. It begins from an engineering subject, subject predicate, and the pattern content locating that predicate; subject and predicate are inputs and constraints, not apparatus candidates.
 
-Use `C.18` only when the work requires generating or reframing alternative analysis methods, models, formalisms, or other direct-kind apparatuses for the same declared use. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
+If the analysis needs a different method, model, formalism or other apparatus for the same declared use, identify what the alternative must let you establish. Use `C.39` to develop a missing way to establish it or `C.40` to change an available apparatus and examine what follows. Use `C.18` when you need to establish which alternatives were produced or kept, or which belong on the current front. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
 
 Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 when tool-call enactment planning is the remaining question.
 

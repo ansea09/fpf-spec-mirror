@@ -6,12 +6,12 @@ section_id: "B.5.4:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__004_forces.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:3 — Forces"
-line_start: 53354
-line_end: 53360
+line_start: 53431
+line_end: 53437
 dependencies:
   - "A.7.1"
   - "B.5"

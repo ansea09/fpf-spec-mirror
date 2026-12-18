@@ -6,12 +6,12 @@ section_id: "C.18:7"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__009_bias-annotation.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:7 — Bias-Annotation"
-line_start: 64648
-line_end: 64651
+line_start: 64738
+line_end: 64741
 dependencies:
   - "A.15"
   - "A.19"
@@ -21,6 +21,7 @@ dependencies:
   - "C.19"
   - "C.30"
   - "C.36"
+  - "C.40"
   - "E.18"
   - "E.18.1"
   - "E.23"
@@ -31,7 +32,7 @@ keywords:
   - "currentness"
   - "descriptors"
   - "exploration archive"
-  - "generation"
+  - "generation history"
   - "lineage"
   - "non-dominated front"
   - "open-ended search"

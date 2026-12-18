@@ -6,12 +6,12 @@ section_id: "A.22:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__001_intro.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:intro — Intro"
-line_start: 42278
-line_end: 42283
+line_start: 42300
+line_end: 42305
 dependencies:
   - "A.1"
   - "A.1.1"

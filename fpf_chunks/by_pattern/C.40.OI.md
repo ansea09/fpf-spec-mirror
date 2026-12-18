@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OI.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
-line_start: 93862
-line_end: 94126
+line_start: 94017
+line_end: 94281
 dependencies:
   - "A.15.9"
   - "B.5.PI"

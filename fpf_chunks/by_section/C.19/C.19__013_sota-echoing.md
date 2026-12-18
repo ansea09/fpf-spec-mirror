@@ -6,12 +6,12 @@ section_id: "C.19:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__013_sota-echoing.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:11 — SoTA-Echoing"
-line_start: 65274
-line_end: 65283
+line_start: 65369
+line_end: 65378
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -23,6 +23,7 @@ dependencies:
   - "C.17"
   - "C.18"
   - "C.24"
+  - "C.40"
   - "E.10.LRN"
   - "E.17"
   - "E.24.PUB"

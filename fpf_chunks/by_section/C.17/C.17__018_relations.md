@@ -6,12 +6,12 @@ section_id: "C.17:16"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__018_relations.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:16 — Relations"
-line_start: 64343
-line_end: 64358
+line_start: 64420
+line_end: 64436
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -30,6 +30,7 @@ dependencies:
   - "C.18"
   - "C.19"
   - "C.2.1"
+  - "C.40"
   - "E.10.LRN"
   - "F.18"
   - "F.6"
@@ -54,6 +55,7 @@ keywords:
 - **Coordinates with:**
 
   - `E.10.LRN` for ambiguous learning-family wording;
+  - `C.40` when the evaluation calls for developing and examining a variation;
   - `A.13` for exact evaluator recovery and any separate agency or autonomy claim;
   - `F.9` for an actual Bridge;
   - `F.18` for lexical candidate-family diversity;

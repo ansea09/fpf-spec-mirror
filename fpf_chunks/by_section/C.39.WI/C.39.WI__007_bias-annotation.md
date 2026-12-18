@@ -6,12 +6,12 @@ section_id: "C.39.WI:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__007_bias-annotation.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:6 — Bias-Annotation"
-line_start: 91337
-line_end: 91342
+line_start: 91486
+line_end: 91491
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

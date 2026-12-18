@@ -6,12 +6,12 @@ section_id: "C.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__002_use-this-when.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:0 — Use this when"
-line_start: 64869
-line_end: 64905
+line_start: 64960
+line_end: 64996
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -23,6 +23,7 @@ dependencies:
   - "C.17"
   - "C.18"
   - "C.24"
+  - "C.40"
   - "E.10.LRN"
   - "E.17"
   - "E.24.PUB"
@@ -50,7 +51,7 @@ keywords:
 Use C.19 when several candidate lines, family regions or frontier segments remain live and the question is how to treat that pool: widen exploration, keep the frontier, narrow to a subset or sunset a line. Name the governing policy and what would justify changing the treatment. Use C.11 when the remaining question is a local choice among fixed options.
 
 
-If a proposed pool-policy premise is expressed as *learning progress*, information gain, novelty, or an articulated former cue, recover its result owner first. Use `E.10.LRN` only while learning wording hides that result, `A.10` when the needed evidence or source basis requires a replayable account, `C.17` or `C.18` only when the question concerns characterization or possibility-space change, `C.11.CRC` only when a finite configuration-relative comparison is missing, and `C.11` for local option or probe choice. Stop before C.19 unless the remaining question is policy over a live pool.
+If a proposed pool policy depends on *learning progress*, information gain, novelty or a result first suggested by a cue, identify what was obtained. Use `E.10.LRN` when the meaning of *learning* is unclear and `A.10` when you need to retrace the evidence. Use `C.17` for characterization and `C.18` for the generation history, archive, front or a change in the space of possibilities. If you still need to establish what a proposed finite change contributes, compare it with continuing without that change (`C.11.CRC`). Use `C.11` to choose an option or probe. Continue here only for a policy over a live pool.
 
 #### C.19:0.1 - What goes wrong if missed
 

@@ -6,12 +6,12 @@ section_id: "E.15:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__006_archetypal-grounding.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:5 — Archetypal Grounding"
-line_start: 116109
-line_end: 116134
+line_start: 116268
+line_end: 116293
 dependencies:
   - "C.18"
   - "C.19"
@@ -54,5 +54,5 @@ A current research edition revises a limitation used by one SoTA decision. The p
 
 #### E.15:5.5 - A choice among three architectures
 
-A pattern could model a new distinction as a local value, a direct relation, or a selected structure, and each choice changes downstream use. No single repair is yet selected. The author records the alternatives in the DRR, uses subject-specific criteria and E.21/E.22 qualities, and may use C.18/C.19 to broaden the candidate set. For a commission to compare, the author can return competing non-dominated designs, their consequences and the conditions favouring each. If the commission also includes selection, the empowered participant chooses on those grounds. Authors need this search only under the conditions in §4.4.
+For example, an author compares three ways to describe review assignments. A yes or no value on each task can tell the reader whether it has a reviewer. To identify the reviewer, the author tries a direct relation between task and reviewer. To find tasks that share a reviewer, the reader groups tasks by reviewer and looks for groups with several tasks. The third design presents this selected structure explicitly. A reader with the complete list of assignments can already recover the groups. To find out whether showing them saves work, the author compares the effort of finding the same groups from the two presentations. The author records the alternatives in the DRR and compares them against the intended uses, subject criteria and E.21/E.22 qualities. For a commission to compare, the author can return competing non-dominated designs, their consequences and the conditions favouring each. If the commission also includes selection, the empowered participant chooses on those grounds. Authors need this search only under the conditions in §4.4.
 

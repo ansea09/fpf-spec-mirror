@@ -6,12 +6,12 @@ section_id: "C.32.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:4 — Solution"
-line_start: 81699
-line_end: 82014
+line_start: 81809
+line_end: 82124
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -163,7 +163,7 @@ Return to the job of matching or differing. If the second bit can reach the firs
 
 **Back to the architecture.** When a conversion fails, use the repeated readings that forced a conflict to locate a choice worth moving or a difference worth communicating. Try the revised arrangement across all rows. If the old arrangement gave just one combination of readings per situation, each participant need only recover their own old reading. With several possible combinations, the dependence between them can decide the result.
 
-If everyone retains access to their actual old readings in time and only gains further information, simply ignore the extra information to keep the guarantee. In the example the new instruments replaced the old ones. We also saw why the reverse comparison can give a different answer. With the same participants and situations, conversions can be composed. Mutual conversion groups arrangements that support the same guarantees in this class ([C.39:4.3.5](https://fpf.tools/C.39:4.3.5)). Recheck actual time, authority, equipment and load before relying on the proposed rules. For expected performance, recover the frequencies as well. If a participant can change what another will observe next, follow the possible histories through the later choices ([C.43:4.3](https://fpf.tools/C.43:4.3)).
+If everyone retains access to their actual old readings in time and only gains further information, one way to keep the guarantee is to use just the old readings. This establishes that a suitable rule exists. To retain a particular controller, also check how it responds to the extra information. A controller that acts when any message is present at decision time can react to a new message that the proposed rule would ignore (B.1.5.RS §5.4). In the example with two technicians the new instruments replaced the old ones. We also saw why the reverse comparison can give a different answer. With the same participants and situations, conversions can be composed. Mutual conversion groups arrangements that support the same guarantees in this class ([C.39:4.3.5](https://fpf.tools/C.39:4.3.5)). Recheck actual time, authority, equipment and load before relying on the proposed rules. For expected performance, recover the frequencies as well. If a participant can change what another will observe next, follow the possible histories through the later choices ([C.43:4.3](https://fpf.tools/C.43:4.3)).
 
 **Could one message restore the guarantee?** Choose a sender and a recipient. Suppose a single reliable message can arrive before the recipient chooses. Allow only the sender's reading to determine the message. First suppose the recipient can also see the sender's reading in full. Keep every other participant's information unchanged. Repeat the test with the recipient given one blank for each distinct pair of readings. If even that fails, no message computed solely from the sender's reading can do better under the same conditions.
 

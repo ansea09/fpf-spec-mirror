@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
-line_start: 98482
-line_end: 98729
+line_start: 98641
+line_end: 98888
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

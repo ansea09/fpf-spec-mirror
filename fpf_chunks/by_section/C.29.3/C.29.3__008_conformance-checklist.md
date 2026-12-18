@@ -6,12 +6,12 @@ section_id: "C.29.3:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__008_conformance-checklist.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:7 — Conformance Checklist"
-line_start: 75334
-line_end: 75347
+line_start: 75444
+line_end: 75457
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -29,7 +29,7 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 | --- | --- |
 | CC-C29.3.1 - Required result | The computation, admitted inputs and receiving equality, bound or continuing property. |
 | CC-C29.3.2 - Input preparation | A way to prepare each claimed input, with its range, initial state and consequential loss. |
-| CC-C29.3.3 - Executing actions | System actions and state changes that perform the operations, including relevant intermediate states and shared access. |
+| CC-C29.3.3 - Executing actions | System actions and state changes that perform the operations, including relevant intermediate states and shared access. Where input arrives in stages, each choice uses only distinctions available to the performer by then. |
 | CC-C29.3.4 - Interpretation | The obtainable state or indication and the relation that turns it into the result used. |
 | CC-C29.3.5 - Scope of comparison | The comparison of preparation, operation and readout has grounds for the claimed inputs or histories. A case can expose an uncertain connection. A claim about completed operation has evidence for the particular work. |
 | CC-C29.3.6 - Changed conditions | Which preparation, execution or interpretation must be reconsidered when range, timing, ordering or uncertainty changes. |

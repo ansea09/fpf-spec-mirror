@@ -6,12 +6,12 @@ section_id: "C.39:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__006_archetypal-grounding.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:5 — Archetypal Grounding"
-line_start: 89249
-line_end: 89398
+line_start: 89365
+line_end: 89520
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -77,9 +77,15 @@ Calculation precedes editing. During a preparation episode, it also constitutes 
 
 The conditional bound of 2.5 ms lies within the 3 ms tolerance for analysis and the 8 ms tolerance for viewing. Analysis can produce a movement judgement, and viewing can serve its different purpose. Their common input neither makes preparation a part of each receiving Method nor makes analysis and viewing one Method. They may use the same immutable recording independently under the stated access and resource conditions. Preparing a later recording is another application; developing another preparation method is different work.
 
-**Tighten the tolerance for analysis to 2 ms.** The two marker offsets 40 and 45 already preclude meeting 2 ms with any constant correction: their separation is 5 ms, while two residuals bounded by 2 ms can span at most 4 ms. The calculation remains correct. Its result now rules out the analysis use under this correction family; repeating the preparation cannot remove that limit.
+**Tighten the tolerance for analysis to 2 ms.** The old guarantee of at most 2.5 ms leaves open whether the actual error exceeded 2 ms. Return to the observations. The two measured offsets 40 and 45 already preclude meeting 2 ms with any constant correction: their separation is 5 ms, while two residuals bounded by 2 ms can span at most 4 ms. The calculation remains correct. Its result now rules out the analysis use under this correction family; repeating the preparation cannot remove that limit.
 
-Viewing remains qualified at 8 ms under its unchanged conditions. Reopen the method of preparation for analysis. Seek another warranted correction, another acquisition method or a justified change of the result sought. A varying correction is a candidate direction, not an available qualified solution. If a replacement is proposed, examine its interval basis, editing realization and affected uses through B.1.5.RS before relying on it. Method development can proceed while earlier qualified recordings are viewed.
+**Who could change the preparation?** Suppose the studio can replace the editing system that applies one shift with one that also accepts changes between any two successive markers. Both can apply 42.5 ms. For the tighter analysis requirement a developer can use the ordered offsets to devise a separate correction for each part. For example, at the three markers in order, subtract 41 ms at the first two and 45 ms at the third. The residuals are −1, +1 and 0 ms. C.39.RO:5.1 derives where to divide a longer sequence and when one change cannot suffice.
+
+Suppose the operator may run only approved instructions. Who can devise a new instruction and who may approve it? The recording engineer's old bound of 40–45 ms for the whole interval cannot establish a 2 ms residual in each part. Obtain bounds for the parts and establish what happens through the change. Qualify the proposed operation for this use (A.3.1.QM:4.1), then check the consequences of replacing the editing step within preparation (B.1.5.RS). Another acquisition method or an authorized revision of the requirement could reopen the choice.
+
+The unchanged copy remains qualified for viewing at 8 ms. To find out what happened in the studio, follow the proposal into the approved instruction, the edit performed and the copy used for each purpose (A.15:4.2).
+
+**Who devised the method?** The same edit could follow a template that specified the gap, a rule that the operator applied to ordered measurements or a proposal the operator developed and submitted for approval. Recover what was available before the first proposal. Who first used the extreme offsets to rule out every constant shift? Who proposed dividing the recording, and who derived the rule for placing the divisions? Follow the calculation into the first design it helped someone build or reject. An editing log alone may show only which shifts were applied. For the same inquiry in your own work, see “Who chose the question that led to this operation?” in §4.3.4.
 
 The practitioner has obtained a conditional preparation, explicit joins to two receiving uses, an executable instruction subject to named professional prerequisites, and a selective return after change. No FPF/DPF publication or pattern form was needed. The example establishes neither improved movement judgements nor low learning cost nor the prevalence of this studio difficulty; those empirical claims require other evidence.
 

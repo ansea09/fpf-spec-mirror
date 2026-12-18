@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.1.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "E.1 — Vision & Mission"
-line_start: 100581
-line_end: 100693
+line_start: 100740
+line_end: 100852
 dependencies:
   - "E.2"
 keywords:

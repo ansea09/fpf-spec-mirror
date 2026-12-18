@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.LCA.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
-line_start: 78742
-line_end: 79112
+line_start: 78852
+line_end: 79222
 dependencies:
   - "A.10"
   - "A.20"

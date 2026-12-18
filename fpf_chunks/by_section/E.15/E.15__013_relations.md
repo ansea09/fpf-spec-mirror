@@ -6,12 +6,12 @@ section_id: "E.15:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__013_relations.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:12 — Relations"
-line_start: 116197
-line_end: 116215
+line_start: 116356
+line_end: 116374
 dependencies:
   - "C.18"
   - "C.19"
@@ -44,7 +44,7 @@ keywords:
 
 * **A.10.1** for the general move from a changed source claim to bounded actual uses when cross-use discovery is needed. E.15 is the FPF-pattern-edition specialization of that move: its primary object remains one exact existing FPF pattern edition and its successor, and its Delta-Class, predecessor-function continuity, proportionate pattern checks, and candidate-plus-change-account result remain intact.
 * **E.19** for pattern review, **E.21/E.22** for quality evaluation, and **E.23** for repeated improvement.
-* **C.18 and C.19** for optional candidate generation and explore/exploit control when the alternative-search branch is open.
+* **C.40**, **C.18** and **C.19** for developing variants, accounting for them and deciding how to allocate effort when the alternative-search branch is open.
 * **F.15** for applicable regression checks and **F.9** only when the changed use relates distinct local senses.
 * **B.4** for later evolution-loop scheduling when a named refresh trigger is worth maintaining.
 * **E.24.PUB** and the landing process for later publication and integration; neither follows from an E.15 result.

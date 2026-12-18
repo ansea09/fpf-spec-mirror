@@ -6,12 +6,12 @@ section_id: "C.40:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__005_solution.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:4 — Solution"
-line_start: 92167
-line_end: 92640
+line_start: 92316
+line_end: 92795
 dependencies:
   - "C.11"
   - "C.18"
@@ -48,6 +48,8 @@ When a single present winner is eliminating other worthwhile possibilities, sect
 **What could a later search do with this attempt?** Work back from a possible change in what counts as a good result. To check a former winner again, its design and the observations may suffice. To reverse a rejection, recover a rejected candidate or the means to generate it again, together with the grounds for the rejection. To pursue what could have followed that candidate, return to the point where selection stopped its development. Restore the starting material, permitted changes and means of examination needed there. Descendants that nobody generated cannot be recovered by sorting the archive. Continuing from that point tests a possibility today. It cannot tell you which descendant an earlier investigator would have chosen.
 
 Start with the requirement that changed. Which earlier reasons for rejection still hold? Which can you test again with the observations you kept? If a test now asks for a property you never measured, decide whether to measure it on an old candidate or make another attempt. Without a record of the former rejection, a new run can establish what you can do now and still leave open what stopped the earlier search.
+
+A rejection can also tell you how to generate a different family. Which decisions had to agree in every design you could generate? Could you vary them separately while retaining every requirement? Use B.5.QD.CF:4.3 when several conflicts involve the same decisions. Check whether the record that proves the rejection still lets you work out where a change could help (C.39.RO:4.6). Trace the first new proposal back to what its developer received. Did the earlier work supply the new rule, an answer for one case or the observations from which to devise the rule? See C.39:5.3 for an example.
 
 **Could two independent obstacles hide each other?** When you have a candidate known to meet the revised requirement, try it on the examiner directly. Separately, check whether the search could produce it before examination. Test both contributions even if one fails. A supplied candidate bypasses generation. A rejected output may never be shown to the developer. Use section 4.11 to distinguish impossibility from an unsuccessful sample. If you lack such a candidate, begin with the former reason for rejection and try to construct a case that the new requirement admits and the old one excludes.
 
@@ -479,6 +481,10 @@ Compare the complete cycle by the useful results and total effort obtained, incl
 When reexamination changes a candidate's descriptor, withdraw its old current membership, update its supported characterization and place it under the current retention rule. Reconcile any collision with another candidate. Retain the old observation as history when useful, rather than counting it as an additional currently supported behavior. Temporary alternatives within a group can preserve a fallback when an apparent winner fails. Their carrying and rechecking costs count alongside new trials. Repeated observations improve the stated estimate; they do not remove a shared measurement defect or establish behavior in an unexamined regime.
 
 A revised descriptor or learned representation creates a related return. Keep the material and observations needed to characterize retained candidates on the new basis; recompute their descriptors and rebuild the affected grouping and comparison. Merely changing the threshold for future additions leaves old members under old conditions. If the required observation was never retained and cannot be recovered, mark that part unresolved or examine the candidate again. A rearranged map alone is no new behavior or coverage achievement. Keep a means to explore beyond the regularities in the material used to learn the descriptor or generator. If the change could also reverse earlier rejections, use section 4.2 to decide where to resume generation. Reclassifying only the survivors cannot test that possibility.
+
+Before discarding the earlier observations, check what the next developer could do with the proposed summary (C.18 §4.1). Can they still judge an earlier trial under the revised criteria? If they must also choose a successful modification, try that choice with only the material and further tests available to them. Two variants can fail the same tests and require different repairs.
+
+If the developer can try again, what could the first trial reveal? For a guarantee, group the possible outcomes by what the developer can tell apart in time for the next choice. Within each group, can the developer find and carry out one action that still allows them to secure the result in every case? Repeat at each subsequent choice with the time and means left, through completion by the deadline (C.43 §4.3). If the work admits a risk of failure, compare the plans with and without the trial under the applicable criterion, including the work the trial displaces (C.43 §4.4).
 
 **Make the retained difference available to the next operation.** Select the receiving branch:
 

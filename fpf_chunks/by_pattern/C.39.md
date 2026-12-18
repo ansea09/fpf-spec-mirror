@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 88560
-line_end: 89517
+line_start: 88670
+line_end: 89639
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -215,6 +215,10 @@ When the same choice comes up several times, try changing it in just one place. 
 
 Work back through the argument. What would have to change for it to stop applying? You might separate two effects that always came together, secure a relation by the way things fit together, or postpone a choice until you can observe what matters. Look for a skill, physical interaction or operation on a representation that could do this. Try to obtain its contribution with your old means too. You might already have been able to do it, at a cost you could not afford or by a route you had no reason to try.
 
+**What should I generate instead?** If a single choice has to serve several uses, work out which answers each use permits. Could one answer serve them all? If the uses can be served separately but have no answer in common, ask where your method forced the choices to agree. A single setting may have been built into the equipment, a fixed instruction into the procedure or a single variable into the program that proposes designs. Changing the program can let you propose a design the equipment still cannot carry out.
+
+Keep the required uses. Try generating ways to separate the decisions that conflict. Which separations could one new operation supply together? B.5.QD.CF:4.3 shows how to find a sufficient combination when several restrictions overlap. If the decisions follow one another and the same choice must stand until you change it, look for where a change must occur (C.39.RO:5.1). If you can choose groups freely, the same conflicting pairs can give a different construction (C.39.RO:5.2).
+
 **Arrange for someone or something to carry out the method.** When designing an algorithm, ask which operations you can take as given and what you can compute with them. What makes the answer correct and what will it cost to obtain? Carry those questions over to a change in the world. What can the system doing the work actually change or detect? Which interaction with the subject will bring about the change? If the work has to be repeated, what will leave the system able to do it again? A computer can calculate how to bring about a change. Trace what uses that answer to produce the change itself (A.3.4:4.7). In the cutting example in [§5.5](https://fpf.tools/C.39:5.5), follow the drawing to what keeps the strips aligned during the cut.
 
 Decide when and how to establish the relation you need. Could an interaction secure a relation that you now calculate each time? Could you work it out once and express a rule for choosing during performance? Conversely, does the information arrive so late that you need to leave the choice to the performer? Compare the costs of arranging, using and revising each way. A change of the physical means may make a familiar operation affordable, or give you a new operation from which to build a different family.
@@ -315,6 +319,8 @@ Find pairs that together cover all starts. Give each mark used just one rule. Ot
 **Can I use a failed attempt to find another list?** First check that you can meet your prior commitments without adding any of the new options. Suppose you can support any shorter list obtained by dropping options from a feasible list. If you can rule out **every** way of keeping a group of new options together, at least one of them has to go from the proposal. Try dropping one. A single omission can resolve several conflicts. If it costs a choice you want to keep, try a different omission from the same group. Failure of a single method leaves open whether you have to drop an option at all.
 
 With finitely many options and a way to decide feasibility, you can work with just the groups that fail but would work if you removed any one member. Every failing proposal contains such a group. Remove members while failure persists to find one. Conversely, a proposal containing such a group cannot work. Once you have found all these groups, strike at least one member of each from the full list of new options. Try putting each omitted option back, keeping it if the list still works. When none can go back, you have a feasible list you cannot extend. Different omissions can give other such lists, even of different lengths. With only some conflicts established, test each proposed repair.
+
+This changes the offer. If you must keep every option, return to the restrictions on how you prepare and respond. Which of those restrictions forced you to drop an option? Use B.5.QD.CF:4.3 to vary the design where you have that freedom.
 
 **Build, try and revise the method.** What must hold before you start? What does each operation establish for the next, and how will you know? For repetition, explain what brings you closer to finishing or renews your ability to continue. To adapt the method, vary what distinguishes one task from the next. Which part of the construction depends on it? Show how to supply that part for the new task and why the remaining parts can still work with it. A change that defeats the shared argument sends you back to the choice of starting operations.
 
@@ -765,9 +771,15 @@ Calculation precedes editing. During a preparation episode, it also constitutes 
 
 The conditional bound of 2.5 ms lies within the 3 ms tolerance for analysis and the 8 ms tolerance for viewing. Analysis can produce a movement judgement, and viewing can serve its different purpose. Their common input neither makes preparation a part of each receiving Method nor makes analysis and viewing one Method. They may use the same immutable recording independently under the stated access and resource conditions. Preparing a later recording is another application; developing another preparation method is different work.
 
-**Tighten the tolerance for analysis to 2 ms.** The two marker offsets 40 and 45 already preclude meeting 2 ms with any constant correction: their separation is 5 ms, while two residuals bounded by 2 ms can span at most 4 ms. The calculation remains correct. Its result now rules out the analysis use under this correction family; repeating the preparation cannot remove that limit.
+**Tighten the tolerance for analysis to 2 ms.** The old guarantee of at most 2.5 ms leaves open whether the actual error exceeded 2 ms. Return to the observations. The two measured offsets 40 and 45 already preclude meeting 2 ms with any constant correction: their separation is 5 ms, while two residuals bounded by 2 ms can span at most 4 ms. The calculation remains correct. Its result now rules out the analysis use under this correction family; repeating the preparation cannot remove that limit.
 
-Viewing remains qualified at 8 ms under its unchanged conditions. Reopen the method of preparation for analysis. Seek another warranted correction, another acquisition method or a justified change of the result sought. A varying correction is a candidate direction, not an available qualified solution. If a replacement is proposed, examine its interval basis, editing realization and affected uses through B.1.5.RS before relying on it. Method development can proceed while earlier qualified recordings are viewed.
+**Who could change the preparation?** Suppose the studio can replace the editing system that applies one shift with one that also accepts changes between any two successive markers. Both can apply 42.5 ms. For the tighter analysis requirement a developer can use the ordered offsets to devise a separate correction for each part. For example, at the three markers in order, subtract 41 ms at the first two and 45 ms at the third. The residuals are −1, +1 and 0 ms. C.39.RO:5.1 derives where to divide a longer sequence and when one change cannot suffice.
+
+Suppose the operator may run only approved instructions. Who can devise a new instruction and who may approve it? The recording engineer's old bound of 40–45 ms for the whole interval cannot establish a 2 ms residual in each part. Obtain bounds for the parts and establish what happens through the change. Qualify the proposed operation for this use (A.3.1.QM:4.1), then check the consequences of replacing the editing step within preparation (B.1.5.RS). Another acquisition method or an authorized revision of the requirement could reopen the choice.
+
+The unchanged copy remains qualified for viewing at 8 ms. To find out what happened in the studio, follow the proposal into the approved instruction, the edit performed and the copy used for each purpose (A.15:4.2).
+
+**Who devised the method?** The same edit could follow a template that specified the gap, a rule that the operator applied to ordered measurements or a proposal the operator developed and submitted for approval. Recover what was available before the first proposal. Who first used the extreme offsets to rule out every constant shift? Who proposed dividing the recording, and who derived the rule for placing the divisions? Follow the calculation into the first design it helped someone build or reject. An editing log alone may show only which shifts were applied. For the same inquiry in your own work, see “Who chose the question that led to this operation?” in §4.3.4.
 
 The practitioner has obtained a conditional preparation, explicit joins to two receiving uses, an executable instruction subject to named professional prerequisites, and a selective return after change. No FPF/DPF publication or pattern form was needed. The example establishes neither improved movement judgements nor low learning cost nor the prevalence of this studio difficulty; those empirical claims require other evidence.
 

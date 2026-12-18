@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__014_relations.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:12 — Relations"
-line_start: 10960
-line_end: 10968
+line_start: 10978
+line_end: 10986
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -30,5 +30,5 @@ keywords:
 - C.32.MWA.PP receives retained subjects only when combined Method, Work, allocation, support, description, subject, or cultural structures change the decision.
 - B.1.5.CM resolves a proposed whole; A.3.1.QM qualification supplies no whole identity, compatibility, or `methodPartOf` fact.
 - `C.11` or the applicable domain decision Method consumes the bounded individual results when a choice is needed.
-- C.18 supplies candidate generation when needed; G.5 supplies bounded Method-family and selector results.
+- If the work needs another Method, identify which contribution it must make. Use C.39 to develop a way to obtain it or C.40 to vary a candidate and test the result. Use C.18 to establish which candidates were produced or retained. G.5 supplies bounded Method-family and selector results.
 

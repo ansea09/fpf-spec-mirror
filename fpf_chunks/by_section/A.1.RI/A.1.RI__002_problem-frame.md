@@ -6,12 +6,12 @@ section_id: "A.1.RI:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__002_problem-frame.md"
-commit_sha: "ebd00b1713072e1492a91dca38f3d29d4bed6660"
+commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:1 — Problem frame"
-line_start: 2993
-line_end: 3004
+line_start: 2997
+line_end: 3008
 dependencies:
   - "A.1"
   - "A.3.3.PI"
