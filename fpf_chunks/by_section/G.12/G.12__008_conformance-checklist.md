@@ -6,12 +6,12 @@ section_id: "G.12:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:6 — Conformance Checklist"
-line_start: 145524
-line_end: 145539
+line_start: 147108
+line_end: 147123
 dependencies:
   - "A.19"
   - "A.2.6"

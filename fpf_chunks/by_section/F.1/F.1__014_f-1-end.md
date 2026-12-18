@@ -6,12 +6,12 @@ section_id: "F.1:End"
 section_title: "F.1:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__014_f-1-end.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:End — F.1:End"
-line_start: 130866
-line_end: 130867
+line_start: 132404
+line_end: 132405
 dependencies:
   - "A.10"
   - "A.7"

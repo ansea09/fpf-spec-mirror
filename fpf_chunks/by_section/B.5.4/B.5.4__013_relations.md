@@ -6,12 +6,12 @@ section_id: "B.5.4:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__013_relations.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:12 — Relations"
-line_start: 53528
-line_end: 53537
+line_start: 54522
+line_end: 54531
 dependencies:
   - "A.7.1"
   - "B.5"

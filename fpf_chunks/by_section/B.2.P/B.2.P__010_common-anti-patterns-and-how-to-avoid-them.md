@@ -6,12 +6,12 @@ section_id: "B.2.P:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 46362
-line_end: 46374
+line_start: 47275
+line_end: 47287
 dependencies:
   - "A.1.1"
   - "A.10"

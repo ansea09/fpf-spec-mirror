@@ -6,12 +6,12 @@ section_id: "E.7:5"
 section_title: "Archetypal Grounding for E.7"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__006_archetypal-grounding-for-e-7.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:5 — Archetypal Grounding for E.7"
-line_start: 106070
-line_end: 106089
+line_start: 107608
+line_end: 107627
 dependencies:
   - "E.6"
 keywords:

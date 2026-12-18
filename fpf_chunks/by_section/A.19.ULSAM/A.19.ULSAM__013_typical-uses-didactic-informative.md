@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:11"
 section_title: "Typical uses (didactic, informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__013_typical-uses-didactic-informative.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:11 — Typical uses (didactic, informative)"
-line_start: 40879
-line_end: 40885
+line_start: 41792
+line_end: 41798
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"

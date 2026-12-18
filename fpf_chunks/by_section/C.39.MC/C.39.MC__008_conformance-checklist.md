@@ -6,12 +6,12 @@ section_id: "C.39.MC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:7 — Conformance Checklist"
-line_start: 92216
-line_end: 92225
+line_start: 93566
+line_end: 93576
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -29,6 +29,7 @@ keywords:
 - Every exposed continuation has a relevant condition and current basis, or a missing fact.
 - During ongoing Work, A.15.7 supplies the action choice; the chooser, intended performer, and any material authority/access/capability relation remain distinguishable.
 - A substantive change reopens its affected Method-development result and dependent uses; unaffectedness is checked against the retained basis.
+- When a later decision relies on today's findings, check that the recipient can reach it with those findings and the evidence available by then, or knows what remains unresolved.
 - Formal CGUS, persistent results, and Work claims are opened only for a use that needs them and satisfy their rules.
 - The answer states the first useful result or blocker and the next stop or return, without treating reader order as Work order.
 

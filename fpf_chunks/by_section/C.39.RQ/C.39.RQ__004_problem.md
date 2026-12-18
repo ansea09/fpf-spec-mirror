@@ -6,12 +6,12 @@ section_id: "C.39.RQ:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__004_problem.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:2 — Problem"
-line_start: 91822
-line_end: 91827
+line_start: 93109
+line_end: 93114
 dependencies:
   - "A.3.1"
   - "C.11"

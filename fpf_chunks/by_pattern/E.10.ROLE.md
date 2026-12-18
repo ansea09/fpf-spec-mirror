@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.ROLE.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
-line_start: 111765
-line_end: 111962
+line_start: 113303
+line_end: 113500
 dependencies:
   - "A.2"
   - "A.2.1"

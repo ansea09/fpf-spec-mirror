@@ -6,12 +6,12 @@ section_id: "A.2.7:5"
 section_title: "Worked Slices and Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__007_worked-slices-and-archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:5 — Worked Slices and Archetypal Grounding"
-line_start: 8363
-line_end: 8493
+line_start: 8717
+line_end: 8849
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 Start with the work for which someone seeks admission. Which assignment does the entry rule require, which assignment does the candidate hold, and on what grounds may one satisfy the requirement for the other? Look for a rule that permits this direction of substitution for the work and time in question. A more senior title alone gives no such permission.
 
-Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
+For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
 
 The direct species uses the local `PlantMaintenanceSystemRoleKindDomain`:
 
@@ -74,6 +74,8 @@ PlantPressureTestSubstitutionAssertion:
 ```
 
 The system performing admission checking resolves the candidate's A.2.1 assignment and its current `PressureTestReady` state occurrence. Those are inputs to the receiving rule, not substitution-relation participants. Capability is checked separately. For a claim about a performed pressure-test Work, identify the performer through A.13 and admit the occurrence independently through A.15.1; add F.6 when precise assignment attribution is needed.
+
+**Example of the limit on chaining.** Suppose a further rule admits anyone who meets that technician requirement for this pressure test to sign the setup sheet. A senior technician who qualifies by the substitution above meets that condition. If instead the rule requires an actual assignment to `HydraulicsTechnicianSystemRole`, check for that assignment. The substitution satisfies only the specified admission requirement.
 
 #### A.2.7:5.2 - Safety Separation of Duties
 
@@ -115,7 +117,7 @@ A verifier system applies the work-admission Method to two assignment occurrence
 
 #### A.2.7:5.3 - Clinical Joint Admission
 
-When admission depends on a group, find out which functions must be covered together. May one holder cover several of them? Must coverage last through the work or only until admission? The governing rule tells you which assignment records and times to check. A surgical MethodDescription states a joint rule: assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
+When admission depends on a group, find out which functions must be covered together. May one holder cover several of them? Must coverage last through the work or only until admission? The governing rule tells you which assignment records and times to check. For example, a surgical MethodDescription states a joint rule. Assignments to `SurgeonSystemRole`, `AnesthetistSystemRole`, and `ScrubPractitionerSystemRole` must be held by three distinct systems throughout the procedure window selected by the receiving check.
 
 ```text
 OperatingTheatreThreeSystemRoleBundle :

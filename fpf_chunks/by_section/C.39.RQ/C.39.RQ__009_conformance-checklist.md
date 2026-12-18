@@ -6,12 +6,12 @@ section_id: "C.39.RQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:7 — Conformance Checklist"
-line_start: 91994
-line_end: 92009
+line_start: 93281
+line_end: 93296
 dependencies:
   - "A.3.1"
   - "C.11"

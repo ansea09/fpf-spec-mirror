@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:4 — Solution"
-line_start: 33804
-line_end: 33891
+line_start: 34715
+line_end: 34804
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -77,6 +77,8 @@ If the task set, a required comparison basis, or the task evidence needed to jud
 11. **Establish coverage and carry out the task probes the work requires.** Cover the materially different mandatory tasks and the conditions in which they can be needed together. One applicable rule, bound or group of observations may settle several. For an unresolved condition, choose a test whose result could change the decision. Set its criterion and conditions before the trial. If a new performance is part of the order, carry it out even when existing grounds settle the design question.
 
     For a simple case, observing the user performing the task can be enough. Identify a dated task Work only when the receiving claim needs that occurrence; then supply A.13 and independent A.15.1 admission, with F.6 only for needed assignment-bound attribution.
+
+    **Which work used the answer?** If someone credits an aid with a decision outside the test, find the result used in that decision. When did it become available to the one making the choice? Try reconstructing the same decision from a previous copy or another source. What evidence distinguishes those histories? A later retrieval can show that the aid worked then. An earlier retrieval can establish availability. To credit the aid with a contribution to the decision, trace how the decision maker used that result. If the aid had already selected the alternatives, establish which choices were still open to its user.
 
     When an interruption, handoff, stale state or support loss could affect delivery, use `A.15.8` to design for the promised service or assess the arrangement of the particular Work or WorkPlan. Derive the separate or combined disruptions to cover from the promised support. For example, two editing teams each have a local adviser. Both must be able to obtain a separate half-hour consultation in the same half-hour, including during an absence. The sole standby adviser is qualified and authorized for either team, is free in that window and learns the assignment in time. This arrangement covers loss of either local adviser alone. If both may be absent together and both teams may call then, the standby adviser would owe an hour in half an hour. Separate successful trials leave that common limit in place. Use the applicable rule, records or a discriminating probe. Admit a distinct probe Work when its occurrence is claimed.
 12. **Repair, recompare, and rerun only the affected position.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Rerun the same criterion. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.

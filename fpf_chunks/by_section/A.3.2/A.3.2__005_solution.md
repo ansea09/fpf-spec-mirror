@@ -6,12 +6,12 @@ section_id: "A.3.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2/A.3.2__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.2 — U.MethodDescription: Description Episteme for a Way of Doing"
   - "A.3.2:4 — Solution"
-line_start: 12141
-line_end: 12262
+line_start: 12714
+line_end: 12838
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -88,6 +88,7 @@ Name the receiving use before asking whether this method-description edition is 
 | preparing planned work | A.15.2 is the pattern for the `U.WorkPlan`; a gate, authority, or evaluation claim stays with its own pattern | does this edition state the applicability, preconditions, parameters, bounds, and stops that the plan cites? |
 | enacting or recording dated work | A.15.1 is the pattern for the Work occurrence; its assertion may cite `methodDescriptionRef` when the edition matters | does this edition state the method claims used by that enactment or record? Actual participants and results need their own relations. |
 | comparing, revising, or auditing claim content | C.2.1 identifies each episteme and any persisted comparison or audit result; the concrete evaluation, evidence, or assurance claim stays with its subject pattern | which method claims are preserved, absent, stale, or incompatible for this comparison or audit? |
+| revising the method | A.3.1 §4.5.1 tests what can be derived from the present method. A.3.2.DE §4.1.1 shows how to describe the choices involved. | Can the developer recover which alternatives the method permits and how the author chose among them? Would the proposed change affect the selection? |
 | publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | does this edition preserve the method distinctions needed by this audience or teaching use? |
 
 Name the concrete receiving object and the pattern that defines or tests the current claim about it.
@@ -156,11 +157,13 @@ Across these cases, identifying the claim and described Method allows different 
 
 #### A.3.2:4.7 - Declarative representation boundary
 
-Some method descriptions use declarative representations: constraint sets, graph patterns, state predicates, SQL-like queries, policy rules, e-graphs, monoidal diagrams, or process constraints. Do not translate such representations into an imperative route unless the method claim states an ordered action structure.
+A method description can express a rule declaratively, for example through a set of constraints, a graph pattern, a state predicate, a query or a policy. It may also use an e-graph or a monoidal diagram. Which order of actions, if any, does the rule require? The author of an instruction may choose an order for applying the rule. To claim that the method requires that order, show where the requirement follows from the method description.
 
 Even a representation that runs or is internally consistent may have more than one sound interpretation. If a comparison depends on variables and their bindings, surrounding context, or an e-graph kept across compiler stages, say what counts as equal. Agreement under one such rule does not by itself show whether the Method is the same, whether the claims are equivalent, or whether one episteme edition continued into another.
 
 Use `C.2.P.DR` when a graph path, evidence path, query plan, predicate, checklist, publication face, or neighboring-pattern relation is treated as an action route by its form or layout alone. Recover the direct object or relation and any separate representation use, then check whether the source asserts the proposed order. State an ordered Method or WorkPlan as its own subject assertion with the ordering and conditions its claim defines.
+
+To turn a rule into instructions, identify the choices the rule leaves open and check what the proposed procedure still lets the performer obtain (A.3.2.DE §4.1.1). If the procedure adds a requirement, use A.3.1 §4.7 to decide which method it describes.
 
 #### A.3.2:4.8 - Composite methods and independent method structures
 

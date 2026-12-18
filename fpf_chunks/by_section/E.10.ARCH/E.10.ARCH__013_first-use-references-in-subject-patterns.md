@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:7"
 section_title: "First-use references in subject patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__013_first-use-references-in-subject-patterns.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:7 — First-use references in subject patterns"
-line_start: 111574
-line_end: 111591
+line_start: 113112
+line_end: 113129
 dependencies:
   - "A.10"
   - "A.15.1"

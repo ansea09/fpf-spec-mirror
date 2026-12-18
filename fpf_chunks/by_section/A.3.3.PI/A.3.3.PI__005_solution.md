@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:4 — Solution"
-line_start: 13440
-line_end: 13509
+line_start: 14113
+line_end: 14208
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -34,7 +34,7 @@ Name the quantity, event or choice being predicted, the horizon and the inputs o
 
 Recover the rule of change, observation meanings, sampling times and available initial information. Separate uncertainty about the state from uncertainty about the rule or future input. A longer observation history cannot replace an unspecified intervention.
 
-State what the proposed description retains: present readings, model coordinates, past inputs and outputs, derived features or weights over possible states. Where future actions are chosen by a controller, retain the action assumptions needed by the comparison.
+State what the proposed description retains: present readings, model coordinates, past inputs and outputs, derived features or weights over possible states. When a controller will choose an action, identify the rule or family of rules the prediction must cover. Which reports can reach the controller by the time it commits? Include a missing report if that can happen.
 
 #### A.3.3.PI:4.2 - Compare situations merged by the description
 
@@ -47,6 +47,32 @@ A prediction of one selected output at a fixed horizon may need less information
 For a probabilistic model, compare the distributions of the relevant future result under the merged states or histories. The current readout can conceal different next-event probabilities even when the full model is Markov, as :5.2 shows.
 
 One divergent pair refutes sufficiency for a claim covering both cases. Matching a few pairs supports only those comparisons. A general sufficiency claim needs an argument or subject Method covering its stated class; a local counterexample or conditional forecast may already be enough for the present work.
+
+##### A.3.3.PI:4.2.1 - Will the forecast survive a change in how we respond?
+
+Suppose you know how often each action would succeed if chosen in advance. You also know how often each signal arrives. Could two models agree on all these figures yet give different forecasts for a controller that acts on the signal? Start with a response you might change. In which cases would the controller act differently? What would it gain or lose in those cases?
+
+**Predict the result for one rule.** Group the possible histories by what the controller can distinguish when it has to choose. If one state can produce different readings, keep each possible combination with the state (A.3.3.CC §4.3.1). If the subject can change between readings, use A.3.3.TR §4.3.2. In each group, apply the prescribed action to the situations still possible there. Derive the consequences under the model (A.3.3.TR §4). If there is a later choice, form the next groups using the observations that can follow those actions.
+
+For a finite expected result with finitely many groups, take each group of positive probability, multiply its conditional mean by that probability and add the products. Include cases with no signal. Groups of probability zero contribute nothing to this mean. For a guarantee, include every possible case. Ask whether the action works for the entire group and leaves a way to finish in time (C.43 §§4.2–4.3).
+
+**How much must we keep to predict the effects of other rules?** Consider one decision with finitely many possible reports and actions. The controller chooses an action on the basis of a single report. Treat silence by the deadline as a possible report when it can occur. The developer wants to forecast the mean outcome for any new assignment of actions to those reports.
+
+1. Choose a reference rule. Calculate its expected result over all cases.
+2. Change the response to just one report. Calculate the gain or loss in the overall expectation. If you start from the difference in means within the group, multiply by the probability of the report. Keep this change, with its sign, for each alternative at each report.
+3. To evaluate another rule, start with the reference result. For each response that differs, add its signed change.
+
+Why can we add the changes? Each case contributes through just one report. Changing the rule must leave the distribution of circumstances and reports up to the decision unchanged. Given the circumstances, report and selected action, the outcome distribution must be the same whatever actions the rule specifies for other reports. Under these conditions, one reference calculation and three single changes suffice for all eight rules with three reports and two actions each (§5.4).
+
+**How far could two forecasts differ?** Use the same reference rule, reports, available responses, outcome measure and horizon in both models. Subtract the first model’s reference result from the second’s. For each alternative response to a report, take the difference between the two signed changes in the same order. Include zero for keeping the reference response. Add the largest difference at each report to the reference difference. If responses can be chosen separately, these choices define a rule that maximizes the second forecast minus the first. Choosing the smallest differences gives the other extreme. Each report contributes its own term. If both extremes lie within the allowed discrepancy, so does the forecast difference for every rule in this family. For exact agreement both extremes must be zero.
+
+If only some combinations are allowed, these extremes still bound the difference whenever the individual effects are defined and add as above. Check that a rule attaining an extreme is allowed before claiming it can occur. When several responses must share a resource, their combination can change the effects themselves. In that case evaluate the combined arrangement.
+
+**What if the controller can no longer tell some reports apart?** Suppose a new display merges reports and changes nothing else. A controller using only that display must respond alike throughout each merged group. Start with a reference rule it can still use. For each available alternative, add its signed changes over the old reports in the group before comparing alternatives. Taking the best response for each old report separately can give a rule the controller can no longer use.
+
+**When should we return to the observations?** A new rule may change which observations the controller requests, when it commits or which cases reach it. Rebuild the affected histories. Even at the same frequency, a signal can now arrive in different circumstances. Reconsider what you can predict when a new action becomes available. The old calculation covers only the responses whose effects it includes.
+
+Use consequences justified by the model or a suitable comparison. A recorded success rate can reflect which cases were selected for an action (C.28.CM §§4.5–4.6). If a needed effect is unknown, bound it or identify the comparison that could establish it. To check what happened, start from all occasions when a choice fell due. A log triggered by incoming signals can omit every occasion when the controller had to act on silence. Trace what reached the controller in time, what it chose and who, if anyone, changed that choice before execution (A.3.3 §5.1).
 
 #### A.3.3.PI:4.3 - Choose a useful repair by its contribution and cost
 

@@ -6,12 +6,12 @@ section_id: "A.15.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:4 — Solution"
-line_start: 34370
-line_end: 34443
+line_start: 35283
+line_end: 35356
 dependencies:
   - "A.15"
   - "A.15.5"

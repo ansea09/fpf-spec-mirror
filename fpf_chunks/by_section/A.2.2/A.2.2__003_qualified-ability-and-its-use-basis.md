@@ -6,12 +6,12 @@ section_id: "A.2.2:2"
 section_title: "Qualified Ability and Its Use Basis"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__003_qualified-ability-and-its-use-basis.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:2 — Qualified Ability and Its Use Basis"
-line_start: 5548
-line_end: 5584
+line_start: 5877
+line_end: 5917
 dependencies:
   - "A.1"
   - "A.15"
@@ -66,6 +66,10 @@ A **Method-relative capability profile** expresses the qualified ability claims 
 Compare profiles only on a compatible selection and conditions. If one covers another's supported organization and adds a consequential relation, it has greater supported structural coverage. Different strengths can remain incomparable. A count or fraction needs a fixed structural unit, denominator and inference rule; separately acquired actions do not add up to an acquired join. Use A.17/A.18 and C.16 for a declared scale or measurement. The resulting coverage is distinct from task value, a universal mastery rank or a bit estimate.
 
 Make assistance part of the claim. If a specialist selects the right variant and the holder executes it, the occurrence does not yet support the holder's selection capability. Removing that specialist changes the tested conditions. Keep tools and references that the receiving work ordinarily provides. If the capable whole is an equipped System or ensemble, state the claim about that whole rather than distributing it to every participant.
+
+**What else disappears when you remove the help?** A helper can both obtain the evidence and make the choice. To find out whether the holder can make the choice, try to keep the evidence available in time while withholding the helper's conclusion. Check whether the way the evidence is selected or presented still gives away the choice. To find out whether the holder can also obtain the evidence, start earlier, when someone can still arrange to get it. If withdrawing help leaves the holder with identical observations in cases that demand different choices, no rule based on those observations can guarantee success. What the holder could do with adequate evidence remains open (A.15 §4, E.23.CAE §4.2).
+
+For example, suppose a dispatch agent has sent two commands and either may be acknowledged first (A.1.1 §5.1). Can the agent match replies by identifier? Suppose a helper supplies only the match, such as “second command acknowledged”. Disconnecting the helper leaves the agent with only the number of replies. Neither arrangement tests the matching operation. For this test the protocol must allow either assignment of two distinct identifiers to the commands. With either assignment, either command may be acknowledged first. Show the agent the two outgoing commands with their identifiers and the identifier echoed in the sole reply. Withhold the match. Keep the outgoing identifiers fixed and change which one comes back. Then hold the reply fixed and swap the identifiers on the outgoing commands. Either change reverses the correct match. Try both replies with both assignments in an order the agent cannot predict. Check the agent’s first response in each trial before any correction. No fixed rule using just one of the records gives the right match in all four cases. If an identifier is the command’s position in the queue, the swap is inadmissible and the reply alone identifies the command. A failure on the swap would tell you nothing about capability under that protocol. To establish how the agent actually got the match, trace the operation (A.15 §4). If the job includes arranging for identifiers to be sent and echoed, start before the first command leaves. If you supply the identifiers and replies yourself, that part remains untested.
 
 Current usable structure says what the holder can do now. **Acquired structure** adds a history claim, requiring comparable before/after capability accounts; attribution to a particular intervention needs its own grounds. **Obtainable through learning** concerns a starting holder and a specified acquisition arrangement, including how later learning actions are chosen. Use E.23.CDI for that construction and E.23.CAE when access, expression or changed conditions remain plausible explanations of the observed difference. Those questions do not add an acquisition arrangement as a third bearer of the current characteristic.
 

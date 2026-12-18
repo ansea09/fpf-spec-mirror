@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:4 — Solution"
-line_start: 13197
-line_end: 13272
+line_start: 13838
+line_end: 13929
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -35,7 +35,7 @@ Name what changes and the result needed from that change. Recover the admitted s
 
 Choose what counts as one step. A step can be one instruction, one transaction, an event, an observation interval or an interval of physical evolution. Say which intermediate effects the model retains. Declaring a read-and-write pair atomic is a substantive assumption about interference, as :5.1 shows.
 
-Retain the values needed to apply the rule. A saved read and an instruction position can matter even when neither is visible in the final output. A mechanical law can require velocities as well as positions. If two cases described by the same retained values require different continuations under the same inputs, return to the state choice or retain the unresolved alternatives. A.3.3 supplies the prediction-sufficiency comparison.
+Retain the values needed to apply the rule. A saved read and an instruction position can matter even when neither is visible in the final output. A mechanical law can require velocities as well as positions. If two cases described by the same retained values require different continuations under the same inputs, return to the state choice or retain the unresolved alternatives. When measurements refer to different times, follow §4.3.2 to find what the decision maker can still infer. A.3.3 supplies the prediction-sufficiency comparison.
 
 For evolution over an interval, establish what information about the inputs suffices for the requested observable. Predicting a full trajectory may require an input law together with the initial state. An end value can depend only on an accumulated input, and a bound can settle a threshold. One initial input value suffices over the interval when a justified condition such as a held input makes it sufficient.
 
@@ -68,6 +68,22 @@ When the model mixes continuous evolution and discrete events, state the flow la
 For a condition that triggers an immediate event, evolve only to its first occurrence. Stop the continuous segment, apply the event relations, and resume from the resulting state under the applicable law. Process an already-enabled immediate event before advancing time. If the reset enables another immediate event, resolve that event according to the model before resuming flow. Incompatible event relations or an unresolved sequence of instantaneous changes are reasons to return a model or computation limitation.
 
 An event that is merely permitted has a different timing rule: retain the allowed waiting and choice. Where simultaneous events can conflict, supply their joint relation or a justified priority. The thermostat in :5.4 uses mandatory immediate switching and a reset that preserves temperature.
+
+##### A.3.3.TR:4.3.2 - Can we use readings taken at different times to choose one action?
+
+Two readings can arrive together even though the subject changed between measurements. An earlier reading that arrives in time for the choice can still settle it if you can work out what remains true when you act. Start from the condition the action needs and the instant when it must hold.
+
+**Follow the subject and the record separately.** At each measurement, which states of the subject could give that reading? What could change before the next measurement? Which part of the record can the decision maker use by then?
+
+1. Start with the possible states. From each, follow the permitted changes up to the first measurement. Keep the states compatible with the reading. Follow their possible successors to the next measurement and apply its constraint there. Continue to the time the action must work.
+2. For a delayed reply, apply its constraint at the time of measurement. Follow the intervening changes again if needed. Allow the decision maker to use the reply only from the time it was available. If the request itself changes the subject, include that change. A later request can depend only on what its sender could tell at the time.
+3. Keep the parts of the history that affect later possibilities. For example, if at most one reply can be missing, an earlier omission rules out a second one. If the time of measurement is uncertain, keep every timing consistent with the evidence.
+
+**Could the same record call for incompatible actions?** Take everything the decision maker can tell at the choice. Bring together all the histories that would look the same then. To guarantee the result, find one action that works for every history in this group. Repeat for each group (C.43 §§4.2–4.3). If none works, keep histories that together rule out every action. Ask which step allowed the histories to diverge without the decision maker learning of it. Could another order of requests avoid that step? To rule out a whole family of schedules, show how each can still produce a group with no common action (§5.5).
+
+**Try losing the last reply.** Suppose one final choice remains. Fix everything the decision maker could learn by then apart from the last reply. In each situation still possible, could the decision maker face the same silence at the deadline? Suppose so, and suppose losing the reply leaves the available actions and their effects unchanged. Any rule that guarantees success must cope with that silence. The action it takes then would work even if the reply arrived. If there is no such action, you can rule out every last request for which the same argument holds. Check this condition again after a different sequence of replies. An earlier loss might guarantee the next delivery.
+
+**What would a faster calculation change?** Check whether it would leave time to request another observation, choose which one to request after the first reply, or act before the subject can change again. Construct the corresponding steps and check what happens with each possible reply, including a late or missing one. Compare with using the same rule as before and obtaining the same forecast sooner. C.39 §4.3.4.1 helps choose the next question from the answer just received.
 
 #### A.3.3.TR:4.4 - Derive a change and test the required property
 

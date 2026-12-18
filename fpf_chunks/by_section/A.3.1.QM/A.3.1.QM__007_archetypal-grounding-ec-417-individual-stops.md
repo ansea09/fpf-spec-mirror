@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:5"
 section_title: "Archetypal Grounding — EC-417 Individual Stops"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__007_archetypal-grounding-ec-417-individual-stops.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:5 — Archetypal Grounding — EC-417 Individual Stops"
-line_start: 10904
-line_end: 10927
+line_start: 11373
+line_end: 11398
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -38,8 +38,10 @@ The EC-417 dossier supplies four identified Methods and several candidate accoun
 | `M-Supplier-Approve`, identified Method | returns signed approval for the revision at issue or explicitly stops for lack of approval. The work depends on supplier-configuration responsibility and access to the evidence | qualified to supply the approval or the explicit stop under the named access and responsibility conditions |
 | `M-Release-Authorize`, identified Method | consumes the safety result and named evidence conditions; admitted human System `ReleaseDecider-17` performs `W-ReleaseDecision-17` under covering assignment `ASG-ReleaseDecision-17` and independently supported direct relation `AUTH-ReleaseDecision-17`; returns release, withhold, or next-slot authorization | qualified for the bounded Work, assignment, and authority scope; none proves the others |
 | `C-Evidence-Reconcile-Internal`, candidate account | eight internal cases support an account in which the versioned provisional edition, uncertainty, and earlier integration use remain traceable through reconciliation to later signed evidence before closure | retained as a candidate account; `A.3.1` identification remains open |
-| `C-Evidence-Reconcile-Supplier`, candidate account | four supplier-originated cases and one held-out supplier case support a signed-evidence branch | retained as a candidate account; `A.3.1` identification remains open |
-| `C-AI-Trace-Review`, candidate account | the account specifies a trace-suggestion contribution; `TraceReviewer-17` performs the accept/reject Work under `ASG-TraceReview-17` and `PERM-TraceAcceptReject-17`, while the AI provider holds neither | retained as a human-governed candidate account |
+| `C-Evidence-Reconcile-Supplier`, candidate account | From four supplier cases the investigators predicted that a change in geometry from the supplier would require signed evidence for closure. In the held-out thirteenth case the team waited for a signature. To establish whether the signature was required in that case, check the rule then in force (FPF.Reference §16.9.4). | Retain the account. Method identity remains open. |
+| `C-AI-Trace-Review`, candidate account | The AI provider suggests a link. For each suggestion the team uses, `TraceReviewer-17` must accept or reject it under `ASG-TraceReview-17` and `PERM-TraceAcceptReject-17`. The provider holds neither. In the recorded case the reviewer accepted the link (FPF.Reference §16.9.5). | Retain the human-governed account for proposing and reviewing links. Method identity remains open. |
+
+**Example of widening the task.** Suppose the team also wants to find every requirement for which the project lacks supporting evidence. A requirement with no suggested link could be missing from the reviewer's list, even if every suggestion on it received the right decision. Start with all requirements due for review. Which have a verified link to adequate evidence? For each remaining requirement, examine the relevant sources. Finding adequate evidence there would expose a gap in the links or their verification. To establish a gap in the evidence, the team must rule out adequate support across all eligible sources, including combinations it allows. The recorded acceptance settles one proposal. The team would have to arrange this additional work separately.
 
 The `provider-default AI proposal` describes no identified Method or candidate Method account to qualify. The team can still judge the proposed disclosure. Sending confidential geometry to the provider would breach the supplier agreement, so this route is closed. The proposal also leaves the human decision maker, covering assignment and applicable permission or authority unspecified. Recover those facts before relying on any revised route that needs them.
 

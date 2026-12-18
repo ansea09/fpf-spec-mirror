@@ -6,12 +6,12 @@ section_id: "A.6.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:4 — Solution"
-line_start: 25898
-line_end: 26052
+line_start: 26785
+line_end: 26939
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,10 +59,10 @@ keywords:
 
 Treat an umbrella sameness sentence as a **dispatch trigger**, not as an automatic Bridge and not as a demand for a card. Recover the concrete subject and action first. Then choose the smallest truthful branch:
 
-1. **Ordinary designation inside one semantic bounded context.** If both expressions resolve to the same `<ReferenceScheme, LocalSenseClaim>` projection, keep ordinary designation and stop; use F.18 only when a durable name is needed. When only the admitted extent of that claim changes, apply A.2.6 `widen`, `narrow`, or `refit`. No F.9 Bridge is current.
+1. **Ordinary designation inside one semantic bounded context.** If both expressions resolve to the same `<ReferenceScheme, LocalSenseClaim>` projection, use ordinary designation. This settles the sense question without an F.9 Bridge. Use F.18 only when a durable name is needed. If the extent of a claim is also at issue, compare the two sets of slices under A.2.6 §7.6. A refit leaves the set unchanged. A revision can add slices, remove them or do both.
 2. **Lane or reference-plane repair.** If the sentence confuses Object, Description, Carrier, or `CHR:ReferencePlane`, restore the kinds under A.7 or the governing plane rule.
 3. **Identification or indexing.** If the sentence means same id, key, code, or index target, apply the identification or indexing rule. Use A.6.6 when the relation or its participants remain hidden. Identifier equality does not establish meaning correspondence.
-4. **Scope operation.** A.2.6 is the pattern for `widen`, `narrow`, `refit`, and `translate` over scope values; when the sentence concerns claim extent, recover the `U.ClaimScope`. `translate` may consume an independently obtaining F.9 Bridge and a separate affirmative claim for that direction, rule, and tolerance; it is neither representation Work nor a structure crossing.
+4. **Scope operation.** For claim extent, recover the `U.ClaimScope`. Use A.2.6 §7.6 for changes of scope or expression and A.2.6 §7.5 for translation. `translate` requires an independently obtaining F.9 Bridge and a separate affirmative claim for that use, direction, rule and tolerance. Representation Work and structure crossing have their own conditions (items 6 and 7).
 5. **Other locality hidden by context wording.** Route interpretation to the effective interpretation rules (`ReferenceScheme`); claim extent to `U.ClaimScope`; empirical grounding to one `EpistemeEmpiricalGroundingRelation`; time to the qualification window required by the temporal predicate; a deliberately asserted actual composite project Work to A.13, independent A.15.1 admission and A.15.6; viewpoint use to the E.17.0 viewpoint relation and one `U.ViewpointRef` resolving P; and any world-side subject claim to the pattern that defines its relation predicate and obtaining condition. A bare context word supplies none of these governed objects or claims.
 6. **Representation transition.** A representation change is not a Bridge. For ordinary A.6.3.RT use, name the same concern, content to survive, target representation, source comparison, and supported use with its material limits. Add a source-return condition when a limitation, representation feature, misunderstanding or risk makes return necessary for that use, and name its destination. When a dependency across interpretation rules or another use makes claim identity material, independently constitute source episteme `X` and receiving episteme `Y`, require `EntityOfConcern(X)=EntityOfConcern(Y)` exactly, and state `v : X -> Y` with the relation between the endpoint interpretation rules, preservation, loss, and prohibited strengthening. Assert `RepresentationTransitionRelation@Context` only when every six-participant obtaining condition and actual dated representation-transformation Work are present; performed Work alone neither proves `v` nor makes that relation obtain. A Bridge supplies neither `v` nor the Work and makes no transition occurrence obtain.
 7. **Structure comparison or crossing.** Identify the structures and what the comparison must establish under their direct rules; use A.22 for `U.Structure` identity. Apply §4.8 only when the receiving question depends on the organization of actual subject crossings among several independently identified `BoundedModelUseStructure` values. A SenseCell Bridge, label, diagram, shared participant, or reference alone supplies neither structure selection nor a crossing. For a required crossing without a direct governor, return the A.6.RCD missing-governor stop.
@@ -188,7 +188,7 @@ Assess a mapping witness's content and grounds against the F.9 predicate. Recove
 #### A.6.9:4.7 - Coordination boundaries
 
 - **Naming and endpoint objects:** F.18 selects designators; F.17 governs scheme-based cells and rows. A `SchemeSenseCell`, C.2.1 description episteme, designator, and resolving reference remain distinct; none creates a Bridge.
-- **Reference scheme and scope:** C.2.1 is the pattern for the effective interpretation rules (`ReferenceScheme`); A.2.6 is the pattern for `U.ClaimScope`, `widen`, `narrow`, `refit`, and `translate`. A.2.6 translation may consume a Bridge plus its affirmative bounded-use claim but is not representation Work or structure crossing.
+- **Reference scheme and scope:** C.2.1 is the pattern for the effective interpretation rules (`ReferenceScheme`); A.2.6 is the pattern for `U.ClaimScope`, changes of extent, `refit` and `translate`. For `translate`, use the Bridge and affirmative bounded-use claim required by A.2.6 §7.5. Check representation Work or structure crossing separately when claimed.
 - **Grounding:** C.2.1 alone supplies an `EpistemeEmpiricalGroundingRelation`. Its grounding holon is the participant against which covered empirical claims are grounded; it is not assumed identical to the episteme's EntityOfConcern.
 - **Time:** the qualification window is part of the temporal or subject predicate and assertion. F.9 profile applicability or `Γ_time` does not become a generic context or time participant for another claim.
 - **Project wording:** keep an ordinary project label or plan under its own meaning. When an actual composite project Work is deliberately asserted, use A.13, independent A.15.1 admission, and A.15.6 with work parthood. A label, plan or Bridge alone establishes no such occurrence.

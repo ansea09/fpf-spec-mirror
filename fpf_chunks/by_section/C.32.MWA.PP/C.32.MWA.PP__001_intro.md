@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__001_intro.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:intro — Intro"
-line_start: 84452
-line_end: 84457
+line_start: 85661
+line_end: 85666
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

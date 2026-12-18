@@ -6,12 +6,12 @@ section_id: "A.3:6"
 section_title: "Illustrative scenarios (substrate‑neutral)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3/A.3__007_illustrative-scenarios-substrate-neutral.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
   - "A.3:6 — Illustrative scenarios (substrate‑neutral)"
-line_start: 9795
-line_end: 9811
+line_start: 10165
+line_end: 10187
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -37,6 +37,12 @@ The world-side occurrence `run-2025-08-08-T14:03` is independently admitted unde
 
 #### A.3:6.2 - Epistemic change — Proof revision
 The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted under `U.Work` through A.13/A.15.1 with `LeanServer` as performer and an actual `enactsMethod` relation to `CheckAndReviseLeanProof@Lean`. If the receiving use also needs attribution under the same `U.SystemRoleAssignment` occurrence, cite its obtaining F.6 `performedUnderAssignment` relation. `proof_tactic.lean`, any exact MethodDescription edition, the theorem episteme, carrier or episteme change, and the check log remain separately governed. An exact evidence-use relation may use the log to support a receiving claim; production by the performer does not itself confer evidence status or support.
+
+**Example of a choice hidden by a successful check.** Suppose the server returned the same checked proof twice. In the first run a developer supplied the step that completed the proof. In the second the server generated several candidate steps, tried them and retained the same one. Compare the submissions and the record of attempts. A record starting at the successful check could be identical in both runs. Even a complete record of the steps tried can leave open who chose the rule for generating them.
+
+**What would a replacement have to do in this example?** Ask what will arrive with the request. A server that can only check a supplied proof could do the first job. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
+
+**For your own trial**, give the replacement the inputs it will have in use. Leave it the choices you need it to make (A.3.1.WT §4.1).
 
 #### A.3:6.3 - Reflexive maintenance — “calibrates itself”
 A technician needs to know what the instrument changes when it “calibrates itself.” In this instrument, the sensor receives a known reference input. Its controller compares the indicated value with the reference and stores the resulting offset for later readings. The controller performs the correction; the offset used to interpret subsequent sensor readings is what changes.

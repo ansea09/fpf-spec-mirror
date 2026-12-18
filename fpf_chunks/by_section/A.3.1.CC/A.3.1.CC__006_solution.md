@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:4 — Solution"
-line_start: 11275
-line_end: 11341
+line_start: 11772
+line_end: 11859
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -40,11 +40,19 @@ Use steps 4–8 only for the claims and evidence that the named coherence questi
 5. **Check MethodDescription claims at A.3.2.DE.** Test coverage, internal consistency, correspondence with admitted Method claims, navigation for the named use, stated evidence limits, omissions, stops, and any declared description-side conformance. Do not make section count or scheme passage a proxy for useful coverage.
 6. **Check representation-use results at the right owner.** Start from the affected representation result and its direct governor. Recover a C.37 selection account when the claimed use relies on one or needs a cross-kind selection account. When the claim concerns a Method-specific organization of several uses, recover the [complete C.37.MP profile](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37mp42---record-the-result), including its shared source and separate cross-use result. Test the affected claim group and any profile relation that depends on it. The direct FPF governor owns view, mathematical-lens, publication, and structure conformance; if a governed result fails, return that lower result and reopen only the affected use result and cross-use relations that depended on it.
 7. **Check support results at A.15.8.MS.** Use A.15.8.MS's result distinctions to identify the support claim being checked and the result that owns it. Test that claim against the evidence and return any needed repair there; one defeated claim is not a verdict on the whole support configuration.
-8. **Use trial evidence to check the maintained claim.** From A.3.1.WT, recover the actual Work occurrence, performer, enacted admitted Method, situation, capability and support conditions, direct relations, result, burden, observation source, and evidence reach. Ask which named claim the observation bears on. A success or failure does not by itself identify the owner.
-9. **Classify the finding.** Distinguish: `agreement-within-window`; `contradicted-claim`; `missing-information`; `failed-declared-conformance`; `stale-source-or-edition`; and `owner-not-recoverable`. Do not turn uncertainty into contradiction or a local defect into a whole-Method verdict.
-10. **Select one correction owner.** Return the smallest correction to B.1.5.CM construction, A.3.2.DE description, one direct C.37 use row, one complete C.37.MP Method representation profile, one A.15.8.MS result, or the direct governor of a lower representation result. If one observation defeats several independent claims, create separate findings with separate owners; do not copy one vague correction into every upstream result.
+8. **Use trial evidence to check the maintained claim.** From A.3.1.WT, recover the actual Work occurrence, performer, enacted admitted Method, situation, capability and support conditions, direct relations, result, burden, observation source, and evidence reach. Ask which named claim the observation bears on. A success or failure does not by itself identify the owner. When several reports bear on the same operation, check them together (§4.1.1).
+9. **Classify the finding.** Use `agreement-within-window`, `contradicted-claim`, `missing-information`, `failed-declared-conformance`, `stale-source-or-edition` or `owner-not-recoverable`. Name the claim. If the evidence still permits the claim and its opposite, identify the missing information. A conflict can defeat reliance on several reports together while leaving open which individual report needs correction.
+10. **Select one correction owner.** Return the smallest correction to the result that makes the defeated claim. This can be a B.1.5.CM construction, an A.3.2.DE description, a direct C.37 use row, a complete C.37.MP Method representation profile, an A.15.8.MS result or the underlying representation result with its own governing pattern. If the trial report wrongly attributes an operation to a participant, correct the inference there (A.3.1.WT) and preserve the observations. Give independent findings from one observation their own correction owners.
 11. **Repair and repeat the same check.** Preserve unaffected claims, statuses, evidence, and windows. Recheck the repaired claim against the same basis. If the use, subject, source, edition, or criteria changed, start a new coherence use instead of calling the old check passed.
 12. **Return the bounded result.** State the verified claim, correction or gap, owner, affected downstream uses, preserved claims, material use limits, and reopen condition.
+
+##### A.3.1.CC:4.1.1 - Could all the reports describe the same work?
+
+Start with the operation you need to attribute. Trace its input from whoever prepared it to whoever used it. What had each participant already received, and what changed before the next participant took over? For a choice, trace the alternatives as well. A proposed option may have been the only one left by the time the performer saw it.
+
+Try to reconstruct one occurrence that satisfies all the reports. Where two reports refer to the same input at the same point in the work, use one value for it in both. Distinguish what a participant was supposed to do from what the participant did. One reconstruction establishes compatibility. Before crediting a participant, try to account for the same evidence with someone else performing the operation, with two participants sharing it or with everyone skipping it. Which contributions does the evidence establish across the accounts that remain possible?
+
+If the reports cannot all be true, locate the conflicting claims (B.5.QD.CF:4.2). Try setting aside each disputed claim in turn. What would have had to happen for the others to hold? Compare the possible explanations at the first point where they disagree about what someone received or did. Seek independent evidence at that point or in a later consequence that still distinguishes the accounts. Restoring consistency by dropping a claim gives you a question to investigate. Until the evidence settles it, withhold the joint conclusion and preserve any conclusions with independent grounds.
 
 #### A.3.1.CC:4.2 - Record the Result
 
@@ -86,5 +94,18 @@ Return `CORR-C37-UR-1` to the owner of the flow representation and its use row. 
 | The admitted construction omitted any normalization requirement while the named problem required one. | The affected B.1.5.CM construction or requirement result. | A.3.2.DE and every affected direct C.37 use row or complete C.37.MP profile until their own action claims and dependent cross-use relations are checked against the changed construction. |
 | MethodDescription edition 4 reversed the declared operation order while construction and Work supported the original order. | The affected A.3.2.DE description claim and edition. | Method identity and the Work occurrence. |
 | The retrieved conversion table used a stale scale while construction, description, and representation were correct. | The affected A.15.8.MS edition, retrieval, or named-user task result. | B.1.5.CM construction and every unaffected direct C.37 use row or complete C.37.MP profile. |
-| The source cannot show which of those positions is wrong. | `owner-not-recoverable` with the missing comparison basis. | All maintained results until evidence distinguishes them. |
+| The sources are known but the evidence cannot distinguish these faults. | Return `missing-information` and name the comparison needed. | Keep the sources intact. Suspend conclusions that require the unresolved comparison. |
+| The disputed assertion survives only as a quotation with no traceable source. | Return `owner-not-recoverable`. | Preserve maintained results until the source can be identified. |
+
+##### A.3.1.CC:4.4.1 - Example of a conflict that pairwise checks miss
+
+Consider a separate trial. A service receives a pair of readings, one in degrees Celsius and one in kelvins, and sends them to a reviewer. Only the service and the reviewer can convert the readings. Three reports concern one numerical comparison.
+
+1. The reviewer compared two readings in a common unit.
+2. The service delivered readings in different units.
+3. The reviewer compared the readings exactly as delivered, including their units.
+
+Reports 1 and 2 allow the reviewer to have converted a reading. Reports 1 and 3 allow the service to have converted it. Reports 2 and 3 allow a comparison of the original numbers without conversion. All three together require the readings at comparison to have both matching and different units.
+
+Which report needs correction? Recover the values and units at delivery and at comparison for that run. Suppose independent records show the same correctly converted pair in kelvins at both points. Report 2 is wrong. The service supplied the conversion before the reviewer received the readings. The numerical comparison may still be correct. To find out whether the reviewer would notice the need to convert, arrange another trial in which the reviewer receives the original labelled readings without being told to check for a mismatch (A.3.1.WT:4.1.2).
 

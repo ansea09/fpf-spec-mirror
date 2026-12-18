@@ -6,17 +6,19 @@ section_id: "C.40.OP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__013_relations.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:12 — Relations"
-line_start: 95643
-line_end: 95653
+line_start: 97148
+line_end: 97159
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
   - "C.18"
   - "C.19"
+  - "C.38"
+  - "C.39"
   - "C.40.DC"
   - "C.40.JF"
   - "C.40.PC"
@@ -30,6 +32,7 @@ keywords:
 - **Uses C.40.JF and A.15.9:** joint reachability and external-result qualification for retained paths and stepping stones.
 - **Uses C.11.CRC:** finite step comparisons, inherited configurations, complete coordinates, transition burden, and future option effects.
 - **Uses C.18:** generation, archive, front, descriptor, lineage, and possibility-space claims.
+- **Uses C.38 §4.1 and C.39 §4.3.4:** what the alternatives supply on the same terms and what the chooser can do with the information available at the time.
 - **Uses C.19:** treatment of a live pool under its declared policy; local choice remains a different result.
 - **Supplies bounded advising and decision support:** retained alternatives and conditional paths for a bounded advising and decision-support question.
 - **Returns to programme design and learning-material production:** human programme comparison and later Guide realization; authorized choices and performed Work remain separate.

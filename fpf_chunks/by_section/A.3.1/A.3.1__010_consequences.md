@@ -6,12 +6,12 @@ section_id: "A.3.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__010_consequences.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:9 — Consequences"
-line_start: 10336
-line_end: 10356
+line_start: 10755
+line_end: 10775
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -27,8 +27,10 @@ dependencies:
   - "B.1.5"
   - "C.2.1"
   - "C.2.P.DR"
+  - "C.29.1"
   - "C.3.1"
   - "C.3.2"
+  - "C.39"
   - "E.18"
   - "E.18.1"
   - "E.20"
@@ -52,7 +54,7 @@ Keep a source word such as *practice* unresolved when the sentence does not reve
 
 Repair locally:
 
-* If the reusable way is recoverable, rewrite its identification with the missing applicability, participant meaning, condition, result, or stop.
+* If the reusable way is recoverable, rewrite its identification with the missing action, applicability, participant meaning, condition, result, or stop.
 * If a description, plan, Work occurrence, mechanism, representation, evidence claim, or result has occupied the method position, handle that claim under its subject pattern. State a relation back to the method only if that pattern defines it and the current facts satisfy it; otherwise keep the two objects separate.
 * If a relied-on episteme no longer meets A.3.2 membership, or its cited edition, claim set, acceptance relation, semantic basis, or variant condition changed, review that changed basis and the comparisons that used it; do not invalidate every use of the method.
 

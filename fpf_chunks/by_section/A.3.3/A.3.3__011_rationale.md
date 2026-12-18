@@ -6,12 +6,12 @@ section_id: "A.3.3:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__011_rationale.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:10 — Rationale"
-line_start: 12908
-line_end: 12911
+line_start: 13518
+line_end: 13521
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -47,5 +47,5 @@ keywords:
 
 ### A.3.3:10 - Rationale
 
-The needed prediction determines which state distinctions have to remain recoverable. The transition law expresses how those distinctions evolve, while the observation relation says which part of that state the available measurements reveal. Keeping these contributions explicit makes both successful prediction and a failure caused by lost information explainable, across different domain laws.
+The question to be answered determines which differences the model must retain. The transition law relates earlier and later states. The observation relation says what the available measurements can reveal. When a controller acts on a measurement, even a correct forecast for each fixed input can miss what the controller will achieve. Relate each possible measurement to the response it would prompt and the outcome that could then follow.
 

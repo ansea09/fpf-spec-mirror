@@ -6,12 +6,12 @@ section_id: "C.43:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__003_problem.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:2 — Problem"
-line_start: 98066
-line_end: 98073
+line_start: 99572
+line_end: 99579
 dependencies:
   - "A.12"
   - "C.11"

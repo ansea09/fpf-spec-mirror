@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:7 — Conformance Checklist"
-line_start: 85008
-line_end: 85030
+line_start: 86272
+line_end: 86295
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -33,6 +33,7 @@ Use these questions on the arrangement being constructed; they do not require a 
 - [ ] Each selected structure can change the decision. Method composition or unfolding, Work parthood, overlap and first–then guards, allocation, support, description and cultural relations retain their meanings.
 - [ ] When a comparison is required, the serious alternatives differ in operative relations. Include a feasible incumbent and other forms of provision when they matter to the choice.
 - [ ] The account shows how the contributions can be obtained together. For a comparison it also identifies interactions or transfers of burden that can reverse the choice, including demands on shared resources, recurring work, deadlines, continuing obligations and transition costs.
+- [ ] When preparation has to start before demand is known, the proposed early work can serve every request in scope with the observations, time and means actually available for finishing it.
 - [ ] Commitments distinguish who can assess, assign, authorize, supply and accept. Agreements or changed authority remain conditional until effective.
 - [ ] A sufficient current arrangement or realization is preserved. Additional implementation or trial has a worthwhile contribution, feasible conditions, observations, stop and recovery.
 - [ ] The realization receives the remaining contribution and return condition; it distinguishes a supplied result, Method enactment, supported capability and unpromised rescue.

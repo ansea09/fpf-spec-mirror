@@ -6,12 +6,12 @@ section_id: "A.2.6:17"
 section_title: "Governance Hooks & Audits"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__018_governance-hooks-audits.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:17 — Governance Hooks & Audits"
-line_start: 7827
-line_end: 7862
+line_start: 8177
+line_end: 8212
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -42,7 +42,7 @@ When a scope-aware decision needs durable audit evidence, its C.2.1 result epist
 * **Evaluation outcome.** Record `true`, `false`, or `unknown`, plus the evaluation method or work occurrence when replay needs it.
 * **Separate guard outcomes.** Record work measures, qualification windows, formality, or freshness only when the receiving use checks them; none is membership.
 * **Translation evidence, only when triggered.** Name the exact obtaining F.9 Bridge, the separate C.2.1 claim with its polarity, use, direction, rule, and tolerance, and the exact A.10 or B.3 reliance branch. Record any observed loss as evidence rather than a Bridge identity field.
-* **Scope change.** Say whether the declared set widened, narrowed, or remained identical under refit.
+* **Scope change.** Which slices did the revision add or remove? It may have done both. If you report a refit, establish that the extension is unchanged (§7.6).
 
 #### A.2.6:17.2 - Illustrative USM use configurations
 
@@ -63,7 +63,7 @@ The following descriptions identify different uses; select the one needed by the
 
 #### A.2.6:17.4 - Risk controls (informative)
 
-* **Silent widening.** Require ΔG+ review; flag any scope increase without new direct support. A Bridge may translate supported conditions but does not supply support.
+* **Silent widening.** Review every addition (ΔG+), including additions masked by losses elsewhere. Flag any added slice without direct support. A Bridge may translate supported conditions but does not supply support.
 * **Opaque slices.** Disallow “domain” placeholders; enforce addressable selectors.
 * **Time drift.** Require an exact `gammaTime` boundary only when the scope predicate itself changes membership across time; keep qualification, calibration, recertification, data-age, and evidence-freshness windows under their direct guards.
 

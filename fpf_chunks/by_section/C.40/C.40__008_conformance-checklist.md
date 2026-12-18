@@ -6,12 +6,12 @@ section_id: "C.40:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:7 — Conformance Checklist"
-line_start: 93119
-line_end: 93141
+line_start: 94554
+line_end: 94577
 dependencies:
   - "C.11"
   - "C.18"
@@ -26,7 +26,7 @@ keywords:
 - The material, operations and grounds support the kind of work commissioned. Performing a search requires usable material and means of varying it. Describing a design or recovering past work requires grounds for that claim.
 - The result distinguishes a proposed variation, an available or derived consequence, and a change actually made and examined, as the receiving use requires.
 - Fixed-contribution and unsettled-contribution uses do not require one another.
-- Retained material and conditions make the stated continuation possible at a warranted burden.
+- Retained material and conditions make the stated continuation possible at a warranted burden. When retention depends on arrival order, check the promised result across the orders the process permits.
 - Coupled use constructs meaningful problems and judges transfer on the target's own conditions.
 - A mixed or failed transfer changes the next problem or way question as its evidence permits.
 - The return supports the commissioned use. A known option can finish an order for one way. An order for a search design, a performed search or an account of what was tried is complete when its own result is supported.
@@ -39,6 +39,7 @@ keywords:
 - Repeated contraction specifies survival, feasible regrowth and the next event, with loss and total work included in comparison.
 
 - For model-assisted policy search, action realization, model predictions, actual outcomes and translated expert behavior have separate grounds; the returned policy retains the observations and conditions it needs.
+- A comparison with missing trials uses each shared outcome consistently. Where an outcome could differ between the two searches, the grounds for the comparison allow for that difference.
 
 - For comparison-guided development, the pair evidence, learned prediction, derived order and actual receiving result retain their different grounds; missing pairs and changed conditions lead to an explicit next inquiry or bounded stop.
 

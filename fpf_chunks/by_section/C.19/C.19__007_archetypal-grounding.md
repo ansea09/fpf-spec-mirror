@@ -6,12 +6,12 @@ section_id: "C.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__007_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:5 — Archetypal Grounding"
-line_start: 65311
-line_end: 65324
+line_start: 66305
+line_end: 66318
 dependencies:
   - "A.10"
   - "A.19.CPM"

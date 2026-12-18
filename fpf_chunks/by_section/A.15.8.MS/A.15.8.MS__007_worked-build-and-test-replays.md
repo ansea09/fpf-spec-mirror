@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:5"
 section_title: "Worked Build and Test Replays"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__007_worked-build-and-test-replays.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:5 — Worked Build and Test Replays"
-line_start: 33892
-line_end: 34040
+line_start: 34805
+line_end: 34953
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -116,13 +116,13 @@ The EC-417 B2 material exists, but `TraceReviewer-17`, `SafetyReviewer-17`, and 
 | tailoring by `SafetyReviewer-17` | Use the non-confidential fixture, preserve signed-before-closure, reject a stale edition, and stop on missing permission or authority. |
 | branch selection by `ReleaseDecider-17` | Distinguish A, B2, and R and stop when assignment, permission, authority, confidentiality, or reversibility is absent. |
 
-The receiving relations remain: `TraceReviewer-17` retrieves the edition and prompt episteme for trace-review preparation; `SafetyReviewer-17` uses the tailoring aid in named tailoring Work; `ReleaseDecider-17` uses the selection aid in named branch-selection Work. None is release Work or the release decision.
+In this support test, `TraceReviewer-17` retrieves the edition and prompt for use in preparing a trace review. `SafetyReviewer-17` uses the tailoring aid on the fixture. `ReleaseDecider-17` uses the selection aid to choose a branch under test conditions. The project has a separate question. What did each use in the release itself?
 
 | Candidate configuration | Evidence against the same three rows | Disposition for this case |
 | --- | --- | --- |
 | Published files and manual lookup only | The case supplies no performed task evidence for current status, `ATP-2`, D0, stale-edition rejection, signed-before-closure, or A/B2/R stops through this route. | Untested. Do not call it failed or insufficient from absent task evidence alone. |
 | Bounded PLM retrieval and selection aids plus the non-confidential CI tailoring fixture | Retrieval and branch-selection pass their declared checks through the identified PLM and CI Systems. Tailoring observations cover the fixture, signed-before-closure and stale-edition rejection, but not the permission/authority stop. | Supported for the observed actions; the missing tailoring definition and `missing-task-test[tailoring-permission-authority-stop]` prevent a pass for the complete three-task set. No claim of global minimality or parity superiority. |
-| Add an AI-provider route and feedback path | The case supplies no AI-provider interaction, used suggestion, review of such a suggestion, feedback Work, or feedback receiving use. No mandatory row currently requires this branch. | Untested and outside the supported result. Its absence is a gap only for a named task or additional claim that requires it. |
+| Add an AI-provider route and feedback path | None of the three support tests exercises the provider, the use or review of a suggestion, or the production and use of feedback. The project review of a suggestion in FPF.Reference §16.9.5 is a separate occurrence. | The additional route is untested. Investigate it when a task or claim depends on it. |
 
 The configured PLM/CI route includes the Method Base edition and status cues, PLM retrieval and branch-selection aids, the CI fixture and stale-edition rejection, `ATP-2`, and the confidentiality, signed-evidence, assignment, permission, authority, reversibility, and D0 stops.
 
@@ -146,7 +146,7 @@ The supplied EC-417 account takes the three Work occurrences below as admitted p
 
 `RES-MESUP-EC417-B2-1` returns `task-pass` for retrieval and branch selection. It retains the observed tailoring fixture, signed-before-closure and stale-edition results, but returns `missing-task-set[tailoring-input-action-result]` and the separate `missing-task-test[tailoring-permission-authority-stop]` for the full tailoring task.
 
-The other user's branch-selection stop does not fill that gap. No AI-provider interaction, used AI suggestion, review of such a suggestion, feedback SpeechAct, or feedback receiving use is part of that pass. Retrieving `ATP-2` is not provider use.
+The other user's branch-selection stop cannot settle the tailoring question. Retrieving the prompt `ATP-2` tells us what the reviewer could read in this test. For a provider interaction, trace what the provider delivered and to whom. If the provider answered a request, match the reply to it. For review of a particular suggestion, find the reviewer's action and result. For feedback, identify what reached the recipient. To establish use, trace what the recipient did with it. FPF.Reference §16.9.9.3 shows how the timing can rule out a connection between two successful tasks.
 
 No repair and rerun occurrence is asserted for EC-417: no performed task is reported as failed, and an untested tailoring stop is not a performed failure. If a later task fails, apply step 12 and preserve the new observation and rerun separately from these histories; identify dated Work only when needed by the receiving claim. The minimal one-task replay supplies the filled failure-repair-rerun branch; the two-task extension supplies the unresolved-trade-off branch.
 

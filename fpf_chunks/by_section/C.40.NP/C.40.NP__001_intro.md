@@ -6,12 +6,12 @@ section_id: "C.40.NP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__001_intro.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:intro — Intro"
-line_start: 96460
-line_end: 96465
+line_start: 97966
+line_end: 97971
 dependencies:
   - "C.18"
   - "C.19"

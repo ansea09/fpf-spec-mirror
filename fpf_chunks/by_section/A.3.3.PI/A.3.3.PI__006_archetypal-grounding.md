@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:5 — Archetypal Grounding"
-line_start: 13510
-line_end: 13575
+line_start: 14209
+line_end: 14294
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -89,4 +89,24 @@ A processor emits and removes the head bit of a pending finite queue once per st
 After emitting that bit, the next outputs are respectively 1 and 0. The retained next bit cannot update itself without information about the remaining queue. To predict the next two outputs, retain both pending bits. To keep predicting after later steps and arrivals, retain the relevant queue and arrival account, or a summary proved adequate for the selected output question.
 
 The difference is between knowing one output and carrying information that can be updated for further prediction. A description can be economical and sufficient for a short task. Increasing the horizon changes the information it must supply.
+
+#### A.3.3.PI:5.4 - Example of a rule that uses arrival time
+
+A dispatcher gets one chance to collect a parcel. Two trains arrive at the same time, one at the east station and one at the west station. The van can reach either station in time. It succeeds if it meets the train carrying the parcel. A receiver can report an early pulse, a late pulse or no pulse by dispatch time. Even the late pulse arrives in time for the choice. The dispatcher has only this report to go on. In each of two models the three reports are equally likely. The dispatch rule affects neither the train carrying the parcel nor the signal.
+
+| What the dispatcher knows at dispatch | Station where the parcel arrives in model A | Station where the parcel arrives in model B |
+| --- | --- | --- |
+| Early pulse | West | East |
+| Late pulse | East | West |
+| No pulse by dispatch | East | East |
+
+**Would the old tests expose the difference?** In both models, always sending the van east succeeds on 2/3 of trips and always sending it west succeeds on 1/3. The old rule sends it west on either pulse and east otherwise. It succeeds on 2/3 in both. Each model even permits a perfect rule if you know which model applies.
+
+**Try one change at a time.** Take “always east” as the reference. Switching to west on an early pulse alone adds 1/3 in A and loses 1/3 in B. Switching on a late pulse alone reverses those gains and losses. Switching on silence loses 1/3 in either. We can now see why the old rule concealed the difference. The two changes the old rule makes cancel in both models.
+
+**Which rule shows the largest difference?** Subtract the forecast in A from the forecast in B. The reference difference is zero. Switching to west on the early pulse contributes −2/3, on the late pulse +2/3 and on silence zero. Send the van west on a late pulse and east otherwise. The rule succeeds on every trip in B and on 1/3 of trips in A. Switching on the early pulse alone gives the opposite extreme.
+
+**What could settle the comparison?** Before replacing the receiver, check whether its records link the pulse time to the parcel’s destination on the same trip. A verified early pulse with the parcel arriving at the east station rules out A under the stated assumptions. The count of early pulses alone leaves both models possible.
+
+**Back to choosing what to retain.** Suppose a replacement receiver gives just one reading at dispatch time, “pulse” or “no pulse”, with no other timing clues. The dispatcher must give both pulses the same response. Add the two changes for sending the van west on a pulse. They sum to zero in each model. The forecasts now agree for all four rules the dispatcher can still use. A developer considering a return to timed dispatch will need the separate changes again.
 

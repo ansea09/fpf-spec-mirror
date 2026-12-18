@@ -6,12 +6,12 @@ section_id: "E.4.CM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__011_rationale.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:10 — Rationale"
-line_start: 102313
-line_end: 102320
+line_start: 103851
+line_end: 103858
 dependencies:
   - "A.3.1"
   - "B.1.5"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 89908
-line_end: 90197
+line_start: 91195
+line_end: 91484
 dependencies:
   - "C.11.DUA"
   - "C.39"

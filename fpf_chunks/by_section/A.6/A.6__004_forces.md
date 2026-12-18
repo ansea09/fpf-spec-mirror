@@ -6,16 +6,17 @@ section_id: "A.6:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__004_forces.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:3 — Forces"
-line_start: 14476
-line_end: 14487
+line_start: 15279
+line_end: 15290
 dependencies:
   - "A.10"
   - "A.15"
   - "A.2.8.PER"
+  - "A.4"
   - "A.6"
   - "A.6.0"
   - "A.6.1"

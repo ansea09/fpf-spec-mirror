@@ -6,12 +6,12 @@ section_id: "A.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__011_consequences.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:9 — Consequences"
-line_start: 2938
-line_end: 2953
+line_start: 3232
+line_end: 3247
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -38,7 +38,7 @@ keywords:
 
 Positive consequences:
 
-- FPF can talk about physical systems, organizations, documents, theories, models, work occurrences, disciplines, research programs, and selected structures without making them all systems or holons.
+- You can describe physical systems, organizations, documents, theories, models, work occurrences, disciplines, research programs, and selected structures without making them all systems or holons.
 - Acting work stays attached to systems in roles.
 - Epistemes can be described, compared, published, and relied on; revision Work yields another episteme when claim content changes.
 - Architecture and selected-structure claims gain a grounding holon.
@@ -47,6 +47,6 @@ Positive consequences:
 Costs:
 
 - Practitioners pay the cost of replacing umbrella uses of "system", "boundary", "interaction", "level", "emergence", and "collection" with governed claims.
-- A reviewable holon-recognition claim states the constituents, construction, reidentification, larger-assembly compatibility, characteristic of the whole, admitted kind, and subject pattern on which it relies.
+- To support a positive classification, establish the six components in §4.2, the admitted kind and its additional conditions under the relevant subject pattern. For a negative or unresolved judgment, show what excludes joint satisfaction or what remains unknown.
 - Some familiar sentences need repair: "the document decided" becomes a claim about the deciding `U.System`, the direct decision relation or admitted Work, and an episteme or publication. A Work claim requires the A.13 performer core even when a short account leaves it recoverable rather than restating it; an ordinary direct decision or change account stays with its subject pattern.
 

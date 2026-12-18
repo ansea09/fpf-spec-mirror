@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:5 — Archetypal Grounding"
-line_start: 10507
-line_end: 10536
+line_start: 10938
+line_end: 10971
 dependencies:
   - "A.10"
   - "A.13"
@@ -39,6 +39,10 @@ An analyst applying the recovery Method distinguishes two possible reusable ways
 A fifth occurrence is held out. A reversal when the vibration cue is present still fits both accounts while the fixed-order account's exception condition is unknown. If the cue-responsive account requires reversal under those conditions, keeping the fixed order would challenge it. Before using a reversal to reject the fixed-order account, recover its proposed exception condition and whether it obtained. Until a supported comparison separates them, both remain candidates; neither trace nor account is a MethodDescription.
 
 If that held-out occurrence and the remaining evidence support the cue-responsive account while the fixed-order rival no longer fits, recovery can return one candidate account ready for the `A.3.1` identity test.
+
+**In this example, who chose the order?** Suppose a dispatch service receives the vibration reading and sends an ordered list of checks. A technician who always takes the first remaining check could produce the same reversals as one who chooses from the reading. Look for a visit where the list and the reading called for different orders. Recover the displayed list, the reading and what the technician did first. Could the technician see the reading by then? If a display sorted the list again, the order sent by the service may tell you too little. Where the service also selects which pumps to inspect, start from the pumps due for inspection. A pump omitted from every list may never appear in the visit records.
+
+For a replacement, ask whether the new service must supply the order or only make the readings available. If the records leave this unresolved, retain what is established about the inspection as a whole. Keep both explanations of the technician’s contribution where that difference matters.
 
 #### A.3.1.MR:5.2 - Process-mining case
 

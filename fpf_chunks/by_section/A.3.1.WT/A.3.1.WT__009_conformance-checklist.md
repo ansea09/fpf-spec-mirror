@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:7 — Conformance Checklist"
-line_start: 11166
-line_end: 11179
+line_start: 11663
+line_end: 11676
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -26,7 +26,7 @@ keywords:
 - [ ] The commission identifies the design, new performance or assessment of existing observations that is owed, and the question the recipient needs answered.
 - [ ] The Method is admitted, or the proposed whole remains a candidate account throughout.
 - [ ] Every claimed enacted Method is independently admitted; no candidate whole is said to be enacted.
-- [ ] Situation-selection criteria are named, and every discriminating situation states the claim it can distinguish. If the performer must supply a selection, the instructions, material and ordinary assistance leave that selection open.
+- [ ] Situation-selection criteria are named, and every discriminating situation states the claim it can distinguish. If the performer must supply a selection, the instructions, material and ordinary assistance leave that selection open. If the question is how a developer devised a test, what choices did the investigator already make in setting the task?
 - [ ] When comparing explanations, the design identifies which records the recipient could still get under conflicting answers and which findings would settle the question (§4.1.1).
 - [ ] For a design commission, the assigned participants can carry out their tasks and obtain the planned observations under the proposed conditions. For an order to conduct the trial, establish the specified performance and observations. For a simulation or demonstration, identify what was actually performed.
 - [ ] Each claimed Work occurrence independently satisfies the admission basis in §4.1(7).

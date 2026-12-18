@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:7 — Conformance Checklist"
-line_start: 11773
-line_end: 11786
+line_start: 12338
+line_end: 12351
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -28,7 +28,7 @@ keywords:
 - [ ] Reusable Method semantics are recovered before variant identity is claimed.
 - [ ] Preserved and changed semantics are explicit and decision-relevant.
 - [ ] Description, representation, publication, tool, prompt, support, capability, organization, and local Work changes remain separately governed.
-- [ ] Derivation has an evidence basis and does not transfer admission.
+- [ ] Derivation has an evidence basis and does not transfer admission. Any claim about who devised a change takes account of what that participant had already been given.
 - [ ] Trial, coherence, fit or transfer, and worth evidence is bound to the right semantics, situation, conditions, alternatives, and window.
 - [ ] Current description and support editions are linked without defining variant identity.
 - [ ] Applicability, missing evidence, selection use, currentness, and retirement conditions are recoverable.

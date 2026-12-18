@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 98085
-line_end: 98439
+line_start: 99591
+line_end: 99945
 dependencies:
   - "A.12"
   - "C.11"
@@ -165,7 +165,7 @@ To decide what to communicate, find which responses the recipient could use acro
 
 **Will new instruments preserve what the team can do?** Start with the last choice each participant can still change. What combinations of readings could reach them in time, with the delays, shared sources and possible outages of this installation? For example, two stations may report more often yet drop the time stamps you used to associate their reports with the same event.
 
-**Compare arrangements.** If the participants each choose once without further exchange, use [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1) to find out which guarantees they could lose. If you restore coordination by sending another signal, include the work and delay of sending it. Follow any change in later observations through the subsequent choices.
+**Compare arrangements.** If the participants each choose once without further exchange, use [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1) to find out which guarantees they could lose. When decisions recur, can each participant use the proposed conversion at the time of each choice? A later report can make every completed record look adequate while arriving too late for an earlier commitment. Apply C.32.LCA §4.4.2 for a sequence of observations independent of the actions. If you restore coordination by sending another signal, include the work and delay of sending it. Follow any change in later observations through the subsequent choices.
 
 Avoid demanding a complete tree of all futures. Begin with contingencies capable of changing the decision, the constraints that protect continuation, and an adequate response to a remaining range of uncertainty. A bounded robust action can be preferable to a costly attempt to identify the exact situation. Conversely, an inexpensive discriminating observation can avoid an unnecessarily restrictive response. The comparison in **C.11.DUA** determines whether further inquiry can earn its burden for this receiving decision.
 

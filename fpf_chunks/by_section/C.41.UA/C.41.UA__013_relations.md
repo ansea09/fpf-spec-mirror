@@ -6,12 +6,12 @@ section_id: "C.41.UA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__013_relations.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:12 — Relations"
-line_start: 97293
-line_end: 97298
+line_start: 98799
+line_end: 98804
 dependencies:
   - "A.10"
   - "A.15.1"

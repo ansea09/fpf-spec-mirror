@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.11 — Ontological Parsimony"
-line_start: 28878
-line_end: 29040
+line_start: 29765
+line_end: 29927
 dependencies:
   - "A.6.P"
   - "A.6.RCD"

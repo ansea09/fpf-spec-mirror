@@ -6,16 +6,17 @@ section_id: "A.6:12a"
 section_title: "Quantum-like boundary-claim classification note"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__014_quantum-like-boundary-claim-classification-note.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:12a — Quantum-like boundary-claim classification note"
-line_start: 14934
-line_end: 14966
+line_start: 15773
+line_end: 15805
 dependencies:
   - "A.10"
   - "A.15"
   - "A.2.8.PER"
+  - "A.4"
   - "A.6"
   - "A.6.0"
   - "A.6.1"

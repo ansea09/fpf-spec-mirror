@@ -6,12 +6,12 @@ section_id: "A.1.STM:5"
 section_title: "Worked uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__007_worked-uses.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:5 — Worked uses"
-line_start: 4494
-line_end: 4585
+line_start: 4816
+line_end: 4911
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -105,9 +105,13 @@ A manufacturer proposes a cutting machine that does not yet exist. First describ
 
 The manufacturer, its contributing organizations and customer agree the work and fitness obligations for supplying that usable machine. In the extended enterprise established by those agreements, the machine is the SoI. The customer can supply the design and use requirements. Recover that use basis before comparing construction, manufacture and qualification, needed creator contributions and their provision. The control software, calibration rig and manufacturer organization are distinct local subjects. Work to develop the manufacturer has its own result and acceptance, judged by the agreed creator capability; the machine remains the product SoI.
 
-The customer's component-production work uses the machine as a means of production. In the extended enterprise organized to supply components for a receiving use, the components are the product SoIs. That use gives the construction and provision choices their reason. In work maintaining this capability, the machine is the local system-in-hand. Its repair can finish under its own acceptance conditions before another component is produced. Moving that repair to another contractor preserves both its finite completion and the component-use basis for providing it.
+The customer's component-production work uses the machine as a means of production. In the extended enterprise organized to supply components for a receiving use, the components are the product SoIs. That use gives the construction and provision choices their reason. In work maintaining this capability, the machine is the local system-in-hand. Its repair can finish under its own acceptance conditions before another component is produced. Changing contractors need not change either the reason for the repair or the point at which the customer can accept it. Check whether the new contractor can meet those terms.
 
-If the customer undertakes to supply refurbished machines to other users, recover those recipients and their use before comparing the refurbishment. Recover the agreements that organize the refurbisher, suppliers and receiving organizations into an extended enterprise; it can select the machine as its SoI too. Explain the resulting requirements and commitments rather than infer a new purpose from the object currently under inspection. Several products, users or linked projects can constrain one decision; use their actual relations instead of assigning them a single universal boundary.
+Suppose, for example, that the customer must also be able to reconsider a rejected repair method if any one of the required checks is dropped. Access to the machine ends at handover. Both contractors can say whether the method passes today. One can supply each test result. The other's instrument stops at the first failure. If the customer drops that check, an untested condition may decide the new verdict. Before choosing the contractor, find out who can change the order or arrange a second run and whether the reports would then suffice (C.39.MC §4.4.1). If the customer might replace a check, establish how to obtain the new result as well.
+
+In general, derive the capability you require of the creator from the choices the recipient must retain. Watching a creator carry out a supplied test plan can show whether it can run the test. To assess whether the creator can devise the test, leave that choice to the creator (A.2.2 §2.1).
+
+**A different use for the machine.** Suppose that the customer undertakes to supply refurbished machines to other users. Recover those recipients and their use before comparing the refurbishment. Recover the agreements that organize the refurbisher, suppliers and receiving organizations into an extended enterprise; it can select the machine as its SoI too. Explain the resulting requirements and commitments rather than infer a new purpose from the object currently under inspection. Several products, users or linked projects can constrain one decision; use their actual relations instead of assigning them a single universal boundary.
 
 #### A.1.STM:5.5 - Sustaining use and retiring a product
 

@@ -6,12 +6,12 @@ section_id: "B.5.RC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:7 — Conformance Checklist"
-line_start: 50590
-line_end: 50603
+line_start: 51520
+line_end: 51533
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -28,7 +28,7 @@ For the construction being recovered:
 
 1. The requested object, property or reproduction determines what may vary and whether to work directly on the original or through a smaller case.
 2. Starting objects are distinguished from the intermediate objects to be produced.
-3. Each operation needed by the case has recoverable inputs, application conditions and output.
+3. Each operation needed by the case has recoverable inputs, application conditions and output. Where the construction depends on which output occurs, the performer can make the required selection or handle the alternatives to the extent the job requires.
 4. Joint prerequisites, shared objects and alternative constructions retain their different effects.
 5. The forward construction reaches a useful result or locates the input or operation that prevents it.
 6. The property claimed of that result has the support its use requires; a broader claim retains its broader support question.

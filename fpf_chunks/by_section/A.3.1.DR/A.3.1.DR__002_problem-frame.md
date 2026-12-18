@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__002_problem-frame.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:1 — Problem Frame"
-line_start: 10613
-line_end: 10642
+line_start: 11048
+line_end: 11077
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -22,9 +22,9 @@ keywords:
 
 ### A.3.1.DR:1 - Problem Frame
 
-**Use this when.** A methodology, standard, body of knowledge, maintained synthesis, reference model, or tool suite mixes reusable ways of doing with descriptions, Systems, capabilities, evidence, authority, and support. The receiving decision needs contributions from one package or several documentary sources, but their chapters and component lists do not establish Method structure.
+**Use this when.** You want to use or revise a way of working described in a document. What did the author prescribe, what did the author decide just for a worked case, and what will you have to work out yourself? You may face the same question about a whole package. For example, a standard or a tool suite may describe several Methods alongside the Systems, capabilities, evidence, authority and support they require.
 
-Begin with one receiving decision and the exact source edition or snapshot. For several sources, keep each source's role and recovery scope visible. Recover only contributions and dependency slices that can change the decision; completeness is relative to this boundary.
+Begin with one decision and the source edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
 
 The first useful result is a source-traceable Method-recovery dossier. Identified Methods and individually scoped candidate accounts can proceed to A.3.1.QM with their support and evidence limits. A proposed whole proceeds to B.1.5.CM when its identity and relations are the question. Tools, descriptions, capability, authority, and other useful contributions remain available under their kinds.
 
@@ -43,7 +43,7 @@ A document can contain both prescribed guidance and testimony about performance:
 | source meaning | What the selected source says or uses the contribution to do, before local adaptation or cross-source comparison. |
 | bounded use | The receiving decision, scope, conditions, and claim for which the contribution is recovered. |
 | decision-bearing relation | A direct relation whose truth changes whether or how the contribution can be used. |
-| provenance-preserving dependency slice | The smallest set of source claims, descriptions, inputs/results, support, evidence references, and relations needed to judge one Method or candidate account. |
+| provenance-preserving dependency slice | The part of the source you keep to judge one Method or candidate account, with a way back to the source. Remove material you can spare without losing that judgement or its grounds. The slice can include claims, descriptions, inputs and results, support conditions, references to evidence and relations among them. |
 | navigation section | An open reading aid, such as “Methods and accounts” or “Systems and support”; membership creates no type. |
 
 Heavyweight packages connect concerns through publication, pedagogy, institutional history, tools, or viewpoints. Their visible organization may differ from Method, Work, subject, description, capability/provider/support, allocation, or cultural structures.

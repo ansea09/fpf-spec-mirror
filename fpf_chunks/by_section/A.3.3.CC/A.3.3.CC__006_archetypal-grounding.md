@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:5 — Archetypal Grounding"
-line_start: 13045
-line_end: 13090
+line_start: 13673
+line_end: 13728
 dependencies:
   - "A.17"
   - "A.18"
@@ -70,4 +70,14 @@ For an ideal car rolling in a plane without lateral wheel slip, let (x,y) be the
 so `sin(theta) xdot - cos(theta) ydot = 0`. At theta = 0 the rear reference point has ydot = 0.
 
 This equation constrains a velocity at a configuration. It does not impose a fixed y coordinate: a stationary car at another y satisfies the same velocity condition with v = 0. Whether a car can reach a selected parking position from its current one also depends on steering, obstacles and an allowed sequence of motions. Preserve those as a planning question instead of deleting the position from the configuration description.
+
+#### A.3.3.CC:5.5 - Example of choosing which indicators to consult
+
+A dispatcher must send one job to a station that can accept it. Exactly one of three stations A, B and C is busy. Either free station can accept the job. Each indicator reports whether its own station is busy or free. At most one of the three indicators can be silent. Any of them can be silent regardless of which station is busy. All readings refer to the dispatch instant, and the dispatcher has no other information.
+
+**Would one indicator suffice?** Suppose the dispatcher consults only the indicator at station A. If it is silent, any of the three stations could be busy. Keep the three cases, one ruling out each destination. Any two cases leave a common destination. All three together leave none.
+
+**Which other reading can help?** In these three cases B and C must both report. Either reading varies among the cases. Try A and B. Check the whole selection again, including cases where B is silent. At least one reply arrives. Take the first available reply in station order. If that station is free, send the job there. If it is busy, either other station can accept the job. The same argument against A alone applies to any single indicator. Two suffice and one cannot guarantee acceptance.
+
+**Back to the configuration constraints.** Combining the two lists of possible readings without their shared restriction would allow both indicators to be silent together. In a plant where that can happen with any station busy, two indicators would indeed be insufficient. Before using the rule, establish what prevents that joint loss and whether the readings describe the stations at the required time (A.3.3.TR §5.5).
 

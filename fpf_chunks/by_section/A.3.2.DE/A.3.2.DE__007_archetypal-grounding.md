@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__007_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:5 — Archetypal Grounding"
-line_start: 12494
-line_end: 12537
+line_start: 13084
+line_end: 13139
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -63,4 +63,16 @@ The receiving use is a facilitator's preparation of a handover review. Available
 For a small worked case, suppose a day lead approves the trial, an IT maintainer supplies the display, and a night operator uses unresolved-item flags to resume work. The approval-contact map may correctly contain the first two roles. The proposed method also includes the night operator because the operator consumes a result needed for the handover. If the routine supplies a flag but no next action, the map exposes that missing contribution. If a relief operator's information need is unknown, add that unresolved dependency rather than treating a full roster of names as complete coverage.
 
 The explanation now makes the changed judgment recoverable: inclusion follows a working dependency, and completion requires an account of its contribution. The canvas may remain unchanged, but the operation, required evidence and stop differ. This is proposed reusable content, so retain candidate status and use A.3.1.MV:5.2 for its derivation and evidence boundaries. The worked case checks whether the explanation supplies the intended distinctions; it is not a field validation of the proposed method.
+
+#### A.3.2.DE:5.5 - Example of a choice hidden in an instruction
+
+Suppose a dispatcher has two machines, 1 and 2. Whenever jobs A and B arrive together, they must run simultaneously on different machines. A can run on either. B can run only on 1. The instruction “Assign A to 2 and B to 1” suffices for every such pair. Why does it specify machine 2 for A?
+
+**From the rule to the instruction.** On paper, try assigning A to 1. That leaves no machine for B. Go back and try A on 2. Now B can run on 1. Alternatively, start from B’s sole option. Since B needs machine 1, rule out that machine for A before trying it. Both ways yield the same instruction. From that instruction alone you cannot tell which way its author reasoned. The jobs run together in either case.
+
+**Back to the rule.** The same instruction would be correct if a plant rule also required assigning B to 1. Now suppose B can also use machine 2. With that plant rule, only the old assignment is allowed. If simultaneous operation on different eligible machines is the whole requirement, a dispatcher may now swap the assignments. The old instruction still suffices to start the jobs. A developer asked to offer every feasible assignment needs to know whether the plant rule applies.
+
+**Change what the dispatcher knows.** Set the extra plant rule aside. For each run, B can use just one machine, sometimes 1 and sometimes 2. A can use either. A replacement service requires a firm assignment for A before revealing which machine B can use. The dispatcher has no other way to tell the two cases apart. Each run has a feasible assignment. But if the dispatcher commits A to 1, B might need 1. Committing A to 2 has the same problem when B needs 2. To guarantee a solution, change the service to disclose B’s options before commitment or to accept a provisional assignment for A until then. Reordering the two trials on paper cannot supply the missing fact.
+
+**Back to writing instructions.** If you leave the choice to the performer, check how they will learn what they need in time to choose. For a fixed instruction, explain what made the choice necessary or allowed it as one of several options. The next developer can then see when to reconsider it.
 

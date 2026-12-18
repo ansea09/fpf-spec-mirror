@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.3.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
-line_start: 56239
-line_end: 56565
+line_start: 57233
+line_end: 57559
 dependencies:
   - "A.16"
   - "A.18"

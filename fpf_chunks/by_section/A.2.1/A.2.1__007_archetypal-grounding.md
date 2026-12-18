@@ -6,12 +6,12 @@ section_id: "A.2.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__007_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:5 — Archetypal Grounding"
-line_start: 5350
-line_end: 5396
+line_start: 5679
+line_end: 5725
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -73,11 +73,11 @@ The structure was independently recovered under A.1.1. It qualifies the receivin
 
 Alice is independently admitted as `U.System`. `Commission-A` and `Commission-B` satisfy the admitted `ProjectReviewCommission` kind. Two overlapping `ProjectReviewAppointmentAssignment` occurrences have the same holder and `ReviewerSystemRole` but different commission participants.
 
-`ReviewWork-A` is attributed to `ReviewAssignment-A`; `ReviewWork-B` is attributed to `ReviewAssignment-B`. “Alice is the reviewer” can remain a recognition sentence, but it does not merge the appointments or identify which Work belongs to which occurrence.
+Suppose each commission requires a separate review. Start with both requests, even if only one reply arrived. Follow the work that answered each request (F.6 §7.2). In this example the two histories establish `ReviewWork-A` under `ReviewAssignment-A` and `ReviewWork-B` under `ReviewAssignment-B`. “Alice is the reviewer” can remain a recognition sentence. The shared name neither merges the appointments nor tells you which review fulfilled each request.
 
 #### A.2.1:5.6 - Reviewer and Review Report
 
-A.13 first recovers `ReviewService-4` as the actual performer through its obtaining review assignment, and A.15.1 independently admits `ReviewWork-82`. The commission appoints ReviewService-4 to review this submission, and the service returned this review in fulfilment of that commission. Those facts connect ReviewWork-82 to that assignment under F.6. F.6 identifies neither assignment nor performer. Failed attribution alone leaves independently admitted Work intact; recheck an admission premise only when the same finding questions it.
+In a separate example, a commission appoints `ReviewService-4` to review a submission. Suppose the service carried out the review. Establish its A.13 performer basis, including its appointment throughout the review. Use the performance history to admit `ServiceReview-4` under A.15.1. The service undertook and returned this review in fulfilment of that commission. Those facts support attribution through the same assignment under F.6. If only the delivery of an earlier report were known, the new review would still be in question.
 
-`ReviewReport-82` is a separately identified `U.Episteme`. When the Work first constitutes that episteme and the inception claim matters, A.15.PROD recovers one local entity-inception claim from the exact Work, change, and identity bases. The report can later participate in an evidence relation.
+`ServiceReport-4` is a separately identified `U.Episteme`. When the Work first constitutes that episteme and the inception claim matters, A.15.PROD recovers one local entity-inception claim from the exact Work, change, and identity bases. The report can later participate in an evidence relation.
 

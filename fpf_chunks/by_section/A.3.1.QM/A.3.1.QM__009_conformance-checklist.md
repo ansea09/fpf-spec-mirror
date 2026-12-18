@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:7 — Conformance Checklist"
-line_start: 10937
-line_end: 10947
+line_start: 11408
+line_end: 11418
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -28,7 +28,7 @@ keywords:
 - [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
 - [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
-- [ ] No subject receives credit for another Method or whole arrangement's result.
+- [ ] No subject receives credit for another Method or whole arrangement's result. If the contribution includes finding an answer, what happens on an occasion when nobody proposes one?
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.
 - [ ] Whole allocation, synchronization, composition, provider, and architecture questions remain explicit rather than hidden in individual verdicts.

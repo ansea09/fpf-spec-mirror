@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 88670
-line_end: 89639
+line_start: 89939
+line_end: 90912
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -422,6 +422,8 @@ Try each serious first question in thought. For each answer you might receive, i
 
 **How much of an earlier answer must I retain?** Start at the last opportunity to obtain something you may need. Group together the cases you could still confuse then. For each group, can you secure enough for all its members, given what you will be able to tell apart *later*? Try changing both what you keep now and what you make available later. A reminder to act, the information you will need when you act and the means of recovering it can each come from a different source.
 
+When I replace my note, can I write the next one from what I actually kept? Two short notes that I could each write from the full history may fail in succession. [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4) shows how to design the updates together and decide at which break a further distinction could help.
+
 **A bound for choosing records.** Suppose one of `n` records governs an exact yes or no answer. You will learn its identity in time to answer, but only after your one opportunity to request records. Each request names one record and returns only that record’s yes or no in time to answer. The records remain fixed. Every combination of answers is possible for every identity. You choose the requests together and may name any records. At that time you have just one reliable indication, determined by the identity alone. Apart from this indication, the later identification and the requested answers, you learn nothing further.
 
 * If the same early indication can stand for several identities, request every record in that group. Once the identity arrives you can read the right one. If you leave one out, suppose that one governs. Change its answer alone. Everything you have obtained stays the same, yet the correct answer changes. This proves necessity for that group.
@@ -574,6 +576,8 @@ Both ways keep exactly the same methods. In the first you retain a method by fin
 * **Mathematics.** For each method keep only the number of situations in which it fails. Testing for zero gives exactly the same answer. Now exclude one situation. Two methods with one failure each have the same count. If only the first failed in the excluded situation, only the first now qualifies. To update the counts you need to know which methods failed there. The smaller model suffices for the original test. It loses grounds for revision.
 * **Algorithm.** Keep the full relation of methods to situations. For each method you can stop at its first failure, or go on and collect all its failures. Both procedures establish membership. The first can save work now. The second lets you remove a situation from the stored sets later without testing the remaining pairs again.
 * **Expression.** Write each failure as a pair or mark the corresponding cell in a table. If you visit the same pairs and stop by the same rule, you can change the notation while preserving both the model and the algorithm.
+
+Now change who can consult the original facts. Suppose the next developer will have only reports from an instrument that stops at the first failure. Would a different order of testing preserve the ability to reconsider a method? Start with the revisions the developer must be able to make (C.39.MC §4.4.1).
 
 Across tasks, watch which distinctions you discard before devising a procedure and which procedures you consider once the distinctions are fixed. Someone who routinely keeps counts alone will have to recover individual cases before devising methods that reuse them. Someone who keeps the cases may still habitually stop at the first failure. To distinguish the habits, give yourself access to the cases and see which methods you now invent or choose.
 

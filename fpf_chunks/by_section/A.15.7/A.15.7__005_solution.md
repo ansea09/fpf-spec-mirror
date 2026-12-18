@@ -6,12 +6,12 @@ section_id: "A.15.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:4 — Solution"
-line_start: 33235
-line_end: 33316
+line_start: 34122
+line_end: 34213
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,7 +64,17 @@ Reading this pattern, consulting a MethodDescription, following a plan, or recei
 
    A directly checkable live cue needs an ordinary observation sentence, not a universal situation record or evidence dossier.
 3. **Recover both Method positions.** State the domain Method and its relevant allowances and stops. When this steering Method is being used, keep that contribution clear. Add a separately grounded co-enactment or admitted-submethod account under section 4.1 only when that relationship is asserted or needed by the receiving use; an ordinary next-action answer need not assert either. Use a description, plan, policy, score, case model, recommendation or dashboard for the information it supplies to the deciding System.
-4. **Form the smallest set of available actions.** Include only actions allowed now by the domain Method and named constraints. If the Method already requires one action and no material branch remains, follow it and stop using this pattern.
+4. **Which actions must you consider?** Keep to actions the domain Method and current constraints allow. If the Method requires one action and no material choice remains, follow it and stop using this pattern. If one workable response suffices, you can stop looking as soon as you establish one. To recommend it as the best, account for the alternatives you leave out (`C.11:4.2`).
+
+   **Could the list itself guide the choice?** Before dropping an offer that nobody took up, ask how it got on the list. Try two cases in which the chooser took different actions. Could the chooser now get the same list in both? What else would let the chooser distinguish the two cases in time?
+
+   Suppose a single decision will settle the matter. To keep the previous choices, first work out what the old rule would select in each case with the original inputs. Now group the cases by what the chooser can tell from the revised list and all other clues available by the deadline.
+
+   Can you reproduce the old choices? For each group, check whether the old rule would select the same action in every case on the original inputs and whether that action remains available (`C.29.1:4.4`). If so, you can assign that action to the group. To guarantee a result, you can use any action that works throughout the group. Check every group.
+
+   When a group has no such action, work back from the conflicting requirements. How could you divide the group so that each part admits a common response? Could you tell the chooser in time which part applies? Could you devise another response that works for the whole group?
+
+   **Test the rule in use.** With the new inputs, what action will it actually select in each case? Will that meet the requirement in time? See §5.5 and `C.39:4.3.4`.
 
    When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` only when an open-ended candidate archive and front are needed.
 

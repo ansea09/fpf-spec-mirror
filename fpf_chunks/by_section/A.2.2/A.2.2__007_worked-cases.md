@@ -6,12 +6,12 @@ section_id: "A.2.2:6"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__007_worked-cases.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:6 — Worked Cases"
-line_start: 5667
-line_end: 5729
+line_start: 6000
+line_end: 6062
 dependencies:
   - "A.1"
   - "A.15"
@@ -57,15 +57,15 @@ The assertion has exact claim content, EntityOfConcern, and effective ReferenceS
 
 If a Method step requires an obtaining `WeldingShiftAssignment` whose local kind is `WelderSystemRole` and bead-width tolerance below 0.2 mm, the assignment and capability are both checked. The declared ±0.2 mm bound does not establish the stricter tolerance, so this capability statement alone cannot support admission of the step.
 
-**Shared boundary case — Robot-7 possesses an inspection algorithm.** `InspectionReleaseAssignment` is a declared species under `U.SystemRoleAssignment`; under A.2.1 its signature defines the holder and assigned-kind participant meanings and uses `InspectorSystemRoleKindDomain` as the local assigned-kind domain. Occurrence `InspectionAssignment-17` has `Robot-7` as holder and `InspectorSystemRole` as the assigned-kind value admitted by that domain. This simple species declares no taxonomy, reference-scheme, generic-context, or interval participant. An assertion about the occurrence may cite `MaintenanceRoles-2026`, `Maintenance-Scheme-A`, and the candidate inspection interval as interpretation and description content.
+**Example of distinguishing possession from performance.** Here `InspectionReleaseAssignment` is a declared species under `U.SystemRoleAssignment`. Under A.2.1 its signature defines the holder and assigned-kind participant meanings and uses `InspectorSystemRoleKindDomain` as the local assigned-kind domain. Occurrence `TurbineAssignment-7` has `Robot-7` as holder and `InspectorSystemRole` as the assigned-kind value admitted by that domain. This simple species declares no taxonomy, reference-scheme, generic-context, or interval participant. An assertion about the occurrence may cite `MaintenanceRoles-2026`, `Maintenance-Scheme-A`, and the candidate inspection interval as interpretation and description content.
 
 `Robot7-TurbineInspectionStatement-2026` is an assertion about `Robot-7`: that System can perform turbine-inspection Work within the stated sensor, calibration, input and measure bounds. Qualification governs current reliance on its support. A statement that Robot-7 “possesses inspection algorithm A” does not by itself identify that capability claim, Method `TurbineInspection@Maintenance-2026`, a deployed-software relation, or a MethodDescription episteme.
 
 Dispatch the phrase by claim: use A.2.2 only for the bounded ability; A.3.1 for the Method; a deployed-software or possession relation when that is the claim; and A.3.2 for candidate episteme `TurbineInspectionProcedure-v3` only after its `EntityOfConcern` resolves to that Method and one substantive claim says how it is done.
 
-Assignment and capability still do not prove execution. If `InspectionWork-17` occurs, A.13 first recovers `Robot-7` as the actual performer through obtaining `InspectionAssignment-17`, and A.15.1 independently admits the Work.
+Now suppose a dispatch assigns this inspection to `Robot-7` under `TurbineAssignment-7`. Could a substitute carry it out under the same dispatch number? If so, that number alone leaves the performer open. In this example, observations of the inspection identify Robot-7 as the unit that carried it out. Establish the A.13 performer basis, including the evidence that Robot-7 qualifies for the assigned agential role and holds the assignment. A.15.1 admits `TurbineInspectionRun-7` from that basis and the inspection history, including the Method followed, time and containing System.
 
-The dispatch assigns this turbine inspection to Robot-7 under InspectionAssignment-17. The execution log ties InspectionWork-17 to that dispatch. These facts establish `performedUnderAssignment(InspectionWork-17, InspectionAssignment-17)` through that same assignment; F.6 identifies neither assignment nor performer, and failed attribution leaves the Work intact. The Work occurrence separately stands in `enactsMethod(InspectionWork-17, TurbineInspection@Maintenance-2026)`.
+The execution log links this run to the instruction that initiated it under `TurbineAssignment-7`. With the same holder and the assignment in force throughout the inspection, this establishes `performedUnderAssignment(TurbineInspectionRun-7, TurbineAssignment-7)` under F.6. Losing only the link to the instruction would leave the independently established Work intact. Its relation to the Method is `enactsMethod(TurbineInspectionRun-7, TurbineInspection@Maintenance-2026)`.
 
 #### A.2.2:6.2 - Software Service as Deployed System
 

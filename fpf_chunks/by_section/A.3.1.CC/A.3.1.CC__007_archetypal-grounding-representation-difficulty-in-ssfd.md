@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:5"
 section_title: "Archetypal Grounding - Representation Difficulty in SSFD"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__007_archetypal-grounding-representation-difficulty-in-ssfd.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:5 — Archetypal Grounding - Representation Difficulty in SSFD"
-line_start: 11342
-line_end: 11359
+line_start: 11860
+line_end: 11877
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -29,7 +29,7 @@ The report does not by itself establish a defect in a maintained claim. Recover 
 
 For the sensor-controller representation use, start from the direct representation result and its governor. Inspect C.37 when the use relies on its selection account or that account is needed. If the claim concerns a Method-specific organization of several unlike actions, inspect the complete C.37.MP profile identified in §4.1(6) and locate the affected action and dependent cross-use relation. The report does not establish that profile by itself.
 
-If the facts locate a failed exposure claim, return the owning row and only the cross-use relations that depended on it; if they locate a construction or description contradiction, return it to B.1.5.CM or A.3.2.DE. If the report cannot distinguish the owner, return `owner-not-recoverable` rather than calling SSFD incoherent.
+If the facts locate a failed exposure claim, return the owning row and only the cross-use relations that depended on it. Return a construction or description contradiction to B.1.5.CM or A.3.2.DE respectively. If the disputed claim cannot be traced, return `owner-not-recoverable`. If the relevant sources are known but the report leaves the cause of the difficulty open, identify the missing evidence before assigning a correction.
 
 Project 11 records a different application and many reported results. It is neither the counterfactual for Project 32 nor proof that the same representation claim was coherent there. The 41-report set and its 95 reported benefit instances concern later evidence use; they do not erase the Project 32 difficulty or establish practical worth inside A.3.1.CC.
 

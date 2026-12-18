@@ -6,17 +6,19 @@ section_id: "C.40.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:5 — Archetypal Grounding"
-line_start: 95551
-line_end: 95586
+line_start: 97029
+line_end: 97085
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
   - "C.18"
   - "C.19"
+  - "C.38"
+  - "C.39"
   - "C.40.DC"
   - "C.40.JF"
   - "C.40.PC"
@@ -59,4 +61,25 @@ In this constructed case, Mira is exploring review contributions over four month
 A preliminary exercise is only a candidate stepping stone toward independent review until its enabling relation and feasible development conditions are supported. Being the first item in a course sequence is not that evidence. Retaining its description does not reserve Mira's practice time or a specialist's attention.
 
 When direction advice is requested, the bounded engagement and decision-support results remain separate from the authorized direction choice. The applicable programme-design Method then composes and compares human capability-development programmes when that is the selected question. An optional programme recommendation, authorized programme choice, and Guide realized through an applicable learning-material production Method remain further distinct results. If an adequate programme comparison already exists, the programme-level question can begin there; Mira need not reconstruct an opportunity portfolio to use it.
+
+#### C.40.OP:5.4 - Two cheap tests can depend on the same service
+
+**Example of preparing a shortlist.** A laboratory can use any of four tests to answer the same question. All meet the deadline when their required services are available. The laboratory can keep all four ready. It wants the shortest list that still lets it run a cheapest available test on each job. Keeping tests ready has a separate cost. For this comparison take the following fees per run as fixed.
+
+| Test | Required external service | Fee |
+| --- | --- | ---: |
+| A | X | 2 |
+| B | X | 3 |
+| C | Y | 4 |
+| D | Neither | 5 |
+
+**Under the first agreement** at most one service can be down. The laboratory knows the status of both services before choosing. Keeping the two cheapest tests would leave it with no test when X fails. Work from the dependencies instead. With both services, A wins. B always needs X, so A beats it whenever B is available. Both cheaper rivals of C need X. When X fails, Y must still be available and C wins. No single failure disables both A and C. That rules out D for this purpose even though neither A nor C can always replace D. Keep A and C. Those two winning cases require both.
+
+**Change the promise.** Suppose the laboratory only has to keep its worst fee as low as possible. It cannot guarantee less than 4 when X fails. Keeping B and C limits the fee to 4. Choosing B whenever X works costs an extra unit compared with A. Meeting a limit on the worst case can leave a saving unrealized on individual jobs.
+
+**Return to the original promise and change the possible losses.** Both services can now fail together. A and C still win their old cases. The reason for excluding D has gone. D alone can handle the joint failure. Keeping A, C and D suffices if the laboratory can still tell the cases apart.
+
+**Now check the information supplied with the tests.** Under the first agreement the laboratory could have chosen from a notice about X alone. Suppose that notice is all the selection program can use before it must decide. Under the new agreement a report that X is down leaves two cases. If Y works, choose C. If Y is down, choose D. Restoring D to the catalogue solves only part of the problem. Arrange to learn whether Y works before committing to a test when X is down. Verify that the laboratory can still run D. If a separate service approves requests, check that the program offers D and that the service accepts it when both X and Y fail. If one step blocks D, check the other separately, revise each step that blocks it and retest the original cases too (C.40 §4.2.1).
+
+**Back to retention.** Give the next developer the reason an alternative could be left out and the limits of that reason. When those limits change, recover the relevant alternative, the means of using it and the means of recognizing when to use it. Ask who will learn of the change while there is still time to restore the option. Reconsider the retained set under §4.6. To establish actual use, trace a particular proposal to the decision that relied on it (E.18.NET §4.7, FPF.Reference §6).
 

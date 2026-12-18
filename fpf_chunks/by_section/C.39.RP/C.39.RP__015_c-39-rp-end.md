@@ -6,12 +6,12 @@ section_id: "C.39.RP:End"
 section_title: "C.39.RP:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__015_c-39-rp-end.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:End — C.39.RP:End"
-line_start: 91780
-line_end: 91781
+line_start: 93067
+line_end: 93068
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

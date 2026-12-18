@@ -6,12 +6,12 @@ section_id: "A.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:4 — Solution"
-line_start: 8143
-line_end: 8362
+line_start: 8493
+line_end: 8716
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -94,6 +94,8 @@ One predicate value is identified by the ordered candidate and required system-r
 
 Current assignments and any required A.2.5 state occurrences are inputs to the receiving check. They are not participants of the relation among kinds. Establish classification, assignment, capability, authorization, gate outcomes, and Work under their direct patterns as the receiving use requires them.
 
+**Can you use the result of one substitution in another?** Read the next condition. Does it require an assignment to the intermediate kind, or will it accept satisfaction of the earlier admission requirement? Substitution gives you the latter. Follow the chain only where each next rule accepts what you have established for this candidate, job and time. When several chains could qualify a replacement, identify their shared conditions before deciding which facts to recheck (B.5.RR §4.3.1).
+
 #### A.2.7:4.3 - Incompatibility
 
 Use the incompatibility family when assignments to two system-role kinds cannot be jointly admitted under one rule.
@@ -170,6 +172,8 @@ RelationSignature:
 The predicate is identified by the order-insensitive set, joint-admission and holder-allocation rule, applicability, and only meaning-changing semantic-basis editions. The predicate states which assignments may have the same holder, which require distinct holders, and how the receiving window is tested.
 
 Current assignments and the receiving window remain inputs to the later check. The bundle specifies a joint condition over distinct system-role kinds. Repeating the same kind in a set cannot express a requirement for two independent holders. Establish their number, assignments and independence under the receiving rule. Use the applicable direct pattern when assignment, team, or Work identity is needed. A list of labels without a joint-admission and allocation rule is not a bundle relation.
+
+To find an allocation, start from all the contributions required together. For each, identify who could supply it and when. If a substitute qualifies for two contributions, can the same holder supply both? If each contribution needs one available performer for one period and each such slot can serve only one contribution, try reallocating the holders (C.32.MWA.PP §4.7.1). First check whether you can decide eligibility for each pairing separately. Where one appointment changes who may take another, fix that appointment and compare complete allocations for the different choices.
 
 #### A.2.7:4.6 - Occurrence Identity and Continuity
 

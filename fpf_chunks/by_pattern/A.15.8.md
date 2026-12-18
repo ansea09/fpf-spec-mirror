@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.8.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
-line_start: 33414
-line_end: 33750
+line_start: 34323
+line_end: 34661
 dependencies:
   - "A.1"
   - "A.10"
@@ -170,6 +170,7 @@ An arrangement remains ordinary prose unless another use needs a `U.Structure` a
 | --- | --- |
 | The performer recalls the intention on request but misses the occasion | Could the performer detect the event in time? If access was missing, arrange it. If the sign was available, try drawing attention to it where the choice is made. Check both missed occasions and responses to lookalikes. |
 | The occasion is noticed but the wrong decision comes to mind | Keep the occasion fixed and vary the prior decision. Give access to the source that distinguishes the cases. Check which version the performer actually uses. |
+| The performer recalls the right intention too early to act, then misses the opportunity | What can be prepared now? What will bring the remaining action back when it becomes possible? Keep the intended action and deadline fixed. Compare an early reminder alone with a reminder at the opening of the opportunity. If preparation needs the early reminder, keep it and vary the later one. |
 | The performer recalls the right decision and still misses the result | Check time, authority, available means and performance of the action. If notice came too late, find an earlier sign. |
 | The action repeats after completion | Compare a duplicate notice with a genuinely new occasion. Check how the performer learns which case has closed. |
 
@@ -350,6 +351,7 @@ Use these source contributions to identify relations and select probes while ret
 | Simons and colleagues, [components of prospective memory](https://doi.org/10.1016/j.neuropsychologia.2006.01.005) (2006), and [review of completed intentions](https://pmc.ncbi.nlm.nih.gov/articles/PMC7007322/) (2020) | Noticing an occasion, recalling the intended action and ceasing to respond after completion can fail separately. | Try the occasion, a direct question and a repeat after completion. | Human task results inform probe design. The relevant mechanism needs its own evidence. |
 | [LongMemEval](https://arxiv.org/abs/2410.10813) (2025) and [TriggerBench](https://aclanthology.org/2026.emnlp-main.1319/) (2026) | Distinguish answering about prior interactions, accounting for updates and noticing a reason to act without a direct request. | Test both missed and unnecessary interventions with the actual agent, context and tools. | Report the configuration and task tested. |
 | Bei and colleagues, [PRO-MEMORY §4.4](https://arxiv.org/pdf/2611.05731#page=7) and Liu and Gabriel, [PM-Bench Tables 2–3](https://arxiv.org/pdf/2607.12385#page=8) | Keeping an intention available, choosing evidence relevant to it, noticing changes and stopping repeat responses can affect performance separately. | Vary one aid at a time. Compare evidence at a similar reading cost. Test a missed event, a delay and a repeat after completion. | Use the actual purpose to decide when to stop. A response issued in a benchmark may leave the intended effect in the world outstanding. |
+| Peper and colleagues, [*Timing Matters*, Experiment 3](https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/1/5089/files/2026/10/Peper-et-al.-under-review-Timing-Matters.pdf#page=32), manuscript | In the block with assigned reminders, participants did better than without reminders when cued at the opportunity or six seconds before it. The study found no such improvement with a thirty-second lead. | Check what the performer still needs to remember between early preparation and action (§4.2.1). | These timings belong to the laboratory task. The result leaves open what explains any particular omission and when to prompt another performer. |
 | [From Plan to Action, §§5.1.1 and 5.3.2](https://arxiv.org/pdf/2604.12147#page=6) and [PM-Bench, prompt details](https://arxiv.org/pdf/2607.12385#page=19) | Omitting a step, repeating the standard plan and prompting an agent to check information sources are different interventions. | Compare plan content, repetition and the occasion for checking separately. | The effect of repeating an incomplete plan cannot be inferred from a comparison involving repetition of the full plan. |
 | [Spillover effects of reminder nudges](https://pmc.ncbi.nlm.nih.gov/articles/PMC11046690/), [output monitoring](https://pubmed.ncbi.nlm.nih.gov/43046687/) and [learning after offloading](https://pubmed.ncbi.nlm.nih.gov/42241083/) | In human studies, gains on prompted actions could coexist with losses elsewhere, repeated responses or poorer subsequent unaided performance. | Compare all three outcomes when they matter to the work. | Test the particular people, agents and tools involved. These studies give no estimate for an AI agent. |
 | [Smith and colleagues on spatial transitions](https://pmc.ncbi.nlm.nih.gov/articles/PMC5290035/) and [Speer and Zacks on narrative time shifts](https://bpb-us-w2.wpmucdn.com/sites.wustl.edu/dist/e/952/files/2017/09/speermemlang05-20ut2xs.pdf) | People can anticipate an occasion in a familiar sequence. A time shift can cue a new episode in reading. | Test which earlier facts remain available at the boundary and which intention, if any, comes to mind. | Slower reading alone cannot establish forgetting. Neither study tests shifts between engineering questions. |

@@ -6,12 +6,12 @@ section_id: "C.39.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:4 — Solution"
-line_start: 92096
-line_end: 92173
+line_start: 93383
+line_end: 93523
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -85,6 +85,69 @@ Its EntityOfConcern is the architecture question or proposed set being considere
 A changed ClaimGraph, EntityOfConcern, or effective ReferenceScheme changes episteme identity under C.2.1; any continuity between results needs a meaningful basis.
 
 The profile/language episteme, a description of one Method, a selected structure, a continuation judgement, a next-action decision, a WorkPlan, performed Work, and evidence retain their separate identities. One result may cite another; that does not merge their subjects or claims.
+
+##### C.39.MC:4.4.1 - When should I go on checking a method I have already ruled out?
+
+A method has failed a requirement. If every requirement must be met, that settles today's choice about this method. What if another developer must reconsider the method after a change, by which time the evidence will be gone? **Which changes could remove every reason you have found for ruling it out?** The answer can tell you when to stop testing and what to pass on.
+
+Start with the changes the developer needs to handle. Which earlier findings could each change overturn together? Consider two possible histories with the same report. Could the developer receive the same new evidence in both, including anything available from other sources, yet have to reach different verdicts (C.29.1 §4.4)? If so, obtain a finding that distinguishes the histories while you can or arrange to recover it. Repeating an inexpensive check later may cost less. Allow time for it and honour any requirement to perform a particular check (C.11.DUA §4.2).
+
+**When every check must pass.** Suppose you want to decide which candidates qualify now and after any one of several possible revisions. Each candidate faces a fixed set of checks. Each would give a definite answer today and running one leaves the others unchanged. For each revision you know which checks will get fresh answers in time for the new decision. The other findings will still hold.
+
+1. List the possible revisions, including leaving everything unchanged. Work on one candidate at a time.
+2. Pick a check you have yet to consider. Would any revision still on the list keep today's result for this check? If none would, skip it. Otherwise use the result if you already know it or run the check. If it fails, cross out every revision that would keep that failure. If it passes, keep the list as it is.
+3. Stop when you have considered all the checks, the list is empty or every revision still on it will supply fresh answers for all the checks left to consider. Otherwise repeat step 2. Tell the developer which revisions remain, even when the answer is “none”. For any revision still on the list the candidate qualifies exactly when all the fresh answers are favourable. If leaving everything unchanged remains on the list, the candidate qualifies today.
+
+Why can you stop? Each revision you crossed out leaves at least one failure. At the stopping point, every finding that a remaining revision would keep is known to be favourable. This lets you skip a check that every remaining revision would replace. If you cannot get a needed finding, keep the verdict open unless another finding settles it. Section 4.5 treats unknown results and errors when you model the alternatives explicitly.
+
+**Example of a change in one requirement.** A team is selecting measurement methods to try. Each must fit the allotted time, run on the available equipment and meet the accuracy requirement. The team can inspect the candidates today. Tomorrow it may replace any one of those three tests and will have fresh results for that test alone.
+
+Two methods take too long. One might still qualify if the team gets more time. For that method, find out whether it passes the other two tests. Suppose the second method also needs equipment the team lacks. You can stop checking it after the second failure. No change to one test could remove both failures.
+
+**How much does the developer need to know?** Five different messages suffice. Say that all tests passed, name the only test that failed or say that at least two failed. There are three possible names.
+
+Could fewer messages suffice? Suppose all combinations of results are possible and the developer has no other information about today's results or verdict. Suppose also that for each test there is a replacement under which every candidate would pass that test. Try merging two messages. Today's verdict separates a pass from any failure. To tell two different single failures apart, replace one of the failed tests with its easier version. Only the candidate that failed that test now qualifies. The same change distinguishes that single failure from several failures. Any record that lets the developer decide correctly in every case must preserve all five distinctions.
+
+**Change what one revision can do.** Suppose the only possible revision replaces the equipment and changes the time allowance together. The new tests will settle both questions. The accuracy requirement and the measured accuracy are unaffected. After a failure on time, the team can skip the old equipment test. It still needs the accuracy result if the new tests could both pass. If it had already found failures on both time and equipment, stopping there would lose the answer about accuracy. One change to a source can affect several findings.
+
+**What if the instrument always stops at the first failure?** You may still be able to change the order of the checks. Work back from each later verdict. Which checks must all pass for the candidate to qualify? Which of them might the instrument never reach? This can change what you ask a supplier to provide before you lose access (A.1.STM §5.4).
+
+Suppose you must choose all the orders before seeing any results. Each run tests the same candidate and reports the first failed check or that all passed. Neither repetition nor order affects a check's answer. The next developer will know the orders and have only those reports about the old tests.
+
+For each possible revision, take the set of checks whose old results it will keep. Include the unchanged requirements if you also need today's verdict. Can you guarantee an answer about whether the candidate passed every check in the set?
+
+* In each order, mark the checks from the beginning up to the first check outside the set. Leave that check and all later ones unmarked. If all checks in the order belong to the set, mark them all.
+* Look across the orders. If every required check has at least one mark, the reports suffice. A reported failure within the set settles the answer. Otherwise every marked check must have passed. Any earlier failure that could have hidden it would itself have been a failure within the set.
+
+For the rest of the revised decision, obtain the results of any new or changed checks. For example, knowing that a measurement exceeded 10 does not settle whether it exceeded 20. The original reading may do so.
+
+**When is a mark necessary?** If a required check has no mark in any order, try this test. Suppose all combinations of old results are possible. Let every check outside the set fail and every check inside it pass. Now change just that unmarked check to a failure. Every run containing it stops before reaching it. The reports are identical, yet the candidate passes the retained checks in only one case. This defeats the guarantee. An actual report may still settle the question. If the results constrain one another or the developer will have other evidence, try to construct two histories that fit those conditions before calling for more tests.
+
+**How to devise the orders.** For each check missing a mark across all orders, find what could stop the run before you reach it. Can you put the required check ahead of every check outside the set in one of the runs? If you move a check, test the other sets again.
+
+Suppose, for example, you must allow the developer to drop any one check. For each run you must schedule all the checks, in any order you choose. Assume all combinations of results are possible. Take any two checks. Either may be dropped, so you need a run with the first ahead of the second and a run with the second ahead of the first. Choose any order of all the checks and reverse it for a second run. This reverses every pair at once. Whichever check is dropped, each remaining check precedes it in one run. With two or more checks, one run cannot give that guarantee.
+
+The same design can fail if the developer can drop two checks together. For example, run A, B, C and C, B, A. A and C both fail. If both requirements are dropped, neither report reveals whether B passed. An extra run starting with B would settle that question.
+
+**For your own test service**, compare the cost and feasibility of more runs with those of changing the stopping rule or obtaining independent evidence. Supplying the orders lets you test execution. To assess the operator's ability to devise the orders, leave that choice open. To find out who made it, trace the choice to its source (A.15 §4, A.2.2 §2.1).
+
+**Back to development.** Decide what the next developer needs to recover. A verdict on a fixed proposal can leave out the very fault a designer would need to repair it. If revisions can follow one another, try the whole sequence. Two failures that no single revision could remove might disappear in successive revisions. When the developer has to produce new candidates, recover how the earlier search excluded them and what it would take to try them now (C.40 §4.2). Compare the cost of a longer examination now with the value of the later choice. Who can run the additional tests in time, who can retrieve the findings and who can act on them?
+
+**What if there are several ways to qualify?** A failure can eliminate one way and leave another open. When each way requires a set of passes, use B.5.RR §4.3.1 to find the minimal sufficient sets. Include every way the revised rule allows. For each possible revision, separate the checks whose results carry over from those that will get fresh answers. Assume definite results and that an extra pass can never disqualify the candidate.
+
+Can you stop testing today? Try the two extremes for the old checks whose results will carry over but are still unknown. First count them all as failures, then all as passes. In each calculation cross out every sufficient set containing a failure. Strike the known or assumed passes from the remaining sets, leaving the fresh checks in place. Remove duplicates and strict supersets. What remains in each calculation is a list of ways the fresh answers could suffice. One empty set guarantees qualification. No sets rules it out.
+
+If the two lists agree for every revision, including leaving everything unchanged, you can stop. For any given fresh answers, changing outstanding old failures to passes can only preserve or improve the verdict. Give the next developer the common list for each revision and the meaning of each check.
+
+If the lists differ for a revision, pick a set from the favourable calculation that contains no sufficient set from the unfavourable one. There must be such a set. Otherwise the same combinations would suffice both ways and the minimal lists would agree. Let exactly those fresh checks pass. The developer would get the same fresh answers and need different verdicts at the two extremes.
+
+**Which old check would matter?** If every combination of the unknown old results is possible with those fresh answers and all the other evidence, change the assumed old failures to passes one at a time. At the first change of verdict you have found a check that could decide the matter with the others held fixed. Obtain its actual result while you can and repeat the comparison.
+
+**When the results constrain one another**, go back to the possible histories at the start of §4.4.1. For each revision, group the histories that would give the developer the same report, fresh answers and other available evidence. Does every group have just one verdict? If so, show the developer how to recover it. Otherwise take two histories in one group with different verdicts. Obtain a finding that distinguishes them and repeat. If no such finding is available, identify the verdict that must stay open.
+
+**Example of choosing whether to keep testing.** A method qualifies if at least one of two machines is compatible with it and meets the time limit for that method. A trial has established compatibility with the first machine. Today one known timing result applies to both machines. If tomorrow's single replacement timing result applies to both machines, the remaining requirement is the same whether or not the second machine is compatible. You can skip its compatibility test. Now suppose tomorrow's test will give a separate timing result for each machine, even if compatibility remains unknown. If only the second is fast enough, the compatibility result you were about to discard will decide the verdict. Test the second machine today if you must cover that possibility and cannot recover the result later.
+
+**What if the next developer can change which cases count?** Ask what the test service can still observe before it excludes a case. Could the same observations on the admitted cases accompany a different outcome on the excluded one? If so, merely reordering the same observations leaves that difference hidden. If the service observes every outcome but can pass on only totals, there is another design choice. Work back from the groups the developer may need to assess. C.29.1 §4.4.1 shows how to construct the groups to count and when counting a case towards several totals changes what you can recover. F.12 §6.1 distinguishes reassessing those outcomes from changing the service itself.
 
 #### C.39.MC:4.5 - Open Formal CGUS Only for Its Own Use
 

@@ -6,12 +6,12 @@ section_id: "A.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__007_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:5 — Archetypal Grounding"
-line_start: 4915
-line_end: 5011
+line_start: 5241
+line_end: 5340
 dependencies:
   - "A.1"
   - "A.15"
@@ -39,7 +39,7 @@ keywords:
 
 #### A.2:5.1 - Reviewer Membership and a Non-Circular Subkind
 
-May this person count as a reviewer for this submission? Find what the journal requires the reviewer to be able to judge, then look for evidence that the person meets those conditions for this use. If the question is who was commissioned to review the submission, find the appointment instead. The JournalReview practice records one local kind under C.3. The source label locates the definition; the kind itself is recovered through its system-candidate domain, substantive-review condition, boundary probes, and continuity rule:
+Does this candidate qualify as a reviewer for this submission? Find what the journal requires the reviewer to be able to judge, then look for evidence that the candidate meets those conditions for this use. If the question is who was commissioned to review the submission, find the appointment instead. The JournalReview practice records one local kind under C.3. The source label locates the definition; the kind itself is recovered through its system-candidate domain, substantive-review condition, boundary probes, and continuity rule:
 
 ```text
 ReviewerSystemRole : U.Kind
@@ -49,8 +49,9 @@ ReviewerSystemRole : U.Kind
     can supply a substantive review judgment that meets the current
     JournalReview acceptance conditions
   intendedBoundary:
-    a system that applies those conditions is a member; a report or a
-    system that merely comments without applying them is not
+    the criterion turns on ability, the evidence for it and current fit.
+    A system known to be capable only of commenting falls short.
+    A report lies outside the candidate domain
   continuityRule:
     continue the kind only while that candidate range and distinction continue
 KindSignature@ReviewerSystemRole/e3:
@@ -77,6 +78,8 @@ J(Alice, ReviewerSystemRole, KindSignature@ReviewerSystemRole/e3, LaterSlice-18)
 ```
 
 The later result follows only from a known failed currentness or fit condition. Ending an assignment alone changes neither judgment because this signature does not use assignment as a feature. If a dependency is unavailable, the result is `unknown`.
+
+For example, suppose Alice was asked only for comments. The fact that she supplied only comments leaves open whether she could also judge the submission. Conversely, an accepted review in her name could contain a judgment supplied by a specialist. Check who had to make that judgment and what help the journal permits (A.2.2 §2.1).
 
 For `RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole`, first ask what qualifying as a robotics engineer requires under these two aligned definitions. If it requires every engineering qualification plus a robotics condition, the criteria themselves establish inclusion. For a question only about one closed roster, adequate records covering that roster can establish inclusion there, even when the definitions alone leave it open. Only after every defined true narrower judgment implies a true broader judgment may C.3.1 admit the relation. The proposed edge proves neither judgment. An independently obtaining robotics assignment also proves neither judgment unless the relevant signature explicitly uses it as a non-circular feature.
 
@@ -115,7 +118,7 @@ An engineering team uses RFC 9110 to design an HTTP service. For instance, the d
 3. The RFC's claim-bearing content is the source episteme in the direct source-use or external-rule relation selected by the design claim; any publication relation remains separate.
 4. In this hypothetical case, recover `DesignTeam-2` as the actual performer through A.13 with that same obtaining `DesignAssignment-1`, then let A.15.1 independently admit the dated design Work.
 
-   Suppose this Work was performed under `DesignAssignment-1`; F.6 afterward establishes that relation to this same assignment. F.6 identifies neither assignment nor performer, and failed attribution would leave the Work intact. The Work may separately produce a MethodDescription or SystemDescription only through the applicable production claim.
+   Suppose the team's design work fulfilled the request under `DesignAssignment-1`. Use F.6 to establish that connection. A failure to establish it leaves the Work intact if its independent grounds still hold. Recheck any ground the finding calls into question (F.6 §4.2). The Work may separately produce a MethodDescription or SystemDescription only through the applicable production claim.
 
 
 #### A.2:5.4 - The Same Label in Two Local Practices

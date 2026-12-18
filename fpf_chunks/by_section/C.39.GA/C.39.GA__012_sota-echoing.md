@@ -6,12 +6,12 @@ section_id: "C.39.GA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__012_sota-echoing.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:11 — SoTA-Echoing"
-line_start: 90551
-line_end: 90554
+line_start: 91838
+line_end: 91841
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

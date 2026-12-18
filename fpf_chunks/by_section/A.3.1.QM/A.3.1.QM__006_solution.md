@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:4 — Solution"
-line_start: 10865
-line_end: 10903
+line_start: 11330
+line_end: 11372
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -31,6 +31,10 @@ A.3.1 establishes the identity of a Method. Use that result to judge its contrib
 
 For example, a review can give good grounds for withholding a result that the project hoped to deliver. To rely on the review for both acceptance and refusal, check what lets the reviewer tell a satisfactory result from one with a consequential defect. Try a result that meets the acceptance criteria as well as one with the defect. Otherwise a procedure that always returns a refusal could pass your test. If the sole task is to decide this one disputed case, use the grounds that settle it.
 
+**Who supplied the choices?** A reviewer may correctly judge every proposal that arrives. To find out what that establishes, start from the work that called for a proposal. When did the need arise? Identify those occasions independently of the submissions. Could an occasion pass with nothing to check? Could every proposal be unsuitable even though a suitable answer exists? Follow the first such gap back to whoever was to generate the options or select which ones to show.
+
+If the contribution begins with a proposal, judge the check on the inputs it is meant to receive. Establish how the proposal will be supplied, even if the same performer prepared it earlier. If the contribution includes finding an answer, examine the work from the moment the need arises, while the choice of what to propose is still open. Establish how the performer can find a suitable option or tell when to stop. Where a replacement changes which inputs reach the performer, compare the new inputs with the ones the qualification covers (A.15:4). C.40:4.2.1 helps locate a change needed in generation or selection.
+
 **What does a missed result tell you to reconsider?** Locate the operation that needed the missing contribution. Compare what it needed with what the Method provides and what was available on this occasion. If even a correct performance with the stated support would leave the operation unable to proceed as intended, reconsider the Method for that use. If the plan depends on unavailable access or expertise, identify which arrangement that rules out. If you lack evidence about access, say what you still need to establish.
 
 Check the criterion itself when its verdict conflicts with the intended use. Could a way of working pass the check yet leave the next operation unable to proceed? Could another serve the same purpose while failing the check? Revisit the assumption linking the criterion to the use (C.39.RQ). Apply the rules and agreements currently in force when deciding what the project can do now. Take a proposed change to those entitled to make it.
@@ -41,7 +45,7 @@ Several difficulties can occur together. Follow each finding to the decision it 
 
 1. **State the subject and status.** Name the identified Method or candidate account and cite the identity or account basis already available. Reject unlike support facts as qualification subjects.
 2. **Bound the use.** Name the receiving Work or result, the situations and time window, the decision at issue, the applicable criteria, which ones are binding and what variation they allow. Identify what would count as success for this contribution and for the work that relies on it.
-3. **Recover the individual contribution.** Name the input, result or preserved condition, procedure or invariant as far as known, applicability, and important source meaning. Do not credit the subject with another Method's result.
+3. **Recover the individual contribution.** Name the input, result or preserved condition, procedure or invariant as far as known, applicability, and important source meaning. Establish which choices come with the input and which the performer must make. Do not credit the subject with another Method's result.
 4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question.
 5. **Test local connections only.** Check an input/result handoff, schema correspondence, or adapter feasibility when it can be assessed independently of a whole synthesis. Record its scope and any known failure condition relevant to the receiving use.
 6. **Return the result.** An identified Method is qualified or not qualified for the bounded use. For a negative verdict, name the criterion that failed or the missing grounds for judging it. State which part of the Method or the proposed arrangement the finding concerns. A candidate account is retained or excluded *as an account*, with unresolved identification conditions unchanged. A local connection is supported, unsupported, or unresolved.

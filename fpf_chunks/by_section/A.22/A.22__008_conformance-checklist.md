@@ -6,12 +6,12 @@ section_id: "A.22:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:7 — Conformance Checklist"
-line_start: 42747
-line_end: 42766
+line_start: 43660
+line_end: 43679
 dependencies:
   - "A.1"
   - "A.1.1"

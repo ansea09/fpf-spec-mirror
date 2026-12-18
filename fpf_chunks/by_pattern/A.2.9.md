@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.9.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
-line_start: 9262
-line_end: 9700
+line_start: 9624
+line_end: 10066
 dependencies:
   - "A.10"
   - "A.13"
@@ -108,7 +108,7 @@ How can FPF represent communicative enactments so that:
 1. **Agency is explicit:** §4.1 and SA-C0/SA-C1 require the A.13 performer core, independent A.15.1 Work admission, and F.6 afterward only for a needed precise assignment-bound claim through the same obtaining assignment.
 2. **The act is locatable in time:** the act has an explicit Window (and thus freshness can be evaluated).
 3. **The act is locatable in meaning:** the act satisfies a type defined by an exact recognition-taxonomy episteme under an effective reference scheme; no generic bounded-context participant or Work judgement-context field substitutes for that basis, and `U.ClaimScope` remains only a claim-applicability object when a receiving claim needs one.
-4. **The act is auditable:** it has at least one declared utterance description, evidence carrier, or both when used for gate checks or governance.
+4. **When a judgement relies on the act, it must be auditable.** Identify the occurrence in its record and cite an applicable utterance description, evidence carrier or separately governed evidence relation (SA‑C4).
 5. **Institutional effects are linkable:** the act can institute or update commitments, system-role assignments, statuses, and other exact relations by reference only after each effect's direct obtaining conditions hold.
 6. **Ambiguity is handled pragmatically:** the model supports multi-function and multi-party communication without requiring full linguistic pragmatics.
 7. **Receiving use stays affordable:** a practitioner can name who should understand or do what, judge the available evidence, and repair the smallest blocker or stop without first constructing a complete occurrence record.
@@ -136,6 +136,8 @@ For example, a museum registrar can approve a loan before the conservator has cl
 **Did the recipient get the rule from this message?** First decide whether that matters. A correct instruction for one job can suffice. If the recipient must adapt the method, try to find two plausible rules that give the same instruction here. What change in the job would make those rules call for different actions? Can the recipient tell from the message which rule to use and why? Which choice did the recipient still have to make? Try the changed job with the help that will be available then.
 
 To find out where the recipient got the rule, go back to the first choice it could have changed. Recover the message as it reached the recipient then, what the recipient already knew and what they used. The recipient might have applied a supplied rule, recognized a use for a familiar rule or devised one from the facts. A later success can leave all three accounts open. The same holds when you return to your own notes (A.15.8:4.2.1). If the question concerns a reusable method, use A.3.1.DR for a method proposed in documentation and A.3.1.MR for what the evidence of performance supports. C.39:4.3.4 and C.40:4.2 show how to investigate the first new proposal.
+
+**What if an instruction changes while work continues?** Establish when the change took effect, when the performer could have learned of it and what reached the performer before the last opportunity to act (C.27.RTA). If notice could arrive late, can the performer still act in a way that meets every version that could be in force? If the choice depends on which version applies, can the performer find out and respond in time? If neither is possible, reconsider the work or the rule for when changes take effect. To assess a reminder, include occasions when none came. Did the recipient already intend to check, did they remember what to check, and did the check still leave time to respond (C.44)?
 
 Repair the smallest thing that blocks the stated use—for example, wording, representation, prerequisites, medium, interaction, or a future receiving use—or stop. Judge earlier communicative Work against the use stated for that occurrence. A revised use applies to later communication or to a separately named reevaluation; it does not turn the earlier response into achievement of the earlier declared use. Authority, consent, permission, and ethical or institutional admissibility remain separate questions.
 
@@ -275,7 +277,7 @@ A **`SpeechActRef`** resolves to one actual Work individual admitted as `SA : U.
 
 #### A.2.9:4.4 — Separation rules with `U.Commitment`, `GrantedPermissionRelation@Context`, and `U.PromiseContent` (normative)
 
-1. **Instituting an enduring deontic relation.** A speech-act occurrence may be the actual instituting basis for one `U.Commitment` or `GrantedPermissionRelation@Context` only under an exact current constitutive policy or rule and the effect pattern's satisfied direct predicate. The enduring relation is separately identified. To state an instituted effect in `SpeechActRecord`, cite its already obtaining occurrence in `institutes.commitments` or `institutes.permissions`; quoted duty or permission wording alone does not establish that effect.
+1. **Instituting an enduring deontic relation.** An act can contribute to several effects. For each proposed `U.Commitment` or `GrantedPermissionRelation@Context`, establish whether the exact current constitutive rule accepts that act alone or requires other acts with it. Establish the direct predicate and identity of each enduring relation separately. To state an instituted effect in `SpeechActRecord`, cite its already obtaining occurrence in `institutes.commitments` or `institutes.permissions`; quoted duty or permission wording alone does not establish that effect.
 
 2. **Promise content and the act of offering it.**
    `U.PromiseContent` is the promised-outcome statement. A speech act may offer or issue that promise; any resulting commitment references the separate promise-content episteme.
@@ -355,14 +357,16 @@ If an audit becomes necessary later, assess the earlier communication specifical
 * `institutingSpeechActRef = SA-Approve-4711`;
 * `grantorSystemRoleAssignmentRef = U.RelationRef(CAB_Chair_A_ApproverAssignment_2026)`;
 * `grantValidityPolicyRef = EpistemeRef(ChangeControlGrantPolicy_v3)` under `ChangeControlReferenceScheme_2026`; the separately cited `ChangeControlApprovalPolicy_v3` supplies the act-to-grant instituting rule;
-* scope, revocation stance, and validity interval `[2026-06-12T10:04Z, 2026-06-19T10:04Z]` are explicit.
+* the grant covers deployment of change 4711 under `OpsBotDeployerAssignment-CD_Pipeline_v7` during `[2026-06-12T10:04Z, 2026-06-19T10:04Z]`. In this example the policy makes revocation effective on receipt by the deployment service. No revocation has taken effect at the time of the check.
 
 The one-minute speech-act interval and seven-day grant interval are different facts even though the latter begins when the former ends.
 
 
 The utterance is about `ChangeRequestId(4711)`; its policy-selected target and demonstrated effect are the separately obtaining grant. Nothing here claims that the change-request entity itself changed.
 
-Gate predicate `A-Gate-Deploy-4711` may check `exists SpeechAct(type=Approval, utteranceSubjectRefs includes ChangeRequestId(4711), actualPerformerSystemRef=CAB_Chair_A, performedUnderAssignmentRef=PerformedUnderApprovalAssignment-4711, within 90d)`, consume the current grant, and apply other prerequisites; passing the gate neither institutes nor equals the grant. No F.9 Bridge is needed merely because a pipeline consumes the result. A Bridge becomes current only if another receiving use translates or compares a different local meaning.
+For `A-Gate-Deploy-4711`, one possible test of the act is `exists SpeechAct(type=Approval, utteranceSubjectRefs includes ChangeRequestId(4711), actualPerformerSystemRef=CAB_Chair_A, performedUnderAssignmentRef=PerformedUnderApprovalAssignment-4711, within 90d)`. Apply all these conditions to the same occurrence. Verify that it instituted `PER-Deploy-4711` and that the grant covers the proposed deployment, assignment and interval. Apply the other prerequisites. Passing the gate does not issue the grant. No F.9 Bridge is needed merely because a pipeline consumes the result. A Bridge becomes current only if another receiving use translates or compares a different local meaning.
+
+**Example of changing the deployer.** Suppose a replacement pipeline has a different assignment and receives a copy of the ticket on 13 June. The chair's approval still meets the age test. The named beneficiary assignment differs, so this grant cannot authorize the replacement on that basis. Look for a grant covering the new assignment. If the policy instead granted permission by role kind, test the replacement's eligibility under that rule (A.2.8.PER §4.5). To establish who deployed the change, follow the actual Work.
 
 **Near misses.** A ticket row alone is a carrier-backed claim, not the act. `ChangeApprovalProcedure_v3` is a MethodDescription, not what the act enacts. A current approver assignment does not prove that approval Work occurred. Without the exact current policies, the occurrence remains communicative Work but establishes no grant.
 

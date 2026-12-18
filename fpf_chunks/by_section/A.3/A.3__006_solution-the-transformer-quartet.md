@@ -6,12 +6,12 @@ section_id: "A.3:5"
 section_title: "Solution — The Transformer Quartet"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3/A.3__006_solution-the-transformer-quartet.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
   - "A.3:5 — Solution — The Transformer Quartet"
-line_start: 9738
-line_end: 9794
+line_start: 10104
+line_end: 10164
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -79,6 +79,10 @@ For work on oneself, use the A.12 reflexive split only after two distinct intern
 #### A.3:5.5 - Evidence Graph Referring
 
 An assertion or description episteme about one Work occurrence makes recoverable the enacted Method and the A.13 basis of the System or Systems to which it attributes the performance. An account that identifies the service performing the Work can leave members’ contributions unresolved. Cite an obtaining F.6 relation for a claimed assignment-bound attribution and a MethodDescription edition only when the receiving use depends on it. Logs, observations, provenance, evidence, and their carriers remain separately related under their direct owners; neither the assertion nor a carrier or output produced by the performer is the Work occurrence or self-certifying evidence for it or its effects.
+
+**Who chose how to do it?** Could the same performer have done the same work if someone else had already chosen the method? Find out which alternatives each participant could distinguish at the time and whose choice determined how the work was done (A.15 §4). Even when working alone, you can follow an instruction you wrote earlier. When did you choose the method? Did you reconsider it this time? A later account can explain why the choice works without showing what prompted it.
+
+If several ways of working would explain the same observations, use A.3.1.MR §4.2 to find what could tell them apart. If the way is known and the question is who devised it, look earlier. Who devised the rule for generating alternatives? Who decided which ones to test? Which proposals could never reach the recorded comparison? Use C.40 §4.2.1 when you need to change that selection.
 
 #### A.3:5.6 - Didactic dictionary
 

@@ -6,12 +6,12 @@ section_id: "A.6.B:8"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__010_archetypal-grounding-tell-show-show.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:8 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 15670
-line_end: 16065
+line_start: 16528
+line_end: 16925
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -122,7 +122,7 @@ For the receiving question established in §4.4, recover the meaning of a bounda
 
 Use this procedure to recover and express the claims selected through §4.4. The permission-word branch below supplies the detailed distinctions when permissive wording matters to that answer.
 
-**Step 1 — Atomize.** Split mixed prose into atomic claims; each must classify to exactly one quadrant.
+**Step 1 — Atomize.** Split mixed prose into atomic claims. Classify each in exactly one quadrant. Keep alternatives within a single duty together (§4.2).
 
 **Step 2 — Classify (L/A/D/E).**
 
@@ -248,7 +248,7 @@ For interval `Γ_time = [t1..t2]` under conditions pinned to `A-API-01` and usin
 
 This connects the value to the conditions under which the reader can interpret it. The endpoint declaration and duty bearers do not change this bounded measurement answer. If the reader asks about another region or sampling method, return to the applicability of **A-API-01** and the basis of the corresponding evaluation.
 
-**Changed question: explain the service assurance arrangement.** The reader now needs the interface being covered, who owes the latency performance, who must publish incident notes and how the supporting evidence remains available. The author recovers the declared interface and the separately obtaining commitments. Those premises select the following additional claims; their inclusion follows the new question:
+**A wider question about the same service.** Which interface does the undertaking cover? Who owes the latency performance and who must publish incident notes? Could the auditor count on access to the evidence throughout the audit window? For this question, suppose the author recovers the following interface declaration and commitments.
 
 **L-API-02 (Interface signature).**
 The API endpoints and parameters are as declared (including parameter passing discipline / units).
@@ -272,8 +272,8 @@ For that assurance question, the author uses §6 to connect the declared conditi
 
 * **A-API-01** is “the predicate”.
 * **D-API-01 → A-API-01** states the commitment under the gate or envelope.
-* **E-API-01 → A-API-01** binds adjudication (carriers used to decide the gate or commitment).
-* **D-API-03 → E-API-01** expresses retention and exposure obligations for those carriers.
+* **E-API-01 → A-API-01** identifies the operating conditions under which the evidence was obtained. The auditor can compare them with the entry rule and use the evidence to assess the latency duty.
+* **D-API-03 → E-API-01** identifies the carriers that `TelemetryOperations-A` must retain or make available for the audit window.
 
 ###### A.6.B:8.4.3.4 - Readable recomposition
 
@@ -285,13 +285,15 @@ The broader assurance question uses the following selection. The earlier measure
 * `L-API-01` defines p95 latency computation.
 * `A-API-01` specifies when the latency claim is admissible.
 * `D-API-01` states the commitment under that envelope.
-* `E-API-01` lists adjudicable carriers and conditions used to adjudicate `A-API-01`.
+* `E-API-01` identifies the evidence and conditions for checking whether `A-API-01` held.
 * `D-API-02` states the operational incident-note duties.
-* `D-API-03` states the retention and exposure duties for carriers in `E-API-01`.
+* Under `D-API-03`, `TelemetryOperations-A` must retain or expose the carriers in `E-API-01` for the audit window.
 * `E-API-02` reports observed performance under `A-API-01` for `Γ_time=[t1..t2]`.
 
 **Plain recomposition (one paragraph, readable):**
-“For the API endpoints and parameters declared in **L-API-02**, the latency target uses the p95 definition in **L-API-01**, and the mechanism admits its evaluation only under operating envelope **A-API-01**. `ServiceOperations-A` has the latency duty stated in **D-API-01**. Adjudication uses the telemetry carriers listed in **E-API-01**; `TelemetryOperations-A` has the retention duty in **D-API-03**, and `SRE-A` has the incident-note duty in **D-API-02**. Under that envelope, the observed p95 over `Γ_time=[t1..t2]` was `173ms` (**E-API-02**).”
+“For the API endpoints and parameters in **L-API-02**, the latency target uses the p95 definition in **L-API-01**. The mechanism admits evaluation only under the operating conditions in **A-API-01**. Under those conditions `ServiceOperations-A` must keep p95 latency below `200ms` (**D-API-01**). `SRE-A` must publish incident notes for violations of **D-API-01** and avoid claiming compliance outside **A-API-01** (**D-API-02**). To assess compliance, use the records listed in **E-API-01**. `TelemetryOperations-A` must retain those records or make them available for the audit window (**D-API-03**). Under those operating conditions the observed p95 over `Γ_time=[t1..t2]` was `173ms` (**E-API-02**).”
+
+**Can the auditor count on access?** Suppose `TelemetryOperations-A` keeps the records throughout the audit window and makes none available to the auditor. That would satisfy **D-API-03**. Writing “retain **and** provide access” would turn this performance into a violation. Writing just “retain” would rule out the other way of meeting the terms. To establish a duty to give the auditor timely access, find the term that requires it and who bears that duty. For the audit itself, which records could the auditor retrieve in time? Which did the auditor use?
 
 ##### A.6.B:8.4.4 - Example 2 — Mechanical engineering (fit / coaxiality)
 
@@ -331,7 +333,7 @@ The resulting account states: “For lot `L123` during `[t1..t2]`, the evaluatio
 
 If the datum scheme changes, the author reopens the interpretation and fitness of the measurement for that scheme. The earlier finding retains its stated datum and conditions.
 
-**Further question: explain the production and evidence duties.** A reader arranging release and later reliance also needs to know who is bound to maintain the process envelope and retain its evidence. Recovering the separately obtaining commitments supplies these additional claims:
+**Further question about release and later use of the evidence.** Who must maintain the process conditions? What must happen to the measurement records? Suppose the author establishes the following commitments.
 
 **D-FIT-01 (Duty).**
 Admitted production-engineering system `ProcessEngineer-A` is the duty bearer of separately obtaining `ProcessEnvelopeCommitment-FIT-01 : U.Commitment`; it SHALL ensure `A-FIT-01` holds for the production lot and SHALL not release the lot for use when `A-FIT-01` is false.
@@ -350,11 +352,11 @@ For this broader question the author connects the definition, admissibility, dut
 * Meaning of coaxiality: `L-FIT-01`.
 * Boundary arity and participants: `L-FIT-02`.
 * When the claim is admissible: `A-FIT-01`.
-* Who has the process-envelope duty: `ProcessEngineer-A` under `D-FIT-01`.
-* What we observe and keep as carriers: `E-FIT-01` and measured outcome `E-FIT-02` (with retention duty `D-FIT-02`).
+* `ProcessEngineer-A` must ensure that `A-FIT-01` holds and withhold release if it fails (`D-FIT-01`).
+* `E-FIT-01` identifies the evidence for the observation in `E-FIT-02`. `QualityEngineer-A` must retain or expose the records (`D-FIT-02`).
 
 **Plain paragraph:**
-“In this expanded case, ‘ensures coaxiality’ is made precise by fixing the definition and datum scheme (**L-FIT-01**) and by making the boundary participants explicit (**L-FIT-02**). The mechanism admits this coaxiality evaluation only under the declared manufacturing and assembly envelope (**A-FIT-01**). `ProcessEngineer-A` has the process-envelope duty stated in **D-FIT-01**. `QualityEngineer-A` has the evidence-retention duty in **D-FIT-02**. Compliance is adjudicated using the measurement and process carriers listed in **E-FIT-01**; for lot `L123` over `Γ_time=[t1..t2]`, the observed coaxiality was within tolerance **E-FIT-02**.”
+“Interpret the coaxiality requirement using the definition and datum in **L-FIT-01** for the boundary described in **L-FIT-02**. The evaluation is admissible only under the manufacturing and assembly conditions in **A-FIT-01**. `ProcessEngineer-A` must ensure those conditions hold and withhold release if they fail (**D-FIT-01**). For lot `L123` over `Γ_time=[t1..t2]`, the evaluation found coaxiality within tolerance (**E-FIT-02**). `QualityEngineer-A` must retain the measurement and process records used for that finding (**E-FIT-01**) or make them available (**D-FIT-02**).”
 
 ##### A.6.B:8.4.5 - Example 3 — Management (project “approved or aligned”)
 
@@ -399,17 +401,17 @@ The answer is: “At snapshot `t`, the project-entry decision is `pass`, allowin
 
 A changed budget check returns the reader to the affected admission decision. The definition of sponsor approval remains usable.
 
-**Explain the wider arrangement when requested.** Adding **D-PRJ-01** answers who has the project-entry and registry-maintenance duties. The following recomposition addresses that wider question:
+**Explain the wider arrangement when requested.** To find out what the coordinator owes concerning initiation, the registry and the evidence, include **D-PRJ-01**.
 
 **Tech bundle:**
 
 * The required sponsor approval is defined by `L-PRJ-01`; risk review, budget and staffing remain separate prerequisites.
 * “May start execution” is a gate predicate: `A-PRJ-01`.
-* `ProjectCoordinator-A`'s project-entry duty: `D-PRJ-01`.
+* `D-PRJ-01` covers initiation by `ProjectCoordinator-A`, upkeep of the registry and retention or exposure of the evidence in `E-PRJ-02`.
 * The A.21 gate result is `E-PRJ-01`; its bounded A.10 evidence support is `E-PRJ-02`.
 
 **Plain paragraph:**
-“In this expanded case, the required sponsor approval has the meaning defined in **L-PRJ-01**. Together with the separate risk-review, budget and staffing prerequisites, it supplies the inputs to the entry predicate **A-PRJ-01**. `ProjectCoordinator-A` has the project-entry and registry-maintenance duties stated in **D-PRJ-01**. At snapshot `t`, the current A.21 profile application maps every required check-application result to `pass`; **E-PRJ-01** records `decisionValue=pass` with the action consequence ‘start `StartExecution-P` within the stated window’, and **E-PRJ-02** supplies the evidence path for reliance on that result.”
+“The sponsor approval defined in **L-PRJ-01** and the separate risk, budget and staffing prerequisites determine whether **A-PRJ-01** holds. Under **D-PRJ-01**, `ProjectCoordinator-A` must keep the approval registry current, retain or make available the evidence in **E-PRJ-02** and refrain from starting execution unless **A-PRJ-01** holds. At snapshot `t`, the current A.21 profile mapped every required check result to `pass`. **E-PRJ-01** records the decision to allow `StartExecution-P` within the stated window. **E-PRJ-02** supplies the evidence for relying on that decision.”
 
 ###### A.6.B:8.4.5.4 - Filled permission case (each sentence classified)
 

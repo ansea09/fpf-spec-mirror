@@ -6,12 +6,12 @@ section_id: "A.3.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__003_problem.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:2 — Problem"
-line_start: 9952
-line_end: 9963
+line_start: 10329
+line_end: 10340
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -27,8 +27,10 @@ dependencies:
   - "B.1.5"
   - "C.2.1"
   - "C.2.P.DR"
+  - "C.29.1"
   - "C.3.1"
   - "C.3.2"
+  - "C.39"
   - "E.18"
   - "E.18.1"
   - "E.20"
@@ -41,7 +43,7 @@ keywords:
 
 When the reusable way of doing remains unclear, method-like wording can hide different claims:
 
-1. **Description as method.** A SOP, code repository, proof script, BPMN diagram, SQL query, solver model, or protocol is treated as the method itself.
+1. **Description as method.** An SOP, code repository, proof script, BPMN diagram, SQL query, solver model, or protocol is treated as the method itself.
 2. **Plan or run as method.** A calendar plan, access plan, run log, telemetry trace, or work-result record is called the method.
 3. **Mechanism or formal substrate as method.** A mathematical object, formal substrate, mechanism declaration, causal model, or control structure is used as if it already selected the way of doing work.
 4. **System-role or capability leakage.** The identities of particular performers, their permissions, their system-role assignments, or their capability assessments are baked into the Method instead of remaining with their direct classification, assignment, authority, capability, or gate patterns.

@@ -6,12 +6,12 @@ section_id: "A.2.3:8"
 section_title: "Promise-content use, delivery, evaluation, and evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__011_promise-content-use-delivery-evaluation-and-evidence.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:8 — Promise-content use, delivery, evaluation, and evidence"
-line_start: 6266
-line_end: 6334
+line_start: 6599
+line_end: 6669
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -87,6 +87,8 @@ Expose a relation-occurrence reference only when a downstream relation or claim 
 Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, match each to any qualifying delivery by its deadline, and retain eligible requests without qualifying Work in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
 
 For example, suppose the complete request register shows ten eligible requests due this week. The job register covers the same period and shows nine jobs, each for a different request. Eight met their deadlines, one was late and the tenth request received no work by its deadline. Eight of ten met the request promise. Eight of the nine performed jobs were timely. Choose the population that answers the consumer’s question. With incomplete records, use the possible totals consistent with the evidence. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
+
+**When the provider changes its admission check**, find the event that makes a response due. Does it occur before the check, on admission or later? If an attempted submission counts, trace it from the sender’s side through the check. If the promise covers only admitted requests, establish which were admitted and check any separate undertaking to keep access open. To evaluate a change using the records you can obtain, see F.12 §6.1.
 
 * **Accepted units:** Compute `delivered(SC, T)` for the units and period selected under §4.1.2. With delivery Work as the unit and the default rule, `delivered(SC, T) = |W✓(SC, T)|`. Suppose instead that an agreement counts each of three rooms available at 18:00. If two were available and the third was closed, the count is two, even on a day with no delivery Work. Two observations of one room still establish one room under this rule.
 * **Nonfulfilment among performed jobs:** for nonempty `W(SC,T)`, `rejectRate(SC, T) = 1 − |W✓(SC,T)| / |W(SC,T)|` for a binary criterion when both counts are known. If `partial` is possible, state how it counts. A missing judgment about a job leaves its individual outcome open. A complete tally may still establish the aggregate. When `W(SC,T)` is empty, declare a reporting rule before returning a value; this formula has a zero denominator.

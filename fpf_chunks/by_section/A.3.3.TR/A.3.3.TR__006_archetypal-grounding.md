@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:5 — Archetypal Grounding"
-line_start: 13273
-line_end: 13334
+line_start: 13930
+line_end: 14005
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -86,4 +86,18 @@ Start at T=19, OFF. The requested result is temperature and mode at 1.5 minutes.
 At minute 2, the upper-threshold event switches to OFF; the next segment uses T(t)=20-(t-2). This continuation follows from retaining the mode and restarting the evolution after each event.
 
 Keeping the initial OFF law through the whole first interval would give 17.5 degrees. Checking the switch only at the interval's end describes a controller that samples at those times, with different behavior from the supplied immediate-event model. A real controller's sampling or delay therefore belongs in its modeled timing.
+
+#### A.3.3.TR:5.5 - Example of a guarantee lost between readings
+
+Return to the dispatch question in A.3.3.CC §5.5. In each round exactly one of three stations A, B and C is busy. In each of two fixed rounds the dispatcher asks one station whether it is busy. Each reply gives the status in that round. Either reply can be missing in any history of the stations, but at least one arrives. The dispatcher knows by the second request whether the first reply arrived. The dispatcher has to send the job to one station in the second round, just after the second reply or its timeout. The selected station must be free then. Station status can change only between rounds. No station can be reserved. The dispatcher has only these observations.
+
+Suppose first that the same station stays busy. One reply suffices. Send the job to the reporting station if it is free and to either other station if it is busy.
+
+**Can we repair the rule by changing the order?** Now allow any station to be busy in the second round regardless of which one was busy in the first. Suppose the first reply arrives and the second is missing. For any first reply and any choice of the second station, each of the three stations could now be busy. Each destination fails in one of those histories. Even choosing the second request in response to the first reply cannot give the guarantee. The limit comes from the missing second reading together with the allowed change.
+
+**Could the earlier reply still suffice under another law of change?** Suppose the busy position advances one place in the cycle A, B, C, A between requests. Use the second reply if it arrives. If it is missing, take the station named in the first reply and move one place along the cycle. Its successor now has the status that the first station reported. This gives one current status, enough to choose a destination.
+
+**How would you choose the first station under a different transition rule?** Try each first station. For each status it could report, find all stations that could be busy in the second round. If the list includes all three, the second reply could be missing and no destination would be safe. Reject that first station whatever you planned to ask next. Otherwise choose a station outside the list when the second reply is missing. When the first reply is missing, the second must arrive. A current reply always suffices. This test assumes that asking leaves the stations unchanged.
+
+**Back to the transition rule.** To justify using the older reading, derive the condition required at the time of action from the earlier reading and the permitted changes. In this example the dispatcher can guarantee acceptance without identifying the busy station on every run. For an actual dispatch, trace which replies the dispatcher used and which command reached the station (A.3.3 §5.1).
 

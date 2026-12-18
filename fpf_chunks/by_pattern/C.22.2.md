@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.2.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.22.2 — ProblemCard"
-line_start: 67482
-line_end: 68187
+line_start: 68512
+line_end: 69217
 dependencies:
   - "A.10"
   - "A.15"

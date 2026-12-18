@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:4 — Solution"
-line_start: 10659
-line_end: 10709
+line_start: 11094
+line_end: 11160
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -24,17 +24,17 @@ keywords:
 
 F.0.1 supplies source-local meaning recovery; A.3.1.MR instead reconstructs a candidate reusable way from Work evidence. The documentary operation below retains what an author proposes, including the source's complete constructive scope where that is the requested result. It does not convert a documentary assertion into an observation of practice.
 
-Build a source-traceable dossier around the receiving decision. Recover each documentary contribution in its own source meaning, preserve unlike kinds, and prepare only the downstream subjects needed for the receiving decision.
+Build the dossier around the decision you face. In the simplest case a sentence with a reference to the source suffices. Recover each contribution in the sense its author used it and keep its kind when passing it on.
 
 #### A.3.1.DR:4.1 - Pattern-Use Unfolding
 
 1. **Bound the receiving use and sources.** Name the decision, relevant viewpoint, scope, and exclusions. For each documentary source give its exact edition or snapshot, source-return locator, role in this use, selected recovery profile, and currentness or reopening condition. One package normally needs one compact source/use statement, not a separate register.
 2. **Choose how much to recover.** Use the profiles below. A maintained source's source-local recovery and comparison with current alternatives answer different questions; do not let the comparison erase a source contribution before it has been understood.
-3. **Read source meaning before placement.** For each selected contribution retain the source term and locator, difficulty or opportunity, any asserted reusable action or change, any first useful result or blocker, and receiving use. Keep its original status, limits, purpose, and explicit or implied relations. A source ambiguity remains an ambiguity.
+3. **Read source meaning before placement.** For each selected contribution retain the source term and locator, difficulty or opportunity, any asserted reusable action or change, any first useful result or blocker, and receiving use. Keep its original status, limits, purpose, and explicit or implied relations. Use §4.1.2 when an instruction seems to settle a choice. Leave unresolved readings open where the source gives no way to decide between them.
 4. **Preserve the subject and evidence role.** Distinguish identified Methods, individually scoped candidate accounts, MethodDescriptions or other epistemes, Systems and support/access, capabilities and assignments, inputs/results/premises, and direct relations. A source's report of evidence is recovered as that report, not as independently established Work or effectiveness. Send a new question about a reusable way in occurrence evidence to A.3.1.MR; specialist RMP.10 follows only under its entry condition.
 5. **Record intended use and possible loss.** Say what the receiving use proposes to keep, change, reject, or leave unresolved and what source meaning or context would be lost. These are source-local recovery dispositions. Do not yet assert cross-source sameness, perform semantic merging, allocate a remainder to a supplier, or design the resulting pattern language.
-6. **Recover direct relations and small dependency slices.** Retain supported production/use, schema correspondence, provider access, allocation, responsibility, authority, or other relevant relations. A line, container, chapter, lane, or local section supplies no relation. Attach only the source claims, conditions, and returns needed for the next judgement.
-7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with the smallest slice needed to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
+6. **Recover direct relations and small dependency slices.** Retain supported production/use, schema correspondence, provider access, allocation, responsibility, authority, or other relevant relations. A line, container, chapter, lane, or local section supplies no relation. Use §4.1.2 to decide which source claims, conditions and references to retain.
+7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with a dependency slice sufficient to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
 
    B.1.5.CM receives a proposed-whole account when whole identity and relations are the question; retain its proposed semantics, participant statuses, relation boundary, and source slices. Other kinds remain in the dossier or accompany those subjects without becoming Methods.
 8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. Stop when the subjects and source basis needed for the receiving decision are recoverable. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue unaffected recovery when it can still serve the receiving decision; do not claim completeness beyond the recovered boundary.
@@ -51,6 +51,22 @@ For an ordinary package, the default is **decision-bounded recovery**: inspect o
 | Mixed | The bounded corpus contains sources with different roles or recovery needs. | Apply the appropriate profile separately to each documentary source. Route occurrence evidence separately and retain the limits of any returned candidate account, specialist dossier, or lower result. |
 
 “Full” is not an instruction to extract all possible knowledge from a source. The receiving decision sets the completeness boundary. A change from source-local recovery to cross-source reconciliation is a new question, not the final step of A.3.1.DR.
+
+##### A.3.1.DR:4.1.2 - What has the author already chosen?
+
+Stop where an instruction first names a particular item. **Could you have picked it out from what you had so far?** Look for the rule that selects it, the input somebody agreed to supply or the assumption that introduced it in a worked case. Try a different case within the stated scope. If the named item disappears, try to select its replacement from what the author gave you. You may recover a rule, discover that the method starts with a choice already made, or have to devise the rule yourself.
+
+Follow a choice through the description. Where must the same selection serve several purposes? Where can you choose afresh? Try a case where each purpose has a suitable option but none serves them all (A.6.3.RT.OE:4.1). Check the author's rule and what the intended use requires separately. Identify the part you supplied, even when you are revisiting your own notes. To establish who did what in an earlier job, look for records of the work (A.15.1). To infer a reusable way of choosing from the work, check who could still choose at each step (A.3.1.MR:4.2.1).
+
+**How much of the source will you need?** Work back from what you must be able to produce. A justified claim that an option exists can settle feasibility. To recommend one you may have to name it and show why it qualifies. To change the selection rule itself, ask which source distinctions could change the revised method (A.3.1:4.5.1).
+
+If you will have to choose again under changed conditions, try to defeat the proposed summary. **Could every option you retained lose its grounds while an omitted one still qualifies?** Follow shared premises as well as separate ones (B.5.RR:4.3.1). Recover a surviving option with its grounds wherever the answer is yes.
+
+Suppose you have finitely many options and situations. You will know the situation before choosing. Your task is to justify any one suitable option whenever one exists. Include the unchanged situation if it can recur. For each situation find which options the source warrants. Keep enough to justify one where possible. Where you can rule them all out, keep the grounds for doing so. Where the source leaves eligibility open, preserve that uncertainty.
+
+Now try dropping an option and the material used only for it. Can you still give each required answer with its grounds? If so, drop it. Repeat with what remains until no further removal works. Different starting selections or orders of removal can leave different numbers of options. If you need the fewest options, try the subsets of the full list in order of increasing size until one suffices, or prove that a smaller one cannot work.
+
+If you must commit before you can tell which change occurred, look for one choice you can justify for all the situations still possible (C.39:4.3.4). When the job requires every alternative, retain them all or a way to recover them in time.
 
 #### A.3.1.DR:4.2 - Record the Result
 

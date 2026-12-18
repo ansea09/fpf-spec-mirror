@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:4 — Solution"
-line_start: 15007
-line_end: 15129
+line_start: 15846
+line_end: 15976
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -49,7 +49,7 @@ Point to the defining `U.Episteme` through the available publication. Identify t
 - lexical repair, alias acceptance, or naming governance as such;
 - graph ontology, workflow sequencing, or runtime route semantics.
 
-#### A.6.RSIG:4.2 - Two-level description-recognition shape
+#### A.6.RSIG:4.2 - When to expand a short recognition cue
 
 **Reader-visible minimum.** Ordinary prose is sufficient when it makes these values recoverable:
 
@@ -88,7 +88,7 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
 2. Name the encountered carrier or projection if confusing it with authority is
    a live risk.
 3. State the applicability and any exclusion needed to choose the description.
-4. Name the defining `U.Episteme` to inspect first.
+4. Name the defining `U.Episteme` to inspect first. If the reference is missing or disputed, use §4.2.2.
 5. When the grounded-guard condition in §4.1 holds, name the nearby false
    description or wrong defining `U.Episteme` to reject.
 6. State the useful next inspection or the missing basis that prevents it.
@@ -97,6 +97,14 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
    stretching `A.6.RSIG`.
 
 The result is the recognition statement, its defining source reference and the useful next inspection or limitation. Include a false-neighbor correction only under §4.1.
+
+##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
+
+A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters.
+
+**To recover the source**, follow a surviving reference or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If several sources still fit, leave the origin open.
+
+**To continue the work**, use the question you need to answer now to choose the account worth inspecting. You can supply a new pointer for that use even when the original source is unknown. If it matters who recognized the need, recover what the performer had already chosen before the pointer appeared. A.15.11 §4.5 covers the origin and use of the cue.
 
 #### A.6.RSIG:4.3 - Common uses
 

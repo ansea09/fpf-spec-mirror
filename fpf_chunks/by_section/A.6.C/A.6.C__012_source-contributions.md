@@ -6,12 +6,12 @@ section_id: "A.6.C:11"
 section_title: "Source contributions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__012_source-contributions.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:11 — Source contributions"
-line_start: 16592
-line_end: 16602
+line_start: 17476
+line_end: 17488
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -59,6 +59,8 @@ keywords:
 The following sources contribute distinct disciplines to boundary interpretation.
 
 * Dietz and Mulder distinguish production from the acts that request, promise, declare and accept a product. They connect several transactions for one order through the results each requires. In FPF, the terms governing a particular order determine what counts as its acceptance. [Enterprise Ontology, second edition, ch. 8, §§8.2.5–8.2.7](https://doi.org/10.1007/978-3-031-53361-7_8)
+
+* [Íncer Romeo et al., *Quotient for Assume-Guarantee Contracts*, §3.1](https://eskang.github.io/assets/papers/memocode18.pdf) derive a specification for a missing component given a specification of the whole and of the part already supplied. In [*Pacti*, Algorithm 2](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/198157/3704736.pdf?isAllowed=y&sequence=1#page=10), Incer et al. compute a refinement for input/output contracts. Section 4.3.1 takes the question of what one supplier can leave open and tests a finite set of reporting options against what the recipient can distinguish. The proof uses C.29.1 §4.4. Establishing a supplier's duty still requires the terms and acts in §4.1.
 
 * **BCP 14 (RFC 2119 and RFC 8174)** supplies the interpretation of capitalized requirement keywords. A.6.B separately classifies the claim; the visible keyword alone does not establish its object or whether an individual relation obtains.
 * **Behavioural and session types** describe typed interactions, including safety and progress properties. These support the distinction between model properties, admission conditions, implementer obligations and actual trace results.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.CM.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
-line_start: 72847
-line_end: 73102
+line_start: 73877
+line_end: 74132
 dependencies:
   - "A.15.9"
   - "B.5.2"

@@ -6,12 +6,12 @@ section_id: "A.1:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__005_forces.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:3 — Forces"
-line_start: 2679
-line_end: 2689
+line_start: 2971
+line_end: 2981
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -38,8 +38,8 @@ keywords:
 
 | Force | Tension |
 | --- | --- |
-| Universal root vs domain comfort | Practitioners know words such as system, model, product, team, document, program, and discipline; FPF needs a cross-domain root that does not import one domain's assumptions. |
-| Identity vs composition | A thing can be individuated before FPF knows whether it has parts or belongs to a larger whole. |
+| Universal root vs domain comfort | Terms such as system, model, product, team, document, program and discipline are familiar within a field. A starting point for use across fields must leave open which of their assumptions apply. |
+| Identity vs composition | You can identify an entity before you know whether it has parts or belongs to a larger whole. |
 | Acting vs claim-bearing | Systems can be classified by local system-role kinds, perform Work, and participate in separately governed system-role-assignment, Method-enactment, plan-use, publication, citation, comparison, or reliance relations. Changed claim content identifies another episteme under C.2.1. |
 | Open-world modeling vs premature completion | A holon slot can be relevant even when not yet filled; omission means "not current or not recovered", not absence in the world. |
 | Collection usefulness vs collective agency | Collections can have characteristics of the whole without being acting systems. |

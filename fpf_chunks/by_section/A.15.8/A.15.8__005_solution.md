@@ -6,12 +6,12 @@ section_id: "A.15.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:4 — Solution"
-line_start: 33471
-line_end: 33605
+line_start: 34380
+line_end: 34515
 dependencies:
   - "A.1"
   - "A.10"
@@ -114,6 +114,7 @@ An arrangement remains ordinary prose unless another use needs a `U.Structure` a
 | --- | --- |
 | The performer recalls the intention on request but misses the occasion | Could the performer detect the event in time? If access was missing, arrange it. If the sign was available, try drawing attention to it where the choice is made. Check both missed occasions and responses to lookalikes. |
 | The occasion is noticed but the wrong decision comes to mind | Keep the occasion fixed and vary the prior decision. Give access to the source that distinguishes the cases. Check which version the performer actually uses. |
+| The performer recalls the right intention too early to act, then misses the opportunity | What can be prepared now? What will bring the remaining action back when it becomes possible? Keep the intended action and deadline fixed. Compare an early reminder alone with a reminder at the opening of the opportunity. If preparation needs the early reminder, keep it and vary the later one. |
 | The performer recalls the right decision and still misses the result | Check time, authority, available means and performance of the action. If notice came too late, find an earlier sign. |
 | The action repeats after completion | Compare a duplicate notice with a genuinely new occasion. Check how the performer learns which case has closed. |
 

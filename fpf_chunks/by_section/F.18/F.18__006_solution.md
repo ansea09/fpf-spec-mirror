@@ -6,12 +6,12 @@ section_id: "F.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:4 — Solution"
-line_start: 137525
-line_end: 138074
+line_start: 139107
+line_end: 139658
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -508,6 +508,8 @@ The test is economical. In a shop-floor instruction, “fit the bushing” may s
 **Which choice did you make by giving things the same name?** Try a substitution you would accept on the strength of a name. Could two offers serve one request while only one serves another? Establish each answer from the work. If so, try giving each offer and each request one label. Suppose you accept an offer exactly when the two labels are identical (B.5.QD:4.2). The shared request forces both offers to have its label. For the second request you would then have to accept both or neither. Renaming alone cannot make this rule admit just one.
 
 **When would matching names work?** For a finite list with every pairing settled, collect the requests each offer can meet. Check every pair of offers. If their collections are always identical or disjoint, give each distinct collection its own label. Give each offer the label of its collection. A request that can be met belongs to just one distinct collection, so give it that label. Reserve a separate label for requests that none of the offers can meet. You can now match by label within that list. Check a new pairing on its merits. Where this shortcut fails, keep a useful name for finding candidates and compare what each supplies with what the work requires.
+
+**What if a service has already filtered the offers?** Compare its list with the original catalogue where available. Check suitability independently for offers it showed and those it hid. Where you lack that evidence, leave the answer open. To compare two installed filters, apply their actual labels and rating thresholds to the same offers and requests. To decide whether either way of filtering could work after you revise the labels or ratings and thresholds, use B.5.QD:4.2.1. It shows how to choose a test when you know the suitability of only some pairs.
 
 **An example of testing two metaphors.** “Go up a level” might prompt an engineer to find a larger system or to leave more design choices open. To find a containing system, ask which assembly the motor forms part of. *Systems at different scales* suggests looking for a larger whole. A larger motor beside this one is a useful check on that image. Size alone cannot establish membership. To compare *levels of model abstraction* for the same motor, ask which designs each specification permits. Check that a design can meet the revised specification and that any design meeting it still meets the original. Which answers to the design question has the revision ruled out? Excluding a previously possible answer here establishes a stricter refinement (B.5.MR). The engineer can refine the model while continuing to consider the very same system.
 

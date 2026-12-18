@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__007_bias-annotation.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:6 — Bias-Annotation"
-line_start: 10750
-line_end: 10758
+line_start: 11215
+line_end: 11223
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -27,5 +27,5 @@ keywords:
 | source-taxonomy bias | Goal, procedure, rationale, framing, mindset, representation, role, or tool becomes a universal Method component kind. | Use those terms as source questions and place each returned claim with its subject. |
 | diagram-containment bias | A box or lane is read as composition or parthood. | Require the direct relation and its evidence independently. |
 | package-authority bias | Institutional or standards status becomes Method identity, fit, or effectiveness. | Separate source authority from the receiving claim and evidence. |
-| procedure-only bias | A reusable action is extracted without rationale, applicability, input/result, support, or authority. | Carry the smallest dependency slice that can change qualification. |
+| procedure-only bias | A reusable action is extracted without rationale, applicability, input/result, support, or authority. | Recover the grounds the recipient needs to judge the Method under the intended conditions. |
 

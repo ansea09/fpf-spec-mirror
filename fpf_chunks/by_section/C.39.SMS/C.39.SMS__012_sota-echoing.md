@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 89890
-line_end: 89901
+line_start: 91175
+line_end: 91188
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -33,6 +33,8 @@ keywords:
 [Ricks and Liu, *Process-Tracing Research Designs*](https://doi.org/10.1017/S1049096518000975), steps 1–4, 6 and 7, develop rival hypotheses, reconstruct the sequence of events, consider alternatives at a decision and seek evidence for the competing accounts. Section 5.1 uses this practice and asks how the author could have generated a rival explanation from the match between a task and a technique. For the history of a change in professional practice, [RMP.11:4.1](https://fpf.tools/RMP.11:4.1) develops the comparison of accounts. Recovering earlier decisions can be expensive. Pursue them when their history matters or when the choice still needs grounds that other sources cannot supply. Reopen the comparison if an existing approach already explains the choice or the proposed distinction leaves the rival explanations indistinguishable.
 
 [Le Masson, Hatchuel and Weil, *C–K Design Theory*](https://www.tmci.minesparis.psl.eu/wp-content/uploads/2021/01/1.2.pdf) distinguish what the designer can already establish from a concept whose feasibility is open. A new concept directs inquiry and new knowledge can change the concept. Section 4.3 uses this movement to develop a contribution missing from the methods at hand.
+
+Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-00473-6) (2025), derive requirements for a missing component from a requirement on a composition and a given component. Where their quotient exists, it gives the most permissive such specification in the chosen order. Section 4.3.1 takes the question in both directions. When there is no single most permissive choice, compare the alternatives the specialists can actually supply. The subject work must establish which contributions can occur together.
 
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
 

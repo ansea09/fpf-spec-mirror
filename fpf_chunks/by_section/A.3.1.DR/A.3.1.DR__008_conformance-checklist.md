@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:7 — Conformance Checklist"
-line_start: 10759
-line_end: 10772
+line_start: 11224
+line_end: 11237
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -30,7 +30,7 @@ keywords:
 - [ ] Navigation sections can be added, split, or omitted; membership in one does not establish a type.
 - [ ] Every direct relation has a source or evidence basis independent of layout.
 - [ ] Identified Methods and candidate accounts are distinguishable from descriptions, Systems, capabilities, assignments, evidence, and relations.
-- [ ] Every A.3.1.QM subject carries the smallest provenance-preserving dependency slice needed for judgement.
+- [ ] For each subject passed to A.3.1.QM the recipient can trace the grounds for the intended judgement and tell which choices the source settled. The dependency slice omits material the recipient can spare.
 - [ ] Missing source access, kind, relation, or evidence remains visible.
 - [ ] No package, chapter, list, view, or section creates Method candidacy, family membership, composition, or `methodPartOf`.
 

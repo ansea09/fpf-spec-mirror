@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__002_problem-frame.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:1 — Problem frame"
-line_start: 10399
-line_end: 10423
+line_start: 10819
+line_end: 10844
 dependencies:
   - "A.10"
   - "A.13"
@@ -50,6 +50,7 @@ keywords:
 - If the Method is already identified and the question is whether an episteme is its MethodDescription, use `A.3.2`.
 - If wording hides the object or relation being asserted, use `F.19`; follow an `E.10` route only for a remaining FPF word, kind, or relation question.
 - If the question concerns one dated Work occurrence only, use `A.15.1`.
+- If the way of working is already clear and only the allocation of the actual contributions is in doubt, use `A.15:4`. For evidence about who devised a revision, see `A.3.1:4.5.1`.
 - If the project needs prospective practice-architecture synthesis, use `C.32.MWA`.
 - If the domain needs a complete reconstruction programme, use `RMP.10`.
 

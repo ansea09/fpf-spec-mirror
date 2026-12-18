@@ -6,12 +6,12 @@ section_id: "A.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 2825
-line_end: 2892
+line_start: 3117
+line_end: 3186
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -80,7 +80,7 @@ This schematic illustration concerns Newtonian gravitation in one selected editi
 
 For a theory, supply the constituent identities and an independently obtaining direct episteme-part or claim-composition predicate before drawing the recognition conclusion (C.13:5.3). A textbook publication can make this edition available, but the publication form and the episteme that describes the composition method do not create the theory's compatibility or holonhood. Classification work may evaluate the criterion and a separate C.2.1 assertion may state the result; evidence, warrant, edition currentness, receiving reliance, and any B.2 whole-reidentification question remain separately governed.
 
-A system under a `U.SystemRoleAssignment` may explain, publish, compare, or use this episteme through separately governed Work and relation occurrences; the assignment alone establishes none of those acts. Revision Work yields another episteme, with any edition relation tested separately.
+A system under a `U.SystemRoleAssignment` may explain, publish, compare or use this episteme. Use the applicable Work and relation patterns to establish each act separately from the assignment. If a revision changes the claim content, identify the resulting episteme under C.2.1 and test any edition relation separately. Reprinting the same claims with the same meaning on different pages can leave the theory intact.
 
 #### A.1:5.3 - Fleet As Collection Or Acting Collective
 
@@ -90,9 +90,11 @@ If a source says "the fleet responded", determine whether it reports actions of 
 
 #### A.1:5.4 - Lathe Changing A Workpiece
 
-A machinist turns a bushing from 32 to 30 mm outside diameter. Both measurements refer to the same workpiece. The cut changes its outer surface. When the machinist removes the bushing, the lathe stays in the workshop; it was the means of machining it.
+A machinist uses a lathe to turn a bushing from 32 to 30 mm outside diameter. Both measurements refer to the same workpiece. The cut changes its outer surface. When the machinist removes the bushing, the lathe stays in the workshop. Using the lathe to cut the bushing establishes no part-whole relation between them.
 
-Use `A.3.4` to identify the bounded transformation from the changed referent, extent, boundary conditions, actual change facts, and continuity rule. Use the direct subject patterns for the lathe's participation, method, dated work, work-to-change facts, and evidence. Use A.14 or C.13 for part-whole only when a grounded part relation independently obtains.
+Use `A.3.4` to identify the bounded transformation from the changed referent, extent, boundary conditions, actual change facts and continuity rule. To connect this cut to the change in diameter, establish when the tool engaged this workpiece and what material it removed (A.12 §5.3). A feed command alone cannot establish contact.
+
+Who chose the feed? A machinist could have set it or used a program in which someone else had selected it. Trace the setting used for this cut back to whoever had and exercised that choice (A.15 §4). The finished diameter alone cannot tell you who chose the feed. If you also attribute Work to the lathe, establish its assignment and performance separately (A.13, A.15.1). Use A.14 and C.13 for any independent claim about how parts form a whole.
 
 #### A.1:5.5 - Stop Before A Whole Is Constructed
 

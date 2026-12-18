@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:5"
 section_title: "Archetypal Grounding — EC-417 Release Assurance Package"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__006_archetypal-grounding-ec-417-release-assurance-package.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:5 — Archetypal Grounding — EC-417 Release Assurance Package"
-line_start: 10710
-line_end: 10749
+line_start: 11161
+line_end: 11214
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.3.1.DR:5 - Archetypal Grounding — EC-417 Release Assurance Package
 
-For this constructed case, take the listed EC-417 package contents as one fixed documentary snapshot. Use it as Method guidance for the changed release decision, recover the decision-bearing slice, and return when the package, receiving use, or a relied-on condition changes. This supplies the source/use boundary for the one-source case.
+This constructed example shows how to separate a Method from its description and the support it needs. Take the listed EC-417 package contents as one fixed documentary snapshot. Return to the source if the package, the release decision or a condition you rely on changes.
 
 The EC-417 team receives a “release assurance methodology” containing a stage table, release checklist, supplier procedure, AI prompt, PLM and CI instructions, test-rig guidance, role descriptions, and stored evidence bundles. The receiving decision is whether its Method contributions and candidate reconciliation accounts can support a changed release arrangement.
 
@@ -40,9 +40,9 @@ The dossier uses open sections but preserves unlike kinds:
 Two example dependency slices show why the full package is neither copied nor discarded:
 
 - `M-HW-Verify` travels with its change input, verification-result meaning, rig condition, hardware capability, procedure provenance, and evidence window.
-- `C-Evidence-Reconcile-Supplier` travels with the supplier procedure, signed-evidence condition, supplier-configuration responsibility, closure authority, four observed source cases, and the unresolved `A.3.1` identification question.
+- `C-Evidence-Reconcile-Supplier` travels with the supplier procedure, signed-evidence condition, supplier-configuration responsibility, closure authority, four cases reported in the procedure, and the unresolved `A.3.1` identification question.
 
-The supplier procedure's four reported cases remain a documentary source claim and evidence return in this recovery. Inspecting the underlying occurrence records to reconstruct a reusable way is a separate A.3.1.MR question.
+We can cite what the supplier procedure reports about the four cases. To find out what happened, seek evidence of the work (A.15.1). To reconstruct a reusable way of reconciling evidence from those occurrences, use A.3.1.MR.
 
 The four identified Methods and the three individually scoped candidate accounts are potential A.3.1.QM subjects for this use. PLM, rig, competence, authority, schema, evidence, and descriptions remain in their slices under their own kinds. `C-EC-Release-v2` remains a proposed-whole candidate account and may later be resolved by B.1.5.CM; its presence in the package creates neither a fifth Method nor `methodPartOf` facts.
 
@@ -59,4 +59,18 @@ This constructed case concerns a change to the release-assurance arrangement. Ha
 The first result is the two-source documentary dossier plus the occurrence-evidence return, not a merged release Method. When the receiving decision needs a semantic comparison, examine whether the two documentary contributions overlap, conflict or complement one another; leave unresolved relations explicit.
 
 If C's full argument becomes unavailable but a page-located excerpt remains, retain the excerpt and reopen only entries whose receiving use depends on the missing context. H's independent source-local result remains usable. Do not turn unavailable support into proof that C was false, or continue a gap-only recovery without its baseline.
+
+#### A.3.1.DR:5.2 - Example of recovering a choice from instructions
+
+Suppose a release checklist says “Attach both approvals for revision A.” The team's new task is to name any revision it may release. A revision qualifies exactly when the design and test groups have both approved it. How much of the selection procedure can the team recover from the checklist?
+
+Look up how A entered the checklist. Suppose the author used a worked example in which A was the only revision. Now try two revisions. The design group approves only A and the test group only B. Both groups have given approval. Neither revision qualifies. To choose, take the revisions the design group approved and check each against the test group's approvals until you find a match or exhaust the list. Establish that the lists cover the relevant approvals before ruling out every revision.
+
+The new rule tells us to match the approvals by revision. We devised the comparison with two lists. If the authority had already specified A for this release, the clerk could simply look up A twice. A completed checklist alone leaves open who selected A.
+
+**Which approvals should you keep?** Suppose now that A, B and C all qualify. The recipient will have to present both approvals for one eligible revision without further access to the files. At most one revision can be withdrawn. The recipient will learn which one, if any, before choosing. Send the approvals for A and B. At least one will remain eligible. Either alone might be withdrawn while another revision still qualifies.
+
+Change the example. Now eligibility also requires a valid supplier certificate. A and B share one, and C depends on another. The only possible change is withdrawal of one of the two certificates. Sending the records for A and B would leave the recipient unable to justify a choice if their certificate were withdrawn. Send the approvals for A and C with their respective certificates. This works for either withdrawal or none. If the recipient had to commit to a revision before hearing about withdrawals, even the full file would yield no guaranteed choice.
+
+**Back to source recovery.** To decide which alternatives to keep, trace which ones a single change could rule out together. Will the recipient know which alternatives remain in time to choose?
 

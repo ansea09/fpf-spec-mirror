@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:7 — Conformance Checklist"
-line_start: 13099
-line_end: 13109
+line_start: 13737
+line_end: 13748
 dependencies:
   - "A.17"
   - "A.18"
@@ -34,5 +34,6 @@ keywords:
 - Can the receiving operation obtain its required tuple, set, range or conditional impossibility from the description? Is an unfinished search reported as unfinished?
 - Are restrictions on configurations distinguished from any rate or transition conditions used?
 - When the question changes, are newly relevant quantities, identities or order retained?
+- For a guaranteed choice, could the operator take one workable action in every case that still fits the readings and other information available at the time?
 - Is support for physical reliance supplied to the extent that the decision needs, with further inquiry chosen by its possible effect on that decision?
 

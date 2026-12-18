@@ -6,12 +6,12 @@ section_id: "C.39.SMS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:4 — Solution"
-line_start: 89666
-line_end: 89815
+line_start: 90939
+line_end: 91100
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -99,6 +99,18 @@ Look also for the return from an outcome to the conditions for the next action. 
 **When no available method supplies the contribution**, keep its intended effect and reopen how it could be produced. Which restriction comes from the subject and which comes from a familiar way of working? Take a capability found elsewhere in the search. Propose how it could supply the effect under the restriction that still holds. Work out what would have to be true of the intervening operation. Seek the knowledge that would let you construct it, rule it out or change the concept. A newly discovered capability can suggest an achievement you had left out of the inquiry.
 
 These inquiries can lead into one another. To propose a principle, state how changing one of the things practitioners can influence changes what they can achieve under stated conditions. Explain the dependence from the subject. If different principles fit the known achievements, find where they imply different advice. Give the best supported choice for the present decision and the grounds on which it would change. Where the evidence does not settle the issue, preserve the alternatives and say how each would guide the work.
+
+##### C.39.SMS:4.3.1 - Which cases must the specialists distinguish together?
+
+**What does each specialist treat as given?** Find the first decision that depends on both contributions. Keep one specialist's proposal and work out what the other would have to achieve. Then try the other specialist's actual alternatives and derive what the first could now change. A single arrangement can suffice for a feasibility question if it works throughout the required range. If their recommendations change with each other's proposals, recover the rule that connects the two choices.
+
+**How could the same two reports call for a different decision?** Try matching the first specialist's results to the second's in another way. Would their separate reports stay true? Could the joint conclusion change? Establish which matches the subject permits. A difference between two possible matches gives you a reason to ask who can still tell them apart. Look for a common basis for identifying the cases (§4.2). Sometimes that distinction can be made once, when qualifying a method. If an agent has to choose differently in the cases, establish how that agent can tell them apart in time.
+
+**Which distinction should we ask for?** Start with cases the specialists report together. Derive what each could promise for the group as a whole. Where the promises fall short, try the cases separately. If they suffice separately, try keeping apart just the cases whose combination defeated the argument. Test the promises again on each proposed group as a whole. Before asking either specialist for a more detailed report, apply the new information to what you still know about each case. Earlier distinctions can remain valid even when the new reports omit them. Check that they concern the same subjects and occasions. If the promises still fall short in one case, ask what each specialist could change there given the other's contribution. A tighter argument and a change to the work can both help. Find out which you need before changing the work.
+
+For example, two teams have to finish successive operations by a deadline. How much time could the second take with the first team's present method? Which first operations would leave enough time for the second team's preferred method? If the teams report only their longest times, the two longest may come from different orders. C.29.1 §4.5.1 derives how few groups the teams need for this form of assurance. FPF.Reference §§16.5.4–16.5.5 show what carries over from response times to measurement.
+
+**What can the next developer now change?** Try a new requirement. Which pairings can the developer still justify from the reports? Which previously rejected combinations become worth trying? When the origin matters, recover who proposed the distinction, who established it and who used it. If the developer received a classification ready to use, find which choices were still open. A working classification can outlive its grounds. Test it again when one contributor changes the method that made the cases fit together.
 
 #### C.39.SMS:4.4 - Establish the gain and its reach
 

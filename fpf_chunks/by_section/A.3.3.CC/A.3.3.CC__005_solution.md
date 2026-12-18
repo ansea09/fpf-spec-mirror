@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:4 — Solution"
-line_start: 12983
-line_end: 13044
+line_start: 13593
+line_end: 13672
 dependencies:
   - "A.17"
   - "A.18"
@@ -66,6 +66,24 @@ For a parametrization, establish the coverage its use needs. If the task claims 
 Keep redundant coordinates when they preserve useful structure or avoid a difficult elimination. If the task instead uses a local count of freely variable coordinates, establish independence and regularity of the active equality constraints before subtracting their number. A count alone supplies neither a parametrization nor its global coverage.
 
 When replacing one representation with another, reconstruct the participant values and compare the receiving result. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. Group configurations as equivalent only when every member gives the same required answer and the required operations preserve that grouping. This mathematical construction is called a quotient. For an operation on the groups, check that choosing another member of the same group gives an equivalent result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
+
+##### A.3.3.CC:4.3.1 - Which readings would let us act without knowing the whole configuration?
+
+A designer can describe a configuration more precisely than the operator can observe it. Before choosing what to measure, ask what the operator must be able to decide. To find an action that will work, the operator may need only part of what you used to describe the configuration.
+
+**What could the operator actually see?** Start with one configuration. Which combinations of readings could reach the operator together by the time of the choice? Make one row for each possible combination with that configuration. Each row describes one case. Include a missing reading where a device can fall silent. Before combining separate lists of readings, establish which combinations can actually occur. For example, can two devices fall silent together? Repeat for the other configurations. Record what else the operator will know in each case.
+
+**Test the proposed observations.** Group the rows by the readings you propose to supply and what else the operator will know at the choice. For each case, find which actions would achieve the required result in time. In each group look for an action common to every case. If each group has one, choose one such action per group (C.43 §4.2). This test assumes one choice, freedom to assign a response separately to each group and enough time to carry it out.
+
+**Why keep several cases for one configuration?** Different readings can put it in different groups. The operator can respond differently to each reading. Joining groups just because they share a possible configuration can hide a working rule. Conversely, treating all the readings possible in one configuration as if they arrived together can credit the operator with information that no single observation supplies.
+
+**Choose what to measure.** Suppose there are finitely many cases, measurements and actions. You must select the measurements in advance. Check that dropping a measurement only hides its result. The other readings, the possible configurations, and the actions and their effects must remain the same. If even one case on its own has no workable action, change the means of acting or revisit the requirement first.
+
+1. Try a selection. If each group has a common action, you have a working rule. Otherwise take a group with no common action. For each action in turn, keep one case in that group where it would fail. A single case may rule out several. Even on this smaller set, no single action works.
+2. Which measurements give different readings somewhere among the cases you kept? Every successful selection must include at least one of those measurements. If none differs, even all the measurements together would leave the conflict.
+3. Try a selection that meets every such requirement found so far. Regroup the cases and test again. C.39 §4.3.4.2 shows how to use those requirements to find a least-cost selection when the costs are known.
+
+**Why this works.** Each case specifies one result for every proposed measurement. If the selected readings were identical throughout the cases you kept, the operator would have to give one response where none works. The designer can reason with the whole row. The operator has to succeed with the selected readings and whatever else is already known. If the choice of measurements changes the situation, or readings describe different times, construct the changes under A.3.3.TR §4.3.2.
 
 #### A.3.3.CC:4.4 - Obtain the configuration result the question needs
 

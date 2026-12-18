@@ -6,12 +6,12 @@ section_id: "A.15.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:5 — Archetypal Grounding"
-line_start: 33317
-line_end: 33348
+line_start: 34214
+line_end: 34257
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,4 +62,16 @@ If the organization's admitted case-handling Method already includes this steeri
 #### A.15.7:5.4 - AI recommendation
 
 An AI system using a model proposes the next inspection action, but a sensor condition changed after the model's input window closed. The model and recommendation remain separate from the deciding and performing Systems. The responsible deciding System refreshes the input, tests the recommendation under the current Method and safety constraints, uses a safe fallback, or stops. A confident score establishes neither currentness, authority, capability, nor the action.
+
+#### A.15.7:5.5 - Can we remove a service nobody books?
+
+**Example of a list that guides the choice.** An automatic dispatcher must book one service per parcel before collection. Each parcel goes to the east or the west district. All the dispatcher knows about the destination comes from the complete list of offers it gets before booking. The booking service lists carriers A and B in that order at fixed rates for every parcel. Of these two, only A delivers on time in the east and only B in the west. The service adds a courier option for every eastern parcel and for no others. The dispatcher books A when the courier appears and B otherwise.
+
+During a shift the booking service announces it will hide the courier offer because nobody books that service. Can dispatch continue as before? Compare an eastern parcel for which the dispatcher booked A with a western parcel for which it booked B. Both bookings remain possible. With the shorter list, the dispatcher would book B for both. Even a new rule for choosing between A and B could not guarantee timely delivery. The dispatcher would have exactly the same information in both cases.
+
+The shift supervisor can ask the service to keep the offer visible while a developer prepares a replacement. For example, the service could drop the courier offer and include the district in every reply before booking. That would give the dispatcher enough information to repeat the old choices. Its present rule would still send both parcels by B. The developer can change it to select A for the east and B for the west using the district directly. If only timely delivery matters, the supervisor could instead arrange for one carrier that delivers on time in both districts and use it for every parcel.
+
+A booking history may show which carrier was booked each time. Who selected the carrier, using which inputs and which rule? Who placed the order? To investigate who recognized that the offer revealed the district, compare the developer’s original assignment and the material available then with the first proposed rule. The assignment itself might have supplied the clue. If only the installed rule survives, its origin may remain open (FPF.Reference §4).
+
+**Back to your decision.** What can the chooser still work out after the change? What will the chooser actually do with the new information? If you need to know who devised the replacement, recover what each participant had already been given before they proposed it.
 

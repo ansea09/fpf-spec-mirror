@@ -6,12 +6,12 @@ section_id: "A.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__002_use-this-when.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:0 — Use This When"
-line_start: 2614
-line_end: 2652
+line_start: 2906
+line_end: 2944
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -61,7 +61,7 @@ Use `A.1.STM` when the project needs a connected account. Start with the use to 
 
 **What goes wrong if missed.** A claim attributes revision Work to a document, gives a theory physical ports, or treats a list as an organization. A lathe that changes a workpiece is treated as its containing whole without an obtaining part-whole relation. An architecture claim lacks the holon whose structure is selected.
 
-**What this buys.** FPF gets one compact part-whole foundation without turning every whole into a physical system: identity starts at `U.Entity`; part-whole treatment starts at `U.Holon`; acting work attaches to `U.System`; claim-bearing knowledge is carried by `U.Episteme`; method holonhood is governed by `U.Method`; other admitted holon kinds keep their own subject patterns.
+**What this buys.** You can start with the same part-whole test across fields, even when the whole you are studying is a theory or a Method. Identify the entity (`U.Entity`) and establish what makes it a whole with parts (`U.Holon`). Attribute action to a `U.System` and claim content to a `U.Episteme`. For a whole Method and its submethods, use `U.Method` under A.3.1. Other admitted holon kinds have their own subject patterns.
 
 **Not this pattern when.**
 

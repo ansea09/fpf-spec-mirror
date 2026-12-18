@@ -6,12 +6,12 @@ section_id: "A.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:4 — Solution"
-line_start: 13708
-line_end: 13873
+line_start: 14429
+line_end: 14614
 dependencies:
   - "A.1"
   - "A.10"
@@ -71,6 +71,26 @@ For example, two teams report a fall in pressure in the same vessel. The operati
 The rule for separating occurrences settles what to count. To attribute a particular change to work, establish how that work brought it about (§4.2.4).
 
 Treat a possible, desired, planned, predicted, modeled, asserted, or published change as claim content until the occurrence facts above hold. A formal transformation can be actual within an admitted formal substrate, but its formula or proof term remains a `C.29` representation of that independently identified formal change.
+
+##### A.3.4:4.1.1 - What changed when the reading changed?
+
+**Which earlier fact do you need?** A later inspection can show the present condition perfectly and leave the earlier change in doubt. Start with the distinction that matters under §4.1. For example, to count the pressure drops above, you need to know whether the pressure recovered between the two observations. Two histories can end at the same pressure and give different counts.
+
+**Reconstruct the possibilities together.** Which combinations of subject state and instrument condition could account for each report? Include gaps the recording process permits. Apply the constraints on combinations (A.3.3.CC §4.3.1) and the rules for change between observations (A.3.3.TR §4.3.2). Either the subject or the instrument can change, and both can change together.
+
+1. Work forward to the time in question. Retain each possible combination consistent with the record so far. Carry along the facts about earlier events that the question requires, even when their effects have disappeared.
+2. Work back from the later evidence. Which of those combinations could have led to it? Keep a combination only if the two parts of the history can belong to the same run. If you join them by matching states, include everything that restricts how the run can continue, such as a limit on how many readings can still go missing.
+3. If no combination survives, revisit the observations and assumptions. Otherwise, each survivor belongs to at least one complete history that fits the record. If the account covers what could have happened and the evidence warrants its application here, the facts common to all surviving histories can support the identification in §4.1. Establish only the extent and number of changes those facts distinguish.
+
+**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could any two histories with different answers still give the same report by the deadline, including silence? If so, the test might settle this case, but it cannot guarantee an answer. Otherwise each possible report identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
+
+**Example of testing the instrument after a change.** A technician has reconnected the position indicator of a sorting gate. The two leads may be reversed, so the indicator would show A for B and B for A. Assume it works correctly in all other respects. The gate starts in position A. During one cycle it can stay there or move once to B. The indicator reports B at the end of the cycle. With the correct connections the gate moved. With reversed connections it stayed at A.
+
+Leave the leads as they were. For the test, put the same gate at a stop independently known to be A. A reading of A now establishes that the indicator was wired correctly, so the gate moved to B during the earlier cycle. A reading of B establishes that the leads were reversed, so the gate stayed at A during that cycle. The test works even though it can undo the movement under investigation.
+
+Now suppose the technician reconnects the leads correctly before testing, without recording their earlier positions. Both histories give A. To find out whether the gate moved, look for evidence that survived the reconnection. For future cycles, arrange the check before anyone can erase the difference.
+
+In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
 #### A.3.4:4.2 - First-use transformation basis
 

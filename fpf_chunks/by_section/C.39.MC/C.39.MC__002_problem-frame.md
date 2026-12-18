@@ -6,12 +6,12 @@ section_id: "C.39.MC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__002_problem-frame.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:1 — Problem Frame"
-line_start: 92061
-line_end: 92078
+line_start: 93348
+line_end: 93365
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -30,7 +30,7 @@ Start by asking: **Which Method-architecture result do we need now, and what fac
 
 The first useful answer can be spoken: “Review these unchanged claims through A.3.1.QM; keep the whole claim unresolved under B.1.5.CM; publication remains blocked by its separate condition. Reopen the whole claim when its missing relation basis arrives.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and identify any feedback needed. State who will act or when that choice can be made.
 
-The practical gain is continuity across Method-development questions. Each new fact returns to the result it can change; the practitioner need not restart qualification, comparison, description, and support work together or reconstruct their boundaries from a reading sequence.
+The practical gain is continuity across Method-development questions. Each new fact returns to the result it can change; the practitioner need not restart qualification, comparison, description, and support work together or reconstruct their boundaries from a reading sequence. When today's rejection could conceal a useful candidate after a change, §4.4.1 helps decide how far to check it now.
 
 **Ordinary non-use.** If one current MethodDescription already states the applicable action, conditions, result, and stop, use it. If one existing pattern or result answers the whole current question, use that answer and stop.
 

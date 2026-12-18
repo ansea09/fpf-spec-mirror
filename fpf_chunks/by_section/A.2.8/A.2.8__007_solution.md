@@ -6,12 +6,12 @@ section_id: "A.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__007_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:4 — Solution"
-line_start: 8642
-line_end: 8785
+line_start: 8998
+line_end: 9143
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -95,13 +95,15 @@ A compatible policy edition, new record, or later instituting act preserves the 
 
 When a rule makes a duty end with a system-role assignment, an assignment boundary ends that commitment. When the rule makes the duty persist for the same actual system across a replacement assignment, state that continuity explicitly. A duty for a different actual bearer, if it obtains under §4.2, has another occurrence identity.
 
+**Who still owes a response at a handover?** Start with the events the prescription covers, including any for which nobody sent a notice. If receipt itself starts the duty, establish receipt. For each open case, recover the original bearer, what would fulfil the duty and when it falls due. Apply the rule for ending or continuing that duty. Then test the incoming bearer's duty under §4.2. Does it cover cases already open? Which event starts its clock? The two duties can overlap or leave a gap. Look separately for work that satisfies each duty (§§4.5–4.6). When testing a promise to a recipient, follow each covered case through the change, even if neither assignment log mentions it (A.2.3, F.12 §6.1).
+
 #### A.2.8:4.4 - Generic Prescriptions and Assignment-Mediated Rules
 
 A generic prescription states what one exact policy or other normative episteme requires; it does not create an individual duty bearer or commitment occurrence. A claim that one actual System or separately governed party has that duty instead cites one separately obtaining A.2.8 `U.Commitment`.
 
 For example, a policy can concern `ProviderSystemRole` or another exact local system-role kind. Its `systemRoleKindRef : U.KindRef` can appear in the rule's antecedent, but the policy episteme is not an individual `U.Commitment`.
 
-An exact `systemRoleAssignmentRef : U.RelationRef constrained to U.SystemRoleAssignment` can show that an actual system satisfies one applicability condition for a time. The assignment is not the duty bearer or the commitment relation. The only valid direction is:
+An exact `systemRoleAssignmentRef : U.RelationRef constrained to U.SystemRoleAssignment` can show that an actual system satisfies one applicability condition for a time. The assignment is not the duty bearer or the commitment relation. For a system as bearer, apply the rule in this direction.
 
 ```text
 current policy or prescription

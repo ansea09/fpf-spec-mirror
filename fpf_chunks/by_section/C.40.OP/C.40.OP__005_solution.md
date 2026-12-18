@@ -6,17 +6,19 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 95481
-line_end: 95550
+line_start: 96919
+line_end: 97028
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
   - "C.18"
   - "C.19"
+  - "C.38"
+  - "C.39"
   - "C.40.DC"
   - "C.40.JF"
   - "C.40.PC"
@@ -68,11 +70,51 @@ A path can preserve alternatives without selecting a programme. Human capability
 
 Preserve materially different candidates, including conditional directions and a useful baseline, when their retention reasons remain current. Keep a candidate ruled out for this use outside its live opportunity set, with enough explanation to avoid rediscovering the same defeated claim. Preserve other uses separately when their basis remains supported. A historical record can remain useful without being a live option.
 
+**Did we reject the part or the combination?** Take a contribution missing from every arrangement you kept. Could it meet its own requirements but have no place alongside the other contributions? Try changing just the condition you expect to reconsider. Look for a combination that would now work. Which earlier test tells you that each part can do its share? A record of complete solutions can omit that evidence even if it includes every former solution.
+
+For example, only two specialists are available for two simultaneous jobs. Each must take one job for which they qualify. Ana qualifies for both jobs. Ben qualifies only for the second. So Ana takes the first job and Ben the second. Now Ben qualifies for the first job too. Can he take it? Yes, because Ana can take the second. The old assignment alone would tell you nothing about that qualification. C.32.MWA.PP §4.7.1 shows how to find the chain of reassignments when more people are involved.
+
+**Test what you plan to keep.** Name the change a successor may need to make, such as using the newly qualified specialist for the first job while covering both jobs. Could two different sets of eligible contributions leave exactly the same record and give opposite answers about that change? If so, recover what distinguishes them while you still can. Even when the answer is yes in every situation the record leaves open, could the successor construct one arrangement that works throughout? If that fails, what would let them choose in time (C.39 §4.3.4)?
+
 Use a comparison for the question it answers. To establish non-domination, identify the eligible rivals and the declared comparator. For each rival, use supported values, bounds or another justified comparison to rule out its dominating the candidate. Name any rival whose unresolved comparison could change front membership. A useful stepping stone can be retained on the strength of what it enables. Different premises or horizons may support only a partial comparison.
 
 Make resource interactions visible when retention itself competes for scarce attention, expertise, access, or maintenance. If the available retention allowance cannot support the set, return the needed allocation or reduction decision to its authorized owner. Meanwhile, describe only what the available maintenance supports. Do not silently make every member “available” by naming it in the portfolio.
 
 Stop expanding the account when the next missing result belongs to a holder practice, a pool-treatment decision, or a local choice. The inquiry can return a useful partial set.
+
+##### C.40.OP:4.4.1 - Which alternatives will we need if a service becomes unavailable?
+
+Suppose you must decide now which ways of doing a job to keep available. You will choose one of them later. Can you drop some and still do as well in each case as you could with the full list?
+
+**Recover the choice the list must preserve.** What changes must you handle? Which ways could you actually use in each case? Apply the same requirements to all of them (C.38 §4.1). You may need any way that meets a deadline, a least-cost way in each case or every way tied for least cost. These promises can justify different lists. Include the unchanged case when it remains possible.
+
+**Construct the shortlist from the reasons for keeping its members.** For a finite comparison, try writing down one row for each possible case. Mark the ways that would meet the promise in that row. An empty row exposes a limit of the full list. If one way per case suffices and you can tell the cases apart in time, keep a selection with a mark in every row. One way may serve many rows. Check the selection as a whole. If two ways tie, each may be dispensable while the other remains. Removing both can leave a row empty. If you must report every way tied for first place, preserve the identity of each (C.18 §4.4).
+
+**What will the chooser know?** Group cases that look the same to the chooser when the decision falls due. For one choice with no further inquiry, the shortlist needs a way marked in every row of that group. Match each possible observation to such a way. To report the exact set of winners, you must be able to identify the same full set in every row of a group. If even the full list fails, ask what observation could arrive in time, what new way could serve the group or whether the choice could wait (C.39 §4.3.4). If jobs overlap, can you make the promised choices together with the resources available at the time? Check whether the proposed arrangements can be maintained together and at what cost (§§4.1–4.3). If keeping one way changes the price or availability of another, compare the resulting arrangements on their own terms.
+
+**Can we work from the alternatives instead of listing the cases?** Here is a useful special case. All the ways qualify at the outset. Each remains usable exactly while all the services it needs are available. These losses are the only changes, the costs of using the remaining ways stay fixed and the chooser knows which services are available. The aim is to keep a least-cost way for every allowed combination of losses, including none.
+
+Take a candidate. Which services could disappear while leaving it usable? Can one allowed combination of those losses disable **every** cheaper rival? If so, the candidate is cheapest in that case, possibly tied. If it alone wins there, you need it. If no such combination exists, some cheaper way survives whenever the candidate does. Different rivals can supply that reason in different cases. With distinct costs and timely knowledge of the losses, you need every candidate that can win because each wins alone in some case. Together they suffice because each feasible case has a winner. As before, check that the full list can serve every required case.
+
+When at most one service can disappear and any single loss is possible, look for a service all cheaper rivals need and the candidate can do without. If there is no cheaper rival, the case with no loss already settles the question. When several services can fail together, cross the candidate's own requirements off the list of services each cheaper rival needs. Each cheaper rival must lose at least one service among those left on its list. A single loss may count for several rivals. An empty list for any cheaper rival means it cannot be disabled without also disabling the candidate. Test the proposed losses together against what can actually happen. You have reversed the inquiry. From a disruption you can find a winner. From a candidate you can now work out which disruptions would make it a winner.
+
+**Which cases will the next developer have to test again?** You may be keeping a shorter list of ways to do the job. You can also shorten the list of cases you use to test them. These two choices have different consequences.
+
+Return to the table of cases and usable ways. Suppose any subset of the ways can be kept, their suitability stays fixed and one usable way per row suffices. Where a single choice has to serve several indistinguishable cases, first put their common ways in one row. Check that the chooser can tell the resulting rows apart in time to act. If one row lists every way in a second row, passing the second test guarantees passing the first. Merge duplicate lists. Drop any list that contains a shorter one in the table. For instance, if one row allows only A and another allows A or B, any shortlist passing the first passes the second. An empty row rules out all shortlists.
+
+Try the reverse test. Take a row you omitted. Does it contain all the marked ways of at least one retained row? If so, that retained test still covers it. Otherwise try a shortlist of **all the ways missing from the omitted row**. It passes every retained test and fails the omitted one. If some shortlists are forbidden, look for a permitted one that passes the retained tests while missing that row.
+
+**Example of a test worth recovering.** In three cases the usable machines are A alone, A or B, and A or C. The first test suffices for every shortlist of these machines. Suppose A is no longer available. The shop builds D, which passes the first test and exactly one of the others. Can the shop manage with B and D? It depends on whether D passes the third test. If D passes the second instead, the shop needs C for the third and can use C and D. The total number of successes tells the shop neither which pair to keep nor which jobs to send to D.
+
+Whenever you add a way, redo the inclusion test with its results. Can the new way pass a retained test and fail one it used to cover? If the new arrangement can affect the existing ways, check their entries too.
+
+**Can I work from the grouped rows alone?** Suppose you know exactly how the new way's suitability in each case depends on the list of old ways that work there. Say it succeeds in a case exactly when two particular old ways both succeed. You can add its mark to each grouped row that has both marks. Each of the two old ways must serve the whole group, so this works even if you have lost the individual cases.
+
+Try the same reasoning with a new way that succeeds whenever *at least one* of the two succeeds and fails otherwise. For example, a new machine detects which tool fits and can switch tools automatically even where the operator has no way of telling which tool will work. The operator can always do the job by hand. The first group has two cases. Only the first tool works in one and only the second in the other. Neither tool serves the group on its own. In a second group neither ever works. Both old rows show manual work alone. The new machine serves only the first group. Dropping the second test could now let you approve the machine on its own.
+
+**Can I tell in advance which rules will work on grouped rows?** Take two lists of working alternatives. Apply the proposed rule for adding a mark to the ways the lists have in common. Do you get a yes exactly when you would get a yes on **both** lists separately? If this holds for every pair of lists, including intermediate lists, repeat the argument to combine any finite nonempty group. The rule also preserves earlier inclusions. When one list includes another, their common part is the smaller one. A yes there then gives a yes on both.
+
+If applying the rule to the common part gives a different answer, compare two cases needing a common choice with a single case that allows only the ways common to both. Where both situations are possible, the same old row would call for different new marks. Before losing access to the cases, decide which ones you may have to reproduce.
 
 #### C.40.OP:4.5 - Use archive, front, and pool treatment only for the questions they answer
 

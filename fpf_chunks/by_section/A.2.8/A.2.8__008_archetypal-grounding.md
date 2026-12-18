@@ -6,12 +6,12 @@ section_id: "A.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__008_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:5 — Archetypal Grounding"
-line_start: 8786
-line_end: 8818
+line_start: 9144
+line_end: 9178
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,6 +51,8 @@ The commitment assertion may cite `E-SLO-RESP-1`, incident tickets, timestamps, 
 
 If `OpsTeamProviderAssignment-2026` ends and `RecoveryTeamProviderAssignment-2026` begins, apply the constitutive rule's continuity conditions. When the rule ties duty continuity to the assignment, the OpsTeam commitment ends and a RecoveryTeam commitment begins only after its own required basis and facts obtain. If the rule instead preserves the duty for the same system across a replacement assignment, the continuity decision says so. Any duty that obtains under §4.2 for a different bearer has another occurrence identity.
 
+**Example of an open case.** A covered incident occurs at 08:00. A response is due four hours after occurrence. At 10:00 the provider changes and the incident still awaits a response. Under a rule keeping open cases with the original provider, OpsTeam still owes the response by noon. Under a rule ending that duty and instituting a RecoveryTeam duty for open cases on the original clock, RecoveryTeam owes it by noon. If OpsTeam's duty ends and RecoveryTeam takes only new incidents, neither duty covers the outstanding response after 10:00. Check who else, if anyone, has undertaken to meet the noon deadline.
+
 Likewise, a second policy-recognized act reissuing the same uninterrupted duty identifies another commitment only when the constitutive rule makes that instituting basis identity-bearing; otherwise the new act is a new ground or record for the continuing occurrence.
 
 A policy-recognized speech act can also institute `ShutdownNoticeCommitment-7` directly for admitted system `PlantController-7`.
@@ -61,14 +63,14 @@ If the corpus lacks the constitutive rule or the required instituting-relation p
 
 #### A.2.8:5.2 - Protocol Rule
 
-A protocol description says: “Participants MUST follow the state machine; invalid traces are rejected; traces are retained for audit.” Recover separate claims:
+**Example of finding the bearer of a prescription.** A protocol description says “Participants MUST follow the state machine; invalid traces are rejected; traces are retained for audit.” Which duties can you derive?
 
-- L-claims define the state machine and its safety or progress properties;
-- A-claims define which runtime traces are admissible;
-- one generic normative claim states the participant prescription;
-- one actual `U.Commitment` is asserted only for an admitted bearer after an applicable constitutive rule and its required basis obtain;
-- the duty referents cite the state-machine, admissibility, and trace-retention content by exact identifiers; and
-- evidence claims and trace carriers support later adjudication.
+- Recover the state machine and its safety or progress properties as L-claims. Identify the A-claims that determine which traces are admissible.
+- The first clause prescribes conformance for participants. Identify the state-machine rules it incorporates.
+- For the second clause, separate the admission rule, any duty to enforce it and any report of enforcement (A.6.B §4.2). Who must ensure rejection? Whether anyone actually rejected a trace is a further question requiring evidence.
+- The last clause leaves the keeper of the traces unnamed. Check separately what the policy requires and what anyone actually retained. If retention is required, find the rule that assigns it. An archive operator could bear that duty.
+- For each proposed individual duty, apply §4.2 and cite the exact content that bearer must satisfy.
+- Use trace carriers and evidence claims for later adjudication.
 
 A `ParticipantImplementerSystemRole` reference in the policy names a kind. Identify the actual bearer and apply the constitutive rule with its required basis before asserting the individual commitment.
 

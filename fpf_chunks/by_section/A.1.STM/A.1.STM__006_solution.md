@@ -6,12 +6,12 @@ section_id: "A.1.STM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:4 — Solution"
-line_start: 4335
-line_end: 4493
+line_start: 4657
+line_end: 4815
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -139,7 +139,7 @@ The order below justifies project choices. Start with the use to create, sustain
 
    Then compare concrete people, teams, equipment or other systems that could provide the contribution under the required conditions. A change from welding to another way of joining can change the needed contribution, tools and capable performers even while the intended product stays the same.
 
-   Use A.2 for a needed system-role classification or assignment question and A.2.2 to establish qualified ability and fit. An able candidate can be considered before it is assigned. Tools can participate in production without being independent agential performers; A.13 and A.15.1 govern any actual performer and Work claims.
+   Use A.2 for a needed system-role classification or assignment question and A.2.2 to establish qualified ability and fit. An able candidate can be considered before it is assigned. When the creator uses a tool, ask which choices the toolmaker has already made, what the tool does and what its user must still decide (A.15 §4). A replacement can leave today's output unchanged and take a choice away from the next user. Trace the effect on each recipient (A.1.CSD §4.1). A tool can contribute without qualifying as a performer in its own right. Use A.13 and A.15.1 for claims about actual performance and Work.
 5. **From capable creators to their cooperation.** Determine how their contributions can be made usable together. What must each receive from another, what shared conditions must remain true, and which decisions or changes must be agreed? Separate capability from availability and authority: each contributor may know how to perform its part while their combined work cannot obtain the result. Develop candidate arrangements of contributions, information, resources and decisions through C.32; use B.1.5.EW when the constituent and encompassing work is unclear. A common aim explains why to cooperate but does not settle how. If organization or supporting equipment must change, that becomes another creation question rather than a promise supplied by a team name.
 6. **Repeat for the creators that must themselves be obtained.** A missing instrument may need manufacture; a team may need training or organization; a production installation may need redesign. Apply the same questions to that local system while retaining its contribution to the original SoI. A builder's period of use can be a period in which another system is produced or changed. This connection is not composition: a factory is not a constituent of its product.
 7. **Follow each local result into its receiving use.** State what receives it next and what that use is expected to enable on the way to the common SoI. Inspect the resulting facts as work proceeds. Failed tests, new interests or an unworkable method may reopen the construction, functioning, SoI boundary or even the original purpose. Reopen the premise that failed rather than protect the earlier choice because work has already been spent.

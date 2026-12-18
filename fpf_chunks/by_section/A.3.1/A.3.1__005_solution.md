@@ -6,12 +6,12 @@ section_id: "A.3.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:4 — Solution"
-line_start: 9972
-line_end: 10220
+line_start: 10349
+line_end: 10618
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -27,8 +27,10 @@ dependencies:
   - "B.1.5"
   - "C.2.1"
   - "C.2.P.DR"
+  - "C.29.1"
   - "C.3.1"
   - "C.3.2"
+  - "C.39"
   - "E.18"
   - "E.18.1"
   - "E.20"
@@ -45,7 +47,7 @@ It is a non-agentive holon kind. Part methods can be selected, bounded, ordered,
 
 A `U.Method` is:
 
-* **semantically local**: its identity uses the declared participant meanings, applicability, conditions, intended effects or preserved conditions, and bounds; add an effective reference scheme and local senses only when a meaning difference would change the method identification or a stated comparison;
+* **semantically local**: its identity depends on the reusable action and the declared participant meanings, applicability, conditions, intended effects or preserved conditions, and bounds; add an effective reference scheme and local senses only when a meaning difference would change the method identification or a stated comparison;
 * **concern-explicit**: it states what a future enactment is intended to do or decide and its intended effect or preserved condition;
 * **description-independent**: one method may be described by several `U.MethodDescription` epistemes;
 * **run-independent**: one method may be enacted by many Work occurrences admitted under `U.Work`;
@@ -96,6 +98,7 @@ The following Plain identification aid is optional and is not a data schema. Omi
 ```text
 Method identification aid:
   MethodRef:
+  ReusableAction:
   SemanticBasisIfMeaningVaries:
   Applicability:
   GenericParticipantMeanings:
@@ -128,7 +131,7 @@ Do not decide from words such as *method*, *algorithm*, *process*, or *mechanism
 
 | Plain question | Answer and pattern to use |
 | --- | --- |
-| What reusable way of observing, deciding, deriving, changing, or preserving is meant? | State the `U.Method` under A.3.1: participants, applicability, conditions, intended result or preserved condition, and boundary. |
+| What reusable way of observing, deciding, deriving, changing, or preserving is meant? | State the `U.Method` under A.3.1 by its action, participants, applicability, conditions, intended result or preserved condition, and boundary. |
 | What reusable family of operations and laws is declared? | State the separate `U.Mechanism` declaration under A.6.1: its concern, subject and range meanings, operation algebra, laws, admissibility conditions, and Applicability. |
 | What happened on this dated occasion? | Recover every exact actual performer and its obtaining system-role assignment through A.13, then identify the dated Work occurrence independently under A.15.1. Its enacted Method, extent, containing System, bindings, and resources are occurrence-side facts. Add F.6 attribution through that same assignment only when the receiving claim expressly consumes precise assignment-bound attribution; missing or failed F.6 attribution does not erase the independently admitted Work. |
 | What correspondence, realization, or support claim is being made around those objects? | Name the relation, its participants, predicate, current facts, and subject-pattern locator. If no such predicate is defined, keep the objects separate and stop rather than implying the relation. |
@@ -160,7 +163,8 @@ A useful `U.Method` statement can usually answer these questions in ordinary pro
 
 | Field | What to name |
 | --- | --- |
-| Method name | the reusable semantic way of doing |
+| Method name | how to refer to this way of doing |
+| Reusable action | how the performer obtains the result, which intermediate results are supplied and what rules govern the choices left to the performer |
 | Semantic basis when needed | the effective reference scheme and local senses whose variation would change the method meaning |
 | Applicability | the candidate family, conditions, limits, and qualification window under which the way of doing applies |
 | Method concern | what future enactments are intended to do or decide; this is reusable semantic content, not an actual occurrence |
@@ -191,6 +195,20 @@ Use §4.2 for cross-context correspondence, bounded-use, assurance, and mechanis
 
 Thus *algorithm* and *practice* remain source cues. “The SQL query is the method” fails unless the project can state the reusable way of querying, its admissible inputs, intended result, and stop independently of that query text. “Our review practice is the method” fails when the sentence is about a team assignment, dated review, discipline, tradition, evidence record, or publication.
 
+##### A.3.1:4.5.1 - Can you revise the method from the instructions for using it?
+
+A description may tell you how to make every decision in the present job. When the job changes, can you derive the revised way of doing it from those instructions alone?
+
+First identify the present method under §4.7. Separate the instructions for doing the work from any account of how the developer derived them. State the rule for revising the method. **Hold the change fixed and vary the source from which the instructions could have been drawn.** Work back from a choice in the revised method. What fact about the source would settle that choice? Try to recover it from the present method. If you can derive the entire revised method this way, you have a procedure for making the change.
+
+For a test in the other direction, find two sources that specify the same current method. Apply the same revision to each. Could the revised methods require different actions under the same conditions? If so, the developer needs a way to tell those sources apart. To decide what to keep, group the sources by the revised method they yield. Keep enough to distinguish sources in different groups. If several revisions matter, split a group whenever one of those revisions gives different methods within it (§5.4.1).
+
+For a fixed rule that gives a single revised method for every permitted source, the present method determines the new one exactly when **all** sources specifying the same present method yield the same revised method. You can then use any source for that present method to derive the same revision (C.29.1:4.4). Finding a way to carry out the revision with the available means can still take work.
+
+If the developer must also decide *which change to try*, recover the alternatives they could generate and their grounds for choosing (C.39:4.3.4). A supplied revision rule already makes part of that choice.
+
+**Who noticed the need to reason differently?** When working alone, you may be following your own earlier instructions. Compare two accounts of how you developed the method. What did you take as given? How did you generate alternatives and justify the choice? If only the notation changed, which alternatives would you still try? If you reasoned differently, which ones could you now rule out before trying them? Find a change of task for which the accounts predict different attempts. Keep the task and available information the same for both predictions. Compare them with work done before a hint or earlier note supplied the decisive question. If both accounts still fit, leave the choice between them open. C.39:4.3.4 takes up the recurring pattern across tasks.
+
 #### A.3.1:4.6 - Constructor and process-theory settlement
 
 When a method concerns change, its statement says what change a future enactment is meant to achieve; it does not assert that any referent changed. The same identification rule applies to other concerns, such as observation or proof.
@@ -211,8 +229,9 @@ Apply the same distinction across physical, informational, organizational, and m
 
 #### A.3.1:4.7 - Semantic identity and variants
 
-Two `U.MethodDescription` epistemes describe the same `U.Method` when their EntityOfConcern references resolve to the same A.3.1 identity. For the proposed comparison or reuse, compare their claims about the following method bases separately:
+Two `U.MethodDescription` epistemes describe the same `U.Method` when their `EntityOfConcern` references identify the same reusable way of doing. One description may still be incomplete or mistaken. For comparison or reuse, check the claims of each description against that method. Compare the following separately:
 
+* the reusable operations, what they require as inputs and the rules for choosing or combining them;
 * effective reference scheme and local senses, when a meaning difference matters;
 * generic participant meanings and declared applicability;
 * compatible preconditions;
@@ -221,15 +240,19 @@ Two `U.MethodDescription` epistemes describe the same `U.Method` when their Enti
 * accepted nondeterminism or search behavior; and
 * the same work-facing acceptance relation, when that relation is part of the comparison.
 
+**Try to separate two ways of getting the same result.** Start with the same task. Does one way depend on someone else supplying a result that the other way includes obtaining? Where would one way require an operation that the other would rule out? If the difference concerns how to implement an operation, check what variation the method allows there. The same whole method can admit different methods for a part. If both descriptions refer to one method but disagree about a required action, resolve the discrepancy before relying on that action. An omission alone leaves the question open.
+
 Different control flow, proof notation, programming paradigm, diagram notation, or prose does not by itself make a different method. The converse also holds: the same name, repository, supplier label, or diagram family does not prove identity.
 
 Keep one method across parameter ranges, equipment envelopes, or representation variants only when its declared applicability and the bases used by the comparison admit that variation. A change to an intended result, participant meaning, safety bound, semantic basis, or acceptance criterion that matters to identity requires reconsidering the Method identification under §§4.7–4.8 before asserting refinement, substitution, or a distinct Method.
 
 A discipline may teach a family of methods or one method with variable inputs. To choose for a particular job, identify the required effect, conditions that exclude a candidate, and preferences that distinguish the remaining candidates. State which member you selected and why, or keep the admissible candidates when that is all the receiving decision needs. Binding a value already admitted by the selected way selects a setting of that method. If a required operation changes, compare its meaning and applicability with the original and examine the proposed variant under A.3.1.MV where appropriate. Assigning a date, resources and a performer makes a plan for the job. Its performance is Work. G.5 supplies a grouping or selector when the repertoire needs one. C.11 supports the local choice.
 
-**Same-name methods.** An emergency-department `Triage` method applies to patient presentations awaiting clinical assessment; a clinician enacting it uses clinical signs to assign urgency, escalates unsafe cases, and stops when the evidence cannot support that assignment. A software-defect `Triage` method applies to defect reports awaiting product handling; a product team enacting it uses reproduction evidence, severity, and ownership to choose routing and release impact, and stops when the report cannot support that choice. The shared label identifies neither method. Their participants, applicability, local senses, intended results, and stops distinguish them without a generic context object.
+**Example of two methods with one name.** An emergency-department `Triage` method applies to patient presentations awaiting clinical assessment. A clinician uses clinical signs to assign urgency, escalates unsafe cases, and stops when the evidence cannot support that assignment. A software-defect `Triage` method applies to defect reports awaiting product handling. A product team uses reproduction evidence, severity, and ownership to choose routing and release impact, and stops when the report cannot support that choice. The shared label identifies neither method. Their participants, applicability, local senses, intended results, and stops distinguish them without a generic context object.
 
-**A method without an extra locality object.** `EuclideanGCD` over positive integers closes as one method when the integer meanings, division-with-remainder rule, positivity precondition, decreasing-remainder invariant, and greatest-common-divisor result are stated. If those facts answer the comparison, add no claim scope, context slice, model-use structure, or other locality object.
+**Example of one result obtained by different methods.** Given two positive integers, use `EuclideanGCD`. Replace the pair by the second integer and the remainder on division of the first by the second. Repeat while the second integer is positive. The common divisors stay the same. The second integer decreases until it reaches zero, when the first is the greatest common divisor. A program may compute each remainder by repeated subtraction. The method admits that implementation. Listing all divisors of each original integer and taking the greatest one common to both gives the same answer without using the required reduction. It is a different method.
+
+When the operations and the stated conditions settle the comparison, stop there. Add a claim scope, context slice or model-use structure only if the comparison depends on it.
 
 #### A.3.1:4.8 - Method relations, composition, and Work enactment
 

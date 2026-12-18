@@ -6,12 +6,12 @@ section_id: "A.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:4 — Solution"
-line_start: 2690
-line_end: 2824
+line_start: 2982
+line_end: 3116
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -82,7 +82,7 @@ Dated classification work belongs to `A.15.1`. When a reusable typed recognition
 
 When another use must inspect or cite the judgment, identify an optional C.2.1 classification-assertion or evaluation-result episteme whose EntityOfConcern is the candidate. State the kind, criterion, evaluation frame, judgment and its grounds. A positive assertion needs the six components and the kind-specific condition. For `false`, show why the requirements cannot all hold for this candidate. A failed condition suffices. Evidence can also exclude every admissible way they could hold together while leaving open which individual condition failed. For `unknown`, identify what remains unresolved and how it limits the judgment.
 
-A person or system performing the receiving work separately decides whether to rely, decline to rely, defer, or reopen. Evidence and assurance relations support or warrant assertion claim content. Use G.11 to test whether the selected assertion edition is current. `B.2` addresses the different question whether the existing whole is no longer the right EntityOfConcern for a receiving use. A.1 recognition alone does not establish a B.2 whole-reidentification claim or select B.2.
+The agent responsible for the next decision can rely on the judgment, decline to rely on it, defer the decision or reopen the question. Evidence and assurance relations support or warrant assertion claim content. Use G.11 to test whether the selected assertion edition is current. `B.2` addresses the different question whether the existing whole is no longer the right EntityOfConcern for a receiving use. A.1 recognition alone does not establish a B.2 whole-reidentification claim or select B.2.
 
 Return the judgment to the original decision. Recognition can supply the systemhood premise for a project. If that premise is required and unestablished, the recipient can withhold reliance while membership remains open. A negative classification is warranted once the grounds exclude joint satisfaction. The identity of a particular missing component may remain open. Materialize an assertion only when the downstream task must inspect or cite it. A.1.STM takes up the separate project question.
 
@@ -100,7 +100,7 @@ Current accepted holon-kind examples are:
 
 A project-local holon classification names its concrete C.3 `U.Kind`, the A.1 criterion, any kind-specific criterion, and the direct patterns for the construction facts it uses. A proposed public `U.*` holon kind first passes `E.24.UK` and gains one subject pattern. Before relying on a claim that depends on the candidate being a holon, recover its candidate-side criterion.
 
-Candidate recognition is decided by the six candidate-side constructive components in A.1:4.2, not by agentivity, wording, evidence availability, or a B.2 whole-reidentification result. Grounding work selects the participating objects from the surrounding practice or world, fixes their boundaries, identifies constituents and part relations, recovers the assembly and reidentification rule, and tests the resulting characteristic of the whole and larger-assembly compatibility. Relations may arrange, constrain, assign, qualify, or describe constituents; those relations do not become constituents by that fact.
+To recognize a candidate as a holon, establish the six components in A.1:4.2 and any conditions for the kind you claim. A name, evidence of action or a B.2 finding alone cannot establish holonhood. Identify the participating entities and their boundaries. Establish which are constituents, how they form this whole and what preserves its identity. Test the resulting characteristic of the whole and compatibility with a larger assembly. What you can establish depends on the evidence available to you. What constitutes the whole can remain the same as that evidence changes. Relations may arrange, constrain, assign, qualify, or describe constituents; those relations do not become constituents by that fact.
 
 `U.Method` and a local system-role kind are not decided by whether they act. `U.Episteme` already shows that a non-agentive object can be a holon. `U.Method` is a non-agentive holon kind: submethods can compose into whole methods with their own preconditions, effects, invariants, interfaces, constraints, and assurance hooks, and a whole method can participate in a larger method. A step label or step description is not a method part by label: first recover a `U.Method` submethod rather than a method-description node, order relation, work-plan item, or work occurrence.
 
@@ -161,7 +161,7 @@ Use A.14 and the direct relation patterns to identify collection belonging and a
 
 Systems, epistemes, methods, dated work occurrences, and disciplines are admitted holon kinds under their direct patterns. C.13 may describe their construction only after those patterns identify the parts and whole-forming relations for the candidate. A selected `U.Structure`, including `BoundedModelUseStructure`, organizes already identified relations for a use; selecting or drawing that structure does not establish constructive part-whole relations or that its constituents form a holon; it supplies neither acting eligibility nor a B.2 whole-reidentification result.
 
-FPF avoids unrestricted composition. A set of nearby objects, graph, diagram, system-role-kind or assignment bundle, method algebra, work breakdown, or source table does not become a holon merely because it can be listed or represented as a whole. Several independently identified transformations likewise do not become parts of one composite transformation from shared timing, a changed referent, a method or work decomposition, or a C.13 trace. When the work requires positive transformation composition or transformation holonhood and no direct composition pattern supplies the candidate whole, constituents, contribution, compatibility, and reidentification rule, retain the blocker and stop before A.1 classification.
+The criterion excludes unrestricted composition. A set of nearby objects, graph, diagram, system-role-kind or assignment bundle, method algebra, work breakdown, or source table does not become a holon merely because it can be listed or represented as a whole. Several independently identified transformations likewise do not become parts of one composite transformation from shared timing, a changed referent, a method or work decomposition, or a C.13 trace. When the work requires positive transformation composition or transformation holonhood and no direct composition pattern supplies the candidate whole, constituents, contribution, compatibility, and reidentification rule, retain the blocker and stop before A.1 classification.
 
 #### A.1:4.9 - Slot Filling Does Not Create A Kind
 

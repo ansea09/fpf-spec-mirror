@@ -6,12 +6,12 @@ section_id: "A.2.6:20"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__021_rationale.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:20 — Rationale"
-line_start: 7943
-line_end: 8040
+line_start: 8293
+line_end: 8390
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -93,10 +93,10 @@ These comparisons suggest two useful questions: which conditions matter to the r
 | Capability applicability        | **`U.WorkScope`**                               | **Work scope**                       | —                    | “capability envelope”, “operational applicability”, “operation scope” |
 | Time selector                   | **`Γ_time`**                                    | **Time selector**                    | —                    | implicit “latest”                                                     |
 | Exact local-sense translation | **Obtaining F.9 Bridge + separate affirmative C.2.1 use claim + current A.10 or B.3 reliance** | **Bridge, translation rule and tolerance, checked reliance** | — | automatic Bridge use or treating a loss score as permission |
-| Coverage by cases | Set union of supported scopes | Cases covered under the stated premises | inferring independent evidence from different cases |
-| Independent parallel support | **SpanUnion** | Union of independently supported areas | omitting an essential shared premise |
-| Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | intersecting the input of one stage with the output of another before relating them |
-| Scope edits                     | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**  | —                    | implicit widening                                     |
+| Coverage by cases | Set union of supported scopes | Cases covered under the stated premises | — | inferring independent evidence from different cases |
+| Independent parallel support | **SpanUnion** | Union of independently supported areas | — | omitting an essential shared premise |
+| Joint requirements on a common slice | **Intersection** | Slices meeting all required conditions | — | intersecting the input of one stage with the output of another before relating them |
+| Scope edits | **ΔG+ (widen), ΔG− (narrow), Refit, Translate** | **Widen, narrow, refit, translate**. For incomparable scopes name both losses and additions. | — | implicit widening |
 | Optional didactics | **`Detail (D)`, `KindAT` for the intended treatment of a kind** | **Detail of the description and intended treatment of the kind** | **D / AT** | establish scope separately from either annotation |
 
 **Naming rationale:**
@@ -112,7 +112,7 @@ These comparisons suggest two useful questions: which conditions matter to the r
 * When time changes membership, name exact **`gammaTime`** and its membership boundary; never say “latest.” A time-independent predicate need not inspect `gammaTime`, but keep every selector already declared in the slice.
 * When combining scopes, say which conditions apply to the same input, which reachable outputs must meet the next conditions, and which cases cover the claimed area. Reserve **SpanUnion** for independently supported lines.
 * When exact local-sense translation is current, say: **“through an obtaining F.9 Bridge and a separate affirmative C.2.1 claim for this direction, rule, and tolerance; rely on it only through the current A.10 or B.3 branch, then evaluate membership on the returned scope.”**
-* When widening or narrowing, write **“ΔG+ / ΔG−”**. If support for the affected slices changed, say what support was gained or lost. Use **“Refit”** for unit/parameter normalization only when the exact scope extension is preserved.
+* When widening or narrowing, write **“ΔG+”** or **“ΔG−”** respectively. When the scopes are incomparable by inclusion, report both changes (§7.6). If support for the affected slices changed, say what support was gained or lost. Use **“Refit”** for unit or parameter normalization only when the exact scope extension is preserved.
 
 ###### A.2.6:20.1.3.3 - Source-phrase comparison summary
 

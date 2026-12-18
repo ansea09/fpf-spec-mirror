@@ -6,12 +6,12 @@ section_id: "A.3.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:5 — Archetypal Grounding"
-line_start: 10221
-line_end: 10282
+line_start: 10619
+line_end: 10701
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -27,8 +27,10 @@ dependencies:
   - "B.1.5"
   - "C.2.1"
   - "C.2.P.DR"
+  - "C.29.1"
   - "C.3.1"
   - "C.3.2"
+  - "C.39"
   - "E.18"
   - "E.18.1"
   - "E.20"
@@ -45,7 +47,9 @@ Across the slices below, recognize a `U.Method` by a stable project answer to th
 For these kinds of participants and conditions, what reusable way should a future enactment follow, what result or preserved condition is intended, and when should it stop?
 ```
 
-**Comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release when both contain the required symptom and version data. An evaluator enacting it compares those fields and records `same incident`, `different incidents`, or `insufficient information`; missing version data is a stop. These facts identify the reusable comparison method.
+**Example of identifying a comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release. Both must include symptom and version data. Stop if either is missing. Comparing symptoms and versions alone can leave repeated incidents indistinguishable. Which comparison can settle the question?
+
+Suppose the service logs every incident once with a unique identifier. Each report refers to a logged incident and gives its symptoms and version accurately. For each report, find all log entries consistent with its symptoms and version. If each report identifies exactly one incident, compare the identifiers and record `same incident` or `different incidents`. Otherwise record `insufficient information`. The rule for handling several matches helps identify this method. Another evaluator might be required to investigate further before returning that verdict.
 
 **Actual-transformation branch.** The `Etch_Al2O3` case in 5.1 closes the reusable method without actual-change facts. If a later assertion says that `Wafer-22` changed during Work `W-143`, identify the Work under A.15.1 and the actual transformation of `Wafer-22` under A.3.4 separately; connect them only through a declared predicate or return `missing-governor[work-to-change]`.
 
@@ -67,6 +71,7 @@ SemanticBasisIfMeaningVaries: FabProcessScheme-2026 (`Al2O3`, `target depth`, an
 Applicability: alumina-coated silicon wafer; RecipeWindow-Al2O3-3; qualified PE-4 family
 GenericParticipantMeanings: wafer surface; qualified etcher; admitted gas mixture; target-depth parameter
 MethodConcern: remove the admitted alumina layer to the declared target-depth stop
+ReusableAction: hold pressure and temperature within the declared limits, adjust exposure and stop at the target depth
 Preconditions: material and coating range known; calibration current; gas and safety setup available
 IntendedResultOrPreservedCondition: target depth reached; substrate and maximum-temperature bounds preserved
 ```
@@ -77,13 +82,15 @@ For another pair of instructions, compare their operative choices and constraint
 
 #### A.3.1:5.2 - Optimization model
 
-**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. A planner or solver system enacting it constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the selected schedule, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Missing precedence data, an unstated objective, or incompatible machine eligibility is a stop rather than permission to guess a method variant.
+**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. The planner or solver constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the selected schedule, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Missing precedence data, an unstated objective, or incompatible machine eligibility is a stop rather than permission to guess a method variant.
 
-This identification lets a planner compare two solver packages as descriptions of the same scheduling method. The MILP formulation and solver configuration are `U.MethodDescription` or formal-substrate candidates according to the claim. A feasible schedule can answer a question about what the machines could produce. It qualifies as a `U.WorkPlan` under A.15.2 when it specifies enough of the intended Work to coordinate it, such as the jobs a work centre is to run in each time window. Adoption of the plan may still be open. The dated solver run is Work, and its decision record is a separate result episteme. To establish production, use evidence of what was actually produced for the relevant jobs and period.
+To decide whether the instructions for two solver packages describe the same method, compare their rules for generating and discarding assignments. A solver that receives only a shortlist might rank it exactly as the other does. Who would generate that list after a replacement? If a package specifies only the objective and constraints, you still need to find out how the solver works.
+
+The MILP formulation and solver configuration are `U.MethodDescription` or formal-substrate candidates according to the claim. A feasible schedule can answer a question about what the machines could produce. It qualifies as a `U.WorkPlan` under A.15.2 when it specifies enough of the intended Work to coordinate it, such as the jobs a work centre is to run in each time window. Adoption of the plan may still be open. The dated solver run is Work, and its decision record is a separate result episteme. To establish production, use evidence of what was actually produced for the relevant jobs and period.
 
 #### A.3.1:5.3 - Proof or derivation
 
-`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system enacting it applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations must take another permitted step at this pivot. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
+`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations must take another permitted step at this pivot. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
 
 Recover the claim-bearing episteme expressed by a textbook explanation, proof-assistant script, or formal rule set; apply A.3.2's membership test for `Gauss_Elimination`. A concrete proof-assistant run is Work, and the algebraic structure may be a formal substrate. Using the resulting proof for a project decision additionally needs an evidence or assurance relation.
 
@@ -93,9 +100,25 @@ A graph path, SQL query, checklist predicate, or dashboard table may itself be t
 
 Ordinary wording such as a graph “routes” or a query “calls” is usable when the operation and its participants are recoverable. Apply C.2.P.DR when a representation's form or layout is treated as sufficient to establish method order, dated Work, gate passage, or authority.
 
+##### A.3.1:5.4.1 - Example of a revision that depends on how the instructions were derived
+
+Suppose a product qualifies if and only if it passes at least two distinct tests from one approved group. The developer publishes a table of all qualifying pairs. Given complete results, the operator accepts if a listed pair passed and rejects otherwise. This lookup and the fixed table define the method in use. Preparing the table is separate work.
+
+Two manuals give the same lookup instructions and the same table. Their appendices explain how to regenerate it. Let A, B, C and D name four tests. In one manual the approved group is ABCD. In the other the groups are ABC, ABD and ACD. Both yield all six pairs. The developer now takes each manual in turn, raises the minimum to three passes within one approved group and rebuilds the table for triples. What if only B, C and D pass? The operator accepts under the first revision and rejects under the second. Each pair occurs together somewhere, yet no group in the second manual contains all three.
+
+**Which questions must the developer ask?** Start from the revised rule. For each possible triple, look up its three pairs. A missing pair rules the triple out. For each triple left, establish whether one group contains it. If the groups are otherwise unrestricted, *any* selection of the remaining triples could be right. Make each selected triple a group and make each uncovered listed pair a group of its own. You recover the old table exactly. So even knowing the answers for all the other triples cannot settle the last one. If just those three tests can pass together while the others fail, the answer changes the verdict on that outcome.
+
+If the approving body guarantees that any three tests whose pairs are all listed share at least one group, the developer can issue the new table directly. Include every triple that passes the three pair checks.
+
+**What might reveal a change of reasoning in this example?** Suppose the developer has only the six pairs and this guarantee. Counting a triple as approved whenever all its pairs appear gives the right list. Now consider another job with the same table and no such guarantee. A developer who treats the pairs as sufficient would approve all four triples. One who investigates what the table leaves open can now explain why several incompatible lists fit it and ask for a ruling on a particular triple. If the assignment itself says “check joint approval”, you can observe how the developer checks it. You have already chosen to look beyond pairs.
+
+**Which groups should you keep for repeated changes of threshold?** For this question, start from the original finite list of nonempty groups. Drop each group strictly contained in another. Every pass counted in a smaller group counts in the larger one too. This suffices for any common minimum. Conversely, suppose any set of passes is possible and every positive threshold up to the number of tests is of interest. Take any nonempty set, let exactly those tests pass and require that many passes. Acceptance tells you that the whole set lies in a group. Keep the accepted sets for which no strictly larger set containing them passes its own test. These are exactly the groups retained above. This identifies the distinctions required, regardless of how you store them.
+
+**Back to the development task.** Derive the distinctions to retain from the revisions you want to support. For a choice the instructions leave open, ask which fact about their derivation would change the answer. If operators themselves must establish which tests belong together, compare how they do that as part of the present methods.
+
 #### A.3.1:5.5 - Clinical triage protocol
 
-`SepsisTriage_v3` applies to adult emergency-department presentations inside its declared population and assessment window. A clinician enacting it evaluates the stated signs and measurements, assigns an urgency class, and selects the next clinical response. Insufficient evidence, a patient outside the admitted population, or a presentation requiring another protocol is a stop. The visible result here is the reusable triage method and its boundary.
+`SepsisTriage_v3` applies to adult emergency-department presentations inside its declared population and assessment window. A clinician evaluates the stated signs and measurements, assigns an urgency class, and selects the next clinical response. Insufficient evidence, a patient outside the admitted population, or a presentation requiring another protocol is a stop. The visible result here is the reusable triage method and its boundary.
 
 Recover the claim-bearing episteme expressed by the protocol PDF, order-set screen, or decision-support rule and apply A.3.2's membership test for `SepsisTriage_v3`. Keep its carrier and publication form separate. A clinician's dated assessment is Work. The physiological model or score formula may be a formal substrate or mathematical lens. Admission policy, treatment release, and evidence that triage reduced harm remain neighboring claims under their own patterns.
 

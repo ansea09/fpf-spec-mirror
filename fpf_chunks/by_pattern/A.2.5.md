@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.5.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
-line_start: 6728
-line_end: 7087
+line_start: 7063
+line_end: 7422
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -263,10 +263,10 @@ SystemRoleAssignmentStateAssertion:
     Applicability: bearing inspection Work under InspectionShiftAssignment
     SemanticBasisRefs: omitted; these clauses use the direct subject predicates without another meaning-bearing edition
   assertionPolarity: affirmative
-  systemRoleAssignmentStateExtent: [2026-08-10T09:20, 2026-08-10T12:00]
+  systemRoleAssignmentStateExtent: [2026-08-10T09:20, 2026-08-10T12:00)
 ```
 
-A calibration report is a separate `U.Episteme`; an A.2.4 evidence-use relation can support reliance on this assertion. At noon calibration validity ends and the predicate becomes false, so the first state occurrence ends while the assignment continues. If recalibration at 12:30 makes the same predicate true again, a second occurrence begins under that assignment.
+A calibration report is a separate `U.Episteme`; an A.2.4 evidence-use relation can support reliance on this assertion. Calibration expires at noon. The first interval of readiness excludes noon, although the assignment continues. If an inspection requires readiness up to and including noon, this interval falls short. If recalibration at 12:30 makes the same predicate true again, a second occurrence begins under that assignment.
 
 #### A.2.5:6.2 - Drive Motor in a Pump Assembly
 

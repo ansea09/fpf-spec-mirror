@@ -6,12 +6,12 @@ section_id: "A.1:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__012_rationale.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:10 — Rationale"
-line_start: 2954
-line_end: 2963
+line_start: 3248
+line_end: 3257
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -42,5 +42,5 @@ The recognition base cannot depend on a prior context object without recursion. 
 
 This also prevents ontology duplication. A theory under concern, a theory description, a publication of that description, and the system that edits the publication can all be named without turning the filling of one participant slot into a new kind. Architecture likewise starts from the holon recognized under an admitted kind whose selected structures matter; diagrams and structure descriptions remain epistemes.
 
-The constructional stance is conservative: FPF avoids unrestricted composition and uses A.14 and C.13 before a part-whole claim is relied on for another claim or work occurrence; B.3.5 is added only when a named assurance use elects its profile. This keeps holonic thinking useful without letting every collection, expression, graph, selected structure, or source label become a holon.
+Before relying on a part-whole claim in another inference or in work, establish the part relations under A.14 and the construction under C.13. Add B.3.5 only when the assurance task calls for its profile. This limits which collections, expressions, graphs and selected structures you can treat as wholes with parts.
 

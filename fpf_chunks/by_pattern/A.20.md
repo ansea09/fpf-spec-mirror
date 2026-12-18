@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.20.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
-line_start: 41747
-line_end: 41999
+line_start: 42660
+line_end: 42912
 dependencies:
   - "A.10"
   - "A.15"

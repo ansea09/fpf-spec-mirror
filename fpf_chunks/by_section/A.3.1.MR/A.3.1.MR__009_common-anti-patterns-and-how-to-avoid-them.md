@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 10559
-line_end: 10570
+line_start: 10994
+line_end: 11005
 dependencies:
   - "A.10"
   - "A.13"
@@ -32,7 +32,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The common sequence is the Method.” | Recover applicability, participant meanings, intended result, variation, limits, rivals, and missing contributions first. |
+| “The common sequence is the Method.” | Recover the rule for acting, applicability, participant meanings, intended result, variation, limits, rivals, and missing contributions first. |
 | “The mined model is the MethodDescription.” | Keep the model as an episteme with its subject and claims. Apply `A.3.2` only when that same episteme concerns an admitted Method and makes a substantive claim about it as a way of doing. |
 | “Several candidates form one concern.” | Return one account per candidate; create a separate comparison subject only for a named use. |
 | Treating the order seen in one expert performance as a rule for every job | Establish which choice the evidence distinguishes in this job. To recover wider applicability, use the governing instruction, a supported invariant or other performances where the conditions that matter differ. Keep any remaining ambiguity. |

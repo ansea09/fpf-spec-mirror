@@ -6,12 +6,12 @@ section_id: "F.12:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__005_core-idea-didactic.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:4 — Core idea (didactic)"
-line_start: 134559
-line_end: 134592
+line_start: 136097
+line_end: 136130
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
 
 **Start with what would count even if nobody acted.** Find the rule or agreement that makes a promise apply to this recipient and occasion. A.2.3 supplies the content of the promise. For a claim that a particular party undertook it, establish the commitment under A.2.8. A service offer and the customer's request can differ from the terms they eventually accepted.
 
-**Choose the population before looking for delivery records.** What makes a case eligible? If it is an event in the recipient's work, look for those events, including any that went unanswered. If it is a period of service, account for the time with no activity. If the promise concerns only work actually performed, use the specified occurrences. This choice matters whenever the provider can omit a case and leave every completed job looking satisfactory.
+**Choose the population before looking for delivery records.** What makes a case eligible? If it is an event in the recipient's work, look for those events, including any that went unanswered. If it is a period of service, account for the time with no activity. If the promise concerns only work actually performed, use the specified occurrences. This choice matters whenever the provider can omit a case and leave every completed job looking satisfactory. If the act of admitting a case can change what you see, use §6.1 before relying on the register. When eligibility is uncertain, §6.2 shows which facts could settle the verdict.
 
 **Choose the check from the promise.** Ask which fact would settle whether the promised act occurred or the outcome held. If a record is missing, check what the terms say about that record. It may be evidence about delivery, an input to the acceptance calculation or something the provider separately promised to supply. The same record can serve all three purposes. For the outcome itself, ask how much the gap could change the result. Recover a dated evaluation Work when its performance is itself in question.
 

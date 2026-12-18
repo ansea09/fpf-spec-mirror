@@ -6,12 +6,12 @@ section_id: "A.3.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2/A.3.2__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.2 — U.MethodDescription: Description Episteme for a Way of Doing"
   - "A.3.2:5 — Archetypal Grounding"
-line_start: 12263
-line_end: 12311
+line_start: 12839
+line_end: 12887
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -99,5 +99,5 @@ Patient-specific dated enactment is a Work individual admitted under `U.Work`. I
 
 An episteme whose claims state one reusable method may qualify as `U.MethodDescription`; a BPMN or object-centric process model may represent those claims. A diagram can also represent a work plan, event-log model, or independently selected structure, so its notation does not settle the `EntityOfConcern`.
 
-If readers treat the diagram as a route that tokens or workers must follow, compare that reading with the source claim. Keep an ordered sequence only when the method claim states one. When order comes only from layout, use `C.2.P.DR` and stop at the represented graph, constraints, objects, or events.
+If readers treat the diagram as a route that tokens or workers must follow, compare that reading with the source claim. If the sequence comes from the layout alone, use `C.2.P.DR` and stop at the represented graph, constraints, objects or events. To propose a sequence for carrying out the method, apply §4.7.
 

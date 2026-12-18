@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.7.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
-line_start: 33171
-line_end: 33413
+line_start: 34058
+line_end: 34322
 dependencies:
   - "A.10"
   - "A.13"
@@ -127,7 +127,17 @@ Reading this pattern, consulting a MethodDescription, following a plan, or recei
 
    A directly checkable live cue needs an ordinary observation sentence, not a universal situation record or evidence dossier.
 3. **Recover both Method positions.** State the domain Method and its relevant allowances and stops. When this steering Method is being used, keep that contribution clear. Add a separately grounded co-enactment or admitted-submethod account under section 4.1 only when that relationship is asserted or needed by the receiving use; an ordinary next-action answer need not assert either. Use a description, plan, policy, score, case model, recommendation or dashboard for the information it supplies to the deciding System.
-4. **Form the smallest set of available actions.** Include only actions allowed now by the domain Method and named constraints. If the Method already requires one action and no material branch remains, follow it and stop using this pattern.
+4. **Which actions must you consider?** Keep to actions the domain Method and current constraints allow. If the Method requires one action and no material choice remains, follow it and stop using this pattern. If one workable response suffices, you can stop looking as soon as you establish one. To recommend it as the best, account for the alternatives you leave out (`C.11:4.2`).
+
+   **Could the list itself guide the choice?** Before dropping an offer that nobody took up, ask how it got on the list. Try two cases in which the chooser took different actions. Could the chooser now get the same list in both? What else would let the chooser distinguish the two cases in time?
+
+   Suppose a single decision will settle the matter. To keep the previous choices, first work out what the old rule would select in each case with the original inputs. Now group the cases by what the chooser can tell from the revised list and all other clues available by the deadline.
+
+   Can you reproduce the old choices? For each group, check whether the old rule would select the same action in every case on the original inputs and whether that action remains available (`C.29.1:4.4`). If so, you can assign that action to the group. To guarantee a result, you can use any action that works throughout the group. Check every group.
+
+   When a group has no such action, work back from the conflicting requirements. How could you divide the group so that each part admits a common response? Could you tell the chooser in time which part applies? Could you devise another response that works for the whole group?
+
+   **Test the rule in use.** With the new inputs, what action will it actually select in each case? Will that meet the requirement in time? See §5.5 and `C.39:4.3.4`.
 
    When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` only when an open-ended candidate archive and front are needed.
 
@@ -208,6 +218,18 @@ If the organization's admitted case-handling Method already includes this steeri
 
 An AI system using a model proposes the next inspection action, but a sensor condition changed after the model's input window closed. The model and recommendation remain separate from the deciding and performing Systems. The responsible deciding System refreshes the input, tests the recommendation under the current Method and safety constraints, uses a safe fallback, or stops. A confident score establishes neither currentness, authority, capability, nor the action.
 
+#### A.15.7:5.5 - Can we remove a service nobody books?
+
+**Example of a list that guides the choice.** An automatic dispatcher must book one service per parcel before collection. Each parcel goes to the east or the west district. All the dispatcher knows about the destination comes from the complete list of offers it gets before booking. The booking service lists carriers A and B in that order at fixed rates for every parcel. Of these two, only A delivers on time in the east and only B in the west. The service adds a courier option for every eastern parcel and for no others. The dispatcher books A when the courier appears and B otherwise.
+
+During a shift the booking service announces it will hide the courier offer because nobody books that service. Can dispatch continue as before? Compare an eastern parcel for which the dispatcher booked A with a western parcel for which it booked B. Both bookings remain possible. With the shorter list, the dispatcher would book B for both. Even a new rule for choosing between A and B could not guarantee timely delivery. The dispatcher would have exactly the same information in both cases.
+
+The shift supervisor can ask the service to keep the offer visible while a developer prepares a replacement. For example, the service could drop the courier offer and include the district in every reply before booking. That would give the dispatcher enough information to repeat the old choices. Its present rule would still send both parcels by B. The developer can change it to select A for the east and B for the west using the district directly. If only timely delivery matters, the supervisor could instead arrange for one carrier that delivers on time in both districts and use it for every parcel.
+
+A booking history may show which carrier was booked each time. Who selected the carrier, using which inputs and which rule? Who placed the order? To investigate who recognized that the offer revealed the district, compare the developer’s original assignment and the material available then with the first proposed rule. The assignment itself might have supplied the clue. If only the installed rule survives, its origin may remain open (FPF.Reference §4).
+
+**Back to your decision.** What can the chooser still work out after the change? What will the chooser actually do with the new information? If you need to know who devised the replacement, recover what each participant had already been given before they proposed it.
+
 ### A.15.7:6 - Bias-Annotation
 
 - **Optimization bias:** do not force every responsive choice into a fully enumerated optimization problem.
@@ -222,7 +244,7 @@ An AI system using a model proposes the next inspection action, but a sensor con
 - **CC-A15.7-2 — Method limits.** Is the applicable domain Method and the relevant allowance or stop explicit?
 - **CC-A15.7-3 — Action-guiding information.** Does every stated fact matter to the action, and is the observation, report, recommendation, or other information current enough when that matters?
 - **CC-A15.7-4 — Method relation.** Are domain and steering Methods distinct, with co-enactment or composition asserted only from its own basis?
-- **CC-A15.7-5 — Available actions.** Are mandatory action, recognition, comparison, generation, and tool-planning branches kept separate?
+- **CC-A15.7-5 — Available actions.** Are mandatory action, recognition, comparison, generation, and tool-planning branches kept separate? If the list of actions changes, what can the chooser still infer? How will the rule in use respond?
 - **CC-A15.7-6 — Chooser and performer.** Does the account identify the deciding System and distinguish a named performer, a jointly allocated action or an authorized later choice according to what was decided? Do any claimed authority and capability have their own grounds?
 - **CC-A15.7-7 — First result.** Does the answer state the supported continuation or blocker and its grounds, with any stop or feedback condition needed for its use?
 - **CC-A15.7-8 — History and corrected claims.** Are later observations, plan changes, performed actions and Method changes kept at their actual times, with any refuted earlier claim corrected and its dependents rechecked?

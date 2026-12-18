@@ -6,12 +6,12 @@ section_id: "A.2.9:5"
 section_title: "Worked Communication Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__008_worked-communication-uses.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:5 — Worked Communication Uses"
-line_start: 9514
-line_end: 9613
+line_start: 9878
+line_end: 9979
 dependencies:
   - "A.10"
   - "A.13"
@@ -104,14 +104,16 @@ If an audit becomes necessary later, assess the earlier communication specifical
 * `institutingSpeechActRef = SA-Approve-4711`;
 * `grantorSystemRoleAssignmentRef = U.RelationRef(CAB_Chair_A_ApproverAssignment_2026)`;
 * `grantValidityPolicyRef = EpistemeRef(ChangeControlGrantPolicy_v3)` under `ChangeControlReferenceScheme_2026`; the separately cited `ChangeControlApprovalPolicy_v3` supplies the act-to-grant instituting rule;
-* scope, revocation stance, and validity interval `[2026-06-12T10:04Z, 2026-06-19T10:04Z]` are explicit.
+* the grant covers deployment of change 4711 under `OpsBotDeployerAssignment-CD_Pipeline_v7` during `[2026-06-12T10:04Z, 2026-06-19T10:04Z]`. In this example the policy makes revocation effective on receipt by the deployment service. No revocation has taken effect at the time of the check.
 
 The one-minute speech-act interval and seven-day grant interval are different facts even though the latter begins when the former ends.
 
 
 The utterance is about `ChangeRequestId(4711)`; its policy-selected target and demonstrated effect are the separately obtaining grant. Nothing here claims that the change-request entity itself changed.
 
-Gate predicate `A-Gate-Deploy-4711` may check `exists SpeechAct(type=Approval, utteranceSubjectRefs includes ChangeRequestId(4711), actualPerformerSystemRef=CAB_Chair_A, performedUnderAssignmentRef=PerformedUnderApprovalAssignment-4711, within 90d)`, consume the current grant, and apply other prerequisites; passing the gate neither institutes nor equals the grant. No F.9 Bridge is needed merely because a pipeline consumes the result. A Bridge becomes current only if another receiving use translates or compares a different local meaning.
+For `A-Gate-Deploy-4711`, one possible test of the act is `exists SpeechAct(type=Approval, utteranceSubjectRefs includes ChangeRequestId(4711), actualPerformerSystemRef=CAB_Chair_A, performedUnderAssignmentRef=PerformedUnderApprovalAssignment-4711, within 90d)`. Apply all these conditions to the same occurrence. Verify that it instituted `PER-Deploy-4711` and that the grant covers the proposed deployment, assignment and interval. Apply the other prerequisites. Passing the gate does not issue the grant. No F.9 Bridge is needed merely because a pipeline consumes the result. A Bridge becomes current only if another receiving use translates or compares a different local meaning.
+
+**Example of changing the deployer.** Suppose a replacement pipeline has a different assignment and receives a copy of the ticket on 13 June. The chair's approval still meets the age test. The named beneficiary assignment differs, so this grant cannot authorize the replacement on that basis. Look for a grant covering the new assignment. If the policy instead granted permission by role kind, test the replacement's eligibility under that rule (A.2.8.PER §4.5). To establish who deployed the change, follow the actual Work.
 
 **Near misses.** A ticket row alone is a carrier-backed claim, not the act. `ChangeApprovalProcedure_v3` is a MethodDescription, not what the act enacts. A current approver assignment does not prove that approval Work occurred. Without the exact current policies, the occurrence remains communicative Work but establishes no grant.
 

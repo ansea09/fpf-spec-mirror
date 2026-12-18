@@ -6,12 +6,12 @@ section_id: "A.3.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__006_archetypal-grounding.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:5 — Archetypal Grounding"
-line_start: 12779
-line_end: 12854
+line_start: 13383
+line_end: 13464
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,13 +51,17 @@ keywords:
 
 Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
-For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6. A control policy can determine the input from the observed state. Two policies that differ only outside the conditions of this run can supply the same command throughout it. For a forecast, use the input or policy assumed in the model. To decide which policy the controller applied, use evidence that distinguishes its application in that run. Selecting and describing the policy uses the Method contributions in :4.3.
+For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
+
+Suppose the controller can use a temperature forecast to set the next input. Under one rule the controller calculates the setting from the forecast. Under another it holds the previous setting. Both rules can produce the same commands throughout a run, even when the controller uses the forecast on every cycle. To tell the rules apart, find an operating condition where the first rule would call for a different setting. Calculate the response under each rule, taking account of when the controller would receive the forecast. Include the response to a late reading if that delay is possible.
+
+**Which rule ran?** A test under the new condition can distinguish the candidates. To attribute the earlier command, look for evidence from that run. Which rule was active? Trace the reading through the forecast and control calculation. Check also for an operator override or a fallback that supplied the command. If the record shows only the final setting, the choice can remain unresolved. To identify or describe the procedure, use §4.3.
 
 If the question concerns an actual regeneration of the catalyst bed, recover that event's boundary, observed bed conditions and continuity or reidentification under A.3.4. A proposed trajectory remains available for prediction; the actual-change claim needs the occurrence facts.
 
 #### A.3.3:5.2 - Reliability and operations
 
-A service team asks whether the queue can stay at or below 20 requests. There are 18 at the start of the next interval, ten more are due to arrive and the server can complete at most five during it. The backlog at the end will be at least 23. This balance already rules out the requested bound. A question about the probability of exceeding 20 under uncertain demand needs an arrival and service model.
+A service team asks whether the backlog can stay at or below 20 requests. It counts all unfinished requests, including any in service. There are 18 at the start of the next interval. Ten more will arrive. The server can complete at most five, and every request stays until completion. The final backlog is at least 23. This balance rules out the requested bound. With uncertain demand, estimating the probability of exceeding 20 requires a model of arrivals and departures.
 
 #### A.3.3:5.3 - Evolutionary architecture
 
@@ -119,5 +123,7 @@ Two participants A and B each read shared integer `x` into a local saved value, 
 
 There are six interleavings that preserve those local orders. Only `readA,writeA,readB,writeB` and its A/B reversal finish at 2. The other four finish at 1: both reads occur before either write, so each participant later writes 1. This enumeration identifies allowed histories that defeat the intended two-increment result.
 
-The six histories have no assigned execution probabilities. Inferring a probability of 2/3 for a lost increment from these counts requires a scheduler model that justifies equal likelihood for the six histories. To obtain the intended result for every allowed history, serialize the read-and-write pairs or supply an indivisible increment operation. If that repair introduces waiting, separately check the progress condition required by the use.
+**What determines the probability of a lost increment?** The six possible histories have no assigned probabilities yet. If the scheduler samples uniformly from them, the probability of a lost increment is 4/6, or 2/3. Now suppose that at each step the scheduler picks uniformly among participants with an operation left. After the first read, the two possible next operations are the same participant’s write and the other’s read. The increment is lost exactly when the next operation is the other participant’s read, with probability 1/2. The permitted histories are the same under both rules. A.3.3.TR §5.1 gives the probability of each history when the scheduler chooses uniformly among enabled operations at each step.
+
+**Back to designing the procedure.** To obtain the intended result for every allowed history, serialize the read-and-write pairs or supply an indivisible increment operation. If that repair introduces waiting, separately check the progress condition required by the use.
 

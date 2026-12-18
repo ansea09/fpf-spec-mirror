@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__002_use-this-when.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:0 — Use This When"
-line_start: 11428
-line_end: 11450
+line_start: 11946
+line_end: 11968
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

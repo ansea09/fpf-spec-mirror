@@ -6,12 +6,12 @@ section_id: "C.32.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:4 — Solution"
-line_start: 81809
-line_end: 82124
+line_start: 82957
+line_end: 83328
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -185,6 +185,62 @@ Now let the second technician freely choose either setting after seeing the loca
 No two rows can share a message. Pick a column in which they differ. On that reading, the first technician would need different settings on identical information. Four messages suffice by sending the row. If the second technician sends the message before making a free choice, even a longer message cannot reveal that later choice.
 
 **Back to design.** Decide whose options you intend to keep and until when. Then compare paying for an earlier agreement, changing the channel and moving the decision. If a channel closes before a choice is made, sending faster still cannot convey that choice.
+
+##### C.32.LCA:4.4.2 - Can we still make the earlier choices in time?
+
+A team may have to commit to a course of action before the last report arrives. With the completed records in hand you might be able to tell how the old instruments could have guided each decision. Could you have supplied those readings as the work unfolded?
+
+**For a particular job**, take the first decision affected by the change. Which possibilities could the participant still be facing at that point? Try a choice they could make in all of them. Carry that same choice into every continuation where they made it. Work out what they can learn before their next decision and which responses are still possible given what they have already done. If no response at a later decision can protect the guarantee for all the cases still possible there, revisit an earlier choice. Use C.43 §4.3 when the choices themselves change the reports that can arrive. To keep a particular control rule in service, check the choices it actually prescribes (B.1.5.RS §4.3).
+
+**Example of a commitment that a complete record hides.** A laboratory must name one of two thresholds before a reading arrives. It must then say correctly whether the sample reaches the named threshold. The sample stays unchanged. Either threshold is acceptable, but the laboratory cannot change its selection after seeing the result. The old meter announces which threshold it will test and later gives the answer. It can select either one. The laboratory names the threshold announced and passes on the result.
+
+A proposed meter will choose a threshold independently of the laboratory's declaration and report only yes or no after the declaration. The laboratory has no other evidence of that selection or of the sample value. Each meter can use either threshold in each range.
+
+| Sample value | Answer for the lower threshold | Answer for the higher threshold | What the new meter may report |
+|---|---|---|---|
+| Below both | No | No | No |
+| Reaches only the lower one | Yes | No | Yes or no |
+| Reaches both | Yes | Yes | Yes |
+
+After a yes, the laboratory knows the sample reaches the lower threshold. After a no, it knows the sample falls short of the higher one. So it can always produce a possible old record after the test. Either threshold alone would also be a possible first announcement in every range.
+
+Try committing to the lower threshold first. A no then leaves both the first and second rows possible. They require opposite answers for the lower threshold. Commit to the higher one instead and a yes leaves the second and third rows in conflict. The laboratory has run out of choices. A later reconstruction silently changes which threshold it named earlier.
+
+**What can we change?** Let the meter announce its selection in time, let the laboratory specify which threshold the meter tests, or obtain agreement to name a threshold only when reporting the result. The last change alters the job. For a job that only asks the laboratory to state one true threshold comparison after the reading, the proposed meter already suffices.
+
+**For a family of jobs**, extend the test in §4.4.1 when the possible sequences of readings in each situation are fixed independently of the job and the actions. Keep the same participants and decision times. Allow a finite sequence of choices, finite possibilities, memory of earlier local readings and choices, and any local rule using them in time. Include missing reports as possibilities. Each job specifies which joint sequences of actions succeed in each situation. The participants know the job before starting and cannot exchange further information.
+
+* For each situation write down the complete sequences of readings that can occur under each arrangement. Include which readings arrive together across the team.
+* For each participant fill in one old reading at each decision time using only the new readings that participant has received so far. Wherever that participant has the same history up to that time, enter the same value, even when the later reports differ.
+* Require the entries along each possible new sequence to form one possible old sequence for that situation, across all participants and times. Try alternatives for an earlier entry if it leaves no way to finish. A search cut short can leave the answer open.
+
+A consistent conversion lets each participant feed the converted readings to the old rule at the right times. The resulting actions will follow one of the old possibilities in the actual situation, so every former guarantee carries over. Conversely, include the job of announcing each local reading as it arrives. Accept just the joint sequences the old instruments could produce in that situation. The old arrangement can do this job. Any new rules that succeed at it supply the required conversion, since their earlier announcements are themselves determined by their local histories. This proves necessity when the family includes that job. For a narrower promise, test the jobs it actually covers.
+
+**Return to the installation.** If the conversion fails, look for a commitment that would have to change in light of later news. What distinction would have to reach which participant before that commitment? Recheck the changed arrangement, including the time and resources for making the conversion. A possible old reading used to select an action cannot attest to what any instrument actually measured.
+
+##### C.32.LCA:4.4.3 - Where will we need to adapt the new readings?
+
+Several receivers rely on the equipment you plan to replace. Even if you can preserve every guarantee with access to all the receivers, which ones do you actually need to reach? Name the receivers you would like to leave untouched. Can you make the whole arrangement work with the new readings going straight to those receivers?
+
+**For the job at hand**, start with each receiver you plan to leave untouched. For each possible reading, enter the action its installed rule prescribes. Include the response to a missing report where relevant. At the other receivers, what can you actually change? If you can only adapt an input, choose what to send and follow it through the installed rule (B.1.5.RS §4.3). If several rules fit the observations, a guarantee requires one repair that works for every combination of rules still possible when you commit to it. Check the decisions together under §4.4, with the information, time and authority available to each participant.
+
+**To keep every working set of old rules** for the family of jobs in §4.4.1, suppose we can fit a local adapter before each receiver we are allowed to change. Each receiver still runs its old rule. At a receiver we leave alone, the new reading uses the old set of input values and passes straight through. At the others we may use any conversion allowed in §4.4.1.
+
+In the table of possible readings, fill each entry for a receiver you leave alone with the new reading itself. Can you fill the remaining columns so that the team always gets a possible old combination for that situation? A filling gives you the adapters. They work even if you do not know which of the successful old rules the team will use. Conversely, consider the old rules that simply passed on each reading for the test job in §4.4.1. The untouched receivers must now pass on their new readings. Success with these rules supplies exactly such a filling. This last argument needs the promise to include those rules on that job.
+
+**How to choose where to intervene.** First make sure a repair exists when you can use every permitted change. Then try leaving a group of the modifiable receivers untouched. Allow all permitted changes elsewhere. If you can prove that no repair works on those terms, every repair must change at least one member of that group.
+
+To narrow the conflict, allow a change at one more receiver in the group. If a repair is still impossible, keep that permission. Otherwise restore the restriction. Try each member in turn. Look for a set of receivers that includes at least one member of each conflict you have found. Try the whole design again with changes allowed only at the selected receivers. Another conflict may emerge. B.5.QD.CF:4.3 shows how to use each failure to reconsider where to intervene. This works while granting permission leaves all former options available.
+
+**Example of two repairs that involve different receivers.** Three receivers A, B and C each copy an incoming bit to a switch. In one operating mode all switches must agree. In the other, A and C must agree and B must differ. No receiver sees the mode. Before the replacement, the incoming bits always give a permitted setting. Either permitted combination can arrive in each mode. A replacement reverses the bit sent to B. The only permitted changes are local adapters, one per receiver, each able to map its incoming bit to either value.
+
+Leaving A and B alone fails in both modes, whatever C does. Leaving B and C alone fails for the same reason. If you can reach B, reverse its bit again. If B is sealed, you must change both A and C. Reversing both bits works. All three switches then take the complements of their old settings. In each mode that combination was possible before.
+
+When both repairs are available, each receiver can stay as it is in some repair. The two repairs preserve the required agreement and disagreement. A record of which switches agree cannot distinguish the repairs. For the same transmission, compare the bit sent towards A, before any local adapter, with A’s switch setting. A match identifies the repair at B. A mismatch identifies the repair at A and C.
+
+Now suppose we must reproduce the particular bits sent before reversal. Treat the two original triples in each mode as different situations. Each now allows just its original setting. Reversing A and C fails this test.
+
+**Return to the installation.** Arrange access for a combination you have shown will work. Verify the timing, authority and resources for fitting and using the adapters. Keep the reason each group of restrictions prevented a repair. If the only change is losing access to a receiver, those conflicts still constrain the choice among the remaining repairs. If a new option lets you change the signals at their source, which arguments for adapting inputs at the receivers still hold? When a change affects what others can observe, rebuild the table or follow the resulting histories (§4.4.2 and C.43:4.3).
 
 #### C.32.LCA:4.5 - Compare architectural alternatives
 

@@ -6,16 +6,17 @@ section_id: "A.6:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__003_problem.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:2 — Problem"
-line_start: 14461
-line_end: 14475
+line_start: 15264
+line_end: 15278
 dependencies:
   - "A.10"
   - "A.15"
   - "A.2.8.PER"
+  - "A.4"
   - "A.6"
   - "A.6.0"
   - "A.6.1"

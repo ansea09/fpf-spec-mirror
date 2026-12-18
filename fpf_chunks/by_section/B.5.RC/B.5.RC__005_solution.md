@@ -6,12 +6,12 @@ section_id: "B.5.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:4 — Solution"
-line_start: 50497
-line_end: 50559
+line_start: 51410
+line_end: 51483
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -66,9 +66,20 @@ Begin with the available inputs. Apply an operation when its prerequisites and c
 
 If the construction uses a notation you can read but cannot operate with, use A.6.3.RT to prepare a usable expression under its rules. If interpreting the notation remains the difficulty, obtain that missing preparation. A more legible expression helps only when it preserves the relation required by the operation.
 
-Where an operation admits several outputs, select one that permits the intended continuation. If the source only guarantees that some suitable object exists, determine whether its account also provides a way to obtain the instance your next use needs.
+If the source guarantees that a suitable object exists, does it also give you a way to obtain one? If you already have a result that meets the present need, use it. When you must be able to repeat the construction, look for a choice hidden in the example. Could the operation have produced something else?
 
 Retain the difference between the construction being described and the trial. One successful trial can reveal the method and expose a gap. A claim about a whole class of inputs additionally needs the argument or other subject support appropriate to that claim.
+
+##### B.5.RC:4.4.1 - Who gets to choose the result of an operation?
+
+Try replacing the result in the example with another one the operation allows on the same input. Where would your construction first fail? If the performer can select the result, recover how to make that selection. If a service can return either result, the performer may be able to reject the unsuitable one and still have no way to get the other. Could every retry return the same answer?
+
+**When you need a guarantee**, start with a request you can actually make. Establish that the service will answer in time or show how to finish even if it does not. Can you use every answer it may give to that request (C.39.SA §4.3)? If one would defeat the construction, work back from that answer in two directions.
+
+* **Before asking**, what makes that answer permissible? Find the part of your request that lets the supplier offer it. How would you have to change that part to rule out this answer and others that fail for the same reason? Check that you may make the new request, that it still has a solution and that every remaining answer works for the original task.
+* **After receiving the answer**, what property does it still have? What operation could use that property to produce what you need? Try the operation on the other answers too. If you would act differently, how would you tell when to do so? Try using just what reaches the performer. To find what to keep from the original input, imagine you have finished. What could you recover from the required result that the performer could have lost along the way? Can you put that information back, and would it suffice together with the reply?
+
+You can change both the request and how you use the reply. To find a gap, look for different jobs that could reach the performer with the same information. A procedure using only that information must work for the whole group. If it cannot, ask where someone can still distinguish the jobs and use that distinction in time (C.39 §4.3.4). If you devised the request or conversion yourself, distinguish it from what the source supplied. Establish why it works under the allowed operations. If the job permits occasional failure, assess the proposed procedure against that allowance.
 
 #### B.5.RC:4.5 - Establish the property and continue
 

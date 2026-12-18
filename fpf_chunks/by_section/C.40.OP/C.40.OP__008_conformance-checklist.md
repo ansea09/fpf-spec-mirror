@@ -6,17 +6,19 @@ section_id: "C.40.OP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__008_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:7 — Conformance Checklist"
-line_start: 95593
-line_end: 95606
+line_start: 97092
+line_end: 97106
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
   - "C.18"
   - "C.19"
+  - "C.38"
+  - "C.39"
   - "C.40.DC"
   - "C.40.JF"
   - "C.40.PC"
@@ -37,4 +39,5 @@ keywords:
 9. **MUST NOT** force one scalar winner, universal horizon taxonomy, selected programme, or work permission from a retained set.
 10. **MUST** localize changed-premise effects, retire defeated retention claims, and preserve unaffected independent opportunities.
 11. **SHOULD** return a discriminating question when its answer could change a retained opportunity or path, and keep the account no larger than its receiving use requires.
+12. When a shorter list is claimed to preserve a later choice, **MUST** establish what the chooser can still obtain with it across the stated changes, using what the chooser can know in time. Check joint omissions and any effect of retention on availability.
 

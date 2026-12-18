@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__005_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:4 — Solution"
-line_start: 10442
-line_end: 10506
+line_start: 10863
+line_end: 10937
 dependencies:
   - "A.10"
   - "A.13"
@@ -34,7 +34,7 @@ For every materially different reusable way that still fits the evidence, write 
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
-Each positive candidate account is one `U.Episteme`. Before Method admission, distinguish the possible reusable way as one provisionally identified candidate entity: give it a working designation and enough source-supported participant meanings, applicability hypothesis, intended result or preserved condition, variation, and limits to tell it from rivals. That candidate entity is the account's `EntityOfConcern`.
+Each positive candidate account is one `U.Episteme`. Before Method admission, give each possible reusable way a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
 
 The account's effective reference scheme states only the designation and interpretation rules needed to read source terms such as performer, activity, cue, event, result, and stop. Add measurement or comparison rules only when the account uses them. This provisional entity identification admits neither a `U.Method` nor a `U.MethodDescription`.
 
@@ -57,7 +57,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 5. **Distinguish each candidate subject.** For every materially different possible reusable way, state the provisional identity and scheme from §4.1. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
 6. **Write one account per candidate.** Ask the `A.3.1` questions without granting Method membership: applicability, participant meanings, preconditions, intended result or preserved condition, reusable actions, supported parts or interfaces, allowed variation, and stops. Mark every unsupported position unknown rather than filling a familiar template.
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
-8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
+8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
 
    Separately select investigation only when its attainable contribution warrants its whole design, acquisition, interpretation and displaced-Work burden.
 9. **Return the result warranted for the receiving use.** Return one or more candidate accounts ready for `A.3.1` identification or specialist work, with a separate comparison only when needed; or lower to a Work-related record, local regularity, performer-specific habit, observed sequence, or unresolved cue. Prepare MethodDescription-authoring input separately. The same account can qualify as `U.MethodDescription` only after its `EntityOfConcern` is admitted as one `U.Method` and its claims pass `A.3.2`.
@@ -65,6 +65,16 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 **When the source is a live demonstration.** Identify what the observer can see and what is already known about the proposed method. A performance of a known method can show a visible feature directly. If a signal arrives just as a fixed waiting time expires in the recorded or observed episode, acting on the signal and acting after a fixed delay can both explain the timing. For example, suppose the signal can arrive after the fixed delay. If each rule calls for immediate action at its own cue, look for a record that places the action relative to the end of the delay and the arrival of the signal, with enough precision to resolve the gap. A single completion date could be the same for both rules. If either rule allows deferral, check whether both would permit the observed time. Retain the evidence at its actual scope when the methods remain indistinguishable. Admission of the observed episode as `U.Work` uses independently established enactment grounds from step 2.
 
 The performed occurrence can itself serve as a model of the selected feature. A gesture or utterance can additionally express claim content under a recoverable interpretation. A judgement about the observer's capability needs evidence about that observer under A.2.2. Evidence of a gain also calls for a comparable prior basis. Attributing the change to this demonstration calls for grounds connecting the two.
+
+##### A.3.1.MR:4.2.1 - Where did a choice enter the work?
+
+Suppose a performer’s actions fit a rule for choosing what to do. Could someone preparing the work have applied that rule already? The performer might simply follow a supplied instruction or handle every case presented. Check what each participant could tell and do in time. Include earlier work by the same agent.
+
+**Work back from a recorded action.** Which alternatives could the performer still choose? Trace how the work reached them. Who filtered or ordered the cases? Was an answer suggested, or an attempt corrected automatically? Look for a case where following the supplied order or suggestion would lead to a different action from applying the rule to the original evidence. Establish what actually reached the performer and what they tried before a correction. An offer of help, receipt of it and acting on it can leave different evidence (A.15:4, C.44:4.6).
+
+**Work forward from an occasion.** If an earlier selection could have hidden omissions, use the condition that called for action to find occasions independently of the selection. Could such an occasion pass without appearing in the records you used? Compare the occasions you find with those recorded. Follow a missing case as far as the evidence permits. Did the occasion arise? Did the performer have a way to notice it? If the only record starts when the service sends a notice, you may be able to explain responses to notices while leaving responses without notice unresolved.
+
+Compare the candidates for the part of the work you need to explain. At the scale of the whole, both arrangements may still implement one method if it leaves that allocation open. If only the identity of the actual performer differs, keep that question with the Work. A separate candidate account is for a different reusable way.
 
 #### A.3.1.MR:4.3 - Select the result branch
 

@@ -6,12 +6,12 @@ section_id: "A.2.3:4"
 section_title: "Solution - Define U.PromiseContent as the promise-content episteme"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__006_solution-define-u-promisecontent-as-the-promise-content-episteme.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:4 — Solution - Define U.PromiseContent as the promise-content episteme"
-line_start: 5922
-line_end: 6138
+line_start: 6255
+line_end: 6471
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -197,9 +197,9 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
   Method-selection work may yield a C.11 `ChoiceResult`; `enactsMethod` obtains between the later delivery-work occurrence and the selected `U.Method`. A relied-on episteme is a `U.MethodDescription` only when it meets A.3.2 membership, and the promise-content or acceptance claim may cite it for the named use.
 
 * **Run‑time:**
-  For request or visit Work, use A.13 to identify the actual consumer System `S`, then let A.15.1 admit `requestWork` independently. If the current use must also state under which assignment the request was performed, F.6 checks `performedUnderAssignment(requestWork, consumerRA)` against the same assignment used by A.13 and compares `S` with `consumerRA.HolderSystemSlot`.
+  For request or visit Work, establish who acted and for whom. Use A.13 to identify the acting System `S` and A.15.1 to establish the occurrence independently. For example, a dispatcher may request a repair on behalf of the customer entitled to it. If the claim is that the consumer made the request (`requestWork`) under `consumerRA`, check `performedUnderAssignment(requestWork, consumerRA)` under F.6. If a representative made it, check any attribution against that representative’s assignment. Establish any required authority to act for the consumer.
 
-  For delivery Work, use A.13 to identify the actual provider System `S`, then let A.15.1 admit `deliveryWork` independently. If the current use must also state under which assignment the delivery was performed, F.6 checks `performedUnderAssignment(deliveryWork, providerRA)` against the same assignment used by A.13 and compares `S` with `providerRA.HolderSystemSlot`.
+  For delivery, identify the System `S` that performed the work under examination (A.13) and establish `deliveryWork` independently under A.15.1. When attributing that Work to `providerRA`, use F.6 to check `performedUnderAssignment(deliveryWork, providerRA)` against the same assignment used by A.13, including the match of `S` to `providerRA.HolderSystemSlot`. If a provider engaged another party, check which contribution the promise requires of the provider itself. Trace how the other party’s work contributed to the delivery (B.1.5.EW).
 
   When the criterion requires a particular evaluation or the claim concerns how it was performed, use A.13 to identify the actual evaluator and let A.15.1 admit the dated occurrence before saying that it enacts the Method selected by `acceptanceSpec`. Add F.6 only if the current use must also state under which assignment the evaluation was performed. Cite the optional MethodDescription only when the evaluation claim depends on that edition. The actual evaluation-operation application carries its argument bindings and result value. When another use needs a durable verdict episteme, C.2.1 governs that episteme and A.15.PROD governs any current identity-inception claim. For a quantity of accepted service, apply §4.1.2 to the unit named by the agreement.
 

@@ -6,12 +6,12 @@ section_id: "A.15.11:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 34756
-line_end: 34765
+line_start: 35669
+line_end: 35678
 dependencies:
   - "A.15"
   - "A.15.7"

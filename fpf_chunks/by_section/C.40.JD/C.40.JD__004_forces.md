@@ -6,12 +6,12 @@ section_id: "C.40.JD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__004_forces.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:3 — Forces"
-line_start: 96237
-line_end: 96246
+line_start: 97743
+line_end: 97752
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

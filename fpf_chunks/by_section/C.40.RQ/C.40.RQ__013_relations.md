@@ -6,12 +6,12 @@ section_id: "C.40.RQ:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__013_relations.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:12 — Relations"
-line_start: 95880
-line_end: 95890
+line_start: 97386
+line_end: 97396
 dependencies:
   - "A.10"
   - "A.10.1"

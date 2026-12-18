@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__009_conformance-checklist.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:7 — Conformance Checklist"
-line_start: 12548
-line_end: 12558
+line_start: 13150
+line_end: 13161
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -27,6 +27,7 @@ keywords:
 - [ ] Every named use has a receiver, action or decision, situation, qualification window, and stop.
 - [ ] Included claims say something substantive about the Method as a way of doing. An enactment or learning description lets the prepared reader recover the needed operations and their input/result connections, or exposes the missing contribution. If the commission leaves a rule, scope or part of the method for the learner to construct, the exercise leaves that choice to them and the explanation shows how to make it.
 - [ ] Use coverage distinguishes exposed claims, deliberate omissions, unresolved gaps, and return conditions.
+- [ ] When turning a rule into instructions, the author distinguishes required choices from those made in preparing the instructions. The instructions show how to obtain the required options with the information available at each commitment, or identify the missing contribution.
 - [ ] WorkPlan, dated Work, actual participants and results, operation declarations, evidence, capability, permission, authority, representation, publication, and carrier claims remain separate.
 - [ ] Representation choice does not decide MethodDescription membership.
 - [ ] When a description is commissioned, deliver the account the recipient can use. A coverage judgement states which claims the edition supplies for that use. Method fit, effectiveness, assurance and actual use each require their own grounds.

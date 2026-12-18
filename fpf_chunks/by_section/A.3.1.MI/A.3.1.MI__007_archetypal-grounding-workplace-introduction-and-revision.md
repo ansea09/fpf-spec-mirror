@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:5"
 section_title: "Archetypal Grounding - Workplace Introduction and Revision"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__007_archetypal-grounding-workplace-introduction-and-revision.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:5 — Archetypal Grounding - Workplace Introduction and Revision"
-line_start: 11974
-line_end: 12009
+line_start: 12541
+line_end: 12582
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"
@@ -51,9 +51,15 @@ Records show that the lesson occurred, but individual rehearsal was repeatedly c
 
 The method engineer connects delivery records, the sequence of detection and correction, current capability evidence and report outcomes. This supports continuing the existing safeguarded review under its established conditions. It also identifies a rival explanation worth considering: supported joint review may supply the immediate checking function while creating a different opportunity for learning. Whether newcomers learn from that participation remains an open question.
 
-Suppose a receiving decision now concerns assigning newcomers independent reviews next month. A feasible comparison uses archived reports with known mismatches, including an unfamiliar unit convention, and records each newcomer's answer before help, the help given and the final correction. The inquiry designer must justify case coverage, comparison, timing, assessment and attainable burden; merely scheduling the exercise is not a result. If the protected inquiry window is unavailable, independent assignment stays unsupported and the existing review can continue. A decision to retain supervision can settle next month's assignments while an agreed assessment on archived reports is still due. If the assessment can no longer be delivered as agreed, seek a change from those authorized to make it.
+Suppose a receiving decision now concerns assigning newcomers independent reviews next month. Here is one comparison. Use archived reports with known mismatches, including an unfamiliar unit convention, alongside correct reports using the same conventions. Give each newcomer the ordinary assignment and access to the sources. Keep the answer key with the observer. Can the reviewer identify the conflicting records and also recognize when no correction is needed? Record the first answer, any help given and the final decision, including who made a correction. Include missed reviews when judging timely detection. If help on one report could reveal the next answer, use fresh cases. Allow for any learning that carries over (C.44:4.6).
 
-After such an authorized comparison, suppose the observed records show that newcomers detect familiar identifier mismatches unaided but require expert help for the unfamiliar unit convention. Return that differentiated result to the capability owner and to A.3.1.FT; it supports neither a blanket failure nor unrestricted transfer. C.11.MV includes the expert's time. A.3.1.MI can develop a proposed introduction variant using joint review and later independent rehearsal. A.3.1.MV determines whether its changed reusable operations constitute a variant; retaining the intended checking and learning functions does not settle that identity question.
+The inquiry designer must justify case coverage, comparison, timing, assessment and attainable burden. If the protected inquiry window is unavailable, independent assignment stays unsupported and the existing review can continue. A decision to retain supervision can settle next month's assignments while an agreed assessment on archived reports is still due. If the assessment can no longer be delivered as agreed, seek a change from those authorized to make it.
+
+After such an authorized comparison, suppose the observed records show that newcomers correctly distinguish the familiar identifier errors from valid entries unaided. With the unfamiliar unit convention they correct the errors only after an expert points them out. Give the capability owner this result for the cases observed. Use A.3.1.FT to assess any proposed transfer and C.11.MV to include the expert’s time in the comparison. The method engineer could propose joint review followed by independent rehearsal. Compare its operations with the original introduction strategy (A.3.1.MV). The strategy can change while retaining the intended checking and learning functions.
 
 The adaptation account records when the joint-review change was chosen and when it operated. If rehearsal and coaching change together, give the result observed under that arrangement. Use the records to establish what each participant did. If the next choice depends on what would happen without coaching, assess that change under the relevant conditions. The original lesson remains a delivered event, and the new evidence can change the judgement about how it could support learning.
+
+**Example of one change affecting both the review and how newcomers learn it.** Suppose a service can now check every report and sends reviewers only the entries it flags. The service selects what to investigate. Newcomers practising on that queue lose the opportunity to decide where to look in a complete, unmarked report. Check the incoming reports independently. Include reports absent from the queue and unflagged entries in reports that did reach it. Did a discrepancy escape both the service and the reviewer? Separately, can a newcomer detect a discrepancy before seeing the flags? If independent detection matters, test it even if the service has caught every error observed so far.
+
+A team that still needs independent review could keep the service in use and reserve some complete reports for supervised practice before revealing the flags. Keep the qualified release review in place. Check whether the team can do both jobs in time. If the service is intended to take over detection permanently, reconsider what each reviewer must still be able to do, including during an outage.
 

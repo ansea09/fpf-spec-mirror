@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 3742
-line_end: 3845
+line_start: 4058
+line_end: 4163
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -56,7 +56,7 @@ Before testing systemhood, ask whether the current decision already concerns one
 
 If this result answers the decision, stop here. Name the object, its subject pattern, and what you can now do. Do not apply A.1 as a recurring project ritual. This is a local stop: it neither supplies nor removes the shared SoI and use hypothesis required for a systemic project account. Use A.1.STM when that common basis or the local result's connection to it is the question.
 
-If a needed relation has no current governor, state the exact participants and blocked receiving use, return `missing-governor[...]`, and continue under A.6.RCD. Do not substitute `relatedTo`, a graph edge, or a local bundle.
+Once you know the participants, state the claim you need about them. Follow A.6.P.WMR for a claim about work or the use of a result. If a direct predicate is missing, use A.6.RCD to see whether you can establish it from facts about these participants. A diagram edge or the word `relatedTo` leaves that work undone. Report `missing-governor` when the governing rule itself is missing.
 
 #### A.1.SCR:4.3 - Apply A.1 only when systemhood remains load-bearing
 
@@ -95,9 +95,11 @@ After the first result, add only claims consumed by the decision. Shared extent,
 
 #### A.1.SCR:4.6 - Keep service/access recovery independent
 
-When service or access wording is the unresolved phrase, start in A.6.P §4.11a. A.6.P names the service-provision Work, Method, PromiseContent, system-role assignment, bearer, access-providing arrangement, permission, status, or direct relation. Use A.1.SCR only if the repaired sentence makes a separate system-dependent assertion about the entity recovered there—a bearer or access-providing arrangement.
+When the wording leaves the meaning of service or access open, begin with A.6.P §4.11a. Identify what is offered, who participates, what is done or which entity is in question. Return here for a claim that depends on whether the bearer or the arrangement providing access is a System.
 
-“My service stopped” does not by itself say that a system stopped. Service-provision Work may have ceased, a deployed or physical bearer may have stopped or become unavailable, an access-providing arrangement may be proposed as the system whose functioning stopped, or promised availability/fulfilment may have failed. Use A.1.SCR only to test a separately proposed bearer or access-providing arrangement when its system boundary matters to the decision.
+For example, “My service stopped” might report that work ceased, equipment failed or a provider missed an availability target. The customer might want to know whether an access arrangement still works after a change of equipment. A test of one device may locate the equipment failure while leaving the availability claim open.
+
+**Which system must now perform the operation?** Locate the choice or change on which the result depends. Could the same System continue to exist while another participant takes over that operation? In the dispatch example in §5.1, a reconnect can preserve the running instance. Suppose an external provider matched each reply to a request. Its replacement forwards replies for the running instance to match. To find out who made a match, trace the work on that request (A.15 §4). To decide whether the instance can take over, specify what it will receive in time and check that ability under the changed conditions (A.2.2 §2.1).
 
 #### A.1.SCR:4.7 - Connect recognition to the project SoI
 

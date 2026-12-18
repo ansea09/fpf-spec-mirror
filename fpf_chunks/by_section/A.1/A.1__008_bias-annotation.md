@@ -6,12 +6,12 @@ section_id: "A.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__008_bias-annotation.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:6 — Bias-Annotation"
-line_start: 2893
-line_end: 2906
+line_start: 3187
+line_end: 3200
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -41,7 +41,7 @@ Relevant lenses: **Onto**, **Arch**, **Epist**, **Prag**, **Gov**, **Did**.
 This pattern intentionally resists:
 
 - **system-bias:** treating all objects as acting physical systems;
-- **episteme-agent bias:** assigning work, authority, or decision to claim-bearing epistemes;
+- **episteme-agent bias:** crediting an episteme with knowing, deciding, authorizing or performing work.
 - **collection-bias:** treating any collection as an acting collective;
 - **boundary-bias:** treating boundary words, diagrams, folders, or sections as holon delimitation by appearance;
 - **interaction-bias:** using one word for transformation, signal, source use, publication use, evidence relation, probe relation, and control relation;

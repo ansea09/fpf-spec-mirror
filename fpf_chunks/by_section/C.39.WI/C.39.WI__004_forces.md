@@ -6,12 +6,12 @@ section_id: "C.39.WI:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__004_forces.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:3 — Forces"
-line_start: 91198
-line_end: 91209
+line_start: 92485
+line_end: 92496
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

@@ -6,12 +6,12 @@ section_id: "A.2.6:7"
 section_title: "Scope Algebra"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__008_scope-algebra.md"
-commit_sha: "61422ebbcebd40e5d5b9b37b3e800fb8c12d4802"
+commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:7 — Scope Algebra"
-line_start: 7426
-line_end: 7529
+line_start: 7763
+line_end: 7879
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -42,6 +42,12 @@ For exact slice `x` and scope `S`, evaluate `member(x, S)`.
 * `unknown`: the available evaluation cannot decide; the guard abstains or follows an explicitly governed reliance policy without asserting exclusion.
 
 For a finite target set `T : ContextSliceSet`, `coversSet(S,T)` abbreviates `for every x in T, member(x,S)`. Scope-to-scope `scopeSubset(S1,S2)` instead means `for every x, member(x,S1) implies member(x,S2)`. A target set is neither a scope nor a substitute for one. There is no “close enough” membership and no implicit widening.
+
+**What is still unknown?** First ask whether you can identify the slice. For example, suppose all the selectors of an installation are known except which of two interface editions it used. Test both candidate slices against the claim scope. If both are members, the claim covers either installation condition. If neither is a member, neither permits you to rely on the claim. If one is a member and one is excluded, find which edition the installation used or state the conditional answers. If a check itself is undecided, keep that possibility open.
+
+This argument by cases can establish coverage. If the receiving rule also requires the installation's actual edition, identify it separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
+
+For a decision about several jobs, follow each unresolved fact through all the jobs it affects. For example, if the installation ran only one edition throughout a shift, identifying the edition used for one job settles that question for every job there during that shift. In your own count of missed jobs, preserve any such dependence (F.12 §6.2).
 
 Membership evaluation work, its inputs and A.6.1 bindings, an optional C.2.1 result episteme, and a C.29 table remain neighboring objects.
 
@@ -111,15 +117,22 @@ Observed mismatch, calibration error, and counterexamples are evidence about the
 
 #### A.2.6:7.6 - Δ‑Operations (Widen, Narrow, Refit)
 
-* **Δ‑G+ (widen).** Monotone expansion: `S proper-subset S-prime`. Every added slice requires direct support under the receiving use; a Bridge and affirmative translation-use claim can define a mapping but supply no such support by themselves.
-* **ΔG− (narrow).** Monotone restriction: `S′ ⊂ S`. Often used to remove areas invalidated by new findings.
-* **Refit.** A different expression or parameterization designates the same extensional scope after normalization (for example, changing units or factoring common predicates). Refit MUST NOT alter membership and does not create another scope value.
+**What changes for earlier uses?** Compare the old and proposed scopes on the same interpretation of their slices. Check both directions of inclusion. Which slices would lose coverage? Which would gain it? A single counterexample settles the failure of one inclusion. To establish inclusion you need grounds covering the whole set. If the evidence leaves either inclusion open, say which slices you can decide.
 
-**Refit (normalization).** A refit **MUST preserve membership** exactly: `extension_RS(S_after) = extension_RS(S_before)`, so both expressions designate the same scope value. Any change that alters boundary inclusion through rounding, unit conversion, or discretization is a ΔG± change, not a refit.
+* **ΔG+ (widen).** Monotone expansion: `S proper-subset S-prime`. Every added slice requires direct support under the receiving use; a Bridge and affirmative translation-use claim can define a mapping but supply no such support by themselves.
+* **ΔG− (narrow).** Monotone restriction: `S′ ⊂ S`. Often used to remove areas invalidated by new findings.
+* **Gains and losses together.** If each scope contains a slice the other lacks, the scopes are incomparable by inclusion. Identify the retained slices, the losses (ΔG−) and the additions (ΔG+). This amounts to narrowing to the intersection and widening from there. The comparison describes the two changes even if no intermediate edition existed. Check which earlier uses lose their grounds and establish direct support for the additions. For retained slices, check whether the claim and its support still hold there.
+* **Refit.** A different expression or parameterization designates the same scope after normalization. Refit **MUST preserve membership** on every slice. A change of units can meet that condition.
+
+For a refit, `extension_RS(S_after) = extension_RS(S_before)`. Compare the actual boundary values after unit conversion, rounding or discretization. If even one slice changes membership, use the two inclusion checks above.
 
 **Edition triggers.** A changed extension identifies a different scope value. A changed predicate expression with the same exact extension preserves the scope value but is a content change in the declaration or claim-bearing episteme that carries the expression; its direct governor decides whether another episteme edition is needed.
 
-**Discriminating cases.** Under one effective reference scheme, `20 °C <= temperature <= 30 °C` and the exactly converted `293.15 K <= temperature <= 303.15 K` have the same extension and can be related as a refit while designating the same scope. Replacing the inclusive upper boundary with `temperature < 30 °C` removes every slice exactly at `30 °C`; that one membership-boundary change identifies another scope rather than a refit.
+**Examples of a refit and a loss of coverage.** Under one effective reference scheme, `20 °C <= temperature <= 30 °C` and the exactly converted `293.15 K <= temperature <= 303.15 K` have the same extension and can be related as a refit while designating the same scope. Replacing the inclusive upper boundary with `temperature < 30 °C` removes every slice exactly at `30 °C`; that one membership-boundary change identifies another scope rather than a refit.
+
+**Example of changing both boundaries.** On the same temperature scale, move the supported range from `[20,30]` to `[22,32]` °C, holding the other selectors fixed. A job at 21 °C loses coverage. One at 31 °C needs support for the addition. At 25 °C both scopes cover the job. If the revision also changes the required accuracy, check the performance claim again even there.
+
+**Back to the proposed use.** A change to a claim about a provider's capability can leave the provider's commitments in force. Find out which promised jobs would need a different means of delivery (A.2.2, A.2.8). Conversely, different jobs can arrive under an unchanged scope. To assess delivery, recover the actual cases under the terms for the period (F.12).
 
 #### A.2.6:7.7 - Invariants
 
