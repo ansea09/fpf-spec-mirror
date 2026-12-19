@@ -6,12 +6,12 @@ section_id: "F.15:10"
 section_title: "Twin-register checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__012_twin-register-checks.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:10 — Twin-register checks"
-line_start: 137281
-line_end: 137299
+line_start: 137690
+line_end: 137708
 dependencies:
   - "A.1.1"
   - "A.10"

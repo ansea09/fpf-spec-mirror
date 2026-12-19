@@ -6,12 +6,12 @@ section_id: "G.9:5"
 section_title: "Interfaces (minimal I/O; conceptual)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__007_interfaces-minimal-i-o-conceptual.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:5 — Interfaces (minimal I/O; conceptual)"
-line_start: 145829
-line_end: 145839
+line_start: 146238
+line_end: 146248
 dependencies:
   - "A.19"
   - "A.2.6"

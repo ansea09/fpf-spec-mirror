@@ -6,12 +6,12 @@ section_id: "E.23.CAE:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 128890
-line_end: 128902
+line_start: 129299
+line_end: 129311
 dependencies:
   - "A.15.7"
   - "A.15.8"

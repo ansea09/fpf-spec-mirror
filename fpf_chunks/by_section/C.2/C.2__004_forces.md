@@ -6,12 +6,12 @@ section_id: "C.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__004_forces.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:3 — Forces"
-line_start: 55008
-line_end: 55014
+line_start: 55222
+line_end: 55228
 dependencies:
   - "A.1"
   - "A.10"

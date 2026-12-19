@@ -6,12 +6,12 @@ section_id: "F.10:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__011_rationale.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:10 — Rationale"
-line_start: 135784
-line_end: 135791
+line_start: 136193
+line_end: 136200
 dependencies:
   - "A.10"
   - "A.15.1"

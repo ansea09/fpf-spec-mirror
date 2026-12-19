@@ -6,14 +6,15 @@ section_id: "A.6.3.CR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__004_forces.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:3 — Forces"
-line_start: 20151
-line_end: 20158
+line_start: 20322
+line_end: 20329
 dependencies:
   - "A.15"
+  - "A.3.2.DE"
   - "A.6.2"
   - "A.6.3"
   - "A.6.3.CSC"
@@ -21,6 +22,7 @@ dependencies:
   - "A.6.4"
   - "A.7"
   - "B.5.2"
+  - "C.40"
   - "E.10"
   - "E.10.D2"
   - "E.17"
@@ -36,7 +38,7 @@ keywords:
 
 - **Same entity, different wording.** Readers need different textual forms without reopening the EntityOfConcern.
 - **Compression vs loss visibility.** Shorter or plainer forms are often useful, but omissions and source-loss modes that affect interpretation or intended use must stay visible.
-- **Direct vs correspondence-mediated rewrites.** Some rewrites use one source episteme; others depend on claims about relations among sources.
+- **Direct vs correspondence-mediated rewrites.** A direct rewrite draws on one source episteme and a fixed configuration. Other rewrites depend on several sources or on how their claims correspond.
 - **Restatement vs another construction.** Explanation, a material representation change and retargeting need their own conditions even when their outputs include text.
 - **Publication discipline.** Admissible MVPK faces and publication renderings matter for textual rewrites.
 

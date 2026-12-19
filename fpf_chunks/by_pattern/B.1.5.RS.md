@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.RS.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
-line_start: 45988
-line_end: 46193
+line_start: 46196
+line_end: 46407
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -63,9 +63,9 @@ Keep a proposed replacement separate from one already performed. Use A.3.1 to se
 
 #### B.1.5.RS:4.2 - Recover the receiving wholes
 
-Follow the proposed change to each receiving use covered by the decision. An indirect use can matter even if an intermediate whole returns the same value, for instance when its timing or explanation changes. For a change restricted to one use, establish any consequences for others through resources, commitments or interfaces shared with it. For a wider adoption claim, establish which uses are covered and why the argument applies throughout that scope.
+Follow the change to each use in scope. An intermediate result can stay the same while its timing or explanation changes. Even for one use, trace effects on others through shared resources, commitments and interfaces.
 
-Bound the search by the proposed adoption and its conditions. An interface rule that guarantees every required contribution can cover a class of unnamed users. If an uncovered use could alter the decision, restrict the adoption to the supported scope or obtain the missing condition.
+For wider adoption, justify coverage. An interface rule guaranteeing every needed contribution may cover unnamed users. Where a gap matters, restrict adoption or establish the missing condition.
 
 For each whole, recover:
 
@@ -74,13 +74,19 @@ For each whole, recover:
 - timing, ordering, coordination and resource conditions that affect this use;
 - what variation or loss it can tolerate.
 
-Plain statements are sufficient when they make the comparison executable. Use an existing interface or formal contract when it already states these conditions.
+Use plain statements or an existing interface or contract that lets you make the comparison.
 
 #### B.1.5.RS:4.3 - Compare the contribution under those conditions
 
-Apply the proposed constituent to the receiving conditions. Follow what it supplies through the affected part of the whole, including an interaction before final output when the whole relies on it.
+Under those conditions, follow what the replacement supplies through the whole. Include any interaction before final output that the whole relies on.
 
-Choose an argument, available observations, calculation or trial that can discriminate the decision at proportionate cost. A known violation can reject a general replacement without testing every input. A successful example can reveal a usable construction but does not automatically support all inputs.
+Choose existing evidence, an argument, a calculation or a trial that can settle the decision at proportionate cost. One violation defeats a general guarantee. One success can show how to do the job in that case.
+
+**Can a faster operation slow the job?** Suppose two operations run back to back and their only interaction is shared preparation. For each feasible pair subtract the preparation time saved from the sum of their separate times. With partner J fixed, replacing B by A takes no longer exactly when
+
+`time(B) − time(A) ≥ saving(B,J) − saving(A,J)`.
+
+Check feasibility for every required J. If the saving lost with any such partner is bounded by the gain in isolation, the time guarantee holds throughout. For example, saving one minute in isolation but losing five in shared setup costs four minutes with that partner. If the only added delay is a wait before J, use each pair’s net saving, the setup time still saved after waiting minus the wait. If you can change the partner too, compare the attainable combinations (C.18 §4.4.3).
 
 **Can we keep the way the recipient decides?** A replacement may tell the recipient enough to succeed and still cause a failure with the rule now in use. For one decision, suppose the reports can vary with the situation but the recipient’s rule does not affect which reports arrive. Group the cases possible after replacement by what the recipient can distinguish in time (C.27.RTA §4.3). Include what they remember and the timing or absence of an expected report. Which actions can the recipient take in time that work in every case in the group? An empty set rules out a guarantee. Otherwise check whether the recipient can implement one rule that makes a suitable choice in each group. This answers whether a way exists.
 
@@ -98,9 +104,9 @@ Can one adapter make a suitable choice in time for every group? Check constraint
 
 If a request affects what arrives, follow each rule through the requests and responses it can produce. For later choices, carry forward the same rule, including how it learns or adapts (C.43 §4.3).
 
-When an approximation is proposed, state the property preserved for the receiving use: a bound, ordering, feasible action, specified error or other needed consequence. Equal rounded answers on one example do not establish preservation of a different property.
+For an approximation identify what must survive, such as a bound, ordering, feasible action or error limit. Agreement after rounding in one case may leave that open.
 
-When one replacement must support several uses, follow their permitted combinations over the relevant period. Two uses can exhaust the same finite supply even in succession. A single configuration may work for all of them, or a choice by the authorized participant may depend on information available before the commitment. Establish that the proposed arrangement meets the shared and individual requirements under those conditions. If only one specified use is commissioned, test the dependencies needed for that use.
+Check shared and individual requirements for the permitted combinations over time. Even successive uses can exhaust a supply. Can one configuration serve them all? If an authorized participant must choose, what will they know before committing? For a single use, follow the dependencies it needs.
 
 #### B.1.5.RS:4.4 - Classify the replacement by use
 

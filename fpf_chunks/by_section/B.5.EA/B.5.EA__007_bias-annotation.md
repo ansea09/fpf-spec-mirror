@@ -6,12 +6,12 @@ section_id: "B.5.EA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:6 — Bias-Annotation"
-line_start: 50320
-line_end: 50323
+line_start: 50534
+line_end: 50537
 dependencies:
   - "B.5"
   - "B.5.4"

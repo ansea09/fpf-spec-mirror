@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__008_conformance-checklist.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:7 — Conformance Checklist"
-line_start: 85111
-line_end: 85127
+line_start: 85482
+line_end: 85498
 dependencies:
   - "A.10"
   - "A.12"

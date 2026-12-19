@@ -6,12 +6,12 @@ section_id: "C.18:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__012_sota-echoing.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:10 — SoTA-Echoing"
-line_start: 65755
-line_end: 65769
+line_start: 66040
+line_end: 66057
 dependencies:
   - "A.15"
   - "A.19"
@@ -49,6 +49,9 @@ The cited editions contribute different parts of archive and front practice. Ret
 | --- | --- | --- |
 | [Dowson, Gandibleux and Kof, *MultiObjectiveAlgorithms.jl*, §1.1](https://optimization-online.org/wp-content/uploads/2025/07/MOAjuly2025.pdf) | Separates efficient decisions, their nondominated objective images and representative decisions for those images. | State which of these the receiving use requires and the eligible domain of the claim. |
 | [Tamby and Vanderpooten, *Enumeration of the Nondominated Set of Multiobjective Discrete Optimization Problems*](https://doi.org/10.1287/ijoc.2020.0953) | Rules out regions that could otherwise contain further nondominated points. | A valid exclusion argument can establish completeness without individually testing every candidate. |
+| [Papadias et al., *Progressive Skyline Computation in Database Systems*](https://home.cse.ust.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf), §§3.4 and 4.6 | Incremental maintenance after withdrawal and the skyband of points dominated by at most *k* others. | Section 4.4.1 derives what a developer can keep for bounded withdrawals. A bound on suppliers lost need not bound the number of candidates lost by the same amount. |
+| [Hendriks et al., *Interface Modeling for Quality and Resource Management*, Corollary 3.10](https://lmcs.episciences.org/7513/pdf#page=8) and [Ji et al., *Automating Thinning Theorem*, Theorem 3.7](https://arxiv.org/pdf/2202.12208#page=15) | Dominance preservation and thinning in dynamic programming. | Section 4.4.3 derives a bound for constructions sharing one input pool. The target is every output front member. |
+| [Buneman, Khanna and Tan, *Why and Where*, §5.2](https://homepages.inf.ed.ac.uk/opb/papers/ICDT2001.pdf#page=10) and [Wei, *Tutorials on Advanced Optimization Methods*, Definition C.7](https://optimization-online.org/wp-content/uploads/2020/07/7907.pdf#page=108) | Minimal witnesses and two-stage minimax regret. | In §4.4.3 recover sufficient inputs for construction, then choose what to retain before learning the request. |
 | Lin et al., *Quality-Diversity Optimization as Multi-Objective Optimization*, arXiv:2602.00478v1 (2026-01-31) | Treats QD/Q-front comparison through declared objective components and dominance. | Cell filling or popularity does not supply the comparator. Keep the front, archive, selected-set declaration and publication uses separate. |
 | Qin et al., *A survey on Quality-Diversity optimization: Approaches, applications, and challenges*, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI `10.1016/j.swevo.2025.102240`, `https://www.sciencedirect.com/science/article/pii/S2210650225003979` | Surveys approaches, applications, archive/diversity use and open challenges. | Its taxonomy does not replace the retention, comparison or generation relations. G.5 governs a selected-set declaration; E.17/E.24.PUB govern its publication when needed. |
 | Batra et al., *Quality Diversity for Robot Learning: Limitations and Future Directions*, arXiv:2407.17515v1 (2024-07-09) | Makes retained exploration value, generalization pressure and archive limitations relevant beyond current dominance. | Bounded archive occupancy alone does not establish usefulness or open-ended evolution. State the retention basis and cite telemetry only when the claim relies on it. |

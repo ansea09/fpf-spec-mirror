@@ -6,12 +6,12 @@ section_id: "B.3.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__006_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:4 — Solution"
-line_start: 48945
-line_end: 49014
+line_start: 49159
+line_end: 49228
 dependencies:
   - "B.3"
   - "C.13"

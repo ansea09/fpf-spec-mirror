@@ -6,12 +6,12 @@ section_id: "A.6.REL:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:6 — Bias-Annotation"
-line_start: 17831
-line_end: 17840
+line_start: 17903
+line_end: 17912
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -29,7 +29,7 @@ This pattern has an individuation bias because it serves receiving uses that nee
 
 The admitted system-role-assignment case can over-emphasize participant identities and temporal continuity. Another direct relation may instead use constituting Work or another world-side discriminator, but only when its own accepted pattern states that contribution. The hypothetical installed-part boundary demonstrates why A.6.REL must not invent that rule.
 
-Engineers can easily picture relation instances through data-model examples. When a representation must distinguish an obtaining occurrence, first apply the subject pattern's obtaining test to the relevant case facts or constituting history, then apply its occurrence-identity rule. A system introduces a database row, graph edge, reifier, or other representation for that declared use only after those steps.
+An engineer can record an observation before knowing which occurrence it concerns. To use a database row, graph edge or reifier to identify the occurrence, first check that the relation held and apply its identity rule. Keep an unresolved match open even if every row has a unique key.
 
 Representing an assertion or another claim family does not by itself require an obtaining relation occurrence or explicit individuation.
 

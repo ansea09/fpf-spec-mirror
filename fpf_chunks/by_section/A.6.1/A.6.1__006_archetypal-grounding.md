@@ -6,12 +6,12 @@ section_id: "A.6.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:5 — Archetypal Grounding"
-line_start: 18833
-line_end: 18943
+line_start: 18949
+line_end: 19065
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -101,9 +101,15 @@ If a later claim needs this positive realization occurrence, its identity is `<F
 
 **Runtime contrast.** `FixtureSelectorRuntime-12-FastPath-E4 : U.System` exposes the same three operation names but accepts a loading-envelope comparison when `MeasurementQualificationCurrent` is false. It therefore bypasses one declared admission condition and does not realize `FixtureSelectionMechanism-E3` for that scope, even if its returned candidate set happens to match E3 in one run.
 
-A missing audit-log segment for E3 instead reopens evidence and warrant under A.10. Without demonstrated cessation or bypass, that gap does not make the world-side realization predicate false or split its occurrence, although the project may have to withhold its positive assertion until warrant recovers. Demonstrated cessation followed by later restored conformity would create a later maximal-continuous realization occurrence.
+A missing audit-log segment for E3 instead reopens evidence and warrant under A.10. Without demonstrated cessation or bypass, that gap does not make the world-side realization predicate false or split its occurrence, although the project may have to withhold its positive assertion until warrant recovers. If the runtime ceased to realize the mechanism and later resumed, the second interval would belong to a new realization occurrence.
 
-Practical payoff: the team can replace the implementation while preserving the declared partial-order law, and reject a look-alike implementation that fails the declaration's conditions.
+**Did the team compare every proposed fixture?** Suppose the cell needs to accommodate several load cases. Among otherwise eligible fixtures, one dominates another if it accommodates every case the other does and at least one more. The team requests every nondominated fixture among three eligible proposals. X covers cases a, b and c. Y covers b, c and d. Z covers a and b. The service reports X and Y.
+
+X dominates Z. The same return would follow if the service received only X and Y. To establish whether the team compared Z, check which fixtures entered each comparison. The filter could have removed Z from an initial list of three. If a previous comparison of X and Z was available for reuse, did this calculation use it? Distinguish using that result again from comparing the fixtures again.
+
+Now suppose X becomes unavailable. Y and Z each cover a case the other cannot, so both belong on the revised front. Rerunning the calculation on the former result alone would lose Z. C.18 §4.4.1 shows which exclusions to reconsider. If the planning service displays only Y, the machinist can accept Y without ever seeing the choice between Y and Z. Who set that display rule? To learn who decided what to install, compare the instructions with what each participant saw and did.
+
+**Back to the declaration.** The team can replace the implementation while preserving the partial-order law. It can reject an implementation that bypasses admission even when the returned set looks right. Establishing coverage of the proposals in one run also requires the link from those proposals to the inputs used in that run.
 
 #### A.6.1:5.4 - FPF scope and normalization declarations
 
@@ -159,5 +165,5 @@ The candidate application binding above can establish Pump #37's participation i
 
 Any materialized classification-assertion or evaluation-result episteme remains under C.2.1. Evidence and assurance support or warrant its claim content through their own relations, and G.11 tests edition currentness. The result binding relates this application to the judgment it returned. Work and episteme identity, evidence and warrant, world-side criterion satisfaction, and B.2 whole reidentification each remain independently governed.
 
-Practical payoff: another evaluation can reuse the same typed operation while binding another candidate or basis, and evidence loss can change the returned value to `unknown` without rewriting the candidate or criterion.
+The team can reuse the operation with a different candidate or evidence. An evaluation that lacks a decisive fact may return `unknown` even when a previous evaluation settled the question. Losing the record after an evaluation can instead leave the team unsure what it returned. In this example the first evaluation returned `unknown` at 10:00:04, whatever the team discovers later.
 

@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__010_consequences.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:9 — Consequences"
-line_start: 131709
-line_end: 131714
+line_start: 132118
+line_end: 132123
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

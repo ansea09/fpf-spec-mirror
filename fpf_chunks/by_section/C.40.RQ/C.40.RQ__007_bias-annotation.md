@@ -6,12 +6,12 @@ section_id: "C.40.RQ:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:6 — Bias-Annotation"
-line_start: 97329
-line_end: 97334
+line_start: 97736
+line_end: 97741
 dependencies:
   - "A.10"
   - "A.10.1"

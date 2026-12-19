@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 65489
-line_end: 65690
+line_start: 65703
+line_end: 65967
 dependencies:
   - "A.15"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.18:4 - Solution
 
-Keep the claims about archive membership, front membership, telemetry, generation and later use distinct. Use the following record forms when their persistent account is needed; an adequate existing description need not be recopied.
+Distinguish generation, archive and front membership, telemetry and use. For a persistent account use an adequate existing description or the forms below.
 
 #### C.18:4.1 - Archive Record
 
@@ -67,17 +67,17 @@ ExplorationArchiveRecord@Context:
 
 Use this record when an archive account must remain available for reuse—for example, retained exploration value, coverage, novelty, diversity, stepping-stone value, future reachability, curriculum expansion, lineage, or archive policy. Do not use the archive record as a selected-set result declaration or work permission.
 
-A dated record of the contents can answer a membership question. To explain a past selection, establish how the selection was made with the policy and inputs then in force. Evidence that a particular rule was followed, together with enough information to determine its result, can settle the question without a separate decision note. To attribute a choice to a tie-breaker, establish that the choice reached that tie. Where several grounds fit the same recorded choice, report what can be established about the grounds used. A reason developed today can support continued retention.
+To explain a past selection, recover the policy and inputs in use then. Evidence of following the rule and enough information to derive its result can suffice. Before crediting a tie-breaker, establish that the choice reached that tie. Where several explanations still fit, give what you can establish. A reason found today can justify keeping the candidate now.
 
-**What must survive a change in the test?** Start with a candidate that the next developer may need to reconsider. Which judgements about its earlier trials should still be possible? Try to find two trial histories that would leave the same proposed summary and the same other evidence available to the developer. Does even one proposed criterion give different verdicts on those histories? If so, find what the summary lost. Preserve a way to recover that distinction while the evidence is still available. To show the summary suffices, work out how to obtain the required verdict for every allowed change.
+**What must survive a change in the test?** Which verdicts might the next developer need on earlier trials? Try to find two histories with the same proposed summary and other available evidence. If any proposed criterion gives different verdicts, keep a way to recover the difference while the evidence is available. To show sufficiency, derive every required verdict (C.29.1 §4.4).
 
-For example, a team rejected a design because at least one of two requests took more than eight milliseconds. The team timed each request once. To judge those same runs against a new common limit, keep the maximum with its unit and the identity of the trials. Comparing it with the limit settles whether both requests met that limit. Now suppose the first request must still finish within eight milliseconds and the second can take ten. Times of six and ten milliseconds pass in that order and fail in reverse. The maximum is ten in both histories. To support any pair of limits, keep each time with its request.
+For example, two requests were timed once each. At least one took over eight milliseconds, so the design failed. For any new common limit compare it with the maximum. Keep the unit and trial identities. With separate limits of eight and ten milliseconds, times of six and ten pass in that order and fail in reverse. The maximum stays ten. For arbitrary separate limits keep each time with its request.
 
-**What will the next developer have to change?** Evidence sufficient to judge the old trials can leave the developer unable to choose a modification. Group the cases by what the developer can tell apart at the time of that choice, using the summary and all other evidence then available. If the change must succeed on the first attempt, take each group in turn. Can the developer find and make a modification in time that works in every case in that group? If every case permits a repair but the group has none in common, keep or obtain a distinction that separates the incompatible cases. Check the resulting groups again (C.43 §4.2).
+**Which modification could the developer make?** Group cases still indistinguishable at the time of choice, using all evidence then available. If the first attempt must work, take each group in turn. Can the developer find and make one change in time that works in every case in that group? Where cases allow repairs but share none, keep or obtain a distinguishing observation and check the new groups (C.43 §4.2).
 
-For example, return to the two requests. Keep the common limit of eight milliseconds. Suppose the times are repeatable and known to be six and ten milliseconds in some order. Before the next run the developer can speed up just one of the two requests by two milliseconds, leaving the other unchanged. There is no time for another measurement. The maximum settles every comparison with a common limit, yet tells the developer nothing about which request to change. Recording which request took longer suffices here. If instead both take ten milliseconds, even complete timings leave the developer without a successful single change.
+For the same requests, suppose the times repeat at six and ten milliseconds in some order. There is time to shorten just one by two milliseconds without affecting the other and none to measure again. To meet the common limit of eight, shorten the slower one. The maximum leaves open which request that is. Recording its identity suffices. If both take ten, even full timings leave no successful single change.
 
-**Return to the search.** A revised verdict on earlier trials can put a design back into consideration. To develop it further, find out whether the developer can still obtain the design, change it and test the result (C.40 §4.2). A fresh run answers a question about that run. To use it to establish what happened earlier, explain what connects the two.
+**Return to the search.** Can the developer still obtain, change and test a design that now qualifies (C.40 §4.2)? A fresh run gives evidence about that run. To draw conclusions about earlier trials, explain the link.
 
 #### C.18:4.2 - Front Record
 
@@ -142,11 +142,11 @@ For this example's current question, the field names `C.30` as the next applicab
 
 #### C.18:4.3 - Generation And Downstream-Use Record
 
-When loop-engineering practice generates many candidates—for example, prompts or harness variants—use C.18 to identify the variants generated and support any archive or front claims the receiving work needs. Keep the descriptor, retention and lineage basis for those claims; add the record below when their reuse requires it. This does not say that the loop improved. Use `E.23` only when one retained object version is changed and re-evaluated through repeated passes under a declared object-under-improvement evaluation; use `G.9` for parity between variants and `G.5` when a selected-set result must be declared.
+For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
 
-When the missing work is to change usable material and examine the resulting variation, `C.40` supplies that development and warranted continuation, with or without an already selected contribution. `C.40.CD` constructs problems and obtaining ways together through target application when those operations are needed. Use the record below when you need to preserve an account of generation. Producing the variants requires running the generator or carrying out the relevant Method by other means.
+Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. The record below can preserve a generation account. To obtain variants, run the generator or perform the Method another way.
 
-When a pool policy changes how the generator should sample variants, recover the requested settings and the reason for the change from the pool decision (C.19 §4.4). Which settings did the generator use on this run, and which variants did it return? For example, two runs can produce the same variants even if one used the earlier sampling temperature and the other used the new one. To check adoption of the change, look for evidence of the temperature used in sampling. In your account of the search, distinguish a request awaiting execution from a run that produced no candidates.
+When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
 
 ```text
 OpenEndedVariantGenerationRecord@Project:
@@ -205,7 +205,7 @@ Use this record when a generation account needs the retained references and hist
 
 #### C.18:4.3a - Distinguish exploration inside a space from change to the space
 
-Apply this branch only when whether the effective possibility space changed can alter retention, comparison, generation, architecture, or the next decision. Start by declaring the current space through the candidate grammar or type boundary, generator and operators, available building blocks, evaluator or comparator, retention or reproduction rule, goals or actions, and environment that matter for this case. The declaration may be ordinary domain content or a cited description.
+Use this distinction between exploring and changing the space when it could change retention, comparison, generation, architecture or the next decision. Describe or cite what determines the effective space here. Include the relevant candidate types or grammar, generator, operators, building blocks, evaluator or comparator, retention or reproduction rule, goals or actions and environment.
 
 Then state the smallest supported mode:
 
@@ -215,27 +215,90 @@ Then state the smallest supported mode:
 | **expansive** | A new dimension, candidate type, operator, building block, goal/action, or reachable region becomes admissible while the higher-order generation/evaluation regime remains sufficiently comparable for the stated use. | A newly visited region is not expansion unless it was unavailable under the earlier effective space. |
 | **transformational** | The rule or representation that generates, admits, evaluates, retains, reproduces, or environmentally enables candidates changes so that what counts as a candidate, successor, or acceptable result changes. | Rewording, a new score, or one surprising candidate does not establish a changed regime. |
 
-The first result is one ordinary `C.2.1` claim naming the earlier and candidate space declarations, changed component, mode wording, counterfactual or trajectory evidence, uncertainty, blocked stronger claim, and next governing relation. Use `C.28` for a causal claim that the component change produced the new reachability. Use `C.11.CRC` when a finite space-changing intervention must be compared with the current configuration, and `C.11` for the later choice.
+In one `C.2.1` claim give or cite both space descriptions, the change and its mode, the trajectory or counterfactual evidence, uncertainty, any stronger claim still open and the next relation. Use `C.28` for causation, `C.11.CRC` to compare a finite intervention with the current configuration and `C.11` to choose.
 
-To establish that a change opened a possibility, identify a candidate or action reachable under the new rules and explain what kept it out under the earlier rules. An earlier search may simply have missed it. If the question is whether the whole space expanded, also establish that every previously admitted possibility still has a counterpart under the new rules. A change can open some possibilities and close others.
+What can you reach now? Which old constraint excluded it? An old search may simply have missed it. For expansion of the whole space also find a counterpart for every old possibility. Some changes close options while opening others.
 
-Stop at ordinary same-space exploration when no action depends on the stronger mode. Reopen only when the candidate grammar, generator, operator set, evaluator, retention/reproduction rule, goals/actions, environment, evidence, or receiving decision changes.
+Stop at exploration if no decision needs more. Revisit the claim when the determinants above, evidence or decision change.
 
-**Worked micro-case.** A cooling-module search previously admits only fixed rectangular layouts assembled by the same connection operators and evaluated under the same thermal/maintainability comparator. A new layout far from the archive remains exploratory if those rules still admit it. For this comparison, take a validated curved-channel building block and its construction operator as supplied inputs. Adding them is expansive only when the earlier generator could not express the resulting layouts and the comparison still uses a compatible higher-order regime. If the operator itself is missing, C.39.RO and the applicable subject Methods must supply its construction before that addition can be claimed. Replacing candidate admission and retention with a context-adaptive rule that changes which successors count is transformational only when the earlier/candidate rule mapping and observed reachability support that stronger claim. A higher novelty score alone establishes none of these transitions.
+For example, take rectangular cooling layouts with the same connection operators and a fixed comparison of thermal performance and maintainability. A novel layout within those rules is exploratory. A validated curved channel and its operator expand the space if they enable previously impossible layouts under a comparable regime. If the operator is missing, develop it first (C.39.RO and subject Methods). For a new adaptive retention rule to count as transformational, show by matching rules and examining reachability how it changes which successors qualify.
 
 
 #### C.18:4.4 - Front And Archive Are Different Returns
 
 
-- Identify the population for the claim. Use `candidateSetRef` for the compared candidates and the comparator reference for the characteristics and dominance rule. If the commission ranges beyond evaluated or retained candidates, establish what can still occur in the rest of that domain.
-- Apply the declared dominance relation to eligible candidates for the same use. With incomplete evidence, consider which candidates could be eligible and what their performance could be, keeping all observations and shared constraints true together. Each such possibility for the candidates together is one admissible joint account. Establish that at least one exists. A candidate is excluded if in each account it is ineligible or an eligible rival dominates it. Name the applicable grounds. Different accounts can identify different rivals. To establish membership, show that the candidate is eligible and undominated in every account. Two accounts that give different membership decisions establish that membership is open. A bound or proof can settle the decision without enumerating accounts.
-- Two candidates may each do better on a different criterion. Their established trade-off differs from uncertainty about who does better. The identity of a rival may remain open after the evidence settles a candidate’s exclusion. If the front is computed over recorded comparisons, state which candidates and comparisons those records cover before using it to judge the underlying alternatives.
-- For an exact answer, establish both inclusion and completeness for what the recipient counts. Each reported candidate must be eligible and nondominated across the claimed population. Every eligible nondominated candidate must be accounted for. With ordinary Pareto dominance, distinct candidates tied on every objective can all qualify. For the distinct attainable objective values, report each nondominated vector once. For one realization per vector, also supply an eligible candidate realizing each. For all efficient candidates, include every distinct qualifying identity or a representation from which they can be recovered. A bound can settle the value front while leaving tied identities open. Apply the same test across every jointly admissible account when observations are incomplete.
-- For an exploration archive, state which candidates the policy retained for coverage, diversity, later use or further search. Occupied cells count retained niches under the specified descriptors. To report regions visited or tested, use evidence of visits or tests, including discarded candidates when they count. Two runs can occupy the same cells after testing different regions.
-- Keep tie-breakers and telemetry explicit so diversity, illumination, or popularity signals do not rewrite front semantics.
-- Before promoting telemetry or a popularity-like signal into the comparator, dominance set, or selected-set criteria, check which intended archive/front uses or values become worse or more fragile when that signal improves. State the affected uses or values, or the checked loci when none worsened, and cite the policy or decision authority that admits the promotion and any trade-off. If this basis or authority is missing, keep the signal as telemetry. Use it as a bounded tie-breaker only when a separate applicable policy already admits that use.
-- Use `RetentionIntent=steppingStone` when retention exists for frontier expansion or later curriculum value rather than current dominance.
-- If one source line keeps both returns, say that the front answers current non-domination while the archive answers retained exploration value.
+- Identify the population, compared candidates (`candidateSetRef`) and comparator reference for the characteristics and dominance rule. What could occur outside the evaluated or retained set that would change your answer?
+- Compare eligible candidates. With incomplete evidence consider all **joint accounts** of eligibility and performance consistent with observations and shared constraints. Require at least one. A candidate makes the front if eligible and undominated. To guarantee membership establish both in each account. Exclude it if whenever eligible it faces a superior eligible rival, possibly a different one each time. Two accounts with different verdicts leave membership open. A bound can settle it (§4.4.2 for fixed comparisons).
+- Check which candidates and comparisons the records cover. Do they show a trade-off or leave the comparison open?
+- Justify every inclusion and exclusion in each account. Tied candidates can all qualify. For distinct objective values give each nondominated vector once. For one realization per vector add one eligible candidate attaining each. For all efficient candidates give or make recoverable every qualifying identity. A bound may settle only the vectors.
+- Which candidates did you keep for coverage, diversity, later use or further search? Occupied cells count retained niches under the specified descriptors. Two runs can fill the same cells after testing different regions. Use evidence of visits or tests, including discarded candidates when they count.
+- State tie-breakers explicitly. A popular variant or a diverse collection may rank poorly on the declared objectives.
+- Before using telemetry such as popularity in comparison, dominance or selection, ask which uses or values could suffer or become less reliable as the signal improves. Name affected archive or front uses and values, or where you checked if none suffer. Cite the policy or authority admitting the change and any trade-off. Without those grounds and authority keep the signal as telemetry. A bounded tie-break needs its own permission.
+- For frontier expansion or later curriculum value use `RetentionIntent=steppingStone`.
+- When reporting both, identify the present front and what the archive preserves for exploration.
+
+##### C.18:4.4.1 - Which exclusions survive a change of candidates?
+
+**Who counts as a rival?** If even ineligible candidates count, apply the revised eligibility test to the front over the full set, assuming unchanged comparisons (C.29.1 §4.3.1). If only eligible candidates count, one eligible rival still dominating a candidate keeps it off the front, even if another dominates that rival. An eligible candidate returns exactly when **no** dominating rival remains eligible.
+
+**Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and any joint requirements for a portfolio.
+
+For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings.
+
+**Who can reach the front after withdrawals?** With fixed comparisons a surviving front member stays there. For any candidate ask whether an allowed loss can remove every dominating rival **and leave the candidate eligible**.
+
+If up to *k* candidates can leave, stop at *k* + 1 distinct rivals. One must survive. If any set of up to *k* can leave, every candidate with fewer rivals can reach the front. Remove all its rivals.
+
+Below the cutoff, deduct each reported rival loss once. If notices name only departing candidates, retain or recover rival identities (C.29.1 §4.4.2). Recompute comparisons from reliable readings when cheaper. Other designs may still merit exploration (§4.1).
+
+**What if suppliers fail?** Suppose losses come only from failure of up to *k* arbitrary suppliers, one supplier per design. A dominating rival using the candidate’s supplier excludes it whenever the candidate survives. Otherwise count distinct suppliers of its dominating rivals. You need *k* + 1 to ensure exclusion. When each design needs several services, try to disable all rivals while sparing every service the candidate needs (C.40.OP §4.4.1).
+
+For uncertain eligibility under fixed comparisons use §4.4.2. If the comparisons can also change, use §4.4.
+
+##### C.18:4.4.2 - Which eligibility questions can we leave open?
+
+**Can I name a candidate sure to be on the front? Do I know the whole front?** Fix a strict partial order on a finite population. Only eligibility varies across the joint accounts (§4.4).
+
+1. Pool the candidates eligible in **any** account, even mutually exclusive ones. Call this union *U*. Those eligible in **every** account form *I*.
+2. Take the front of *U* **before** restricting to *I*. The guaranteed members are exactly `I ∩ front(U)`. Each always qualifies and has no possible dominator. A candidate in *I* beaten by any member of *U* loses at least where that rival qualifies.
+3. The entire front is known exactly when every pooled front member is in *I*. Each then always qualifies. Together they dominate the rest (C.29.PO §4.2.1). Otherwise some pooled front member qualifies in one account and drops out in another. Where eligible it is undominated.
+
+**What should I check?** Resolve an uncertain pooled front member. Update all affected candidates. Removing one can expose another. Even an overestimate of *U* suffices if its entire front always qualifies. To show variation, establish both accounts.
+
+**Can a cheaper test give the same front?** Treat the two eligible sets for one batch as the two accounts. By step 3 the fronts agree exactly when both tests admit the pooled front. Equivalently, each disputed candidate needs a dominating rival passing both. Such rivals exclude all disputed candidates. Under agreement the common front supplies them.
+
+**Can I replace the test before I know the winners?** Check agreement within each possible situation. For example, a disputed design and its only dominating rival share a supplier. When supplied, only one test admits the design and both admit the rival. Otherwise both designs leave. With no other dispute the tests agree either way, though the front changes. To name its members apply steps 1–3 across situations.
+
+**Can the generator offer a disputed candidate without such a rival?** One such batch defeats the shortcut. For individual verdicts see A.6.2 §4.3.3.
+
+Hold verdicts and comparisons fixed. For each disputed candidate take **only batches the generator can offer with it**. Check each with no smaller batch from that family inside it. In a finite family each larger batch with this candidate contains one of these and inherits its rival. Different batches can supply different rivals. Reuse that proof for a new batch containing a checked one. Otherwise test it afresh. Adding a rival can restore agreement (FPF.Reference §16.7.2).
+
+**Can designs leave after the offer?** Could a disputed candidate survive the loss of all dominating rivals passing **both** tests? That loss separates the fronts (§4.4.1). With up to *k* arbitrary individual withdrawals, each minimal batch containing it needs at least *k* + 1 such rivals. For joint losses check which rivals can vanish together. Minimal batches still suffice if each allowed loss in a larger batch removes an allowed subset in the smaller one and changes nothing else.
+
+##### C.18:4.4.3 - Can I build the next front just from this one?
+
+What could you build with the candidate you plan to discard? Could you build it another way? To find a partner, look for work the next operation could reuse.
+
+For example, run two tests back to back, one per property. For the first, A takes five minutes and B six. For the second, C takes six. Within each property, shorter dominates longer. Compare plans by total time. Picking the fastest tests gives AC in eleven minutes. Five of C’s six minutes go to setup. Which test would leave that setup ready? Only B. With no other interaction, BC takes seven minutes. If sharing saved just one minute, dropping B would preserve the best time but lose a fastest plan. No pair exposes either loss. AB cannot cover both properties. Each other pair needs both tests.
+
+**How small a case can expose a loss?** Choose X from inputs eligible for construction. A part can be useful even if it fails as a finished product. Let G(X) contain exactly the admissible outputs obtainable from X. Each can be built from at most *k* members of X. Adding inputs keeps all earlier outputs obtainable. Use finite sets and fixed strict partial orders. At each stage F takes all maximal members, including ties, without further filtering. When does `F(G(F(X))) = F(G(X))` hold for every X?
+
+Take any set of up to *k* inputs and any output it can produce. Replace any one input by any that dominates it. If already present, just drop the dominated input. Can you still build the same output or one that dominates it?
+
+* If always possible, drop dominated inputs one at a time. Use a dominator on the input front for each replacement. For each affected output, the replacement works on its small set of inputs and thus among all remaining inputs. Every maximal output survives. No new one can appear since deleting inputs creates no outputs and every lesser one still has a superior.
+* Otherwise take those inputs and the dominator. The full output front contains the output or a superior one. Pruning removes the dominated input. If that front member were still obtainable, the replacement would have worked. A failure thus needs at most *k* + 1 inputs to exhibit it.
+
+For restricted batches, show that the small case can occur. A larger batch may offer another construction. Restore the five-minute saving and add D, a one-minute alternative to C with no shared setup. AD wins in six minutes. If the customer requires C and you keep it, B still wins (B.1.5.RS §4.3).
+
+**Which inputs must I secure now?** Choose one package for any one request from a finite list. You learn which request before deciding how to use the package. For each request, which inputs suffice together and in time? To preserve a fixed output front, treat each member as a possible request (§4.4.1).
+
+Does the package contain a sufficient set for each request? These sets may differ. To design a package, start with the empty set. For each request extend each union so far by one sufficient set, trying alternatives. Keep distinct unions, dropping strict supersets. Any package containing the larger union with later additions also contains the smaller one with those additions. To rule out all packages, account for every way to meet each request.
+
+For example, the customer will require C or D as the second test. The fastest plans BC and AD require all four tests on hand. With three places you need C and D. Adding A costs four extra minutes with C. Adding B costs one with D. Choose BCD to minimize the worst delay. With notice before ordering, two tests suffice. If you must start the first test before notice, even four cannot guarantee both best times. BC and AD start differently.
+
+For each request q find the best time t(q) with advance notice and the same limits. Assume these times are finite. If no package can serve every request, as with only two places here, seek earlier notice or more access. Among packages X that can, minimize `max_q [T(X,q) − t(q)]` where T(X,q) is the best time with X.
+
+The union rule assumes that extra inputs never interfere. If they can consume a shared budget, examine the actual choices (C.43 §4.2). If several jobs must run together, take their combined demands as one request. Check shared resources through execution (A.22.CGUS §4.1.1). Reachability leaves open how often a sampler finds a result (§4.3).
 
 #### C.18:4.5 - Cultural And Architecture Variant Boundaries
 

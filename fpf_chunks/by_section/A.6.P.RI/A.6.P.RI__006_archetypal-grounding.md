@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:5 — Archetypal Grounding"
-line_start: 22797
-line_end: 22832
+line_start: 22995
+line_end: 23030
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -39,13 +39,13 @@ A mobile robot receiving the same external displacement needs a usable relation 
 
 #### A.6.P.RI:5.2 - Preserve the speaker when relaying a request
 
-Dana writes to an assistant: “Put the comparison in my project folder.” The assistant sends the request to another worker. Replacing “my” with the new worker's own project folder would change the destination.
+Dana writes to an assistant, “Put the comparison in my project folder.” Relaying those words to another worker could send the file to that worker’s folder.
 
-The receiving purpose preserves Dana's destination. The assistant identifies Dana's project folder through the available project information and relays: “Put the comparison in Dana's project folder,” with a usable reference to it. The worker uses its own authorized means of access; Dana's request does not grant access that the worker lacks.
+Keep Dana’s destination. Identify the folder and give the worker a usable reference with “Put the comparison in Dana’s project folder.” The worker needs its own authority to write there.
 
-If the next assignment is instead “each worker puts a copy in its own project folder”, the rule is applied relative to each worker. That is a changed distribution task, not another wording of the original destination.
+For “each worker puts a copy in its own project folder”, apply the rule afresh to each worker. This changes who gets a copy.
 
-Where the workspace contains several Dana projects and the intended one cannot be recovered, the useful result is a question selecting the project. Producing another fluent paraphrase leaves the same action unresolved.
+If Dana has several projects and the record leaves the destination open, ask which project.
 
 #### A.6.P.RI:5.3 - Relate a dancer's report to an observer's account
 

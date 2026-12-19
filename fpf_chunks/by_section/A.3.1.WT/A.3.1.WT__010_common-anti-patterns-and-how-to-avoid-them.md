@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 11677
-line_end: 11687
+line_start: 11711
+line_end: 11721
 dependencies:
   - "A.10"
   - "A.15.1"

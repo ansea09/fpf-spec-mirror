@@ -6,12 +6,12 @@ section_id: "A.6.4:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__004_forces.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:3 — Forces"
-line_start: 21930
-line_end: 21937
+line_start: 22123
+line_end: 22130
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -37,9 +38,9 @@ keywords:
 
 ### A.6.4:3 - Forces
 
-* **Different subject versus unsupported claim.** The endpoint EntityOfConcern may change while every receiving assertion remains subject to A.6.2 P2. A separate q states which invariant and loss support one receiving use.
-* **Useful loss versus hidden loss.** Retargeting may discard information, but the loss boundary and the use that tolerates it must be visible.
-* **Direct case versus universal apparatus.** Use a domain relation, mathematical map, semantic Bridge, or diagram as current-case basis only when its own governor establishes the needed claim. Identify r from its endpoints, arrow rule or designator, and formal equivalence; judge q separately from current facts.
-* **Composition versus accidental equivalence.** Compatible retargetings may compose. Equality of two evaluation routes, reversibility, idempotency, or semantic correspondence requires its own stated conditions; it does not follow from the word *retargeting*.
-* **Modularity.** The retargeting arrow relates two epistemes, q states one bounded-use proposition, and a separate current-case judgement says whether the facts satisfy it, fail it, or leave it undecidable. Grounding, publication, Work, evidence, assurance, gate, flow structure, and cross-local-sense correspondence remain separate.
+* **Changing the subject while retaining support.** Every receiving assertion needs A.6.2 P2 support, even one outside the invariant used here.
+* **Useful loss versus hidden loss.** An omitted distinction may be harmless for one use and decisive for another.
+* **Direct case versus universal apparatus.** A direct fact can settle a case. A diagram or correspondence still needs grounds for the inference drawn from it.
+* **Composition versus equivalence.** Composition alone establishes neither agreement of routes nor reversibility, idempotency or semantic correspondence.
+* **Modularity.** A use can change while the arrow stays fixed. With both fixed, new facts can change the judgement.
 

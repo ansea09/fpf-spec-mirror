@@ -6,12 +6,12 @@ section_id: "C.41.OF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:4 — Solution"
-line_start: 98549
-line_end: 98588
+line_start: 98956
+line_end: 98995
 dependencies:
   - "A.15.8"
   - "C.41"

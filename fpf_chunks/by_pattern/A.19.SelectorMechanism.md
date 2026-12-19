@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SelectorMechanism.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
-line_start: 42226
-line_end: 42659
+line_start: 42432
+line_end: 42867
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -301,6 +301,8 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If `CompareEligibility` returned `abstain` for any required pair, selection stops on this basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
+
+**If an option disappears, which exclusions should you revisit?** For a rule retaining every nondominated candidate, use C.18 §4.4.1 to find out what still follows from earlier comparisons. To perform `Select` on the changed universe, establish the required comparison basis and eligibility for that universe (§4.1, Law 6). A proof about the revised front supplies no missing CPM return.
 
 #### A.19.SelectorMechanism:5.2 - Deployment options
 

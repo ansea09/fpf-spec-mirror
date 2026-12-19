@@ -6,12 +6,12 @@ section_id: "A.6.RCD:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__002_use-this-when.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:0 — Use This When"
-line_start: 23381
-line_end: 23413
+line_start: 23583
+line_end: 23615
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -50,17 +50,17 @@ Typical first-minute situations are:
 
 **What this buys.** You can stop with an existing direct relation or a local compound claim when that settles the question. Reuse may call for a predicate definition, possibly accompanied by a separately admitted derived relation kind. A primitive relation kind requires grounds for its irreducibility. The ontology grows only when the receiving use needs occurrence semantics that claim content alone cannot supply.
 
-**Ordinary non-use boundary.** Do not use this pattern when a current direct predicate can already state the needed affirmative, negative, or rule-qualified modal claim; write that claim using the predicate's pattern and stop. A negative, hypothetical, forecast, or rule-qualified modal claim needs no obtaining relation occurrence. If the predicate and its applicability rule exist but the attempted positive result cannot be stated, use the three-way boundary below: `factually unsupported` only when the available case basis is sufficient to apply the positive test and that test fails; `missing-information` when a fact needed to decide that test is unavailable. Do not use A.6.RCD for wording-only cleanup, mathematical-lens adequacy, naming, evidence, assurance, or publication questions. `E.10`, `C.29`, `F.18`, `A.10`, `B.3`, and `E.17` supply the relevant definitions or tests.
+**Ordinary non-use boundary.** If a current direct predicate settles the claim, use it and stop. A negative, hypothetical, forecast or rule-qualified modal claim needs no obtaining relation occurrence. If the test fails or a fact is missing, use §0.1. For wording, mathematical-lens adequacy, naming, evidence, assurance and publication questions use `E.10`, `C.29`, `F.18`, `A.10`, `B.3` and `E.17` respectively.
 
 **Cheap stop.** If a readable current direct relation closes the receiving use, stop before constructing a compound claim. If a local compound claim closes it, stop before publishing a reusable definition. If a reusable definition closes it, stop before admitting a relation kind.
 
 #### A.6.RCD:0.1 - Name the blocker
 
-Use three ordinary blocker phrases without turning them into a common result kind:
+If you cannot establish the claim, what would help?
 
 - `missing-governor` means that, for the stated participants and use, no current predicate definition, applicability condition, occurrence rule, or other governing rule can state or test the attempted relation claim. It says nothing about whether case facts exist.
-- `factually unsupported` means that the required governor and positive test exist, the available case basis is sufficient to apply that test, and the test fails. It stops the attempted affirmative; it does not establish the negative.
+- `factually unsupported` means that the facts suffice to apply the relevant test for the attempted claim and it fails. Failure for one polarity leaves the other to its own test.
 - `missing-information` means that at least one fact needed to decide the current test is unavailable, so the test cannot yet return its positive, negative, or inapplicable result.
 
-If an applicability rule exists and the available case basis establishes that the case is outside it, return that rule's inapplicable result. State a negative claim only when an applicable non-obtaining criterion or complete closure basis exists and the available facts satisfy it; failure of the positive test alone is not that basis. If the governing rule itself is absent, use `missing-governor`; if a fact needed to decide its test is unavailable, use `missing-information`. `missing-substrate` remains the narrower section 4.2 stop for unavailable constructor semantics. These phrases are readable outcomes, not new U-kinds, result records, or an omnibus blocker ontology.
+For a negative claim the facts must satisfy an applicable non-obtaining criterion or establish closure and absence within it. When the case falls outside a known applicability rule, report that rule’s inapplicable result. Reserve `missing-substrate` for unavailable constructor semantics (§4.2). These are reasons to give the recipient, without introducing new U-kinds or result records.
 

@@ -6,12 +6,12 @@ section_id: "E.5.2.L:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:6 — Bias-Annotation"
-line_start: 107261
-line_end: 107264
+line_start: 107670
+line_end: 107673
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:1 — Problem frame"
-line_start: 21432
-line_end: 21467
+line_start: 21627
+line_end: 21662
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -45,7 +45,7 @@ keywords:
 
 Use this pattern when selected source structure must become a readable sequential account for a declared reader or listener use. In plain language: **turn this structure into a narrative that this reader can follow without hiding what the narrative leaves behind**. Typical cases include a scientific mechanism turned into a paper section, an architecture trade-off turned into a team explanation, a conceptual graph turned into a lesson sequence, or an event graph turned into a story draft.
 
-Start with the reader’s practical need and the material already available. For a new account, select the source structures, choose an order and develop the connections the reader needs. When reviewing or repairing an existing narrative, compare its actual sequence and claims with the sources for that use. Retain adequate choices and supply missing connections. To attribute the choices of structure and sequence, the wording or the commission, identify who made each contribution. A service may have composed the prose from a sequence chosen by an editor.
+Start with the reader’s task. What must the reader put together? What should they still get to decide? For a new account, choose the source relations and the order that helps the reader use them. For an existing account, compare its claims and sequence with the sources. Keep what works and repair missing connections. To attribute the commission, selection, order or wording, trace the work behind each contribution (§4.3.1).
 
 Plain starting vocabulary:
 
@@ -63,15 +63,15 @@ Plain starting vocabulary:
 | `narrating or rendering worker` | The person, team or system preparing the narrative. A dated Work claim follows A.13 and independent A.15.1 admission; F.6 applies only when precise assignment-bound attribution matters. Any authority claim has its own grounds. |
 | `structural-information question` | How much of the selected source structure can this reader correctly extract from the narrative under the stated preparation, access and budget? Use `C.2.8` for the characteristic, `C.33` for architecture-use adequacy and the applicable domain evaluation for a local scale. |
 
-**First useful move.** What should a reader be able to follow or do with this account? For an existing narrative, compare its sequence and claims with the sources for that purpose. For a writing commission, supply the account and enough source and ordering information for the reader to see what it preserves, foregrounds or omits. Include a source-return condition when omitted structure or a changed question requires it. Apply F.19:4 to a proposed exclusion of downstream use.
+**First useful move.** What must the reader or listener follow? Try telling it in a different order. At a conclusion or choice, what can the reader work out from earlier facts? What has the telling already decided for them?
 
 **What goes wrong if missed.** A memorable sequence substitutes for the source structure. Readers retain the story but cannot reconstruct the relations that licensed it, or they treat a connective sentence added for fluency as a source claim.
 
 **What this buys.** Narrative ordering can make tangled structure usable while selection, sequence, loss and unsupported additions remain inspectable. Any proof, evidence or authority claim still needs its own grounds.
 
-**Ordinary use.** For low-reliance teaching, orientation, or internal explanation, the useful narrative with the needed source and ordering information is enough. Exact endpoint identities and a formal construction record are not prerequisites for this first result.
+**Ordinary use.** Supply the account and its comparison with the source (§4). For orientation, teaching or internal discussion, this often suffices without a formal record.
 
-**Reliance-facing use.** Open the exact branch only when the receiving use makes claim-level identity and preservation evidence material: for example, the narrative must travel independently, be cited or disputed, support a new operation of inspection or reasoning through a change of representation, enter generated-output admission under an identity-bearing receiver, support consequential reliance, or satisfy another named receiver that requires exact identity. A public context is a cue to ask which receiving requirement applies; publicness alone is not sufficient.
+**When does exact identity matter?** Ask what the recipient must be able to cite, dispute, inspect or rely on. Independent distribution, a new operation on a representation, admission of generated work or consequential use can require evidence of exactly which claims survived. Open §4.0.1 when the receiving use needs that identity and evidence. Public availability alone does not require this step.
 
 Then recover source episteme `X`, receiving narrative episteme `Y`, and construction `n : X -> Y`, together with the additional source dependencies, scheme relation, loss, evidence, or assurance required by that receiving use.
 

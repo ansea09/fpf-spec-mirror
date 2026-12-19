@@ -6,12 +6,12 @@ section_id: "C.18:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__002_use-this-when.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:0 — Use This When"
-line_start: 65444
-line_end: 65461
+line_start: 65658
+line_end: 65675
 dependencies:
   - "A.15"
   - "A.19"
@@ -43,19 +43,19 @@ keywords:
 
 ### C.18:0 - Use This When
 
-Use this pattern when generating or retaining variants raises a practical question: which candidates belong on the current front, which should remain available for exploration, and what changed in the basis for those decisions? A retained stepping stone can matter even when another candidate currently dominates it.
+Use this pattern to identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3).
 
-**First useful move.** Start with what the recipient wants back. For archive membership, establish what the contents at the requested time support. An authenticated entry can settle the presence of one candidate. A complete list needs grounds for its coverage. To explain why a candidate was kept, establish what governed that decision. For a front, identify the eligible population and comparison rule. All nondominated candidate identities, their distinct objective values and one candidate per value can give different answers. If only some memberships are settled, report them and identify what remains open.
+**What does the recipient need?** One authenticated entry can establish presence at a given time. A complete inventory needs evidence of coverage. For the reason behind a choice, see §4.1. For a front, establish eligibility, comparisons and what to return. Do you need all nondominated candidates, the distinct values they attain or one candidate per value (§4.4)? Report settled memberships and any still open.
 
-When deciding what to keep and the prospective reason for retention is still unclear, use B.5:4.1.2 on the candidate, source or failed attempt to develop what later inquiry or action it could enable and under which conditions. Compare that attainable contribution and the retention commitment through C.11.DUA:4.2–4.2.1; use an already adequate basis directly. C.19:4.0 develops this connection when the question concerns treatment of a live pool. Return the supported archive-membership decision, or the particular retention claim still open and the attainable contribution needed to settle it.
+If unsure why to keep a candidate, source or failed attempt, use B.5 §4.1.2. What could it let you investigate or do, and under what conditions? Weigh that attainable contribution against the commitment to retain it (C.11.DUA §§4.2–4.2.1, C.19 §4.0 for a live pool). Use sufficient grounds directly. Give the decision or say which prospective use remains to be established.
 
-An ordinary set description and explanation can finish the work. Use a reusable record when another use needs its references, editions or history. Generation alone can return a variant set without creating an archive or front; use C.40 when constructing or changing the material itself is the missing work.
+A set and its explanation can suffice. Add reusable records when you need references, editions or history. You can generate variants without keeping an archive or identifying a front (§4.3). Use C.40 to develop the material itself.
 
 #### C.18:0.1 - What Goes Wrong If Missed
 
-The project treats an archive as a shortlist, a front as a decision, illumination telemetry as dominance, a retained stepping stone as current best, or a cultural-style variant as a root cultural kind. Generation looks productive, but the next relation is unclear—for example, whether to retain, compare, declare a selected-set result, choose locally, plan work, measure effects, refresh, or write a cultural-evolution case.
+You can mistake a front for a decision or a diversity score for dominance. Sending only today’s winners can leave the next developer without the means to build tomorrow’s best design.
 
 #### C.18:0.2 - What This Buys
 
-The practitioner can retain a promising but currently dominated variant, report a front without treating it as a choice, and determine which comparison or retention claims must change after an edition or policy changes. Records can preserve those grounds for reuse; they are not the practical result by themselves.
+You can keep a dominated candidate for a particular construction, identify the current front and establish what to reconsider after an edition or policy change.
 

@@ -6,12 +6,12 @@ section_id: "A.6.REL:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__012_sota-echoing.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:11 — SoTA-Echoing"
-line_start: 17896
-line_end: 17918
+line_start: 17968
+line_end: 17996
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -45,4 +45,10 @@ This pattern uses these sources to test whether the selected ontological distinc
 |---|---|---|
 | [TypeDB 3.x `links` statement](https://typedb.com/docs/typeql-reference/statements/links/) | A query can expose a relation variable with named source-language *role players*, while shorthand remains available when the represented relation instance need not be referenced. That source term denotes neither an FPF system-role kind nor a system-role assignment. | This representation supports a readable direct relation and a separately referenced instance. It does not establish the FPF relation kind, obtaining condition or identity rule. |
 | [RDF 1.2 Concepts](https://www.w3.org/TR/rdf12-concepts/), Candidate Recommendation Snapshot, 7 April 2026 | Distinguishes a proposition expressed by a triple term, assertion of a triple and reifiers used for further statements. | Sections 4.4 and 5.3 keep proposition, assertion and reifier distinct. Graph syntax and reifier identity supply no world-side identity rule. |
+
+#### A.6.REL:11.3 - What incomplete records support
+
+[Bienvenu and colleagues, *Recent Advances in Logic-Based Entity Resolution* (2025), §1](https://sigmodrecord.org/publications/sigmodRecord/2509/pdfs/03_Principles_Bienvenu.pdf) distinguish matches that hold in some or all of a chosen set of solutions. When judging a history, check that the alternatives cover what the evidence permits. A preference for merging records can leave out a possible repetition.
+
+[Kostylev and Reutter, *Answering Counting Aggregate Queries over Ontologies of the DL-Lite Family* (2013), §3.2, Definition 3](https://cdn.aaai.org/ojs/8646/8646-13-12174-1-2-20201228.pdf) give a lower bound that holds across models. Section 4.2.1 uses this idea for histories of relation occurrences. The subject pattern supplies the identity rule that tells us what to count.
 

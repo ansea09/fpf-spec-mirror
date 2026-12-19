@@ -6,12 +6,12 @@ section_id: "A.15.10:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__013_relations.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:12 — Relations"
-line_start: 35447
-line_end: 35458
+line_start: 35653
+line_end: 35664
 dependencies:
   - "A.15"
   - "A.15.5"

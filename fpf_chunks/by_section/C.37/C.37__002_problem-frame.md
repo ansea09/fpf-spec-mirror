@@ -6,12 +6,12 @@ section_id: "C.37:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:1 — Problem frame"
-line_start: 88828
-line_end: 88849
+line_start: 89199
+line_end: 89220
 dependencies:
   - "A.10"
   - "A.2.4"

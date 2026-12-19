@@ -6,12 +6,12 @@ section_id: "C.2.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__003_problem.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:2 — Problem"
-line_start: 57249
-line_end: 57256
+line_start: 57463
+line_end: 57470
 dependencies:
   - "A.16"
   - "A.18"

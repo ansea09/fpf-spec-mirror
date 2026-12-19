@@ -6,12 +6,12 @@ section_id: "A.6.P:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:1 — Problem frame"
-line_start: 22151
-line_end: 22174
+line_start: 22348
+line_end: 22371
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -48,7 +48,7 @@ Quoted, external, or ordinary source prose may remain as written. Use A.6.P only
 
 **First useful move.** Ask what the next reader needs to know. To explain a rule, state who or what would participate, in what capacity, and under what conditions the relation would obtain. For a claim about an occurrence, identify which case is at issue and apply the rule to the available facts. Recover an individual participant’s identity when it affects the answer or the recipient asks for it. If a disputed reading changes the answer, recover the meaning needed before choosing a declaration, designator or representation.
 
-**First-minute result.** The draft `Bearing_B is linked to Pump_P` becomes `Bearing_B is part of Pump_P during Interval_T` after inspection establishes the intended parthood claim under the applicable A.14 rule. The ordinary repair stops there. If a later maintenance claim must distinguish installation episodes, §5.1 returns the missing installed-part predicate and occurrence-identity rule; a `RelationSignature`, occurrence reference or graph representation cannot supply them.
+**First useful result.** After inspection establishes parthood under A.14, replace `Bearing_B is linked to Pump_P` with `Bearing_B is part of Pump_P during Interval_T`. To count installation episodes, check the plant’s rule (§5.1). A `RelationSignature`, occurrence reference or graph alone cannot tell us when one episode ends and another begins.
 
 Suppose a handover proposal says “the desk clears the delivery.” The author means that the receiving department can accept a delivery through an officer who holds its delegated authority. Under the proposed rule, that officer’s signature for the delivery would constitute acceptance. A clerk could file the receipt without holding that authority. This distinction explains the proposal even before an officer is appointed. A claim that a particular delivery was accepted requires the rule in force and grounds that its conditions were met for that delivery.
 

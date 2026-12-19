@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 18537
-line_end: 18832
+line_start: 18643
+line_end: 18948
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -237,6 +237,16 @@ Treat a claim about dated Work separately from the application and its bindings.
 
 Any additional enactment, participation, resource-use, continuity or Work-mereology claim needs its own obtaining predicate. For the claimed participation at the required granularity, distinguish a missing subject-relation or declaration-local binding rule, a known predicate failure and missing case facts.
 
+##### A.6.1:4.5.1 - Did the selector consider the missing candidate?
+
+Which candidates did the team need to consider? Recover the requirement or the original proposals independently of the shortlist. If the requirement covers every feasible design, try to construct one that the generator could never offer (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
+
+If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
+
+To find out whether an omission mattered, reconstruct the answer with and without the candidate under the original conditions, where the evidence allows. Could both calculations give the reported answer? If so, seek evidence of the inputs actually used (§5.3). Check the actual return before attributing the reported set to this invocation. A service could have supplied an earlier set after the call failed.
+
+**Who made each choice?** The designer may have fixed the rule, a service may have applied it and another participant may have chosen among the returned options. At each choice, identify what the participant could still vary. If a service had already narrowed the list, who set that filter? Look for the instruction or setting in force and what that participant actually did with the result while the choice was open. When attributing a revision, recover the developer’s first proposal and what the developer had already received. Helping a developer locate the omission can change which discovery you can credit to that developer (C.39.QR §4.6).
+
 #### A.6.1:4.6 - State realization as a direct relation
 
 Use the readable direct form first:
@@ -260,7 +270,7 @@ A refined mechanism declaration may narrow Applicability or strengthen laws or a
 
 If a claimed realization relaxes a declared law, bypasses an admission condition, or relies on undeclared operation meanings, return to the realization predicate. State that the relation does not obtain when that predicate is known false; leave the claim unresolved when required meanings or case facts are unavailable.
 
-The non-derived participants are the declared mechanism, realizing entity, and realization scope. When a later use needs one occurrence distinguished from another, its direct identity is `<declaredMechanism, realizingEntity, realizationScope, maximalContinuousRealizationInterval>`. The interval is derived as the maximal continuous interval over which the realization predicate obtains. A new evaluation window or a gap in available evidence does not split the occurrence; demonstrated cessation followed by later realization does.
+The non-derived participants are the declared mechanism, realizing entity, and realization scope. When a later use needs one occurrence distinguished from another, its direct identity is `<declaredMechanism, realizingEntity, realizationScope, maximalContinuousRealizationInterval>`. The interval is derived as the maximal continuous interval over which the realization predicate obtains. When realization ceases and later resumes, there are two occurrences. A new evaluation window leaves their boundaries unchanged. A gap in the evidence can leave the number of occurrences open.
 
 Ordinary use stops at the readable sentence. If another claim must refer to or compare one realization occurrence, the direct relation pattern and A.6.REL govern explicit occurrence identity. Evidence, evaluation, application, and binding occurrences remain supporting or use-side neighbors rather than realization participants.
 
@@ -280,7 +290,7 @@ One project concern can need several linked values. Recover each by its working 
 | What supports a claim about admission, application, result, or realization? | Domain-local evaluation, measurement, evidence, assurance, and currentness relations under their direct patterns. |
 | How is the mechanism represented or published? | A.6.3, A.6.3.RT, and E.24.PUB. |
 
-A MethodDescription may cite a mechanism declaration; that citation alone establishes no Method-selection result. When a selection result is claimed, establish it under its direct rule. If an actual A.6.1 application supplies the result, its declared selector operation and obtaining result or `SelectionSlot` binding identify the selected Method. A direct constraint relation may separately constrain the Method. An operation may take or return a `U.Method` only under its declared argument or result meaning; an actual binding must satisfy that meaning.
+A MethodDescription may cite a mechanism without selecting a Method. For a selection, check the actual result binding under the declared rule. An operation taking or returning a `U.Method` must respect its declared argument or result meaning. In A.19.SelectorMechanism §4.1 a completed `Select` returns a **set** in `SelectionSlot`. On abstention there is no such binding. Check for a single member before reporting a sole choice. To tell which Method anyone used, follow the choice into the work. A direct constraint relation can separately constrain the Method.
 
 Planned assignment and actual `enactsMethod` remain separate claims. For a dated Work that uses the application, apply the A.13/A.15.1 conditions and conditional same-assignment F.6 in §4.5. Add resource use, affected referents, continuity and consequences only when asserted and independently established.
 

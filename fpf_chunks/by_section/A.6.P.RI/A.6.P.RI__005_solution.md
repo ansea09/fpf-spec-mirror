@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:4 — Solution"
-line_start: 22738
-line_end: 22796
+line_start: 22936
+line_end: 22994
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -50,11 +50,11 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Recover the purpose from the assignment or working agreement.
+Ask what stays fixed when someone else takes over. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
 
-For example, “move the crate one metre to my left” can identify a direction from the speaker's orientation. A second performer preserving that displacement may need to move to their own right. “Repeat the movement to your own left” instead applies the relative rule to the second performer and can produce a different displacement.
+A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 
-Knowing both orientations does not choose between those tasks. If the transfer purpose is missing, state that missing condition before deriving an unconditional instruction.
+Read the assignment or working agreement for the purpose. Knowing the team or both orientations still leaves the choice open.
 
 #### A.6.P.RI:4.4 - Express the relation for the receiving use
 
@@ -74,9 +74,9 @@ Before acting, retain the receiving work's requirements for authority, capabilit
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 
-When a wrong reference could change the action, vary the relevant condition in a small safe case: another receiver, a changed orientation, a later time or a different organization. Derive the result from the recovered relation and compare it with the selected receiving purpose.
+Vary one relevant condition, such as orientation or organization. To separate receiver and time effects, change the receiver on the same date, then change the date for the original receiver. Finally check the actual receiver at the time of use. Would the action still serve its purpose? Use a small safe case if needed.
 
-If the words stay the same but the result changes incorrectly, return to the source conditions or transfer purpose. If the instruction is correctly understood but cannot be performed, obtain the missing capability or support instead of continuing to repair its wording.
+If unchanged wording now directs the recipient to the wrong action, check the reference and purpose. If the recipient understands the action but cannot perform it, look for missing capability or support.
 
-Stop when the account is sufficient for the intended use, or when a named unresolved condition prevents it. Retain a written reference or conversion rule only when later use needs it; an ordinary clarification can finish in the conversation.
+Stop once the recipient can proceed or knows which condition blocks the work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
 

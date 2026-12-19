@@ -6,12 +6,12 @@ section_id: "A.6.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:4 — Solution"
-line_start: 19578
-line_end: 19686
+line_start: 19713
+line_end: 19833
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -110,6 +110,18 @@ Directly authored Y can qualify as a view without establishing an A.6.3 source-t
 Plain `correspondence model` may name that claim-bearing episteme. It is not a public `U.CorrespondenceModel` kind. A graph edge or table cell may state or support a correspondence claim; its presence does not establish that the relation obtains. Judge the content and any evidence under the relation's governor and A.10. If a needed relation lacks a governor, return the missing-relation blocker or use A.6.RCD.
 
 The viewing declaration cites the source epistemes and correspondence claims on which Y depends. If Y asserts facts about a correspondence episteme, evidence, or evaluation result, those assertions belong to Y's claim content and follow C.2.1's identity rule. The cited objects remain independently identified, and the assertions still require the support specified by the viewing law.
+
+**What must be the same across several claims?** Suppose a reader needs one configuration meeting several requirements. Start with the configurations linked to the first requirement as meeting it. For each further requirement keep only those that meet it too. Any survivor meets them together. To establish that none does, check that the configurations and links cover all possibilities (C.37.MM §4.2).
+
+**What if we have only totals?** Among the same `N` distinct configurations, `nᵢ` meet requirement `i`. How many meet them all?
+
+`max(0, N − Σᵢ(N − nᵢ)) ≤ number meeting all ≤ minᵢ nᵢ`.
+
+Each requirement rules out `N − nᵢ`. Together the exclusions can remove at most their sum. The smallest group meeting any one requirement limits the total. With only these totals, both bounds are attainable. For the lower bound, assign each requirement’s exclusions to distinct configurations, using those still eligible first. For the upper bound, use one fixed list. Let its first `nᵢ` meet requirement `i`. Known links can tighten either bound. See FPF.Reference §16.7.2 for a decision from trial counts.
+
+**Which combinations can we promise?** For example, a catalogue pools the complete lists of requirements met by each of a finite, nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request.
+
+Take the finite family of permitted requests from the catalogue. A configuration meeting a request meets any subset. Test each request that no other in the family strictly contains (C.29.PO §4.2.1). Each can use a different configuration. One failure defeats the promise. If any combination is allowed, just test the entire list. For a new request, reuse a configuration meeting a request that contains it, or return to the links (§5.5).
 
 #### A.6.3:4.6 - Keep mathematical construction, work, production, and publication distinct
 

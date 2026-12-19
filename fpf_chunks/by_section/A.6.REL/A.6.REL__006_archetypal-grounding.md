@@ -6,12 +6,12 @@ section_id: "A.6.REL:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:5 — Archetypal Grounding"
-line_start: 17788
-line_end: 17830
+line_start: 17842
+line_end: 17902
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -30,7 +30,7 @@ keywords:
 Suppose a maintenance practice has declared a species of `U.SystemRoleAssignment`. The question is whether matching the complete participant set identifies one assignment across two observations.
 
 1. **World-side participants and occurrence.** `Robot-7` remains an admitted `U.System`; `InspectorSystemRole` remains one local C.3 kind. `InspectionAssignment-17` is an occurrence of directly declared `MaintenanceInspectionAssignment <: U.SystemRoleAssignment`. `Robot-7` participates as the holder system and `InspectorSystemRole` as the assigned local system-role kind. Those two values are the complete participant set of this direct species.
-2. **Direct settlement.** The maintenance domain declares the participant meanings, predicate and applicability of `MaintenanceInspectionAssignment`. This example assumes that the shift facts satisfy that predicate for the two entities. Under `A.2.1:4.3`, the occurrence continues while the predicate holds without interruption for the same complete participant set. A demonstrated predicate-false gap ends it; later resumption starts another occurrence. An evidence gap by itself does neither.
+2. **Direct settlement.** The maintenance domain declares the participant meanings, predicate and applicability of `MaintenanceInspectionAssignment`. This example assumes that the shift facts satisfy that predicate for the two entities. Under `A.2.1:4.3`, the occurrence continues while the predicate holds without interruption for the same complete participant set. The assignment ends when the predicate ceases to hold. If it holds again later, a new assignment begins. A gap in the observations leaves open what happened in between.
 3. **Reusable declaration.** For typed reuse, the `MaintenanceInspectionAssignment` `RelationSignature` contains `HolderSystemSlot : U.System / U.EntityRef` and the declaration-local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as ValueKind and `ByValue` as refMode. In `InspectionAssignment-17`, `InspectorSystemRole` is the assigned-kind participant value. A stronger direct species adds only its identity-bearing participants. `assignmentInterval` remains assertion or occurrence-description content, not another participant SlotSpec.
 4. **Assertion and participant designations.** An `InspectionAssignmentAssertion` carries designations corresponding to the species' declared SlotSpecs and states the currently known `assignmentInterval` separately. For a staffing report, the assertion can simply state who is assigned as inspector during the shift. A receiver who needs to cite the particular assignment can use `InspectionAssignment-17` for the occurrence identified in this example.
 5. **Occurrence identity, designator, and reference.** Suppose two episodes of the same direct species have the same complete participant values but occur in inspection shifts separated by a demonstrated predicate-false period. To prepare a history or Work-attribution claim that must distinguish the episodes, a practitioner applies the A.2.1 continuity rule, distinguishes the second occurrence, and assigns a designator only if stable reference is needed. A roster-row identifier, copied field set, taxonomy edition, reference scheme, or reused source key cannot collapse or split the two episodes.
@@ -39,6 +39,24 @@ Suppose a maintenance practice has declared a species of `U.SystemRoleAssignment
    An explicit declaration or representation correspondence relates a source field to the SlotKind and the carried value or reference to the participant designation; using the same spelling for field and SlotKind is optional and establishes no identity. Representation identity does not replace the A.2.1 occurrence rule.
 
 The practical payoff is visible at each stop. In a current staffing report, keep the readable direct sentence. For typed reuse, consult the existing declaration. When history or Work attribution must distinguish a repeated episode, apply the A.2.1 continuity rule and distinguish that episode; assign a designator only if stable reference is needed.
+
+##### A.6.REL:5.1.1 - Example of proving a minimum without identifying the episodes
+
+A maintenance planner checks the roster once per shift for three days. How many distinct assignments of Robot-7 as inspector were in force at those three checks? The plant’s records establish that Robot-7 held no inspection assignment during either break between shifts. Three reliable roster extracts each confirm that the robot was assigned at one check, but the exact dates have been lost. Several extracts may describe the same check. The dates can vary independently within the limits shown below.
+
+| Extract | Possible shifts |
+|---|---|
+| A | Monday or Tuesday |
+| B | Tuesday or Wednesday |
+| C | Monday or Wednesday |
+
+**Were there at least two assignments?** Try one. A and B could both concern Tuesday, B and C Wednesday, A and C Monday. No shift fits all three. The breaks rule out an assignment spanning two checks. So the extracts establish at least two distinct assignments. For instance, A and B can describe Tuesday and C Monday. Three assignments also fit, with A on Monday, B on Tuesday and C on Wednesday. If the planner now needs proof of three, a complete roster for the three checks would settle it. With both breaks established, it suffices to find out whether the robot held that role at every check. The dates of the extracts can remain unknown.
+
+**Change one premise.** Suppose instead that the log goes silent between Monday and Tuesday and there is no other evidence of release. A and B could concern Tuesday and C Monday, all during one uninterrupted assignment. The break before Wednesday would still be established. A record establishing the first release would restore the guarantee of two.
+
+**Change what counts.** If the planner needs evidence of two completed inspections, look for the work performed on each occasion (A.15.1). Two assignments alone leave that question open.
+
+**For other relations.** Keep the rule that separates occurrences and the evidence that ruled out a smaller number. When the requirement changes, check which of those grounds still apply before arranging new work.
 
 #### A.6.REL:5.2 - Hypothetical installed-part boundary
 

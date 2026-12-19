@@ -6,12 +6,12 @@ section_id: "A.6.3:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__006_worked-cases.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:5 — Worked cases"
-line_start: 19687
-line_end: 19716
+line_start: 19834
+line_end: 19867
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -55,6 +55,10 @@ A later publication occurrence makes Y available through a TechCard form. Y is c
 Requirements episteme R and design episteme D concern system S. Realization relations connect requirements to design elements. A correspondence assertion episteme states those occurrences.
 
 Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
+
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+
+Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
 
 #### A.6.3:5.6 - Retargeting boundary
 

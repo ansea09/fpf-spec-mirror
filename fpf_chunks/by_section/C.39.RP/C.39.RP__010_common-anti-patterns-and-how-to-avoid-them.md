@@ -6,12 +6,12 @@ section_id: "C.39.RP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 93027
-line_end: 93036
+line_start: 93400
+line_end: 93409
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

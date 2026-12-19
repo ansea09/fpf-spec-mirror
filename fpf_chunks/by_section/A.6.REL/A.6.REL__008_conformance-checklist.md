@@ -6,12 +6,12 @@ section_id: "A.6.REL:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__008_conformance-checklist.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:7 — Conformance Checklist"
-line_start: 17841
-line_end: 17856
+line_start: 17913
+line_end: 17928
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -28,7 +28,7 @@ keywords:
 1. Across the subject pattern and the current use, the relation kind, participant meanings, obtaining predicate, applicability, occurrence-identity rule and any needed `RelationSignature` SlotSpecs are recoverable. For an assertion about particular entities, identify which entity is meant under each participant meaning. For a report of actual participation, the case facts or constituting history establish that the predicate holds. An ordinary relation sentence remains complete without repeating that settlement.
 2. The text does not conflate relation obtaining, predicate satisfaction, root-kind admission, explicit-individuation work, identifier assignment, and reference use.
 3. Root `U.Relation` admission is governed by `E.24.UK` from the common `A.6.REL` discipline and the relation-specific witness supplied by each direct relation pattern; project use does not repeat the admission decision.
-4. After the readable direct relation, ask whether the receiving use needs to reidentify this occurrence or distinguish it from another. A simple current report can stop; a history, same-occurrence comparison or dependent relation can require the identity branch.
+4. Does the direct sentence suffice? For a required count or bound, apply the identity rule across the histories consistent with the evidence. For a claim about a particular occurrence, establish which one it concerns.
 5. Apply the subject pattern's obtaining test to the relevant case facts or constituting history and state the supported result. Assertion polarity or an evidence/reliance result supplies no occurrence merely by its form; any constitutive contribution must satisfy the direct rule in section 4.3.
 6. Every admitted direct or derived relation kind has a direct governing settlement that declares its occurrence-identity rule; ordinary omission of explicit individuation or an occurrence designator does not count as absence of that rule.
 7. Participant-determined identity is used only when the direct ontology establishes that the same participant identities cannot recur in distinct occurrences of that relation kind.

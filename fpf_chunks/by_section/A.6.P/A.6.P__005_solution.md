@@ -6,12 +6,12 @@ section_id: "A.6.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:4 — Solution"
-line_start: 22201
-line_end: 22507
+line_start: 22398
+line_end: 22705
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -134,7 +134,7 @@ One `SlotKind` names one participant meaning locally inside one `RelationSignatu
 
 State the correspondence needed to interpret the representation: which element represents which relation, assertion, declaration, participant or occurrence. Use the selected scheme directly when its conventions settle that question. C.29 applies when choosing, transferring or relying on a mathematical representation leaves a separate correspondence or inference question. The mere form establishes neither obtaining nor identity; its content may still state a claim or carry a supporting argument.
 
-Functional and arrow forms are assertion or representation notation. The following installed-part example is hypothetical: a relied use first needs the missing direct relation and occurrence rules identified in §5.1.
+For example, both forms below can express an installed-part claim. To rely on one, establish the installed-part predicate and any required occurrence rule (§5.1).
 
 ```text
 installedPartOf(Bearing_B, Pump_P, during=Interval_T)
@@ -287,9 +287,9 @@ When generic relation recovery identifies one current claim at a method, intende
 
 ##### A.6.P:4.11a - Recover service/access claims through their rules
 
-Start with the decision, not a facet list. Ask what the reader must choose, do, accept, explain, restart, or stop. Then write one plain sentence naming the subject or relation. If the source sentence carries several claims, write several plain sentences and name the pattern that defines or constrains each claim. The first useful result names each referent or relation, the claim needed for the current decision, and the next action. Add a C.2.1 assertion and `ClaimGraph` identity only when a named downstream use must carry or compare that claim independently.
+What must the reader decide, do or explain? State each claim on which that depends in one plain sentence. Name the subject or relation, the rule or pattern for the claim and what to do next. Add a separate C.2.1 assertion with `ClaimGraph` identity only to carry or compare that claim independently.
 
-**Source-domain guard.** Bare *service* has no default System reading. In ordinary business and physical-world talk it may name a dated occurrence of service provision, a reusable way of providing it, offered outcome or eligibility content, provider participation, or another direct claim. In software talk it may be metonymic wording for a process, deployed component, endpoint, application, host, or cluster. Name the referent before choosing Work, Method, `U.PromiseContent`, a local system-role kind, `U.SystemRoleAssignment`, `U.System`, or a direct relation. Never rewrite *service* automatically as *server* or as a System.
+**What does “service” name here?** A provider may mean the offering, its eligibility conditions, participation, a way of working or a particular delivery. A software operator might mean a running process, deployed component, endpoint, application, host or cluster. Resolve the reference before treating anything as a server, a System or a particular Work occurrence.
 
 This table is a local recovery aid. Select the rows for the actual claims and stop when their direct results answer the receiving use.
 
@@ -312,20 +312,21 @@ This table is a local recovery aid. Select the rows for the actual claims and st
 | Current status, connectivity, entitlement, delivery, acceptance, exposure, or another subject relation | Name the bearer and direct relation or characteristic asserted now. | Use A.19.SPR while the state wording remains unresolved; otherwise use the pattern that defines the asserted relation or characteristic, adding Work only for a dated performed occurrence. |
 | No direct relation states the claim you need | Keep the participants and write the sentence needed for the decision. Can you establish it by combining facts already available? | Use §4.11 and A.6.RCD. Preserve the local claim when its grounds hold. If the claim remains open, state the reason. Use `missing-governor` only for an absent governing rule. |
 
-**Four language probes.** Use these probes to select the current question and its relevant rows.
+**Which claim needs recovering?**
 
-- **“My service stopped.”** Ask what stopped. Service-provision Work may have ceased; a bearer, such as deployed software or equipment, may have stopped or become unavailable; or promised availability or fulfilment may have failed. The sentence alone selects none. State, Work, promise, evidence, and fulfilment remain separate. Use A.1.SCR only if the repaired bearer claim itself depends on systemhood.
+- **“My service stopped.”** Did provision cease, did equipment or software become unavailable, or did delivery fall short of a promise? Establish each claim separately from the evidence for it.
 - **“Which services do we provide?”** Name the offerings or promise contents being compared and any provider assignments that are current. Open performed Work or fulfilment only when the question needs those claims.
-- **“How is this service provided?”** A reusable way of providing it selects a Method; a procedure or API text selects an episteme and perhaps MethodDescription. Ordinary provision can be stated directly; a separate claim about a particular dated `U.Work` follows A.13 and A.15.1. Select the object from the claim the receiving question needs.
-- **“Restart the service.”** Name the bearer to restart—for example, a process, deployed component, endpoint, host, application, or cluster—and the action's governor.
+- **“How is this service provided?”** Distinguish the Method, the procedure or API description and what actually took place. For a particular dated `U.Work` apply A.13 and A.15.1.
+- **“Restart the service.”** Which process, host or other bearer should restart, under what rule?
+- **“The service says the replacement passed.”** Who set the tasks and chose the comparison? Who implemented the rule? Which checks ran and who, if anyone, used the result? Trace the contributions under A.15 §4. For example, a display says “all passed” whenever every visible report records a pass. The last failing report disappears. Did the customer drop a task, or did the provider withdraw a report? Compare the required tasks with the ones still reported before relying on the display (A.6.3.RT.OE §4.5).
 
-**Addressability is an aid, not a classification rule.** If the sentence says call, visit, connect to, route to, restart, deploy, or scale, use it to ask which access point, delivery bearer, or other entity the claim concerns. Apply A.1 only when the repaired claim depends on systemhood. Actual Work still passes A.15.1, and every relation is tested against its defining predicate and obtaining condition. An endpoint may be an access point without being the whole delivery system.
+**Back to the wording.** A call, visit, connection, route, restart, deployment or change of scale can help identify the access point or delivery bearer. An endpoint can be just one part of the delivery system.
 
-**Internet-access case.** “We sell internet access” first becomes the commercial claim the reader needs: promise content, permission, provider or consumer participation, status, fulfilment, or another direct relation. For the promise reading, state the claim—for example, `Customer-18 may rely on PromiseContent-IA-18 for the named connectivity outcome and acceptance content`—using the pattern that defines or constrains it. If actual participation matters, state the direct provider and consumer participation predicates. State local system-role classifications or assignments separately only when their own A.2/A.2.1 conditions hold. If the source instead proposes the physically embodied whole `InternetAccessArrangement-CA17`, preserve that entity beside `ProviderGateway-2`, `HomeRouter-18`, and the status claims; use A.1.SCR only when the decision depends on whether the arrangement itself is a System. Do not substitute one gateway or endpoint before that evaluation. Keep the connection Method and API or procedure description separate. `ProvisionConnectionPlan-18` is intended Work; `ConnectionEstablishmentWork-42` is one dated occurrence. A real grant uses A.2.8.PER and is not inferred from a credential. Connectivity status, measurement, evidence, evaluation, delivery, fulfilment, and acceptance each need their own claim. After these claims are recovered, use A.1.STM only when the live question is how one result contributes to use of a named project system-of-interest; otherwise stop after stating the direct claim.
+**Internet access.** For “We sell internet access”, recover the commercial claim. For example, `Customer-18 may rely on PromiseContent-IA-18 for the named connectivity outcome and acceptance content`. Establish provider and consumer participation separately. Apply A.2 or A.2.1 if the decision also needs a classification or assignment. If the proposed whole is `InternetAccessArrangement-CA17`, evaluate that arrangement. Keep `ProviderGateway-2`, `HomeRouter-18` and connectivity status distinct. A credential alone leaves any grant to be established under A.2.8.PER. Distinguish the connection Method from its procedure or API description. `ProvisionConnectionPlan-18` describes intended work. `ConnectionEstablishmentWork-42` is a dated occurrence. Check status, measurement, evidence, evaluation, delivery, fulfilment and acceptance under their respective rules as needed.
 
-**Physical repair-shop case.** For “The repair service is delayed,” select the subject from the blocked decision. If the blocked decision is where to leave the machine, name the front desk or intake point and test systemhood only if that decision needs it. If the decision is what physically performs the repair, name the workshop, equipment, or other bearer. If it is who is responsible, name the direct responsibility predicate, its actual participants and applicability. Recover occurrence identity when the decision needs it; return the missing governor only for a required rule that is absent. A provider label, classification, or assignment is insufficient. What the customer was promised is promise content; an individual deadline duty is a separately obtaining commitment; how repair is done is a Method; the procedure card is a separate description. State an actual repair directly, or establish A.13 and A.15.1 grounds when the claim deliberately identifies particular dated Work. Fulfilment or acceptance requires its own relation.
+**Physical repair shop.** “The repair service is delayed.” Where should I leave the machine? Identify the front desk or other intake point. What performs the repair? Identify the workshop or equipment. Who bears responsibility? State the responsibility claim, its actual participants and the conditions under which it holds. A provider label or assignment alone leaves that open. Distinguish the promise to the customer from a commitment to meet a deadline. Use the rows above for the repair Method, procedure card, actual repair, fulfilment or acceptance.
 
-**Scope of the recovery.** A.6.P defines only this recovery move. The recovery table introduces no common service/access kind or record. When the named decision depends on systemhood, cite A.1.SCR for the bearer or arrangement assertion. When the next question asks how an already recovered result contributes to project use, cite A.1.STM. State every other subject assertion under its predicate or constraint.
+**Where to stop.** The table introduces no common service kind or record. Use A.1.SCR only if the answer depends on whether the bearer or arrangement is a System. Use A.1.STM when a recovered result matters to use of a named project system of interest. Identify an occurrence when the decision needs its identity. Reserve `missing-governor` for an absent rule.
 
 The selected predicate, its obtaining rule, and the current facts determine the result.
 

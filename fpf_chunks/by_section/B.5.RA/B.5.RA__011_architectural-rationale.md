@@ -6,12 +6,12 @@ section_id: "B.5.RA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__011_architectural-rationale.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:10 — Architectural Rationale"
-line_start: 51922
-line_end: 51933
+line_start: 52136
+line_end: 52147
 dependencies:
   - "B.5"
   - "B.5.MPC"

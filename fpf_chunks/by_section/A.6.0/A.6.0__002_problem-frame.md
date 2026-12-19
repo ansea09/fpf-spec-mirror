@@ -6,12 +6,12 @@ section_id: "A.6.0:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:1 — Problem frame"
-line_start: 17948
-line_end: 17971
+line_start: 18026
+line_end: 18049
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -47,7 +47,7 @@ Different accounts may rely on the same terms and laws. To reuse their meaning a
 
 Use this pattern only when the thing being written or reused is itself a reusable declaration. A description, rule, policy, work plan, or specification does not qualify merely because it contains terms or constraints that recur elsewhere.
 
-To find what needs a shared declaration, try using the term or law in another account. Which inference would change if a term had a different meaning there or the law were used outside its conditions? Work back to what both users must be able to establish.
+To find what needs a shared declaration, try using the term or law in another account. Which inference would change if a term had a different meaning there or the law were used outside its conditions? Work back to what both users must be able to establish. When a rule changes, which earlier findings still settle the question? Use §4.10.1.
 
 > What subject does this declaration cover? What values or results does it speak about? Which terms and laws may another use rely on? Where do those laws apply?
 

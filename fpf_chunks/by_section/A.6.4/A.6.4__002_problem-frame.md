@@ -6,12 +6,12 @@ section_id: "A.6.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:1 — Problem frame"
-line_start: 21906
-line_end: 21917
+line_start: 22099
+line_end: 22110
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -37,13 +38,13 @@ keywords:
 
 ### A.6.4:1 - Problem frame
 
-Several familiar moves can hide a change of EntityOfConcern, but none proves that change merely by its name or notation:
+**What does the receiving claim concern?** Check the subject of each claim.
 
-* **Physical cabinet and selected functional structure.** An episteme about cabinet `Cab-7` and one about selected functional `U.Structure` `Route-A` concern different entities when C.2.1 identifies them independently. A behavior-test result can supply facts for a bounded retargeting judgement. The expression `Realises(Cab-7, Route-A)` contributes only if its own relation and obtaining conditions are established; §5 shows a case whose judgement needs no such relation.
-* **Signal and spectrum.** The ordinary Fourier case often concerns one signal in two representations. Use A.6.3.RT when the EntityOfConcern is preserved. Add C.29 only when the needed mathematical correspondence or its limits remain unsettled. A.6.4 opens only if the receiving episteme concerns a separately identified spectrum object and the use explains why that object, rather than the original signal under another representation, is current.
-* **Observations and fitted model.** A dataset and a learned model can be different entities. An affirmative q may state a predictive invariant and name a prediction use; the fit and held-out test outcomes then supply current-case facts for the separate judgement. Individual observations and unmodelled distinctions remain visible losses. Model fitting is a separate activity.
+* **Cabinet and routing structure.** Tests of a physical cabinet can support a claim about using a particular functional structure without establishing that the cabinet realizes it (§5). To rely on `Realises(Cab-7, Route-A)`, establish that relation under its own conditions.
+* **Signal and spectrum.** A technician may examine one signal in two representations or compare two spectra as objects in their own right. The same Fourier calculation can serve either purpose (§5).
+* **Observations and fitted model.** A dataset and a learned model can be different entities. Fit and held-out tests can support prediction for some uses even though individual observations and unmodelled distinctions are lost. Fitting the model is a separate activity.
 
-For a case used positively, the local arrow r relates two epistemes with different EntitiesOfConcern, q affirmatively states the bounded-use proposition, and the case facts satisfy it. Any claimed operation application or Work is identified separately under its own conditions.
+In each case identify the entities independently (C.2.1). Then ask what the transfer would entitle you to do.
 
-A domain relation, mathematical transform, or F.9 Bridge contributes only the claim established by its own governor. C.2.1 independently identifies the two EntitiesOfConcern.
+A domain relation, mathematical transform or F.9 Bridge supplies only what its own conditions establish.
 

@@ -6,12 +6,12 @@ section_id: "B.5.PI:End"
 section_title: "B.5.PI:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__014_b-5-pi-end.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:End — B.5.PI:End"
-line_start: 54768
-line_end: 54769
+line_start: 54982
+line_end: 54983
 dependencies:
   - "A.1.STM"
   - "A.15.11"

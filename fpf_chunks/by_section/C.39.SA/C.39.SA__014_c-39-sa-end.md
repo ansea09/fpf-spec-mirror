@@ -6,12 +6,12 @@ section_id: "C.39.SA:End"
 section_title: "C.39.SA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__014_c-39-sa-end.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:End — C.39.SA:End"
-line_start: 92037
-line_end: 92038
+line_start: 92410
+line_end: 92411
 dependencies:
   - "B.1"
   - "B.5.MR"

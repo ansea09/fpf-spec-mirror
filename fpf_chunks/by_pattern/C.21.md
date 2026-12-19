@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 67221
-line_end: 67490
+line_start: 67509
+line_end: 67778
 dependencies:
   - "A.10"
   - "A.17-A.18"

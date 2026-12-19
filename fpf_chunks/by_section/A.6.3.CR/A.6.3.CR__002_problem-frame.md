@@ -6,14 +6,15 @@ section_id: "A.6.3.CR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__002_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:1 — Problem frame"
-line_start: 20124
-line_end: 20141
+line_start: 20295
+line_end: 20312
 dependencies:
   - "A.15"
+  - "A.3.2.DE"
   - "A.6.2"
   - "A.6.3"
   - "A.6.3.CSC"
@@ -21,6 +22,7 @@ dependencies:
   - "A.6.4"
   - "A.7"
   - "B.5.2"
+  - "C.40"
   - "E.10"
   - "E.10.D2"
   - "E.17"
@@ -38,11 +40,11 @@ Use this pattern when available source claims about the same EntityOfConcern nee
 
 **Primary governed case.** One textual re-expression of already available source claims whose resolved EntityOfConcern remains the same. The source and receiving epistemes concern that entity; the textual rendering expresses the receiving claims.
 
-**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Select the claims and qualifications needed under that reading, and write the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, identify a loss that changes the intended use and restore the needed distinction where the source supports it.
+**First useful move.** For a new text, establish what its reader needs to learn or do with the source claims. Select the claims and qualifications needed under that reading, and write the restatement. For a text already provided for review, compare its meaning with the source directly. In either case, identify a loss that changes the intended use and restore the needed distinction where the source supports it. When rewriting a method for someone who may have to revise it, try a change that person may need to make (§§4.2.b, 4.4.a).
 
 **What goes wrong if missed.** A summary, translation, or manager-readable rewrite is treated as harmless editing after it has started hiding explanation work, bridge work, changed authority relation, or a narrower admissible use.
 
-**What this buys.** A same-entity textual rewrite with visible source-relation tether and omission or loss notes, and a repair or next-pattern route when conservativity fails.
+**What this buys.** The reader can tell what the source supports, which choices remain open and what to recover before using the account for a different purpose.
 
 **Ordinary use.** A short source-to-result statement can suffice when the source relation, material omissions and intended use remain recoverable.
 

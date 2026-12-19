@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 17994
-line_end: 18293
+line_start: 18072
+line_end: 18389
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -257,6 +257,8 @@ Let F contain all and only established candidates. Keep independently sufficient
 
 An unknown axis on an already defeated candidate is not unresolved establishment. With fewer than two established candidates, no required pair exists and the all-compatible pair condition is vacuously true. The supported needed-content claim retains its reconsideration condition. A closed empty universe alone proves no missing need. Without a named receiving analysis need, take E.4.PFR's no-analysis exit before this operation.
 
+As in E.4.PFR §3.6, `established-compatible` covers the required pairs. If the next step depends on realizing three or more conditions together, establish that joint possibility separately.
+
 R8's succession claim names R7, R8, `changeClass = reusable-law-change`, the added sufficiency/required-axis/conjunction/minimality/partition laws and `inheritedAcceptanceOrUse = none`. A dependency pin chooses the exact definition edition; R8 does not retarget R7 consumers. The result remains a non-permissive analysis assertion under C.2.1.
 
 #### A.6.0:4.7 - Keep declaration, realization, and use under their direct patterns
@@ -286,15 +288,15 @@ The rows name the direct patterns that define or constrain these common adjacent
 
 #### A.6.0:4.8 - Add explicit objects only for a named receiving use
 
-Make three decisions by naming the next sentence, comparison, tool, or declaration that must work:
+Decide what you need to say or do next. Several of these uses can arise together.
 
 1. **State the direct relation and stop.** Use this branch when the task only asks whether one direct relation's predicate holds for its participants under its subject pattern's conditions. State the affirmative or negative claim under that pattern, or a governed modal claim when that family is current. For example, `During Shift-17, Robot-7 is assigned as inspector through InspectionAssignment-17` is a complete current A.2.1 assertion when the direct `MaintenanceInspectionAssignment` predicate holds. Add an A.10 or receiving-evaluation reliance judgment only when the task separately asks whether to rely on the assertion.
 2. **Share one declaration.** Reuse or author a signature when the receiving use needs reusable participant meanings, vocabulary, laws or applicability. The declaration can be useful before a second consumer appears. For example, a staffing assertion and an F.6 Work-attribution consumer can cite the `MaintenanceInspectionAssignment` `RelationSignature` when both need its `HolderSystemSlot`, declaration-local `AssignedSystemRoleKindSlot` with `MaintenanceSystemRoleKindDomain` as ValueKind and `ByValue` as refMode, any species-specific participants and the direct predicate. In `InspectionAssignment-17`, `InspectorSystemRole` is the assigned-kind participant value. Repeating the word `assigned` alone creates no declaration need. C.2.1 identifies an authored episteme through its claim content, EntityOfConcern and effective reference scheme; A.6.0 then judges signature membership.
-3. **Distinguish one occurrence.** Open occurrence identity only when a later claim must refer to that same occurrence, compare or qualify it, track its beginning, continuation, cessation, or change, or use it as a participant of another relation. For example, F.6 work attribution must cite the covering assignment episode, and a staffing history that compares Shift-17 with a later reassignment must apply A.2.1's uninterrupted-obtaining same-versus-new-occurrence rule. A roster-row identifier that merely designates an assertion identifies neither the assignment occurrence nor a new occurrence; use F.18 only after A.2.1 has distinguished the occurrence to which a reference should resolve.
+3. **Apply the occurrence-identity rule.** For a count, determine what makes one occurrence distinct from another. A lower bound may suffice even when some matches remain open (A.6.REL §4.2.1). To refer to a particular occurrence, compare or qualify it, track its history or use it as a participant in another relation, establish which one it was. For example, F.6 attribution needs the assignment covering the work. A staffing history comparing the assignment in Shift-17 with a later reassignment needs grounds for an interruption under A.2.1. A roster row may identify only an assertion. Use F.18 for stable reference once the assignment is distinguishable.
 
-These are the `receiving-use` thresholds. They concern three different objects and are not stages that construct a relation or episteme from need.
+One engineer may need several of these results. The relation can hold before the engineer writes a declaration or identifies an occurrence.
 
-The stop is observable: the target direct assertion, shared declaration for the named consumers, or occurrence-referencing claim can be written without another unresolved object. That target motivates authoring, selection, reuse, or explicit individuation.
+Stop once you have the direct assertion, reusable declaration, count or reference you need. Leave any unsupported conclusion open.
 
 Apply C.2.1 to episteme identity and the direct relation pattern to occurrence identity. Selecting or reusing an unchanged episteme leaves its identity unchanged.
 
@@ -340,4 +342,20 @@ Reopen declaration authoring when a proposed change affects the signature's clai
 When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Accept the rename only when a cold reader can still recover the same FPF kind, declaration use, and practical action; otherwise keep the old name or return the naming defect.
 
 Do not revise the signature merely because a realization, work occurrence, measurement, Bridge use, evidence-use relation, publication, provider currentness, or G.11 selection changed. Update that neighboring object under its subject pattern, and reopen the signature only if its own claim or dependency content must change.
+
+##### A.6.0:4.10.1 - Which earlier findings still settle a question under a revised rule?
+
+The test rig is gone. Can a verdict under the old declaration settle the revised question? Sometimes only a failure carries over.
+
+**Read the original declaration.** Recover what was tested, the conditions, the evaluator’s rule (§4.6a) and what each entry meant. Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
+
+**Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Where both rules apply, could two performances consistent with that finding and its conditions yield different revised answers?
+
+* If so, look for a distinguishing observation, condition or correction. What would each possible entry settle across the remaining performances?
+* If at least one performance fits and all that fit give the same answer, the finding suffices. Before choosing a record, test every possible entry, including missing observations (C.29.1 §4.4).
+* If nothing fits, revisit the premises. If you sampled possibilities, establish why unexamined ones cannot reverse the answer.
+
+**Pass or fail.** If every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Compare the same performances. A change of population, load or first versus final attempts may break the argument.
+
+**Another trial?** Reapply the rule when the observations suffice. If the old test influenced what was tried, which help arrived or what happened next, find what the revised test needs that the evidence omits. Could a withdrawal reopen the verdict (C.29.1 §4.4.2)? E.23 §4.1a separates rescoring from obtaining evidence. For missing trials see C.40 §§4.8.1–4.8.2. To explain the original choice, establish which result reached the chooser in time and how it was used.
 

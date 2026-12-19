@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:5 — Archetypal grounding"
-line_start: 20734
-line_end: 20851
+line_start: 20921
+line_end: 21040
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 | --- | --- | --- | --- |
 | Service S | Evening batch | 3 | T-44, D-17 |
 
-The first result needs no endpoint dossier. The note says the service, window, count, recurrence, and pins can be inspected together; those claims survive; prose order is lost; no causal or severity claim is added; use is inspection; and any question about an omitted qualifier or causality returns to the source note and traces.
+**Inspection note.** The row and caption keep the service, window, count, recurrence and pins together. Prose order is lost. Do both pins identify the same three spikes? Only the service and window are shared by stipulation. Return to the note and traces for individual matches, omitted qualifiers, causes or severity.
 
 An independently cited target includes the recurrence caption. When the receiving use needs the exact preservation construction, identify source episteme `LatencyFinding-X` and receiving episteme `LatencyTable-Y`. Both concern `Service-S-during-W` under effective schemes `ServiceTelemetryScheme-4` and `TabularTelemetryScheme-2`. `TabulateLatency : LatencyFinding-X -> LatencyTable-Y` is the exact construction; it states claim construction, endpoint-scheme relation, same EntityOfConcern, preservation, omission and recoverability, prohibited strengthening, applicability, inspection-only use, and return to the source note and traces. The visible table form and file carrier are not `Y`.
 
@@ -77,13 +77,15 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 #### A.6.3.RT:5.2 - Positive later-specific table-to-diagram occurrence
 
-What would establish that someone actually turned a particular table into the particular diagram before you? Matching connection claims can establish agreement even when two people prepared the representations independently. To establish the transition, identify the work that used this table to produce this diagram and relate the two ways of reading the connections for the intended use. The endpoint, scheme, model-use, Work and binding facts below are hypothetical givens. The source table, receiving diagram and omitted qualifiers are not shown, so this case does not replay their preservation comparison.
+Two authors can independently report the same connections. To establish a transition, find Work that used this table to produce this diagram and relate their interpretation rules. Take the following identities, bindings and Work as givens. Without the table, diagram and omitted qualifiers we cannot replay the preservation check.
 
 Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
 
 The epistemes `TabularPlantInterpretationRulesDescription-5` and `DirectedDiagramPlantInterpretationRulesDescription-3` identify the rules for reading the table and diagram respectively. Each describes the effective interpretation at one endpoint. Independently selected `CoolingLoopReviewModelUseStructure` satisfies A.1.1 because its model-use organization changes this review.
 
-A.13 identifies `PlantModelingTool-2` as the performer through the covering assignment. A.15.1 independently admits dated `CoolingLoopDiagrammingWork-18`. Because this example states precise assignment-bound attribution, its direct case fact says that the Work was performed under the same A.13 assignment, so the F.6 check is positive. If that direct fact were missing, attribution would remain unresolved. If the facts refuted an F.6 condition, that attribution would fail. Neither outcome alone overturns the independent Work admission. A finding that also invalidates a premise consumed by A.13 or A.15.1 reopens that premise and the dependent claims.
+A.13 identifies `PlantModelingTool-2` through its assignment. A.15.1 independently admits dated `CoolingLoopDiagrammingWork-18`. Here the Work was performed under that assignment, satisfying F.6. Missing evidence leaves attribution open. A refuted F.6 condition defeats it. Work admission stands unless the finding also undermines a premise it uses. Reopen any affected A.13 or A.15.1 premise and its consequences.
+
+Who decided which rows should become edges? A tool may have followed a plant engineer’s mapping. To credit the tool with choosing it, establish which choices it had and how it made them.
 
 The Work's A.6.1 bindings use all six participants. `DiagramCoolingLoop : X -> Y` is the exact construction; it states claim construction, endpoint-scheme relation, same EntityOfConcern, preserved connection claims, omitted table qualifiers and their recoverability, prohibited strengthening, applicability, topology-inspection use, and return to `X`.
 

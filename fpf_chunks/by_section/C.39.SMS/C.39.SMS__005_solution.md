@@ -6,12 +6,12 @@ section_id: "C.39.SMS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:4 — Solution"
-line_start: 90939
-line_end: 91100
+line_start: 91310
+line_end: 91473
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -62,11 +62,13 @@ Use an existing rule directly where it answers the question. When several are ne
 
 For a claim that an agent can carry out that method, establish what the agent can achieve with the means available (A.2.2). For an occasion of actual work, recover who did what by which method (A.3, A.15.1). To credit that work with a change, identify the actual change and establish how the work brought it about (A.3.4:4.1 and A.3.4:4.2.4). Use the distinctions that can affect the choice.
 
-**Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee for a proposed family of controllers. What exactly was established, and for which controllers? First recover the claim using the episteme ontic. A bound on the mean absolute error over a run can hold despite a brief large error. A bound on the maximum absolute error over the run limits every such excursion. Read “error” in both accounts with its measure, interval and reference trajectory before reusing the argument.
+**Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee. Recover the claim using the episteme ontic. Fix the reference trajectory, error measure, units and interval. A low time average of absolute error permits brief large excursions. A limit on the peak over the run bounds every excursion. What if we have only samples? For `n` exact readings of absolute error, the mean `m` and peak `M` satisfy `m ≤ M ≤ n m`. One reading could account for the whole sum `n m`. Even zero at every sample leaves the peak between samples open.
 
-Now take the guarantee for the maximum absolute error. Suppose it holds for every controller of the original kind under the stated load and sensing assumptions. Use the ontic for subkind reasoning (E.24.UK:4.2.3, C.3.1:4.1). A subkind relation has two ordered participants, the proposed narrower kind and the original broader kind. Show from the membership criteria that every member of the proposed kind qualifies for the original kind under the same interpretation. For a deliberately closed finite domain, an exhaustive check can establish the inclusion there. The guarantee transfers within that reach when the load and sensing assumptions hold. If the team adds a new controller outside the closed domain, reopen the inclusion question. If it changes the error measure, reopen the claim.
+**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. If the nearest sample is always within `δ` seconds, the error never exceeds `M + Lδ`. Sample both ends of the interval. Inside each gap the nearest sample is at most half that gap away. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice. To plan ahead, substitute a justified upper bound on the sampled peak. A jump in the reference can invalidate the rate bound. Apply it separately where it holds, checking both sides of the jump.
 
-The two inferences meet at the kind of controller the claim is about. Across schools, recover both what the assertion means and which subjects it covers. Where coverage fails, seek a fresh argument for the additional subjects. Changing the wording cannot supply that argument.
+**Which controllers inherit the guarantee?** Suppose it holds for every controller of the original kind under the stated conditions. For the proposed subkind, show that its membership criterion entails the original one under the same interpretation (E.24.UK:4.2.3, C.3.1:4.1). On a closed finite domain you can instead check every member. Reopen that argument before adding a controller outside it. Check the load, sensing and rate assumptions separately. A faster controller of the original kind may violate the rate bound. A change of error measure calls for a fresh look at the claim.
+
+**Return to the schools.** Summing readings bounded the sampled peak. Bounding change in time connected it to the physical trajectory. Inclusion determined which controllers the argument could cover. Derive the result in the source terms first. At each change of paradigm, show which objects and operations correspond, what further premise the inference uses and where it can fail. Use the result to make the original choice in each practice (C.29.1:4.4).
 
 For each whole involved, name its constituents and how they contribute. For example, a submethod can govern which evidence reaches the encompassing method. An agent can select that method for an assignment. A community can transmit it. Composition, selection and transmission support different conclusions about the same practice. Use C.39.SA to choose the composition scales and the distinctions each model needs.
 

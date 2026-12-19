@@ -6,14 +6,15 @@ section_id: "A.6.3.CR:4"
 section_title: "Solution — entityOfConcernRef-preserving textual re-expression under A.6.3"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__005_solution-entityofconcernref-preserving-textual-re-expression-under-a-6-3.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:4 — Solution — entityOfConcernRef-preserving textual re-expression under A.6.3"
-line_start: 20159
-line_end: 20318
+line_start: 20330
+line_end: 20505
 dependencies:
   - "A.15"
+  - "A.3.2.DE"
   - "A.6.2"
   - "A.6.3"
   - "A.6.3.CSC"
@@ -21,6 +22,7 @@ dependencies:
   - "A.6.4"
   - "A.7"
   - "B.5.2"
+  - "C.40"
   - "E.10"
   - "E.10.D2"
   - "E.17"
@@ -92,6 +94,12 @@ When writing a new text, work back from the purpose to the distinctions the read
 5. Is the source merely pointed at, was it actually used, are the rewritten claims recoverable from it, and is the result admissible for the intended use?
 6. If any answer is doubtful, is the problem a missing source or condition, a repairable preservation defect, or a changed claim needing another pattern?
 
+**Could someone revise the method from your account?** Choose an operation a developer may need to replace. Hold the others fixed. What does each account say about who can choose, what they can learn and when they have to decide? Try to describe a way of doing the work that fits the source but contradicts the rewrite. If you can, check where the rewrite has ruled out a possibility or assigned a choice to someone. Now try the reverse. An extra possibility can reveal a lost condition. Check the source for any other claims the rewrite adds.
+
+Would the proposed change still work? Look for two ways of doing the work that fit the new wording and give the same current results but would respond differently to the change. Did the source distinguish them? If so, restore the deciding condition for a reader who needs it. If the source left the question open, preserve that uncertainty. A reader who needs just one workable change may still have an option that works throughout. To tell a developer which steps can stay, check each proposed replacement. Include a joint change if the developer can replace several steps together (§4.4.a).
+
+For a report of past work, hold the reported result fixed. Could someone else have made the choice, supplied a correction or selected which attempts the performer saw? Check the account of the actual attempt before assigning credit. A rule can tell you who was supposed to make a choice. To establish who made it, use §4.5.c.
+
 If omissions, softening, or filtering are admissible only because the published result is coarsened, tied to narrower admissible use, non-admissible for downstream use, and tied to source-bearing return, the case has crossed out of ordinary conservative retextualization even if the prose still looks like a summary. Use `A.6.3.CSC Controlled Semantic Coarsening` for that source-to-rendering relation.
 
 Here, **source-bearing return** means returning to the source-bearing content. First identify any missing source or condition and repair and recheck a preservation defect within CR when the intended restatement can be restored.
@@ -134,14 +142,14 @@ Default admissibility for ordinary entityOfConcernRef-preserving textual cases:
 #### A.6.3.CR:4.4 - Direct and correspondence-mediated profiles
 
 **Direct ConservativeRetextualization**
-- source slice and published slice are textual re-expressions of one source episteme;
-- no `CorrespondenceModelRef` is needed;
-- the short account identifies the source and any material loss or provenance condition.
+- The writer derives the receiving claims from one source episteme and the fixed configuration alone (A.6.3 §4.5). The two texts can express the same episteme. Selecting only some of the claims can also change the claim content and hence the episteme (C.2.1 §4.1).
+- No `CorrespondenceModelRef` is needed.
+- The short account identifies the source and any material loss or provenance condition.
 
 **CorrespondenceConservativeRetextualization**
-- the receiving text depends on claims about governed relations among epistemes or views concerning the same EntityOfConcern;
-- identify those relations and the supporting claims; when a reference to their describing episteme is needed, local `CorrespondenceModelRef` designates that episteme under A.6.3:4.5, without introducing a U-kind;
-- every receiving assertion remains supported by the named sources and admitted correspondence claims, with the same EntityOfConcern and declared material loss.
+- The receiving text depends on several source epistemes or on relations between their claims about the same EntityOfConcern.
+- Identify the sources and any relations their joint use requires. When a reference to their describing episteme is needed, local `CorrespondenceModelRef` designates that episteme under A.6.3:4.5, without introducing a U-kind.
+- Every receiving assertion remains supported by the named sources and admitted correspondence claims, with the same EntityOfConcern and declared material loss.
 
 Cross-language translation is not automatically direct. If the translation depends on declared correspondence, reference-scheme mediation, or bounded equivalence notes, it must be treated as correspondence-mediated.
 
@@ -154,6 +162,16 @@ Examples of textual moves that can preserve the same EntityOfConcern include:
 - **Correspondence-mediated textual synthesis** — one text combines supported claims through identified relations among the sources; any separate Bridge or substitution claim keeps its own conditions.
 
 Each example remains under A.6.3 only while the same-entity and conservativity laws hold.
+
+**Example of summarizing a selection rule.** A shop has a generator that decides whether to offer a drawing for each load and a checker that can reject its use with a particular batch of fittings. The shop accepts exactly those orders for which the generator offers the drawing and the checker approves it. Suppose orders specify a light or heavy load. The generator can tell the two loads apart. Only the checker can also tell whether the fittings have a standard or high rating. Here is the rule for one installation in C.40 §4.2.1.
+
+> The generator offers the drawing for every light load and for no heavy load. The checker accepts either rating for a light load. For a heavy load it would accept high-rated fittings and reject standard ones.
+
+For the full list of orders the shop accepts, “Light loads only, with either rating” gives the answer. Now a developer asks whether enabling the generator for heavy loads would suffice to add just the heavy orders with high-rated fittings. Under the rule in the source, the checker would admit exactly those additional orders. But a checker that rejects every heavy order would give the same list. So would one that accepts every heavy order. Enabling both loads would yield no new orders in one case and admit an unwanted combination in the other.
+
+For the developer, write “The generator offers this drawing for all light loads and no heavy ones. The checker accepts both ratings for light loads. For heavy loads it would accept high-rated fittings only.” The conditional matters. The source gives the rule for an order the checker never sees in this installation. It supplies no record of the checker turning one down.
+
+**Back to the rewrite.** If the source itself says only which orders go through, leave open where the restriction lies. To settle it, obtain the rule for each step or test the steps separately (C.40 §4.2.1). If both steps can be replaced, the developer can have the generator offer the drawing for both loads and install the stated rating test. That pair works wherever the old restriction lay. Preserve the old rules when the task is to find out which step can stay.
 
 #### A.6.3.CR:4.5 - Shared conservative retextualization rule bundle
 
@@ -188,7 +206,7 @@ For borderline textual rewrites, the user treats the case as conservative only w
 - **Caveats and qualifications.** A rewrite may not quietly remove conditions, exception notes, uncertainty markers, or temporal qualifiers that still matter for interpreting the same source.
 - **Reliability assessment.** Cleaner prose, better ordering, or manager-facing polish may not silently raise confidence, warrant claim, or readiness for action.
 - **Bridge and receiving-use boundary.** Same-entity textual fluency may not establish a semantic Bridge between local senses, bounded-use suitability, current reliance, authorization, or a comparative-review occurrence. Open only the F.9, A.10 or B.3, authorization, or occurrence branch that the later use needs; recover an asserted occurrence under its direct obtaining or admission rule.
-- **Alternative preservation.** A rewrite may not collapse open alternatives, rival hypotheses, or declared plurality into one apparently settled interpretation unless the loss is stated and still admissible under this pattern.
+- **Alternative preservation.** Keep the alternatives that affect the reader’s question. A report can omit alternatives immaterial to its use. Declaring an omission cannot establish that one of several possible explanations is correct.
 
 This witness is local to `ConservativeRetextualization`. It does not replace the broader conservativity invariants of `A.6.3`; it makes them inspectable for textual rewrites where fluent prose can otherwise hide strengthening.
 

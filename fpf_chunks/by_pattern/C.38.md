@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.38.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
-line_start: 89718
-line_end: 89938
+line_start: 90089
+line_end: 90309
 dependencies:
   - "A.10"
   - "A.15.9"

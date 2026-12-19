@@ -6,12 +6,12 @@ section_id: "E.5.2.L:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__004_forces.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:3 — Forces"
-line_start: 107203
-line_end: 107206
+line_start: 107612
+line_end: 107615
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

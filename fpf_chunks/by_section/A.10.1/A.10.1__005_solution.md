@@ -6,12 +6,12 @@ section_id: "A.10.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:4 — Solution"
-line_start: 29483
-line_end: 29626
+line_start: 29688
+line_end: 29832
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -122,6 +122,7 @@ Discovery and reach classification prepare the branch for subject judgment. Appl
 | Source and claim identity | `C.2.1` |
 | One bounded evidence or source reliance use | `A.10` |
 | Truth claim or measurement, formal, causal, diagnostic, conformance, comparison, or acceptance result | The direct definition or test: `C.16` for measurement, `C.28` for causal support, `A.19.CPM` for comparison of admitted CHR profiles under an explicit comparator, `A.19.SelectorMechanism` for selection from admitted candidates under explicit criteria after comparison, `G.4` for an acceptance-clause application, and the applicable truth, formal, diagnostic, or conformance pattern. |
+| Does an earlier finding settle the revised question? | `A.6.0:4.10.1` for what the old observations establish. For a rejected design, `C.40:4.2.1` shows how to reassess the trials and when to recover the design itself. |
 | Choice or decision | `C.11` or the applicable subject decision pattern |
 | Assurance | `B.3`, only when a named assurance claim is current |
 | Authority, responsibility, commitment, permission, gate, or release | The direct authority, commitment, permission, gate, or release pattern |

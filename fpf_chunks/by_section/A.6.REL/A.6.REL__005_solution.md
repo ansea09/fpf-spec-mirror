@@ -6,12 +6,12 @@ section_id: "A.6.REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:4 — Solution"
-line_start: 17565
-line_end: 17787
+line_start: 17599
+line_end: 17841
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -25,7 +25,7 @@ keywords:
 
 ### A.6.REL:4 - Solution
 
-**Local relation-occurrence mantra.** *Which entities does the claim concern? What establishes or rules out the relation for them under the stated conditions? If it holds, does the receiver need to know which occurrence? Apply the subject's identity rule when that distinction matters.*
+**Local relation-occurrence mantra.** *Which entities does the claim concern? What establishes or rules out the relation for them? What would make this a new occurrence? Do we need to know how many there were, or which one it was?*
 
 Use `A.22.CGUS` when a receiving use needs a reusable constraint-governed unfolding structure for these continuations and stops.
 
@@ -55,7 +55,7 @@ The relation kind is a classificatory distinction over relation occurrences. Eve
 | **relation kind** | a classificatory distinction whose individuals are relation occurrences; `E.24.UK` admits a durable U-kind only when the direct relation pattern supplies the required witness, while a narrower relation distinction remains governed without automatic `U.*` admission | classifies relation occurrences governed by one obtaining predicate and one occurrence-identity rule | use the accepted domain relation name; a new durable Tech name follows `E.24.UK` admission and `F.18` naming, while morphology alone establishes neither | the direct relation pattern and `A.6.REL`; `E.24.UK` when durable U-kind admission is current |
 | **relation-participant meaning** | relation-local semantic content specifying one domain contribution to the obtaining predicate | specifies how an entity figures in the obtaining predicate while retaining its intrinsic kind | use the domain meaning declared by the direct pattern, such as `holder System` or `assigned local system-role kind` in an A.2.1 direct species; keep it local to that relation kind | the direct relation pattern |
 | **relation obtaining predicate** | truth-valued rule content evaluated on entities under their respective relation-participant meanings | satisfaction of this predicate is the stated criterion for the direct relation obtaining | use the condition from the subject pattern, such as the predicate of one directly declared species under `U.SystemRoleAssignment`; notation used to express it keeps its source name; use `C.29` for a declared mathematical-lens use | the direct relation pattern |
-| **relation occurrence-identity rule** | rule content for reidentifying one occurrence and distinguishing it from another | a system applies this rule only after relevant current-case facts or constituting history satisfy the direct obtaining predicate and later work needs occurrence identity | name the world-side discriminator supplied by the direct relation pattern, such as participant-determined identity or maximal continuous obtaining interval | the direct relation pattern and `A.6.REL` |
+| **relation occurrence-identity rule** | rule content for reidentifying one occurrence and distinguishing it from another | for an actual occurrence, first establish that the facts or constituting history satisfy the direct predicate. When comparing possible histories (§4.2.1), check the predicate and apply the identity rule separately in each history | name the world-side discriminator supplied by the direct relation pattern, such as participant-determined identity or maximal continuous obtaining interval | the direct relation pattern and `A.6.REL` |
 
 **Public name.** `U.Relation` denotes the admitted root occurrence kind. A direct relation kind keeps its own governed name, participant meanings, obtaining predicate and occurrence-identity rule.
 
@@ -131,7 +131,8 @@ The relation-object architecture organizes the distinct objects that may become 
 |---|---|---|
 | ordinary direct relation assertion | one readable sentence affirming or denying the direct relation for the entities in question under their respective participant meanings | predicate interpretation or occurrence identity changes the next engineering move |
 | repeated typed assertion or description episteme | cite the direct `RelationSignature`; carry relation-participant designations in content positions corresponding to its SlotSpecs; if a concrete representation field carries one, keep its source name and state the explicit declaration or representation correspondence | the declaration, ValueKind, RefKind, designation, or correspondence itself is under examination |
-| occurrence-dependent assertion or description episteme | use the relation-occurrence designator or reference and cite the direct occurrence-identity rule | participant meaning, obtaining, continuity, or repeated-occurrence identity is disputed |
+| count or bound | say which occurrences qualify and what count the evidence supports under the direct identity rule (§4.2.1) | a disputed match, omission or change of scope could affect the count |
+| assertion or description referring to a particular occurrence | use the relation-occurrence designator or reference and cite the direct occurrence-identity rule | participant meaning, obtaining, continuity, or repeated-occurrence identity is disputed |
 | representation-dependent use | name the source representation element, the represented FPF object or claim content, and their explicit correspondence | representation preservation or loss is current under its applicable pattern, structural equivalence is current under `C.34`, or cross-context sameness is current under `A.6.9` |
 | ontology or wording repair | recover the current object and only the adjacent relations needed to resolve the wording | the repair has not yet recovered a unique current object and subject pattern |
 
@@ -141,21 +142,39 @@ This rule keeps elaboration additive. Each new receiving use introduces only the
 
 #### A.6.REL:4.2 - Apply the receiving-use test
 
-Here **receiving use** is ordinary wording. First state the readable relation and ask what later work must distinguish. If occurrence identity is needed, name the receiving object: an assertion or description episteme under `C.2.1`, a direct relation that uses the occurrence as a world-side participant, or an assertion episteme stating that one already identified operation application binds the occurrence as the actual value of a named A.6.1 argument. Any acting system, enacted method, and performed work remain separately governed.
+Start from the decision. Would it change if two reports concerned the same occurrence? Would you also have to say which one it was? If a particular occurrence matters, find out where it will be used. A claim or description can refer to it (C.2.1). It may itself participate in another relation, or supply an argument in an identified application of an operation (A.6.1). For a claim about work, establish separately who acted and what method they used (A.15.1).
 
 1. Name the direct relation kind and participants in a readable sentence. For a report that it holds, check the relevant facts or constituting history against its predicate and applicability, or use an existing judgement with grounds for this case. When the facts leave it open, report that uncertainty. A relation sentence can also state a rule or a proposal without asserting an actual occurrence.
-2. Immediately ask: **Does the receiving use need to reidentify this occurrence or distinguish it from another, including another episode with the same participants?**
-3. Apply the contrast. A current report that needs only the relation sentence answers no. A history distinguishing repeated episodes answers yes. A later comparison that must establish that two reports concern the same occurrence, or a dependent relation that takes this occurrence as a participant, also answers yes.
-4. If no, keep the readable direct sentence and stop this pattern. Do not create a relation-occurrence description episteme for completeness.
+2. **What does the receiving use require?** Does the direct sentence suffice? Is there a count to establish? Must you identify one occurrence or tell it apart from another, even with the same participants?
+3. A report on the present assignment may need only the direct sentence. For a count or a bound, use §4.2.1. For a history that tracks particular assignments, a check that two reports concern the same occurrence or a relation with that occurrence as a participant, continue to steps 5–7.
+4. Stop when the direct sentence or the count settles the question. Add a separate description of an occurrence only when someone needs it.
 5. Carry forward the judgement from step 1. If the predicate is false for these entities under these conditions, there is no such occurrence. If the grounds leave its truth open, individuation lacks a premise. To distinguish an occurrence that the grounds establish, recover the direct identity rule. Use `A.6.P` when the claim itself is unclear and `A.10` when the grounds for reliance are in question.
-6. Recover and apply the subject pattern's same-versus-new-occurrence rule. Explicitly individuate one occurrence; assign an identifier only when stable reference is needed.
-7. Only now name the receiving object and subject pattern, then use the corresponding branch:
+6. Apply the subject pattern’s rule for telling one occurrence from another. If no occurrence fits a reference, check the reference and its grounds. If several fit, leave the match unresolved. Give a distinguishable occurrence an identifier only when stable reference is needed.
+7. Once you can identify the occurrence, use the subject pattern for the receiving object to check the claim you need.
 
    - Designate the occurrence in a receiving assertion or description episteme;
    - for a receiving direct relation, verify its obtaining with that occurrence as a participant;
    - or, for an already identified operation application, verify the named A.6.1 `ArgumentDeclaration`, designation rule, ValueKind, cardinality, and binding predicate before an assertion episteme states that the occurrence is its actual bound argument value.
 
 Occurrence existence depends on the direct relation obtaining. Reidentification and distinction from another occurrence depend on the direct identity rule. Explicit individuation depends on a named receiving use. Identifier assignment and reference use depend on an already recoverable occurrence. None of the later moves makes the earlier relation obtain.
+
+##### A.6.REL:4.2.1 - Do the reports establish enough distinct occurrences?
+
+Can you prove a relation held on separate occasions even if no particular pair of reports proves it?
+
+**What counts once?** Fix period, participants and conditions. Apply §4.3 to identify repeat reports. What could each source observe, duplicate or miss (C.2.6 §4.1.1)? Are we counting reported occurrences or all qualifying occurrences?
+
+**Could fewer occurrences explain the evidence?** Find one consistent history or revisit the assumptions. To challenge a minimum of three, look for a history with at most two qualifying occurrences.
+
+* Start with the most restrictive report. For the next one try each possible match to an existing occurrence and a separate occurrence. Allow errors where plausible. Stop on a branch once the evidence forces the minimum however you complete it.
+* Fit matches, omissions and intervening events into one history. For a total, include unreported qualifying occurrences. Pairs can fit separately yet conflict together. On contradiction return to the last choice with an alternative. §5.1.1 can rule out many histories at once.
+* One complete history below the minimum defeats the guarantee. Ruling them all out proves it. To establish a shortfall, reverse the question. Could any consistent history reach the minimum, including occurrences the reports may have missed?
+
+**Can you list the matches?** Suppose each report concerns one qualifying occurrence. List its possible matches. Can fewer occurrences than required cover every list? If no two cover them all, for example, the reports require at least three.
+
+A covering choice suffices if the occurrences can coexist and reports can be matched independently. Otherwise test them jointly. For example, one clock correction must work for all reports sharing that error. For a total include other occurrences required by the evidence.
+
+**What could change the finding?** If both answers remain possible, compare a history on each side. Which record could distinguish them? What would each entry settle across all remaining histories? When a rule changes, revisit what excluded the smaller count. Before relying on totals after withdrawals, establish who can match a notice to the occurrence counted (C.29.1 §4.4.2). A new trial can add an occasion. Only evidence about an earlier one can establish what happened then (A.15.1 §5.4, E.23 §4.1a).
 
 #### A.6.REL:4.3 - Select an identity rule that survives repetition
 
@@ -209,12 +228,13 @@ Ordinary typed participation applies here. The first occurrence keeps its kind, 
 
 The direct relation pattern states the shared participant meanings, obtaining predicate, applicability, and identity rule once; later uses cite only what their branch consumes.
 
-The alternatives below show semantic dependencies within demand-driven progressive elaboration. They share one readable direct relation. The receiving occurrence branch follows a positive distinguishability decision and the direct identity rule, while the `RelationSignature` branch remains independent and opens only for typed reuse.
+These branches share the same direct relation. Use the shortest branch that answers the question. The identity rule can support a bound or identify a particular occurrence. The independent `RelationSignature` branch serves typed reuse.
 
 ```text
 readable direct relation with named participants and grounds for its stated status
   +-- current report supported for these participants and conditions -> use it
-  +-- receiving use needs reidentification or distinction from another occurrence
+  +-- count or bound needed -> apply the identity rule across possible histories (§4.2.1)
+  +-- receiving use needs a particular occurrence
       +-- for an obtaining relation, apply the direct same-versus-new-occurrence rule
       +-- then add only the receiving branch that consumes the distinguished occurrence
           +-- description or assertion designation
@@ -224,7 +244,7 @@ readable direct relation with named participants and grounds for its stated stat
   +-- RelationSignature and SlotSpecs independently, only when typed reuse matters
 ```
 
-This diagram shows the stop decision and optional increases in explicitness. Its indentation records one dependency: description, identifier assignment, occurrence participation, and later designation require a recoverable occurrence after the same-versus-new-occurrence rule.
+To refer to a particular occurrence in a description, give it a stable identifier or assert that it participated in another relation, first establish which occurrence you mean. The relation can hold before anyone identifies or records it.
 
 #### A.6.REL:4.7 - Keep world-side change separate from episteme editions
 

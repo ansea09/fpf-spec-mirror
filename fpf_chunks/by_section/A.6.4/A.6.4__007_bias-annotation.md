@@ -6,12 +6,12 @@ section_id: "A.6.4:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:6 — Bias-Annotation"
-line_start: 22063
-line_end: 22066
+line_start: 22260
+line_end: 22263
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -37,5 +38,5 @@ keywords:
 
 ### A.6.4:6 - Bias-Annotation
 
-A.6.4 foregrounds the source and receiving entities when the EntityOfConcern changes. Recover that pair. For a claimed receiving use, state q's invariant, visible loss, use and conditions. When judging a current case, recover the facts needed for that judgement. Open a neighboring branch only when a separately current claim needs its direct pattern.
+A familiar label can hide a change of entity. A familiar verdict can hide a change of use. Try to use the same comparison in reverse. Which condition would you now need (§4.1)?
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__013_sota-echoing.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:11 — SoTA-Echoing"
-line_start: 12374
-line_end: 12382
+line_start: 12408
+line_end: 12416
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

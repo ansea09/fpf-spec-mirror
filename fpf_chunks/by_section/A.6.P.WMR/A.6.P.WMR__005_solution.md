@@ -6,17 +6,19 @@ section_id: "A.6.P.WMR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:4 — Solution"
-line_start: 22952
-line_end: 23173
+line_start: 23150
+line_end: 23373
 dependencies:
+  - "A.15"
   - "A.15.1"
   - "A.15.1-A.15.3"
   - "A.15.2"
   - "A.15.3"
+  - "A.15.9"
   - "A.15.PROD"
   - "A.3.1"
   - "A.3.2"
@@ -36,13 +38,13 @@ keywords:
 
 Treat the boundary wording as a claim about one thing relative to another object. Recover the direct verb or reason-specific stop first. Keep claim subject, time, polarity and assertability independently recoverable when they can change the answer.
 
-The method handles one relation-bearing claim at a time. The trigger word stays in view only until the participants of the claim and a direct verb or warranted limit can be recovered. The result replaces the compressed phrase with the shortest ordinary sentence. If a neighboring claim is still needed, apply the pattern whose Solution answers that question.
+Which claims does the recipient need? Take one at a time. Replace the trigger word with the shortest ordinary sentence naming the participants and their relation or explaining why the claim remains open.
 
 #### A.6.P.WMR:4.0 - Thin recovery core and conditional interfaces
 
-The stable ordinary core is one `A.6.P`-isolated relation-bearing claim, the entity at issue, the participants required for that claim in their respective capacities, one direct verb or reason-specific stop, exactly one of four truthful exit families, and one readable sentence. The fourth family explains why the attempted claim cannot be asserted: `factually unsupported`, `missing-information`, `missing-governor`, a governing rule's inapplicable result, or `missing-substrate`, as distinguished in section 4.3. `Missing-governor` names the affected use and absent definition, applicability, or occurrence rule; it names a future pattern or declaration need only when one is identifiable.
+Start from the claim isolated under A.6.P. Recover the entity, the participants in their relevant capacities and exactly one of the four kinds of answer in §4.3. Give the direct verb or the specific reason for withholding it. In particular, when a rule is missing, identify the affected use and missing definition, applicability condition or occurrence rule. Name a future definition need only if identifiable.
 
-Claim subject, modality and temporal extent, polarity, and recovery or support state remain four independent assurance controls. Their values must be recoverable whenever they can change the answer, but a practitioner does not have to recite the four labels when an ordinary sentence already makes the only material reading clear. WMR supplies this recovery and stop. It does not absorb the algorithms, checklists, or ontics of rules applied to a separate question.
+Keep the four distinctions in §4.2 recoverable wherever they affect the answer. Often the sentence already makes them clear. Apply other patterns only to the questions they answer.
 
 | Additional question and applicable rule | Apply it only when | Result used here |
 | --- | --- | --- |
@@ -58,7 +60,7 @@ Claim subject, modality and temporal extent, polarity, and recovery or support s
 | Ask | Write |
 | --- | --- |
 | 1. What thing is this? | Name one referent under its admitted kind. `Input`, `Output`, `Result`, `Outcome`, `Deliverable`, and `Handoff` do not become kinds. |
-| 2. Relative to which participants is it being named? | Identify the Method, plan, dated Work, application, transformation, delivery or receiving use, and the participants required for the relation in question. A transfer may connect a sender, a particular item and its recipient in one event. Evidence that the sender dispatched the item somewhere and the recipient obtained a copy elsewhere leaves this transfer open. Split distinct claims while keeping the participants of each claim together. |
+| 2. Relative to whom or what? | Identify the Method, plan, dated Work, application, transformation, delivery or receiving use. Split distinct claims. Keep together the participants each requires. For example, a transfer can connect sender, item and recipient in one event. A sender's dispatch and a recipient's receipt of a copy from elsewhere leave that transfer open. |
 | 3. What direct verb can be said now—or why not? | Write the shortest direct relation sentence, declaration-local binding, local claim, or reason-specific non-assertability result. A synonym, shared time, plan row, diagram edge, or nearby record is not the deciding relation. |
 | 4. Could a claim dimension change the answer? | Only then state the material claim subject, modality and extent, polarity, or recovery or support distinction. Keep them independent. |
 | 5. Does a named later use need the formal governor or assurance replay? | Name the PatternID locator for the defining or testing content, `RelationKind` and relation-declaration episteme, declaration-local predicate, or local-claim rule that makes the answer checkable. Add occurrence identity, evidence, publication, or assurance only when that later use needs it. |
@@ -78,9 +80,9 @@ The four dimensions remain independent. Make a dimension explicit when two plaus
 
 **Well-formedness constraint `WMR-WF1` — orthogonal claim dimensions.** Whenever one of the four dimensions can alter the result, its value must be separately recoverable from the sentence or its immediate governed basis. No dimension supplies another. Explicit axis vocabulary is required only for a material ambiguity, comparison, assurance replay, or reusable formalization; it is not a prerequisite for every simple direct sentence.
 
-`Factually unsupported` applies when an applicable governor and sufficient deciding facts are available but those facts fail the test for the proposed polarity. `Missing-information` applies when a fact needed to decide the test or its applicability is unavailable. `Missing-governor` applies when the participants and question are known but no direct rule supplies the needed predicate, condition or occurrence law. A failed test supplies no opposite polarity without its own basis.
+When the proposed sentence lacks support, ask what would settle it. Check known facts against the rule, obtain the missing fact or identify the rule still needed (§4.3).
 
-A current commitment is expressible without collapsing fulfilment only when its commitment `RelationKind`, participant meanings, extent, obtaining predicate, and the `SubjectPatternLocator` for its defining or constraining content are named; a local id such as `COM-17` is not that settlement. The commitment does not establish fulfilment of the promised delivery. Judge that separate claim under its own predicate and case facts; unavailable facts leave fulfilment unresolved rather than proving non-fulfilment. A separately stated past case fact remains positive at its governed extent after its named participants satisfy the governor's predicate; it need not obtain now to remain historically true. A generic prescription from a policy or another normative episteme does not by itself assert an individual commitment. Open that individual branch only when the sentence claims a duty of an actual System or separately governed party under A.2.8.
+For a current commitment, name its `RelationKind`, participant meanings, extent, obtaining predicate and `SubjectPatternLocator` for its defining or constraining content. A local id such as `COM-17` cannot supply them. A general prescription alone establishes no individual duty. Use A.2.8 when claiming a duty of an actual System or separately governed party. Test fulfilment separately under the rule and facts for the promised delivery. Missing facts can leave it open. A past fact remains true at its own extent even if the relation has since ceased.
 
 A change in any dimension is substantive. A plan does not become an actually obtaining relation because its date arrives; a later observation does not retroactively manufacture a missing relation; and stronger support does not substitute for the subject relation's own facts.
 
@@ -112,11 +114,11 @@ For the fourth exit, retain the distinction that determines the next move:
 
 These are reasons for withholding the attempted claim, not five truth values or new result kinds.
 
-A positive direct-relation claim needs both a rule and case facts. The direct subject pattern or an applicable relation-declaration episteme supplies the admitted `RelationKind`, participant meanings, predicate, applicability and identity rule. Separate facts establish that the participants at the relevant extent satisfy that predicate. Within applicability, a failed positive test returns `factually unsupported`; an unavailable deciding fact returns `missing-information`; a case outside applicability retains the rule's inapplicable result. Reserve `missing-governor` for an absent governing rule. An additional published project declaration is unnecessary when the existing direct rule already supplies the needed meaning.
+For a positive direct claim, recover the kind, predicate, participant meanings, applicability and identity rule from the subject pattern or applicable relation declaration. If the pattern supplies them, no extra project declaration is needed. Check the actual participants and extent against that rule. A declaration alone supplies no case fact.
 
 A governed negative sentence needs the analogous negative or non-obtaining criterion and separate facts satisfying it. Failure to support a positive claim, an absent record, or an unobserved event is not a negative premise.
 
-A method-description field, planned filling, compatible type, stored reference, matching token or nearby record alone establishes no actual participant relation. Its content may make a claim or supply grounds; assess those under the direct predicate and establish the grounds for any reliance. Use A.10 when the source-to-use account is implicit or must remain replayable.
+A method description, plan entry, compatible type or stored reference alone establishes no actual participation. Check any claim it carries under the direct rule. For example, if a service returned a verdict, what did the recipient do with it? If the issue is what the recipient could still decide, use §4.7. Use A.10 for an implicit or replayable source-to-use account.
 
 #### A.6.P.WMR:4.4 - Ordinary sentence shapes
 
@@ -151,7 +153,7 @@ Governed negative:
 Obtaining `U.Commitment`, promised relation separate:
   <U.Commitment occurrence> obtains for <actual duty-bearing System or separately governed party>, with <modality>, <referents>, <scope>, and <validity interval>;
   <current prescription>, <constitutive rule>, <rule-required actual instituting basis>, and <actual facts> satisfy the A.2.8 direct predicate;
-  the promised relation remains <intended | unfulfilled | fulfilled at extent> under its own <RelationKind token> and <SubjectPatternLocator>.
+  judge the promised relation separately under its own <RelationKind token> and <SubjectPatternLocator>. State the supported result at <extent> or the point still open.
 
 Factually unsupported:
   Under <known governor>, the <positive or negative> claim that <relation sentence> is not assertable
@@ -175,7 +177,7 @@ A practitioner **MAY** retain the trigger word as optional Plain orientation aft
 
 **Invariant `WMR-I1` — ontology economy.** Recovering boundary wording does not introduce a universal input, result or handoff kind or relation; retain each recovered object and predicate under its own definition. **Invariant `WMR-I2` — transformation non-entailment.** A plan, desired state, model, description, evaluation, publication or flow representation does not establish an actual transformation merely by its presence or label. Claims and evidence in that material can support a transformation judgement under A.3.4; shared time, Work or referent alone does not.
 
-When the repaired claim depends on transformation composition, state its participants and question, then apply `A.3.4` and the rule for that composition claim. Keep only the resulting independently identified transformations plus either one governed composition claim or the missing-governor or missing-substrate blocker. WMR does not restate or evaluate their contribution, compatibility, composition, or reidentification algorithm.
+For transformation composition, identify the proposed changes separately. Apply A.3.4 §4.2.1 to the composition question. Keep those changes and report the composition established, the condition that failed, the facts still needed or the missing governor or substrate. Apply the subject rules for contribution, compatibility and reidentification.
 
 The blocker reaches only the composition-dependent claim; independent work, change, production, evaluation, delivery, acceptance, transfer, and receiving-use questions continue under their own governors.
 
@@ -187,7 +189,7 @@ A practitioner **MAY** open a separate assurance branch when the receiving use a
 
 #### A.6.P.WMR:4.7 - Recover a result and reuse its established meaning
 
-Start with the receiving question: what may someone do because this result is available? Applying a description, accepting a produced entity, closing Work, and relying on a later effect need different answers. When the trigger is `result`, use the deciding fact before any catalogue:
+What can the recipient do with this result? Applying a description, accepting an entity, closing Work and relying on a later effect call for different answers. Start from the deciding fact:
 
 - if the statement describes what successful enactment should obtain or preserve, use A.3.1 for the Method's intended effect, or A.15.2 for the particular WorkPlan's target;
 - if the same entity continues and changed, recover that continuing entity and its separately governed change;
@@ -212,13 +214,15 @@ When the same needed rule is repeatedly missing, use A.6.RCD:4.1–4.5. Reuse a 
 
 **Keep useful preservation and later use visible.** Work may achieve its intended benefit by keeping an existing condition within limits. A.3.1 supplies the Method's intended preserved condition. The subject rule and observations over the required interval decide whether that condition held; a further Work-to-maintenance claim needs its own applicable basis. Unchanged endpoints alone establish neither continuous preservation nor its attribution. A new object is unnecessary for this benefit. Performing Work alone does not establish a change of the referent whose condition was preserved.
 
-Likewise, an existing description can be used in several later actions without being produced again. State what was used and how. A.6.1 can supply a binding when the receiving action is an application of that declared operation. A.6.RCD:4.5a supplies repeated formal rule-content derivation and criterion-selection semantics for exact ClaimGraphs; it does not assert consultation, Work use or causal benefit. Use the receiving subject's rule for those claims. If the rule is known but the use fact is unavailable, obtain that fact. If the required use meaning has no definition, develop that definition. Do not turn either gap into a claim that the existing result was useless.
+Several recipients can use the same description without producing it again. A.6.1 can establish a declared application binding. A.6.RCD:4.5a covers formal derivation and criterion selection between exact ClaimGraphs. For consultation, actual Work use or benefit, apply the receiving subject's rule. Obtain a missing use fact or develop a missing definition (§4.3). Either gap leaves usefulness open.
+
+**What can the recipient still decide?** If a service returns a verdict, who set the test? What did the recipient do with the verdict? If the recipient must be able to change the test, look for two cases with the same delivered result but different answers under the proposed change (§5.7). What else could the recipient learn in time? Use A.15 §4 to recover choices built into the means. For a specialist's independent check, see A.15.9 §4.1, step 5.
 
 **Joint work and project results use the same subject meanings.** For jointly necessary work parts, A.15.PROD:4.5 uses their independently established A.15.1 composite Work as identity-closing Work. A.15.6:4.1 adds the qualifications for an actual project. A plan, a shared document or several contributors does not establish either whole. Once the whole and its effects satisfy the production claim, its produced entity has the same result meaning as for another Work occurrence.
 
-A supported part result can already be reported: “Within P, W1 obtained x under this rule.” That conjunction preserves the result and work parthood. To claim that P itself obtained x, closed its production, fulfilled its promise or caused a downstream effect, establish the grounds of that further claim at P's extent. Work composition supplies no universal rule for inheriting results or adding unlike measures. Preserve independently supported part results when the whole claim remains open.
+For example, “Within P, W1 obtained x under this rule” reports a part result and Work parthood. Whether P obtained x, completed production, fulfilled a promise or caused a later effect needs grounds at P's extent. Retain the part result. Composition alone licenses neither inheritance nor addition of unlike measures.
 
-The broader boundary-word palette below is an informative recognition aid. A row suggests a likely related object and candidate semantics; the result then leaves the palette for the direct governor. Several rows may apply to the same entity at different times or for different uses, and they remain separate claims.
+These words can suggest a relation. Check it under the corresponding rule. One entity can appear in several claims.
 
 | Encountered wording | Recovery direction |
 | --- | --- |
@@ -229,9 +233,9 @@ The broader boundary-word palette below is an informative recognition aid. A row
 | `result` | Apply the deciding branches above. Keep the referent under its own kind and write only the direct relation or binding that makes this use true. |
 | `outcome` | Distinguish a downstream subject effect from a measured value, comparison, or evaluation verdict. Each has its own related object and governor. |
 | `deliverable` | Recover the entity separately in each planning, commitment, delivery, and acceptance claim. Planned, produced, delivered, and accepted are not inherited from one another. |
-| `handoff` | Recover the actual transfer work or direct transfer relation. A package or record is a separate episteme; transfer, delivery, and receiving use remain distinct. Use E.10.MOVE only when that process-move question is current. |
+| `handoff` | Recover the transfer work or direct transfer relation. Keep the item and the record distinct. Establish transfer, delivery and receiving use separately. Apply E.10.MOVE to an unresolved process move. |
 
-When no direct governor closes a selected row, name the participants, proposed predicate and question, affected use, and absent definition, applicability, or occurrence rule. Name a future pattern or declaration need only when one is identifiable. A broader hypernym, another boundary word, or a new universal record does not settle the missing relation.
+If no direct rule fits, try the other exits in §4.3. Can you establish the local claim from the facts together? Use `missing-governor` only when a required rule is absent.
 
 #### A.6.P.WMR:4.8 - Work-name grounding by morphology and occurrence
 

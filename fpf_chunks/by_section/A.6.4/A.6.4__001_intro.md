@@ -6,12 +6,12 @@ section_id: "A.6.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__001_intro.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:intro — Intro"
-line_start: 21888
-line_end: 21905
+line_start: 22081
+line_end: 22098
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -39,17 +40,17 @@ keywords:
 > **Status:** Stable
 > **Type:** Definitional pattern
 
-**One-line summary.** Use EntityOfConcern retargeting to classify an arrow between epistemes about different entities. A claimed receiving use needs a separate bounded-use assertion; a current-case judgement compares that assertion with the relevant facts.
+**One-line summary.** A result about one entity can guide a decision about another. Which property must carry over, what may be lost and what do the facts establish here?
 
-**Retargeting in plain terms.** The two epistemes concern different things. One named receiving use is admitted only when facts establish the stated invariant and show that the visible loss remains acceptable under named conditions.
+**Retargeting in plain terms.** For example, a cabinet’s test results agree with a routing specification on two inputs. Can I use the specification to prepare those checks? Can I certify every route? Each question needs its own grounds (§5).
 
-**Use this when.** Use this pattern only after C.2.1 identifies the two epistemes and shows that their EntitiesOfConcern differ. A changed model kind, ontology frame, predicate set, coordinate system, or notation is a cue to repeat that identity test, not proof of retargeting.
+**Use this when** C.2.1 identifies two epistemes about different entities. A change of model kind, ontology frame, predicates, coordinates or notation gives a reason to check which entity each concerns.
 
-**What goes wrong if missed.** A changed EntityOfConcern is treated as “the same thing in another form”, so claims, evidence, gate results, work authority, or currentness are carried forward without their own direct predicates or current results. The opposite error is to demand a semantic Bridge or reversible mapping when the case needs neither.
+**What goes wrong if missed.** Calling the second account “another view” can silently carry over claims, evidence, approvals, authority or currency. Conversely, demanding a reversible mapping or semantic Bridge can block a sound one-way use.
 
-**First useful move.** Identify r by its endpoint epistemes, arrow rule or designator, and the selected formal substrate's equivalence criterion. Name both EntitiesOfConcern. For a claimed receiving use, state the invariant, visible loss, named use and conditions in a separate bounded-use assertion q. When judging a current case, compare its facts with q.
+**First useful move.** Name the two entities and identify the arrow `r` between the epistemes (§4.1). For a proposed use, state the claim `q`. Could the answer change while everything you kept stayed the same? For a decision now, find the rule or fact that settles it.
 
-**What this buys.** The reader can decide one receiving use from the bounded-use assertion q and current facts; source-claim survival, performed Work, and EntityOfConcern identity retain their separate bases.
+**What this buys.** You can retain a sound use, stop an unsupported one and say what would let you reconsider it.
 
-**Not this pattern when.** If the EntityOfConcern is preserved, use the pattern for the change that occurred: A.6.3.CR for faithful restatement, including translation, A.6.3.RT when a change of representation language or reasoning medium enables the intended operation, A.6.3.CSC for controlled coarsening, or E.17.EFP for explanation mode. A normal time-to-frequency description of the same signal is an A.6.3.RT case. Use C.29 when a separate mathematical representation or transfer question remains; bring its correspondence and limits back to that representation change. Use F.9 only for a separately claimed Bridge between two local senses. Keep every other independently current claim under its direct pattern; the Relations section names the main neighboring owners once.
+**When the EntityOfConcern stays the same**, use A.6.3.CR for faithful restatement including translation, A.6.3.RT for an operation enabled by a change of representation language or reasoning medium, A.6.3.CSC for controlled coarsening or E.17.EFP for a change of explanation. When the question concerns a mathematical correspondence, use C.29 as described in §4.4 below.
 

@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 14312
-line_end: 14322
+line_start: 14346
+line_end: 14356
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"

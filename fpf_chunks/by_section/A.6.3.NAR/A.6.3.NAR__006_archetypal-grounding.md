@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:5 — Archetypal Grounding"
-line_start: 21724
-line_end: 21783
+line_start: 21915
+line_end: 21976
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -57,9 +57,9 @@ An architecture team needs to explain a candidate selection. It can order the ac
 
 **Source account for this example.** For project system S, data must be processed at Plant P. Under workload W, C1 processes the data at P with a measured median latency of 40 ms. C2 processes it at regional site R outside P with a measured median latency of 30 ms under that same workload. Decision D selects C1 because processing at P is mandatory. Implementation requires authority beyond decision D.
 
-**Explanation for a colleague asking why C1 was selected.** Decision D selects C1 because it processes S’s data at Plant P as required. C2 processes the data at regional site R outside P. Under the same workload W, its measured median latency of 30 ms was 10 ms lower than C1’s 40 ms. That advantage could not satisfy the placement requirement. Implementation requires authority beyond D.
+**Explanation for a colleague asking why C1 was selected.** Decision D selects C1 because it processes S’s data at Plant P as required. C2 processes them at regional site R outside P. Under the same workload W, C2’s measured median latency was 30 ms against C1’s 40 ms. That 10 ms advantage could not meet the placement requirement. Can we start implementation? D alone gives no authority to do so.
 
-**What the order explains.** Giving the placement requirement first lets the colleague understand why the faster candidate lost. The account retains both candidates and sites, the shared workload, the measured medians, the basis of D and the limits of its authority. Subtracting the two comparable medians gives the 10 ms difference. The order explains the decision. Establishing how the team discovered the constraint or whether it implemented C1 would require further sources. For a changed workload or placement rule, return to the measurement and decision basis before carrying the selection forward.
+**What the order explains.** Starting with the placement rule explains why C2 lost despite the difference between the two measured medians under the same load. The last question shifts from the grounds for selection to authority to act. Finding out how the team discovered the constraint or whether it implemented C1 would require further sources. A change in load or placement rule calls for a return to the measurements and decision basis.
 
 When the receiver needs exact claim identity, `ArchitectureTradeoff-X` and `ArchitectureRationale-Y` concern the same project system, and `ArchitectureRationaleNarrativization : X -> Y` states the construction and return. Independently identified A.22 candidate structures are designated by the source claims. The posture is prospective during choice and retrospective when recounting the decision; publication, decision, synthesis and performed Work remain separate.
 
@@ -77,9 +77,9 @@ Later analysis, statistics, rule disputes, injuries or official-result use retur
 
 #### A.6.3.NAR:5.3 - FPF seminar-route boundary
 
-A seminar team selects a decision record, a method account and the records of performed work. It orders the material by what the learners will need next. In the decision from §5.2, ask first which system the decision concerns and which candidate D selected. A learner can now use the mandatory placement rule and the two sites to explain that choice. Give the class a different question about the same project: “Which candidate did the team actually put into service?” The earlier answer identifies what to look for and in which system. D leaves the outcome open. To answer, the learner needs evidence showing which candidate, if any, actually entered service. An installation record alone can leave entry into service open. Report what the available evidence establishes. The connection matters even if the installation later turns out to be C1. The selection recorded in D and evidence of entry into service answer different questions.
+A seminar team starts with decision D from §5.2 and adds a method description and records of actual work. Which system does D concern? Which candidate did it select and why? Learners can compare the two sites under the rule. Now ask, “Which candidate, if any, went into service?” Have learners report what the records establish and what remains open. D alone leaves that open. An installation record may do so too.
 
-This route connects the entity of concern, the question, the relevant relation and the return to its source. The seminar note names what learners must already know, where they will make these distinctions and where the source can be checked. Framework authoring or an improvement loop can follow when the seminar calls for that work. The design supplies a route a learner can try. An observation of the learner's own response would support a further conclusion about its use.
+To find out whether learners make the distinction themselves, give them the records and ask about service before pointing them to D. Note what they consult and why. The seminar plan can identify prerequisites, choices and sources. The plan alone leaves the learners’ use open. The questions learners leave open may call for further practice or a change to the framework.
 
 A separate E.24.PUB occurrence may make a selected narrative episteme available through a teaching form and carrier; publication neither constitutes the narrative episteme nor establishes the NAR construction.
 
@@ -97,7 +97,9 @@ When a mathematical use needs exact preservation, identify `HomotopySource-X` an
 
 #### A.6.3.NAR:5.6 - Automated event-graph narrative
 
-An LLM or NLG system uses source claims designating an event graph, agent goals, constraints, and a domain schema, then performs generation Work and proposes the resulting story-scene carrier. The first inspection compares the proposed sequence with the selected event relations, marks preserved constraints, omissions, and hallucinated connective claims, and limits use to candidate review.
+An editor receives a scene generated by a language model based on an event graph, participant goals, constraints and a domain schema. At this point the scene is a candidate for review. Compare its sequence with the source claims. Identify preserved constraints, omissions and invented links.
 
-Use C.35 when the generated result is intended to inform architecturing; it tests that result's next architecture use. If reliance-facing use later opens exact NAR, independently identify `EventPlan-X` and `StoryScene-Y`, then state `EventNarrativization : EventPlan-X -> StoryScene-Y`, the additional source dependencies, loss, prohibited strengthening, and return. The graph and schema are not `X`; the system's generation Work, evidence, assurance, and publication remain separate.
+Suppose the scene opens with the outcome. Who chose to open with the outcome? The editor might have supplied that order. Inspect the input and what the service did with it. If the service applied a supplied ordering rule, replacing its prose generator can preserve that rule. If it selected the route too, find out how the replacement will select one. To establish use, check what the editor took from the draft into the delivered scene.
+
+If the result may inform architecturing, use C.35 to establish which use it supports next. If exact identity matters, identify `EventPlan-X` and `StoryScene-Y` independently. State `EventNarrativization : EventPlan-X -> StoryScene-Y`, additional sources, loss, prohibited strengthening and return. The graph and schema are distinct from `X`. Generation Work, evidence, assurance and publication need their own grounds.
 

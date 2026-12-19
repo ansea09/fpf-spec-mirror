@@ -6,12 +6,12 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 96919
-line_end: 97028
+line_start: 97324
+line_end: 97435
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -88,15 +88,17 @@ Suppose you must decide now which ways of doing a job to keep available. You wil
 
 **Recover the choice the list must preserve.** What changes must you handle? Which ways could you actually use in each case? Apply the same requirements to all of them (C.38 §4.1). You may need any way that meets a deadline, a least-cost way in each case or every way tied for least cost. These promises can justify different lists. Include the unchanged case when it remains possible.
 
-**Construct the shortlist from the reasons for keeping its members.** For a finite comparison, try writing down one row for each possible case. Mark the ways that would meet the promise in that row. An empty row exposes a limit of the full list. If one way per case suffices and you can tell the cases apart in time, keep a selection with a mark in every row. One way may serve many rows. Check the selection as a whole. If two ways tie, each may be dispensable while the other remains. Removing both can leave a row empty. If you must report every way tied for first place, preserve the identity of each (C.18 §4.4).
+**Which ways must I keep?** In a finite table give each case a row. Mark every way that meets the promise there. An empty row defeats even the full list. To report all winners keep every winner’s identity (C.18 §4.4). To offer one way per distinguishable case, cover each row at least once. One way may cover many rows. Check the whole shortlist. Two tied ways may each be dispensable but losing both can empty a row.
 
-**What will the chooser know?** Group cases that look the same to the chooser when the decision falls due. For one choice with no further inquiry, the shortlist needs a way marked in every row of that group. Match each possible observation to such a way. To report the exact set of winners, you must be able to identify the same full set in every row of a group. If even the full list fails, ask what observation could arrive in time, what new way could serve the group or whether the choice could wait (C.39 §4.3.4). If jobs overlap, can you make the promised choices together with the resources available at the time? Check whether the proposed arrangements can be maintained together and at what cost (§§4.1–4.3). If keeping one way changes the price or availability of another, compare the resulting arrangements on their own terms.
+**What will I know when I choose?** Group cases still indistinguishable at decision time. Without further inquiry, assign each group one retained way marked in **all** its rows. To name all winners instead, their sets must agree throughout the group. If even the full list fails, seek a timely observation, a new way for the group or a later decision (C.39 §4.3.4). Can you serve overlapping jobs together? Check resources, upkeep and cost (§§4.1–4.3). If retaining one way changes another’s cost or availability, compare whole arrangements.
 
-**Can we work from the alternatives instead of listing the cases?** Here is a useful special case. All the ways qualify at the outset. Each remains usable exactly while all the services it needs are available. These losses are the only changes, the costs of using the remaining ways stay fixed and the chooser knows which services are available. The aim is to keep a least-cost way for every allowed combination of losses, including none.
+**Which disruptions could make this candidate cheapest?** All ways qualify now. Each stays usable exactly while all its required services remain available. Costs stay fixed. The chooser learns the losses in time. We want a cheapest way for each allowed disruption, including none.
 
-Take a candidate. Which services could disappear while leaving it usable? Can one allowed combination of those losses disable **every** cheaper rival? If so, the candidate is cheapest in that case, possibly tied. If it alone wins there, you need it. If no such combination exists, some cheaper way survives whenever the candidate does. Different rivals can supply that reason in different cases. With distinct costs and timely knowledge of the losses, you need every candidate that can win because each wins alone in some case. Together they suffice because each feasible case has a winner. As before, check that the full list can serve every required case.
+Can one permitted disruption disable **every** cheaper rival while sparing the candidate? If so, it wins, possibly tied. Keep every sole winner. With distinct costs these suffice because each feasible case has its own sole winner. Check that every required case is feasible. If no such disruption exists, some cheaper rival always survives when the candidate does. It can be a different rival each time.
 
-When at most one service can disappear and any single loss is possible, look for a service all cheaper rivals need and the candidate can do without. If there is no cheaper rival, the case with no loss already settles the question. When several services can fail together, cross the candidate's own requirements off the list of services each cheaper rival needs. Each cheaper rival must lose at least one service among those left on its list. A single loss may count for several rivals. An empty list for any cheaper rival means it cannot be disabled without also disabling the candidate. Test the proposed losses together against what can actually happen. You have reversed the inquiry. From a disruption you can find a winner. From a candidate you can now work out which disruptions would make it a winner.
+If there is no cheaper rival, the unchanged case settles it. Otherwise cross the candidate’s requirements off each cheaper rival’s list. An empty list means that rival survives whenever the candidate does. Can one permitted disruption spare the candidate and strike each remaining list? For a single service failure look for a service on every list. A single failure can count against several rivals. Check that the losses can occur together.
+
+If any surviving way will do, ask what can disable them all. If you need several survivors and any such set suffices, C.29.1 §4.4.2 gives the shortest list when each needs one service and any set of up to `k` services can fail.
 
 **Which cases will the next developer have to test again?** You may be keeping a shorter list of ways to do the job. You can also shorten the list of cases you use to test them. These two choices have different consequences.
 

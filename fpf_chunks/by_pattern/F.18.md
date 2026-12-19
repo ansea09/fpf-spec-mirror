@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.18.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
-line_start: 139037
-line_end: 140064
+line_start: 139446
+line_end: 140473
 dependencies:
   - "A.10"
   - "A.15.1"

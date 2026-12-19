@@ -6,12 +6,12 @@ section_id: "A.6.4:5"
 section_title: "Archetypal Grounding (Tell-Show-Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__006_archetypal-grounding-tell-show-show.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:5 — Archetypal Grounding (Tell-Show-Show)"
-line_start: 22045
-line_end: 22062
+line_start: 22238
+line_end: 22259
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -37,19 +38,23 @@ keywords:
 
 ### A.6.4:5 - Archetypal Grounding (Tell-Show-Show)
 
-Retargeting relates epistemes about different EntitiesOfConcern. For a claimed receiving use, state the invariant, visible loss and conditions; judge a current case from its facts when that judgement is needed.
+**Can we reuse the order check from another project?** One team plans to run an early check on proposed sequences before paying for a detailed review. The source account X concerns the first project and the receiving account Y concerns the second. Their only ordering constraints here are mandatory precedences. Each milestone must occur once.
 
-**Which routing claims carry over from the cabinet to the proposed structure?** Take `Cab-7` and functional `U.Structure` `Route-A` as independently identified entities. Under an explicit finite-routing scheme, source episteme X states two observations of `Cab-7` in configuration K: input L routed to output 1, and input R routed to output 2. X also identifies cabinet layout `Layout-7` and manufacturer `Maker-7`. A separate definition episteme Z specifies `Route-A` with those pairs and a third pair M→3. Receiving episteme Y concerns `Route-A` and selects only its declared L→1 and R→2 pairs. C.2.1 distinguishes X, Y and Z by their complete claims, concerns and effective schemes.
+In the first project, analysis A must precede a staff briefing B, which must precede release C. In the second, A must precede a deposit D in the archive, which must precede C. The briefing can come anywhere. The transfer rule r matches A, B and C by their agreed functions and compares their forced precedences. On these endpoints two such arrows are equivalent if they use the same matching and comparison. Each agreement supplies its own requirements.
 
-In the selected finite-table substrate, r relates X to Y by the rule `TestedRowProjection`: match the named input rows and use Z's definition for the receiving structure assertions. Arrow equivalence uses the same endpoints and rowwise equality of that rule. This does not infer Route-A's definition from cabinet behavior alone.
+**Can we keep all the old reasons for rejection?** The team proposes (affirmative q) that every sequence allowed in the second project passes the first project’s check on the shared milestones. So the team could reject a proposal that fails it, leaving deposit to the local review. But the second project permits B, A, D, C. The old check sees B, A, C and rejects it. The judgement is `fails`.
 
-Affirmative q states: `Under K, Cab-7's observed outputs for {L,R} match Route-A's declared outputs. Dropping cabinet layout, manufacturer details and Route-A's M branch is acceptable for preparing a fault-isolation check list restricted to the observed inputs L and R.` The current case compares L→1 with L→1 and R→2 with R→2; both match. The resulting check list is “for L, inspect output 1; for R, inspect output 2”; that use needs neither the omitted cabinet details nor the M branch. The judgement is therefore `satisfies` for this bounded use. A changed configuration or another input requires new case facts. Missing output observations yield `cannot decide`; an observed mismatch yields `fails` without changing q's polarity.
+**What part can we keep?** Both projects require A before C, through different intermediate steps. That is the only shared precedence. Reject any sequence placing C before A. For this narrower use the judgement is `satisfies`. The old sequence A, B, C still has a completion, A, B, D, C. But A, B, C, D would pass the same early check and violate the new agreement. Check the actual placement of D before approval. Removing the two written rules that failed to transfer would have removed the useful A-before-C test as well. C.29.PO §4.2.2 shows how to find all such tests without listing every sequence.
 
-The comparison establishes the match on the two tested inputs. To claim that the cabinet realizes the entire routing structure would require a criterion for realization and grounds covering the other routing conditions, including input M. Placing the relation and its use claim in an E.18 account supplies neither.
+**Which routing claims carry over from the cabinet to the proposed structure?** X reports tests of cabinet `Cab-7` under configuration K, with L→1 and R→2, layout `Layout-7` and manufacturer `Maker-7`. A distinct definition Z specifies the functional `U.Structure` `Route-A` by L→1, R→2 and M→3. Y concerns `Route-A` and selects its declared L and R pairs. Identify X, Y and Z independently under C.2.1.
 
-**Does a Fourier transform change the object under discussion?** In the ordinary case, X and Y both concern sampled signal run `Signal-17`; X uses a time-domain representation and Y a frequency-domain representation. Use A.6.3.RT for this representation change. Under its declared conditions, Parseval's relation gives the energy-preservation equality; the spectrum notation still represents the same EntityOfConcern. If that mathematical correspondence or its conditions are unsettled for the receiving use, use C.29 to establish their adequacy before relying on the equality.
+In a finite table, `TestedRowProjection : X -> Y` matches named inputs and takes their declared outputs from Z. Use the same endpoints and rowwise equality of the rule for equivalence. A fault checklist needs only the output number to inspect for L and R under K. For this use q affirms that the outputs agree and the checklist can omit layout, maker and M. They agree on both inputs, so the judgement is `satisfies`. Inspect 1 for L and 2 for R. Any mismatch gives `fails`. Otherwise a missing observation needed for the comparison gives `cannot decide`. Recheck after a change of configuration or inputs.
 
-A positive A.6.4 branch opens only if C.2.1 separately identifies, for example, signal run `Signal-17` and spectral-distribution object `Spectrum-17` as the two EntitiesOfConcern. The receiving use must concern `Spectrum-17`—for example, comparing its peak distribution with another spectrum—rather than merely read another representation of `Signal-17`. Then r relates the two epistemes; affirmative q states the spectral-comparison proposition and may cite the Fourier relation and Parseval test. The current-case judgement is `satisfies` only when the named facts meet q's conditions and criterion while lost time localization remains visible.
+**Who selected L and R?** An engineer may have requested just those inputs. A test service may instead have tried all three and returned only the matches. The same table can hide a failure on M. To claim coverage, compare the requested inputs with the full test history. If the service chose which inputs to try, did it apply a supplied rule or devise one? To claim use, see which results shaped the checklist. A claim that the cabinet realizes the whole structure also needs a realization criterion and grounds covering M.
 
-**When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
+**Does a Fourier transform change the object under discussion?** A time series and its transform can both concern sampled signal `Signal-17` (A.6.3.RT). Parseval’s equality under the applicable normalization supports an energy comparison. Use C.29 if the correspondence or its limits are in doubt.
+
+Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`. How was the distribution obtained? How does r relate claims about `Signal-17` to those about `Spectrum-17`? Which peak comparison would q allow despite lost time localization? Equal total energy leaves peak location open. Two spectra can concentrate it in different bins. Check the bins and their frequency scales before judging q.
+
+**When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records held-out readings of 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
 

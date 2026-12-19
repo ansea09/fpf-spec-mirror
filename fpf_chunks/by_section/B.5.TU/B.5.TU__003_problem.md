@@ -6,12 +6,12 @@ section_id: "B.5.TU:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__003_problem.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:2 — Problem"
-line_start: 52605
-line_end: 52610
+line_start: 52819
+line_end: 52824
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"

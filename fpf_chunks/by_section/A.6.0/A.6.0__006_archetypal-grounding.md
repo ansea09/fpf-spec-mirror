@@ -6,12 +6,12 @@ section_id: "A.6.0:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:5 — Archetypal Grounding"
-line_start: 18294
-line_end: 18359
+line_start: 18390
+line_end: 18465
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -75,6 +75,16 @@ Changing the publication form or making another publication occurrence for the u
 
 Practical payoff: two assessors or curriculum tools can reuse the same declared criterion and its performance-and-result meanings while making separately identified competence claims about separately observed performances.
 
+##### A.6.0:5.3.1 - Example of revising the criterion for those two diagnoses
+
+Suppose the original criterion requires the learner’s final diagnosis and choice of corrective action to be correct in both cases. It permits hints. The assessor can still recover the verdict, but some records of the exercise are missing.
+
+**Keep the same responses.** The revised criterion adds one condition. For each case, the final answer counts only if the learner received no hint about that case before submitting it. An earlier failure on the answers still establishes failure. For a pass such as the one awarded to `Learner_17`, check the delivery times against the submission times. A hint service could have been available throughout and delivered nothing. Delivery before the corresponding submission defeats the added condition, even if the learner ignored the hint. A complete record showing no such delivery establishes that the extra condition was met. If the record is incomplete and both histories fit, leave the result open.
+
+**Change which responses count.** Suppose instead that the assessor must judge the first answers in both cases. In each case the learner was free to revise the first answer and could have changed it from wrong to right or from right to wrong. Neither final verdict determines the new result. Look for the first submissions, including any response that a service replaced. If the entry shows only a service’s correction, establish what the learner actually submitted before crediting the learner. A fresh exercise can test performance now. To recover a lost first answer, look for another record of the original attempt.
+
+**For other criteria**, ask which earlier outcomes force an answer under the new rule. For the remaining outcomes, find out whether the missing distinction was ever observed.
+
 #### A.6.0:5.4 - Formal work: length-indexed zero-vector operation
 
 An engineer declares the reusable operation `zeroVector(n)` in ordinary language: give it a natural number `n`; it returns a vector of `n` real-valued entries, every one zero. In the A.6.1 `OperationDeclaration`, argument `lengthIndex` means the requested component count and has ValueKind `NaturalNumber`. Result `zeroVectorResult` means the returned zero vector and has the indexed result family `FiniteVector(RealScalar, n)`. The application predicate says that one application binds one `n` and returns that vector. The dependency law states `length(zeroVector(n)) = n`, and the zero law states that every indexed entry equals scalar zero. Applicability limits this declaration to finite vectors over the declared `RealScalar` field.
@@ -103,7 +113,7 @@ The sentence `During Shift-17, Robot-7 is assigned as inspector through Inspecti
 
 If a staffing assertion and an F.6 Work-attribution consumer must reuse the same participant meanings and assignment laws, cite that direct species' existing `RelationSignature`.
 
-If later Work attribution or history must distinguish this assignment from a later reassignment, apply A.2.1's direct occurrence-identity rule and refer to the distinguished episode.
+A count of assignments depends on the A.2.1 continuity rule. In A.6.REL §5.1.1 the evidence establishes at least two assignments even though each pair of extracts could concern the same one. To attribute particular inspection work to Robot-7 under `InspectionAssignment-17`, establish the link between that work and that assignment (F.6).
 
-A roster-row id that merely points to the assertion opens neither branch. Each result is complete for its stated task; the shorter result is not an incomplete signature.
+A roster row that merely points to the assertion settles neither question. Each answer can stop once it supplies what the recipient needs.
 

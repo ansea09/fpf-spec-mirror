@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.RTA.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
-line_start: 72906
-line_end: 73090
+line_start: 73194
+line_end: 73380
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -125,6 +125,8 @@ If a distinction is missing, who can obtain, recognize and use it soon enough? I
 If the task allows risk, compare the consequences of the alternatives under uncertainty (C.11). Include the cost of a mistaken forecast. To decide how much evidence to obtain before advising someone, use C.11.DUA.
 
 **Look forward again.** Start before the distinguishing observation. Can someone actually arrange it then, with the capability available at that point? Follow the result through each recipient to the effect in use. A capability due to be developed later cannot justify the first step that would create it. If a missing capability is the difficulty, work on the creator or the method (C.39).
+
+**When a method changes during use,** follow one item through the affected operations. When does each participant settle which rule applies to it? For example, an author starts checking references as the editor stops. Who checks a manuscript that the author cleared yesterday and will submit tomorrow? Count from the decision that put it under the old rule. C.40:4.2.1 derives how long to keep a check that someone else takes over.
 
 #### C.27.RTA:4.5 - Decide what to prepare and what to remember
 

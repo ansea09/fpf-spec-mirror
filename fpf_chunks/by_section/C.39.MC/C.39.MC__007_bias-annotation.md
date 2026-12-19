@@ -6,12 +6,12 @@ section_id: "C.39.MC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__007_bias-annotation.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:6 — Bias-Annotation"
-line_start: 93560
-line_end: 93565
+line_start: 93933
+line_end: 93938
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

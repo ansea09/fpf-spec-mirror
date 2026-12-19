@@ -6,12 +6,12 @@ section_id: "A.6.RCD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__009_conformance-checklist.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:7 — Conformance Checklist"
-line_start: 23688
-line_end: 23706
+line_start: 23893
+line_end: 23911
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -35,7 +35,7 @@ keywords:
 
 1. **Blocked use.** The claim, check, decision, or continuation under repair is named.
 2. **Participants first.** Referents and relation-participant meanings are recovered before constructor or notation choice.
-3. **Direct-predicate stop.** `A.6.P` recovers the current subject predicate before compound derivation begins. If that predicate can state the needed affirmative, negative, or rule-qualified modal claim, use it and stop. If no needed predicate, applicability condition, or occurrence rule exists, return `missing-governor`; if the governor exists and the available case basis is sufficient to apply its positive test but that test fails, return `factually unsupported`; if a fact needed to decide the test is unavailable, return `missing-information`. A negative additionally needs an applicable non-obtaining criterion or complete closure basis and facts that satisfy it.
+3. **Direct-predicate stop.** Use `A.6.P` first. Does the current subject predicate settle the requested affirmative, negative or rule-qualified modal claim? If so, stop. For an open claim distinguish a failed test from a missing fact or rule (§0.1). Before declaring a rule missing, check whether current predicates together already suffice under an available construction.
 4. **Base.** Every base predicate names the pattern content or declaration that defines it and its obtaining law. The current case separately supplies the relevant facts or constituting history; an assertion or representation does not turn that rule into an obtaining occurrence.
 5. **Substrate authority.** Every used constructor has semantics in the selected substrate; nontrivial, interoperable, proof-bearing, or reusable derivation pins the substrate and edition.
 6. **Derivation and use.** The selected constructor and base claims support the result required by the receiving use. Existing proof or verification may suffice; positive or discriminating cases are added where needed to establish or explain a consequential condition.

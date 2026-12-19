@@ -6,12 +6,12 @@ section_id: "A.6.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:5 — Archetypal Grounding"
-line_start: 22508
-line_end: 22561
+line_start: 22706
+line_end: 22759
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -76,11 +76,11 @@ Model epistemes `DesignModel_E` and `MaintenanceModel_E` have `EntityOfConcern` 
 
 When the claim is that both model epistemes concern the same world-side holon, recover each episteme's exact EntityOfConcern or grounding designation plus the observations, trajectory, or identity evidence governed for that holon. A Bridge preserves stated correspondences and losses; it does not prove the common world-side referent.
 
-**Does the model conform to the selected viewpoint?** A review must decide whether model episteme `E` conforms to maintenance viewpoint episteme `P`. Identify `E` from its claim content, EntityOfConcern, and effective reference scheme, and resolve `P` as one claim-bearing viewpoint edition before reading a diagram, field, or reference as ontology. Then apply the direct predicate governed by `E.17.0`: `EpistemeViewpointConformanceRelation(E,P)`. Plainly, `E` conforms to this viewpoint.
+**Does the model conform to the selected viewpoint?** Recover the model episteme `E` from its claims, EntityOfConcern and effective reference scheme. Establish the exact maintenance viewpoint `P`. A `viewpointRef` or label alone leaves that work open. A.6.P identifies the question. Use E.17.0 §4.4 to test `EpistemeViewpointConformanceRelation(E,P)`.
 
-For unchanged `E` and `P`, the pair `<E,P>` determines one positive occurrence. Selecting `P` for this review is a separate use qualification: selection neither makes conformance obtain nor enters occurrence identity. If another review selects `P2`, test `<E,P2>` instead of retagging `E`. A `viewpointRef` or diagram label does not identify either participant by itself. A query, transformation, or projection may supply construction history for `E`, but neither that history nor an assertion, evaluation, representation, or publication makes conformance obtain.
+For example, suppose `P` requires a replacement interval for every installed bearing, without exception. If `E` omits one, it fails this requirement. If a designation leaves it unclear whether an interval covers this bearing, leave the coverage question open until you can resolve it. Conformance requires all five conditions in E.17.0 §4.4. Only then does the pair `<E,P>` determine a positive occurrence. A review selecting `P2` tests `<E,P2>` separately.
 
-Add an occurrence designator when a receiving use needs to refer to or reidentify that conformance occurrence, distinguish it from another, or use it as a participant. Add evaluation, evidence, construction history, representation or publication detail only when the corresponding question matters. A.6.P stops after recovering E, P and the direct relation. E.17.0 governs the predicate and any separately requested U.View recognition; actual Work retains its own basis.
+Selection, construction history (including queries, transformations or projections), assertion, evaluation, representation and publication cannot by themselves establish conformance. Add an occurrence designator when later work must distinguish, refer to or reuse that occurrence. Use E.17.0 for a separate `U.View` question. Identify evidence, actual Work and its grounds when those claims matter.
 
 #### A.6.P:5.4 - Method, Work, system-role objects, and agency
 

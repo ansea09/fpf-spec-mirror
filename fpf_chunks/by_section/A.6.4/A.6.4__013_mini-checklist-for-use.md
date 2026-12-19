@@ -6,12 +6,12 @@ section_id: "A.6.4:12"
 section_title: "Mini-checklist (for use)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__013_mini-checklist-for-use.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:12 — Mini-checklist (for use)"
-line_start: 22123
-line_end: 22134
+line_start: 22320
+line_end: 22331
 dependencies:
   - "A.10"
   - "A.15"
@@ -27,6 +27,7 @@ dependencies:
   - "C.2"
   - "C.2.1"
   - "C.29"
+  - "C.29.PO"
   - "C.3"
   - "E.10.D2"
   - "E.17"
@@ -37,13 +38,13 @@ keywords:
 
 ### A.6.4:12 - Mini-checklist (for use)
 
-Start with questions 1–2 to classify the arrow. Questions 3–4 concern a claimed receiving use; question 5 concerns its evaluation in a current case. Questions 6–7 apply when those additional claims are current.
+Use 1–2 to classify the arrow. Add 3–4 for a claimed use and 5 for a judgement in a particular case. Use 6–7 where relevant.
 
 1. **Does the EntityOfConcern change?** If no, use A.6.3 or another preserving pattern.
 2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Name them before naming a mapping technology.
 3. **Which invariant does q state?** Name its proposition and case assumptions.
 4. **What is lost, and which receiving use tolerates that loss?** A broad "same meaning" answer is insufficient.
-5. **What witnesses the invariant and loss judgement?** If the witness is missing or contradicted, stop or reopen.
+5. **What do current facts establish?** Which would defeat q? For `cannot decide`, what fact would reopen the case?
 6. **Is a relation between two local senses also claimed?** Only then test F.9 separately; no Bridge follows merely from retargeting.
-7. **Was computation or another activity performed?** When an A.6.1 operation declaration is current, identify the application and its argument and result bindings. Identify any performed Work separately from r and q.
+7. **Who did what?** For claims of actual choice or use, distinguish choosing a rule, applying it and using the result. Trace any Work and operation applications involved (§4.1 and ER-6).
 

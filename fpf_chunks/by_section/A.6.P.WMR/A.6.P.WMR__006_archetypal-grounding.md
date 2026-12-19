@@ -6,17 +6,19 @@ section_id: "A.6.P.WMR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:5 — Archetypal Grounding"
-line_start: 23174
-line_end: 23286
+line_start: 23374
+line_end: 23488
 dependencies:
+  - "A.15"
   - "A.15.1"
   - "A.15.1-A.15.3"
   - "A.15.2"
   - "A.15.3"
+  - "A.15.9"
   - "A.15.PROD"
   - "A.3.1"
   - "A.3.2"
@@ -109,7 +111,7 @@ Production completion establishes neither delivery, acceptance, release, nor Car
 
 #### A.6.P.WMR:5.7 - Authoring: a produced explanation, its continuing use, and the next missing fact
 
-An authoring note says, `research notes were inputs; the draft was the output handed off to review`. The reader needs to decide whether to review an available explanation, finish its construction, or recover a missing basis. This constructed case first obtains a positive answer through the existing suppliers, then changes one fact.
+An author writes, “Research notes were inputs. We handed the draft to review.” Can the reviewer now examine the explanation? Who produced it? What else can the reviewer decide from it?
 
 **Identify what the author obtained.** Under C.2.1, `DraftEpisteme_31` has ClaimGraph `G31`, EntityOfConcern `PreparationMethodProposal_31`, and effective ReferenceScheme `StudioPreparation-2026`. G31 explains a proposed timing-correction procedure, its independently supplied error bound, and different limits for analysis and viewing. It is an episteme about a proposed way; writing it does not establish that the proposal is an identified Method or that a recording was edited.
 
@@ -127,21 +129,23 @@ If a later rendering leaves all three identity discriminators unchanged, keep Dr
 
 For this derivation, case substrate `AuthoringInceptionClaims-31-v1` uses A.15.PROD:4.7's time-indexed conjunction of these named governed facts. It retains the Work parts and change witnesses, uses the supplied ordered candidate boundaries 10:00, 10:10, 10:20 and 10:30, and selects the first boundary satisfying all inception conditions. These are all content-constitution boundaries in the complete case history, not samples of an otherwise unobserved interval. That history makes the identity test false at the two earlier boundaries and true at 10:20. Unavailable premises remain undecided; their absence supplies no negative fact. The replay yields the local inception claim with `EntityOfConcern = DraftEpisteme_31`, indexed by the specification and applicability basis. These case declarations supply no universal authoring, change or result relation kind.
 
-The useful sentence is now: **“W-AUTHOR-31 jointly produced this explanation at 10:20; review its proposed procedure and stated limits.”** Work continues until 10:30, so the inception result is not its completion claim. Production completion, acceptance and publication each retain their separate question.
+We can now say **“W-AUTHOR-31 jointly produced this explanation at 10:20.”** The reviewer can examine its procedure and limits. Work continues until 10:30. Completion, acceptance and publication remain separate questions.
 
-This reuses the same production meaning as Ship 27 in A.15.PROD:5.2. There the produced participant is a `U.System` under an applicable hull-identity rule; here it is a `U.Episteme` under the applicable content-identity rule. In both cases, first existence through the governed effects of the identified Work is the result meaning. Neither the ship's hull rule nor the author's content rule is substituted for the other. The practitioner reuses A.15.PROD and the applicable subject definitions, rather than inventing a result predicate for each noun.
+Ship 27 in A.15.PROD:5.2 is a `U.System` with a hull-identity rule. This explanation is a `U.Episteme` with a content-identity rule. In both cases we establish first existence through the governed effects of identified Work. Reuse that argument with the applicable identity rule.
 
-**Remove one essential fact.** Keep the two work identities, their composition, the observed manuscript change, the content-identity specification, its applicability and the first-satisfaction history. In this variant, the facts establishing which Work's editing operations targeted Manuscript_31 and effected those edits are unavailable. The definition of `authoredContentChange` remains known. The result is `missing-information` for W-AUTHOR-31's asserted link to ManuscriptContentChange_31. Recover that operation-and-target history before claiming production by this Work in the variant. The available explanation can still be reviewed on its content; the unresolved production attribution does not erase it. If the corresponding subject predicate had never been defined, the different result would be `missing-governor`; repeated authoring uses would justify developing that definition under A.6.RCD, not guessing the missing case fact.
+**Remove one fact.** Keep the Work identities and composition, observed change, applicable identity specification and first-satisfaction history. We still know the rule for `authoredContentChange` but lack the history linking the editing operations of W-AUTHOR-31 to those edits of Manuscript_31. Recover that history before attributing the change (`missing-information`). The explanation is still available for review. An undefined predicate would call for `missing-governor` instead. For a repeated use develop that definition under A.6.RCD.
 
-**Use the explanation outside its producing Work.** Relation-declaration episteme `AUTHORING-USE-REL-2026` supplies the already established source-premise and review-reference relations for this case. Its premise-use condition requires actual use of identified source claims in the Work's stated inference; its review-reference condition requires an actual bounded comparison using the identified reference content. Separate case facts support: `Authoring Work W-AUTHOR-31 used SourceNotes_31 as a premise`, and `Review Work W-REVIEW-31 used DraftEpisteme_31 as a reference`. The latter Work compares another proposal's viewing limit against G31's stated condition. It does not produce DraftEpisteme_31 again.
+**Who used what?** Under `AUTHORING-USE-REL-2026`, premise use requires actual use of the source claims in an inference. Review reference requires an actual bounded comparison. The case establishes both. W-AUTHOR-31 used SourceNotes_31 as a premise. W-REVIEW-31 used DraftEpisteme_31 as a reference to compare another proposal's viewing limit with G31's condition. The review did not produce the draft again.
 
-When only the content-basis question is current, A.6.RCD:4.5a's `derivedUsingRuleContent` or `evaluatedAgainstRuleContent` may already state it: name the exact dependent and base ClaimGraphs and the derivation or criterion-selection fact. Those predicates do not replace the separate Work-use claim above. The presence of a saved file, bibliography entry or handoff record alone supplies neither actual-use fact. Its content can supply a trace or other grounds for the actual-use claim. The next action after a missing reference-use fact is to recover the bounded comparison, not to assert that the reviewer benefited from receiving a file.
+For a claim about the content alone, identify the ClaimGraphs and the derivation or criterion selection under A.6.RCD:4.5a (`derivedUsingRuleContent` or `evaluatedAgainstRuleContent`). To establish review use, recover the comparison itself. The contents of a file, bibliography or transfer record may help. Its presence alone establishes neither use nor benefit.
 
-**Continue a useful condition without replacing the result.** A Method engineer can continue using that same explanation while its source-based qualification remains applicable. Suppose a source revision changes only the analysis limit. The applicable qualification rule requires the source argument, the selected use's limits and its dependencies to remain supported. The recovered dependency facts show that the viewing argument and its 8 ms condition are unchanged; the analysis claim depends on the revised argument. The engineer may continue the viewing use and return the analysis claim for requalification. A second description or a new production claim is unnecessary for that continuation.
+**Which use can continue?** Suppose a source revision changes the analysis limit. Qualification requires support for the source argument, the selected limit and its dependencies. The engineer traces the analysis claim to the revised argument and the viewing claim to an unchanged argument with an 8 ms limit. Recheck the analysis claim. Continue using the same explanation for viewing.
 
-Now remove the dependency information needed to bound the source change. Continued viewing use becomes unresolved too; absence of a visible edit cannot establish unaffectedness. Recover the affected dependencies or widen the recheck. This is a repeatable application of the qualification rule to a new situation. Claiming additionally that maintenance Work kept a condition true throughout an interval would require that Work's own predicate and interval facts. The useful preservation of an applicable result does not supply that further attribution.
+Without that dependency information even the viewing use is open. Recover the dependencies or widen the check. Continued applicability alone cannot show that maintenance Work preserved a condition throughout an interval (§4.7).
+
+**What if the reviewer can set a new limit?** Suppose a service compared the proposal's certified error bound with 8 ms and reported only whether it was at most that large. The reviewer now asks whether the same bound is at most 6 ms. An old failure still fails. Only a pass can require further evidence. For example, 5 ms and 7 ms both passed and now give different answers. To preserve the answer for either limit, report “meets both”, “meets only 8 ms” or “meets neither” (C.29.1 §4.4). Who chose the limit and whether the reviewer used the report still require separate facts.
 
 **Keep availability and transfer at their own scope.** `DraftFile_31` is a separately identified physical or digital entity whose actual state yields the selected expression, not DraftEpisteme_31. File inception and episteme inception are separate A.15.PROD questions. Rendering work or changed bits alone settles neither. When publication is current, occurrence `PUB-31` obtains under E.24.PUB while its five fixed participants—the selected episteme edition, audience declaration, bounded-use declaration, independently identified expression and presentation carrier—satisfy its availability predicate. Together with the maximal continuous availability interval, they identify the occurrence. Any reusable form constrains the expression separately; broader availability can survive a changed expression or carrier under E.24.PUB:4.2.1. E.17 governs the multi-view face or form instead. The declaration-local phrase `selected episteme edition` creates no edition continuity.
 
-Established availability lets the named audience obtain that content through that form and carrier. Actual access, delivery, acceptance, transfer, reliance and review use still need their own facts. If ordinary `handed off` wording already names one exact transfer relation, apply its direct pattern and stop. A package or handoff record alone establishes neither transfer nor receiving use; examine any asserted content and supporting facts under those relations' own rules. Apply E.10.MOVE only when the wording still hides an FPF-governed move, workflow, next action or readiness claim; its recovery creates none of those occurrences or permissions.
+Availability enables the named audience to obtain the content. Check access, delivery, acceptance, transfer, reliance and review use separately. If “handed off” already identifies a transfer, apply its rule. Check any record's claims and grounds. Use E.10.MOVE only for a still hidden move, workflow, next action or readiness claim. Interpreting those words grants no permission and establishes no occurrence by itself.
 

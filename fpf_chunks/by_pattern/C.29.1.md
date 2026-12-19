@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.1.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
-line_start: 75371
-line_end: 75943
+line_start: 75661
+line_end: 76280
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -138,26 +138,26 @@ Always name the transformation whose effect is being compared. Relabelling two c
 
 ##### C.29.1:4.3.1 - Can we filter before comparing alternatives?
 
-A service may offer only alternatives that pass a test. Can you still identify **all the alternatives that pass and are undominated in the full set**? Ask what could disqualify one of the alternatives you see. Could discarding the failures remove every alternative that outranks a passing one?
+A service offers only alternatives that pass a test. Can you still identify **all those that pass and are undominated in the full set**?
 
-Take a finite set S with a strict partial order of dominance. Let M(S) be the set of maximal members, those that no other member of S dominates. Keep all of them, even on different branches. Let P be the set of alternatives passing a fixed test. Use the same test outcomes and the same pairwise order in both computations. If a path through an omitted member established dominance, retain that comparison.
+On a finite set S keep the same strict partial order of dominance and the same test outcomes in both computations. Retain comparisons established through omitted members. Write M(S) for all maximal members and P for the passers.
 
 * Compare first, then filter. The answer is M(S) ∩ P.
 * Filter first, then compare. The answer is M(S ∩ P).
 
-The first set lies inside the second. Removing alternatives cannot give a surviving maximal member a new dominator. **For this set S, the answers agree exactly when each passing member dominated in S has at least one passing dominator in S.** A passing member with a passing dominator drops out either way. One dominated only by failures becomes an extra result when you filter first.
+The first answer lies inside the second. Removing failures cannot displace a surviving maximal member. Could it promote a passing alternative? **The answers agree exactly when every passing alternative dominated in S has a passing dominator in S.** Otherwise filtering first promotes one whose every dominator failed. When the condition holds, every maximal member among the passers is already maximal in S. Each other passer has one of these above it (C.29.PO §4.2.1).
 
-**When may we change the method for future sets?** Suppose each alternative keeps its test outcome and each pair keeps its order, including incomparability, in every subset. If passing always carries over from a member to every alternative that dominates it, the answers agree on every subset. Where every subset can occur, this condition is necessary too. Take just a passing member and a failing dominator. Only filtering first returns the passing member.
+**Future sets.** Fix outcomes and comparisons, including incomparability. The answers agree on every subset exactly when every dominator of a passer passes too. Try a passer and one failing dominator alone. Only filtering first returns the passer. In C.18 §4.4.3 admit all inputs, let G keep the passers and F take all maximal members in the same order at both stages. Each output needs one input, so pairs suffice.
 
-If only certain sets can occur, the pair alone may be impossible. If the test or dominance depends on the other alternatives present, removing them may change a verdict or undo that comparison. In either case establish the condition for S over the permitted sets, using the test outcomes and order for each set. Check that the service actually preserves the test outcomes and comparisons among the alternatives it returns.
+If only certain sets can occur, the pair alone may be impossible. If the other members affect verdicts or comparisons, use those for each permitted set. In both cases establish the condition for each such set and check that the service preserves the verdicts and comparisons among its returns.
 
-For example, consider three revisions in a chain. Each supersedes all earlier ones. The first and third pass. The second fails. Both methods select the third today. At the earlier decision with just the first two revisions, filtering first would have retained the first. Comparing first would have left none after filtering.
+For example, each of three revisions supersedes all earlier ones. Only the first and third pass. Both methods return the third. When only the first two existed, filtering first would have kept the first. Comparing first would have left none after filtering.
 
-**What must the service supply?** For the original question, even M(S ∩ P) suffices if it is complete and each entry tells you whether anything in S dominates it. Remove every entry so marked. The inclusion above proves that nothing required is missing.
+**What must the service supply?** The complete M(S ∩ P) suffices if each entry says whether anything in S dominates it. Remove every entry so marked. The inclusion above guarantees completeness.
 
-**How much must the next developer be able to recover?** Hold the original set S and its order fixed. Suppose a stricter test retains only some of the former passers, and you can apply it to the old answer. If dominance is judged against all of S, apply the stricter test to the old answer M(S) ∩ P. No other alternative can enter that answer. A test that admits former failures can require going back for them.
+**Revising the test.** Hold S and its order fixed. If all of S still counts as rivals, apply a stricter test directly to the old answer M(S) ∩ P whenever its entries supply enough evidence. Admitting former failures may require retrieving them.
 
-If the developer needs the maximal members **among those still passing**, an earlier loser can return. Which groups could the new test retain? Suppose you know the former passers and can request the maximal members of any subset by naming that subset. The ability to answer every such request reveals the entire order on the former passers. Request any pair. A sole survivor dominates the other. Two survivors are incomparable. Conversely, knowing that order suffices to answer every such request. The developer may be able to reconstruct the comparisons from other records. For a narrower family of tests, use §4.4 to find which distinctions the answers actually require.
+If **only the remaining passers** count as rivals, a former loser can return (C.18 §4.4.1). Suppose the developer knows the old passers and can request the maximal members of any subset by name. This reveals their whole order. Request each pair. A sole survivor dominates the other. Two survivors are incomparable. Conversely, the order suffices for every such request and may be recoverable from other records. For a narrower family of tests use §4.4 to find what the answers require.
 
 #### C.29.1:4.4 - Determine whether a merged representation defines the answer
 
@@ -177,19 +177,34 @@ If g exists, both source answers equal g of the same receiving value. Conversely
 
 First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
 
-**What extra information would suffice?** Take the cases that give the same summary. Sort them by their answers to the question. To recover q, you can leave all the cases in any one group together. Two cases in different groups have to be distinguishable, since giving the same answer for both would be wrong in at least one. For a yes or no question, even a long list of possible histories splits into at most two groups. What could you tell about the histories on one side that rules out all those on the other?
+**What extra information would suffice?** Within each summary value, separate the cases by their answers to q. Cases with different answers must be distinguishable. Those with the same answer may stay together. A yes or no question needs at most two groups. What fact would separate them?
 
-**How could you obtain that distinction?** If you still have the inputs, try computing the answer now and keeping it. If you have only traces of the original work, take two cases that still fit and would give different answers. Where do the cases differ? Who could have observed that difference or recorded a consequence of it? Try each possible finding. Which accounts of the work would it leave open? For a finding you already have, check that at least one account fits and that every account that fits gives the same answer. For a procedure that promises an answer every time, repeat the test for every finding that could occur, including a missing reading if that is possible.
+If the inputs are still available, try keeping the answer itself. With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding, require at least one compatible history and agreement among all that fit. For a guarantee, check every possible finding, including silence if a reading can be missing.
 
-**To choose what to record**, look for pairs you would still confuse. For each pair with the same summary and different answers, could the two cases also give you the same extra evidence? If so, revise what you collect or limit what you claim. If no such pair remains, all cases compatible with any one report agree on q. Two readings together can distinguish cases even if neither can do so alone. Compare the combinations that can actually occur. [SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1) shows how to do this with records of earlier work.
+**Which readings should I keep?** Can two cases with the same summary and different answers also give the same extra evidence? If so, revise the evidence or limit the claim. Check feasible combinations. Two readings together can distinguish cases neither separates alone ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)).
 
-**What could I leave out because I will learn something later?** I can make one mark now. When I give an exact answer I will still have the mark and whatever report has reached me by then. I know which reports are possible with each observation. I cannot influence what I will receive. Count silence as a possible report if I might hear nothing. Suppose I have a finite table of what I can observe now, which report I might receive and what answer would be right in each case. The mark can depend only on what I see now. The mark does not affect the report or the answer.
+**What if the recipient chooses the test later?** List the possible rows of answers for one item, one column per yes or no test. Suppose the recipient gets only your mark and a request for any one of these *m* answers. You need as many marks as distinct rows. Any two differ on a possible request. A row identifier and the shared table suffice.
 
-1. Try keeping the entire observation. Can the same observation and report require different answers? If so, nothing I can mark from that observation alone will suffice.
+**How many tests to find the mark?** Suppose you can learn one entry at a time. Each test is reliable, costs one unit and leaves the item unchanged. Choose the next test using the answers so far. For example, each task below needs *m* + 1 marks.
+
+- Test one quantity against *m* distinct upper limits. All *m* + 1 ranges occur. Ask at a limit halving the remaining ranges, rounding up if needed. At worst this takes `⌈log₂(m + 1)⌉` tests. No shallower tree suffices since depth *d* distinguishes at most 2ᵈ rows.
+- At most one test passes. Each can pass alone and all can fail. On the all-fail row you must ask all *m* questions. Any omitted test could be the only pass.
+
+**What if only some answers matter?** In a finite table fix which columns you can test and which you must answer. Let *S* be all rows consistent with observations. If none fit, revisit the table or observations. Let *D(S)* be the minimum worst-case number of further tests. Then `D(S) = 0` if all rows in *S* agree on every required column. To recover the full row, require them all. Otherwise
+
+`D(S) = 1 + minⱼ max(D(Sⱼ₀), D(Sⱼ₁))`.
+
+Try the available columns *j* splitting *S* by answer into nonempty Sⱼ₀ and Sⱼ₁. If none splits it, the task is impossible (`D = ∞`). Any useful first test leaves one of the two subproblems. Choosing the best split and continuing optimally attains the bound. Finding the best order can itself be expensive. A new means of observation can change the splits.
+
+**Which earlier trials would settle a new choice?** Now take the possible fixed rules as rows, cases as columns and yes or no decisions as entries. To guarantee the answers in advance, choose trials separating every pair of rules that disagree on a required case. Otherwise the same trial results allow different decisions there. If the trials separate every such pair, all rules fitting the observations agree on the required decisions. To find who chose the rule, trace the selection itself (A.6.RCD §4.5a).
+
+**What could I leave out because I will learn something later?** Now a later report can rule out some possibilities. I can make one mark based only on what I observe now. I must answer exactly from the mark and report. I know the finite table of possible observations, reports and required answers. Include silence if possible. Neither my actions nor the mark affect the report or required answer.
+
+1. Would keeping the full observation suffice? If the same observation and report allow different answers, no mark can work.
 2. Take two observations. Could the **same later report** accompany either and require different answers? If so, separate them now. Find all such pairs.
-3. Give the observations marks that separate every such pair. To read back, take all rows compatible with the mark and the report. When you find a matching row, use its answer. If any two gave different answers, step 1 or 2 would have caught them. When no row fits, check the record and assumptions.
+3. Give the observations marks that separate every such pair. To read back, use any row matching the mark and report. Steps 1 and 2 exclude disagreement. If no row fits, check the record and assumptions.
 
-Suppose the full observation and the report suffice. Draw an edge between each pair of observations that need different marks. The marks form a **proper colouring** of this graph. Each valid rule for marking gives such a colouring and conversely. If you can assign marks freely, the smallest number you need is the graph's chromatic number. For a proposed limit, try assigning marks without putting the same one at the ends of an edge. If you get stuck, try revising earlier assignments. A successful assignment gives an upper bound on the number of marks needed. To prove a lower bound, rule out all smaller assignments. For instance, five observations with an edge between every pair need five distinct marks.
+Join observations that step 2 separates by an edge. Valid marks are exactly **proper colourings** of this graph. With freely assignable marks the minimum number is the chromatic number. A colouring establishes an upper bound. A lower bound must exclude every smaller colouring. For example, five pairwise adjacent observations need five different marks.
 
 For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 
@@ -236,13 +251,13 @@ Distinguish defining a value on a merged class from changing the question. “Th
 
 ##### C.29.1:4.4.1 - Which groups should we count to test a later threshold?
 
-You can observe the outcome of each case now. Later you will have only group totals. Which totals will let you answer all the questions you expect? Start from the cases each question covers and how many successes would suffice. If someone will need to identify a failed case, a count alone may leave that work open.
+Which group totals let you judge later whether enough cases succeeded? List the cases covered by each question and the threshold it sets. Identifying a particular failure may require more.
 
-Suppose you can establish the complete finite population and know which cases belong to each group under consideration. Each case succeeds or fails once. All combinations of outcomes are possible. Choose the groups to report before seeing the outcomes. Each report gives the number of successes in its group. For each later question, identify the target group and the threshold, from one success to the size of that group. We want the correct verdict for **every** possible report.
+Fix a complete finite population and known group memberships. Each case succeeds or fails once in any combination. Before seeing outcomes, choose which groups to report. Each report counts successes. For every target group and its given threshold (one to the group size), we want the correct verdict from **every possible report**.
 
-**When each case contributes to exactly one group**, start with all cases together. Take the target groups in turn. Whenever a target includes some but not all members of a group you have made, split that group into those inside the target and those outside. Keep the final groups and their counts. Each target is a union of whole groups. Add their counts without counting any case twice.
+**If each case contributes to one group**, start with a single group. For each target, split each current group that straddles its boundary into members inside and outside. Each target is now a union of whole groups. Add their counts.
 
-Could you make fewer groups? Suppose one reported group mixes a case inside a target with a case outside it. Give just one of the two cases a success. Set the number of successes among the remaining target cases to one below the threshold. Exchange the two outcomes. Every reported count stays the same and the verdict changes. This rules out **every** partition that joins two cases the construction separated. It also explains why you can stop splitting. The target questions treat the cases left together alike.
+Could you merge two groups separated this way? Pick two cases the merger would join across a target boundary. Set the other target cases one success short of the threshold. Let just one of the chosen pair succeed. Swap their outcomes. Every reported count stays fixed while the verdict changes. Every partition mixing such cases admits this swap. Cases left together face identical target questions.
 
 **When a case can contribute to several groups**, try counting successes directly for each target. This can save counters when many combinations of group memberships occur. Check again if someone later combines two targets.
 
@@ -270,6 +285,36 @@ The last column shows the answer sought. The service reports only the three coun
 **For a guarantee when outcomes constrain one another**, check every report that can occur. Equivalently, rule out every pair of allowed histories with identical reports and opposite verdicts. In either task, if you use the marks, consider every balanced marking and all compatible ways to fill in the blank cases, including those outside the target. Give each blank case the same outcome in both histories. The choice of `x` in the proof supplies one witness under unrestricted outcomes. The constraints or actual totals may require a different `x`.
 
 Both checks assume you know which cases the report must cover. F.12 §6.1 shows how to investigate a change in what you can observe. When eligibility is uncertain, follow each unresolved fact into both the count of successes and the population size (F.12 §6.2).
+
+##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
+
+Group trials with known outcomes by their full feature combinations. After up to `k` individual withdrawals someone may choose any union of groups and ask if at least `h` successes remain, for any integer from 1 to `H`. Nothing else changes.
+
+**Notices report actual losses by group.** For `nᵢ` distinct successes in group `i`, record `cᵢ = min(nᵢ, H + k)`. After `dᵢ` distinct successes are lost from each group the selected groups `S` pass exactly when `Σᵢ∈S (cᵢ − dᵢ) ≥ h`. Either the sum is exact or one capped group still supplies at least `H`.
+
+After `D` withdrawals overall, shorten each entry to `min(cᵢ − dᵢ, H + k − D)`. Recounting with the remaining allowance gives the same result since `dᵢ ≤ D`. For example, with thresholds up to two and one possible withdrawal, record zero, one, two or “three or more”. After the withdrawal stop at two everywhere.
+
+Why distinguish all these counts? Consider `a < b` successes in one group with `a < H + k`. If `a < H`, ask for `a + 1` in that group alone. Otherwise withdraw `a − H + 1` successes there in both histories. Only the second still meets `H`. This requires those questions and identical notices to be possible.
+
+**Notices name only withdrawn IDs.** Fix the union of groups and threshold `h`. Then counts below `h` always fail and those from `h + k` up always pass. In between, distinguish the exact qualifying ID sets if any sequence of up to `k` distinct IDs can be named. Withdraw enough from the smaller set to leave `h − 1`. A larger set still passes. For unequal sets of equal size start with an ID unique to the first and leave `h − 1` there. At least one withdrawal misses the second.
+
+Include the cost of matching IDs to contributions when reporting group losses.
+
+**Can a whole source withdraw?** For a fixed test with one source per success, group the `n` successes by source. If losses remove up to `k` arbitrary sources in full, subtract the `k` largest groups from `n` to get the guaranteed count (pad with zeros). Losing a larger group instead of a smaller one leaves less.
+
+For later queries on feature groups, count up to `H` per source within each group. Cross out named sources. Each remaining count is exact or already meets `H`.
+
+**Must you produce the evidence?** Fix the test again. Source `i` supplied `bᵢ` qualifying records. After notice you must produce any `h ≥ 1` distinct survivors. How few records can you keep? First check that the full collection guarantees `h`. Then try a cap of one per source, then two, and so on. At the first cap `t` with `Σᵢ min(bᵢ, t) ≥ h + k·t`, keep exactly `h + k·t` within the cap. At most `k·t` can go. For example, to show two after losing one source, take one from each of three sources. With only two sources you need two from each.
+
+Why is this shortest? Sort any adequate selection by decreasing group size. Let `s` be the size of group `k + 1`. Losing the largest `k` must leave at least `h`. Trimming those `k` to `s` therefore leaves at least `h + k·s` before losses. Thus `s` passes the test, `s ≥ t` and no shorter list suffices.
+
+For a proposed selection `S`, require `min_E |S ∖ L(E)| ≥ h` over allowed events or combinations `E`. Use the actual loss `L(E)`. If it is the union of individual losses, count overlaps once (C.18 §4.4.1). The cap proof assumes disjoint source groups.
+
+**When can I stop testing a rejected proposal?** All rules must pass. A revision can only drop named rules. Each retained rule keeps its verdict. Apply the ID test to violations with `h = 1`. The proposal passes exactly when the withdrawals include every failed rule, even if one report lists several.
+
+If any set of up to `k` rules can go, stop at `k + 1` distinct failures. With fewer, keep their IDs once the rest pass. Stopping at one can leave tomorrow’s verdict open.
+
+**Must some rules go together?** Keep only permitted revisions dropping all failures found so far. If none remain, stop. Test only unchecked rules some remaining revision keeps. When no such rule remains, every remaining revision admits the proposal. Explaining all failures can require more tests.
 
 #### C.29.1:4.5 - Derive the consequence in the strength that survives
 
@@ -571,9 +616,11 @@ The working problem is reuse of mathematical consequences across accounts at a c
 | Patrick Cousot, *Abstract Interpretation: From 0, 1, To ∞*, §2. Its abstract operations cover the possible concrete results represented by their inputs. [Author's text](https://pcousot.github.io/publications/CSV-2023-cousot.pdf). | Exact reconstruction retains more information; a sound abstraction can establish a property with less information but can leave a question undecided. Testing selected cases is cheaper in some settings but does not establish coverage of all permitted cases. | **Adopt** coverage as the reason a bounded abstract result supports a concrete conclusion. **Adapt** that reasoning to C.29.1:4.5's compatible cases and bounds. General abstract-domain construction and program-analysis algorithms remain in their mathematical and computational practice. |
 | A. Yu. Khrennikov, *Introduction to Quantum Information Theory* (in Russian) (2008), pp. 66–68. The passage constructs real numbers and a Hilbert space by completion. | Keeping only the starting domain avoids extra objects but can leave a needed limit unavailable. Completion retains an embedded copy of the starting domain and supplies those limits; returning a source result still requires its allowed form. | **Adapt** this explanatory contrast in C.29.1:5.4's rational-setting construction. The example and its parity argument are this pattern's worked synthesis. In physical modeling, relate the resulting mathematical quantities to the preparations and observations for which the model is used. |
 | H. S. Witsenhausen, [*The zero-error side information problem and chromatic numbers*](https://ieeexplore.ieee.org/document/1055607/) (1976). N. Charpenay, M. Le Treust and A. Roumy, [*Side Information Design in Zero-Error Coding for Computing*](https://doi.org/10.3390/e26040338) (2024), Definition 4. | Reconstructing the entire source can take more distinctions than computing one answer. A report that distinguishes two inputs may remove the need to separate them in advance. | **Adapt** the graph construction in §4.4 to one finite observation and one report. Count distinct marks. Rates for blocks of observations and guarantees allowing error call for other bounds. |
+| H. Buhrman and R. de Wolf, [*Complexity Measures and Decision Tree Complexity*](https://homepages.cwi.nl/~rdewolf/publ/other/tcs.pdf), §1. R. Nowak, [*Generalized Binary Search*](https://nowak.ece.wisc.edu/gbs.pdf), §I. | Binary search can identify a threshold by halving. Other tests may isolate only one possibility per question. | **Adapt** deterministic tree depth in §4.4 to identifying the answer row. Count reliable tests in the worst case. The number of marks alone gives no matching time bound. |
 | [Beate Bollig, *On the Minimization of (Complete) Ordered Binary Decision Diagrams*, p. 4](https://eccc.weizmann.ac.il/report/2014/167/download/#page=4) and [Florian Renkin et al., *Effective Reductions of Mealy Machines*, Definitions 5–7 and Theorem 1](https://arxiv.org/pdf/2206.10228#page=5). | A single colouring can save space at one break. Repeated updates also require compatible successors. Ordered diagrams relate retained distinctions to functions of the remaining variables. Machine reduction treats groups and their successors together. | **Adapt** these grounds in §4.4 for one exact final answer and a separate limit at each break. The filling argument there works for a fixed finite input length. It can require many trials and does not minimize the cost of performing the updates. |
 | Jan Chomicki, [*Preference Formulas in Relational Queries*](https://cse.buffalo.edu/~chomicki/papers-tods03.pdf#page=22) (2003), Theorem 6.4, and [*Semantic Optimization Techniques for Preference Queries*](https://cse.buffalo.edu/tech-reports/2005-22.pdf#page=15), Theorem 4. | Testing the returned set can settle one decision. A rule for moving a selection ahead of the operation that retains undominated records (winnow) must cover the permitted inputs. | **Adapt** the commutation test in §4.3.1. Respect restrictions on the sets that can occur. The fixed-set test, the repair with marks and the use of later requests to recover the order follow from the arguments given there. |
 | Aleksandra Slavković, Xiaotian Zhu and Sonja Petrović, [*Fibers of multi-way contingency tables given conditionals*](https://doi.org/10.1007/s10463-014-0471-z) (2015), abstract. They study tables compatible with constraints and bounds on their entries. | For totals already in hand, compare the compatible tables. Before choosing which totals to retain, we want to rule out every ambiguity that could reverse a later decision. | **Adapt** the question about compatible tables. The exchange argument in §4.4.1 derives the threshold test directly for unrestricted binary outcomes and given group memberships. |
+| Gupta, Mumick and Subrahmanian, [*Maintaining Views Incrementally*](https://www.cs.columbia.edu/~gravano/Qual/Papers/13%20-%20Maintaining%20Views%20Incrementally.pdf#page=1), counting alternative derivations. Budiu et al., [*DBSP*](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=7), Definition 15 on distinct values. | A report, a derivation and an observed trial can have different multiplicities. | **Adapt** incremental counting after identifying what counts once. §4.4.2 derives the cap and the need for identities from the permitted questions and notices. |
 | X. Rival and L. Mauborgne, [*The Trace Partitioning Abstract Domain*](https://www.di.ens.fr/~rival/papers/toplas07.pdf#page=16), §4. A. Gyárfás, [*Combinatorics of Intervals*](https://citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6), Theorem 2.1 (Gallai). | Keeping cases separate before computing bounds can preserve a conclusion lost by merging. A full account for every case may cost more than the decision needs. | **Adapt** the separation of traces to reports about the same cases. **Use** the interval transversal theorem for the minimum in §4.5.1. The derivation of the intervals relies on the additive limit and the specified report form. |
 
 The pattern's synthesis is the practitioner sequence connecting these obligations to the intended answer: construct the map, compare operations and availability, establish independence or coverage, and return the consequence. The reservation, route, thermal and rational-setting constructions derive their claims from their stated premises. The cited sources supply reusable mathematical lines, not evidence that a physical or organizational application satisfies those premises.

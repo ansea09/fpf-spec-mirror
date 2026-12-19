@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.29 — Mathematical Lens Use"
-line_start: 74340
-line_end: 75370
+line_start: 74630
+line_end: 75660
 dependencies:
   - "A.1.1"
   - "A.10"

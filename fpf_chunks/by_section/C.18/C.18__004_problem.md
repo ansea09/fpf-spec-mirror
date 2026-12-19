@@ -6,12 +6,12 @@ section_id: "C.18:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__004_problem.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:2 — Problem"
-line_start: 65468
-line_end: 65477
+line_start: 65682
+line_end: 65691
 dependencies:
   - "A.15"
   - "A.19"
@@ -43,11 +43,11 @@ keywords:
 
 ### C.18:2 - Problem
 
-An undifferentiated label such as archive, front, Q-front, portfolio, style pool, or candidate set can hide which of these answers the reader needs:
+An archive, Q-front, portfolio, style pool or candidate list may serve several purposes. Which do you need?
 
-- a front answers current non-domination under a declared comparator or dominance set;
-- an archive answers retained exploration value, coverage, stepping-stone value, or future reachability under a declared retention policy;
-- telemetry reports search health, coverage, novelty, diversity, or lineage but does not by itself dominate alternatives.
+- Who is eligible and undominated under the declared comparison? Those candidates form the front.
+- The archive preserves material under a retention policy for coverage, further exploration or later use.
+- Telemetry can tell you about search health, coverage, novelty, diversity or lineage. How, if at all, should it affect selection (§4.4)?
 
-Use `G.5` for downstream selected-set result declaration, `C.11` for local choice, the applicable `C.30` or `C.32` pattern for an architecture claim or candidate, `C.36` for cultural-evolution case work, `A.15.2` for planning, `A.15.1` for performed Work, and `G.11` for currentness and refresh.
+For the selected-set declaration use `G.5`, for local choice `C.11`, architecture `C.30` or `C.32`, cultural evolution `C.36`, planning `A.15.2`, performed Work `A.15.1`, currentness and refresh `G.11`.
 

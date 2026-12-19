@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
-line_start: 128961
-line_end: 129755
+line_start: 129370
+line_end: 130164
 dependencies:
   - "A.19.ECS"
   - "A.6.0"

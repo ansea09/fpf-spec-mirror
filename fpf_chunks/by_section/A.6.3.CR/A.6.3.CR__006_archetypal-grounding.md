@@ -6,14 +6,15 @@ section_id: "A.6.3.CR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__006_archetypal-grounding.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:5 — Archetypal Grounding"
-line_start: 20319
-line_end: 20412
+line_start: 20506
+line_end: 20599
 dependencies:
   - "A.15"
+  - "A.3.2.DE"
   - "A.6.2"
   - "A.6.3"
   - "A.6.3.CSC"
@@ -21,6 +22,7 @@ dependencies:
   - "A.6.4"
   - "A.7"
   - "B.5.2"
+  - "C.40"
   - "E.10"
   - "E.10.D2"
   - "E.17"
@@ -37,18 +39,18 @@ keywords:
 #### A.6.3.CR:5.1 - Same-EntityOfConcern report rewrite
 
 Compare the latency note with the report to see what a rewrite must preserve for two readers: one reports a threshold crossing, the other chooses a cause to investigate.
-**Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. Two low-confidence hypotheses remain open.`
+**Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. We have little confidence in either of the two remaining hypotheses, a queue at the database or a delay in the network.`
 
-**Published report slice.** `Evening-batch latency for Service S exceeded the threshold. Source pins: Trace T-44, Dashboard D-17. Low-confidence hypotheses are omitted here and remain in the pinned source note.`
+**Published report slice.** `Service S exceeded the threshold for evening-batch latency (T-44, D-17). The source note lists two tentative explanations.`
 
-For a reader reporting whether Service S exceeded the evening threshold, the rewrite preserves the occurrence, subject, time window and access to its grounds. If the reader must choose an investigation, the two competing hypotheses and their low confidence may change that choice. Include them or make them recoverable in time for the reader’s decision. Acknowledging the omission alone would leave that reader without the needed comparison.
+For a reader reporting whether Service S exceeded the evening threshold, the rewrite preserves the occurrence, subject, time window and access to its grounds. If the reader must choose an investigation, the two competing hypotheses and their low confidence may change that choice. Include them or make them recoverable in time for the reader’s decision. Acknowledging the omission alone would leave that reader without the needed comparison. Try the same rewrite if the source said only “Two low-confidence hypotheses remain open.” You could report their number and confidence. To promise that the reader will find both explanations there, first check that the note actually names them.
 
 #### A.6.3.CR:5.1.a - Ordinary inherited-pin summary
 **Pinned source cluster.** `In this example, N-14 is the source note in §5.1; N-14, trace T-44, and dashboard card D-17 are already published together under one incident review bundle.`
 
 **Published stand-up slice.** `Evening-batch latency exceeded the threshold for Service S. See N-14 / T-44 / D-17 for the pinned source cluster.`
 
-For reporting the threshold exceedance, this short slice may inherit the published pins and omit the separate hypotheses because it asserts no cause. A causal decision would need the hypotheses and their qualifications from N-14. The source remains reachable to the reader.
+For reporting the threshold exceedance, this short slice may inherit the published pins and omit the proposed causes because this audience only needs to know whether the threshold was crossed. A causal decision would need the hypotheses and their qualifications from N-14. The source remains reachable to the reader.
 
 #### A.6.3.CR:5.1.b - Benign omission that stays ordinary
 **Source note slice.** `Service S exceeded the latency threshold in the evening batch window. Trace T-44 and dashboard pin D-17 show the spike. The note also lists two low-confidence hypotheses for separate investigation.`
@@ -59,11 +61,11 @@ This stays ordinary `ConservativeRetextualization` because the omission is decla
 
 #### A.6.3.CR:5.1.c - Functional-description textual summary
 
-**Source note slice.** `The principle scheme says: choose method family MF-2 for small-batch mixing when material X remains below threshold T; selected method M-2 still requires work plan WP-17 and result measurement RM-4.`
+**Source note slice.** `The principle scheme says to choose method family MF-2 for small-batch mixing when material X remains below threshold T. For this batch the selected method M-2 belongs to MF-2 and requires work plan WP-17 and result measurement RM-4.`
 
-**Published summary slice.** `For small-batch mixing, choose method family MF-2 when material X remains below T. Selected method M-2 still requires work plan WP-17 and result measurement RM-4.`
+**Published summary slice.** `For small batches with X remaining below T, the scheme specifies the mixing family MF-2. M-2 from this family was selected for this batch. It requires plan WP-17 and measurement RM-4.`
 
-This remains `ConservativeRetextualization` because it restates the source's selection rule and preserves the stipulated plan and measurement for M-2. The summary supports interpretation and source-finding. Keep WP-17 and RM-4 recoverable whenever they affect the stated interpretation, decision or performance; when carrying out M-2, follow plan WP-17 and measure the result by RM-4.
+Try “The scheme selects M-2.” Could a planner have picked M-2 from several methods in MF-2? The source leaves that possibility open. Restore the family rule and the batch selection separately. The note does not say who selected M-2 or whether anyone followed WP-17 and took the measurement. For someone assigned to carry out M-2, keep the instructions for following WP-17 and measuring the result by RM-4 available.
 
 A shorter summary used only to select a method family may leave out the instructions for performing M-2 when that omission does not mislead the reader about the summary's scope or make M-2 appear ready for execution.
 
@@ -115,9 +117,9 @@ This remains in `ConservativeRetextualization` only if the translation is tether
 #### A.6.3.CR:5.2.c - Boundary to controlled coarsening
 **Source slice.** `Vendor bulletin VB-7 requires rollback when pressure drift exceeds 2.5%, and it keeps two equipment-specific exceptions in the pinned annex.`
 
-**Published coarsened slice.** `Pressure drift above 2.5% is a warning condition in the bulletin. Check the pinned bulletin and annex before treating the note as rollback guidance.`
+**Published coarsened slice.** `VB-7 has a rollback rule for pressure drift above 2.5%. Consult VB-7 and its annex for the two equipment-specific exceptions before deciding whether to roll back.`
 
-This does **not** remain ordinary `ConservativeRetextualization`. The coarsened slice drops equipment-specific exceptions and remains only an orientation warning: it is not an executable rollback command. It is admissible only through narrower admissible use, non-admissible downstream use, and source-bearing return to the bulletin. Once that narrower-use boundary becomes primary, the case leaves ordinary same-entity rewrite and must use `A.6.3.CSC Controlled Semantic Coarsening`.
+Use this note to locate the applicable rule. It cannot tell an operator whether a particular unit qualifies for an exception. A reader who encounters drift above the threshold can tell when to retrieve the full rule. For an operating decision, the bulletin and annex must still be available in time (A.6.3.CSC §4.5.1). Calling the threshold a “warning condition in the bulletin” would add a classification the source never gave. Even for orientation, remove that addition.
 
 #### A.6.3.CR:5.3 - Boundary to explanation-facing renderings
 

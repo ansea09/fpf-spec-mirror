@@ -6,12 +6,12 @@ section_id: "C.19.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__005_forces.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:3 — Forces"
-line_start: 66639
-line_end: 66648
+line_start: 66927
+line_end: 66936
 dependencies:
   - "A.15.1"
   - "A.15.2"

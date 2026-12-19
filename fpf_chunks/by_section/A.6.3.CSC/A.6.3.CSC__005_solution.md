@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 19826
-line_end: 19967
+line_start: 19977
+line_end: 20130
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:4 - Solution
 
-For a new account, name the present reader and use, locate the source, select the distinctions that use needs, and write the candidate. For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. Apply F.19:4 to any explicit excluded-use statement.
+For a new account, name the present reader and use, locate the source, select the distinctions that use needs, and write the candidate. For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. If the recipient must recognize when to return, try the instruction with only what they will have then (§4.5.1). Apply F.19:4 to any explicit excluded-use statement.
 
 In ordinary use, provide the shorter candidate with the distinctions and grounds its recipient needs. Someone who must check fidelity needs access to the source or adequate evidence of its claims. Where disclosure is restricted, a custodian can provide authorized review (§4.4). The surrounding text may already make the use, loss and means of review clear. Use §4.1 when the receiving work benefits from a separate comparison record.
 
@@ -64,7 +64,7 @@ Use this optional six-row aid when the receiving use needs an inspectable compar
 | Present use and must-retain distinctions | Who will use it for what, and which distinctions, qualifiers, alternatives, uncertainty, or scope must survive for that use? |
 | Loss or unsupported addition | What detail, qualifier, alternative, uncertainty, scope, evidence path, relation, recoverability, or representation factor was omitted, weakened, aggregated, or redacted; and what, if anything, did the candidate add or strengthen beyond what the source supports—for example a number, classification, temporal statement, approval status, causal claim, modal claim, or authority claim? |
 | Non-admissible downstream use | What downstream claim, effect, work, or reliance use is not admissible from this candidate alone? |
-| Return trigger | What demand forces comparison with the source, re-expansion, or use of the pattern that supplies the needed stronger claim? |
+| Return trigger | What demand forces comparison with the source, re-expansion, or use of the pattern that supplies the needed stronger claim? Who will recognize when to ask, and how? |
 
 When a card is useful, keep it with the candidate and identify the source so that the reviewer can retrieve the source under the applicable access conditions. If the review is delegated, establish whether access covers the delegate and the actual receiving environment.
 
@@ -79,7 +79,7 @@ Before using the shorter candidate, ask:
 1. What is the present reader’s use, and which distinctions must this candidate retain for it? If how the author produced it is itself in question, establish that history from evidence of the work.
 2. Are the distinctions needed for the receiving use preserved? Can the assigned reviewer reach the source by a permitted route? For a recipient using an authorized extract, establish what that extract and its stated grounds support.
 3. Which omissions or weakenings could change what a reader may infer, decide or do in the intended uses? Is every surviving claim supported by the source under the stated conditions? Check any added number, classification, temporal, causal, modal or authority claim that could strengthen the result.
-4. Are the supported use and any required source return clear, with any explicit exclusion justified under F.19:4?
+4. Are the supported use and any required source return clear? If the recipient has to request a check, can they recognize the need while there is still time to act on the reply (§4.5.1)? Apply F.19:4 to any explicit exclusion.
 5. Are the source material, candidate content, publication occurrence, form, carrier, Work, evidence, assurance, authority, and gate claim kept separate whenever one of those distinctions is current?
 
 This first check establishes source-to-candidate fidelity within the comparison actually performed. Source truth and adequacy for a later decision have their own grounds. Correct a change of meaning or an unsupported addition. If a required check cannot be made, identify whose decision depends on it and what access or evidence it requires. An authorized extract can still serve a use for which the available grounds suffice. Use A.6.3.CR for a conservative reformulation, A.6.3.RT for a change of representation language or reasoning medium, A.6.4 for a change of EntityOfConcern, and E.8, A.7 or E.24.PUB for authoring, extraction or publication questions.
@@ -143,6 +143,18 @@ Recoverability and admissible use remain separate. Use the choices below only wh
 The four rows distinguish mutually exclusive recovery conditions for the proposed use; they are not a strength scale. A recoverable candidate is not automatically admissible for downstream use, and a blocked use is not repaired merely by saying the source might exist.
 
 For a coarsening chain `X -> Y1 -> Y2`, retain both source-to-result relations and a usable route back through them. Assess accumulated loss against the final use. Two changes that each leave a way to the answer can together remove the last such route. Carry forward the source conditions and uncertainties that affect the final answer or the reader’s return. Reopen X when Y1 and the available correspondence no longer establish what Y2 retains.
+
+##### A.6.3.CSC:4.5.1 - How will I know when to reopen the source?
+
+When I shorten my own notes, I may leave out the very fact that would prompt me to look again. Try writing the instruction to return. Could I follow it with the short account and what I will know **before** I have to ask for the source?
+
+**Find what could call for a check.** Which conclusion does the recipient want to keep using? Which changes could defeat the argument for it? Compare the cases with the source still open. Where a premise fails, look for another sufficient argument (B.5.RR §4.3). Where the short account leaves the answer open, work out what to retrieve or what new evidence to seek (§4.5).
+
+**Give the recipient a way to tell.** Suppose that at a fixed time the recipient must either rely on the short account or request a check. Allow time to obtain and use the reply (C.27.RTA §4.4). Take a case that requires checking. What could the recipient know by then from the account, earlier work and any notices? If a notice can be late, consider what the recipient will know without it. For each way this case could appear, write the instruction using those observations. It must call for a check in **every case that would look the same**. Repeat for each case that needs checking.
+
+Why check a whole group when only some of its members need checking? A rule using only what the recipient can observe has to give the same instruction throughout the group. Skipping that group would miss at least one necessary check. You can spare a group once you establish that the short account suffices throughout it. If that leaves too many checks, what could you retain in the account to separate the cases? Could a custodian compare them earlier? If the checks compete for time or other actions are available, use C.44 §4.2. What can the performer do now that would still let them finish the work in every case they cannot yet tell apart?
+
+**Who spotted the occasion?** To establish what happened, recover who chose what to keep, what the recipient actually received and who started the check. A service may already have picked out just the cases worth reopening. Find out what the recipient still had to decide and what they did with the reply (C.44 §4.6). If the recipient meant to return, distinguish noticing the occasion from recalling what to check (A.15.8 §4.2.1).
 
 #### A.6.3.CSC:4.6 - Neighboring-pattern boundaries
 

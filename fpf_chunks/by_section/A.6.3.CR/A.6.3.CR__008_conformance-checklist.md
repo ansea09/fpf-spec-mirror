@@ -6,14 +6,15 @@ section_id: "A.6.3.CR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__008_conformance-checklist.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:7 — Conformance Checklist"
-line_start: 20417
-line_end: 20435
+line_start: 20604
+line_end: 20622
 dependencies:
   - "A.15"
+  - "A.3.2.DE"
   - "A.6.2"
   - "A.6.3"
   - "A.6.3.CSC"
@@ -21,6 +22,7 @@ dependencies:
   - "A.6.4"
   - "A.7"
   - "B.5.2"
+  - "C.40"
   - "E.10"
   - "E.10.D2"
   - "E.17"
@@ -45,7 +47,7 @@ keywords:
 5. **CC-CR-5 — Correspondence witness is named where needed.**
    If correspondence-mediated, identify the relations and supporting claims; use `CorrespondenceModelRef` when their describing episteme must be cited.
 6. **CC-CR-6 — Local conservativity witness remains satisfied.**
-   The reviewed case does not silently widen modality, remove caveats, raise reliability assessment, add an F.9 Bridge or bounded-use suitability claim, establish current reliance or authorization, claim that receiving use occurred, or collapse declared alternatives beyond stated loss notes.
+   The reviewed case does not silently widen modality, remove caveats, raise reliability assessment, add an F.9 Bridge or bounded-use suitability claim, establish current reliance or authorization, claim that receiving use occurred, or conceal alternatives the reader needs. Where the reader must be able to revise the method, check the proposed change under each arrangement the rewrite leaves possible (§4.4.a).
 7. **CC-CR-7 — A missing condition, preservation defect, or changed claim is explicit on failure.**
    If the case fails a check, name the missing source or condition, the repairable preservation defect, or the changed claim. Repair and recheck within CR when the intended restatement can be restored. For a different claim or use, name the pattern to use next (`ExplanationFaithfulnessProfile`, `RepresentationTransition`, `A.6.4`, `B.5.2`, or another applicable pattern).
 8. **CC-CR-8 — Working-model first remains intact.**

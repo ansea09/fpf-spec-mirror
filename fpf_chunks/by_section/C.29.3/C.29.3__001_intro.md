@@ -6,12 +6,12 @@ section_id: "C.29.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__001_intro.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:intro — Intro"
-line_start: 76333
-line_end: 76338
+line_start: 76670
+line_end: 76675
 dependencies:
   - "A.3.3"
   - "A.6.1"

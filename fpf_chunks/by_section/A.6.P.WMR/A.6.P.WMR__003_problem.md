@@ -6,17 +6,19 @@ section_id: "A.6.P.WMR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__003_problem.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:2 — Problem"
-line_start: 22934
-line_end: 22939
+line_start: 23132
+line_end: 23137
 dependencies:
+  - "A.15"
   - "A.15.1"
   - "A.15.1-A.15.3"
   - "A.15.2"
   - "A.15.3"
+  - "A.15.9"
   - "A.15.PROD"
   - "A.3.1"
   - "A.3.2"

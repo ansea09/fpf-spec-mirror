@@ -6,12 +6,12 @@ section_id: "A.2.6:9"
 section_title: "Scope Terminology"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__010_scope-terminology.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:9 — Scope Terminology"
-line_start: 7904
-line_end: 7915
+line_start: 7938
+line_end: 7949
 dependencies:
   - "A.1.1"
   - "A.15.1"

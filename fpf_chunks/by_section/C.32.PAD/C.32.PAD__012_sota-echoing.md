@@ -6,12 +6,12 @@ section_id: "C.32.PAD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__012_sota-echoing.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:11 — SoTA-Echoing"
-line_start: 86994
-line_end: 87011
+line_start: 87365
+line_end: 87382
 dependencies:
   - "A.1.STM"
   - "A.10"

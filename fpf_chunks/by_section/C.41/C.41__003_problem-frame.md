@@ -6,12 +6,12 @@ section_id: "C.41:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__003_problem-frame.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:1 — Problem frame"
-line_start: 98190
-line_end: 98197
+line_start: 98597
+line_end: 98604
 dependencies:
   - "A.3.1"
   - "A.3.2"

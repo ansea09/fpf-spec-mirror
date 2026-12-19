@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SPR.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
-line_start: 38279
-line_end: 38531
+line_start: 38485
+line_end: 38737
 dependencies:
   - "A.10"
   - "A.16"

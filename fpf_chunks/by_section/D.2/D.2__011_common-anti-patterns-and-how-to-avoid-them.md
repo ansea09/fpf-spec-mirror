@@ -6,12 +6,12 @@ section_id: "D.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 101541
-line_end: 101549
+line_start: 101948
+line_end: 101956
 dependencies:
   - "A.1"
   - "A.15"

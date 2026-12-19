@@ -6,12 +6,12 @@ section_id: "C.29.PO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__003_problem.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:2 — Problem"
-line_start: 76931
-line_end: 76934
+line_start: 77268
+line_end: 77271
 dependencies:
   - "A.18"
   - "A.19"

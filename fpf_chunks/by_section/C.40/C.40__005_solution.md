@@ -6,12 +6,12 @@ section_id: "C.40:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:4 — Solution"
-line_start: 93668
-line_end: 94230
+line_start: 94041
+line_end: 94634
 dependencies:
   - "C.11"
   - "C.18"
@@ -45,9 +45,9 @@ Preserve the permissions, confidentiality limits, means and participant capabili
 
 When a single present winner is eliminating other worthwhile possibilities, section 4.12 develops the choice of useful differences, local comparison, renewed variation and use of the retained material. It also explains when changed observations require rebuilding that collection. A small sufficient set remains a valid result.
 
-**What could a later search do with this attempt?** Work back from a possible change in what counts as a good result. To check a former winner again, its design and the observations may suffice. To reverse a rejection, recover a rejected candidate or the means to generate it again, together with the grounds for the rejection. To pursue what could have followed that candidate, return to the point where selection stopped its development. Restore the starting material, permitted changes and means of examination needed there. Descendants that nobody generated cannot be recovered by sorting the archive. Continuing from that point tests a possibility today. It cannot tell you which descendant an earlier investigator would have chosen.
+**What could a later search do with this attempt?** Work back from a possible change in what counts as a good result. To check a former winner again, its design and the observations may suffice. To reconsider a rejection, check its grounds against what the records establish. For a fresh trial of that design, recover the candidate or the means to generate it again. To pursue what could have followed that candidate, return to the point where selection stopped its development. Restore the starting material, permitted changes and means of examination needed there. Descendants that nobody generated cannot be recovered by sorting the archive. Continuing from that point tests a possibility today. It cannot tell you which descendant an earlier investigator would have chosen.
 
-Start with the requirement that changed. Which earlier reasons for rejection still hold? Which can you test again with the observations you kept? If a test now asks for a property you never measured, decide whether to measure it on an old candidate or make another attempt. Without a record of the former rejection, a new run can establish what you can do now and still leave open what stopped the earlier search.
+Start with the changed requirement. Which grounds for rejection still hold? Can you apply the new test to the observations you kept (A.6.0:4.10.1)? If it needs an unmeasured property, can you examine the old candidate or must you make another? A new run may still leave open what stopped the earlier search.
 
 A rejection can also tell you how to generate a different family. Which decisions had to agree in every design you could generate? Could you vary them separately while retaining every requirement? Use B.5.QD.CF:4.3 when several conflicts involve the same decisions. Check whether the record that proves the rejection still lets you work out where a change could help (C.39.RO:4.6). Trace the first new proposal back to what its developer received. Did the earlier work supply the new rule, an answer for one case or the observations from which to devise the rule? See C.39:5.3 for an example.
 
@@ -95,7 +95,38 @@ Inspect the installed rules or try the heavy order at each step separately. Test
 
 **Change what one participant can tell.** For instance, send the load with the drawing. The checker can then require the high rating for heavy loads alone. Or suppose a service compares the order with the batch. Before the generator decides whether to offer the drawing, the service reliably tells it whether the fittings meet the load. The generator can suppress just the forbidden case without receiving the rating itself. The checker can now accept either rating. An answer that arrives after both decisions leaves the original difficulty intact. Check all four cases with the new arrangement.
 
-**Back to the handover.** Who can obtain the missing input in time? Who can revise each rule and try it out? To establish where the revised tool was used, follow it from the work that produced it to the work that used it (E.18.NET:4.7). To show how the revision changes the outcome, compare the old and new procedures on a case where their decisions differ. Which change did the recipient devise? Look at the first proposal and what the recipient had seen by then. A supplier who identified both refusals may already have made the choice you wanted the recipient to learn.
+**Can we move a check while proposals are on their way?** For example, a generator takes over the estimator’s check for unapproved joints. Both switch at noon. A drawing with just that fault clears the old generator before noon and reaches the new estimator afterwards. Both let it through. Either complete procedure would have stopped it.
+
+**Follow one proposal.** Several may be in progress together. Hold fixed which cases must pass and which must fail. Each step decides from its own rule and inputs fixed for that case. Suppose both complete procedures work. A required case passes every step either way. For a forbidden one, mark every step that would reject it under the old rules and every step that would reject it under the new ones. Any step in both sets keeps it out. Otherwise it gets through exactly when it meets the **new** rule at every former stop and the **old** rule at every new stop.
+
+For two steps, let the generator switch at `a` and the checker at `b`. Each uses its new rule from then on. On one clock mark when each step commits to a rule for this proposal, at `t` and `t + d` respectively. Include any wait before dispatch if the generator has already made its choice. For a forbidden case with no continuing stop there are just two ways through.
+
+* **The generator takes over a refusal.** The proposal gets through if `t < a` and `t + d ≥ b`. To cover every `t`, keep the old check until at least `a + d`.
+* **The checker takes over a refusal.** Now the gap requires `t ≥ a` and `t + d < b`. Start the new check by `a + d`.
+
+Suppose both groups occur and each case can arise with each of its possible delays at any time. Take the longest delay `D` in the first group and the shortest `m` in the second, using the supremum and infimum for unattained limits. One switch at each step works exactly when `D ≤ b − a ≤ m`. For one group use only its bound. Conservative bounds can establish safety. A conflict between loose bounds leaves the question open. For scheduled work, test the two gaps directly.
+
+For example, if `D = 3` hours and `m = 1` hour, start the new check within an hour of the generator’s switch and keep the old one for at least three hours. In general, let the generator switch once. If the checker can freely choose when to start the new check and retire the old one, run both and refuse on either ground without changing which delays are possible when, the least overlap for finite bounds is `max(0, D − m)`. Both bounds are necessary. When `D > m`, start at `a + m` and retire at `a + D`. Otherwise switch once. Alternatively, match the check to the rule used for each proposal. Retire the old check when no proposal can still need it, including resubmissions.
+
+**For a longer sequence,** take one forbidden case. Write `O` for the steps that would reject it under the old rules and `N` for those that would reject it under the new ones. If step `i` switches at `aᵢ` and would choose its rule at `t + dᵢ` on a run starting at `t`, the proposal slips through exactly when
+
+`maxᵢ∈O(aᵢ − dᵢ) ≤ t < minⱼ∈N(aⱼ − dⱼ)`.
+
+Each former stop gives a lower bound on `t` and each new stop gives a strict upper bound. Include steps the proposal would reach if allowed through. Use delays that can occur together on that run. A single step in both sets makes the interval empty.
+
+**What else must survive the change?** For example, the estimator still rejects drawings with an unapproved joint. Only the duty to keep a copy of each submission moves from the estimator to the generator. With the old generator and the new estimator the drawing is rejected and lost. Apply the first bound to the times they choose their copying rules. It tells the estimator when to stop making new copies. Check access to earlier ones separately.
+
+**Can we count submissions from the copies?** Suppose each submission arrives once. The new generator and old estimator both keep it. Exactly one copy by timing alone requires avoiding both mixtures. If every delay can occur at every `t`, we need `b − a = d` for every delay. With varying delays, prevent losses first. Given full coverage, add the two archives’ counts of distinct submissions and subtract the number common to both (A.9). To check whether each order has a suitable drawing, compare the union of the lists of orders with confirmed matches against the original list. Duplicates leave that union unchanged.
+
+**Will at least one alternative get through?** Suppose either of two drawings will do. The old generator offers both and the estimator accepts only the first. The new generator offers only the second and the new estimator accepts either. The new generator paired with the old estimator leaves the job without a drawing. In general, can the timings that stop each alternative occur together? With independently variable timings, a guarantee requires one drawing that always gets through. Otherwise combine one failure for each. With a shared schedule, different drawings may cover different times.
+
+**Would the old trials still rule out this design?** Who chose the requirement and who supplied the expected answers? If the checker took them from the design itself, agreement alone cannot establish compliance. When a requirement changes, follow its uses to the decisions that relied on it (A.10.1:4.4–4.5).
+
+Hold the trials and actual answers fixed. A trial passes exactly when its answer matches the expected one. Start with two counts. The first list contains the `x` former failures. The second contains the `y` trials whose expected answers changed. A failure outside the second list persists. A former pass on the second list now fails. Trials outside both lists still pass. If every trial must pass, unequal counts already rule the design out. At least `|x − y|` trials are on just one list. Equal counts can hide different lists.
+
+**Still need a count?** Ask how many trials appear on both lists. Call that number `r`. If the actual, old expected and new expected answers can only be yes or no, all `r` now pass. That leaves `x + y − 2r` failures. With more possible answers, a former failure might still fail. Ask the holder of the results how many of those `r` now match. If `s` do, the failure count is `(x − r) + (y − r) + (r − s) = x + y − r − s`. To locate the failures, identify the trials on just one list and the common ones that still fail.
+
+**What must the next developer recover?** If the surviving records allow different decisions, seek the comparison that would settle the choice (A.6.0:4.10.1). If you cannot obtain it, repeat only trials whose outcomes could still affect present acceptance. A new run alone cannot tell you what happened earlier. If the generator now suppresses the proposal, who can recover it and the grounds for rejection? Who can change the rules and try again in time? Trace the revised tool into use (E.18.NET:4.7). Compare the procedures where their decisions differ. Inspect the recipient’s first proposed change and what they had seen by then. In the heavy-load example, a supplier who located both refusals may already have made the choice the recipient was to learn.
 
 ##### C.40:4.2.2 - Can the order of arrival hide every revealing trial?
 

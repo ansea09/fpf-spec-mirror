@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "67309ac30d90ed0d9e525a61580df609ea57032f"
+commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 21492
-line_end: 21723
+line_start: 21687
+line_end: 21914
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -43,28 +43,16 @@ keywords:
 
 ### A.6.3.NAR:4 - Solution
 
-For authorship, develop the account the reader needs. For assessment or repair, start with the supplied narrative and compare it with the source for its intended use. Retain choices that work and revisit the ones that leave the warranted conclusion or its grounds unavailable.
+Build the account from the reader’s question. To assess or repair an existing account, follow the same questions with the text and its sources side by side. Keep what works. Use the answers as a short narrative note only where readers need them to use the account or avoid a likely misreading.
 
-1. Name the reader or listener and the practical use: what must become understandable, reconstructible, predictable, or discussable.
-2. Point to the source material and select only the structures needed for that use. Say why those structures matter.
-3. State temporal posture or mediation only when it changes the ordering or the trust boundary.
-4. Choose an ordering and connective account: event, causal, discovery, didactic, tension, traversal, or another explicit rule.
-5. Develop the narrative until the reader can follow the path from the problem through the selected structure to the promised conclusion. A short account can do this when the needed connections are already apparent. For technical prose, use F.19 for plain-language repair. Use C.39:4.3.5 to track structural coordinates in reasoning and §4.3.1 to signal where the reader needs to change what they follow.
-6. Compare the draft back to the source material. Record what it preserves and foregrounds, what it omits or weakens, and which connective or interpretive statements are not source claims.
-7. State the supported narrative use. When omitted structure or a changed question requires return, identify the source to restore or the stronger claim-specific question and its governing pattern. Any excluded use follows F.19:4's full guard test.
-
-Use this compact note when it helps make the source-to-narrative comparison inspectable; otherwise keep the needed information in the narrative and its source references. Include only entries that affect use or block a locally grounded overread:
-
-| Narrative note entry | Practical question |
+| What to decide | How to develop or check the account |
 | --- | --- |
-| Reader/listener and use | Who needs the narrative, and what should it enable? |
-| Source material | What page, episteme, graph, model, record, or source pack will the author return to? |
-| Selected structures and rationale | Which selected source structures matter, and why these? |
-| Ordering and connective account | Why does this path help the reader, and which links are explanatory additions rather than source claims? |
-| Preserved and foregrounded | What can the reader still recover, and what receives extra attention? |
-| Omitted, weakened, or unsupported | What is deferred, lost, rearranged, or newly suggested without source support? |
-| Use boundary | What use does this narrative support, and within which limits? |
-| Return or stronger question | When must the reader restore source material, or what stronger claim-specific question must be answered before the use continues? |
+| Reader or listener and use | What should they understand, reconstruct, predict, discuss or do? |
+| Source material and selected structures | Locate the claims. Which relations must readers recover, and why? Give the time perspective or mediation when it affects order or reliance. |
+| Ordering and connections | Will you follow events, causes, discovery, learning, tension, a traversal or another order (§4.3)? Which links come from the source? Which ones will you add to explain it? |
+| Telling | Write from the problem through the selected structure to the conclusion. Track the reasoning (C.39:4.3.5), signal changes where needed (§4.3.1) and apply F.19 to technical prose. |
+| Preservation and loss | Compare with the source. What can readers still recover? What did you foreground, rearrange, defer, omit or weaken? Which additions lack support? |
+| Use and return | What can readers do on those grounds? Where should they return for an omitted relation or a changed question? Identify the method for any stronger claim. Apply F.19:4 in full to a proposed exclusion. |
 
 #### A.6.3.NAR:4.0.1 - Exact construction branch
 
@@ -122,7 +110,7 @@ StructureToNarrativeRenderingCase:
 
 `selectedSourceStructureRefs` identifies the selected structures. A PatternID mentioned in `sourceStructureSelectionRationale` or surrounding prose only locates the content used to recognize or test them; it is not another structure reference. Include `sourceStructureDefinitionClaimEpistemeRefs` or `sourceStructureConstraintClaimEpistemeRefs` only when the identity of one or more definition or constraint claims changes reconstruction, comparison, dispute, or reliance. Both lists may be present and each resolves only to claim-bearing C.2.1 epistemes of the named kind.
 
-Resolve `X` and `Y` to their C.2.1 identities and use this record only for the construction account. When production history matters, use the Work and performer entries for each contribution in question. An editor may choose the facts and order and another participant may compose the account. Identify joint Work when the performance history supports it. For each claimed Work, recover its performers’ A.13 grounds and admit the occurrence under A.15.1. Add F.6 for each assignment-bound attribution used.
+Resolve `X` and `Y` to their C.2.1 identities. This record describes the construction alone. For production history, use the Work and performer entries for each contribution (§4.3.1). Identify joint Work where the history supports it. For each claimed Work recover its performers’ A.13 grounds, admit the occurrence under A.15.1 and use F.6 for any attribution tied to an assignment.
 
 Include `readerInterestOrUseHypothesis` only when an assumption about the reader affects selection or ordering; retain it as a hypothesis. Include each optional System, system-role-kind, or assignment reference only when its referent and direct claim obtain independently.
 
@@ -197,13 +185,15 @@ If the source material only changes carrier form, file format, export layout, OC
 
 ##### A.6.3.NAR:4.3.1 - Show where the reader needs to change what they follow
 
-Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). Recover the trajectory of the reasoning and decide which shifts need marking. Now choose an order of presentation. What could the reader carry over from the preceding sentence that no longer applies? Mark the shift before the first affected operation or inference and show where the new reading ends. Look back for an earlier step that could discard a distinction needed here. If there is one, show what to keep at that step. A change of branch can call for a return to earlier assumptions. A change of relation can call for new evidence about the very same participants. If another telling, a formal record or an image would show the same structure, [compare what each lets you reconstruct](https://fpf.tools/A.6.3.RT.OE:4.3.1). A more conspicuous signal may help the reader use information already present. A missing observation calls for a source.
+Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5). Recover the reasoning before choosing the order of presentation. What might the reader carry over that no longer applies? Mark the shift before the first affected operation or inference and show where the new reading ends. Look back for an earlier step that could erase a needed distinction. Show what to keep there. On changing branches, check which assumptions to restore. A new relation between the same participants may need new evidence. For another telling, record or image, [compare what each lets you reconstruct](https://fpf.tools/A.6.3.RT.OE:4.3.1). A cue can draw attention to a fact. A missing observation calls for a source.
 
-**Which earlier result do I need here? What connects it to this question? Where else will I need it?** Ask these questions when writing for yourself as well as for another reader. For example, you may be following a component through an assembly, the effects of a change through a network and the grounds for a decision through an argument. The reader needs to know when the question changes, even within a sentence.
+**Which earlier result do I need here? What connects it to this question? Where else will I need it?** Ask this even in a note to yourself. For example, you may be following a component through an assembly, an effect through a network or a premise through an argument. Even within a sentence, mark a change of question a reader might miss. When a sentence supplies a useful fact and invites you to follow another relation, keep the fact and try omitting just the turn. Where would you miss it?
 
 **Work back from the choice, conclusion or method you want the reader to recover.** Try connecting the same statements differently. Could the result refer to another part, another date or another alternative? Would you arrive at a different conclusion or reach the same conclusion by a different route? If the route matters, show which operation makes the difference. Look for what settles that difference. It may be the identity of an object across two accounts, a correspondence between different objects, a rule for combining effects or a fact still to be obtained. If the work permits several alternatives, show who can choose among them.
 
-**Follow the connection in use.** Start from the result you just needed. What other question could get a different answer if the result changed? At each use check what follows there and how the reader can tell. A premise shared by two conclusions can settle one and leave the other waiting for a second premise. For several pending questions see C.39.QR:4.6.
+**Follow the connection in use.** If this result changed, which other answers could change? At each use, what follows here and how can the reader tell? A shared premise can settle one question and leave another waiting for a second premise. For several open questions use C.39.QR:4.6.
+
+**Who chose the route?** Look at what each participant received before writing, generating or reading the account. Who set the rule for selecting or ordering material? Who applied it? Where did the result enter the next operation? For an assertion about actual work, try to account for the same words with the choice made elsewhere. Seek evidence at the point where those histories differ (A.15:4).
 
 | What the reader has to do | What to make recoverable at the transition |
 | --- | --- |
@@ -238,11 +228,17 @@ Return to separate access. This time the report omits the file list. Only the an
 
 Suppose instead that the custodian can already check the terms of the survey agreement. The list first matters when the custodian matches the files to the agreement. Now write “The custodian can check the agreement right away. To approve release, the custodian also needs to confirm that the agreement covers every file on the analyst’s list.” Requiring the list at the start would exclude work the custodian could do while the analyst prepares it.
 
-Now suppose a correction changes the data used for one estimate. Which calculations used the affected values? Which approvals extend to the corrected version? The first question follows a dependency, the second the scope of an approval. Identify the version used for each calculation. Before releasing the corrected report with its data, find out whether both approvals cover that combination. Who can tell if they do? If each reviewer knows only their own decision, show how the person releasing the report can obtain both decisions in time and match them to the proposed release.
+Now change the data for one estimate. Which calculations used the changed values? Which approvals cover the corrected release? The first question concerns dependence, the second the scope of an approval. Trace each calculation to the version of its inputs and each approval to the combination of report and data it covers. If each reviewer knows only their own decision, how can the publisher get both in time and match them to that combination?
 
-**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and where each activity first needs it. Check separately what the activities would need at the same time. If a choice depends on several contributions, show how the participant making it can tell that they apply together. Give each restriction where it affects the choice.
+**Return to the general operation.** Which order did you observe? Which orders does the agreement allow? Which can the participants carry out? For each handover, identify when the result can reach the recipient and where each activity first needs it. Check what the activities need simultaneously. When a choice uses several results, show how the participant can tell they apply together. Place each restriction where it affects the choice.
 
-**Test what the account lets you infer.** Change the order of explanation while keeping the same information available at each choice. Can the reader still recover what is possible and who chooses? Keep the order and change one consequential connection. Give the reader the changed fact when it would become available in the work. Can the reader now revise each affected conclusion and keep the others? If disclosing information earlier changes a decision, the disclosure itself is part of the method to examine. In an exercise, preserve the learner's chance to discover a connection before showing it.
+**Can the reader revise the order?** If a restriction can change separately, keep its grounds even when it follows from the others. Listing all the old possibilities can still hide a reason.
+
+For example, replace the earlier agreement with either of two others governing three distinct milestones. Both require the analyst’s approval before the custodian’s and the custodian’s before publication. Only the second has a separate clause requiring the analyst’s approval for publication. The sole order under either is analyst, custodian, publication. Now withdraw just the rule that the analyst must approve before the custodian. Would the agreement now permit publication to follow the custodian’s approval while the analyst is still working? Under the first, yes. Under the second, the separate clause still applies.
+
+**Back to the general case.** Try an order newly in question. Which requirements would have ruled it out? Which still apply? Look for a reason even where another once sufficed. To prepare for several possible withdrawals, use C.29.1 §4.4.2. Check physical feasibility separately.
+
+**Test the telling.** Change the presentation order without changing what is available at each choice. Can the reader still tell who can choose what? Now keep the order and change one relation, revealing the new fact when it would become available. Can the reader revise just the affected conclusions? Earlier disclosure can change the method itself. In an exercise, give learners their turn before revealing the connection they are to discover.
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 
