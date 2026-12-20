@@ -6,7 +6,7 @@ section_id: "A.2.8:11"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__014_rationale.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:11 — Rationale"

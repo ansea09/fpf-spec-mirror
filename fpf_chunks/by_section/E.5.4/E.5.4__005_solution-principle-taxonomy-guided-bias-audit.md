@@ -6,12 +6,12 @@ section_id: "E.5.4:4"
 section_title: "Solution — Principle‑Taxonomy‑Guided Bias Audit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__005_solution-principle-taxonomy-guided-bias-audit.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:4 — Solution — Principle‑Taxonomy‑Guided Bias Audit"
-line_start: 107319
-line_end: 107330
+line_start: 107557
+line_end: 107568
 dependencies:
   - "E.3"
   - "E.5"

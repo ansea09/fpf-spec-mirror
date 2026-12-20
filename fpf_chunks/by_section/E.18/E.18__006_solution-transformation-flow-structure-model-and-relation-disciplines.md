@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 122611
-line_end: 122997
+line_start: 122849
+line_end: 123235
 dependencies:
   - "A.15.1"
   - "A.15.PROD"

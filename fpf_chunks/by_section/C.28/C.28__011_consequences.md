@@ -6,12 +6,12 @@ section_id: "C.28:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__011_consequences.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:9 — Consequences"
-line_start: 72937
-line_end: 72940
+line_start: 72975
+line_end: 72978
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,11 +45,12 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:9 - Consequences
 
-The pattern makes unsupported causal claims easier to lower while keeping ordinary triage cheap. Consequential claims become replayable across question, support components, threats, limits, and source window. The cost is additional specialist work only where a stronger causal statement or downstream decision depends on it.
+A quick review may close with one sentence. Stronger uses pay for recovering the question, components, threats, limits and source window.
 

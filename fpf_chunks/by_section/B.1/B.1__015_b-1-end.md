@@ -6,7 +6,7 @@ section_id: "B.1:End"
 section_title: "B.1:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__015_b-1-end.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:End — B.1:End"

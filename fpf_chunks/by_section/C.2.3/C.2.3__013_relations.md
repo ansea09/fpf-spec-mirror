@@ -6,12 +6,12 @@ section_id: "C.2.3:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__013_relations.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:12 — Relations"
-line_start: 56910
-line_end: 56917
+line_start: 56938
+line_end: 56945
 dependencies:
   - "A.16"
   - "A.18"

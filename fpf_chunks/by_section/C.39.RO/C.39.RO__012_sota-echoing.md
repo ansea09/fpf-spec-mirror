@@ -6,12 +6,12 @@ section_id: "C.39.RO:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__012_sota-echoing.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:11 — SoTA-Echoing"
-line_start: 91763
-line_end: 91780
+line_start: 91919
+line_end: 91936
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -32,7 +32,7 @@ For the timing case, compare carrying the earlier 42.5-millisecond correction wi
 
 Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
 
-For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each stretch with no common setting specifies an interval of gaps. For offsets, each incompatible pair already does so. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
+For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). After joining positions that must stay together, each incompatible stretch of blocks requires a switch in the interval of gaps it spans. Choose the last allowed gap of the first interval to end. With unrestricted shifts the two extreme offsets detect a conflict without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
 
 Section 4.6 applies the bipartite cover theorem of Harary, Hsu and Miller, [*The biparticity of a graph*](https://doi.org/10.1002/jgt.3190010208) (1977). Each extra procedure separates the pairs across one cut. The colours distinguish what must be kept apart as in C.29.1:4.4. Here reading a bit position down the table prescribes a construction. With a restricted catalogue, check whether the permitted columns can attain the bound (§4.6).
 

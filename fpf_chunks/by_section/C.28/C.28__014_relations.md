@@ -6,12 +6,12 @@ section_id: "C.28:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__014_relations.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:12 — Relations"
-line_start: 72962
-line_end: 72982
+line_start: 72998
+line_end: 73018
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,6 +45,7 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---

@@ -6,12 +6,12 @@ section_id: "C.28:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__012_rationale.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:10 — Rationale"
-line_start: 72941
-line_end: 72945
+line_start: 72979
+line_end: 72983
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,12 +45,13 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:10 - Rationale
 
-Temporal change, a higher metric, a convincing graph, or a plausible simulator can all be useful without supporting a causal effect. Conversely, observational data can support a causal estimate when an explicit identification result closes the inferential gap. C.28 therefore separates the question from the components that support it and separates that evidential conclusion from downstream authority.
+Temporal change, a better metric, a persuasive graph or simulation may leave the effect open. Observations can suffice with a valid identification argument. Neither result decides who may act.
 
 

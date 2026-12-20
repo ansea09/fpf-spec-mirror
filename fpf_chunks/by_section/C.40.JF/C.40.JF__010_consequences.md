@@ -6,12 +6,12 @@ section_id: "C.40.JF:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__010_consequences.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:9 — Consequences"
-line_start: 96725
-line_end: 96730
+line_start: 96963
+line_end: 96968
 dependencies:
   - "A.10"
   - "A.15.9"

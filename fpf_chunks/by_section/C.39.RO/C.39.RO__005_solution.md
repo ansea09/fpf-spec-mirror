@@ -6,12 +6,12 @@ section_id: "C.39.RO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__005_solution.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:4 — Solution"
-line_start: 91563
-line_end: 91652
+line_start: 91717
+line_end: 91810
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -80,13 +80,17 @@ A worked changed case can expose a defect in the proposed operation. The scope o
 
 ##### C.39.RO:4.5.1 - How often must we change a setting?
 
-Suppose one setting fails for a whole sequence. Can we reuse the operation on consecutive parts? For each position find the settings that work there. Plan from a known finite sequence. Each gap permits any change, the initial setting is free and a change affects neither later requirements nor the ability to switch again.
+For each position in a known finite sequence find the settings that work there and that you can actually use. Suppose the initial choice is free. At specified gaps you can switch freely, with no effect on later requirements or means of switching.
 
-Keep extending a group while some setting works throughout. When the next position would leave none, choose a common setting for the group and start again at that position. Finish the last group the same way. An empty set at a single position defeats even separate settings.
+**Where must the setting stay fixed?** Join positions across every forbidden gap. For each resulting block, keep the settings that work throughout it. An empty intersection rules out the plan. Any choice from the intersection works at every position in the block. Thus replacing blocks by single positions preserves both feasibility and the number of switches.
 
-**Why the fewest changes?** From the first position of each group to the first position that would not fit, at least one change is necessary. The next such stretch starts at that position or later. The stretches share no gaps. Each division therefore meets a separate requirement. Other placements may work.
+For example, the allowed settings are {a}, {a, b}, {b}. Only the first gap permits a change. Keeping a as long as possible would leave no way to reach b. Joining the last two positions first gives a, b, b.
 
-For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. All three together require one change. Use B twice, then A. For timing offsets (§5.1), intersect the intervals of acceptable shifts. For search weights (C.40 §4.8.3), check that the intersection of the winning intervals contains an allowed weight.
+**Back to the sequence.** Keep extending a group by whole blocks while some setting works throughout. When the next block would leave none, choose a common setting for the group and start again at that block. Finish the last group the same way.
+
+**Why the fewest changes?** From the first block of a group through the first block that would not fit, at least one switch is necessary. Successive stretches share no available gap. Each switch therefore meets a separate requirement. Other placements may work.
+
+For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. With the second gap available, use B, B, A. With only the first, use A, C, C. With neither, no setting works throughout. For timing offsets (§5.1) or search weights (C.40 §4.8.3), keep the tightest bounds and check for an available value between them, respecting any excluded endpoint.
 
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 

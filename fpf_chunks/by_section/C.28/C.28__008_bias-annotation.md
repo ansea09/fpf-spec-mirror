@@ -6,12 +6,12 @@ section_id: "C.28:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__008_bias-annotation.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:6 — Bias-Annotation"
-line_start: 72884
-line_end: 72898
+line_start: 72931
+line_end: 72936
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,22 +45,14 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:6 - Bias-Annotation
 
-Watch for these errors:
-
-- using causal terminology as a substitute for support;
-- presenting simulation as realized or interventional evidence;
-- using a metric proxy in place of assessing the causal claim;
-- treating a graph as sufficient support;
-- treating feasibility as performed work;
-- presenting data as the output of a particular sampling run without connecting them to that run;
-- substituting a support label for its basis;
-- reducing a causal benchmark to one score despite material differences in its comparisons.
+Watch for causal words, proxies, graphs or labels standing in for grounds. Check traces claimed as observations, feasibility claimed as execution, data attributed to a run without a link, or one score hiding differences between comparisons.
 
 Recover the question, support components, live threats, supported statement, unsupported statement, and reopen condition in the shortest form that remains replayable.
 

@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 74523
-line_end: 75012
+line_start: 74531
+line_end: 75055
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -29,17 +29,9 @@ The arrows show dependencies. An existing map or proof can supply several steps.
 
 #### C.29.1:4.1 - Recover the result and the direction in which it will be used
 
-Start with the receiving question. Say what is to be determined and what difference the answer makes: whether another reservation is allowed, the cost of a chosen route, the least possible route cost, or a temperature bound at a specified time. These questions can concern the same objects and require different retained information.
+What difference will the answer make? A route’s cost and the least possible cost concern the same network but can require different information. To reserve another item you may need only to know whether it is allowed. A temperature bound needs a time.
 
-Recover the source result together with the ingredients that produced it:
-
-- the allowed inputs and the meaning of their quantities;
-- the operations or relations used in the inference;
-- the premises and operation conditions on which the conclusion depends.
-
-Use an existing derivation when these ingredients are available. If an explanation gives only a final formula, recover the missing construction or argument through B.5:4.2 and B.5:4.3. The transfer comparison begins once the required source step is clear enough to reproduce.
-
-Then name the direction of use. There are several common possibilities.
+Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Can you reproduce the relevant step? Use the existing derivation or recover what a final formula omits (B.5:4.2–4.3). Choose the direction of transfer.
 
 | Intended use | Correspondence to establish |
 |---|---|
@@ -48,21 +40,19 @@ Then name the direction of use. There are several common possibilities.
 | Choose a receiving solution and carry it back as an action | The selected receiving solution has an allowed source counterpart, and the returned counterpart has the claimed properties. |
 | Transfer a theorem to an entire receiving domain | The theorem's premises and inference steps survive, and the domain claimed in the conclusion is covered. |
 
-The last two uses are stronger than mapping source cases forward. Keeping the direction explicit prevents an answer about a relaxed problem from becoming an unsupported action recommendation.
+The last two uses require more than mapping source cases forward. A relaxation can give a bound even when its solution cannot be carried back (§4.5).
 
 #### C.29.1:4.2 - Construct the correspondence from the required distinctions
 
-Choose a source domain X and a receiving domain Y. Construct a map F from the allowed source cases to their receiving representations. Explain its action in the working terms before relying on its notation: F(n,r) = n − r retains available stock and forgets the separate totals; a route endpoint summary forgets which route was taken.
+What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. For example, F(n,r) = n − r retains available stock and forgets the separate totals. A route endpoint can hide which route was taken.
 
-A correspondence can use several maps. An operation may take one kind of input and return another, so its input map and output map can differ. For an operation with several inputs, establish which tuples are allowed in the source. If inputs describe constituents of one whole, ask what makes them parts of the same admissible arrangement. Map those combinations into the receiving account. Taking all combinations of the separate summaries can introduce arrangements with no source counterpart. A guarantee proved on this larger set holds on the represented subset when the property carries back. To return a feasible arrangement, recover one compatible source combination with the required properties. Where the intended account relates one case to several possible representations, use that relation explicitly. Selecting one representation for each source case defines another construction; establish that the selection supports the intended conclusion.
+Calculate F on source cases. Which ones merge? Try expressing the receiving operation with what remains. Does an omitted quantity cancel? Would a comparison or difference suffice? When changing the quantity changes the answer under the same summary, use §4.4.
 
-Construct the correspondence by asking what the receiving question needs. Identify a candidate variable, relation or operation that carries that information. Compute its value on source cases. Determine which cases it combines. Try to express the receiving operation using only what remains. If an omitted quantity still appears in the expression, see whether it cancels. If changing it can change the result while the summary stays the same, find which cases you need to distinguish (§4.4). You may be able to retain a comparison or a difference in place of the quantity itself.
+* **Several inputs.** Map combinations that can occur together. Separate summaries can admit incompatible parts of a whole. A guarantee on that larger set covers the represented subset if the property carries back. For a feasible arrangement recover one compatible source combination with the required properties.
+* **Several representations per case.** Use the relation explicitly. Selecting one per case needs its own justification. For a coordinate change, construct the inverse if the receiver needs the complete source state.
+* **Where the map applies.** Check for a zero divisor, a sign choice at a square root or a route requiring a particular history. A receiving value outside F(X) needs further grounds before you treat it as possible in the source.
 
-For a change of coordinates, construct the inverse when the receiver needs the complete source state. For a summary, identify the source cases compatible with each receiving value. It can give the exact answer to one question while leaving other properties open. Moving from a part to its whole changes what the account describes. To compare levels of abstraction of models, fix the question and interpretation and compare the possibilities each model admits for it (B.5.MR). For the transfer of a particular conclusion, establish the direction and the property it uses.
-
-Keep the domain visible. A division requires a nonzero denominator; a square-root substitution may impose a sign choice; a route may exist only for certain endpoints or histories. A map justified on one part of X supports conclusions on that part. A receiving value outside F(X), the set of represented source cases, needs a further argument before it is used as a source possibility.
-
-The first result of this step is a usable correspondence with an explained meaning. It may be a formula, a small table, a diagram, or an already defined mathematical map. Its form follows the work.
+Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For a conclusion, preserve the property it uses in the required direction. Give the correspondence as a formula, table, diagram or familiar map.
 
 #### C.29.1:4.3 - Compare performing and representing in both orders
 
@@ -77,17 +67,15 @@ With input map F and output map G, the exact comparison is:
 G(U(x)) = V(F(x)).
 ~~~
 
-Read this as an equality of the outcomes relevant to the question. The letters can denote numbers, states, paths or other mathematical objects. For a state update with the same representation before and after, G is F. Use different maps when input and output representations differ.
+Compare the outcomes the question uses, whether numbers, states or paths. When the same representation serves before and after a state update, G is F. Inputs and outputs of different kinds can need different maps.
 
-Derive the equality from the definitions or use an applicable preservation theorem. Numerical examples can discover an error or make the relation understandable. For a general claim, establish the comparison throughout its declared domain. Exhaustive enumeration can establish a claim about a specified finite domain when every permitted case has been included.
+Derive the equality from definitions or a preservation theorem over the claimed domain. Examples can expose an error. Exhaustion can prove the finite case if every permitted input is covered.
 
-Also compare where each operation is available. For a forward representation of a source operation, every source step used by the claim has a defined receiving counterpart. If the receiving account is to decide whether a source step is allowed, its answer agrees with the source condition for the represented case. If a receiving action is to be returned to the source, construct an allowed source action with the required outcome.
+**Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
-An equality on inputs where both sides happen to be defined leaves those availability questions open. This matters in reservations and in routes with restricted continuations.
+For a sequence, compose the equalities. Check that each intermediate result is allowed at the next step. Look for the first step needing information discarded earlier.
 
-For a sequence of operations, follow the intermediate representations. If each step has the required correspondence and passes an allowed intermediate result to the next, composing the equalities transfers the sequence. If a later operation depends on a distinction discarded earlier, the stepwise construction exposes where the summary has become insufficient.
-
-An invertible coordinate change offers a constructive route. Given F and its inverse, define the receiving update by V = F ∘ U ∘ F⁻¹ on the represented domain. This definition yields the commuting comparison there. If V was proposed independently, compare it with this expression. A bijection between states alone does not determine whether that proposed update agrees.
+With an invertible coordinate change construct V = F ∘ U ∘ F⁻¹ on the represented domain. Check any independently proposed update against this expression. A bijection alone leaves that check open.
 
 The same comparison can relate transformed inputs and outputs within one model. Set V = U, choose F for the input transformation and G for the output transformation: G(U(x)) = U(F(x)) means that transforming a result agrees with applying the operation to transformed inputs. This is equivariance. Invariance of a quantity q under F means q(F(x)) = q(x). To obtain another solution of the original fixed problem by such a transformation, establish that its defining data and conditions are preserved. When the data change, carry that change into the receiving problem.
 
@@ -130,19 +118,21 @@ Such a g is well-defined on F(X) exactly when all allowed source cases having th
 F(x₁) = F(x₂)  implies  q(x₁) = q(x₂).
 ~~~
 
-If g exists, both source answers equal g of the same receiving value. Conversely, if the source answer is the same for every case represented by y, define g(y) to be that common answer. Choosing another representative then changes nothing.
+Both answers must equal g of the same value. Conversely, define g(y) by taking the answer from any case represented by y. Agreement makes the choice immaterial.
 
-First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
+Express q in the retained variables. If the others drop out, you have g. Two allowed cases with the same summary and different answers rule it out. Proving no such pair exists establishes existence. An unsuccessful partial search leaves the question open.
 
-**What extra information would suffice?** For each summary value, separate cases with different answers to q. Those with the same answer may stay together. If the writer knows the answer, a yes or no question needs at most two marks. What could the writer actually learn before making the mark?
+**What extra information would suffice?** Within each summary value separate cases giving different answers. If you know which question to answer and still have the inputs, try keeping the answer itself. A yes or no needs at most two marks. What could you actually learn before recording it?
 
-If the inputs are still available, try keeping the answer itself. With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding, require at least one compatible history and agreement among all that fit. For a guarantee, check every possible finding, including silence if a reading can be missing.
+With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding require at least one compatible history and agreement among all that fit. For a guarantee check every possible finding, including silence if a reading can be missing.
 
-**Which readings should I keep?** Can two cases with the same summary and different answers also give the same extra evidence? If so, revise the evidence or limit the claim. Check feasible combinations. Two readings together can distinguish cases neither separates alone ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)).
+**Which readings should I keep?** Could the conflicting cases also give the same extra evidence? Then revise the evidence or limit the claim. Two readings together can distinguish cases neither separates alone. Check feasible combinations (SIE.5 §4.1.1).
 
-**What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Imagine a row of answers for each possible input, one column per test. You need as many marks as distinct rows. Two different rows disagree on some request. A row identifier and a shared rule for reading it suffice.
+**What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Think of one row of answers per possible input, one column per test. You need as many marks as distinct rows. Different rows disagree on some test. A row identifier and a shared rule for reading it suffice.
 
 Try deriving that rule without building the table. For example, [which predictions still fit a measurement](https://fpf.tools/B.5.2:15.1)? [Which conflicts survive a change of equipment](https://fpf.tools/B.5.4:5.2)? For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
+
+**How do I discover what to represent?** Imagine I could already answer every permitted question from the same mark. What could I measure by choosing which question to ask next? Whatever I recover this way must be determined by the mark. Equal marks give identical answers, hence the same next question at every step. Now reverse the argument. Can I answer every question from just those measurements? Try this before listing the rows (§4.4.1.3).
 
 **Can I ask once more later?** Suppose the first `b` bits must settle every present question. Later the author still has the original and can send `r` more bits. Neither message depends on which question the recipient asks. There is no other information channel. Both sides know the codes. Group originals by identical present answers. In group `c` count the distinct vectors of future answers, `n_c`. With freedom to assign both codes, exact recovery is possible just when
 
@@ -275,7 +265,7 @@ The last column shows the answer sought. The service reports only the three coun
 
 Both checks assume you know which cases the report must cover. F.12 §6.1 shows how to investigate a change in what you can observe. When eligibility is uncertain, follow each unresolved fact into both the count of successes and the population size (F.12 §6.2).
 
-If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts.
+If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts. For [lots that pass as a whole](https://fpf.tools/C.29.1:4.4.1.2), the weight of a lot can change which totals are possible.
 
 **I have the totals. What will it cost to settle the new question?** Suppose the old groups partition the cases. The target now cuts across those groups. Keep the same cases and outcomes. Every assignment of successes consistent with the totals is possible. You may read any individual result at a known nonnegative cost. Costs add. How much must you allow to guarantee a decision?
 
@@ -332,6 +322,51 @@ A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take an
 * **How many in my group passed?** Minimize flow cost with link costs equal to the marks. Repeat with costs `1 − mark` and subtract this minimum from the remaining passes to obtain the maximum. Add known target passes to both bounds. A threshold remains open exactly when the lower bound falls short and the upper reaches it.
 
 An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).
+
+###### C.29.1:4.4.1.2 - What can I still decide from a total for whole lots?
+
+*What passed or failed together? Which lots might the next question distinguish? What could each group contribute? Which contributions fit the same total? Can I identify what happened, choose a new allocation or only bound its effect?*
+
+**Before handing over the records**, split groups wherever a later rule might treat lots differently (§4.4.1). Consider disjoint groups covering all the lots. Each lot passes or fails as a whole and has a known positive weight in a common unit. Report the weight that passed in each group if you know it. The recipient can add those figures for any union of groups. A rule cutting through a group may require finer records.
+
+**Suppose only the grand total R of passing weight is known.** Any choice of passing lots consistent with R is possible. Keep the attainable subtotals for each group, including zero, or a way to recover them ([C.29.2:4.3.1](https://fpf.tools/C.29.2:4.3.1)). Join groups by adding each possible contribution from one to each from the other. Each choice uses separate lots. Further links between outcomes need their own check.
+
+For a new selection of groups, find the attainable sums A inside and B outside. An empty collection contributes zero. Keep exactly
+
+`{x in A such that R − x is in B}`.
+
+Each retained weight has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular weight is possible. Only a singleton identifies the actual weight.
+
+For example, among n individual units, s passed. Of the m selected units, any number from zero to m could pass before we impose the total. The rest can supply between zero and n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots the same bounds may admit impossible answers.
+
+**What can I discard?** With R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the lot weights and computing just the requested answer.
+
+**Example.** Three units came from two sites. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same site totals. Learning to read them cannot recover the lot boundary. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit.
+
+**When the groups change**, ask what the new rule groups. For historical trials, a displaced parent’s features can still determine where to count the attempt. [C.40:4.12.1](https://fpf.tools/C.40:4.12.1) shows what to keep for that count, for a new admission test on the old proposals and for a search that generates proposals from the revised results.
+
+For a new allocation of lots, recover who can commit **which lots** and when ([C.29.3:4.3.1](https://fpf.tools/C.29.3:4.3.1)).
+
+###### C.29.1:4.4.1.3 - What can a selection rule tell me about a collection?
+
+An editor asks whether a collection of `n` worked examples contains enough suitable examples to fill a whole list of teaching needs. Each place calls for one of `m` features. A feature can recur. Each place needs a **different example** showing its feature. These are the only constraints. The editor knows n and the m features and can obtain exact yes or no answers for any such list against the same collection, choosing afresh each time.
+
+**What would a replacement for this service have to know?** Suppose two examples show A and two show B. Can we show each twice? Four examples showing A, A, B, B respectively will do. With AB, A, B and one showing neither, only three can help. Which features occur **together on one example** matters even though each place asks for only one feature.
+
+To measure something the service cannot say directly, **force all the other candidates into places of their own**. Ask for as many B's as possible. How many A's can you add? Every example with B must fill a B place, so this counts exactly those with A but without B. In the second collection one extra A fits. Of the two A's, one therefore has B. This leaves one B alone and, since n is four, one with neither.
+
+**Recover the groups without listing every combination.** Start with one group of n. Introduce the features one by one. Each group stands for an exact set of the features introduced so far. We know its size without knowing its members. To split the occupied groups on a new feature X, visit their sets T in increasing order of size.
+
+1. For each group whose set contains a feature outside T, pick one such feature and request it once per member of that group. This list fits by construction. Every match uses up **all** members of those groups, since nobody else qualifies.
+2. The maximum number of X's you can add counts the examples with X among groups whose sets are contained in T. Every such example is free. Subtract the counts with X already found for proper subsets of T. This gives the split of T itself. Keep the old groups until the pass is complete.
+
+For a group of size t, the known subtotal plus any trial count from 0 through t gives the length of the X part to try. Halve the range after each answer. At most `⌈log₂(t + 1)⌉ ≤ t` answers suffice. Summed over the groups this gives at most `mn` answers in all. A list can have n places. Budget for finding subsets, forming lists and solving the assignments. If you can read the examples, tally directly. If you need only A ⇒ B, find the maximum number of B places and stop once you know whether one A can be added (C.29.PO §4.2.3).
+
+**What can we discard?** Counts of the exact feature sets suffice. Give each group that many anonymous copies and assign the places to distinct eligible copies (C.32.MWA.PP §4.7.1). Conversely, the recovery above determines every count from any exact replacement. When any collection is possible, distributing n examples over `2^m` sets gives `binomial(n + 2^m − 1, n)` distinguishable rows. Place n dots among `2^m − 1` dividers. Names would still require another source.
+
+**Change the permission to reuse.** With reuse across features only, separate feature counts suffice. With unlimited reuse, presence suffices. Return to distinct examples but forbid repeating a feature on a list. For two features, A and B on separate examples give the same answers as two AB examples on every permitted list. Asking for A twice would separate them.
+
+**When must I name the example?** Suppose just one of two examples works for A under each of two access rules. If I can choose after learning the rule, check the list under each rule separately. To fix the assignment now, obtain a source identifying the same examples under both rules, retain on each only the features available under both, then count and match as above. Even all the separate yes or no answers cannot establish that correspondence. Permute the names under just one rule. The answers stay fixed, yet a common choice can disappear. To carry out the assignment I also need a way to retrieve the examples.
 
 ##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
 

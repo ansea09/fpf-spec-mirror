@@ -6,12 +6,12 @@ section_id: "C.29.BB:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__008_conformance-checklist.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:7 — Conformance Checklist"
-line_start: 76199
-line_end: 76207
+line_start: 76246
+line_end: 76254
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

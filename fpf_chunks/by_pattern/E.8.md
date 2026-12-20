@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.8.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
-line_start: 107578
-line_end: 108685
+line_start: 107816
+line_end: 108923
 dependencies:
   - "E.10"
   - "E.10.MOVE"

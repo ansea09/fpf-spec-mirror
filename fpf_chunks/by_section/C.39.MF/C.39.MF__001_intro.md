@@ -6,12 +6,12 @@ section_id: "C.39.MF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__001_intro.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:intro — Intro"
-line_start: 91794
-line_end: 91800
+line_start: 91950
+line_end: 91956
 dependencies:
   - "A.15.6"
   - "A.3.1"

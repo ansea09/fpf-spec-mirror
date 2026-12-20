@@ -6,12 +6,12 @@ section_id: "C.40.JD:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__011_rationale.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:10 — Rationale"
-line_start: 97833
-line_end: 97836
+line_start: 98071
+line_end: 98074
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

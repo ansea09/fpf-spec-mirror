@@ -6,12 +6,12 @@ section_id: "C.28.MR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__003_problem.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:2 — Problem"
-line_start: 73257
-line_end: 73264
+line_start: 73296
+line_end: 73299
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -23,9 +23,5 @@ keywords:
 
 ### C.28.MR:2 - Problem
 
-An observed value tells us something about how the existing mechanisms operated. An intervention changes a mechanism. Conditioning on the observed value can therefore answer a different question from imposing that value.
-
-A second difficulty appears when a mathematical or software operation has an unclear physical interpretation. Assigning a value to an indicator, replacing a controller and forcing a physical quantity can change different mechanisms. Reusing the same variable name hides that difference.
-
-Even a clearly specified replacement can change the solvability of a model or its subsequent dynamics. The useful result requires both the model transformation and a derivation for the question asked.
+Observing a value tells us about the mechanisms in operation. Imposing that value can change them. A software assignment to an indicator, replacement of a controller and forcing a physical quantity can share a variable name yet affect different mechanisms. Even a precise replacement can change solvability and later dynamics.
 

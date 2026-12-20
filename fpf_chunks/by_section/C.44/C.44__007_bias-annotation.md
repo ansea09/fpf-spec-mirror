@@ -6,12 +6,12 @@ section_id: "C.44:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__007_bias-annotation.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:6 — Bias-Annotation"
-line_start: 100292
-line_end: 100295
+line_start: 100530
+line_end: 100533
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

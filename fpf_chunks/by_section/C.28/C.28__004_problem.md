@@ -6,12 +6,12 @@ section_id: "C.28:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__004_problem.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:2 — Problem"
-line_start: 72302
-line_end: 72311
+line_start: 72328
+line_end: 72331
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,17 +45,12 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:2 - Problem
 
-Three kinds of collapse can produce causal overclaim:
-
-1. **Rung collapse:** observation, intervention, and counterfactual comparison are treated as the same question.
-2. **Support collapse:** data regime, identification, estimation, direct sampling, and simulation are treated as one alternative-valued “basis”.
-3. **Authority collapse:** an evidential conclusion is treated as publication, choice, deployment, fairness, or assurance authority.
-
-C.28 keeps those distinctions visible while allowing a cheap stop.
+Observation, intervention and comparison with the same case under another action can give different answers. Data, identification, estimation, direct sampling and simulation can contribute together. Their combined support still leaves separate decisions about publication, choice, deployment, fairness and assurance.
 

@@ -6,12 +6,12 @@ section_id: "C.28:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__002_use-this-when.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:0 — Use This When"
-line_start: 72213
-line_end: 72296
+line_start: 72253
+line_end: 72323
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,27 +45,16 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:0 - Use This When
 
-Use `C.28` when a recipient needs to explain an outcome, derive what an intervention would change, or assess an offered result about a causal effect, counterfactual, fairness claim, policy or benchmark. Common cues include:
+Use C.28 when an explanation or decision depends on **what caused an outcome or what a change would achieve**. “Recipients did better, so the method works”, “this policy would have prevented failure”, “the metric proves fairness” and “the benchmark establishes causal superiority” all need the question behind the claim. Which conclusion will someone rely on?
 
-- “method A improves the outcome”;
-- “users who received X did better, so X works”;
-- “this policy would have prevented the failure”;
-- “the model shows what would have happened”;
-- “this fairness metric proves the intervention is fair”; and
-- “this benchmark shows that one causal method is better”.
-
-The cue opens a question, not a verdict. Ask what claim is being supported and what use of the evidence depends on that support.
-
-**Not this pattern when.** If the task only reports a measurement, temporal change or model output without causal reliance, continue with that direct task. Section :4.11 locates the relevant neighboring pattern when a return is needed.
-
-
-**Simulation at entry.** “The simulator produced these traces” can finish as a model-output report. “These traces support what would happen under policy P” opens C.28: identify the model, assumptions, validation and the causal use they support.
+**When to stop.** A measurement, temporal change or simulator trace can stand as a report (:4.11). If the trace is used to predict what a policy would cause, establish the model, assumptions, validation and supported use.
 
 #### C.28:0.1 - What Goes Wrong If Missed
 
@@ -78,23 +67,23 @@ The cue opens a question, not a verdict. Ask what claim is being supported and w
 
 #### C.28:0.2 - What This Buys
 
-The first result is a supported statement with its limits and the next useful step. Section :4.0 locates additional support components by the question each answers; open a specialist profile only when its result is needed.
+A supported answer, its limits and the next useful step. Add a specialist result (:4.0) only when the question needs it.
 
 #### C.28:0.3 - First-Minute Questions
 
-1. What outcome needs explanation, which change is under consideration, or what proposed claim needs assessment? What causal question must the answer settle?
-2. Is the requested statement about an observed association, an intervention, or a counterfactual?
-3. What observations, experiments, model assumptions or derived results are available?
-4. Which live threat could overturn the conclusion: for example, confounding, time order, missing comparison cases, interference, measurement error or transfer to another population?
-5. What statement is supported under those conditions, and what further evidence or calculation would change it?
+1. Which outcome, proposed change or claim needs explaining or assessing?
+2. Do we need an association, an intervention result or a counterfactual?
+3. Which observations, experiments, assumptions and derivations do we have?
+4. Could confounding, timing, missing comparisons, interference, measurement error or a change of population overturn the answer?
+5. What can we say now? What evidence or calculation would change it?
 
-When the causal question requires relations that have not yet been constructed, use C.28.CM to turn the subject account and material alternatives into explicit causal models. Return with their premises, conditional consequences or a precise missing relation. A verdict on the supplied evidence can complete a request to assess that evidence. If the recipient needs an explanation, give the mechanism and its grounds using an adequate existing model or develop the missing account. If the explanation remains open, state what the available evidence has settled and which relation still needs to be established.
+Assessing the evidence may finish a review. An explanation also needs a mechanism and grounds. Use an adequate model or develop the missing relations and alternatives in C.28.CM. If still open, give what follows and the exact gap. For a rule correcting an initial choice, separate what we can infer about the rule from whether we can get that choice in time (:4.10).
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** Suppose the available comparison says that self-selected teams using method A completed more tasks than teams not using it, while task difficulty and prior team capability were not controlled. Report the observed association; the claim that A caused the improvement remains unsupported by that comparison. The next useful question is whether a design or existing evidence can distinguish the method's effect from those rival explanations.
+**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A.
 
-This sentence-level result can finish the task and remain reusable. When a receiving use needs its distinctions separately addressable, the following local form can retain them:
+That answer can stand alone. For separate references use:
 
 ```text
 CausalUseTriageRecord:
@@ -109,7 +98,7 @@ CausalUseTriageRecord:
   nextCausalUseAction
 ```
 
-`supportedUse` states the causal statement or evidential reliance supported under the named limits. `unsupportedUse` states the nearby stronger statement or reliance left unsupported by that evidence.
+`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open.
 
 ```text
 nextCausalUseAction =
@@ -130,6 +119,5 @@ nextCausalUseAction =
   abstainDownstream
 ```
 
-Triage can complete a request to assess an offered claim by stating what the evidence warrants. For a commissioned causal account, use that result to locate the remaining explanatory work. A short statement can carry a complete answer.
-
+Use triage to locate any explanatory work still needed.
 

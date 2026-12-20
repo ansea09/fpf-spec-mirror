@@ -6,12 +6,12 @@ section_id: "C.44:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__010_consequences.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:9 — Consequences"
-line_start: 100315
-line_end: 100318
+line_start: 100553
+line_end: 100556
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

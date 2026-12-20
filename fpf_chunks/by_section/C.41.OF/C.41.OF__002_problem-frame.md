@@ -6,12 +6,12 @@ section_id: "C.41.OF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__002_problem-frame.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:1 — Problem frame"
-line_start: 98412
-line_end: 98419
+line_start: 98650
+line_end: 98657
 dependencies:
   - "A.15.8"
   - "C.41"

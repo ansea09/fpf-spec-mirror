@@ -6,12 +6,12 @@ section_id: "C.39.SMS:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__009_common-anti-patterns.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:8 — Common Anti-Patterns"
-line_start: 90644
-line_end: 90647
+line_start: 90792
+line_end: 90795
 dependencies:
   - "B.5.MR"
   - "C.36"

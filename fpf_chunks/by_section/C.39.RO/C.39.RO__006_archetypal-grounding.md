@@ -6,12 +6,12 @@ section_id: "C.39.RO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__006_archetypal-grounding.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:5 — Archetypal Grounding"
-line_start: 91653
-line_end: 91717
+line_start: 91811
+line_end: 91873
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -39,19 +39,17 @@ Every marker offset lies between m and M, so subtracting c leaves each residual 
 
 The reusable operation takes the marker offsets and returns c and r.
 
-For a stipulated tolerance T, r at most T supplies a feasible constant correction at the markers; r greater than T shows that no constant correction can meet that marker tolerance. One marker gives r = 0. An empty set supplies no extremes for this construction.
+For tolerance T ≥ 0 all constant corrections from M − T through m + T work, and only those. If r exceeds T, none do. Otherwise check that the editor can actually apply a value in this interval. At T = 2.5 ms the three markers require exactly 42.5 ms. With whole milliseconds the best available shifts of 42 and 43 leave 3 ms. One marker gives r = 0, attainable if its shift is available. An empty set supplies no extremes.
 
 Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r = 4. For a tolerance of 3 milliseconds, every constant correction fails. The two extreme offsets differ by 8 milliseconds, while two residuals each within 3 could differ by at most 6.
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** With offsets known in time order, nonnegative tolerance T and a free choice at each gap, use §4.5.1. For offset x the allowed corrections form the interval from x − T to x + T. The group admits one correction exactly when its extreme offsets differ by at most 2T.
+**Derive the fewest changes at the markers.** For offset x the allowable interval runs from x − T to x + T. Use §4.5.1 with the gaps where the editor can switch. Track the extreme offsets as you add blocks. With any real shift available, the group works exactly while their difference stays within 2T. Use its midpoint. With restricted settings, keep a shift you can apply inside the intersection.
 
-Track the smallest and largest offsets. Close the group just before their difference would exceed 2T and use its midpoint correction. The two conflicting markers require a change between them. Continue from the marker that would not fit.
+For 40, 42, 45 and 48 ms in order with T = 3 ms and free switching at every gap, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Use 48 ms for the last marker. One switch suffices.
 
-For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
-
-**What can the next developer recover from a refusal?** Suppose the editing system allows at most one change of correction. To use that change, the developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
+**What can the next developer recover from a refusal?** Now allow any shift and at most one switch at any gap. The developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
 
 | Offsets in time order (ms) | What the developer can establish |
 | --- | --- |
@@ -61,7 +59,7 @@ For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 m
 
 The editing system can execute either of the first two plans. No single gap works for both recordings. Recovering the order before the deadline enables the choice. In the third job even perfect information leaves the developer two changes short. It lets the developer justify a request for a different operation. In all three jobs the earlier refusal remains sound.
 
-This calculation settles the marker question. To use it throughout a recording, establish the offset bounds between markers, where the edit can take effect and what it does to timing across each join. C.39:5.3 follows those responsibilities into preparation and use. If the permitted changes have different costs or some gaps cannot be used, revisit the choice of divisions.
+This settles the marker question. For the whole recording establish the bounds between markers, where the edit can take effect and how each join affects timing (C.39:5.3). A join that changes later feasibility or a goal of minimizing unequal switching costs requires a fresh argument.
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 

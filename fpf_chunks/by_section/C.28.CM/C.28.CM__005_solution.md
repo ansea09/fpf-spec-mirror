@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 73019
-line_end: 73115
+line_start: 73053
+line_end: 73154
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -57,15 +57,20 @@ For an equation-based model, write the relevant mechanisms in a form such as Y=f
 
 #### C.28.CM:4.4 - Inspect the whole relevant structure
 
-Follow possible paths between the proposed cause and outcome. Look for common causes, intermediate mechanisms, measurement processes and selection of cases. A common cause can coexist with a causal path. The role of a node is relative to a path and question, not a permanent label attached to the variable.
+For a **directed acyclic graph (DAG)**, trace paths between distinct endpoints, allowing travel either way along an edge and no repeated nodes. Include common causes, intermediate mechanisms, measurement and selection. A common cause can coexist with a causal path. Two arrowheads meeting at an internal node make it a collider on that path. Its role may differ on another path.
 
-For a **directed acyclic graph (DAG)**, the following path test makes that inspection precise. A path joins distinct nodes along edges, ignoring arrow direction when finding the path. At an internal node, two arrowheads meeting there make it a collider on that path; other internal nodes are noncolliders.
+Given a conditioning set W disjoint from the endpoints, a path is open if every internal noncollider is outside W and every collider is in W or has a descendant in W. With no open path the endpoints are d-separated. Under the graph's Markov property this implies conditional independence. An open path permits dependence. Inferring structure from independences needs adequate data and further assumptions, often faithfulness (no extra independences).
 
-Given a conditioning set W disjoint from the endpoints, a path is open when every noncollider on it is outside W and every collider is itself in W or has a descendant in W. Otherwise it is blocked. If every path between two variable sets is blocked, the sets are d-separated by W. For a distribution satisfying the graph's Markov property, d-separation implies the corresponding conditional independence. An open path permits dependence; it does not guarantee it for every parameter choice. Inferring graph structure from observed independences needs further assumptions, often faithfulness (no extra independences beyond those entailed by the graph), as well as adequate data.
+**Check the graph without listing paths.** Include selection in W, even if “reported” is absent from the regression but only reports enter the sample. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
 
-Apply this rule to all relevant paths, including those opened by the way the sample was selected. Conditioning on an incident being reported can matter even when “reported” is absent from the regression.
+| Arrive from | Send the search to |
+| --- | --- |
+| A child | Outside W, to all parents and children. In W, stop this visit. |
+| A parent | To children if outside W. Also to parents whenever marked, including in W. |
 
-Consider the complete graph:
+Only turning from one incoming arrow to another needs the collider mark. All other passages require staying outside W. Reaching any target establishes an open connection. Exhausting the search without reaching one gives d-separation. With parent and child lists, marking and both visits together take work linear in nodes plus edges.
+
+For example, take the following DAG with no other edges:
 
 ~~~text
 Z → X → M → Y
@@ -74,11 +79,11 @@ X → S ← Y
 S → D
 ~~~
 
-There are three simple X-to-Y paths. X → M → Y carries the proposed causal mechanism; X ← Z → Y carries a common cause; X → S ← Y is blocked at S before conditioning. Conditioning on Z blocks the common-cause path and retains the causal path. Conditioning on M blocks that causal path. Conditioning on S, or its descendant D, opens the collider path. Inspecting only the fork would miss that selection effect.
+Condition on Z to block X ← Z → Y while retaining X → M → Y. Add M and both routes close. On X → S ← Y the visit from X cannot turn to Y until S is marked. Selecting on S or on its child D marks S and opens the third route.
 
-For a total effect in an appropriate causal DAG, the back-door criterion provides one sufficient adjustment rule: choose measured covariates that are not descendants of X and block every path entering X through an arrowhead. This leaves the directed causal paths available. The resulting identification relies on the model's causal interpretation, suitable data and support for the required comparisons. Failure of this sufficient criterion is not proof that the effect is unidentified. Use C.28 for the identification question rather than inventing an adjustment from one recognizable three-node shape.
+For a total effect, one sufficient back-door test uses measured W excluding descendants of X in the original causal DAG. Run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Failure leaves other identification methods open (C.28).
 
-The ordinary d-separation rule above applies to DAGs. If feedback matters, distinguish times: an outcome at t may affect workload at t+1. A finite time-unfolded model needs its initial conditions and omitted influences justified. An equilibrium with simultaneous causal feedback needs an appropriate cyclic model, its solution conditions and its separation rule. Do not erase feedback merely to obtain an acyclic picture.
+For feedback, separate times where justified. An outcome today can affect tomorrow's workload. Check initial conditions and omitted influences. Simultaneous feedback at equilibrium requires an appropriate cyclic model, solution conditions and separation rule.
 
 #### C.28.CM:4.5 - Derive a consequence that can distinguish the accounts
 

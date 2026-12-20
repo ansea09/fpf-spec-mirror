@@ -6,12 +6,12 @@ section_id: "C.40.NU:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__003_problem.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:2 — Problem"
-line_start: 95910
-line_end: 95917
+line_start: 96148
+line_end: 96155
 dependencies:
   - "C.17"
   - "C.18"

@@ -6,12 +6,12 @@ section_id: "C.28:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__001_intro.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:intro — Intro"
-line_start: 72199
-line_end: 72212
+line_start: 72239
+line_end: 72252
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,6 +45,7 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
@@ -57,9 +58,9 @@ keywords:
 
 **Plain-name.** Causal-use calculus.
 
-**Intent.** Develop a causal answer to the question the practitioner faces, or assess what a proposed causal claim is supported to say. Establish the conditions under which the explanation or intervention consequence follows.
+**Intent.** Explain an outcome, derive an intervention consequence or assess a causal claim.
 
-**Primary EntityOfConcern.** The causal-use question arising from an outcome to explain, a proposed intervention or an offered claim. What would change under the intervention, what explains the observed difference, or what can be said about the counterfactual?
+**Primary EntityOfConcern.** The causal-use question. What explains the difference? What would change under the intervention? What can we infer about a counterfactual?
 
-**Scope.** Use the domain's causal models, intervention and outcome definitions, and scientific evidence to determine which statement is supported and under which limits.
+**Scope.** Establish what follows from the subject's causal models, interventions, outcome definitions and evidence, and where it holds.
 

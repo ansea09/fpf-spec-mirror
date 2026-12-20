@@ -6,12 +6,12 @@ section_id: "C.41:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__014_relations.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:12 — Relations"
-line_start: 98241
-line_end: 98246
+line_start: 98479
+line_end: 98484
 dependencies:
   - "A.3.1"
   - "A.3.2"

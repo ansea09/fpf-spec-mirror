@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 131868
-line_end: 132351
+line_start: 132106
+line_end: 132589
 dependencies:
   - "A.10"
   - "A.7"

@@ -6,12 +6,12 @@ section_id: "C.29.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__005_solution.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:4 — Solution"
-line_start: 75324
-line_end: 75407
+line_start: 75368
+line_end: 75460
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -37,45 +37,58 @@ Establish how the computation obtains the requested result and why that result h
 
 #### C.29.2:4.1 - Specify the answer before selecting its representation
 
-State the admitted inputs and the answer the receiver needs. Say whether the result is a value, a witness satisfying a condition, a bound, an approximation or a continuing response to inputs. These are illustrative result forms; choose the one used by the task.
+Which inputs are allowed? What answer does the receiver need? Distinguish the condition on the answer from the calculation that obtains it.
 
-Distinguish the answer condition from the proposed calculation. For a value, ask how it will be obtained. For a witness, ask how candidates will be constructed and tested. For a negative answer, ask what establishes that no admitted witness was missed. A search that eventually finds a witness need not decide the cases in which none exists.
+* **Value, bound or witness.** How will you calculate the value or construct and test a witness? What excludes every candidate if none works? A search can find a witness whenever one exists yet run forever when none does.
+* **Approximation.** Bound the error in the requested quantity. For absolute error use `|y_hat - y| <= epsilon`. Relative error needs care near zero. A small residual in another equation or a favorable average can leave this error open.
+* **Distribution, samples or statistic.** Specify the random quantities and event behind a probability guarantee. For distributional accuracy, name the events, statistics or distance. Obtain a sampler for draws. To infer a population quantity from a sample average, justify the connection. Price the construction actually needed.
+* **Continuing response.** What will the performer know at each step? What could a later input require?
 
-Make an approximation requirement operational. `|y_hat - y| <= epsilon` means an absolute error bound on the requested quantity; relative error uses a different comparison and needs care near zero. A probability guarantee must state what is random and the event whose probability is bounded. Neither a small residual in a different equation nor a favorable average automatically supplies the required result.
-
-For stochastic computation, distinguish a requested distribution, samples from it and an estimated statistic. Those outputs require different constructions and resources. For an approximate distribution, name the events, statistics or distance over which accuracy is required. A distribution's definition does not by itself supply a sampler; a sample average needs an argument connecting it with the requested population quantity.
-
-Derive the input distinctions from the operations the recipient needs. A representation for an exact value must distinguish inputs with different required values. If the order allows any satisfactory witness, a witness common to all inputs with the same representation can suffice. For an ongoing response, determine what its performer will know at each step and what subsequent inputs may require. Establish that the resulting computation can obtain an acceptable answer for the admitted inputs. Restore missing information, use an adequate alternative, or agree a change in scope when the present representation precludes the requested work. C.29.1 develops the preservation argument.
+Inputs sharing one representation must agree on any exact answer required. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
-Choose data in which the next operation can be expressed. Explain what each stored value means, how an input initializes it, and how a returned value will be interpreted. The same mathematical quantity may be represented by an integer, an interval, a symbolic expression or another subject-appropriate object; the operations must match that choice.
+Choose data that support the next operation. How will you initialize and interpret each value? An integer, interval and symbolic expression for the same quantity support different operations.
 
-Construct the state from what the continuation needs. In a sequential procedure this often includes a control position and intermediate values. For each proposed next step, ask what it reads, changes and preserves. If two histories reach the same stored state but require different continuations, recover the omitted condition or summary. Use A.3.3 for the underlying state-and-continuation construction; keeping every past observation is only one possible repair.
+* **State.** For each step, what does it read, change and preserve? Keep the control position and intermediate values that matter. When two histories reaching the same state demand different continuations, recover the missing distinction (A.3.3).
+* **Operations.** State what each elementary operation means. For example, does addition give the exact sum or wrap at the word limit? Are we comparing exact rational numbers or rounded readings? Include the conditions and cost of any procedure implementing the operation when these matter.
+* **Equations and constraints.** Identify givens, boundary conditions, admitted solutions and requested outputs. Connect them by a solver or modeled process. Evaluation order can remain open. Preserve required solutions under restructuring and retain expressions for eliminated outputs. Equations alone can leave the construction in :4.3 open.
 
-Specify the meaning of an elementary operation at the level used by the argument. An exact integer addition is different from modular word addition. A comparison of exact rational numbers is different from comparing rounded observations. If an operation is available only through another procedure, expose that dependency when its conditions or cost can change this computation.
-
-A formulation can specify equations or constraints without choosing an evaluation order. Identify the supplied quantities or boundary conditions, admissible solutions and the output the receiver needs. An applicable solver or modeled computational process must connect those relations to obtaining a result; its execution order may remain an implementation choice. When restructuring the equations, preserve the required solutions under the stated conditions and retain expressions that recover requested quantities removed from the computational state. If no such construction is available, the equations still characterize answers and the missing way remains a task under :4.3.
-
-The available operations can also be the starting contribution. A collaborator working under C.29.3 may supply preparable inputs, controllable changes, readable outputs and their limits for a candidate system. Use those capabilities to propose computational states and operations that can answer a useful question; do not force them into an unsuitable instruction set. Keep the physical model and the experimental or conditional basis of that contribution visible. A new computational model or language needs meanings for its expressions as well as formation rules. A.6.3.RT helps construct expressions under available notation rules; designing missing rules is separate notation or language-design work.
+You can also start from the device (C.29.3). Which inputs can you prepare? Which changes can you control and which outputs can you read? Use these capabilities and limits to choose a useful computation. State the physical model and what was assumed or observed. A new language needs both formation rules and meanings. Use A.6.3.RT for expression under available rules. Designing missing rules is a separate task.
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-If a known construction answers the question, recover its inputs, operative rules or steps and assumptions from its explanation and use it. B.5 supports that recovery. Check that the available operations can perform those steps and that their result has the required interpretation. A library or solver can supply the construction, but its accepted input class, result guarantee and failure behavior must fit the present use.
+Recover the steps, inputs and assumptions of a known construction (B.5). Check that you can perform the steps and interpret the result. For a library or solver check accepted inputs, guarantee and failure behavior.
 
-When the connection is missing, work back from the required output to an operation that could produce it. Which inputs would that operation need, and how could they be obtained from the data or state already available? A direct substitution can complete the construction. To build a procedure from smaller operations, determine what remains after an available step, retain the information needed by the next step and show how the joined results satisfy the original condition. A calculation on a small instance can reveal an intermediate value or dependency to carry into that argument. Recurrence construction, search, optimization, numerical discretization and other techniques have their own subject methods. Use C.39 to find or develop a missing way; use C.40 when a workable change-and-test operation is already available and branching search is the live difficulty.
+Otherwise work back from the output. Which operation could give it? How could you obtain the inputs? A substitution may suffice. For a longer procedure, what remains after one step? Keep what the next step needs and show how the results combine. A small case can expose a hidden dependency.
 
-For a still-missing contribution, return a substantive task: the available inputs and operations, the result or intermediate relation needed, the conditions it must preserve, and what would count as a useful solution. “Find a better algorithm” is usually too weak. After a dense-state rejection, for example: “Given this circuit family and this requested observable, provide a representation and update/readout procedure with a justified error bound and a peak-memory estimate below the stated budget; do not materialize the full amplitude array in a hidden conversion.”
+Use the relevant method for recurrences, search, optimization or discretization. Use C.39 to develop a missing method, C.40 for branching search once a change and test are available. Specify any missing contribution by inputs, available operations, needed result and constraints. For example, after §5.3 ask for a representation, update and readout for the given circuit family and observable with justified error and peak memory below budget, including conversions.
+
+##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
+
+You may take or leave each lot once. Weights are positive integers in one exact unit. Start with zero. Adding a lot of weight w leaves every old sum available and adds a copy of the old sums shifted by w. These are all the choices, since a selection either uses this lot or leaves it out.
+
+**Try one interval first.** Sort the weights in increasing order, keeping ties. Initially P = 0. Before each step we have reached every integer from 0 through P, the sum so far. If `w ≤ P + 1`, the shifted interval starts at or before the next integer. Increase P by w. At the first failure, P + 1 is impossible. The preceding lots fall short and every remaining lot weighs more. Thus passing every step justifies keeping capacity alone for possible totals. To fill any such order from the list, work backwards through the sorted lots. Take the last lot if the order exceeds the capacity before that lot. Subtract what you took and repeat. The interval argument ensures the remainder fits at each step.
+
+**If there are gaps**, a failed scan can still settle a small order. For requests up to a nonnegative integer T, start with just entry 0 marked in a table from 0 to T. For each lot visit t from T down to w. Mark t if `t − w` is marked. Keep existing marks. Going down reads the old table, so a lot cannot be used twice. To name a selection, record the lot when each sum is first reached and follow the subtractions back to zero. The recorded lots then come from successively earlier steps.
+
+**If the value of a selection matters**, give each lot weight w and score v. For additive scores keep the best score D(t) at each attainable weight. Initially only D(0) = 0 is available. In the same descending order take the better of
+
+`D(t)   and   D(t − w) + v`
+
+among available candidates. The two cases again exhaust the choices. Earlier choices with the same weight can use the same remaining lots, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To name the lots, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
+
+**Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n lots. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the lot list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
 
 #### C.29.2:4.4 - Explain the result and progress
 
-Follow the construction from its inputs to the result the recipient will interpret. A derivation from the operation rules can establish the result for their whole input class. Work through a particular input when the order calls for its result or a trace can resolve uncertainty about state, instruction order or output meaning.
+Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
-Supply the argument appropriate to the claimed range. For a loop, find a statement relating the current state to the work already completed and the answer still sought. Show that initialization establishes it, each iteration preserves it, and the stopping condition makes the desired conclusion follow. This statement is the loop invariant. Separately explain why the loop reaches that condition, for example through a nonnegative integer that decreases at every iteration. For a recursive construction, explain its initial cases, the smaller calls and how their results give the caller's answer.
+* For a loop relate the state to the work done and the answer sought. Establish this invariant initially and after each iteration. Derive the answer at exit. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
+* For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
+* For continuing interaction establish the required response or preserved property and the conditions for progress.
 
-The proof form depends on the computation. A direct finite composition may need only substitution through its operations. A randomized procedure needs its probability argument. For an estimated statistic, state the sampling assumptions and connect the claimed error or uncertainty to the sample count. For a continuing interaction, state the preservation or response property required and the assumptions under which progress is claimed; global termination may be the wrong requirement.
-
-Limit the claim to what the argument or observation supports. A trace establishes that traced case. A proof using exact arithmetic establishes the stated abstract procedure under exact arithmetic. A finite precision implementation or an executing device requires the additional comparison. Tests can expose failures and support selected empirical claims; a few passing tests do not prove an unrestricted input claim.
+A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).
 
 #### C.29.2:4.5 - Resolve accuracy and computational limits that affect the use
 
@@ -97,21 +110,17 @@ Begin with the resource that can decide the choice. For a stored array, derive h
 
 `payload storage = element count × bytes per element`.
 
-Identify which storage must coexist and which arrays share it. Two views of the same 40 GiB allocation can each expose the entire array while using that payload once. Two independent 40 GiB copies require 80 GiB while both are live. Include the original allocation if it is live at the same time. For a design allowed to choose the execution order, one enforceable order can establish a fit. For a guarantee over all permitted orders, bound the peak in each or establish one bound covering them all. Count each live allocation once, including workspace, indices and temporary copies that can affect the peak. A payload lower bound can reject a design. To establish that it fits, give a sufficient upper bound for the required execution.
+Count each live allocation once. Two views of a 40 GiB array share its payload. Two simultaneous copies take 80 GiB, plus the original if still live. Include indices, workspace and temporary copies at the peak. A lower bound can rule out a fit. To establish a fit, bound the peak from above for one enforceable order or, if required, for all allowed orders.
 
-In a model of discrete operations, count how often each operation is performed and what each performance costs. State the size parameters. An instruction count with one unit per arithmetic operation answers a different question from bit operations on growing integers, memory transfers or elapsed time on a machine. Explain the dominant term before using asymptotic notation. A bound for one representation is not a lower bound for every algorithm solving the mathematical problem.
+Count operations and cost each one. Name the size parameters and derive the dominant term. Arithmetic steps, bit operations on growing integers, memory transfers and elapsed time give different estimates. For continuous dynamics obtain the duration and accuracy relation with C.29.3.
 
-A computation described by continuous dynamics may need a cost relation for duration and accuracy rather than an instruction count; obtain the estimate with C.29.3.
-
-Include input conversion, preparation computation and output production when they can dominate the result. Precomputation can be worthwhile across many uses, but say how many uses amortize it. A compact internal state does not make an explicitly requested exponential-size output cheap to enumerate.
-
-When resources fail, change one of the causes: represented structure, stored precision, retained data, procedure, admitted problem class, requested answer or proposed execution resources. Recompute for the chosen alternative. An exact structural reduction, a lossy approximation and a different cost model are different changes. C.29.1 supplies a needed consequence-transfer argument; C.29.3 assesses whether the resulting execution arrangement supports the selected computation.
+Include conversion, preparation and output. How many uses repay precomputation? An exponential output can dominate even with a small state. If over budget, change the procedure, representation, precision, retained data, resources, admitted inputs or required answer. Recalculate. A limit for one representation can leave others open. Justify any exact reduction or approximation (C.29.1) and check its execution (C.29.3).
 
 #### C.29.2:4.7 - Return the sufficient result and its next use
 
-Return what the recipient asked you to obtain. To deliver the procedure, supply its operations, the meaning of their inputs and outputs, and the conditions under which its result and cost meet the requirement. For a result on supplied inputs, carry out the computation or use an existing result whose grounds apply. If a fresh execution is part of the order, that execution remains to be performed. For a continuing response, provide the state, operations and progress conditions needed at successive inputs. A short derivation can supply these connections.
+For a procedure give the operations, input and output meanings, conditions, result and cost. For an answer use an applicable result or compute it. Perform any required fresh run. For continuing service include state and progress conditions at successive inputs.
 
-If a contribution is absent, identify it at the failing connection. A missing state distinction returns to formulation; an unavailable algorithm returns to its construction; an unsupported numerical bound returns to the numerical method; an execution mismatch returns to C.29.3, which may in turn supply a reason to revise this formulation. The iteration can change both model and executing arrangement.
+Return missing distinctions to formulation, missing algorithms to construction, numerical bounds to the numerical method and execution mismatches to C.29.3. Revising the apparatus may suggest a different computation.
 
 A conditional procedure, a restricted result or an obstruction can be sufficient. Keep “no procedure obtained”, “this representation exceeds the budget”, “no algorithm exists in the stated model”, and “the implementation failed on this case” as different conclusions, each with its own basis.
 

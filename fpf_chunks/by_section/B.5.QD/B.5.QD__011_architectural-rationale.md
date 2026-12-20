@@ -6,12 +6,12 @@ section_id: "B.5.QD:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__011_architectural-rationale.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:10 — Architectural Rationale"
-line_start: 52843
-line_end: 52852
+line_start: 52867
+line_end: 52876
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -25,11 +25,11 @@ keywords:
 
 ### B.5.QD:10 - Architectural Rationale
 
-A new question needs an operation of construction. The instruction to find an interesting question becomes usable when it points to a dependency that failed or an operation that became available. This also connects developing a theory with applying it: an application can expose a new question, and a theoretical construction can create an application that could not previously be attempted.
+A failed dependency or a newly available operation gives us something to vary. This works both ways. An application can expose a theoretical question and a theoretical construction can make an application feasible.
 
-The answer form matters because it determines what work counts as progress. A witness of impossibility can be as useful as a successful construction for deciding an allocation. A bound can answer an operational question while a unique prediction remains unavailable. These alternatives are obtained by examining the earlier result and its use.
+The answer form determines what counts as progress. An obstruction can settle the feasibility of a division. A bound can settle a decision that an exact prediction would leave waiting.
 
-The small case and the broader question develop together. Working the case tests whether the question identifies a real difference; stating the broader question prevents the case from becoming the only thing learned. Retaining unaffected results makes this development cumulative.
+A small case can expose the difference. Returning to the broader question tells us what we can use elsewhere. Retain unaffected results so the next inquiry can build on them.
 
-Practical interest includes opening future inquiry. The method asks for the next intelligible contribution while leaving later uses open.
+An intelligible next contribution can justify inquiry even with later uses open.
 

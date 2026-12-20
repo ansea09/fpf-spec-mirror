@@ -6,12 +6,12 @@ section_id: "B.5.QD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__012_sota-echoing.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:11 — SoTA-Echoing"
-line_start: 52853
-line_end: 52872
+line_start: 52877
+line_end: 52896
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -35,9 +35,9 @@ Section :4.3 instead evaluates the question's contribution separately from a pro
 
 For deriving an inquiry from competing substitution rules, **adapt** [Dyer and Richerby, *An Effective Dichotomy for the Counting Constraint Satisfaction Problem*, Lemma 1](https://algorithms.leeds.ac.uk/wp-content/uploads/sites/117/2017/09/DR-2013.pdf#page=6) and [Damásdi et al., *On Covering Numbers, Young Diagrams, and the Local Dimension of Posets*, §4](https://page.math.tu-berlin.de/~felsner/Paper/loc-bip.pdf#page=15). Apply the first result on rectangular relations to methods paired with tasks by equality of labels. The sets of tasks served by any two methods are identical or disjoint. The second source describes nested sets in difference graphs. Ranking by a single score with a threshold for each task gives just such sets. Section :4.2 uses these consequences to find a case worth investigating. How well a method serves a task calls for evidence from the work itself. Reconsider both rules when the answer depends on who performs the work or on which adaptations are allowed.
 
-For finding further uses of a successful operation, **adopt** Blelloch's constructive treatment of all-prefix-sums in *Prefix Sums and Their Applications* (1993), §1.1. It exposes an operation and its application conditions, improving on retaining only a program's final answer. Section :5.3 uses cumulative addition to develop an interval question; its range-sum derivation is worked here.
+For a successful computation **adopt** the all-prefix-sums operation in [Blelloch (1993), §1.1](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf). Keeping intermediate results opens other questions. Associativity alone does not supply subtraction. Reconsider §5.3 with different arithmetic, operators or workloads. The parallel implementations are separate methods.
 
-Prefix operations over other associative operators can serve other questions, but subtraction requires the additional algebraic structure used in this example. The source's parallel implementations are separate Methods. Reopen when the operations, numeric semantics or workload change. [Author's chapter](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf).
+**Extend** the [AtCoder range-sum argument](https://atcoder.jp/contests/abc238/editorial/3370?lang=en) from the grand total to finding an unanswerable question. Shifting the prefix values on a component excluding boundary 0 preserves [all observed differences](https://www.cs.columbia.edu/~djhsu/coms3251-f22/notes/connectivity.pdf#page=8). Section 5.3 turns that shift into both a rival account and an obstruction to editing. Compare [Sevi and Laulainen, p. 4](https://arxiv.org/pdf/2611.30070#page=4), a preprint on alternatives that agree throughout the observed combinations. For §4.2 ask what can still vary before choosing which uncertainty to reduce. Revisit the alternatives if the admissible changes or observations differ.
 
 For questions beyond a fixed objective, **adapt** Wang et al.'s *Enhanced POET* (2020), §§2–3, through C.40's coupled development of problems and ways. Relative difficulty and transfer can make a question worth retaining even when it is poorly served by the present best method. Against requiring a known route to a final objective, :4.5 keeps a useful nearer contribution and examines its cost.
 

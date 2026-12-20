@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 85718
-line_end: 85742
+line_start: 85767
+line_end: 85791
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

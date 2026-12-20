@@ -6,12 +6,12 @@ section_id: "B.5.2:15"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__016_worked-examples.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:15 — Worked Examples"
-line_start: 53375
-line_end: 53422
+line_start: 53399
+line_end: 53450
 dependencies:
   - "A.10"
   - "A.16"
@@ -50,6 +50,10 @@ As the window moves right, neither count falls. When a prediction enters or leav
 Allow **any real prediction** and every difference matters. For `d₁ < d₂`, prediction `d₁ − 2e` fits only the first. No finite codebook covers a continuous range exactly.
 
 **What if the supplier kept only a range?** Suppose every `d` in `[a,b]` and no other is possible. The prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. Otherwise the lost reading matters. For a finite set of possible differences, check the nearest to `p`. At least one fits if and only if that distance is at most `2e`. For rounded readings first check the error model.
+
+**How could we have found a different explanation?** Keep even the exact times at both settings. Which part of the delay could move? Suppose the runs share a prefix of reads and we can add individual delays. Under the second account each extra read adds q. For k ≥ 2, move q from the first extra read to the last, if the mechanism allows this. This changes neither endpoint. For the first extra read this rival predicts zero instead of q. This way we can construct a rival before anyone names a particular fault (B.5.QD §5.3).
+
+Would timing just one more setting help? Suppose stopping after the first extra read preserves the delay up to that point. Compare with the original low setting under the same offset. If `q > 4e` and one account holds, an increase above q/2 identifies uniform delay. For `q ≤ 4e`, the two ranges of possible increases overlap. The earlier guarantee `qk > 4e` can hold while this one fails. If intermediate settings are inaccessible, retaining the old readings more precisely cannot supply that experiment.
 
 **Return to the service decision.** C.11 can support diverting this traffic to a spare instance if an independent qualification covers the interval, capacity, permission and remaining causal possibilities. Conjecture alone cannot justify diversion. A successful diversion still leaves the causal question to C.28.
 

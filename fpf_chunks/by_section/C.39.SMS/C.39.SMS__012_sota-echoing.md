@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 90656
-line_end: 90671
+line_start: 90804
+line_end: 90825
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -38,5 +38,11 @@ Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-0047
 
 [Liberatore, *Common equivalence and size after forgetting*, Lemma 8](https://arxiv.org/pdf/2006.11152#page=49) shows how eliminating intermediate names can force an exponential expansion in a restricted language. Section 4.4 uses the construction for a choice of presentation. The bound on lists does not apply to a language that lets the reader combine alternatives directly.
 
+[Cerna and Kutsia, §3.1](https://www.ijcai.org/proceedings/2023/0736.pdf#page=3), explain how to generalize expressions by substitution. [Babble](https://arxiv.org/abs/2212.04596) searches among equivalent expressions for useful abstractions. In §4.3.2 the specialists must justify the equivalences. For ways to update aggregates see [Budiu et al., §7.3](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=16). [Motik et al.](https://www.cs.ox.ac.uk/boris.motik/pubs/mnph19maintenance-revisited.pdf#page=13) examine what happens to counts when deductions depend on one another cyclically.
+
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
+
+For the equality between the largest matching and the smallest cover in §4.3.3 see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). The equality is for unit costs.
+
+When assessing independent invention, leave the choice open. When teaching, a demonstration may help. In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), studying a worked solution before instruction gave better transfer scores than trying to invent a solution at that stage. Choose how to teach on evidence for the learner and the task.
 

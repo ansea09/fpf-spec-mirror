@@ -6,12 +6,12 @@ section_id: "C.29.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__012_sota-echoing.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:11 — SoTA-Echoing"
-line_start: 75623
-line_end: 75654
+line_start: 75676
+line_end: 75709
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -48,6 +48,8 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 #### C.29.2:11.3 - Cost the represented objects, not the problem label
 
 [Qiskit Aer's simulator documentation](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html) supplies a comparator: dense state-vector storage, alternative simulation representations, and controls that discard matrix-product-state coefficients. **Adopt** representation-sensitive counting in :4.6 and **reject** treating a truncation setting as an accuracy guarantee for an arbitrary observable. The :5.3 payload arithmetic and restricted product-state construction expose the gain. The suitable general simulator remains unselected until the state family, operations, output and error are known. Reopen the calculation when those conditions or the algorithm change.
+
+For whole lots (§4.3.1), **adapt** [Brown’s completeness criterion](https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm) to a finite stock. If the interval breaks, [Demaine, Ku and Solomon, Lecture 18, pp. 4–6](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/f62798df9d8020e1c92130bd76a26f20_MIT6_006S20_lec18.pdf#page=4) give the subset sum recurrence and its dependence on the numeric target. We use the same choice of taking or skipping a lot to derive score limits. A test of existence alone leaves the best score open.
 
 #### C.29.2:11.4 - Let executing capabilities change the formulation
 

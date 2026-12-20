@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 89362
-line_end: 90377
+line_start: 89411
+line_end: 90430
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -176,6 +176,10 @@ When plausible accounts recommend different actions, develop a serious rival and
 **Try this for yourself.** What would count as success? What do I work out afresh each time? Why do I trust the result? What change would leave me able to do the same work but give me reason to doubt the result? Would I notice in time?
 
 **Devise an operation from the grounds for accepting the result.** How would you check the result in the new situation? Pick a property you would check. What could vary without spoiling it? Look for an operation that lets you make just such changes, or one that establishes the property in the first place. Which part of the argument now holds for a family of tasks? What must you still learn or do in each one? In [§5.5](https://fpf.tools/C.39:5.5) a maker uses the way two lengths will be compared to devise a way of cutting the material. When you try the method, reconsider the choices that depended on anything that turned out differently.
+
+**Could I start with something I would have to find at the end?** Imagine checking an unfamiliar method. Where would you have to find a match, a reason or a way through? Look even where the instruction merely says *check that these fit*. What exactly has to exist? Try choosing it first. What can you now build around it? Who could still make that choice, with what information? If your design must work for *every* choice someone else can make, keep the design fixed. Could that participant make a permitted choice it fails to handle?
+
+If the old generator excludes an acceptable result, show why and try to construct one. Now compare two ways of replacing it. On the same task with the same facts and means, what would it cost to generate freely and then check? What can you build directly from the condition? To test the reach of each approach, start with an arbitrary acceptable result. Can you work back to a choice that would generate it? Could several choices produce that same result? In [C.40:4.11.4](https://fpf.tools/C.40:4.11.4) the difference changes which methods a search favours.
 
 **Before I try again, what would even a successful attempt leave me unable to do?** Imagine having exactly what you are trying to obtain. Try using it for the purpose that led you to seek it. Include what you could still do or find out then.
 

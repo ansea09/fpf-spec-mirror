@@ -6,12 +6,12 @@ section_id: "C.28.MR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__010_consequences.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:9 — Consequences"
-line_start: 73409
-line_end: 73416
+line_start: 73440
+line_end: 73443
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -23,9 +23,5 @@ keywords:
 
 ### C.28.MR:9 - Consequences
 
-The practitioner obtains a reproducible model-based consequence and can locate which proposed change produces it. This supports comparisons of control rules, experimental proposals and organizational mechanisms under their stated assumptions.
-
-The method also exposes useful partial results. A fixed intervention outcome may be available when a baseline contrast is not. A bound may already separate two choices. These results preserve progress without requiring a complete empirical programme.
-
-The main effort lies in recovering the mechanisms and conditions needed to answer the query. More elaborate equations can increase solving cost while leaving a decisive omitted interaction untouched. A small model is preferable when it already resolves the receiving question under adequate assumptions.
+The derivation locates the change that produced a difference between control rules, proposed experiments or organizational mechanisms. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
 

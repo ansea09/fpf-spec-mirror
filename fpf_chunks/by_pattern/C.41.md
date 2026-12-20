@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
-line_start: 98004
-line_end: 98248
+line_start: 98242
+line_end: 98486
 dependencies:
   - "A.3.1"
   - "A.3.2"

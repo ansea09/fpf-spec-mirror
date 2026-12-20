@@ -6,12 +6,12 @@ section_id: "C.22.1:7"
 section_title: "Solution — one adaptation signature over the C.22 anchor"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__008_solution-one-adaptation-signature-over-the-c-22-anchor.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:7 — Solution — one adaptation signature over the C.22 anchor"
-line_start: 67522
-line_end: 67557
+line_start: 67550
+line_end: 67587
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -61,9 +61,11 @@ keywords:
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**Find a case that needs the missing choice.** Can the old generator still produce an acceptable answer? Try to construct one. To rule it out, show why each proposal it can produce fails at least one requirement. Running out of search time alone leaves that question open. If the old method works, the case may test recognition of that fact. Look for a permitted change that makes the restriction decisive ([C.40:4.2](https://fpf.tools/C.40:4.2)).
+**What choice has to return?** Suppose a restriction is lifted. If any satisfactory answer will do, try the old generator first. You can test whether the successor notices that the old method suffices. To force a change, find a permitted task on which every answer it can produce fails. Give the reason each fails. An unsuccessful search alone leaves that question open.
 
-**Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. Would securing the service meet the promise? Would teaching the operation? After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
+If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
+
+**Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. Would securing the service meet the promise? Would teaching the operation? To choose what to supply and which groups to teach, see [C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1). After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
 
 **What had to be ready beforehand?** If the customer may later choose any one of several changes, find one affordable preparation covering the whole offer. Can the same holder handle every allowed choice, however that preparation turns out? Work back from the first move that must differ. What must the holder know, have, learn or obtain by then? Can they start before they know which job is theirs? Where demands still look alike, find a common move that allows every required continuation. Check each later choice all the way to completion. Base each move on the distinctions the holder can make then, including what they can tell about the outcome of preparation ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). If that fails, what would earlier notice, another generator or an assured service let you offer? Which decisions would the holder still make?
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.MC.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
-line_start: 100737
-line_end: 101110
+line_start: 100975
+line_end: 101348
 dependencies:
   - "A.15.1"
   - "A.3.1"

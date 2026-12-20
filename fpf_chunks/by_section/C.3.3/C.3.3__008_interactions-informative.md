@@ -6,12 +6,12 @@ section_id: "C.3.3:7"
 section_title: "Interactions (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__008_interactions-informative.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:7 — Interactions (informative)"
-line_start: 59497
-line_end: 59530
+line_start: 59525
+line_end: 59558
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -42,8 +42,8 @@ For a named candidate apply KB-04 under the receiving `KindSignature`. Author a 
 **Who else could qualify?** Which members of the receiving kind could the supplier miss? Find out how each needed candidate could reach you (C.3 §5). Suppose the supplier only releases whole groups. If there is one partition, request each group that could contain a required case. With two partitions, you may be able to pay less.
 
 * There are finitely many batches. Each case belongs to one row and one column. Its record comes with either batch and bears the same identity in both. These are the only sources. You must obtain every required record. Choose once, before learning which cases occur. All requests can be met together at fixed additive nonnegative fees.
-* Mark each crossing where a required case can occur. Request rows and columns covering every mark. This suffices, counting duplicate deliveries once. It is necessary because an uncovered mark allows a missing case. Establish that the source itself would receive the case.
-* With many marks, use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each row an arrow from the source at its fee and each column an arrow to the sink at its fee. At each mark add a compulsory arrow from row to column, with capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A compulsory arrow crosses forward exactly when neither is bought. Every cover therefore gives a cut at its price and every minimum cut gives a cheapest cover. Buying all rows costs less than one compulsory arrow.
+* Mark each crossing where a required case can occur, even if some cannot occur together. Request rows and columns covering every mark, counting duplicate deliveries once. An uncovered mark allows a missing case. Establish that the source itself would receive the case.
+* For equal fees use [matching and cover](https://fpf.tools/C.39.SMS:4.3.3). For unequal fees use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each source-to-row and column-to-sink arrow capacity equal to its fee. At each mark draw a row-to-column arrow of capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A row-to-column arrow crosses forward exactly at a missed mark. Buying all rows costs less than one such arrow. Thus every minimum cut gives a cheapest cover and every cover yields a cut at its price.
 
 **What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
 

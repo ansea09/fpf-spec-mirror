@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.PO.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
-line_start: 76257
-line_end: 76479
+line_start: 76304
+line_end: 76534
 dependencies:
   - "A.18"
   - "A.19"
@@ -114,13 +114,21 @@ A recipient wants to answer each of finitely many yes or no questions by checkin
 
 For example, two grades of qualification may both require inspection skills. One adds electrical testing and the other leak testing. Find a crew meeting only the first qualification and another meeting only the second. Each would have to rank above the other. A list of crews sorted by total skills cannot repair this.
 
+**How could I discover an implication?** To refute “every A is B”, find one A without B. Suppose I can only ask whether I can select distinct examples, one per place on a list of required features, with features allowed to repeat and no further constraints. On a fixed finite collection, increase the number of B places until the last feasible count is known. Can I fill them **and one A place**? That is exactly the exception I need. All B examples must fill B places. Try the reverse direction too. This settles inclusion on that collection. The inference can fail with reusable examples or a limit on list length (C.29.1 §4.4.1.3).
+
+**How do we use one scale?** Given the numbers passing the tests, consider the list from most demanding to least. At position i, at least i examples must pass its test since all earlier choices have to pass it too. This suffices. At most i − 1 have been used, leaving a suitable example free. To make the selection, get access to the examples and take any such one at each step. With incomparable tests this can take the only example needed later.
+
 **Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
 
-**How many scales if we can design them afresh?** Suppose each test must use one threshold on one scale. Group equivalent tests. Put the weaker group below the stronger whenever passing the stronger guarantees passing the weaker. Partition the groups into chains. Each chain gives one scale by the construction above. Every valid assignment gives such a partition. Often a partition into *k* chains and *k* mutually incomparable groups already prove the minimum.
+**How many scales if we can design them afresh?** Use one threshold on one scale per test. Group equivalent tests. A partition into chains gives one scale per chain. Conversely, in any solution take one test per group. Those on each scale form a chain. Often *k* chains and *k* mutually incomparable groups prove the minimum.
 
-For a larger calculation with *n* groups and established implications, make a left and a right copy of each group. Link each left copy to the right copy of **every** strictly stronger group, including indirect comparisons. Select as many links as possible with no shared endpoint (maximum bipartite matching). With *m* selected links, the minimum is `n − m`. Read each link as “next in the chain”. Each group has at most one predecessor and one successor, and strict increase precludes cycles. Each link saves one chain. Conversely, the consecutive pairs of any partition give a matching.
+**How can we find both?** Give each of the *n* groups a row seeking a follower and a column offering to follow. In each row mark **every** strictly stronger group (passing it implies passing the row test), even through a group needed elsewhere. Use [the matching and cover in C.39.SMS §4.3.3](https://fpf.tools/C.39.SMS:4.3.3). Join the *m* picked pairs. Each group has at most one immediate neighbour on either side. Strict increase prevents cycles, leaving `n − m` chains.
 
-To enlarge a matching, start at all unused left copies. Follow unused links to the right and selected links back. If you reach an unused right copy, swap selected and unused links along that simple path and repeat. Otherwise stop. A larger matching would give such a path, since after removing shared links the two matchings form alternating cycles and paths and some path must have an extra link from the larger one. With *e* links, at most *n* successful searches and one final search cost `O((n + 1)(n + e))` with adjacency lists. Include the work of establishing the implications. If some are unknown, chains made from proved links still give an upper bound. Count scales separately from the cost of obtaining the grades.
+**Which tests force this many scales?** The *m* covering lines touch at most *m* groups. Groups with **neither row nor column taken** are incomparable, since any comparison would escape the cover. That gives at least `n − m` groups and at most one per chain.
+
+With *e* implications listed by row, at most *n* improvements and one final search cost `O((n + 1)(n + e))`. Count establishing implications and grading separately. With some implications unknown, proved chains still give an upper bound. To match it, find as many incomparable groups, with exceptions both ways for each pair.
+
+**What changed, a possible neighbour or an implication?** Adding one link to a matching problem can save at most one more chain. Delete it from the new matching to see why. But suppose k mutually incomparable groups lie below X and k others above Y, with no further comparisons (`k ≥ 1`). We need 2k chains, one for each of the 2k mutually incomparable outer groups. X and Y fit on two of these chains. Here every pass pattern consistent with the stated implications can occur. Now restrict the domain by requiring every case passing Y to pass X. Every lower group can precede every upper one. Pair them off, placing X and Y together in one chain. The k lower groups remain incomparable since a case can still pass any one alone. So k scales suffice and are necessary. One implication with its consequences saved k scales.
 
 ##### C.29.PO:4.2.4 - Which requirements do I still have to check?
 
@@ -248,7 +256,7 @@ In OSI the model distinguishes the layer, the entities within it and the service
 
 [Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of requirements. A recorded trace alone cannot establish those requirements.
 
-[Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
+For [Dilworth’s theorem](https://www.math.cmu.edu/~af1p/Teaching/Combinatorics/F03/Class14.pdf), §4.2.3 constructs both chains and an antichain. [Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
 
 ### C.29.PO:12 - Relations
 

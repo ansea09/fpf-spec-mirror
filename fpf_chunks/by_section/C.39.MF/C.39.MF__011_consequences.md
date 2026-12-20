@@ -6,12 +6,12 @@ section_id: "C.39.MF:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__011_consequences.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:9 — Consequences"
-line_start: 91941
-line_end: 91946
+line_start: 92097
+line_end: 92102
 dependencies:
   - "A.15.6"
   - "A.3.1"

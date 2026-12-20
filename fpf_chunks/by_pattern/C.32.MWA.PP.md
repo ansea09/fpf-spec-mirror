@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.PP.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
-line_start: 85073
-line_end: 85833
+line_start: 85124
+line_end: 85882
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -286,9 +286,7 @@ There may be enough time in total and a qualified performer for every job. Can y
 2. For each job list the slots that work for it **in every situation in that group**. Check access to the required inputs, authority, capability and delivery to the next user in time. Drop a pairing if it could fail. A later choice of performer needs a way to secure one in time with the information then available. Use distinct slots only if those arrangements can be realized together.
 3. Try assigning a distinct listed slot to each job. Repeat for every group the promise covers. If every group has a complete assignment and the allocator can select and implement it in time, you have a way to keep the promise. Conversely, a firm assignment made with the same information must work throughout the group. Every pairing it uses must be on those lists.
 
-**Find a way to rearrange the work or show where it cannot fit.** Start with any partial assignment that uses distinct listed slots. From an unassigned job follow all its listed slots. From each occupied slot you reach go to the job holding it, then try that job's alternatives. Visit each job and slot at most once per search and remember how you reached it. If you reach a free slot, move the jobs back along that path, starting with the one that can take the free slot. You have placed one more job. Repeat until all are placed or a search fails.
-
-If no free slot is reachable, every slot reached is occupied by a different job reached in the search. The jobs reached, including the unassigned one, have no eligible slots outside the ones reached. There is one more job than there are slots they could use. Even reshuffling all other work within these lists cannot fix that shortage. This is the obstruction in Hall's marriage theorem.
+**Can we rearrange the work?** Try one unassigned job. Follow eligible slots to their holders. Visit each at most once per search and remember how you got there. On reaching a free slot, reassign back along the path. Repeat. If stuck, the reached jobs have only the reached slots. Each such slot belongs to a different reached job, leaving the starting job short (Hall’s condition). Even reshuffling everything cannot help. For the largest partial assignment [search from all unassigned jobs](https://fpf.tools/C.39.SMS:4.3.3), with jobs as rows and slots as columns.
 
 **What would change the answer?** Look outside the slots you reached. Could another slot serve one of those jobs if you changed the means, authority or timing? Alternatively, which assignment did you lose by having to decide too soon? Try the assignments separately in each situation. If they all work, find what the allocator could learn before committing, form the groups again and retry. Sometimes you can reserve capacity early and choose its use later. Include the cost of holding the slots and the time to act on the information. A change that resolves one shortage can leave another.
 
@@ -300,25 +298,25 @@ When relying on an observation, test the whole group of situations left open by 
 
 **Which single cancellation would defeat the whole assignment?** Start with a complete assignment. The jobs stay fixed. You learn of the loss in time to reassign freely. The loss removes just that slot from the lists.
 
-Mark the free slots, including any that no job can use. From each marked slot find every job that could use it. Mark each such job's current slot if still unmarked and remember where that job could move. Continue from each newly marked slot. If a marked occupied slot disappears, follow the recorded moves to a free slot and reassign from the free end. Each move leads to an earlier mark. The jobs in unmarked slots cannot use any marked slot. They fill all the unmarked slots, so losing any one of those defeats every assignment. This single search finds all indispensable slots. To make the handover useful, give the allocator the moves or time and means to recover them.
+Run the same search **with rows and columns exchanged**. Start at all free slots, even those no job can use. From each reached slot try the jobs that could use it. From each reached job follow its assignment to its slot. If a reached slot disappears, move jobs along its recorded path, starting at the free end. A free slot needs no move. The jobs in unreached slots cannot use a reached slot. They fill all unreached slots, so losing any one defeats every assignment. Give the allocator the paths or the means and time to recover them.
 
 To cover up to `k` arbitrary cancellations revealed before assignment, require the following for every nonempty group of jobs.
 
 `number of distinct slots eligible for at least one job in the group ≥ group size + k`.
 
-With fewer, cancellations can leave that group short. With this many, every group still has enough slots after the losses and Hall's condition gives a complete assignment. If a loss changes who can use other slots, rebuild the lists.
+With fewer, cancellations can leave that group short. With this many, Hall’s condition still holds after the losses. If a loss changes other options, rebuild the lists.
 
-**Would new access actually let us use a different assignment?** Suppose you have a complete assignment that uses every slot. You are free to change who does each job. As above, each job needs one slot and the lists give all eligible pairings. The only remaining constraint is that jobs must use distinct slots. What if you could make one more pairing eligible? You might need to decide whether to arrange that access, or to give a successor the means to construct a new assignment.
+**Can we check the margin without listing subsets?** For a nonempty list first check the whole group. Then add `k` copies of one job with the same eligible slots and try a complete assignment. Start over for each job. Success proves the margin for every group containing the copied job. Conversely, the margin suffices since copying adds at most `k` demands to any group.
 
-Try the new pairing. It displaces one job and frees the original slot of the job you moved. Starting at the displaced job, follow the old eligibility lists as above, keeping the new pairing fixed. Can you reach the freed slot? If so, move the jobs along the chain. If you cannot, the shortage argument above applies to the remaining jobs. No complete assignment can use the new pairing.
+**Would new access actually let us use a different assignment?** Return to a complete assignment with every slot occupied. Reassign freely within the lists. Give job A new access to the slot held by B. Can B reach A through the **old** lists?
 
-You can do this reasoning **before** anyone proposes the change. Starting from each job in turn, follow all its old eligible slots to the jobs occupying them. Continue from each newly reached job until you find no more. For a proposed move of job A into the slot held by job B, ask whether **B can reach A**. Reaching A means reaching A’s old slot, the one that would become free. Use a path that stops at A and visits each job just once along the way. It never returns to B, so it leaves B’s slot for A. Conversely, any successful chain after that move traces such a path in the old lists.
+Before moving anyone, follow eligible slots to their **old holders**. Stop at A. A path from B without repeats leaves B’s slot for A. Put A there and reassign back along the path into A’s old slot. If there is no path, fixing A in B’s slot leaves B unable to reach the only free slot. The shortage argument applies. Search once for this move or record who can reach whom in advance.
 
-**Example of what a successor might lose.** Jobs A, B and C occupy slots 1, 2 and 3 respectively. A and B can each use only 1 or 2. Whether C can use only 3 or can use 1 as well, every complete assignment puts C in 3. A and B need the other two slots between them. Now allow A to use 3. Can A take it? Only if C could also use 1. In that case give C slot 1 and leave B in 2. Even a list of **every** former complete assignment would have left out the fact that decides the answer.
+**What could a successor lose?** Jobs A, B, C occupy slots 1, 2, 3 respectively. A and B can each use just 1 or 2 and need both between them. C can use only 3. Giving C access to 1 changes **no** complete assignment. Yet only with that access can we later let A take 3 by moving C to 1.
 
-Now compare two offices. In the first, C’s only alternative to 3 is 1. In the second it is 2. The original complete assignments are again the same. From C you can reach both A and B in either office, since A and B can exchange slots. A and B can reach one another, and neither can reach C. For any one pairing, ask whether it could be used if permitted, regardless of its present status. The answer is the same in both offices for every such question. Yet if A takes 3, the first office must give C slot 1 and the second must give C slot 2. Someone with only those answers and the earlier complete assignments cannot tell which move to make.
+Now compare offices where C’s only alternative is 1 in one, 2 in the other. In both, A and B can exchange slots. Neither reaches C. C reaches both. If A takes 3, C must take 1 in the first office and 2 in the second. So even knowing every old assignment and **which single moves would work if allowed** leaves a successor unable to choose the move for C.
 
-**Return to the arrangement.** If the successor has to carry out the change, keep a usable chain or the means to reconstruct one from the eligible pairs. Check that the successor can still secure the permissions and make the changes in time. For a single change it can be cheaper to follow the lists when needed than to work out all the answers in advance. A chain shows how to change the allocation on paper. A handover that must keep work running throughout needs its own schedule. With spare slots, several changes at once or restrictions on combinations, reconstruct the relevant assignment problem before relying on the earlier answers.
+**Return to the arrangement.** Give the successor a usable path or the means to reconstruct one. For one change, a fresh search can cost less than predicting every move. Check permissions, time and, for uninterrupted operation, a handover schedule. For spare slots, simultaneous changes or coupled choices, reconsider the search conditions.
 
 ##### C.32.MWA.PP:4.7.2 - What must we prepare before we know which work will be needed?
 

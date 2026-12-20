@@ -6,12 +6,12 @@ section_id: "C.40.RQ:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__001_intro.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:intro — Intro"
-line_start: 97047
-line_end: 97054
+line_start: 97285
+line_end: 97292
 dependencies:
   - "A.10"
   - "A.10.1"

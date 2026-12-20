@@ -6,12 +6,12 @@ section_id: "C.22.1:9"
 section_title: "Worked moment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__010_worked-moment.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:9 — Worked moment"
-line_start: 67570
-line_end: 67593
+line_start: 67600
+line_end: 67633
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -45,13 +45,23 @@ To guarantee this, the test must concern a member of the pair. If a material out
 
 For orders AB, AC and BC the early reply can be yes or no. Ask whether the pair contains A. Test A if it does and B otherwise. A service that generates only yes-or-no questions can find this solution.
 
-**Now let the customer allow three replies.** The old question still works. Suppose the customer also adds DE. No material belongs to all three old pairs. So the technician must be able to test at least two different materials, one per order. DE requires a third option, still with only one test per order. The evaluator can now accept questions with three replies, but the old generator can never propose one. A successor could generate groups by choosing test materials instead. A covers AB and AC, B covers BC and D covers DE. Have the customer send the first letter on the list A, B, D that belongs to the pair. Check that the technician can receive any of the three letters and test the indicated material.
+**Now allow three replies.** The old question still works. Suppose the technician wants to test A for AB, C for AC and B for BC. Can the successor design the question? Before the pair is disclosed, each reply must lead to one test. Two replies cannot select three different tests.
+
+Work backwards. Choose a member to test for each pair. Group the pairs by the test chosen and send its name. This generates every deterministic test assignment possible here, up to how the replies are worded. The minimum number of replies for an assignment equals the number of distinct tests it uses. If the generator can propose only yes-or-no questions, change how it forms questions or use another generator. An evaluator that still rejects three replies must change too.
+
+**When must even the old solution change?** Return to supplying any good member of the pair. The technician is free to choose the tests again. Add DE. Keeping the three assignments just requested would require a fourth reply. The three original pairs share no material, so they need at least two tests to choose from. DE needs a third. The customer can send the first member of the list A, B, D that belongs to the pair. The technician still makes one test. Can they receive all three replies and perform the indicated test?
 
 **Could the same technician cover all four orders?** Suppose each material requires its own test fixture. In earlier trials the supplier knew the order and fitted two fixtures, including the one needed for that order. The technician succeeded every time. Now suppose the fixtures must be fixed in place before anyone knows the order. Two cannot suffice, even with the right question. Fit A, B and D if the bench permits it. Otherwise try changing the terms. Could the technician obtain and fit the indicated fixture after the message in time for the test?
 
 **Which restriction matters?** Change what the customer can report in the four-order problem. Suppose the customer knows which material is bad and can say whether the first member of the pair in alphabetical order is good. One bit now suffices. Once the pair is disclosed, supply the first member if the answer was yes and the other otherwise. This works even without the test result.
 
-**Back to the acquisition claim.** Supplying that grouping would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
+**Whose choices must the code allow?** Return to messages determined by the pair alone. One specialist per pair chooses either test independently. Agree on the code **after** seeing their choices, before the order. Count distinct tests for that design. How many replies suffice for **every** design? Mark both materials in each pair’s row ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). For AB, AC, BC and DE four replies naming the tests suffice. A, C, B, D require four.
+
+**Keep every mark.** Now a lead sets one strict ranking. Everyone picks the higher member. A, C, B would put A above B above C above A.
+
+How many replies cover **all rankings** if we can adapt the code to each? In any finite list join materials paired together. In each connected component the lowest never wins. Rank any one lowest there, then repeatedly add a neighbour of those ranked, above them. Every addition wins a pair. Subtract the number of components from the number of materials. Here ABC and DE give three replies. Under either rule, fixing **fixtures** before anyone chooses still takes all five. Each could win.
+
+**Back to the acquisition claim.** Supplying the assignment of a test to each pair would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
 
 **Comparing costs of adaptation.** In a different example, two research setups, A and B, adapt to the same catalyst-search family. The declared threshold is at least 80 accepted predictions out of the same 100 held-out cases under a fixed validation rule. Both start with the same training corpus and no prior exposure to those held-out cases. Time starts when adaptation begins; the budget counts all adaptation and evaluation calls. The rule checks threshold attainment at the end of each round.
 

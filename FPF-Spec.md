@@ -366,13 +366,13 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.27 | **Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change** | Stable | *Keywords:* temporal claim adequacy, temporal claim, state reading, rate reading, temporal trend, rate-change, intervention-sensitive temporal change, effort window, resistance/inertia, rhythm/cadence, throughput, recovery, braking, coasting, stabilization, dynamic benchmark. *Queries:* "Did the limit hold between readings?", "When does a speed, rhythm, throughput, or recovery claim need temporal adequacy?", "How do I separate state, rate, and intervention-sensitive rate-change?", "When is faster improvement not enough for benchmark, quality, viability, or QL claims?" | **Builds on:** C.16, A.3.3, B.1.4, B.1.6. **Coordinates with:** C.27.TA, C.27.RTA, C.16.IR, A.3.4, C.18.1, C.19, C.22.1, C.24, C.25, C.26, C.26.3, G.9, A.10, B.3. |
 | C.27.TA | **Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness** | Stable | *Keywords:* temporal aspect, time window, freshness, currentness, rhythm, cadence, validity window, recovery timing. *Queries:* "Which report is freshest and which one still helps?", "Which time relation matters for this claim or object?", "How do I state freshness, rhythm, latency, or validity window without turning it into evidence, work, or dynamics law?" | **Builds on:** A.3.4, A.3.3, C.27, E.24. **Coordinates with:** A.10, B.3, A.15.1, A.15.2, A.20, A.21, C.16, C.29, E.18, G.11. |
 | C.27.RTA | **Relate the Timing of Work across a System and Its Creators** | Stable | *Keywords:* system in use, creator network, operating time, creation and development time, methodological time, temporal reference, anticipation, delayed observation, prospective memory. *Queries:* "How long can we still wait for a report?", "What could I have known in time to decide?", "When must a new capability be ready to make a difference in use?" | **Builds on:** C.27.TA, A.6.P.RI, A.15.8. **Coordinates with:** A.1.STM, A.22.CGUS, C.27, C.29.1, C.39, C.43, C.44, E.18.NET. |
-| C.28 | **CausalUse-CAL: Causal-Use Questions, Identification, and Realizability** | Stable | *Keywords:* causal-use question, causality ladder, association, intervention, counterfactual, Pearl Causal Hierarchy, Structural Causal Model, causal diagram, causal estimand, identification, counterfactual sampling realizability, causal support components, CausalUseSupportResult, target trial, causal fairness, off-policy causal evaluation, causal-RL evaluation. *Queries:* "Can I say this caused that?", "Is this intervention claim supported?", "What evidence supports a counterfactual claim?", "When does a fairness metric need causal support?", "Is simulation enough for a counterfactual claim?", "Which pattern handles causal benchmark parity?", "When does the current question call for association, measurement, temporal analysis, QL modeling or an ordinary description rather than a causal claim?" | **Builds on:** A.10, B.3, C.11, C.19, C.24, C.26, C.27, D.5, G.5, G.9. **Coordinates with:** A.2.4, A.3.2, A.6, A.15, C.16, G.11. |
-| C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
-| C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
+| C.28 | **CausalUse-CAL: Causal-Use Questions, Identification, and Realizability** | Stable | *Keywords:* causal-use question, causality ladder, association, intervention, counterfactual, Pearl Causal Hierarchy, Structural Causal Model, causal diagram, causal estimand, identification, counterfactual sampling realizability, causal support components, CausalUseSupportResult, target trial, causal fairness, off-policy causal evaluation, causal-RL evaluation, natural choice. *Queries:* "Can I say this caused that?", "Is this intervention claim supported?", "What evidence supports a counterfactual claim?", "When does a fairness metric need causal support?", "Is simulation enough for a counterfactual claim?", "Which pattern handles causal benchmark parity?", "When does the current question call for association, measurement, temporal analysis, QL modeling or an ordinary description rather than a causal claim?", "Would reversing the initial choice help?" | **Builds on:** A.10, B.3, C.11, C.19, C.24, C.26, C.27, D.5, G.5, G.9. **Coordinates with:** A.2.4, A.3.2, A.6, A.15, C.16, G.11. |
+| C.28.CM | **Construct and Challenge a Causal Model** | Stable | Start with the outcome to explain or change. Choose variables and mechanisms that can distinguish the competing accounts at the scales the question requires. Compare their consequences under observation, recording, selection and intervention. Use an existing model where it already answers the question. *Queries:* "Which differences among parts could change this account of the whole?", "Which observation or change would distinguish these explanations?", "Does asking for a choice change it?", "How can I check d-separation without listing paths?" | **Coordinates with:** B.5.FM, B.5.2, C.16, C.27, C.28, C.28.MR, C.29, C.11.DUA and A.15.9. |
+| C.28.MR | **Derive an Intervention Consequence by Mechanism Replacement** | Stable | Use when a causal model is available and a changed mechanism must be followed to its consequence. Replace the targeted equation, retain the other mechanisms and input law, and derive a value, distribution, contrast or useful bound. *Queries:* "What follows if this rule is replaced?", "Which equations stay in place while their output values change?", "Is the intervention outcome determined when the baseline is not?", "What later feedback must be represented?", "What proposal would the changed search generate?" | **Coordinates with:** C.28, A.3.3.TR, B.5.MPC, B.5.RR and C.29.1. |
 | C.29 | **Mathematical Lens Use** | Stable | Use when a mathematical representation could expose a needed relation, invariant, obstruction, approximation or resource limit, or when a result is being carried beyond the representation's supported use. Construct the correspondence, derive a consequence and return its meaning and limits to the working question. *Queries:* "Which mathematical construction answers this question?", "What does it preserve or lose?", "What changes in the project if this consequence holds?" | **Builds on:** A.1.1, A.6.P, A.6.RCD, A.3.3, A.19, A.10, A.15, B.3, C.16, E.17.EFP, E.17.ID.CR, A.6.3.RT, A.6.3.CSC and F.9. **Related Methods:** C.29.1, C.29.2, C.29.3 and C.29.BB. **Coordinates with:** B.5.MPC, C.26, C.28 and C.39. |
-| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold? Which individual results must I keep with row and column totals?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
-| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
-| C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
+| C.29.1 | **Mathematical Result Transfer** | Stable | Use when an operation or result must be carried from one mathematical account to another. Compare performing then mapping with mapping then performing, test representative choice and recover a transferable consequence, a bound or a repair. *Queries:* "Does this summary preserve the operation and its permissions?", "Can I update my note after erasing its source?", "Can two represented cases give different answers?", "What could each group have contributed to the total?", "Which trials suffice for the next decision?", "Could one more check settle the choice?", "How many records must I keep if a source can withdraw?", "Which reports should I keep before I know the test?", "Can we filter before comparing alternatives?", "Which groups should we count to test a later threshold? Which individual results must I keep with row and column totals?", "Can I stop counting if a result may be withdrawn?", "How many groups do the reports need to prove a limit on a sum?", "Does the receiving answer correspond to a feasible source action?" | **Coordinates with:** C.29 for the representation question, B.5 for construction and argument recovery, A.3.3 for retained state, and A.6.3.RT for expression under a scheme. |
+| C.29.2 | **Computational Formulation** | Stable | Use when the required answer or available computing means are known, but the state, operations and obtaining procedure are not yet connected. Construct a computation, establish the claimed result and estimate the resources its use consumes. *Queries:* "When does capacity tell me every attainable amount?", "Will finer approximations ever settle the comparison?", "How can these relations yield the newly requested unknown?", "Which representation makes the computation feasible?", "What accuracy or probability guarantee does this procedure provide?" | **Coordinates with:** C.29.1 for result transfer; C.29.3 for realization; A.3.3 for state; A.6.3.RT for notation; C.39 and C.40 for a missing construction. |
+| C.29.3 | **Computational Realization** | Stable | Use when a computation and a candidate executing system are available but their connection is unsettled. Relate preparation, system operation and readout; compare the interpreted result with the required equality, bound or behavior. *Queries:* "What can I commit before I know the order?", "What does this command make the system do?", "Do range, timing or shared state invalidate the result?", "Do correct individual outputs compose into the required joint result?" | **Coordinates with:** C.29.2 for computation, A.6.1 for realization, A.3.3 for state, C.16 for observation, and B.5.MPC for the joint physical question. |
 | C.29.BB | **Construct a Balance across a Boundary** | Stable | Use when a changing total must be related to transfers, production and removal. Choose an additive quantity and included parts, combine compatible accounts and revise them when the boundary changes. *Queries:* "Which transfers cross this boundary?", "What changes when the connector is included?", "Can a bound settle the question without measuring every term?" | **Coordinates with:** A.3.3.TR for state change, C.29.1 for aggregation, C.29.2 for computational preservation, E.18.2 for flow descriptions, and C.11.DUA for further inquiry. |
 | C.29.PO | **Establish What an Order Allows You to Conclude** | Stable | *Keywords:* partial order, level, grade, rank, ladder, rung, scaleless, scale-free, composition scale, scale invariance. *Queries:* "How many scales do our checks need?", "Which properties must I still check?", "Which cases can I leave out?", "Which sequences can we still rule out?", "Is this pair comparable?", "Does a higher grade cover this task?", "What stays the same across scales?" | **Builds on:** C.29, B.5.MR, A.18. **Coordinates with:** A.19, E.10, C.30.STRAT, C.28, C.18.1. |
 | C.30 | **Architecture and Selected-Structure Adequacy** | Stable | *Keywords:* grounded architecture, ArchitectureRelation, ArchitectureClaim, ArchitectureOf@Context, selected structure, actual and candidate architecture, architecture question, next architecture move. *Queries:* "Which holon and actual or candidate structure are we reasoning about?", "How does the organization of the whole account for the required result, and what would establish that it actually works this way?", "When does the question need description work or candidate synthesis?" | **Builds on:** A.22, C.2.1, A.6.3, A.7, E.17.0, E.17, E.10.D2, F.18. **Coordinates with:** C.30.AD, C.30.ASV, A.6.F, C.30.TFS-REL, C.30.LCA, C.30.ILC, C.32, C.32.MLAO, C.32.CONWAY, C.32.PAD, C.32.ADR, C.32.ADA, C.29, C.16, C.25, C.28, A.19.CPM, A.19.SelectorMechanism, C.18, C.19, G.5, C.11, A.10, B.3, A.20, A.21, A.15. |
@@ -422,7 +422,7 @@ Use Part and cluster headings to locate content. E.4 explains how Kernel, broade
 | C.39.RP | **Organize a Repertoire for Method Development** | Stable | A comparison or proposal lacks a usable repertoire. Recover source contributions, variants, evidence and operating conditions; keep candidate status and stop when the receiving use has enough supply. | C.39.MF; F.0.1; A.3.1.DR and A.3.1.MR for distinct recovery questions; G.5 for a needed Method-family registry or selector-facing result; G.11 for an applicable refresh question. |
 | C.39.RQ | **Derive Criteria for a Method in Use** | Stable | What does the recipient need to do? Derive the criteria a way of working has to meet. Separate the contribution from the choice of means and identify what could change each condition. | C.39.MF; C.11 and C.11.DUA for demands and choice; A.3.1; C.32.MWA.PP for arrangements. |
 | C.39.MC | **Continue Method Development from Changed Conditions** | Stable | A new fact changes a connected Method-development question. Obtain the next needed result, preserve unaffected qualifications and reopen the affected questions and dependent uses without making a reading route into Work order. How far should you check a method you might reconsider? If testing stops at the first failure, which test orders will let the next developer reconsider a rejection (§4.4.1)? | C.39; A.3.1.QM, B.1.5.CM and C.32.MWA.PP for distinct results; A.15.7 for ongoing Work choice; A.22.CGUS only when a formal structure is needed. |
-| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? Which parents can replace one another after a change of grouping (§4.12.1)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
+| C.40 | **Develop Branching Search from Reusable Material** | Stable | Use when the work calls for a variant, a way to search, or an account of previous search. Examine a variant for its intended use. To design a search, connect generation, examination and retention. To explain what was tried, follow the actual attempts and their outcomes. If a proposal disappears, check each step separately (§4.2.1) and ask whether the order of arrival can hide the trial (§4.2.2). When can we drop a check that someone else takes over (§4.2.1)? Which selections survive a handover (§4.2.3)? Which findings can share a signal (§4.2.4)? Compare search rules with incomplete records (§4.8.2). Where would a new preference first change the search (§4.8.3)? Which parts of two methods must change together (§4.11.1)? Which combinations let us predict an answer from a parent’s trial (§4.11.2)? Can the team choose without the supplier (§4.11.3)? How can we turn a test into a way of generating methods (§4.11.4)? Which parents can replace one another (§4.12.1)? Which losing variants could win after a restriction lifts or a group splits (§4.12.2)? Use C.40.CD when problems and ways need development together, and C.40.CU to develop an unfamiliar response into a useful and reproducible application. | **Uses:** professional variation and examination Methods. **Coordinates with:** C.39 for a missing obtaining explanation, C.38 for finite comparison, C.18 for archive and front claims, C.19 for live-pool policy, and C.11 for local choice. |
 | C.40.CD | **Develop Problems and Ways of Solving Them Together** | Stable | Use when a changed problem affects the way worth trying, and its result can change the next useful question. Construct the problem change, develop the obtaining operation, examine target use and retain the connection to the original need. *Queries:* "What question does this failure or new construction open?", "Which part of the original need does the narrower result answer?", "How do problems and methods develop together?" | **Uses:** B.5.QD, B.5.RC, B.5.TU and C.39.RO. **Coordinates with:** C.40 for material variation; B.5.MPC and B.5.MPC.R for the physical, mathematical and computational connection; C.18 and C.19 for archive and continuation-policy claims; C.11.DUA for worthwhile inquiry. |
 | C.40.CU | **Develop a Useful and Reproducible Use of a Construct** | Stable | Use when an unfamiliar response or a possible use beyond the assigned function needs to become a useful repeatable application. Let the receiving use select the worthwhile probe, compare whole ways of obtaining that use, realize the arrangement and make its conditions and operations recoverable for another occasion or performer. A changed deadline or receiving condition can require a different arrangement without invalidating the original response. | **Builds on:** C.40. **Uses:** C.28.CM, C.16.MR, C.16.IR, C.16.RM, C.38, C.11 and direct domain realization Methods. **Coordinates with:** C.40.CD, C.39.RO, B.1.5.EW, B.1.5.RS and C.32. |
 | C.40.OCN | **Construct a Bounded Opportunity** | Stable | Use when a useful future contribution is unsettled. Connect the problem, proposed promise, the directions needed for the intended use, supports and qualified reachability into one inspectable opportunity or an exact gap. | Uses: C.40.OI, C.40.OC, C.40.NU, C.40.PC, C.40.DC, C.40.JF, C.40.OP, C.40.RQ and A.15.9. Coordinates with: Decision Design; PSDA.19 for a development-direction advising engagement; C.11 for choice. |
@@ -52611,19 +52611,19 @@ This pattern combines these constructive contributions into a common comparison 
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result, counterexample or available construction changes what you could usefully investigate, but the next question is unclear. A failed conjecture may reveal a missing condition. A successful calculation may supply an operation that makes a previously impractical question approachable. The work is to turn that change into a question you can begin to answer.
+**Use this when** a result changes what you could investigate but the next question is unclear. A failed conjecture can reveal a missing condition. A successful calculation may make another inquiry affordable. Even an unbroken run of successes can hide a choice (§4.2).
 
-**First useful move.** Recover the step at which the earlier reasoning failed, or the operation that has become available. Ask what it lets you distinguish, construct, explain or change. For example, a triangle refutes the claim that every connected graph can be divided into two groups with every edge crossing between groups. It also suggests asking for a construction that returns either the division or an obstruction.
+**First useful move.** Where did the argument fail, or what operation became available? What can you now distinguish, build, explain or change? A triangle refutes the claim that every connected graph admits a division into two groups with every edge crossing between groups. Could we return either a division or an obstruction?
 
-The result is a question with an understood answer form, an attainable way into it and a reason to pursue or retain it. If the assignment is to formulate the question, this can complete it. If an earlier answer is still owed, explain what the new question contributes to it. Some investigations are free to develop a concept or a reusable operation before any eventual application is known.
+Give the question an answer form, a way in and a reason to pursue or retain it. That may complete a request to formulate a question. If an earlier answer is still owed, explain the contribution to it. In open research you can develop a concept or an operation before knowing its eventual use.
 
-Use an adequate question. If the question is clear and the missing contribution is a way to answer it, C.39 supplies that search. This pattern is useful when the result sought or the question's conditions need to be developed.
+If the question already suffices and you need a way to answer it, use C.39.
 
 ### B.5.QD:2 - Problem
 
 “Find the next interesting problem” leaves the crucial work undone. Many variations merely change a number or a name. Others repeat a failed claim with a convenient exception, ask for information the available description cannot determine, or generate questions whose answers would add nothing to the inquiry.
 
-A useful next question grows from a consequential change: an exposed dependency, a new object or operation, a newly distinguished case, or a result that can be used elsewhere. The difficulty is to construct that question while preserving what the earlier work established and keeping a feasible point of entry.
+Which dependency, distinction or newly available operation makes a different question worth asking? Where could we start, keeping what the earlier work established?
 
 ### B.5.QD:3 - Forces
 
@@ -52645,17 +52645,24 @@ Enter with the result that changed the inquiry. Reuse a known formulation or der
 
 State the earlier question and what the work obtained. Identify the part that matters: a counterexample, an unresolved inference, a constructed object, a computational operation or a distinction the earlier description omitted.
 
-For a failure, locate its scope. A counterexample to a lemma can expose a defect in one argument while leaving the main conjecture undecided. A counterexample satisfying the main conjecture's premises refutes that conjecture. A program's failure on a case may instead concern its implementation. Recover the relevant reasoning under B.5.RA or B.5.RR when this difference is unclear.
+**On failure**, locate its scope. A counterexample to a lemma can leave the conjecture open. A case meeting the conjecture’s premises but violating its conclusion refutes the conjecture itself. A program can fail even with a sound algorithm. If the scope is unclear, recover the argument (B.5.RA) or trace a changed premise (B.5.RR).
 
-For a success, recover what can be done with the result. Explain its inputs, output and application conditions. A computation that produces cumulative totals, for example, may provide a way to answer many interval questions. Its reusable contribution is the relation between those totals and the intervals.
+**On success**, recover the inputs, operation and conditions of use. Even if you needed only a grand total, the running totals can answer other questions (§5.3).
 
-Keep independently supported results available. They can supply the construction, limiting case or partial answer for the next question.
+Keep independently supported results for the next construction or partial answer.
 
 #### B.5.QD:4.2 - Find the relation that can change the question
 
-Follow the earlier result back to a consequential dependency, or forward to an operation it enables.
+Follow the result back to a dependency or forward to something you can now do.
 
-If a description gives the same information for cases that need different answers, construct two such cases. Their difference identifies information a stronger question may need. If an inference depends on an unproved step, state the missing step as a possible question. If an operation succeeds, ask which other inputs, outputs or combinations preserve its useful relation.
+If an inference lacks a step, ask for it. If an operation succeeds, where else would the same relation hold? When two cases look alike but need different answers, their difference suggests what to seek.
+
+**What choice could have escaped every check?** Compare what practitioners can vary in their work with what the method lets them vary. Start where one practice can change a contribution the other takes as given. Who decided to hold it fixed?
+
+* **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, where would the two accounts call for different action? Can you still make an observation there?
+* **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
+
+One construction can serve both purposes (§5.3). Work from the actual choices of what to vary and what to inspect. The answers alone can conceal both. If the proposed change is impossible in the subject or makes no useful difference, look elsewhere. Failure to find a compensation can leave the question open.
 
 Use variations that have a reason in the work. The following are common ways to construct them.
 
@@ -52667,11 +52674,11 @@ Use variations that have a reason in the work. The following are common ways to 
 | An argument needs an unavailable intermediate result. | Ask for a lemma, witness or construction that supplies that step; state how it would be used. |
 | A familiar operation becomes available in another setting. | Ask whether its required relations hold there and what receiving task it can serve. |
 
-Ask what the variation preserves for the earlier question. A counterexample on a tree can refute a claim about all graphs. A theorem for trees can settle a request about all graphs if a valid reduction carries its conclusion back to every graph at issue. Without such a connection, keep the broader claim open. When research direction is yours to choose, you can pursue the tree question for its own mathematical interest. When the broader answer was requested, identify what remains due or obtain agreement to a different result.
+What does the variation preserve? A counterexample on a tree can refute a claim about all graphs. A theorem for trees needs a valid route back to *every* graph at issue to settle that claim. Otherwise leave it open. Pursue trees for their own interest if free to choose. If the broader answer was requested, say what remains due or agree on a different result.
 
-These variations can be combined or repeated. Their purpose is to expose a useful answer.
+Combine or repeat variations that expose a useful answer.
 
-When requirements appear incompatible, B.5.QD.CF recovers the premises producing the conflict and asks what other construction could satisfy the retained need. It distinguishes changing an assumed means or representation from changing a requirement, and can return a useful impossibility when the conditions must remain.
+When requirements seem incompatible, use B.5.QD.CF to recover the conflicting premises. Could you change a means or representation and meet the same need? If the premises must stand, a proof of impossibility may suffice.
 
 **What did I decide by asking the question this way?** Which replacement would you accept or rule out without checking? Why? Can each method do the other’s job? Try both directions. If you would permit both exchanges or rule out both, could one method do both jobs and the other just one? If you always choose the higher rating, what useful ability could you lose? Look for a substitution on which two plausible rules give opposite answers. What would you do differently depending on the answer?
 
@@ -52731,39 +52738,39 @@ To see what two tests together could establish, allow time to check both P and Q
 
 Say what would answer the question: for example, a construction, an explanatory relation, a bound, a counterexample or a condition under which an operation works. State the objects, allowed changes and premises that can alter the answer.
 
-Connect that answer to its possible use. “Find a partition” and “return a partition or an odd-cycle witness” make different contributions: the second also explains failure. “Predict the position” and “bound the reachable positions” may serve the decision at different effort.
+What would the answer enable? An odd cycle explains why the requested division fails. Returning either the division or an obstruction can therefore settle feasibility. A bound on position may settle the same decision as an exact prediction at less cost.
 
-Separate a proposed answer from the question. “Does this procedure always terminate on finite inputs?” remains a useful question when the proposed positive answer is false. The failing case can open the question of a termination condition or another procedure.
+A false answer need not spoil the question. A failure to terminate on a finite input can lead from “Does it always terminate?” to “Under what conditions?” or “Which procedure will?”
 
-If a question combines several missing contributions, make the dependency visible. For a physical calculation, you may first need a model that determines a quantity, then a computation of that model, then an interpretation for action. B.5.MPC coordinates those contributions. Name the first unresolved connection so a person, AI agent or group can work on it using the available subject knowledge and tools.
+Which contribution is missing first? For example, a physical calculation may need a model, a computation and an interpretation for action. B.5.MPC connects them. Give the person, AI agent or group taking it up a way to begin there.
 
 #### B.5.QD:4.4 - Find an entry that reveals what the question requires
 
 Choose an entry that exposes what must be done. A small case is useful when changing one condition reveals an obstruction or a lost distinction. If the relevant dependence already follows from an argument or a construction over arbitrary admissible inputs, use that reasoning directly. To distinguish two possible explanations of an occurrence, seek grounds about that occurrence. A new hypothetical case can show how the explanations differ.
 
-Use the result to improve the question. A successful case can expose a reusable relation. A failed case can identify a missing premise, an incompatible demand or an operation to be developed. If two admissible cases give different answers from the same supplied information, ask for the missing distinction or a result valid for both.
+A success can reveal a reusable relation. A failure can expose a missing premise, a conflict or an operation to develop. If admissible cases sharing the description give different answers, what would distinguish them? What would still hold for both?
 
-A case establishes its result. A broader mathematical claim needs its derivation, and applying a physical model needs the relevant physical basis. The question can be useful before those answers are established: the first attempt should make the next contribution more identifiable.
+A case establishes its result. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
 
-Begin with available reasoning and information. Obtain further evidence only when its possible answers can change the useful inquiry enough to justify the effort under C.11.DUA. An existing bound or conditional answer may settle the use.
+Begin with what you can already establish. A bound or conditional answer may suffice. Seek evidence only if the possible answers could change the inquiry enough to warrant the effort (C.11.DUA).
 
 #### B.5.QD:4.5 - Choose an attainable inquiry
 
-Compare the few questions that remain candidates. Ask what each answer would enable and where work could begin with the available capabilities, collaborators and resources. Include the cost of learning or obtaining a missing operation when it affects the choice.
+What would each answer enable? Where could you start with the available capabilities, collaborators and resources? Include the cost of learning or obtaining a missing operation when it affects the choice.
 
-A worthwhile first question may be narrower than the eventual aim: establish a limiting case, find one witness, recover a missing lemma or test a proposed connection. Explain how that result would contribute to the larger question. If the contribution is available, use it and select the next unresolved step.
+A limiting case, witness, lemma or connection may be within reach. How would it serve the larger question? Use any contribution already available and find the next unresolved step.
 
-E.10.INT helps distinguish useful interest from novelty, surprise or a local scoring heuristic. A question can be worth pursuing because it opens further constructions, changes what can be explained or makes another question approachable. Its eventual practical destination may remain unknown. When problems and ways of solving them must develop together, use C.40; retain a promising alternative when its prospective use justifies doing so.
+A question can open other inquiries, explanations or constructions before its eventual use is known. E.10.INT distinguishes this interest from novelty and local scores. Use C.40 to develop problems and solutions together. Keep alternatives worth retaining for later use.
 
-Continue with the chosen question, the contribution that makes it attainable and the dependency it is meant to resolve. Stop when the requested result is in hand. In an open inquiry, a better use of the available effort can justify changing direction. For a fixed assignment, a reason to stop investigating identifies a limit on the answer unless the work already meets the assignment or its holder has changed it.
+Continue with the chosen question, its entry and the dependency at issue. Stop at the requested result. In open research, a better use of the effort may justify a change of direction. On a fixed assignment, stopping short leaves a limit on the answer unless the person responsible changes the assignment.
 
 #### B.5.QD:4.6 - Separate question recognition from answer assurance
 
-Recognize the opening from a changed possibility of inquiry. One worked counterexample or a useful new operation can be sufficient to begin developing the question.
+One counterexample or a useful new operation can reveal an opening.
 
-Judge the question by whether it has a recoverable meaning, a possible contribution and a workable point of entry. Judge its proposed answer by the claim it makes. A conjecture, a proven relation, a simulated result and an observed physical effect support different uses. Apply their subject Methods and B.3 when the receiving use needs that assurance.
+Judge the question by its meaning, promise and feasible start. Judge the answer on its own grounds. A conjecture, proof, simulation and observation support different claims. Where assurance matters, use the relevant subject methods and B.3.
 
-Reuse the question while its purpose and conditions remain applicable. Reopen it when a result changes its premises, available operations, attainable scope or intended use. A solved question can open another valuable one; an adequate answer can also end the present work.
+Reuse a question while its purpose and conditions hold. Revisit it when the result changes the premises, means or scope. A sufficient answer can end the work or suggest another question.
 
 ### B.5.QD:5 - Archetypal Grounding
 
@@ -52795,15 +52802,32 @@ The two questions support different uses. If an actuator must meet the point at 
 
 #### B.5.QD:5.3 - A successful cumulative computation opens an interval question
 
-A program can construct cumulative totals for an integer array a. It starts with S[0] = 0 and sets S[i+1] = S[i] + a[i]. For a = [2,-1,3,4], the result is S = [0,2,1,4,8].
+For an array of integers, start at `S[0] = 0` and accumulate `S[i+1] = S[i] + a[i]` without overflow. Each `S[i]` sums the entries before position i. For `[2,−1,3,4]` we obtain `[0,2,1,4,8]`.
 
-The original task needed the total 8. Recovering the operation reveals that each S[i] gives the sum before position i. This opens the question: **Can we answer many interval-sum queries from the cumulative totals?**
+We needed only the total 8. **What else can we find quickly?** Number the boundaries 0 through n. For `0 ≤ l ≤ r ≤ n`, interval `[l,r)` contains positions l through r−1. Splitting the first r entries at l gives the interval sum `S[r] − S[l]`. The last two entries give `S[4] − S[2] = 7`.
 
-Specify an interval by indices l and r, with 0 ≤ l ≤ r ≤ n; it includes l and ends just before r. Splitting the first r elements at l gives S[r] = S[l] + sum(a[l],...,a[r-1]). Hence the interval sum is S[r] - S[l]. For the last two elements, l = 2 and r = 4, so the answer is 8 - 1 = 7. For l = r the answer is 0.
+With all the prefixes stored, each answer costs two lookups and a subtraction. Changing entry i by d adds d to every S[j] for j > i. Frequent changes raise another question. Which arrangement of data suits this mix of updates and queries?
 
-This is a general derivation under integer arithmetic with enough capacity to avoid overflow. Each query uses two stored totals and one subtraction after the array has been prepared. Whether preparation is worthwhile depends on how many queries and changes the application requires.
+**Suppose we inherit only sums for certain intervals.** The totals for `[0,2)`, `[1,3)`, `[2,4)` and `[0,4)` cover every entry. Each entry belongs to a different combination of intervals. What could still escape us?
 
-If a[i] changes by d, every S[j] with j > i changes by d. Frequent changes therefore open a further question: which data organization supports the required mixture of updates and interval queries? That question can be developed when the workload makes it relevant. The successful cumulative operation answers the unchanged-array question.
+Add 1 to the first entry. To preserve the first sum, subtract 1 from the next entry. Continue restoring sums. We get `[3,−2,4,3]`. All four totals still agree. Which interval could expose the change?
+
+**Now try to generate a variant.** Suppose an editor can add or subtract 1 throughout any listed interval, as often as needed. Can we raise just the first entry by 1? Use the changes we just found as weights. Every edit preserves the alternating sum `a[0] − a[1] + a[2] − a[3]`. The proposed edit changes it.
+
+**How can we find the hidden choice in a long list?** Link the boundaries of each listed interval. Do this separately for measurements and edits. A single drawing and argument serve both when the lists coincide.
+
+* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes.
+* **No path.** Mark r and every boundary reachable from r with ones and all others with zeros. At each entry take the right mark minus the left. The differences sum to zero over every listed interval and to 1 from l to r. For measurements, add them to the entries. Every known sum stands but the requested sum changes. For edits, use them as weights. Every permitted edit preserves the weighted sum but the requested increase would change it by 1.
+
+Thus for unrestricted integers and these operations alone, a path is necessary and sufficient. Here odd and even boundaries are separate. Reading `[0,1)` distinguishes the arrays. Allowing that edit enables every interval edit. For example, follow 1 to 0 to 2. Subtract the first entry from the sum of both to find the second. To raise just the second, lower the first, then raise both.
+
+**Where else does this work?** In each drawing label the connected groups, including isolated boundaries. Visit each boundary and follow each link once each way. Keep the first links by which you reached new boundaries to recover paths.
+
+Can we edit every interval whose sum we can find? Check each measurement link. If its ends share an edit group, an edit path can replace that link. If any link fails, it gives a counterexample. Exchange drawings to test the converse. Both hold exactly when the groupings agree, even with different links.
+
+**Which new freedom matters?** Look where adjacent labels differ. To gain all intervals in either drawing, add available links joining still separate groups. From c groups we need c−1 such links. Each removes one separation. If several groups remain, no available link crosses between them.
+
+Check the operations. With increases alone a path requiring subtraction can fail as an edit. Could another sequence work? For arbitrary groups even the arithmetic matters. From all pair sums of three integers, halve the sum of the three totals and subtract the opposite pair to find each entry. Yet adding or subtracting 1 on a pair always changes the grand total by an even number.
 
 ### B.5.QD:6 - Bias-Annotation
 
@@ -52836,19 +52860,19 @@ Mathematical search often favors statements that can be proved. Question develop
 
 ### B.5.QD:9 - Consequences
 
-Question development turns both failure and success into possible further work. It can preserve a useful construction, make a missing premise investigable or reveal a result that serves another practice. Contributors can divide the work around those identified dependencies.
+A failed argument can expose a tractable premise. A successful construction can serve another practice. A dependency shows contributors where to divide the work.
 
-There is a cost to opening alternatives. A few consequential variations and a revealing attempt often suffice. Some questions remain worth keeping until a needed operation, collaborator or use becomes available; others can be set aside after their first attempt shows little prospective contribution.
+Opening alternatives costs effort. Try a few consequential changes. Retain a question awaiting an operation, collaborator or use if that prospect warrants it. Drop one with little promise.
 
 ### B.5.QD:10 - Architectural Rationale
 
-A new question needs an operation of construction. The instruction to find an interesting question becomes usable when it points to a dependency that failed or an operation that became available. This also connects developing a theory with applying it: an application can expose a new question, and a theoretical construction can create an application that could not previously be attempted.
+A failed dependency or a newly available operation gives us something to vary. This works both ways. An application can expose a theoretical question and a theoretical construction can make an application feasible.
 
-The answer form matters because it determines what work counts as progress. A witness of impossibility can be as useful as a successful construction for deciding an allocation. A bound can answer an operational question while a unique prediction remains unavailable. These alternatives are obtained by examining the earlier result and its use.
+The answer form determines what counts as progress. An obstruction can settle the feasibility of a division. A bound can settle a decision that an exact prediction would leave waiting.
 
-The small case and the broader question develop together. Working the case tests whether the question identifies a real difference; stating the broader question prevents the case from becoming the only thing learned. Retaining unaffected results makes this development cumulative.
+A small case can expose the difference. Returning to the broader question tells us what we can use elsewhere. Retain unaffected results so the next inquiry can build on them.
 
-Practical interest includes opening future inquiry. The method asks for the next intelligible contribution while leaving later uses open.
+An intelligible next contribution can justify inquiry even with later uses open.
 
 ### B.5.QD:11 - SoTA-Echoing
 
@@ -52862,9 +52886,9 @@ Section :4.3 instead evaluates the question's contribution separately from a pro
 
 For deriving an inquiry from competing substitution rules, **adapt** [Dyer and Richerby, *An Effective Dichotomy for the Counting Constraint Satisfaction Problem*, Lemma 1](https://algorithms.leeds.ac.uk/wp-content/uploads/sites/117/2017/09/DR-2013.pdf#page=6) and [Damásdi et al., *On Covering Numbers, Young Diagrams, and the Local Dimension of Posets*, §4](https://page.math.tu-berlin.de/~felsner/Paper/loc-bip.pdf#page=15). Apply the first result on rectangular relations to methods paired with tasks by equality of labels. The sets of tasks served by any two methods are identical or disjoint. The second source describes nested sets in difference graphs. Ranking by a single score with a threshold for each task gives just such sets. Section :4.2 uses these consequences to find a case worth investigating. How well a method serves a task calls for evidence from the work itself. Reconsider both rules when the answer depends on who performs the work or on which adaptations are allowed.
 
-For finding further uses of a successful operation, **adopt** Blelloch's constructive treatment of all-prefix-sums in *Prefix Sums and Their Applications* (1993), §1.1. It exposes an operation and its application conditions, improving on retaining only a program's final answer. Section :5.3 uses cumulative addition to develop an interval question; its range-sum derivation is worked here.
+For a successful computation **adopt** the all-prefix-sums operation in [Blelloch (1993), §1.1](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf). Keeping intermediate results opens other questions. Associativity alone does not supply subtraction. Reconsider §5.3 with different arithmetic, operators or workloads. The parallel implementations are separate methods.
 
-Prefix operations over other associative operators can serve other questions, but subtraction requires the additional algebraic structure used in this example. The source's parallel implementations are separate Methods. Reopen when the operations, numeric semantics or workload change. [Author's chapter](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf).
+**Extend** the [AtCoder range-sum argument](https://atcoder.jp/contests/abc238/editorial/3370?lang=en) from the grand total to finding an unanswerable question. Shifting the prefix values on a component excluding boundary 0 preserves [all observed differences](https://www.cs.columbia.edu/~djhsu/coms3251-f22/notes/connectivity.pdf#page=8). Section 5.3 turns that shift into both a rival account and an obstruction to editing. Compare [Sevi and Laulainen, p. 4](https://arxiv.org/pdf/2611.30070#page=4), a preprint on alternatives that agree throughout the observed combinations. For §4.2 ask what can still vary before choosing which uncertainty to reduce. Revisit the alternatives if the admissible changes or observations differ.
 
 For questions beyond a fixed objective, **adapt** Wang et al.'s *Enhanced POET* (2020), §§2–3, through C.40's coupled development of problems and ways. Relative difficulty and transfer can make a question worth retaining even when it is poorly served by the present best method. Against requiring a known route to a final objective, :4.5 keeps a useful nearer contribution and examines its cost.
 
@@ -53397,6 +53421,10 @@ As the window moves right, neither count falls. When a prediction enters or leav
 Allow **any real prediction** and every difference matters. For `d₁ < d₂`, prediction `d₁ − 2e` fits only the first. No finite codebook covers a continuous range exactly.
 
 **What if the supplier kept only a range?** Suppose every `d` in `[a,b]` and no other is possible. The prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. Otherwise the lost reading matters. For a finite set of possible differences, check the nearest to `p`. At least one fits if and only if that distance is at most `2e`. For rounded readings first check the error model.
+
+**How could we have found a different explanation?** Keep even the exact times at both settings. Which part of the delay could move? Suppose the runs share a prefix of reads and we can add individual delays. Under the second account each extra read adds q. For k ≥ 2, move q from the first extra read to the last, if the mechanism allows this. This changes neither endpoint. For the first extra read this rival predicts zero instead of q. This way we can construct a rival before anyone names a particular fault (B.5.QD §5.3).
+
+Would timing just one more setting help? Suppose stopping after the first extra read preserves the delay up to that point. Compare with the original low setting under the same offset. If `q > 4e` and one account holds, an increase above q/2 identifies uniform delay. For `q ≤ 4e`, the two ranges of possible increases overlap. The earlier guarantee `qk > 4e` can hold while this one fails. If intermediate settings are inaccessible, retaining the old readings more precisely cannot supply that experiment.
 
 **Return to the service decision.** C.11 can support diverting this traffic to a spare instance if an independent qualification covers the interval, capacity, permission and remaining causal possibilities. Conjecture alone cannot justify diversion. A successful diversion still leaves the causal question to C.28.
 
@@ -59513,8 +59541,8 @@ For a named candidate apply KB-04 under the receiving `KindSignature`. Author a 
 **Who else could qualify?** Which members of the receiving kind could the supplier miss? Find out how each needed candidate could reach you (C.3 §5). Suppose the supplier only releases whole groups. If there is one partition, request each group that could contain a required case. With two partitions, you may be able to pay less.
 
 * There are finitely many batches. Each case belongs to one row and one column. Its record comes with either batch and bears the same identity in both. These are the only sources. You must obtain every required record. Choose once, before learning which cases occur. All requests can be met together at fixed additive nonnegative fees.
-* Mark each crossing where a required case can occur. Request rows and columns covering every mark. This suffices, counting duplicate deliveries once. It is necessary because an uncovered mark allows a missing case. Establish that the source itself would receive the case.
-* With many marks, use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each row an arrow from the source at its fee and each column an arrow to the sink at its fee. At each mark add a compulsory arrow from row to column, with capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A compulsory arrow crosses forward exactly when neither is bought. Every cover therefore gives a cut at its price and every minimum cut gives a cheapest cover. Buying all rows costs less than one compulsory arrow.
+* Mark each crossing where a required case can occur, even if some cannot occur together. Request rows and columns covering every mark, counting duplicate deliveries once. An uncovered mark allows a missing case. Establish that the source itself would receive the case.
+* For equal fees use [matching and cover](https://fpf.tools/C.39.SMS:4.3.3). For unequal fees use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each source-to-row and column-to-sink arrow capacity equal to its fee. At each mark draw a row-to-column arrow of capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A row-to-column arrow crosses forward exactly at a missed mark. Buying all rows costs less than one such arrow. Thus every minimum cut gives a cheapest cover and every cover yields a cut at its price.
 
 **What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
 
@@ -67543,9 +67571,11 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**Find a case that needs the missing choice.** Can the old generator still produce an acceptable answer? Try to construct one. To rule it out, show why each proposal it can produce fails at least one requirement. Running out of search time alone leaves that question open. If the old method works, the case may test recognition of that fact. Look for a permitted change that makes the restriction decisive ([C.40:4.2](https://fpf.tools/C.40:4.2)).
+**What choice has to return?** Suppose a restriction is lifted. If any satisfactory answer will do, try the old generator first. You can test whether the successor notices that the old method suffices. To force a change, find a permitted task on which every answer it can produce fails. Give the reason each fails. An unsuccessful search alone leaves that question open.
 
-**Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. Would securing the service meet the promise? Would teaching the operation? After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
+If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
+
+**Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. Would securing the service meet the promise? Would teaching the operation? To choose what to supply and which groups to teach, see [C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1). After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
 
 **What had to be ready beforehand?** If the customer may later choose any one of several changes, find one affordable preparation covering the whole offer. Can the same holder handle every allowed choice, however that preparation turns out? Work back from the first move that must differ. What must the holder know, have, learn or obtain by then? Can they start before they know which job is theirs? Where demands still look alike, find a common move that allows every required continuation. Check each later choice all the way to completion. Base each move on the distinctions the holder can make then, including what they can tell about the outcome of preparation ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). If that fails, what would earlier notice, another generator or an assured service let you offer? Which decisions would the holder still make?
 
@@ -67575,13 +67605,23 @@ To guarantee this, the test must concern a member of the pair. If a material out
 
 For orders AB, AC and BC the early reply can be yes or no. Ask whether the pair contains A. Test A if it does and B otherwise. A service that generates only yes-or-no questions can find this solution.
 
-**Now let the customer allow three replies.** The old question still works. Suppose the customer also adds DE. No material belongs to all three old pairs. So the technician must be able to test at least two different materials, one per order. DE requires a third option, still with only one test per order. The evaluator can now accept questions with three replies, but the old generator can never propose one. A successor could generate groups by choosing test materials instead. A covers AB and AC, B covers BC and D covers DE. Have the customer send the first letter on the list A, B, D that belongs to the pair. Check that the technician can receive any of the three letters and test the indicated material.
+**Now allow three replies.** The old question still works. Suppose the technician wants to test A for AB, C for AC and B for BC. Can the successor design the question? Before the pair is disclosed, each reply must lead to one test. Two replies cannot select three different tests.
+
+Work backwards. Choose a member to test for each pair. Group the pairs by the test chosen and send its name. This generates every deterministic test assignment possible here, up to how the replies are worded. The minimum number of replies for an assignment equals the number of distinct tests it uses. If the generator can propose only yes-or-no questions, change how it forms questions or use another generator. An evaluator that still rejects three replies must change too.
+
+**When must even the old solution change?** Return to supplying any good member of the pair. The technician is free to choose the tests again. Add DE. Keeping the three assignments just requested would require a fourth reply. The three original pairs share no material, so they need at least two tests to choose from. DE needs a third. The customer can send the first member of the list A, B, D that belongs to the pair. The technician still makes one test. Can they receive all three replies and perform the indicated test?
 
 **Could the same technician cover all four orders?** Suppose each material requires its own test fixture. In earlier trials the supplier knew the order and fitted two fixtures, including the one needed for that order. The technician succeeded every time. Now suppose the fixtures must be fixed in place before anyone knows the order. Two cannot suffice, even with the right question. Fit A, B and D if the bench permits it. Otherwise try changing the terms. Could the technician obtain and fit the indicated fixture after the message in time for the test?
 
 **Which restriction matters?** Change what the customer can report in the four-order problem. Suppose the customer knows which material is bad and can say whether the first member of the pair in alphabetical order is good. One bit now suffices. Once the pair is disclosed, supply the first member if the answer was yes and the other otherwise. This works even without the test result.
 
-**Back to the acquisition claim.** Supplying that grouping would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
+**Whose choices must the code allow?** Return to messages determined by the pair alone. One specialist per pair chooses either test independently. Agree on the code **after** seeing their choices, before the order. Count distinct tests for that design. How many replies suffice for **every** design? Mark both materials in each pair’s row ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). For AB, AC, BC and DE four replies naming the tests suffice. A, C, B, D require four.
+
+**Keep every mark.** Now a lead sets one strict ranking. Everyone picks the higher member. A, C, B would put A above B above C above A.
+
+How many replies cover **all rankings** if we can adapt the code to each? In any finite list join materials paired together. In each connected component the lowest never wins. Rank any one lowest there, then repeatedly add a neighbour of those ranked, above them. Every addition wins a pair. Subtract the number of components from the number of materials. Here ABC and DE give three replies. Under either rule, fixing **fixtures** before anyone chooses still takes all five. Each could win.
+
+**Back to the acquisition claim.** Supplying the assignment of a test to each pair would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
 
 **Comparing costs of adaptation.** In a different example, two research setups, A and B, adapt to the same catalyst-search family. The declared threshold is at least 80 accepted predictions out of the same 100 held-out cases under a fixed validation rule. Both start with the same training corpus and no prior exposure to those held-out cases. Time starts when adaptation begins; the budget counts all adaptation and evaluation calls. The rule checks threshold attainment at the end of each round.
 
@@ -72204,29 +72244,17 @@ If a scheduling model already includes that work and the point of commitment, us
 
 **Plain-name.** Causal-use calculus.
 
-**Intent.** Develop a causal answer to the question the practitioner faces, or assess what a proposed causal claim is supported to say. Establish the conditions under which the explanation or intervention consequence follows.
+**Intent.** Explain an outcome, derive an intervention consequence or assess a causal claim.
 
-**Primary EntityOfConcern.** The causal-use question arising from an outcome to explain, a proposed intervention or an offered claim. What would change under the intervention, what explains the observed difference, or what can be said about the counterfactual?
+**Primary EntityOfConcern.** The causal-use question. What explains the difference? What would change under the intervention? What can we infer about a counterfactual?
 
-**Scope.** Use the domain's causal models, intervention and outcome definitions, and scientific evidence to determine which statement is supported and under which limits.
+**Scope.** Establish what follows from the subject's causal models, interventions, outcome definitions and evidence, and where it holds.
 
 ### C.28:0 - Use This When
 
-Use `C.28` when a recipient needs to explain an outcome, derive what an intervention would change, or assess an offered result about a causal effect, counterfactual, fairness claim, policy or benchmark. Common cues include:
+Use C.28 when an explanation or decision depends on **what caused an outcome or what a change would achieve**. “Recipients did better, so the method works”, “this policy would have prevented failure”, “the metric proves fairness” and “the benchmark establishes causal superiority” all need the question behind the claim. Which conclusion will someone rely on?
 
-- “method A improves the outcome”;
-- “users who received X did better, so X works”;
-- “this policy would have prevented the failure”;
-- “the model shows what would have happened”;
-- “this fairness metric proves the intervention is fair”; and
-- “this benchmark shows that one causal method is better”.
-
-The cue opens a question, not a verdict. Ask what claim is being supported and what use of the evidence depends on that support.
-
-**Not this pattern when.** If the task only reports a measurement, temporal change or model output without causal reliance, continue with that direct task. Section :4.11 locates the relevant neighboring pattern when a return is needed.
-
-
-**Simulation at entry.** “The simulator produced these traces” can finish as a model-output report. “These traces support what would happen under policy P” opens C.28: identify the model, assumptions, validation and the causal use they support.
+**When to stop.** A measurement, temporal change or simulator trace can stand as a report (:4.11). If the trace is used to predict what a policy would cause, establish the model, assumptions, validation and supported use.
 
 #### C.28:0.1 - What Goes Wrong If Missed
 
@@ -72239,23 +72267,23 @@ The cue opens a question, not a verdict. Ask what claim is being supported and w
 
 #### C.28:0.2 - What This Buys
 
-The first result is a supported statement with its limits and the next useful step. Section :4.0 locates additional support components by the question each answers; open a specialist profile only when its result is needed.
+A supported answer, its limits and the next useful step. Add a specialist result (:4.0) only when the question needs it.
 
 #### C.28:0.3 - First-Minute Questions
 
-1. What outcome needs explanation, which change is under consideration, or what proposed claim needs assessment? What causal question must the answer settle?
-2. Is the requested statement about an observed association, an intervention, or a counterfactual?
-3. What observations, experiments, model assumptions or derived results are available?
-4. Which live threat could overturn the conclusion: for example, confounding, time order, missing comparison cases, interference, measurement error or transfer to another population?
-5. What statement is supported under those conditions, and what further evidence or calculation would change it?
+1. Which outcome, proposed change or claim needs explaining or assessing?
+2. Do we need an association, an intervention result or a counterfactual?
+3. Which observations, experiments, assumptions and derivations do we have?
+4. Could confounding, timing, missing comparisons, interference, measurement error or a change of population overturn the answer?
+5. What can we say now? What evidence or calculation would change it?
 
-When the causal question requires relations that have not yet been constructed, use C.28.CM to turn the subject account and material alternatives into explicit causal models. Return with their premises, conditional consequences or a precise missing relation. A verdict on the supplied evidence can complete a request to assess that evidence. If the recipient needs an explanation, give the mechanism and its grounds using an adequate existing model or develop the missing account. If the explanation remains open, state what the available evidence has settled and which relation still needs to be established.
+Assessing the evidence may finish a review. An explanation also needs a mechanism and grounds. Use an adequate model or develop the missing relations and alternatives in C.28.CM. If still open, give what follows and the exact gap. For a rule correcting an initial choice, separate what we can infer about the rule from whether we can get that choice in time (:4.10).
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** Suppose the available comparison says that self-selected teams using method A completed more tasks than teams not using it, while task difficulty and prior team capability were not controlled. Report the observed association; the claim that A caused the improvement remains unsupported by that comparison. The next useful question is whether a design or existing evidence can distinguish the method's effect from those rival explanations.
+**Ordinary first result.** Suppose teams choosing method A completed more tasks than other teams. Report the association. Could task difficulty or prior capability explain both uptake and success? Find a design or evidence distinguishing those accounts before crediting A.
 
-This sentence-level result can finish the task and remain reusable. When a receiving use needs its distinctions separately addressable, the following local form can retain them:
+That answer can stand alone. For separate references use:
 
 ```text
 CausalUseTriageRecord:
@@ -72270,7 +72298,7 @@ CausalUseTriageRecord:
   nextCausalUseAction
 ```
 
-`supportedUse` states the causal statement or evidential reliance supported under the named limits. `unsupportedUse` states the nearby stronger statement or reliance left unsupported by that evidence.
+`supportedUse` states the warranted claim or reliance within its limits. `unsupportedUse` gives the nearby stronger use still open.
 
 ```text
 nextCausalUseAction =
@@ -72291,23 +72319,15 @@ nextCausalUseAction =
   abstainDownstream
 ```
 
-Triage can complete a request to assess an offered claim by stating what the evidence warrants. For a commissioned causal account, use that result to locate the remaining explanatory work. A short statement can carry a complete answer.
-
+Use triage to locate any explanatory work still needed.
 
 ### C.28:1 - Problem Frame
 
-
-The practical question is “what does this evidence support us to say about this causal question, and what would overturn that conclusion?”
+What does the evidence support, and what would overturn that conclusion?
 
 ### C.28:2 - Problem
 
-Three kinds of collapse can produce causal overclaim:
-
-1. **Rung collapse:** observation, intervention, and counterfactual comparison are treated as the same question.
-2. **Support collapse:** data regime, identification, estimation, direct sampling, and simulation are treated as one alternative-valued “basis”.
-3. **Authority collapse:** an evidential conclusion is treated as publication, choice, deployment, fairness, or assurance authority.
-
-C.28 keeps those distinctions visible while allowing a cheap stop.
+Observation, intervention and comparison with the same case under another action can give different answers. Data, identification, estimation, direct sampling and simulation can contribute together. Their combined support still leaves separate decisions about publication, choice, deployment, fairness and assurance.
 
 ### C.28:3 - Forces
 
@@ -72321,13 +72341,7 @@ C.28 keeps those distinctions visible while allowing a cheap stop.
 
 ### C.28:4 - Solution
 
-Use the smallest result that answers the current question:
-
-1. recover the question and its subject, and assess any claim already offered;
-2. retain the question in ordinary prose or a small card when it must be reused;
-3. run the common threat screen;
-4. add only the specialist result needed now; and
-5. issue a small `CausalUseSupportResult` when another pattern must consume the conclusion.
+Recover the question and subject. Assess the offered claim, check threats and add only the required specialist results. Reuse adequate prose directly. A card can help when the question needs a separate reference. Supply a referenced conclusion through `CausalUseSupportResult` when required.
 
 #### C.28:4.0 - Public contract and support components
 
@@ -72354,9 +72368,7 @@ CausalSupportComponentRefs:
   transportabilityResultRef?
 ```
 
-These fields answer different questions. Do not compress them into one exclusive value. Each optional specialist ref identifies the exact result or record used. Keep a component's own assumptions, uncertainty or sensitivity, supported and unsupported uses, and reopen information with that component when its defining contract requires them; do not copy fields merely to complete a standard list.
-
-The common `CausalUseSupportResult` still states its own `supportedUse`, `unsupportedUse`, `limits`, optional evidence window, and `reopenCondition`. Naming a specialist subject in prose does not make its result available to a consumer.
+Combine the exact components needed. Keep assumptions, limits on use, uncertainty or sensitivity and conditions for review with each as required. The common `CausalUseSupportResult` retains its own `supportedUse`, `unsupportedUse`, `limits`, optional evidence window and `reopenCondition`. A topic name supplies no result.
 
 | Component | Question it answers | Does not establish |
 | --- | --- | --- |
@@ -72380,7 +72392,7 @@ CausalEmpiricalDataRegime =
   realizedCounterfactualSamplingData
 ```
 
-`realizedCounterfactualSamplingData` is used only when an A.10 evidence path cites dated sampling Work and the resulting sample or data. A realizability result or WorkPlan alone establishes no empirical regime. Model output is recorded separately through `simulationResultRef`, not as an empirical regime.
+`realizedCounterfactualSamplingData` requires an A.10 path to dated sampling Work and the resulting data. Neither feasibility nor a WorkPlan suffices. Keep model output in `simulationResultRef`.
 
 #### C.28:4.1 - Causality-Ladder Rung
 
@@ -72397,9 +72409,7 @@ CausalityLadderRung =
 
 Potential-outcome notation alone does not select the third rung. The population average effect `E[Y(1)] - E[Y(0)]` uses two interventional marginals and can be a second-rung question. A joint claim such as `P(Y(1) > Y(0))`, or what would have happened to this case given its observed history, needs the corresponding third-rung information. See [Yang and Bareinboim, §2](https://causalai.net/r130.pdf) for the hierarchy's distinction among those distributions.
 
-Lower-rung data may contribute to a higher-rung result only through a replayable identification, bound, or other specialist result. The rung label itself supplies no support.
-
-The rung names the *question* put to a causal model. The levels in `B.5.MR:4.3` name what a model specifies as it is abstracted or refined. A discipline can model a process and ask what was observed, what a specified intervention would produce, or what would have happened in a particular episode. Naming an intervention in a question does not establish that it was performed or reveal its effect. Even a documented action establishes an observed outcome only when the outcome itself is available.
+Bridge rungs by an identification argument, bound or other checkable result. The rung concerns the *question*. Abstraction levels (`B.5.MR:4.3`) concern what the model specifies. The same model can support questions on all three rungs. Naming an intervention leaves its execution and effect open. Even a documented action needs outcome evidence to establish what followed.
 
 #### C.28:4.1a - Causal-Use Claim Kind
 
@@ -72785,34 +72795,71 @@ Additional evidence is worth planning only when it can change a material causal 
 - `unsupported`: the claimed causal statement or reliance is not supported;
 - `undecided`: the available work does not establish a causal conclusion.
 
-When another pattern uses the result for a decision, it checks whether the named support and limits answer its question and applies its own remaining decision conditions. For `undecided`, it chooses whether to seek evidence, abstain or use an available non-causal result. “Report association only” limits the evidential claim; any decision to publish, choose or deploy remains with the receiving pattern.
+For `undecided`, consider seeking evidence, abstaining or using a non-causal result. Apply the receiving decision conditions separately within the supported limits. Even “report association only” leaves the decision to publish, choose or deploy to the recipient.
 
 #### C.28:4.10 - Causal action policy class
 
-Use `CausalActionPolicyClass` only when the action-selection regime changes the causal question. Identify the decision variables, horizon and natural mechanism; say whether the question compares one specified rule or an admissible family. Keep that rule or family with the question. When both behavior and evaluation policies occur, identify which one the field summarizes.
+**Which rule can we assess? Which can we run?** Identify the decisions, horizon, ordinary mechanism and information available at each choice. Compare specific rules or an admissible family. When recording `CausalActionPolicyClass` distinguish the rule that produced the data from the one being evaluated. Omit the field if it changes no support, comparison or decision. `unknown` leaves classification open.
 
-The mechanism distinctions follow [Maiti and Bareinboim, *Sequential Causal Games*, Definitions 2.3, 2.5, 2.7–2.8](https://causalai.net/r145.pdf). Let `X°` be the natural action and `Z` the allowed pre-action information. Order actions causally; `Z` excludes descendants of the current or later action variables.
+In causal order let `X°` be the action the ordinary mechanism would select at the current step. The allowed prior information Z excludes descendants of this and later actions. Following Maiti and Bareinboim, [*Sequential Causal Games*](https://causalai.net/r145.pdf#page=5), Definitions 2.3, 2.5, 2.7–2.8:
 
-| Value | Operative distinction |
-| --- | --- |
-| `naturalBehaviorPolicy` | Leave the natural action mechanism in place. |
-| `interventionalPolicy` | Replace it by a rule `X = g(Z)`, including a fixed action or declared randomized rule. The current natural proposal is not an additional input. |
-| `counterfactualPolicy` | Permit a replacement `X = g(Z, X°)` after observing the natural proposal. This family includes the identity and natural-proposal-independent special cases. |
-| `mixedPolicy` | Use a declared combination of natural and interventional choices, corresponding to the available-class union in Definition 2.8. State the component choices and their selection rule or distribution. |
-
-For this interface, when a concrete rule is represented in the wider counterfactual family, record its simpler natural or interventional case when that reduction holds throughout the stated scope. Keep `mixedPolicy` when the specified combination matters. If selection itself requires the current natural proposal, expose that counterfactual dependence. For a family comparison, retain the declared available family and any restrictions. Thus the scalar is an informative summary of the supplied rule or family, not a disjoint ontology of policies.
-
-**Constructed three-rule example.** For binary `X°`, compare:
-
-| Rule | Outputs for `X° = 0, 1` | Concrete classification |
+| Class | What selects the action? | Example for X° = 0, 1 |
 | --- | --- | --- |
-| Follow the natural action | `0, 1` | `naturalBehaviorPolicy` |
-| Replace it by zero | `0, 0` | `interventionalPolicy` |
-| Replace it by `1 - X°` | `1, 0` | `counterfactualPolicy` |
+| `naturalBehaviorPolicy` | The ordinary mechanism | Follow it → 0, 1 |
+| `interventionalPolicy` | Replace it with `X = g(Z)`, possibly randomized | Always use 0 → 0, 0 |
+| `counterfactualPolicy` | May observe X° and use `X = g(Z, X°)` | Reverse it (`1 - X°`) → 1, 0 |
+| `mixedPolicy` | A specified combination of natural and interventional choices | Toss an independent fair coin to follow or always use 0 |
 
-The last evaluation needs the natural proposal and its relation to outcomes; a fixed-action evaluation does not answer it. A mixed example chooses with equal probability, using an independent coin, between following the natural mechanism and replacing its action by zero. Retain both component choices and their probabilities.
+Here `mixedPolicy` refers to the available-class union in Definition 2.8. The wider counterfactual family includes rules that ignore X° and the identity. For a specific rule give the simpler classification if it holds throughout the scope. Preserve the components and selection law of an actual mixture, dependence on X° even in selecting a component, and any restrictions on a family.
 
-`unknown` records unresolved classification, not another member. Omit the field when it changes no support, comparison or receiving decision.
+##### C.28:4.10.1 - What would reversing every choice achieve?
+
+Consider **one binary choice** at fixed Z with no interference between jobs. For each case let N = X° and let Y₀, Y₁ be outcomes under the two actions. Use one target population, outcome, horizon and subsequent regime. Each action must be possible. Its consequences for that case must be the same however it was assigned. For example, stopping the work to ask for a proposal can break this condition.
+
+Use the ordinary mean n = E[Y_N] and the two intervention means m₀ = E[Y₀], m₁ = E[Y₁]. Obtain each on its own grounds (:4.4–:4.6). The mean among those who chose 0 can differ from the mean if everyone used 0.
+
+**Following and reversing cover both actions once in every case.** Hence
+
+`Y_N + Y_(1−N) = Y₀ + Y₁`, so `E[Y_(1−N)] = m₀ + m₁ − n`.
+
+These are all four deterministic rules using N alone. Independent mixing averages their values. For a larger-is-better outcome, reversing beats both fixed choices and following exactly when n is below the smaller fixed mean. Its gain over the best of those three then equals `min(m₀,m₁) − n`. Compare that gain with the cost of acting on N. If Z varies, apply the comparison within supported strata before averaging a rule that uses Z.
+
+**Example.** Two repair routes each work for half the jobs if always used. With ordinary routing a quarter succeed. Reversing would give three quarters. We needed no individual proposals to derive that rate. We still need the proposal for each job *before dispatch* to run the rule (C.28.MR:4.3). Nor do the means identify who benefits in general. Carry estimation uncertainty through the contrast. If a request to see the proposal changes the work, evaluate that procedure (C.28.CM:5.3).
+
+##### C.28:4.10.2 - Which changes to a choice rule can the totals settle?
+
+With **three routes**, suppose equal shares initially take each route, none succeed and always using any one route would succeed on a third of all jobs. Arrange the routes in a circle. Each job might succeed only on the next route, or only on the preceding one. The same totals allow moving everyone one place forward to succeed on all jobs or none. Yet switching uniformly to one of the other two gives one half for every compatible account. More generally, summing over the K actions as above gives `(Σ mₐ − n)/(K − 1)` for uniform switching to a different action (K > 1), even when several actions could succeed.
+
+**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. For binary success, suppose we also have the ordinary shares pᵢ choosing i and dᵢ choosing i **and** succeeding, both out of all jobs. Picture one row per proposal i and one column per action a. A cell is the share of all jobs in row i that would succeed under a. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
+
+Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the signs +1, 0, −1, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+
+1. In column a give a row coefficient +1 if only g sends it to a, −1 if only h does and 0 otherwise. The weighted sum of cells over all columns is the difference in success rates.
+2. Count the diagonal with its coefficient. The remaining success share `mₐ − dₐ` must lie between 0 and `1 − pₐ`. Also check `0 ≤ dₐ ≤ pₐ` and that the pᵢ form a distribution. If n is given, check that the dᵢ sum to n. Resolve inconsistent inputs before using the bounds.
+3. To maximize the difference, fill +1 rows to capacity first, then 0 rows, then −1 rows, excluding the diagonal. Reverse this order to minimize. Sum the contributions across actions.
+
+Moving any possible share to a higher coefficient improves the sum. Both limits are attainable given only these constraints. Within each row the same jobs can succeed under several actions, so successful subsets for different columns can overlap freely. Additional restrictions such as exactly one workable route can couple columns. Then the limits still enclose the answer but may be loose.
+
+**When do the totals settle the difference exactly?** For probabilities or equally weighted jobs, ignore empty rows and the known diagonal in each column. A zero residual, a full residual capacity or equal coefficients on the remaining rows fixes its contribution. Otherwise take one job from each of two rows with different coefficients. Give one a success and the other a failure under this action. Both are available, so the rest fits. Exchange their outcomes. All supplied totals stay fixed and the difference changes. For probabilities exchange two equal positive shares small enough to fit both rows and the available success and failure masses. Given only these margins, one such column keeps the answer open.
+
+For two given deterministic rules, accumulate the off-diagonal + and − capacities in one pass over rows. Each differing row adds to at most two columns. The remainder of `1 − pₐ` has coefficient zero. This takes linear work and space in K for indexed actions. If the limits straddle the decision threshold, look for a row whose allocation differs between the extremes in a column that affects the comparison. Can we establish the effect of assigning that action there? In the circle example, assigning the next route within one known group and observing success or failure separates the two proposed accounts, given exact outcomes. Other accounts may remain.
+
+**What can I pass on before the next rule is known?** If the effects are established, keep the gain Δ(i,a) over following N from changing just proposal group i to action a. Include the group share in each gain. Set Δ(i,i) = 0. Then `gain(g,h) = Σᵢ (Δ(i,g(i)) − Δ(i,h(i)))`. Groups partition the jobs. If the recipient can ask about any such rule, each single change can itself be requested. The answers must then allow recovery of every Δ. Bounds on them can share a constraint. Optimize the difference jointly as above.
+
+**Whole jobs of unequal weight.** Use one unit in which all job weights are positive integers. Use shares of **weight** throughout, with W the weight of all jobs. Check the consistency conditions in step 2 above and require Wpᵢ, Wdᵢ and Wmₐ all to be integers.
+
+1. Fix which jobs belong to each proposal row. For this calculation its [attainable subtotals](https://fpf.tools/C.29.1:4.4.1.2) suffice. Check the row weighs Wpᵢ and can supply Wdᵢ from whole jobs.
+2. In each column a allocate exactly W(mₐ − dₐ) outside the diagonal. If each remaining row covers every integer through its capacity, fill in the order of step 3 above. Otherwise [optimize the score at that weight](https://fpf.tools/C.29.2:4.3.1), using the row coefficients as scores per unit. An unattainable total rules out this composition.
+3. Add the signed diagonal contributions and divide the summed limits by W. With only these constraints, the limits are sharp. Successes for different actions can overlap freely within each row. Equal limits settle the gain.
+
+**What if we have the weights but lost the assignments?** The same assignment to proposal rows must work for **all** columns. On a short list, try placing jobs in rows within their capacities. Discard assignments that fail any check above. Take the least and greatest over the survivors. If none survive, check the margins and assumptions. For J jobs there are at most `K^J` assignments. First try the outer bounds allowing weights to split if you have grounds that the reports are consistent. Where they leave the choice open, can you trace the proposal on a job that would distinguish the rival assignments?
+
+**Example.** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
+
+* Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
+* Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
+
+Return to the proposed change. Can the dispatcher obtain the original proposal in time to act on the rule?
 
 #### C.28:4.11 - Neighbor selection
 
@@ -72834,17 +72881,17 @@ The last evaluation needs the natural proposal and its relation to outcomes; a f
 
 | Case | Plain bounded result |
 | --- | --- |
-| association only | “The evidence supports an association report; it does not support an intervention-effect claim.” |
-| temporal change only | “The change in time is recorded; a causal-effect claim remains unsupported.” |
-| non-causal simulation | “The simulator produced these traces; no causal use is claimed.” |
-| simulation used causally | “The validated model supports this bounded model-based comparison; it does not supply realized or interventional evidence.” |
-| metric-only fairness | “The metric disparity is reported; causal fairness is not established.” |
-| logged policy | “The evaluation supports only the named behaviour/evaluation-policy regime and overlap limits; unqualified optimality is unsupported.” |
-| cross-rung benchmark | “The methods answer different causal questions; publish the bridge and its loss, report degraded parity, or abstain instead of naming one causal winner.” |
+| association only | “Association established. Effect open.” |
+| temporal change only | “Change recorded. Cause open.” |
+| non-causal simulation | “The simulator produced these traces.” |
+| simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
+| metric-only fairness | “Disparity measured. Causal fairness open.” |
+| logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
+| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
 
 #### C.28:4.14 - Payoff check
 
-Keep a causal-use record only when it changes the supported causal statement, blocks a concrete overclaim, changes evidence work, or supplies a basis to a downstream decision. Remove fields that do none of those things. Prefer triage when it preserves the same boundary.
+Keep only fields that change the supported statement, block an overclaim, change evidence work or inform a decision. Prefer triage where it preserves those limits.
 
 #### C.28:4.15 - Publication-unit boundary
 
@@ -72854,45 +72901,36 @@ When only wording inside one publication unit is unclear, use the publication an
 
 | Case | Result |
 | --- | --- |
-| “Users who received X improved, so X works.” | If comparable observations before and after show improvement among recipients, report that within-group change. A comparison by receipt of X requires a contrast in receipt. Attributing the improvement to X also requires grounds for the outcome under the relevant alternative. |
-| “We changed X once, so the policy works everywhere.” | A record of the change can establish its occurrence. An outcome record can establish what followed in that case. To credit the change, establish a warranted comparison with the alternative. To use an established effect elsewhere, identify the target conditions and what supports transfer. |
-| “The simulator shows what would have happened.” | With no causal reliance, exit to model reporting. With causal reliance, cite the simulation result, assumptions, validation, supported model use, and unsupported realized/interventional use. |
-| “The trial was randomized, therefore the estimate is valid.” | Run the common threats: interference, attrition, measurement, adherence, and analysis can still lower the result. |
-| “The observational estimand is identified.” | Cite the identifying expression/derivation for `identified`; a bound supports `bounded` wording, and a nonidentification witness supports `nonidentified` wording. The label alone is incomplete. |
-| “The fairness metric improved, therefore the intervention is fair.” | Report metric change. A counterfactual-fairness claim additionally needs its causal estimand, counterfactual-identifiability assumptions, estimate-consistency basis when used, and bounded C.28 support before D.5 audits it. |
-| “Logged replay says this policy is optimal.” | Cite behaviour/evaluation policies, overlap, confounding, transport, uncertainty, and bounded support; unqualified optimality is unsupported. |
-| “Method A beats Method B causally.” | Use G.9; different rungs, estimands, support components, endpoints, or windows require a bridge with stated loss, degraded parity, or abstention. |
+| “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
+| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
+| “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
+| “The trial was randomized, therefore the estimate is valid.” | Check interference, attrition, measurement, adherence and analysis. |
+| “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
+| “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
+| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
+| “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
 
 ### C.28:5 - Archetypal Grounding
 
-**System.** A team records higher completion among recipients of X than among other eligible users in the same period. This supports an observed group difference. If only recipients were observed, report their outcomes and any comparable within-group change. To decide whether X would improve the outcome under a proposed deployment, examine the assignment process, the comparison and the conditions of intended use.
+**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. For deployment examine assignment, comparison and conditions of use.
 
-**Fairness.** A report claims counterfactual fairness after a policy change. C.28 identifies the rung and estimand, exposes the additional counterfactual-identifiability assumptions, and cites an estimate with its consistency result when the audit relies on that estimate. Missing identification or consistency lowers the support result even with more of the same data. D.5 carries the `BiasAuditReport@Context` and makes the audit conclusion.
+**Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
-**Policy.** Logged behaviour data are used to evaluate a new policy. The result names both policies, horizon, confounding and overlap checks, transport endpoints when changed, estimate and uncertainty, supported regime, and unsupported unqualified optimality. C.11 or another policy pattern makes the choice.
+**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. C.11 or the policy owner makes the choice.
 
-**Causal RL.** An online learner combines logged behaviour, interventions, and a counterfactual-data source. The sampling-realizability result explains whether that source can be produced; dated Work and the resulting data path show whether it was produced; a separate identification or estimate result says what follows from it. Replay reward does not become an optimal-action claim.
+**Causal RL.** An online learner combines logs, interventions and a proposed counterfactual source. Can it obtain samples? Did it? What do they establish? Replay reward alone cannot settle optimality.
 
-**Evidence Work.** A lab's `CounterfactualSamplingRealizabilityResult` cites its decision Method and positive construction. That result supports planning but claims no sample. The later WorkPlan remains prospective. After sampling, the lab cites independently admitted dated Work and the resulting data in an A.10 evidence path before using `realizedCounterfactualSamplingData`; it adds precise assignment-bound attribution only when the receiving support claim uses it. Identification from those data remains a separate result.
+**Evidence Work.** A lab's `CounterfactualSamplingRealizabilityResult` gives its Method and construction. The WorkPlan still looks ahead. Apply :4.8 to dated Work, resulting samples and any relied-on assignment before claiming `realizedCounterfactualSamplingData`. Identification remains separate.
 
-**Simulation.** A simulator supports rehearsal and sensitivity analysis under named assumptions and validation. The support result blocks realized-sample and intervention-effect wording. A pure simulator-output report exits C.28 earlier.
+**Simulation.** Assumptions and validation may support rehearsal or sensitivity analysis only. See :0 for pure output reports.
 
-**Transport.** The population is unchanged but the care environment and measurement mechanism differ. The transport result names source and target environments and data-generating regimes, then states the assumptions and formula. A population ref alone would miss the shift.
+**Transport.** Care environment and measurement can change for the same population. Give both environments and data-generating regimes, assumptions and transfer formula.
 
-**Benchmark.** G.9 compares an observational predictor, intervention optimizer, and counterfactual policy only after it checks rung, estimand, support components, window, and endpoints. The admissible result may be a selected set or abstention rather than a scalar winner.
+**Benchmark.** Comparing an observational predictor, intervention optimizer and counterfactual policy in G.9 may yield a set or abstention after :4.16.
 
 ### C.28:6 - Bias-Annotation
 
-Watch for these errors:
-
-- using causal terminology as a substitute for support;
-- presenting simulation as realized or interventional evidence;
-- using a metric proxy in place of assessing the causal claim;
-- treating a graph as sufficient support;
-- treating feasibility as performed work;
-- presenting data as the output of a particular sampling run without connecting them to that run;
-- substituting a support label for its basis;
-- reducing a causal benchmark to one score despite material differences in its comparisons.
+Watch for causal words, proxies, graphs or labels standing in for grounds. Check traces claimed as observations, feasibility claimed as execution, data attributed to a run without a link, or one score hiding differences between comparisons.
 
 Recover the question, support components, live threats, supported statement, unsupported statement, and reopen condition in the shortest form that remains replayable.
 
@@ -72906,12 +72944,12 @@ Recover the question, support components, live threats, supported statement, uns
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
 7. The common threat screen routes every live ordinary threat or lowers the result; it is not a mandatory dossier.
 8. Non-causal simulator reporting and simulation-supported causal use take different routes at first entry.
-9. A sampling-realizability result cites its decision Method, any derivation used, and the sampling construction or obstruction required by its status; `unclear` names the unresolved question. Counterfactual-quantity bounds remain in the separate identification result. A prospective result claims no Work or data.
-10. Performed counterfactual-sampling support cites independently admitted dated Work and resulting data or evidence; it cites exact assignment-bound attribution only when the receiving support claim uses it. A WorkPlan or `realizable` label cannot satisfy this branch.
-11. Before execution, evidence design cites a MethodDescription or WorkPlan only when used. When it cites performed Work, it establishes the dated occurrence under A.15.1. A claim attributing that Work to a particular performer establishes its A.13 basis. Performed counterfactual sampling used as evidence also cites the resulting data through A.10. F.6 is required only when that account uses exact assignment-bound attribution.
+9. A counterfactual sampling feasibility result gives its decision Method, any derivation, and the required construction or obstruction. For `unclear` state the gap. `realizable` alone claims no Work or data. Keep quantity bounds under identification.
+10. Using performed counterfactual sampling as evidence requires independently admitted dated Work and the resulting data through A.10. Losing the data can leave evidence that the run took place.
+11. Apply :4.8 to evidence design. Cite a MethodDescription or WorkPlan only if used. Check occurrence (A.15.1), any performer claim (A.13) and any relied-on exact assignment (F.6).
 12. Transport identifies every changed population/domain/environment/data-generating-regime endpoint separately from semantic schemes.
 13. A counterfactual-fairness escalation exposes its additional identification assumptions and, when an estimate is used, estimation consistency before D.5 consumes it.
-14. `CausalActionPolicyClass` identifies the specified rule or available family through :4.10's mechanism and information conditions; reductions, combinations and unresolved classifications stay explicit. Consumers use the same meaning and omit an unused field.
+14. For `CausalActionPolicyClass` preserve :4.10’s rule or family, reductions, mixtures and unknowns across uses. Omit unused fields. Check the information required to act separately from that required to evaluate.
 15. Every specialist field changes support, a downstream decision basis, evidence work, or a reopen condition.
 16. A target-trial mapping result identifies the observational source and every protocol-to-data mapping, gap, residual-confounding assessment, and sensitivity mapping needed for its bounded use.
 17. Every retained specialist result that can independently change support can enter `CausalSupportComponentRefs`; when it shapes further evidence, the evidence-design record can cite the same result without copying it.
@@ -72936,28 +72974,26 @@ Recover the question, support components, live threats, supported statement, uns
 
 ### C.28:9 - Consequences
 
-The pattern makes unsupported causal claims easier to lower while keeping ordinary triage cheap. Consequential claims become replayable across question, support components, threats, limits, and source window. The cost is additional specialist work only where a stronger causal statement or downstream decision depends on it.
+A quick review may close with one sentence. Stronger uses pay for recovering the question, components, threats, limits and source window.
 
 ### C.28:10 - Rationale
 
-Temporal change, a higher metric, a convincing graph, or a plausible simulator can all be useful without supporting a causal effect. Conversely, observational data can support a causal estimate when an explicit identification result closes the inferential gap. C.28 therefore separates the question from the components that support it and separates that evidential conclusion from downstream authority.
+Temporal change, a better metric, a persuasive graph or simulation may leave the effect open. Observations can suffice with a valid identification argument. Neither result decides who may act.
 
 
 ### C.28:11 - SoTA-Echoing
 
 **Which question does the available model answer?** In :4.4, the same observed alarm distribution gives `P(H=1 | S=0)=0.1`, while replacing the alarm mechanism gives `P(H=1 | do(S=0))=0.5` under the stipulated no-feedback model. Reusing the observational answer is cheaper but answers the wrong question when the user proposes to set the output. Mechanism replacement, as explained in [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf), supplies the operation used in the second derivation.
 
-This comparison selects :0.3's question distinction and :4.4's requirement for an identifying expression or derivation. The added cost is stating the causal mechanism and assumptions needed for the requested intervention, instead of relying on the joint distribution alone. If the requested statement is observational, its existing answer suffices. If the alarm initiates cooling, the later-load question requires the changed mechanism and time order; reopen the earlier intervention result.
+Use the observation directly when it suffices. For intervention, give the mechanism and derivation. If the alarm starts cooling, reconsider the later load in time order.
 
 **What supports a counterfactual-fairness conclusion?** The analysis by [Ma, Melnychuk, Frauen and Feuerriegel, 2026](https://proceedings.mlr.press/v323/ma26a.html) identifies two failures in counterfactual-fairness baselines: missing counterfactual-identifiability assumptions and inconsistent counterfactual estimation. Their analysis uses identification up to a measure-preserving indeterminacy and a compatible consistency condition. More of the same data does not generally supply either missing condition.
 
-For a receiving fairness audit, an improved metric or a large dataset therefore leaves a different question from the counterfactual guarantee. Section :4.6 selects a separate identification result and, when the conclusion uses an estimate, its Method's consistency result before D.5 consumes the support. The additional work is justified by that stronger question; an associative disparity report can finish at its own rung. The source supplies this failure analysis and a method-specific remedy, so the consumed guarantee retains its assumptions and scope. Reopen the support when those assumptions, the estimator or the fairness question changes.
+For disparity alone, stop at association. For the stronger guarantee :4.6 requires identification and, if estimating, consistency before D.5. Preserve the remedy's assumptions and scope. Reopen on changes to premises, estimator or fairness question.
 
-**How much interface is useful?** A domain analyst's ordinary causal report can already state a question, assumptions, result and limitations. For the self-selected-team comparison in :0.4, that short report is sufficient: C.28's thin path returns the association and the live confounding question. Requiring the complete specialist profiles would add target, model and result declarations unused by that conclusion.
+**Can we use the ordinary choice?** [Stensrud, Laurendeau and Sarvet, Lemma 1](https://arxiv.org/pdf/2203.03020#page=9) recover a binary action mean within an ordinary choice group by removing the contribution of the other group. [Laurendeau, Sarvet and Stensrud](https://arxiv.org/abs/2404.11510) study what bounds on effects permit in choosing a regime. For the population contrast in :4.10.1 we sum before dividing, so even an empty group needs no conditional mean. For more actions :4.10.2 allocates the residual by the two rules' differences. This can spare collecting a full table, but does not supply missing intervention means or access to a proposal.
 
-When several receiving uses need the same conclusion, the alternative is repeatedly extracting its question and limits from a larger report. Sections :4.0–:4.2 instead provide references to the independently used results and one common support conclusion. This costs explicit identification of those results and their conditions. It can avoid copying an identification derivation, estimate or sampling construction into each receiver. Use that structure when the receiving work needs it; reuse an existing result directly when it already supplies the required information.
-
-These are bounded selections for the illustrated questions. They preserve cheap prose, expose a mathematical difference when it changes the answer, and require stronger support for a stronger fairness claim. Reopen the selected form if it hides a live causal distinction or requires information that the receiving use does not consume.
+**How much interface is useful?** In :0.4 a short report preserves the question, grounds and limits. For several recipients, identifying shared components (:4.0–:4.2) can save repeated extraction of a proof, estimate or sampling construction. Reuse an adequate existing result. Revisit the form if it obscures a distinction or demands unused information.
 
 ### C.28:12 - Relations
 
@@ -72990,13 +73026,11 @@ These are bounded selections for the illustrated questions. They preserve cheap 
 
 ### C.28.CM:1 - Problem frame
 
-Use this pattern when you need to explain an outcome and the mechanism is open, or when you have a proposed cause and need to work out its consequences. Begin with the outcome and the work or process that could have produced it. Trace the conditions, actions and connections that could account for the observed difference. Use subject knowledge and observations to develop a candidate mechanism or challenge one already proposed.
+Use this pattern when the mechanism behind an outcome is open or you need to challenge a proposed cause. Start with the contrast, observations and subject knowledge. Trace the work or process that could produce the difference. Where two credible accounts differ, derive a consequence that could distinguish them or name the missing premise. An annotated sketch and a conditional explanation may suffice.
 
-Begin with one outcome, the contrast that matters, and the relevant observations and subject knowledge. Express two materially different accounts when both remain plausible. Work out a consequence on which they differ, or identify the premise that prevents that comparison. An annotated sketch and a conditional explanation can be the first useful result.
+The object here is the causal model or family of models for this question. Separate the proposed mechanisms and conditions from what happened, what was observed and what warrants each relation. Neither a literature review nor a numerical model is always needed.
 
-The object is the causal model, or family of alternative causal models, being constructed for that question. This is the causal branch of broader modeling and explanation work. The model describes proposed mechanisms and the conditions of a consequence; it remains distinct from the situation, its observations and the evidence for those mechanisms.
-
-Use a sufficient existing model directly. A calculation under known physical relations can finish in B.5.FM or C.28.MR. A disagreement about whose objective should govern needs that practical or normative decision; constructing more causal arrows will not supply it. If a subject relation cannot be recovered, ask for that relation or retain the missing premise. Neither a literature review nor a numerical model is a universal prerequisite.
+Reuse a sufficient model directly. Known physical relations may take you straight to B.5.FM or C.28.MR. Comparing consequences for different objectives can inform the choice. Whose objective should govern remains a separate practical or normative question.
 
 ### C.28.CM:2 - Problem
 
@@ -73048,15 +73082,20 @@ For an equation-based model, write the relevant mechanisms in a form such as Y=f
 
 #### C.28.CM:4.4 - Inspect the whole relevant structure
 
-Follow possible paths between the proposed cause and outcome. Look for common causes, intermediate mechanisms, measurement processes and selection of cases. A common cause can coexist with a causal path. The role of a node is relative to a path and question, not a permanent label attached to the variable.
+For a **directed acyclic graph (DAG)**, trace paths between distinct endpoints, allowing travel either way along an edge and no repeated nodes. Include common causes, intermediate mechanisms, measurement and selection. A common cause can coexist with a causal path. Two arrowheads meeting at an internal node make it a collider on that path. Its role may differ on another path.
 
-For a **directed acyclic graph (DAG)**, the following path test makes that inspection precise. A path joins distinct nodes along edges, ignoring arrow direction when finding the path. At an internal node, two arrowheads meeting there make it a collider on that path; other internal nodes are noncolliders.
+Given a conditioning set W disjoint from the endpoints, a path is open if every internal noncollider is outside W and every collider is in W or has a descendant in W. With no open path the endpoints are d-separated. Under the graph's Markov property this implies conditional independence. An open path permits dependence. Inferring structure from independences needs adequate data and further assumptions, often faithfulness (no extra independences).
 
-Given a conditioning set W disjoint from the endpoints, a path is open when every noncollider on it is outside W and every collider is itself in W or has a descendant in W. Otherwise it is blocked. If every path between two variable sets is blocked, the sets are d-separated by W. For a distribution satisfying the graph's Markov property, d-separation implies the corresponding conditional independence. An open path permits dependence; it does not guarantee it for every parameter choice. Inferring graph structure from observed independences needs further assumptions, often faithfulness (no extra independences beyond those entailed by the graph), as well as adequate data.
+**Check the graph without listing paths.** Include selection in W, even if “reported” is absent from the regression but only reports enter the sample. Mark W and all its ancestors by following parent links. Start at each source as if arriving from a child. For each visit remember the node and the direction of arrival. Expand each such pair only once.
 
-Apply this rule to all relevant paths, including those opened by the way the sample was selected. Conditioning on an incident being reported can matter even when “reported” is absent from the regression.
+| Arrive from | Send the search to |
+| --- | --- |
+| A child | Outside W, to all parents and children. In W, stop this visit. |
+| A parent | To children if outside W. Also to parents whenever marked, including in W. |
 
-Consider the complete graph:
+Only turning from one incoming arrow to another needs the collider mark. All other passages require staying outside W. Reaching any target establishes an open connection. Exhausting the search without reaching one gives d-separation. With parent and child lists, marking and both visits together take work linear in nodes plus edges.
+
+For example, take the following DAG with no other edges:
 
 ~~~text
 Z → X → M → Y
@@ -73065,11 +73104,11 @@ X → S ← Y
 S → D
 ~~~
 
-There are three simple X-to-Y paths. X → M → Y carries the proposed causal mechanism; X ← Z → Y carries a common cause; X → S ← Y is blocked at S before conditioning. Conditioning on Z blocks the common-cause path and retains the causal path. Conditioning on M blocks that causal path. Conditioning on S, or its descendant D, opens the collider path. Inspecting only the fork would miss that selection effect.
+Condition on Z to block X ← Z → Y while retaining X → M → Y. Add M and both routes close. On X → S ← Y the visit from X cannot turn to Y until S is marked. Selecting on S or on its child D marks S and opens the third route.
 
-For a total effect in an appropriate causal DAG, the back-door criterion provides one sufficient adjustment rule: choose measured covariates that are not descendants of X and block every path entering X through an arrowhead. This leaves the directed causal paths available. The resulting identification relies on the model's causal interpretation, suitable data and support for the required comparisons. Failure of this sufficient criterion is not proof that the effect is unidentified. Use C.28 for the identification question rather than inventing an adjustment from one recognizable three-node shape.
+For a total effect, one sufficient back-door test uses measured W excluding descendants of X in the original causal DAG. Run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Failure leaves other identification methods open (C.28).
 
-The ordinary d-separation rule above applies to DAGs. If feedback matters, distinguish times: an outcome at t may affect workload at t+1. A finite time-unfolded model needs its initial conditions and omitted influences justified. An equilibrium with simultaneous causal feedback needs an appropriate cyclic model, its solution conditions and its separation rule. Do not erase feedback merely to obtain an acyclic picture.
+For feedback, separate times where justified. An outcome today can affect tomorrow's workload. Check initial conditions and omitted influences. Simultaneous feedback at equilibrium requires an appropriate cyclic model, solution conditions and separation rule.
 
 #### C.28.CM:4.5 - Derive a consequence that can distinguish the accounts
 
@@ -73160,23 +73199,25 @@ Return to the original two accounts, before either reset. Now suppose an automat
 
 #### C.28.CM:5.3 - Separate AI assistance from assignment and selection
 
-A team reports that AI-assisted tasks had a higher success rate. The question is the effect of using assistance A on success Y for the same eligible task population. Let D denote pre-existing task difficulty and H the worker's prior skill.
+A team reports more successes on tasks using AI assistance A. Would using A improve success Y for the same eligible tasks? Include prior difficulty D and skill H, each affecting both use and success. Compare the account with A → Y to the one without that arrow. Both can fit the report. Adjusting for D and H needs grounds that they block the common causes, comparable versions and adequate overlap. An unmeasured expectation of difficulty affecting use and predictive of success could defeat the adjustment.
 
-One model contains A → Y, D → A, D → Y, H → A and H → Y. The rival keeps the assignment and difficulty/skill relations but omits A → Y: the observed difference could arise through who used assistance and on which tasks. Success rates alone do not settle that difference.
+Selection for a showcase S by both use and success opens A → S ← Y. Recover the eligible population and inclusion process. Randomizing an offer while leaving use voluntary addresses the effect of the offer. If the offer itself teaches a technique, it can improve success even without use. That breaks the exclusion needed to use the offer as an instrument for A. More selected cases cannot fix either defect.
 
-The models permit different intervention consequences even when they fit the same aggregate report. Under the explicit assumption that D and H suffice to block common-cause paths, with comparable treatment versions and adequate overlap, adjustment might identify the chosen effect. Those conditions are additional premises, not results of drawing D and H. If workers choose assistance using an unmeasured expectation of difficulty, preserve that possible influence and return the identification gap.
+**Does asking for the first choice change it?** Look for a draft already produced in ordinary work before advice. Check whether the performer could still revise it, whether the draft governed ordinary action and whether anticipation of review changed its production. The analyst may have a trace that the adviser could never obtain in time. Where feasible, assign advice only after an ordinary choice is available, without advance clues to assignment. Check receipt, use and actual action separately (C.26.2:4.3.1). An on-time message can coincide with a scheduled action. To compare sending early and late, randomize dispatch time where feasible, keep other conditions comparable and follow all assigned tasks. Comparing only messages read in time selects on the response.
 
-Suppose inclusion in the showcase S depends on both use of assistance and success. A → S ← Y adds a selection path; conditioning on showcased tasks opens it. Reconstruct the eligible set and inclusion process before using the selected comparison for the population question.
+If you must ask, compare ordinary work with asking and carrying out the reported choice. To evaluate reversing the **reported** choice, use :4.10.1 of C.28 with that second mean and both fixed-action means under the same request. Hold the request fixed and settle the report before the routing rule can affect it. If routing itself affects performance beyond the action, compare the complete procedures.
 
-Now randomize an offer Z while leaving use A voluntary. The offer's effect is a different estimand from the effect of A. If the offer also teaches a technique used without the AI, Z has a route to Y outside A. Using the offer as an instrument to learn the effect of use would require it to affect success only through use, among other assumptions. The additional route violates that requirement. The model returns the identification question and keeps observed performance descriptive until the required result is available.
+For example, suppose there are two repair routes, each uniquely right for half the jobs. Asking prompts reconsideration. In each group the share choosing correctly rises from a quarter to three quarters. The route totals stay equal. Reversing the reported choice now succeeds on a quarter, even with unchanged fixed-action outcomes. Looking only at how often each route was chosen would miss the reversal of the recommendation.
 
-The useful return can be a revised comparison population, a retained unmeasured cause, or a direct-effect route that invalidates a proposed design. A larger benchmark or more detailed simulation does not resolve those missing premises by itself.
+**Which attempts reached the test?** In a search for better methods, work from the same starting tasks. For each rule distinguish “tested” from “tested and successful”. Dividing the second rate by the first, when the first is positive, describes success among those tested. An untried variant has no observed test result. A lost report may conceal an actual test. For a defined yes/no outcome, a known success share s and unresolved share u of all starts give limits s to s + u. For example, if timely advice yielded a recorded success share 0.6 with 0.2 unresolved, and later advice 0.5 with 0.3 unresolved, the difference could range from −0.2 to +0.3 given just those shares. Those are bounds for the assigned groups. A causal inference still needs its design and uncertainty assessment.
+
+Count rejection as zero only for a goal it really precludes, such as delivery through that test. A different generator may offer different variants. Return to the first changed choice and obtain the missing continuations (C.26.1:4.4.1, C.28.MR:4.3).
 
 ### C.28.CM:6 - Bias-Annotation
 
 The scope is construction for a bounded causal question. Epistemic discipline separates a mechanism proposal from its evidence; pragmatic discipline stops at a useful conditional result; ontological discipline separates variables, their values, observations and the subject being changed.
 
-Narrative closure favors the first fluent explanation. Diagram authority favors a tidy graph. Observed-variable bias omits causes that were not measured. Remedy these tendencies by constructing any materially plausible rival, explaining consequential omissions, and checking how observations and case selection were produced. Retaining every imaginable model can also prevent useful work; narrow the family by subject grounds and the receiving question.
+Test a fluent story or tidy diagram against credible rivals. Check omitted causes, including unmeasured ones, and how cases and observations were selected. Use subject grounds and the question to limit alternatives.
 
 ### C.28.CM:7 - Conformance Checklist
 
@@ -73210,9 +73251,7 @@ The cost is recovering mechanisms, meaningful variables and competing assumption
 
 ### C.28.CM:10 - Rationale
 
-Constructing a causal account and judging its support answer different questions. A coherent hypothetical model can expose a decisive experiment or invalidate an inference without establishing that the model describes the subject. Preserving both the constructive and evidential questions makes that intermediate result usable.
-
-A model family preserves a live disagreement when the available grounds do not select one account. Explicit measurement and selection processes prevent uncertainty about observing from disappearing into a confident story about the subject. Time distinctions make the same discipline usable when an initiating event and an ongoing mechanism differ.
+Even a hypothetical model can rule out an inference or expose a decisive experiment. Keep live alternatives and model selection and measurement explicitly. Distinguish what initiated a change from what sustains it. These moves can guide action while the empirical question remains open.
 
 ### C.28.CM:11 - SoTA-Echoing
 
@@ -73222,6 +73261,8 @@ The comparison concerns usable construction and criticism for a bounded causal q
 | --- | --- | --- |
 | How can a working account become explicit causal assumptions? **Adapt** extraction, translation and critical integration of subject claims. | Directly drawing the preferred story is cheaper but can hide missing or conflicting premises. :4.2–4.3 recover meanings and alternatives; a full evidence synthesis is reserved for questions that need it. | [Ferguson et al., 2020, Table 1 and Discussion](https://pdfs.semanticscholar.org/cb52/45fd90f7942f734911ebd1492c3d3e5a4e24.pdf) supplies a developed construction comparator. Its integration heuristics do not establish causal truth. Reopen when this extraction loses a subject mechanism or a simpler adequate construction is available. |
 | Which conditioning changes the causal question or opens a misleading path? **Adopt** whole-graph path inspection; **reject** deciding from a variable's name or one three-node picture. | Classifying a few familiar motifs is quicker but can miss another open path or conditioning through selection. :4.4 works the entire graph and :5.3 preserves assignment and selection. | [Geiger, Verma and Pearl, 1990](https://ftp.cs.ucla.edu/pub/stat_ser/r116.pdf) gives the formal separation basis; [Cinelli, Forney and Pearl, 2022](https://ftp.cs.ucla.edu/pub/stat_ser/r493-reprint.pdf) supplies a practice comparison for controls. These are conditional graphical results, not tests of omitted subject premises. Change the rule when the graph class or estimand changes. |
+| Must we enumerate paths? **Adapt** directional reachability in :4.4. | Tracing by hand explains a small DAG. Marking ancestors and recording directions bounds the work on larger ones. | [Shachter, Bayes-Ball](https://arxiv.org/pdf/1301.7412#page=4) and [van der Zander and Liśkiewicz, §5](https://proceedings.mlr.press/v115/van-der-zander20a/van-der-zander20a.pdf#page=6) inform the search. We test ordinary d-separation, without exploiting deterministic relations. |
+| Does a proposal precede assistance? **Adapt** prior commitment as an intervention. | Asking for an initial answer makes it recordable but can change the process we want to observe. In :5.3 retain an ordinary draft when possible. | [Buçinca, Malaya and Gajos](https://arxiv.org/pdf/2102.09692#page=7) study an explicit initial decision before advice. Its effect in another task or on another kind of agent requires separate evidence. |
 | How can a change reveal or erase evidence about the past? **Adapt** the distinction between identifying the initial state and identifying the state reached by an experiment. | A test of the final state can be enough for restoration. For the earlier state, §4.6.1 follows what can still be observed across the change. A surviving record outside the system can resolve a difference lost inside it. | [Kushik, El-Fakih, Yevtushenko and Cavalli, *On adaptive experiments for nondeterministic finite state machines*, §1](https://doi.org/10.1007/s10009-014-0357-7) distinguish the two experiments. Here we use that question about time. Neither a finite machine nor causal attribution follows from a list of observed states. |
 | What if the graph itself is uncertain? **Adapt** comparison of the causal query over admissible structures. | Selecting one convenient graph simplifies calculation but can suppress a result-changing rival. :4.5 retains the remaining family and states its shared or differing consequences. | [Padh et al., 2025, §§2 and 6](https://arxiv.org/html/2502.17030v2) supplies a computational line with explicit structural uncertainty; its procedure assumes no hidden confounding and has optimization limitations. [Peters et al., 2014](https://jmlr.org/papers/volume15/peters14a/peters14a.pdf) shows how additional model assumptions can identify structure. Neither licenses assumption-free discovery. Reopen when a qualified result excludes a live rival or reveals another. |
 | How should feedback affect construction? **Adopt** temporal distinction where it answers the query; otherwise request a suitable cyclic model. | Forcing an equilibrium loop into a DAG can delete the operative mechanism. :4.4 and :5.2 retain the horizon and the controller dependency. | [Bongers et al., 2021](https://staff.fnwi.uva.nl/j.m.mooij/articles/21-AOS2064.pdf) supplies existence and interpretation conditions for cyclic structural models. Its theory makes a cyclic alternative available under conditions, not automatically solvable. Reopen when the chosen temporal resolution or equilibrium premise changes. |
@@ -73246,21 +73287,15 @@ The comparison concerns usable construction and criticism for a bounded causal q
 
 ### C.28.MR:1 - Problem frame
 
-Use this pattern when a causal model is available and the working question asks what follows if a mechanism is replaced: a controller uses a different rule, a variable is held at a chosen value, or an action occurs at a specified event. The model may be small enough to calculate by hand.
-
-The subject is the intervention query in that model. The Method constructs the modified model and derives the requested value, distribution, contrast or bound under its assumptions. The practitioner needs the subject meaning of the variables and enough mathematical or computational help to solve the relevant equations.
+Use this pattern with a causal model to derive what would follow from replacing a mechanism. For example, a controller changes rules, a quantity is held fixed or an action occurs at a specified event. Recover what the variables mean, change the model and derive the requested value, distribution, contrast or bound under its assumptions. Use computational help if needed. A hand calculation may suffice.
 
 **First useful move.** Point to the equation that represents the proposed change. Replace that equation and re-evaluate the variables needed for the question. If a display merely reports voltage, changing its displayed number leaves the supply equation in place. Changing the supply command replaces an input to regulation. Recalculate the delivered voltage and the current through the load. Two commands can yield the same output when the supply is at its current limit.
 
-Use an adequate existing derivation directly. Observational reporting can finish without this transformation. If only an observed joint distribution is available, recover a causal-model assumption or an identification result through C.28 before claiming a particular intervention consequence. Identifying an effect from data is a separate task from deriving it in a supplied model.
+Reuse an adequate derivation. Observation alone needs no replacement. To infer the effect from an observed distribution recover causal assumptions or an identification result through C.28.
 
 ### C.28.MR:2 - Problem
 
-An observed value tells us something about how the existing mechanisms operated. An intervention changes a mechanism. Conditioning on the observed value can therefore answer a different question from imposing that value.
-
-A second difficulty appears when a mathematical or software operation has an unclear physical interpretation. Assigning a value to an indicator, replacing a controller and forcing a physical quantity can change different mechanisms. Reusing the same variable name hides that difference.
-
-Even a clearly specified replacement can change the solvability of a model or its subsequent dynamics. The useful result requires both the model transformation and a derivation for the question asked.
+Observing a value tells us about the mechanisms in operation. Imposing that value can change them. A software assignment to an indicator, replacement of a controller and forcing a physical quantity can share a variable name yet affect different mechanisms. Even a precise replacement can change solvability and later dynamics.
 
 ### C.28.MR:3 - Forces
 
@@ -73280,11 +73315,9 @@ These moves form a derivation. A few equations can carry the complete result.
 
 #### C.28.MR:4.1 - Specify what is changed and what is asked
 
-Name the modeled variable or mechanism, the proposed replacement and the result needed for use. Include the time or horizon when it changes the question. “Set the alarm to zero now” and “keep its output at zero for the next hour” describe different interventions in a model with later feedback.
+Identify the target and desired result. `do(X=x)` replaces X's equation by x. For a rule give its allowed inputs, such as readings available before the command (C.28:4.10). Specify the horizon. Setting an alarm to zero now differs from holding it there for an hour with feedback.
 
-For a constant intervention, use `do(X=x)` to mean replacing the equation for X by the constant x. For a changed rule, state that rule and the information it may use: for example, a controller's command as a function of the readings available before the command. C.28:4.10 distinguishes the relevant action-policy families when that choice matters.
-
-Specify a comparison only when one is wanted. A value under one intervention, a difference between two interventions and a difference from natural behavior have different required inputs. A question about the same historical case under another action also needs the factual observations and the resulting information about that case's underlying inputs. Infer those inputs using the factual mechanisms and observing procedure before replacing the mechanism. Carry the inferred distribution or compatible possibilities into the alternative calculation, preserving the dependence that makes it the same modeled case. C.28 governs what supports that counterfactual use; a population intervention average can answer a different question.
+Does the question need one value, a comparison with another intervention or a comparison with ordinary behavior? For the **same historical case** first infer its underlying inputs from factual observations using the original mechanisms and observation procedure. Carry the compatible inputs or their distribution, with dependencies intact, into the alternative calculation. C.28 governs support for that counterfactual. A population mean alone may leave it open.
 
 #### C.28.MR:4.2 - Recover the model that gives the replacement meaning
 
@@ -73298,13 +73331,13 @@ Recover only the mechanisms needed to determine the queried consequence and thei
 
 #### C.28.MR:4.3 - Construct the modified model
 
-Replace each targeted mechanism by its stated constant or function. Retain the other mechanism functions and the supplied input law. Then let their output values follow from the new inputs to those functions.
+Replace each targeted mechanism by the specified constant or function. Keep the other functions and joint input law. For randomization give the law and any dependence on existing inputs. Include changes of environment or population explicitly. State which updates or events trigger replacement (A.3.3.TR).
 
-For a randomized replacement, give its randomization law and its dependence on existing inputs. An independent randomizer is one possible specification. If the proposed change also alters the environment or population, include that change in the compared model instead of treating it as part of a constant intervention.
+**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If eliciting N changes the mechanism, represent that change (C.28.CM:5.3).
 
-Keep a replacement's scope visible in time. In a discrete-time model, identify the affected update steps. In an event-driven model, identify the triggering condition and the state change it initiates. A.3.3.TR helps construct the relevant continuation rule from interactions, events and subject laws when that rule is missing.
+For example, after changing which prototypes go to trial, recompute the next recommendation from the results the revised search would receive. Reclassifying past results answers a historical question. You can also apply a new admission rule to the old queue if you retained its rejected proposals and required observations. But once an earlier admission changes how later proposals are generated, the old queue no longer supplies that continuation. Keep the old proposal only where its determining conditions still hold.
 
-For physical interpretation, ask whether the proposed action also changes another modeled mechanism. Changing a supply command and attaching a device that forces its output can have different consequences for current limits and other connections. Add the relevant effects before using the modified model to answer that physical question.
+For physical interventions recover all affected mechanisms. Changing a supply command and attaching a device that forces its output can have different effects on current limits and other connections.
 
 #### C.28.MR:4.4 - Solve what the intervention query requires
 
@@ -73322,17 +73355,15 @@ Let `Y_g(u)` be the queried output obtained with replacement g and input u. For 
 
 `E[Y_g] = sum_u p(u) Y_g(u).`
 
-Use the corresponding integral for a continuous input law when it exists. For a contrast between g and h in the same population, evaluate both under that population's law. A paired simulation can reuse each joint input u for both computations. Preserve the dependence of inputs within each computation.
-
-A symbolic expression, an inequality or a bound can be sufficient. Numerical precision should serve the receiving choice or explanation. If an estimate is required, distinguish its computational or sampling error from uncertainty about the causal model and its parameters.
+For continuous inputs use the corresponding integral when it exists. Compare g and h under the same law. Paired simulation can reuse each joint input u. Keep its components dependent as specified. Before summing over cases look for cancellation, as in C.28:4.10.1, or a sufficient bound. Match precision to the choice. Separate computation or sampling error from uncertainty about model and parameters.
 
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
-Return the consequence together with the replacement, model assumptions and comparison or horizon needed to interpret it. The equations and answer already produced may suffice. Use C.28's reusable support form only when another use needs a referenced conclusion.
+Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
 
-Keep the mathematical result conditional on the supplied causal account. When the receiving question concerns an actual device or organization, connect the proposed action to the modeled replacement and ask which unmodeled interaction could change this result. Obtain further evidence only when that unresolved question can change the use. B.5.MPC connects the physical account, mathematical construction, computation and observation when this passage needs work.
+For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 
-When a parameter, intervention scope or mechanism changes, revisit the dependent derivation. Preserve unaffected relations and calculations. A changed event time can require another continuation; a changed source of disturbance can require another joint input law. Stop when the requested result or a useful supported limit is available.
+Revisit only the affected derivation when parameters, scope or mechanisms change. A new event time may change the continuation, a different disturbance the joint input law. Stop at an answer or useful supported limit.
 
 ### C.28.MR:5 - Archetypal Grounding
 
@@ -73408,21 +73439,15 @@ The examples illustrate derivation under supplied assumptions. They do not estim
 
 ### C.28.MR:9 - Consequences
 
-The practitioner obtains a reproducible model-based consequence and can locate which proposed change produces it. This supports comparisons of control rules, experimental proposals and organizational mechanisms under their stated assumptions.
-
-The method also exposes useful partial results. A fixed intervention outcome may be available when a baseline contrast is not. A bound may already separate two choices. These results preserve progress without requiring a complete empirical programme.
-
-The main effort lies in recovering the mechanisms and conditions needed to answer the query. More elaborate equations can increase solving cost while leaving a decisive omitted interaction untouched. A small model is preferable when it already resolves the receiving question under adequate assumptions.
+The derivation locates the change that produced a difference between control rules, proposed experiments or organizational mechanisms. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
 
 ### C.28.MR:10 - Architectural Rationale
 
-The construction works on mechanisms because the question concerns what would change if a different way of determining a variable operated. Statistical conditioning instead uses information about values generated by the current ways. Both operations are useful; :5.1 shows when they answer different questions.
+Conditioning uses information generated under the existing mechanisms (:5.1). Replacing one mechanism and recomputing values through the others propagates the modeled change. Keeping the joint inputs preserves the comparison population and common causes.
 
-Retaining functions while recomputing values carries the effects of a local replacement through the model. Keeping the input law retains the population and common causes against which those effects are compared. This makes the difference attributable to the specified modeled change rather than a change of background.
+Acyclic substitution is the simplest case. With coupled constraints and dynamic events check solutions of the changed system. They may agree on the quantity asked for despite other ambiguities.
 
-Acyclic evaluation is the simplest executable case. Coupled constraints and dynamic events require attention to the transformed system's solutions. Query-specific determinacy keeps that requirement proportionate: the relevant question can have one answer even when another part of the model is unresolved.
-
-Physical enactment, empirical identification and model-based derivation provide different needed results. A supplied model is enough for the conditional derivation. Applying that consequence to the world additionally needs a suitable connection between action, model and observations. This arrangement lets a theoretical construction contribute immediately while exposing the particular additional result its physical use needs.
+A supplied model permits a conditional derivation. To enact the change or identify an effect empirically, establish the relevant links between action, model and observations.
 
 ### C.28.MR:11 - SoTA-Echoing
 
@@ -73877,11 +73902,11 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 ##### C.29:4.4.2 - From lens to local action
 
-Use the mathematical consequence at the point where the recipient needs it. For example, to explain a line’s throughput limit, follow the jobs to a station each must visit and derive the maximum rate at which that station can serve them. Attaining that rate also requires a compatible flow through the other stations. To construct a schedule for successive jobs in a given order, carry forward each station’s next available time and start a job when it has arrived and the station is free. For a question about actual deliveries, a complete dispatch record may directly establish the count. These uses concern the same line and draw on different grounds. Where a separate subject practice supplies a missing contribution, use the corresponding entry in :4.4.6 and bring its result back to the work.
+Use the mathematical consequence where the recipient needs it. For example, on a line where every job visits the same station, derive a throughput limit from that station’s maximum service rate. Attaining that rate requires compatible flow elsewhere. To schedule successive jobs in a given order on an unblocked line with no other constraints, carry forward each station’s next free time and start each job when both job and station are available. For actual deliveries, a complete record of arrivals may settle the count directly. Bring missing subject results back from :4.4.6.
 
-**Worked local bottleneck: dense-state storage.** A proposed dense pure-state representation for 50 qubits contains `2^50` complex amplitudes. At a stipulated 16 bytes per amplitude, its array alone requires `16 × 2^50 = 2^54` bytes, or `16,777,216 GiB`. A 64 GiB implementation cannot hold it. Counting the representation's elements and multiplying by storage per element identifies this bottleneck before implementation.
+**What if the next question comes later?** Take whole lots. A total can settle how much passed. To say how much of that could have come from one site, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To plan a delivery, [find the attainable quantities](https://fpf.tools/C.29.2:4.3.1) and [choose what to ship before the final order](https://fpf.tools/C.29.3:4.3.1). Regrouping the same lots by dispatch time can change the decision.
 
-Recover the requested observable or property, then reconsider which structure must be represented. A restricted case, another representation or a justified approximation may change the resource demand; estimating each candidate's storage and work can change the choice. When a particular representation change has been chosen, [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref] supplies the conversion and preserved/lost-content check. Until a suitable domain algorithm is supplied, the present result is rejection of the dense implementation and a specific representation question. Ordinary storage arithmetic alone needs no lens card.
+**Dense storage.** At 16 bytes each, `2^50` complex amplitudes for 50 qubits require `2^54` bytes, or 16,777,216 GiB. This rules out that dense array in 64 GiB. Ordinary storage arithmetic needs no lens card. What observable is required? [C.29.2:5.3](https://fpf.tools/C.29.2:5.3) derives a smaller representation under restricted operations. For another domain or approximation, obtain the algorithm, cost and accuracy. Check conversion and losses through [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref].
 
 ##### C.29:4.4.3 - No-lens entry: choosing a first candidate lens
 
@@ -74089,35 +74114,18 @@ For causal explanation through a learned representation, state which variables a
 
 #### C.29:4.5c - Reopen a used result
 
-C.29 output-change conditions:
+**What changed since the last use?** Follow each affected inference to its next use. Retain independent results.
 
-| New condition | Required result |
+| Change | What to reopen |
 |---|---|
-| validation slice fails, degrades, or no longer matches the stated regime | Change `LensUseBoundaryValue` to the updated boundary value, update the failure case, narrow the declared lens use, or block prediction-facing use. |
-| a principal rival lens changes the next lens-use action | Add `PrincipalRivalLens?` and `RivalLensRelation?`, or replace the lens for that use. |
-| the intended use or reliance changes | Reapply :4.4's single rule. Keep a conditional explanation small when its conditions and use are unchanged; use FullCard plus the relevant validation/receiving result for phenomenon-model or consequential reliance. |
-| source-use relation becomes outdated, contradicted, or demoted to background only | Change the `SourceUseRelation`, update the lens-use boundary value, or retire the lens from claim-bearing use. |
-| bridge, causal, measurement, scale, temporal, evidence, assurance, selector, or benchmark claim is being made | Name the governing neighboring pattern and keep C.29 to the declared lens-use part. |
-| abstraction, compression, coarse-graining, or latent representation drops a distinction now needed for the declared use | Add `SourceReturnCondition?`, narrow the use, or block the compressed-lens claim. |
+| Validation fails, weakens or leaves the intended regime | Update `LensUseBoundaryValue` and the failure case. Keep predictions within the revised limit. Narrow or stop use where the grounds no longer suffice. |
+| A rival changes the next action | Add `PrincipalRivalLens?` and `RivalLensRelation?` or replace the lens for that use. |
+| New purpose or reliance | Reapply :4.4. Keep unchanged conditional explanations small. For a phenomenon model or consequential reliance use FullCard with the relevant validation or receiving result. |
+| A source changes the choice of lens, limitation, validation or use | Under :4.5d mark superseded or contradicted uses. Update `SourceUseRelation`, `LensUseBoundaryValue` and `OutputChangeCondition?`. Replace, narrow, demote or retire claims that lost their basis. |
+| Compression loses a needed distinction or you can no longer recover what survived from the variables, cases, observations, mechanism or episteme | Block the unsupported use. Where possible recover the missing basis (`SourceReturnCondition?`) and restate `PreservedStructure` and `LostStructure`, or narrow the use or lower the output class. |
+| A new or changed claim or basis in measurement, time, causation, bridging, scale law, evidence, assurance, selection, benchmarking, decision, release or work | Name the governing subject pattern (:4.4.6) before giving any C.29 result. Apply it for that claim. Otherwise return just the mathematical prediction under its conditions, distinction, obstruction, diagnostic limit or stop. |
 
-Smallest source-return and output-change conditions:
-
-| Condition | Required result |
-|---|---|
-| source material or a source family changes the lens family, validation boundary, limitation, or stated use used by this C.29 output | Update `SourceUseRelation`, `LensUseBoundaryValue`, and `OutputChangeCondition?`; narrow, replace, or retire claim-bearing use when the new source-use row no longer fits the declared use. |
-| a later source supersedes or contradicts the source-use decision that bounded the lens use | Mark the source-use decision as superseded or contradicted for that use, then select a new source-use relation, lower the output class, or block claim-bearing use. |
-| a neighboring subject pattern changes the declared lens-use boundary for measurement, evidence, causal use, assurance, Bridge semantics, scale law, selector, benchmark, decision, or work | Keep C.29 only for the declared lens-use part and apply the changed subject pattern to the neighboring claim before the C.29 output is reused. |
-| the same lens family starts carrying validation, causal-use, evidence, assurance, selector, benchmark, release, or work claim | Add the subject-pattern application, or narrow the C.29 result to lens-bounded prediction, distinction, obstruction, diagnostic boundary, or stop condition only. |
-| preserved structure or lost structure can no longer be replayed from the source-domain variables, observations, cases, mechanism, or episteme | Add `SourceReturnCondition?`, restate `PreservedStructure` and `LostStructure`, lower the output class, or block the compressed-lens claim. |
-
-
-AI-assisted thin-echo result rule:
-
-| Thin echo or query shape | Required result |
-|---|---|
-| `field-like`, `quantum-like`, `category-like`, `manifold`, `entropy`, `RG`, `graph`, `embedding`, or another mathematical term appears alone | Do not answer from the family label. First name the use under repair or state that no C.29 use is being made. |
-| claim being made is causal, measurement, bridge, evidence, temporal, work, assurance, selector, or benchmark-facing | Name the governing FPF pattern before any C.29 output. |
-| C.29 still applies after the subject-pattern check | Return at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction`, and `StopCondition`, or downgrade to `LensCandidateNote` or `NoMathLensUseNeededNote`. |
+For AI-assisted work, apply the same subject boundary first, even for a full question. **Given only a term** such as *field-like*, *quantum-like*, *category-like*, *manifold*, *entropy*, *RG*, *graph* or *embedding*, first recover the intended use. If C.29 applies, give at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction` and `StopCondition`. For an initial suggestion use `LensCandidateNote`. Where no lens is needed, say so (`NoMathLensUseNeededNote`).
 
 C.29 edge-case boundary results:
 
@@ -74528,17 +74536,9 @@ The arrows show dependencies. An existing map or proof can supply several steps.
 
 #### C.29.1:4.1 - Recover the result and the direction in which it will be used
 
-Start with the receiving question. Say what is to be determined and what difference the answer makes: whether another reservation is allowed, the cost of a chosen route, the least possible route cost, or a temperature bound at a specified time. These questions can concern the same objects and require different retained information.
+What difference will the answer make? A route’s cost and the least possible cost concern the same network but can require different information. To reserve another item you may need only to know whether it is allowed. A temperature bound needs a time.
 
-Recover the source result together with the ingredients that produced it:
-
-- the allowed inputs and the meaning of their quantities;
-- the operations or relations used in the inference;
-- the premises and operation conditions on which the conclusion depends.
-
-Use an existing derivation when these ingredients are available. If an explanation gives only a final formula, recover the missing construction or argument through B.5:4.2 and B.5:4.3. The transfer comparison begins once the required source step is clear enough to reproduce.
-
-Then name the direction of use. There are several common possibilities.
+Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Can you reproduce the relevant step? Use the existing derivation or recover what a final formula omits (B.5:4.2–4.3). Choose the direction of transfer.
 
 | Intended use | Correspondence to establish |
 |---|---|
@@ -74547,21 +74547,19 @@ Then name the direction of use. There are several common possibilities.
 | Choose a receiving solution and carry it back as an action | The selected receiving solution has an allowed source counterpart, and the returned counterpart has the claimed properties. |
 | Transfer a theorem to an entire receiving domain | The theorem's premises and inference steps survive, and the domain claimed in the conclusion is covered. |
 
-The last two uses are stronger than mapping source cases forward. Keeping the direction explicit prevents an answer about a relaxed problem from becoming an unsupported action recommendation.
+The last two uses require more than mapping source cases forward. A relaxation can give a bound even when its solution cannot be carried back (§4.5).
 
 #### C.29.1:4.2 - Construct the correspondence from the required distinctions
 
-Choose a source domain X and a receiving domain Y. Construct a map F from the allowed source cases to their receiving representations. Explain its action in the working terms before relying on its notation: F(n,r) = n − r retains available stock and forgets the separate totals; a route endpoint summary forgets which route was taken.
+What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. For example, F(n,r) = n − r retains available stock and forgets the separate totals. A route endpoint can hide which route was taken.
 
-A correspondence can use several maps. An operation may take one kind of input and return another, so its input map and output map can differ. For an operation with several inputs, establish which tuples are allowed in the source. If inputs describe constituents of one whole, ask what makes them parts of the same admissible arrangement. Map those combinations into the receiving account. Taking all combinations of the separate summaries can introduce arrangements with no source counterpart. A guarantee proved on this larger set holds on the represented subset when the property carries back. To return a feasible arrangement, recover one compatible source combination with the required properties. Where the intended account relates one case to several possible representations, use that relation explicitly. Selecting one representation for each source case defines another construction; establish that the selection supports the intended conclusion.
+Calculate F on source cases. Which ones merge? Try expressing the receiving operation with what remains. Does an omitted quantity cancel? Would a comparison or difference suffice? When changing the quantity changes the answer under the same summary, use §4.4.
 
-Construct the correspondence by asking what the receiving question needs. Identify a candidate variable, relation or operation that carries that information. Compute its value on source cases. Determine which cases it combines. Try to express the receiving operation using only what remains. If an omitted quantity still appears in the expression, see whether it cancels. If changing it can change the result while the summary stays the same, find which cases you need to distinguish (§4.4). You may be able to retain a comparison or a difference in place of the quantity itself.
+* **Several inputs.** Map combinations that can occur together. Separate summaries can admit incompatible parts of a whole. A guarantee on that larger set covers the represented subset if the property carries back. For a feasible arrangement recover one compatible source combination with the required properties.
+* **Several representations per case.** Use the relation explicitly. Selecting one per case needs its own justification. For a coordinate change, construct the inverse if the receiver needs the complete source state.
+* **Where the map applies.** Check for a zero divisor, a sign choice at a square root or a route requiring a particular history. A receiving value outside F(X) needs further grounds before you treat it as possible in the source.
 
-For a change of coordinates, construct the inverse when the receiver needs the complete source state. For a summary, identify the source cases compatible with each receiving value. It can give the exact answer to one question while leaving other properties open. Moving from a part to its whole changes what the account describes. To compare levels of abstraction of models, fix the question and interpretation and compare the possibilities each model admits for it (B.5.MR). For the transfer of a particular conclusion, establish the direction and the property it uses.
-
-Keep the domain visible. A division requires a nonzero denominator; a square-root substitution may impose a sign choice; a route may exist only for certain endpoints or histories. A map justified on one part of X supports conclusions on that part. A receiving value outside F(X), the set of represented source cases, needs a further argument before it is used as a source possibility.
-
-The first result of this step is a usable correspondence with an explained meaning. It may be a formula, a small table, a diagram, or an already defined mathematical map. Its form follows the work.
+Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For a conclusion, preserve the property it uses in the required direction. Give the correspondence as a formula, table, diagram or familiar map.
 
 #### C.29.1:4.3 - Compare performing and representing in both orders
 
@@ -74576,17 +74574,15 @@ With input map F and output map G, the exact comparison is:
 G(U(x)) = V(F(x)).
 ~~~
 
-Read this as an equality of the outcomes relevant to the question. The letters can denote numbers, states, paths or other mathematical objects. For a state update with the same representation before and after, G is F. Use different maps when input and output representations differ.
+Compare the outcomes the question uses, whether numbers, states or paths. When the same representation serves before and after a state update, G is F. Inputs and outputs of different kinds can need different maps.
 
-Derive the equality from the definitions or use an applicable preservation theorem. Numerical examples can discover an error or make the relation understandable. For a general claim, establish the comparison throughout its declared domain. Exhaustive enumeration can establish a claim about a specified finite domain when every permitted case has been included.
+Derive the equality from definitions or a preservation theorem over the claimed domain. Examples can expose an error. Exhaustion can prove the finite case if every permitted input is covered.
 
-Also compare where each operation is available. For a forward representation of a source operation, every source step used by the claim has a defined receiving counterpart. If the receiving account is to decide whether a source step is allowed, its answer agrees with the source condition for the represented case. If a receiving action is to be returned to the source, construct an allowed source action with the required outcome.
+**Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
-An equality on inputs where both sides happen to be defined leaves those availability questions open. This matters in reservations and in routes with restricted continuations.
+For a sequence, compose the equalities. Check that each intermediate result is allowed at the next step. Look for the first step needing information discarded earlier.
 
-For a sequence of operations, follow the intermediate representations. If each step has the required correspondence and passes an allowed intermediate result to the next, composing the equalities transfers the sequence. If a later operation depends on a distinction discarded earlier, the stepwise construction exposes where the summary has become insufficient.
-
-An invertible coordinate change offers a constructive route. Given F and its inverse, define the receiving update by V = F ∘ U ∘ F⁻¹ on the represented domain. This definition yields the commuting comparison there. If V was proposed independently, compare it with this expression. A bijection between states alone does not determine whether that proposed update agrees.
+With an invertible coordinate change construct V = F ∘ U ∘ F⁻¹ on the represented domain. Check any independently proposed update against this expression. A bijection alone leaves that check open.
 
 The same comparison can relate transformed inputs and outputs within one model. Set V = U, choose F for the input transformation and G for the output transformation: G(U(x)) = U(F(x)) means that transforming a result agrees with applying the operation to transformed inputs. This is equivariance. Invariance of a quantity q under F means q(F(x)) = q(x). To obtain another solution of the original fixed problem by such a transformation, establish that its defining data and conditions are preserved. When the data change, carry that change into the receiving problem.
 
@@ -74629,19 +74625,21 @@ Such a g is well-defined on F(X) exactly when all allowed source cases having th
 F(x₁) = F(x₂)  implies  q(x₁) = q(x₂).
 ~~~
 
-If g exists, both source answers equal g of the same receiving value. Conversely, if the source answer is the same for every case represented by y, define g(y) to be that common answer. Choosing another representative then changes nothing.
+Both answers must equal g of the same value. Conversely, define g(y) by taking the answer from any case represented by y. Agreement makes the choice immaterial.
 
-First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
+Express q in the retained variables. If the others drop out, you have g. Two allowed cases with the same summary and different answers rule it out. Proving no such pair exists establishes existence. An unsuccessful partial search leaves the question open.
 
-**What extra information would suffice?** For each summary value, separate cases with different answers to q. Those with the same answer may stay together. If the writer knows the answer, a yes or no question needs at most two marks. What could the writer actually learn before making the mark?
+**What extra information would suffice?** Within each summary value separate cases giving different answers. If you know which question to answer and still have the inputs, try keeping the answer itself. A yes or no needs at most two marks. What could you actually learn before recording it?
 
-If the inputs are still available, try keeping the answer itself. With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding, require at least one compatible history and agreement among all that fit. For a guarantee, check every possible finding, including silence if a reading can be missing.
+With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding require at least one compatible history and agreement among all that fit. For a guarantee check every possible finding, including silence if a reading can be missing.
 
-**Which readings should I keep?** Can two cases with the same summary and different answers also give the same extra evidence? If so, revise the evidence or limit the claim. Check feasible combinations. Two readings together can distinguish cases neither separates alone ([SIE.5 §4.1.1](https://fpf.tools/SIE.5:4.1.1)).
+**Which readings should I keep?** Could the conflicting cases also give the same extra evidence? Then revise the evidence or limit the claim. Two readings together can distinguish cases neither separates alone. Check feasible combinations (SIE.5 §4.1.1).
 
-**What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Imagine a row of answers for each possible input, one column per test. You need as many marks as distinct rows. Two different rows disagree on some request. A row identifier and a shared rule for reading it suffice.
+**What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Think of one row of answers per possible input, one column per test. You need as many marks as distinct rows. Different rows disagree on some test. A row identifier and a shared rule for reading it suffice.
 
 Try deriving that rule without building the table. For example, [which predictions still fit a measurement](https://fpf.tools/B.5.2:15.1)? [Which conflicts survive a change of equipment](https://fpf.tools/B.5.4:5.2)? For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
+
+**How do I discover what to represent?** Imagine I could already answer every permitted question from the same mark. What could I measure by choosing which question to ask next? Whatever I recover this way must be determined by the mark. Equal marks give identical answers, hence the same next question at every step. Now reverse the argument. Can I answer every question from just those measurements? Try this before listing the rows (§4.4.1.3).
 
 **Can I ask once more later?** Suppose the first `b` bits must settle every present question. Later the author still has the original and can send `r` more bits. Neither message depends on which question the recipient asks. There is no other information channel. Both sides know the codes. Group originals by identical present answers. In group `c` count the distinct vectors of future answers, `n_c`. With freedom to assign both codes, exact recovery is possible just when
 
@@ -74774,7 +74772,7 @@ The last column shows the answer sought. The service reports only the three coun
 
 Both checks assume you know which cases the report must cover. F.12 §6.1 shows how to investigate a change in what you can observe. When eligibility is uncertain, follow each unresolved fact into both the count of successes and the population size (F.12 §6.2).
 
-If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts.
+If every case has one row and one column, [§4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) gives a shortcut for those two sets of counts. For [lots that pass as a whole](https://fpf.tools/C.29.1:4.4.1.2), the weight of a lot can change which totals are possible.
 
 **I have the totals. What will it cost to settle the new question?** Suppose the old groups partition the cases. The target now cuts across those groups. Keep the same cases and outcomes. Every assignment of successes consistent with the totals is possible. You may read any individual result at a known nonnegative cost. Costs add. How much must you allow to guarantee a decision?
 
@@ -74831,6 +74829,51 @@ A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take an
 * **How many in my group passed?** Minimize flow cost with link costs equal to the marks. Repeat with costs `1 − mark` and subtract this minimum from the remaining passes to obtain the maximum. Add known target passes to both bounds. A threshold remains open exactly when the lower bound falls short and the upper reaches it.
 
 An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).
+
+###### C.29.1:4.4.1.2 - What can I still decide from a total for whole lots?
+
+*What passed or failed together? Which lots might the next question distinguish? What could each group contribute? Which contributions fit the same total? Can I identify what happened, choose a new allocation or only bound its effect?*
+
+**Before handing over the records**, split groups wherever a later rule might treat lots differently (§4.4.1). Consider disjoint groups covering all the lots. Each lot passes or fails as a whole and has a known positive weight in a common unit. Report the weight that passed in each group if you know it. The recipient can add those figures for any union of groups. A rule cutting through a group may require finer records.
+
+**Suppose only the grand total R of passing weight is known.** Any choice of passing lots consistent with R is possible. Keep the attainable subtotals for each group, including zero, or a way to recover them ([C.29.2:4.3.1](https://fpf.tools/C.29.2:4.3.1)). Join groups by adding each possible contribution from one to each from the other. Each choice uses separate lots. Further links between outcomes need their own check.
+
+For a new selection of groups, find the attainable sums A inside and B outside. An empty collection contributes zero. Keep exactly
+
+`{x in A such that R − x is in B}`.
+
+Each retained weight has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular weight is possible. Only a singleton identifies the actual weight.
+
+For example, among n individual units, s passed. Of the m selected units, any number from zero to m could pass before we impose the total. The rest can supply between zero and n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots the same bounds may admit impossible answers.
+
+**What can I discard?** With R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the lot weights and computing just the requested answer.
+
+**Example.** Three units came from two sites. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same site totals. Learning to read them cannot recover the lot boundary. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit.
+
+**When the groups change**, ask what the new rule groups. For historical trials, a displaced parent’s features can still determine where to count the attempt. [C.40:4.12.1](https://fpf.tools/C.40:4.12.1) shows what to keep for that count, for a new admission test on the old proposals and for a search that generates proposals from the revised results.
+
+For a new allocation of lots, recover who can commit **which lots** and when ([C.29.3:4.3.1](https://fpf.tools/C.29.3:4.3.1)).
+
+###### C.29.1:4.4.1.3 - What can a selection rule tell me about a collection?
+
+An editor asks whether a collection of `n` worked examples contains enough suitable examples to fill a whole list of teaching needs. Each place calls for one of `m` features. A feature can recur. Each place needs a **different example** showing its feature. These are the only constraints. The editor knows n and the m features and can obtain exact yes or no answers for any such list against the same collection, choosing afresh each time.
+
+**What would a replacement for this service have to know?** Suppose two examples show A and two show B. Can we show each twice? Four examples showing A, A, B, B respectively will do. With AB, A, B and one showing neither, only three can help. Which features occur **together on one example** matters even though each place asks for only one feature.
+
+To measure something the service cannot say directly, **force all the other candidates into places of their own**. Ask for as many B's as possible. How many A's can you add? Every example with B must fill a B place, so this counts exactly those with A but without B. In the second collection one extra A fits. Of the two A's, one therefore has B. This leaves one B alone and, since n is four, one with neither.
+
+**Recover the groups without listing every combination.** Start with one group of n. Introduce the features one by one. Each group stands for an exact set of the features introduced so far. We know its size without knowing its members. To split the occupied groups on a new feature X, visit their sets T in increasing order of size.
+
+1. For each group whose set contains a feature outside T, pick one such feature and request it once per member of that group. This list fits by construction. Every match uses up **all** members of those groups, since nobody else qualifies.
+2. The maximum number of X's you can add counts the examples with X among groups whose sets are contained in T. Every such example is free. Subtract the counts with X already found for proper subsets of T. This gives the split of T itself. Keep the old groups until the pass is complete.
+
+For a group of size t, the known subtotal plus any trial count from 0 through t gives the length of the X part to try. Halve the range after each answer. At most `⌈log₂(t + 1)⌉ ≤ t` answers suffice. Summed over the groups this gives at most `mn` answers in all. A list can have n places. Budget for finding subsets, forming lists and solving the assignments. If you can read the examples, tally directly. If you need only A ⇒ B, find the maximum number of B places and stop once you know whether one A can be added (C.29.PO §4.2.3).
+
+**What can we discard?** Counts of the exact feature sets suffice. Give each group that many anonymous copies and assign the places to distinct eligible copies (C.32.MWA.PP §4.7.1). Conversely, the recovery above determines every count from any exact replacement. When any collection is possible, distributing n examples over `2^m` sets gives `binomial(n + 2^m − 1, n)` distinguishable rows. Place n dots among `2^m − 1` dividers. Names would still require another source.
+
+**Change the permission to reuse.** With reuse across features only, separate feature counts suffice. With unlimited reuse, presence suffices. Return to distinct examples but forbid repeating a feature on a list. For two features, A and B on separate examples give the same answers as two AB examples on every permitted list. Asking for A twice would separate them.
+
+**When must I name the example?** Suppose just one of two examples works for A under each of two access rules. If I can choose after learning the rule, check the list under each rule separately. To fix the assignment now, obtain a source identifying the same examples under both rules, retain on each only the features available under both, then count and match as above. Even all the separate yes or no answers cannot establish that correspondence. Permute the names under just one rule. The answers stay fixed, yet a common choice can disappear. To carry out the assignment I also need a way to retrieve the examples.
 
 ##### C.29.1:4.4.2 - How far should I count if results can be withdrawn?
 
@@ -75245,6 +75288,7 @@ The working problem is reuse of mathematical consequences across accounts at a c
 | A. Yu. Khrennikov, *Introduction to Quantum Information Theory* (in Russian) (2008), pp. 66–68. The passage constructs real numbers and a Hilbert space by completion. | Keeping only the starting domain avoids extra objects but can leave a needed limit unavailable. Completion retains an embedded copy of the starting domain and supplies those limits; returning a source result still requires its allowed form. | **Adapt** this explanatory contrast in C.29.1:5.4's rational-setting construction. The example and its parity argument are this pattern's worked synthesis. In physical modeling, relate the resulting mathematical quantities to the preparations and observations for which the model is used. |
 | H. S. Witsenhausen, [*The zero-error side information problem and chromatic numbers*](https://ieeexplore.ieee.org/document/1055607/) (1976). N. Charpenay, M. Le Treust and A. Roumy, [*Side Information Design in Zero-Error Coding for Computing*](https://doi.org/10.3390/e26040338) (2024), Definition 4. | Reconstructing the entire source can take more distinctions than computing one answer. A report that distinguishes two inputs may remove the need to separate them in advance. | **Adapt** the graph construction in §4.4 to one finite observation and one report. Count distinct marks. Rates for blocks of observations and guarantees allowing error call for other bounds. |
 | H. Buhrman and R. de Wolf, [*Complexity Measures and Decision Tree Complexity*](https://homepages.cwi.nl/~rdewolf/publ/other/tcs.pdf), §1. R. Nowak, [*Generalized Binary Search*](https://nowak.ece.wisc.edu/gbs.pdf), §I. | Binary search can identify a threshold by halving. Other tests may isolate only one possibility per question. | **Adapt** deterministic tree depth in §4.4 to identifying the answer row. Count reliable tests in the worst case. The number of marks alone gives no matching time bound. |
+| J. Herzog and T. Hibi, [*Discrete Polymatroids*](https://arxiv.org/pdf/math/0307236#page=23), Theorem 8.3. D. Chakrabarty and Z. Huang, [*Recognizing Coverage Functions*](https://hub.hku.hk/bitstream/10722/217771/1/content.pdf#page=6), §3. | The rank counts examples hit by a set of features. Queries returning that count can recover the weights of occupied nonempty feature sets. | **Adapt** in §4.4.1.3. From yes or no answers about distinct choices, reserve the complement and split one occupied group at a time. Known n also gives the count with no features. Count binary answers separately from numerical queries. |
 | Gerbner et al., [*Query complexity of Boolean functions on the middle slice of the cube*](https://real.mtak.hu/232495/1/1-s2.0-S0166218X24004888-main.pdf#page=1) (2025), §1. | Keep the number of successes fixed as individual answers are revealed. A count of possible verdicts alone can greatly understate the reads required. | **Adapt** the consistent-answer game. §4.4.1 uses adjacent counts for both access arrangements. With both lists missing, the last two pairs can still exchange partners. |
 | [Beate Bollig, *On the Minimization of (Complete) Ordered Binary Decision Diagrams*, p. 4](https://eccc.weizmann.ac.il/report/2014/167/download/#page=4) and [Florian Renkin et al., *Effective Reductions of Mealy Machines*, Definitions 5–7 and Theorem 1](https://arxiv.org/pdf/2206.10228#page=5). | A single colouring can save space at one break. Repeated updates also require compatible successors. Ordered diagrams relate retained distinctions to functions of the remaining variables. Machine reduction treats groups and their successors together. | **Adapt** these grounds in §4.4 for one exact final answer and a separate limit at each break. The filling argument there works for a fixed finite input length. It can require many trials and does not minimize the cost of performing the updates. |
 | Jan Chomicki, [*Preference Formulas in Relational Queries*](https://cse.buffalo.edu/~chomicki/papers-tods03.pdf#page=22) (2003), Theorem 6.4, and [*Semantic Optimization Techniques for Preference Queries*](https://cse.buffalo.edu/tech-reports/2005-22.pdf#page=15), Theorem 4. | Testing the returned set can settle one decision. A rule for moving a selection ahead of the operation that retains undominated records (winnow) must cover the permitted inputs. | **Adapt** the commutation test in §4.3.1. Respect restrictions on the sets that can occur. The fixed-set test, the repair with marks and the use of later requests to recover the order follow from the arguments given there. |
@@ -75327,45 +75371,58 @@ Establish how the computation obtains the requested result and why that result h
 
 #### C.29.2:4.1 - Specify the answer before selecting its representation
 
-State the admitted inputs and the answer the receiver needs. Say whether the result is a value, a witness satisfying a condition, a bound, an approximation or a continuing response to inputs. These are illustrative result forms; choose the one used by the task.
+Which inputs are allowed? What answer does the receiver need? Distinguish the condition on the answer from the calculation that obtains it.
 
-Distinguish the answer condition from the proposed calculation. For a value, ask how it will be obtained. For a witness, ask how candidates will be constructed and tested. For a negative answer, ask what establishes that no admitted witness was missed. A search that eventually finds a witness need not decide the cases in which none exists.
+* **Value, bound or witness.** How will you calculate the value or construct and test a witness? What excludes every candidate if none works? A search can find a witness whenever one exists yet run forever when none does.
+* **Approximation.** Bound the error in the requested quantity. For absolute error use `|y_hat - y| <= epsilon`. Relative error needs care near zero. A small residual in another equation or a favorable average can leave this error open.
+* **Distribution, samples or statistic.** Specify the random quantities and event behind a probability guarantee. For distributional accuracy, name the events, statistics or distance. Obtain a sampler for draws. To infer a population quantity from a sample average, justify the connection. Price the construction actually needed.
+* **Continuing response.** What will the performer know at each step? What could a later input require?
 
-Make an approximation requirement operational. `|y_hat - y| <= epsilon` means an absolute error bound on the requested quantity; relative error uses a different comparison and needs care near zero. A probability guarantee must state what is random and the event whose probability is bounded. Neither a small residual in a different equation nor a favorable average automatically supplies the required result.
-
-For stochastic computation, distinguish a requested distribution, samples from it and an estimated statistic. Those outputs require different constructions and resources. For an approximate distribution, name the events, statistics or distance over which accuracy is required. A distribution's definition does not by itself supply a sampler; a sample average needs an argument connecting it with the requested population quantity.
-
-Derive the input distinctions from the operations the recipient needs. A representation for an exact value must distinguish inputs with different required values. If the order allows any satisfactory witness, a witness common to all inputs with the same representation can suffice. For an ongoing response, determine what its performer will know at each step and what subsequent inputs may require. Establish that the resulting computation can obtain an acceptable answer for the admitted inputs. Restore missing information, use an adequate alternative, or agree a change in scope when the present representation precludes the requested work. C.29.1 develops the preservation argument.
+Inputs sharing one representation must agree on any exact answer required. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
-Choose data in which the next operation can be expressed. Explain what each stored value means, how an input initializes it, and how a returned value will be interpreted. The same mathematical quantity may be represented by an integer, an interval, a symbolic expression or another subject-appropriate object; the operations must match that choice.
+Choose data that support the next operation. How will you initialize and interpret each value? An integer, interval and symbolic expression for the same quantity support different operations.
 
-Construct the state from what the continuation needs. In a sequential procedure this often includes a control position and intermediate values. For each proposed next step, ask what it reads, changes and preserves. If two histories reach the same stored state but require different continuations, recover the omitted condition or summary. Use A.3.3 for the underlying state-and-continuation construction; keeping every past observation is only one possible repair.
+* **State.** For each step, what does it read, change and preserve? Keep the control position and intermediate values that matter. When two histories reaching the same state demand different continuations, recover the missing distinction (A.3.3).
+* **Operations.** State what each elementary operation means. For example, does addition give the exact sum or wrap at the word limit? Are we comparing exact rational numbers or rounded readings? Include the conditions and cost of any procedure implementing the operation when these matter.
+* **Equations and constraints.** Identify givens, boundary conditions, admitted solutions and requested outputs. Connect them by a solver or modeled process. Evaluation order can remain open. Preserve required solutions under restructuring and retain expressions for eliminated outputs. Equations alone can leave the construction in :4.3 open.
 
-Specify the meaning of an elementary operation at the level used by the argument. An exact integer addition is different from modular word addition. A comparison of exact rational numbers is different from comparing rounded observations. If an operation is available only through another procedure, expose that dependency when its conditions or cost can change this computation.
-
-A formulation can specify equations or constraints without choosing an evaluation order. Identify the supplied quantities or boundary conditions, admissible solutions and the output the receiver needs. An applicable solver or modeled computational process must connect those relations to obtaining a result; its execution order may remain an implementation choice. When restructuring the equations, preserve the required solutions under the stated conditions and retain expressions that recover requested quantities removed from the computational state. If no such construction is available, the equations still characterize answers and the missing way remains a task under :4.3.
-
-The available operations can also be the starting contribution. A collaborator working under C.29.3 may supply preparable inputs, controllable changes, readable outputs and their limits for a candidate system. Use those capabilities to propose computational states and operations that can answer a useful question; do not force them into an unsuitable instruction set. Keep the physical model and the experimental or conditional basis of that contribution visible. A new computational model or language needs meanings for its expressions as well as formation rules. A.6.3.RT helps construct expressions under available notation rules; designing missing rules is separate notation or language-design work.
+You can also start from the device (C.29.3). Which inputs can you prepare? Which changes can you control and which outputs can you read? Use these capabilities and limits to choose a useful computation. State the physical model and what was assumed or observed. A new language needs both formation rules and meanings. Use A.6.3.RT for expression under available rules. Designing missing rules is a separate task.
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-If a known construction answers the question, recover its inputs, operative rules or steps and assumptions from its explanation and use it. B.5 supports that recovery. Check that the available operations can perform those steps and that their result has the required interpretation. A library or solver can supply the construction, but its accepted input class, result guarantee and failure behavior must fit the present use.
+Recover the steps, inputs and assumptions of a known construction (B.5). Check that you can perform the steps and interpret the result. For a library or solver check accepted inputs, guarantee and failure behavior.
 
-When the connection is missing, work back from the required output to an operation that could produce it. Which inputs would that operation need, and how could they be obtained from the data or state already available? A direct substitution can complete the construction. To build a procedure from smaller operations, determine what remains after an available step, retain the information needed by the next step and show how the joined results satisfy the original condition. A calculation on a small instance can reveal an intermediate value or dependency to carry into that argument. Recurrence construction, search, optimization, numerical discretization and other techniques have their own subject methods. Use C.39 to find or develop a missing way; use C.40 when a workable change-and-test operation is already available and branching search is the live difficulty.
+Otherwise work back from the output. Which operation could give it? How could you obtain the inputs? A substitution may suffice. For a longer procedure, what remains after one step? Keep what the next step needs and show how the results combine. A small case can expose a hidden dependency.
 
-For a still-missing contribution, return a substantive task: the available inputs and operations, the result or intermediate relation needed, the conditions it must preserve, and what would count as a useful solution. “Find a better algorithm” is usually too weak. After a dense-state rejection, for example: “Given this circuit family and this requested observable, provide a representation and update/readout procedure with a justified error bound and a peak-memory estimate below the stated budget; do not materialize the full amplitude array in a hidden conversion.”
+Use the relevant method for recurrences, search, optimization or discretization. Use C.39 to develop a missing method, C.40 for branching search once a change and test are available. Specify any missing contribution by inputs, available operations, needed result and constraints. For example, after §5.3 ask for a representation, update and readout for the given circuit family and observable with justified error and peak memory below budget, including conversions.
+
+##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
+
+You may take or leave each lot once. Weights are positive integers in one exact unit. Start with zero. Adding a lot of weight w leaves every old sum available and adds a copy of the old sums shifted by w. These are all the choices, since a selection either uses this lot or leaves it out.
+
+**Try one interval first.** Sort the weights in increasing order, keeping ties. Initially P = 0. Before each step we have reached every integer from 0 through P, the sum so far. If `w ≤ P + 1`, the shifted interval starts at or before the next integer. Increase P by w. At the first failure, P + 1 is impossible. The preceding lots fall short and every remaining lot weighs more. Thus passing every step justifies keeping capacity alone for possible totals. To fill any such order from the list, work backwards through the sorted lots. Take the last lot if the order exceeds the capacity before that lot. Subtract what you took and repeat. The interval argument ensures the remainder fits at each step.
+
+**If there are gaps**, a failed scan can still settle a small order. For requests up to a nonnegative integer T, start with just entry 0 marked in a table from 0 to T. For each lot visit t from T down to w. Mark t if `t − w` is marked. Keep existing marks. Going down reads the old table, so a lot cannot be used twice. To name a selection, record the lot when each sum is first reached and follow the subtractions back to zero. The recorded lots then come from successively earlier steps.
+
+**If the value of a selection matters**, give each lot weight w and score v. For additive scores keep the best score D(t) at each attainable weight. Initially only D(0) = 0 is available. In the same descending order take the better of
+
+`D(t)   and   D(t − w) + v`
+
+among available candidates. The two cases again exhaust the choices. Earlier choices with the same weight can use the same remaining lots, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To name the lots, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
+
+**Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n lots. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the lot list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
 
 #### C.29.2:4.4 - Explain the result and progress
 
-Follow the construction from its inputs to the result the recipient will interpret. A derivation from the operation rules can establish the result for their whole input class. Work through a particular input when the order calls for its result or a trace can resolve uncertainty about state, instruction order or output meaning.
+Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
-Supply the argument appropriate to the claimed range. For a loop, find a statement relating the current state to the work already completed and the answer still sought. Show that initialization establishes it, each iteration preserves it, and the stopping condition makes the desired conclusion follow. This statement is the loop invariant. Separately explain why the loop reaches that condition, for example through a nonnegative integer that decreases at every iteration. For a recursive construction, explain its initial cases, the smaller calls and how their results give the caller's answer.
+* For a loop relate the state to the work done and the answer sought. Establish this invariant initially and after each iteration. Derive the answer at exit. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
+* For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
+* For continuing interaction establish the required response or preserved property and the conditions for progress.
 
-The proof form depends on the computation. A direct finite composition may need only substitution through its operations. A randomized procedure needs its probability argument. For an estimated statistic, state the sampling assumptions and connect the claimed error or uncertainty to the sample count. For a continuing interaction, state the preservation or response property required and the assumptions under which progress is claimed; global termination may be the wrong requirement.
-
-Limit the claim to what the argument or observation supports. A trace establishes that traced case. A proof using exact arithmetic establishes the stated abstract procedure under exact arithmetic. A finite precision implementation or an executing device requires the additional comparison. Tests can expose failures and support selected empirical claims; a few passing tests do not prove an unrestricted input claim.
+A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).
 
 #### C.29.2:4.5 - Resolve accuracy and computational limits that affect the use
 
@@ -75387,21 +75444,17 @@ Begin with the resource that can decide the choice. For a stored array, derive h
 
 `payload storage = element count × bytes per element`.
 
-Identify which storage must coexist and which arrays share it. Two views of the same 40 GiB allocation can each expose the entire array while using that payload once. Two independent 40 GiB copies require 80 GiB while both are live. Include the original allocation if it is live at the same time. For a design allowed to choose the execution order, one enforceable order can establish a fit. For a guarantee over all permitted orders, bound the peak in each or establish one bound covering them all. Count each live allocation once, including workspace, indices and temporary copies that can affect the peak. A payload lower bound can reject a design. To establish that it fits, give a sufficient upper bound for the required execution.
+Count each live allocation once. Two views of a 40 GiB array share its payload. Two simultaneous copies take 80 GiB, plus the original if still live. Include indices, workspace and temporary copies at the peak. A lower bound can rule out a fit. To establish a fit, bound the peak from above for one enforceable order or, if required, for all allowed orders.
 
-In a model of discrete operations, count how often each operation is performed and what each performance costs. State the size parameters. An instruction count with one unit per arithmetic operation answers a different question from bit operations on growing integers, memory transfers or elapsed time on a machine. Explain the dominant term before using asymptotic notation. A bound for one representation is not a lower bound for every algorithm solving the mathematical problem.
+Count operations and cost each one. Name the size parameters and derive the dominant term. Arithmetic steps, bit operations on growing integers, memory transfers and elapsed time give different estimates. For continuous dynamics obtain the duration and accuracy relation with C.29.3.
 
-A computation described by continuous dynamics may need a cost relation for duration and accuracy rather than an instruction count; obtain the estimate with C.29.3.
-
-Include input conversion, preparation computation and output production when they can dominate the result. Precomputation can be worthwhile across many uses, but say how many uses amortize it. A compact internal state does not make an explicitly requested exponential-size output cheap to enumerate.
-
-When resources fail, change one of the causes: represented structure, stored precision, retained data, procedure, admitted problem class, requested answer or proposed execution resources. Recompute for the chosen alternative. An exact structural reduction, a lossy approximation and a different cost model are different changes. C.29.1 supplies a needed consequence-transfer argument; C.29.3 assesses whether the resulting execution arrangement supports the selected computation.
+Include conversion, preparation and output. How many uses repay precomputation? An exponential output can dominate even with a small state. If over budget, change the procedure, representation, precision, retained data, resources, admitted inputs or required answer. Recalculate. A limit for one representation can leave others open. Justify any exact reduction or approximation (C.29.1) and check its execution (C.29.3).
 
 #### C.29.2:4.7 - Return the sufficient result and its next use
 
-Return what the recipient asked you to obtain. To deliver the procedure, supply its operations, the meaning of their inputs and outputs, and the conditions under which its result and cost meet the requirement. For a result on supplied inputs, carry out the computation or use an existing result whose grounds apply. If a fresh execution is part of the order, that execution remains to be performed. For a continuing response, provide the state, operations and progress conditions needed at successive inputs. A short derivation can supply these connections.
+For a procedure give the operations, input and output meanings, conditions, result and cost. For an answer use an applicable result or compute it. Perform any required fresh run. For continuing service include state and progress conditions at successive inputs.
 
-If a contribution is absent, identify it at the failing connection. A missing state distinction returns to formulation; an unavailable algorithm returns to its construction; an unsupported numerical bound returns to the numerical method; an execution mismatch returns to C.29.3, which may in turn supply a reason to revise this formulation. The iteration can change both model and executing arrangement.
+Return missing distinctions to formulation, missing algorithms to construction, numerical bounds to the numerical method and execution mismatches to C.29.3. Revising the apparatus may suggest a different computation.
 
 A conditional procedure, a restricted result or an obstruction can be sufficient. Keep “no procedure obtained”, “this representation exceeds the budget”, “no algorithm exists in the stated model”, and “the implementation failed on this case” as different conclusions, each with its own basis.
 
@@ -75638,6 +75691,8 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 [Qiskit Aer's simulator documentation](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html) supplies a comparator: dense state-vector storage, alternative simulation representations, and controls that discard matrix-product-state coefficients. **Adopt** representation-sensitive counting in :4.6 and **reject** treating a truncation setting as an accuracy guarantee for an arbitrary observable. The :5.3 payload arithmetic and restricted product-state construction expose the gain. The suitable general simulator remains unselected until the state family, operations, output and error are known. Reopen the calculation when those conditions or the algorithm change.
 
+For whole lots (§4.3.1), **adapt** [Brown’s completeness criterion](https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm) to a finite stock. If the interval breaks, [Demaine, Ku and Solomon, Lecture 18, pp. 4–6](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/f62798df9d8020e1c92130bd76a26f20_MIT6_006S20_lec18.pdf#page=4) give the subset sum recurrence and its dependence on the numeric target. We use the same choice of taking or skipping a lot to derive score limits. A test of existence alone leaves the best score open.
+
 #### C.29.2:11.4 - Let executing capabilities change the formulation
 
 [Kalita, Butler, Stepney and Kendon, *Novel models of computation from novel physical substrates: a bosonic example*, v1 (2026), §§1, 3–4](https://arxiv.org/html/2603.24531v1), develop computational concepts, a language and reference implementation from a physical-model contribution. Their bosonic example includes probability distributions in the computational meaning. **Adapt** the reverse entry in :4.2 and the return in :4.7 instead of requiring every device to implement a preselected model. This is a research Method candidate with a bosonic illustration. Section 4.7.1 explicitly leaves physical implementation for later work; its simulation does not establish device execution.
@@ -75724,63 +75779,56 @@ Enter at an available contribution. A known device behavior can guide a revised 
 
 #### C.29.3:4.1 - Determine what the receiving work needs
 
-State the inputs and the consequence to be supplied. For a terminating computation, identify the output and its meaning. For continued interaction, identify the property that must hold across the relevant histories: for example, whether another admission is permitted without exceeding capacity.
+Which inputs are admitted? What must the receiver obtain from them?
 
-Choose the comparison accordingly. An integer command can require equality of counts. A physical readout can support an interval containing the computed value. A concurrent procedure can need a bound that holds during every permitted intermediate state.
+* An integer command may require the exact count, a physical reading an interval containing the computed value. In §5.1 the controller must deliver the count. Interpreting it as travel also requires the actuator’s motion model.
+* For continued interaction, which property must hold across histories? Concurrent admission can require a capacity bound at every intermediate state.
+* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
 
-For a sampling computation, identify the requested distribution or statistic and the discrepancy that the receiving use can tolerate. Individual draws from two adequate samplers can differ. If the computation supplies an estimate to a larger learning or control method, determine what accuracy that method needs from the estimate.
-
-Keep the computational result and its later physical use distinguishable. A controller can calculate a command, and an actuator can then change a physical system. The calculation and the resulting movement consume different premises. In the robot example below, the interface must realize the intended count; interpreting that count as travel additionally uses the motion model.
-
-Use the available premises for a conditional design. An assertion about a performed execution uses the observations and operating circumstances needed to establish that assertion. Additional testing is selected for what it could change in the receiving decision, through C.11.DUA.
+Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Choose additional tests by what they could change (C.11.DUA).
 
 #### C.29.3:4.2 - Construct input preparation
 
-Explain how a required input is set in the system. Identify the state of the executing arrangement that represents it: a stored value, an applied signal, an arranged material stock or another prepared condition.
+Set the required input. Check what represents it. A signed field has a range, a voltage has units and a reference, a single stock of three exclusive cards differs from two such stocks. Recover the initial state for relative inputs.
 
-Determine the admitted range and the relevant distinctions. A signed field has a finite range. A voltage input has units and a reference. A stock of three exclusive cards differs from two independent stocks of three. Recover initial state when the input is interpreted relative to it.
-
-Apply the preparation to the required input. If it cannot be represented, choose among changing the encoding, changing the arrangement, restricting the input set or revising the computation. A large integer can sometimes be represented by several smaller values, but their execution must preserve the intended composition.
-
-State rounding or other preparation loss in the same quantity that the receiving comparison uses. Retain a sufficient bound when it answers the question. Locate a lost distinction before deciding that a more precise number will restore it.
+If the input cannot be set, change the encoding, apparatus, admitted inputs or computation. Splitting a large integer works only if execution preserves the composition. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
 
 #### C.29.3:4.3 - Construct the actions that execute the operations
 
-For each operation whose realization is unresolved, identify what the system does and how its state changes. Connect sequences through the state they leave for the next operation.
+Follow the state that each operation leaves for the next (A.3.3, A.6.1:4.6). Establish the circuit, interaction or operating procedure that realizes it.
 
-When one logical operation spans several physical actions, examine the intervening states. Reserving a card, crossing a room boundary and returning the card are separate events. A visitor can be outside while the card is unavailable. Either show that the intervening behavior preserves the needed result, or change the model or the arrangement.
+* **Several actions.** A visitor can be outside with the card already reserved or awaiting return. Model the intervening states or establish that they preserve the result.
+* **Shared state.** What prevents two overlapping admissions from obtaining the same card? Show how one common stock or disjoint allocations secure exclusive use.
+* **Repetition.** Check completion, reset and ordering. Completed relative increments can add. Repeating an absolute target ordinarily asks for that target again.
+* **Physical evolution.** Choose the preparation, controls, interval and readout. A continuing process may require a temporal model. A sampler may need stationarity while an estimator uses a transient.
 
-For shared operation, determine how the same resource or state is accessed. Exclusive possession means that each card can be held by only one participant at a time. One shared stock or disjoint allocations of a limited stock can secure exclusive use. Establish why two overlapping admissions cannot obtain the same card. The engineering or administrative method supplies that mechanism.
+**Can we start before the entire input is known?** Work back from completion. Which states admit a successful continuation? Group possibilities by what the performer can distinguish at each choice, including observations still accessible then. Require one command per group whose every possible outcome leaves a successful continuation within the limits. At the next choice require a common action again for each group then distinguishable (C.43 §4.3). One command can leave devices in different states. Separate successful programs can depend on information unavailable at the first choice.
 
-For repeated or timed operation, include completion, reset and ordering where they affect the result. Two relative increments add only when both are executed under the intended rule. Repeating an absolute target ordinarily asks for the same target again. An ongoing physical process can require a temporal model rather than a sequence of instantaneous assignments.
+##### C.29.3:4.3.1 - Which lots can I commit before I know the order?
 
-**Can execution start before the entire input is known?** Work back from the last operation. For a guarantee, take each possible input and identify the intermediate states from which the remaining operations can still deliver the required result in time. Keep a first command only if every outcome it can produce under the stated assumptions leaves a state from which the task can still be completed. Among inputs that the performer cannot yet tell apart, look for a command that works for all of them. The same command can leave different devices in different states. At the next choice, group the possibilities again by what the performer can distinguish at that point, including observations they still remember or can retrieve in time. For each group, can the performer choose a common next action and still finish in time in every case? Repeat through completion (C.43 §4.3). A separate successful program for each input may require information the performer lacks when execution must start.
+Suppose you cannot revise your first dispatch. Then you learn the exact total required and can make one more dispatch from separate stock. Either shipment may be empty. Each lot travels whole. Find the attainable amounts A now and B later (C.29.2:4.3.1). Assume every combination works and the requirement can be any r in a known nonempty finite set R, whatever you send first.
 
-A physical evolution can itself perform the computation. Determine which initial preparation, controls and interval make its readout useful. A sampler may use a stationary law; a finite-time estimator may use a transient. Choose the evolution and reading rule for the requested result.
+Keep an amount x in A exactly when **every** `r − x` belongs to B. One failed lookup identifies the order you could miss. If no x survives, no first dispatch works for every order. Otherwise send any surviving amount and, on learning r, send the remainder. With indexed membership in B this takes at most one lookup per pair of first amount and order. For integral amounts, if B contains every integer from L through U and no others, intersect A with `[max(R) − U, min(R) − L]`. Those endpoints enforce the largest and smallest orders, respectively (§5.1).
 
-A.3.3 supplies the construction of state and permitted continuations. A.6.1:4.6 supplies the realization relation when a reusable operation declaration needs it. Their contributions leave the circuit, physical interaction or operating procedure to its subject method.
+**Example.** A customer will need one unit or three. With a lot of one available now and a lot of two later, send one. Reverse their availability. Sending two rules out one. Sending nothing rules out three. The same combined stock can still fill either order if you learn it before committing. Ask for that distinction earlier or change which lot must leave first.
+
+Who holds the packing list and can reserve the lots? If the dispatcher sees only amounts, the warehouse can choose the lots from its list. For a plan check availability and authority. To credit a dispatch, trace the request to the lots actually shipped. If choosing a particular lot changes later availability, check the remainder against the stock left by **that choice**. If the dispatcher must name the lots now, two plausible lists can support the same amount yet require different commands.
 
 #### C.29.3:4.4 - Construct result interpretation
 
-Identify the state or indication that the receiver can obtain, and explain how it yields the computational result. Give its scale, reference, timing and aggregation rule wherever those change the answer. When several observations yield an estimate, include their dependence in the sampling argument; the number of readings alone does not determine the estimate's uncertainty.
+Which indication is available? Derive its scale, reference, timing and aggregation from the execution. In §5.2 one volt means ten units at input and twenty at output. For an estimate from several readings include their dependence.
 
-Derive this interpretation from the executing relation. An input scale need not be the output scale. In the analog example below, each input uses one volt for ten units, while the output uses one volt for twenty units.
-
-Check whether different possible outcomes have become indistinguishable to the readout. Counting unavailable cards can bound occupancy without determining it. A command acknowledgment can establish receipt without establishing completed motion. In each case, return the consequence the indication supports.
-
-Use C.16 when reading the result requires a measurement model. Instrument loading, calibration, finite resolution or disturbances enter that model when they change the inference. A bound or another suitable indication can answer the question without reconstructing an inaccessible exact value.
+Which outcomes still look alike? Unavailable cards bound occupancy. Acknowledgment can establish command receipt while leaving completion open. Use a bound when it settles the question. For measurement (C.16), account for consequential loading, calibration, resolution and disturbance.
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
-Follow the inputs or histories covered by the claim through preparation, execution and interpretation. Establish the required relation from the operating rules, relevant evidence or both. A worked input can resolve an uncertain correspondence. A claim about one particular execution needs grounds about that execution, such as its recorded output under the agreed interpretation.
+Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For an invariant check the initial state and preservation at every step. Propagate approximation errors into the receiving quantity.
 
-For a finite case, a complete case analysis can suffice. For an invariant, show it in the initial state and show how every permitted operation preserves it. For an approximate result, propagate the losses to the quantity used by the receiver. For a sampler or statistical estimator, compare the distributions or estimation properties. Use the mathematical, numerical or empirical method appropriate to that claim.
+For a binary sampler targeting probability 0.5, suppose under the intended preparation the probability lies between 0.49 and 0.51. Then the discrepancy is at most 0.01, within tolerance 0.02. Estimating it from draws needs sampling assumptions and an uncertainty calculation.
 
-For example, a required binary sampler gives output 1 with probability 0.5. Suppose the device model gives probability p between 0.49 and 0.51 under the intended preparation. The absolute discrepancy in that probability is at most 0.01, so it meets a tolerance of 0.02. Comparing two individual draws cannot establish or refute that distributional result. Estimating p from a finite run requires the sampling assumptions and uncertainty calculation appropriate to those observations.
+**Check joint behavior.** For two independent fair bits, unequal outputs have probability 1/2. Returning one fair bit twice gives zero, despite each output being fair. Two independent fair draws restore probability 1/4 for each pair. Check that the device supplies that relationship.
 
-When the requested result contains several random components, compare their joint behavior. Suppose the target is a pair of independent fair bits. Preparing one fair bit B and returning (B,B) gives the right distribution at each output separately. But the target assigns probability 1/2 to unequal outputs; this system assigns probability 0. Using two independent draws gives each of the four pairs probability 1/4 and restores the requested result. The realization must provide that joint sampling behavior. When its observations are dependent, use the joint law or change how the second component is obtained.
-
-When a case can distinguish competing accounts of the realization, choose it from features that matter to the requested result, such as an endpoint of the command range, a different initial state, overlapping actions or indication error. A permitted input with a confirmed output outside tolerance refutes a claim that every execution meets it. Establish the input, output reading and operating conditions needed for that comparison. A pair of different draws can be entirely consistent with a probabilistic guarantee. Use the sampled outcomes and their probability law for the distributional question.
+Choose a distinguishing case where competing accounts differ, such as a range endpoint, initial state, overlap or readout error. One permitted execution confirmed outside tolerance refutes a universal guarantee. For a distributional guarantee use the probability law. Two differing draws alone settle neither fit nor failure.
 
 Separate three possible outcomes:
 
@@ -75790,13 +75838,11 @@ Separate three possible outcomes:
 
 #### C.29.3:4.6 - Repair the connection and its dependents
 
-Return to the part that changes the answer. Repair input preparation when a value cannot be represented. Repair the execution when permitted actions violate the intended operation. Repair readout when the available indication has been given the wrong meaning. Revise the physical or computational model when its retained state cannot express the relevant behavior.
+Repair preparation for an unrepresentable input, execution for a violated operation or interpretation for a misread output. If the state omits a relevant distinction, revise the model.
 
-Compare repairs by the result the work needs. Restricting a command range may be sufficient for one device. Splitting commands may preserve a larger range at the cost of extra execution time. Include the preparation, conversion, repeated execution and readout consumed by the proposed repair when comparing its cost with the available alternatives. A stronger sensor may be unnecessary when a conservative bound already settles the action.
+Compare repairs including preparation, conversion, repeated operation and readout. Restricting the range may suffice. Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
 
-Revisit contributions that consume the changed value, meaning or condition. Retain independent results whose assumptions still hold. B.5.MPC connects this local repair to the wider physical, mathematical and computational question.
-
-When adapting the formulation and the apparatus together could improve the result, compare both directions. Ask which physical operations are available, how they can be interpreted computationally, and which change to the arrangement would make the useful operation easier or more reliable. C.29.2 develops the resulting formulation. Designing a new computational model or notation can require a substantial further method; name that task when the present construction reaches it.
+Recheck dependent uses of the changed quantity, meaning or condition. Retain results whose premises hold. When changing both model and apparatus, ask which computation the available operations support (C.29.2) and which physical change would ease execution or improve reliability (B.5.MPC). Identify any further model or notation design needed.
 
 #### C.29.3:4.7 - Return the result at the strength obtained
 
@@ -76004,6 +76050,7 @@ The selected answer combines a physical-realization comparison with scope-sensit
 | Should the device or the computational model change? | **Adapt** Stepney's 2019 co-design proposal and Kalita et al.'s 2026 substrate-to-model construction as the two-way return in :4.6. | A fixed-model implementation remains preferable when it meets the use at lower cost. The bosonic example demonstrates a methodology; it establishes no general performance advantage for every substrate. |
 | How is a stochastic program realized? | **Adapt** the distinction between a target stochastic program, its compiled kernels and its interpreted readout from [Amico et al. (2026), III and V](https://arxiv.org/html/2608.01615v1), in :4.1 and :4.5. | Comparing local operations, composed output laws and receiving-task results can reveal different failures. The preprint's compilation demonstrations do not establish a general hardware energy advantage. |
 | Must physical evolution reach equilibrium? | **Adapt** the finite-time approximation choice from [Thermodynamic natural gradient descent (2026), Results](https://www.nature.com/articles/s44335-025-00049-x), in :4.3. | A useful inner estimate can support the learning update before equilibrium. The reported thermodynamic timing is estimated; select the interval by the receiving computation's requirements. |
+| What must be fixed before a report? | **Adapt** the distinction between early and adjustable choices in [Ben-Tal et al. (2004), §1](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf). | §4.3.1 derives the test directly for whole lots. An allocation selected with advance knowledge can be unavailable at dispatch. |
 | How much additional checking is useful? | **Use** C.11.DUA to compare what a further observation, proof or trial could change. | A conditional design can be sufficient. An actual-performance or wider-range claim needs the grounds that its receiving use consumes. |
 
 Reconsider the realization when a required input, observation relation, execution condition or receiving tolerance changes. A new substrate or computational model can also change which preparation, operations and interpretation are worth developing.
@@ -76335,13 +76382,21 @@ A recipient wants to answer each of finitely many yes or no questions by checkin
 
 For example, two grades of qualification may both require inspection skills. One adds electrical testing and the other leak testing. Find a crew meeting only the first qualification and another meeting only the second. Each would have to rank above the other. A list of crews sorted by total skills cannot repair this.
 
+**How could I discover an implication?** To refute “every A is B”, find one A without B. Suppose I can only ask whether I can select distinct examples, one per place on a list of required features, with features allowed to repeat and no further constraints. On a fixed finite collection, increase the number of B places until the last feasible count is known. Can I fill them **and one A place**? That is exactly the exception I need. All B examples must fill B places. Try the reverse direction too. This settles inclusion on that collection. The inference can fail with reusable examples or a limit on list length (C.29.1 §4.4.1.3).
+
+**How do we use one scale?** Given the numbers passing the tests, consider the list from most demanding to least. At position i, at least i examples must pass its test since all earlier choices have to pass it too. This suffices. At most i − 1 have been used, leaving a suitable example free. To make the selection, get access to the examples and take any such one at each step. With incomparable tests this can take the only example needed later.
+
 **Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
 
-**How many scales if we can design them afresh?** Suppose each test must use one threshold on one scale. Group equivalent tests. Put the weaker group below the stronger whenever passing the stronger guarantees passing the weaker. Partition the groups into chains. Each chain gives one scale by the construction above. Every valid assignment gives such a partition. Often a partition into *k* chains and *k* mutually incomparable groups already prove the minimum.
+**How many scales if we can design them afresh?** Use one threshold on one scale per test. Group equivalent tests. A partition into chains gives one scale per chain. Conversely, in any solution take one test per group. Those on each scale form a chain. Often *k* chains and *k* mutually incomparable groups prove the minimum.
 
-For a larger calculation with *n* groups and established implications, make a left and a right copy of each group. Link each left copy to the right copy of **every** strictly stronger group, including indirect comparisons. Select as many links as possible with no shared endpoint (maximum bipartite matching). With *m* selected links, the minimum is `n − m`. Read each link as “next in the chain”. Each group has at most one predecessor and one successor, and strict increase precludes cycles. Each link saves one chain. Conversely, the consecutive pairs of any partition give a matching.
+**How can we find both?** Give each of the *n* groups a row seeking a follower and a column offering to follow. In each row mark **every** strictly stronger group (passing it implies passing the row test), even through a group needed elsewhere. Use [the matching and cover in C.39.SMS §4.3.3](https://fpf.tools/C.39.SMS:4.3.3). Join the *m* picked pairs. Each group has at most one immediate neighbour on either side. Strict increase prevents cycles, leaving `n − m` chains.
 
-To enlarge a matching, start at all unused left copies. Follow unused links to the right and selected links back. If you reach an unused right copy, swap selected and unused links along that simple path and repeat. Otherwise stop. A larger matching would give such a path, since after removing shared links the two matchings form alternating cycles and paths and some path must have an extra link from the larger one. With *e* links, at most *n* successful searches and one final search cost `O((n + 1)(n + e))` with adjacency lists. Include the work of establishing the implications. If some are unknown, chains made from proved links still give an upper bound. Count scales separately from the cost of obtaining the grades.
+**Which tests force this many scales?** The *m* covering lines touch at most *m* groups. Groups with **neither row nor column taken** are incomparable, since any comparison would escape the cover. That gives at least `n − m` groups and at most one per chain.
+
+With *e* implications listed by row, at most *n* improvements and one final search cost `O((n + 1)(n + e))`. Count establishing implications and grading separately. With some implications unknown, proved chains still give an upper bound. To match it, find as many incomparable groups, with exceptions both ways for each pair.
+
+**What changed, a possible neighbour or an implication?** Adding one link to a matching problem can save at most one more chain. Delete it from the new matching to see why. But suppose k mutually incomparable groups lie below X and k others above Y, with no further comparisons (`k ≥ 1`). We need 2k chains, one for each of the 2k mutually incomparable outer groups. X and Y fit on two of these chains. Here every pass pattern consistent with the stated implications can occur. Now restrict the domain by requiring every case passing Y to pass X. Every lower group can precede every upper one. Pair them off, placing X and Y together in one chain. The k lower groups remain incomparable since a case can still pass any one alone. So k scales suffice and are necessary. One implication with its consequences saved k scales.
 
 ##### C.29.PO:4.2.4 - Which requirements do I still have to check?
 
@@ -76469,7 +76524,7 @@ In OSI the model distinguishes the layer, the entities within it and the service
 
 [Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of requirements. A recorded trace alone cannot establish those requirements.
 
-[Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
+For [Dilworth’s theorem](https://www.math.cmu.edu/~af1p/Teaching/Combinatorics/F03/Class14.pdf), §4.2.3 constructs both chains and an antichain. [Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
 
 ### C.29.PO:12 - Relations
 
@@ -78936,24 +78991,20 @@ Start with the Method concern and intended effect or preserved condition under A
 | What changes the Method itself? | A proposed new or revised Method, the basis for its construction, and its justified introduction into later use. | Separate developing or revising a Method from enacting it, and preserve unaffected uses. A Method that develops another Method is not thereby its encompassing whole. |
 | What makes its performance possible, and where? | Separate structures of participating Systems, capabilities, resources, roles and assignments, Work and its spatial placement; relate them to the Method only through their own rules. | Check combined demand, available capability and access; change a performer or equipment placement without silently changing Method identity. The non-agentive Method is not the performer, and a box's position is not equipment placement. |
 
-**Connect the answers through one changed condition.** Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation of the correction, a domain basis for applying it between marks, a suitable editing operation, and a check against the receiving-use criterion.
+**Connect the answers through one changed condition.** Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation, grounds for applying it between marks, a qualified edit and a check against each receiving use.
 
-B.1.5 supplies the question for admitting the constituent calculation as part of this preparation Method under its stable construction rule. Another calibration Method could include that same calculation under its own rule; the shared part would not merge the two wholes.
+**Which choices can share the calculation?** The offsets at three marks are 40, 42 and 45 ms. Subtracting 42.5 ms leaves −2.5, −0.5 and 2.5 ms. No constant shift can bring the extremes closer together. Thus one residual must reach at least 2.5 ms in magnitude (C.39.RO:5.1).
 
-At three marks the observed offsets are 40, 42 and 45 ms. Subtracting 42.5 ms gives residuals −2.5, −0.5 and 2.5 ms; no constant correction can lower the largest absolute residual at these marks below 2.5 ms.
+**What carries over to the recording?** Suppose the engineer establishes that the offset stays within 40–45 ms throughout the interval and the editor can apply the shift exactly without adding distortion. Only with those further grounds does this argument give the 2.5 ms bound throughout. Losing either leaves the calculation at the marks intact.
 
-**Separately**, stipulate that the recording engineer supplies a justified domain claim that the relative offset remains within 40–45 ms throughout the stated interval, and an editing operation qualified to apply the chosen constant correction without adding timing distortion. That timing envelope is a supplied premise of this hypothetical case, not an inference from three observations.
+Now select the structures the studio needs.
 
-Applying this 42.5 ms correction to the identified recording with the qualified editor would bound its absolute timing error by 2.5 ms throughout the interval. If the interval envelope loses its basis, the three marks still settle a narrower mathematical question about constant corrections. If the edit itself is unqualified, the calculated residuals describe the specified operation. For a delivered file, establish which edit actually produced that version or check the file directly for the receiving use.
+1. **Composition.** The construction rule admits the calculation as a constituent (B.1.5). A calibration Method can share it and remain a separate whole.
+2. **Interface and result use.** Does the recipient get the corrected recording and its qualification? Under both premises, preparation serves analysis at 3 ms and viewing at 8 ms. Neither use thereby becomes part of preparation. For a delivered file, establish the edit applied to that recording or check it directly.
+3. **Change of use.** At 2 ms for analysis, the 5 ms separation already defeats every constant shift, even without the interval premise. Viewing remains qualified on the original grounds. If those lapse, obtain a sufficient bound or check the recording. For analysis try a different correction, another recording or a justified revision of the tolerance.
+4. **Change of means.** Suppose the replacement editor can apply any one constant shift in whole milliseconds to the original recording. Under the same interval and accuracy premises, 42 ms meets 3 ms. At 2.5 ms the old file still qualifies but no such shift works. If only the workstation moves, check access, timing and resources. Method identity changes only if its defining conditions change. Check any new rule against preparation and each affected use before introduction.
 
-Now select only the structures needed by the studio's choice:
-
-1. The composition account explains why the calculation is a constituent of preparation. An interface account says whether the receiving Method gets the corrected recording alone or also the timing qualification and its limits.
-2. The result-use account connects preparation to movement analysis and demonstration viewing. If the specified edit is applied under the interval and editing premises, its 2.5 ms bound meets the 3 ms analysis and 8 ms viewing tolerances. The studio can select that preparation. To accept a delivered file under the same argument, establish that this correction was applied to the right recording. Consuming the file makes neither receiving Method a constituent of preparation.
-3. The analysts narrow the timing tolerance to 2 ms. The two extreme marks alone rule out every constant correction for this recording: their 5 ms separation exceeds the 4 ms span the analysis tolerance allows. That rejection still holds if the interval envelope is withdrawn, provided the extreme readings and constant-correction model remain valid. The proposed preparation still meets the 8 ms viewing criterion under the interval and editing premises. If an interval-wide viewing decision is still needed after losing those grounds, obtain a sufficient bound or check the actual recording. The analysis team can instead try a different correction, another recording or a justified revision of the tolerance.
-4. If the team develops a replacement correction rule, compare it against the affected preparation and receiving uses before introduction. If only the editor workstation moves to another room, inspect the changed access, timing or resource conditions; Method identity changes only if its own defining conditions change.
-
-C.39:5.3 develops the same calculation and changed-condition case for ordinary method development; E.4.CM:5.4 applies it to framework authorship. The interval claim here depends on the separately stipulated domain envelope and editing qualification; neither the numbers at the marks nor a diagram supplies those premises. This is a conditional construction, not evidence of practitioner success. Performing the preparation later supplies Work occurrences and evidence under their own rules.
+These are design choices. Actual performance needs its own evidence. C.39:5.3 develops the preparation and E.4.CM:5.4 the account for a framework.
 
 **Choose the picture last.** A composition drawing may place the preparation above its constituents, with each edge naming Method parthood. A result-use drawing may place preparation to the left of analysis and viewing, with each edge naming the used result and its acceptance condition. These are the vertical and horizontal directions of those representations, as A.22:4.3a explains. Neither axis gives a universal Method level, a lattice, a performer hierarchy or a place in a room.
 
@@ -85336,9 +85387,7 @@ There may be enough time in total and a qualified performer for every job. Can y
 2. For each job list the slots that work for it **in every situation in that group**. Check access to the required inputs, authority, capability and delivery to the next user in time. Drop a pairing if it could fail. A later choice of performer needs a way to secure one in time with the information then available. Use distinct slots only if those arrangements can be realized together.
 3. Try assigning a distinct listed slot to each job. Repeat for every group the promise covers. If every group has a complete assignment and the allocator can select and implement it in time, you have a way to keep the promise. Conversely, a firm assignment made with the same information must work throughout the group. Every pairing it uses must be on those lists.
 
-**Find a way to rearrange the work or show where it cannot fit.** Start with any partial assignment that uses distinct listed slots. From an unassigned job follow all its listed slots. From each occupied slot you reach go to the job holding it, then try that job's alternatives. Visit each job and slot at most once per search and remember how you reached it. If you reach a free slot, move the jobs back along that path, starting with the one that can take the free slot. You have placed one more job. Repeat until all are placed or a search fails.
-
-If no free slot is reachable, every slot reached is occupied by a different job reached in the search. The jobs reached, including the unassigned one, have no eligible slots outside the ones reached. There is one more job than there are slots they could use. Even reshuffling all other work within these lists cannot fix that shortage. This is the obstruction in Hall's marriage theorem.
+**Can we rearrange the work?** Try one unassigned job. Follow eligible slots to their holders. Visit each at most once per search and remember how you got there. On reaching a free slot, reassign back along the path. Repeat. If stuck, the reached jobs have only the reached slots. Each such slot belongs to a different reached job, leaving the starting job short (Hall’s condition). Even reshuffling everything cannot help. For the largest partial assignment [search from all unassigned jobs](https://fpf.tools/C.39.SMS:4.3.3), with jobs as rows and slots as columns.
 
 **What would change the answer?** Look outside the slots you reached. Could another slot serve one of those jobs if you changed the means, authority or timing? Alternatively, which assignment did you lose by having to decide too soon? Try the assignments separately in each situation. If they all work, find what the allocator could learn before committing, form the groups again and retry. Sometimes you can reserve capacity early and choose its use later. Include the cost of holding the slots and the time to act on the information. A change that resolves one shortage can leave another.
 
@@ -85350,25 +85399,25 @@ When relying on an observation, test the whole group of situations left open by 
 
 **Which single cancellation would defeat the whole assignment?** Start with a complete assignment. The jobs stay fixed. You learn of the loss in time to reassign freely. The loss removes just that slot from the lists.
 
-Mark the free slots, including any that no job can use. From each marked slot find every job that could use it. Mark each such job's current slot if still unmarked and remember where that job could move. Continue from each newly marked slot. If a marked occupied slot disappears, follow the recorded moves to a free slot and reassign from the free end. Each move leads to an earlier mark. The jobs in unmarked slots cannot use any marked slot. They fill all the unmarked slots, so losing any one of those defeats every assignment. This single search finds all indispensable slots. To make the handover useful, give the allocator the moves or time and means to recover them.
+Run the same search **with rows and columns exchanged**. Start at all free slots, even those no job can use. From each reached slot try the jobs that could use it. From each reached job follow its assignment to its slot. If a reached slot disappears, move jobs along its recorded path, starting at the free end. A free slot needs no move. The jobs in unreached slots cannot use a reached slot. They fill all unreached slots, so losing any one defeats every assignment. Give the allocator the paths or the means and time to recover them.
 
 To cover up to `k` arbitrary cancellations revealed before assignment, require the following for every nonempty group of jobs.
 
 `number of distinct slots eligible for at least one job in the group ≥ group size + k`.
 
-With fewer, cancellations can leave that group short. With this many, every group still has enough slots after the losses and Hall's condition gives a complete assignment. If a loss changes who can use other slots, rebuild the lists.
+With fewer, cancellations can leave that group short. With this many, Hall’s condition still holds after the losses. If a loss changes other options, rebuild the lists.
 
-**Would new access actually let us use a different assignment?** Suppose you have a complete assignment that uses every slot. You are free to change who does each job. As above, each job needs one slot and the lists give all eligible pairings. The only remaining constraint is that jobs must use distinct slots. What if you could make one more pairing eligible? You might need to decide whether to arrange that access, or to give a successor the means to construct a new assignment.
+**Can we check the margin without listing subsets?** For a nonempty list first check the whole group. Then add `k` copies of one job with the same eligible slots and try a complete assignment. Start over for each job. Success proves the margin for every group containing the copied job. Conversely, the margin suffices since copying adds at most `k` demands to any group.
 
-Try the new pairing. It displaces one job and frees the original slot of the job you moved. Starting at the displaced job, follow the old eligibility lists as above, keeping the new pairing fixed. Can you reach the freed slot? If so, move the jobs along the chain. If you cannot, the shortage argument above applies to the remaining jobs. No complete assignment can use the new pairing.
+**Would new access actually let us use a different assignment?** Return to a complete assignment with every slot occupied. Reassign freely within the lists. Give job A new access to the slot held by B. Can B reach A through the **old** lists?
 
-You can do this reasoning **before** anyone proposes the change. Starting from each job in turn, follow all its old eligible slots to the jobs occupying them. Continue from each newly reached job until you find no more. For a proposed move of job A into the slot held by job B, ask whether **B can reach A**. Reaching A means reaching A’s old slot, the one that would become free. Use a path that stops at A and visits each job just once along the way. It never returns to B, so it leaves B’s slot for A. Conversely, any successful chain after that move traces such a path in the old lists.
+Before moving anyone, follow eligible slots to their **old holders**. Stop at A. A path from B without repeats leaves B’s slot for A. Put A there and reassign back along the path into A’s old slot. If there is no path, fixing A in B’s slot leaves B unable to reach the only free slot. The shortage argument applies. Search once for this move or record who can reach whom in advance.
 
-**Example of what a successor might lose.** Jobs A, B and C occupy slots 1, 2 and 3 respectively. A and B can each use only 1 or 2. Whether C can use only 3 or can use 1 as well, every complete assignment puts C in 3. A and B need the other two slots between them. Now allow A to use 3. Can A take it? Only if C could also use 1. In that case give C slot 1 and leave B in 2. Even a list of **every** former complete assignment would have left out the fact that decides the answer.
+**What could a successor lose?** Jobs A, B, C occupy slots 1, 2, 3 respectively. A and B can each use just 1 or 2 and need both between them. C can use only 3. Giving C access to 1 changes **no** complete assignment. Yet only with that access can we later let A take 3 by moving C to 1.
 
-Now compare two offices. In the first, C’s only alternative to 3 is 1. In the second it is 2. The original complete assignments are again the same. From C you can reach both A and B in either office, since A and B can exchange slots. A and B can reach one another, and neither can reach C. For any one pairing, ask whether it could be used if permitted, regardless of its present status. The answer is the same in both offices for every such question. Yet if A takes 3, the first office must give C slot 1 and the second must give C slot 2. Someone with only those answers and the earlier complete assignments cannot tell which move to make.
+Now compare offices where C’s only alternative is 1 in one, 2 in the other. In both, A and B can exchange slots. Neither reaches C. C reaches both. If A takes 3, C must take 1 in the first office and 2 in the second. So even knowing every old assignment and **which single moves would work if allowed** leaves a successor unable to choose the move for C.
 
-**Return to the arrangement.** If the successor has to carry out the change, keep a usable chain or the means to reconstruct one from the eligible pairs. Check that the successor can still secure the permissions and make the changes in time. For a single change it can be cheaper to follow the lists when needed than to work out all the answers in advance. A chain shows how to change the allocation on paper. A handover that must keep work running throughout needs its own schedule. With spare slots, several changes at once or restrictions on combinations, reconstruct the relevant assignment problem before relying on the earlier answers.
+**Return to the arrangement.** Give the successor a usable path or the means to reconstruct one. For one change, a fresh search can cost less than predicting every move. Check permissions, time and, for uninterrupted operation, a handover schedule. For spare slots, simultaneous changes or coupled choices, reconsider the search conditions.
 
 ##### C.32.MWA.PP:4.7.2 - What must we prepare before we know which work will be needed?
 
@@ -89506,6 +89555,10 @@ When plausible accounts recommend different actions, develop a serious rival and
 
 **Devise an operation from the grounds for accepting the result.** How would you check the result in the new situation? Pick a property you would check. What could vary without spoiling it? Look for an operation that lets you make just such changes, or one that establishes the property in the first place. Which part of the argument now holds for a family of tasks? What must you still learn or do in each one? In [§5.5](https://fpf.tools/C.39:5.5) a maker uses the way two lengths will be compared to devise a way of cutting the material. When you try the method, reconsider the choices that depended on anything that turned out differently.
 
+**Could I start with something I would have to find at the end?** Imagine checking an unfamiliar method. Where would you have to find a match, a reason or a way through? Look even where the instruction merely says *check that these fit*. What exactly has to exist? Try choosing it first. What can you now build around it? Who could still make that choice, with what information? If your design must work for *every* choice someone else can make, keep the design fixed. Could that participant make a permitted choice it fails to handle?
+
+If the old generator excludes an acceptable result, show why and try to construct one. Now compare two ways of replacing it. On the same task with the same facts and means, what would it cost to generate freely and then check? What can you build directly from the condition? To test the reach of each approach, start with an arbitrary acceptable result. Can you work back to a choice that would generate it? Could several choices produce that same result? In [C.40:4.11.4](https://fpf.tools/C.40:4.11.4) the difference changes which methods a search favours.
+
 **Before I try again, what would even a successful attempt leave me unable to do?** Imagine having exactly what you are trying to obtain. Try using it for the purpose that led you to seek it. Include what you could still do or find out then.
 
 * **If you would still be stuck**, what could still be true in spite of that success? Do you need different answers in cases that would still look alike? Could you keep or recover the difference in time? If you have several ways to finish, check whether any one works throughout the group. If you keep repeating a calculation to see how the answer would change, try working with the dependence itself. Which part can you derive once, vary or use to rule out alternatives?
@@ -90483,37 +90536,89 @@ These inquiries can lead into one another. To propose a principle, state how cha
 
 ##### C.39.SMS:4.3.1 - Which cases must the specialists distinguish together?
 
-**What does each specialist treat as given?** Find the first decision that depends on both contributions. Keep one specialist's proposal and work out what the other would have to achieve. Then try the other specialist's actual alternatives and derive what the first could now change. A single arrangement can suffice for a feasibility question if it works throughout the required range. If their recommendations change with each other's proposals, recover the rule that connects the two choices.
+**What does each specialist treat as given?** Find the first decision that needs both contributions. Fix one's proposal and derive what the other must achieve. Try the other's actual alternatives and derive what the first could now change. One arrangement that works throughout can settle feasibility. When proposals depend on each other, recover the rule connecting the choices.
 
-**How could the same two reports call for a different decision?** Try matching the first specialist's results to the second's in another way. Would their separate reports stay true? Could the joint conclusion change? Establish which matches the subject permits. A difference between two possible matches gives you a reason to ask who can still tell them apart. Look for a common basis for identifying the cases (§4.2). Sometimes that distinction can be made once, when qualifying a method. If an agent has to choose differently in the cases, establish how that agent can tell them apart in time.
+**Could the same two reports call for different decisions?** Match one specialist's results to the other's differently. Do the separate reports still hold? Does the subject allow both matches? If the joint conclusion changes, who can still tell them apart? Find a common way to identify cases (§4.2). Sometimes a single distinction when qualifying a method suffices. If an agent must choose differently, establish how it can tell in time.
 
-**Which distinction should we ask for?** Start with cases the specialists report together. Derive what each could promise for the group as a whole. Where the promises fall short, try the cases separately. If they suffice separately, try keeping apart just the cases whose combination defeated the argument. Test the promises again on each proposed group as a whole. Before asking either specialist for a more detailed report, apply the new information to what you still know about each case. Earlier distinctions can remain valid even when the new reports omit them. Check that they concern the same subjects and occasions. If the promises still fall short in one case, ask what each specialist could change there given the other's contribution. A tighter argument and a change to the work can both help. Find out which you need before changing the work.
+**Which distinction matters?** Before asking for finer reports, combine the new information with earlier distinctions still valid for the same subjects and occasions. Derive what each specialist can promise for a group as a whole. If the promises fall short, try the cases separately. Where that works, separate just the cases whose combination defeated the argument. Test each new group **as a whole**. If even one case defeats the argument on its own, what could each change given the other's contribution? Would a tighter argument suffice, or must the work change too?
 
-For example, two teams have to finish successive operations by a deadline. How much time could the second take with the first team's present method? Which first operations would leave enough time for the second team's preferred method? If the teams report only their longest times, the two longest may come from different orders. C.29.1 §4.5.1 derives how few groups the teams need for this form of assurance. FPF.Reference §§16.5.4–16.5.5 show what carries over from response times to measurement.
+For example, two teams must finish successive operations by a deadline. How much time can the second take given the first team's method? What could the first do to accommodate the second's preferred method? Their longest times may occur on different occasions. C.29.1 §4.5.1 derives how few groups suffice. FPF.Reference §§16.5.4–16.5.5 take the argument from response times to measurement.
 
-**What can the next developer now change?** Try a new requirement. Which pairings can the developer still justify from the reports? Which previously rejected combinations become worth trying? When the origin matters, recover who proposed the distinction, who established it and who used it. If the developer received a classification ready to use, find which choices were still open. A working classification can outlive its grounds. Test it again when one contributor changes the method that made the cases fit together.
+**Can I get the missing observation by changing how I use the other method?** Start with a case that would overturn my conclusion. What else could produce the same response? Use an operation the other specialist can already perform to exclude those alternatives. Check both ways. Could a different case still give that response? Could my intervention prevent the very case I want to detect?
+
+For example, I need to know whether passing A implies passing B. I would look for an A without B. My colleague can select different examples for a list of requirements but can ask only for features present. What can I require elsewhere on the list to leave **no B** available for my A? C.29.PO §4.2.3 derives the test. C.29.1 §4.4.1.3 uses the same operation to discover what a description of the collection must preserve.
+
+**What can the next developer now change?** Try a new requirement. Which pairings can still be justified? Which rejected combinations deserve another try? A classification can outlive its grounds. Recheck it when a contributor changes the method. To find out who proposed, established or used the distinction, compare the choices open before anyone supplied the classification or the revealing question with those left to the developer afterwards.
+
+##### C.39.SMS:4.3.2 - Where are we doing the same reasoning twice?
+
+**Start where a change would break each argument.** Put the two inferences side by side. What did each take for granted? What could vary? When the operations differ, go back one step. Expand a term by its definition or use an equality the specialist can justify. Look for an operation you can keep while replacing its inputs.
+
+Keep matching steps. Where the arguments differ, try one parameter for the pair of expressions. Use it again wherever the same pair recurs. Could the two occurrences vary separately in either practice? If so, separate them. Substitute back. Can each practitioner obtain the inputs before knowing the answer? What can both now derive?
+
+**For example, how could we keep a mean up to date and decide whether every reading is at most 55?** For one answer we divide, for the other we compare a maximum with 55. Try withdrawing a reading. We can subtract its value from the sum. What can we subtract from a maximum? The collections (49, 54, 60) and (47, 56, 60) have identical counts, sums and maxima. Remove 60. Only the first passes. Go back to what disqualifies a collection. Count violations. This gives the verdict even without recovering the maximum.
+
+**Change the common premise.** Several withdrawal notices can now overlap. For each observation i use its contribution v(i) to the total T. Across a change, using zero for absence,
+
+`T′ = T + Σᵢ (v′(i) − v(i))`.
+
+Add the differences once per affected observation. All unchanged terms cancel in these finite sums with exact addition and subtraction. For the mean use (value, 1) and divide the new sum by the new count if positive. For the limit use 1 for a violation and 0 otherwise. Require zero violations. Decide separately whether an empty collection qualifies.
+
+**Can you supply the terms?** Identify distinct observations even at equal values. Who certifies a withdrawal? To detect a duplicate yourself you need to know which observations still stand (C.29.1:4.4). Use the same contribution rule on both sides for retained observations. If the limit changes, separate the two rules. How will you find readings whose status changes? The old count alone cannot tell you.
+
+**Back to developing methods.** Suppose several constructions can produce the same result. Which could a developer still use after losing two permissions? For a finite list of constructions each available exactly when all its required permissions hold, count missing permissions per construction. Then count available constructions per result. Losing both permissions can disable one construction just once. Carry its change of availability into the second sum only when the first count crosses between zero and positive. A result may remain obtainable while the developer loses a choice. To exercise that choice, recover the constructions themselves.
+
+**What did we have to invent again?** The cancellation still works. Discovering what contributes once at each step required the dependence between permissions, constructions and results. Check access to that relation and the cost of finding all affected terms against simply repeating the direct test. If a construction can supply its own prerequisites through a cycle, counts alone can keep it apparently available after its only starting point disappears. Derive again from surviving grounds (§4.4).
+
+**Where else does the same revision arise?** What links a shift in a recording to a weight in a search? Recover what makes each setting acceptable (C.39.RO:5.1, C.40:4.8.3). Restrict where the setting may change. Which part can we revise once? See C.39.RO:4.5.1.
+
+##### C.39.SMS:4.3.3 - Who can use the limit we found?
+
+**What did we build to prove we could go no further?** Try it as another practice’s solution. For example, a limit on distinct choices can show how few preparations suffice (§4.6.1).
+
+In a finite table, pick marks with no shared row or column (a *matching*). How many can you pick? Cover all marks with rows and columns. Each such line covers at most one pick.
+
+Start with any matching. From **all unused rows**, follow unpicked marks to columns and picks back to rows. Visit each line at most once per search. Remember how you got there. On reaching a free column, exchange picked and unpicked marks along that path. This adds one pick without repeating a row or column. Repeat.
+
+**When no such path remains**, take the unreached rows and reached columns. Every mark in a reached row leads to a reached column, even the pick by which we entered that row. Each pick has both ends reached or neither. Every unused row was reached and no free column was. So we took one end per pick and nothing else. We have a maximum bipartite matching and a minimum cover.
+
+**Back to the synthesis.** What makes a mark possible in each practice? Which marks must be possible together? Which need only be possible separately? After a change try the old picks and look for a mark outside the cover. If both still work, both sizes stand. Can a change of rule leave every mark in place but invalidate one use of the answer?
 
 #### C.39.SMS:4.4 - Establish the gain and its reach
 
-Recover each sound earlier achievement under its own assumptions. Now change a premise. Use the principle to work out which choices can stand, which have to change and how to obtain a workable variant or establish a limit. Compare what practitioners can derive with the best methods already available, including known ways of combining them. Distinguish two gains.
+Recover each earlier achievement on its own grounds. Vary a premise. What still works? Can you derive a way forward or establish a limit? Compare with the strongest available combinations of methods. Look for two gains.
 
-**Which knowledge became more compact?** Set aside each school's separate explanation in turn. Recover its useful result from the shared argument and premises available in that field before the result was known. Which rule can practitioners now derive instead of learning and maintaining it separately? If the shared argument were removed, what would they have to work out again? Include the effort of learning the argument, recognizing when it applies and obtaining specialist help. This gain is possible even when every individual recommendation was already known.
+**Which knowledge became more compact?** Set aside each school's explanation in turn. Can practitioners recover its result from the shared argument and premises available before the answer was known? Remove the shared argument. What would they have to derive and maintain separately? Even with every recommendation known, the work saved can matter (§4.6).
 
-**Which rules could practitioners derive for themselves?** For a finite set of rules whose premises can be reused and whose conclusions stand when further premises arrive, take each old rule in turn. Give yourself its premises and try to derive its conclusion using just the proposed replacements and their established grounds. B.1.1 §4.4 shows why these local substitutions suffice for any chain in that setting. If one fails, does the practitioner need that intermediate result or could they reach the intended conclusion another way? Check additions on their own grounds. For equivalence on the same terms, run the test in reverse too.
+Compare the explanations you can retire with one common argument, the concepts it requires, the local grounds and the passages connecting them. Include what a practitioner must retrieve elsewhere. Count shared material once. Repeat for one use. A smaller library can demand more reading from one specialist.
 
-A finite rulebook can still generate a new object at each application. For positive rules on a fixed finite stock of possible facts, start with the given facts and the conclusions of rules requiring no premises. As each fact is first marked, fire any rule whose last missing premise it supplies. Mark each fact just once. At closure an unmarked conclusion cannot follow by these rules. Check that generating the rule instances fits the means available. For an unbounded family, a derivation with arbitrary inputs can establish the substitution at once. An interrupted search leaves the missing derivation open.
+**Which rules could practitioners derive for themselves?** With reusable premises and conclusions that survive additions, try each old rule on its own premises. Derive its conclusion using just the replacements and their established grounds. Substituting in order preserves whole chains (B.1.1 §4.4). If a step fails, could practitioners bypass it? Justify additions separately. For equivalence on the same terms, test both ways.
+
+For a finite set of positive rules over fixed finite facts, count each rule's premises. Mark the starting facts. Each first mark reduces the count for every rule needing the fact. Whenever a count is zero, even initially, mark the conclusion. Process each mark once. At closure no unmarked conclusion follows. Can you afford to generate the rule instances? Even one rule may keep generating new objects. Try a derivation for arbitrary inputs. An interrupted search leaves the question open.
 
 **What does the choice of language cost?** For example, give a reviewer `n` disjoint pairs of sources, one pair per point to check. Any selection of sources can arrive. A submission qualifies exactly when it contains at least one source from each pair. Suppose the reviewer accepts exactly when the submission includes every source on some list in a manual. The manual needs at least `2ⁿ` lists. Choose one source per point. Each such submission is minimal, so only its own list can qualify it.
 
-A reader who can combine alternatives within requirements can use a single instruction. *For each point, find at least one of its two sources.* Supply the pairs. If a rule language allows only joint premises but lets us name intermediate results, use two rules per point to establish that point and one rule requiring them all. That takes `2n + 1` rules. If one source loses standing, withdraw one rule. Half the minimal lists would need removal.
+A reader who can combine alternatives within requirements can use a single instruction. *For each point, find at least one of its two sources.* Supply the pairs. If a rule language allows only joint premises but lets us name intermediate results, use two rules per point to establish that point and one rule requiring them all. That takes `2n + 1` rules.
+
+**Can we restore a choice while the old argument still works?** Suppose one source temporarily loses standing. Disable one rule instead of removing half the lists. When it regains standing, restore the rule. Now prepare a submission. Start with one minimal selection that worked in the meantime. Substitute the restored source for its partner. The other `n−1` choices are independent, so the change restores `2ⁿ⁻¹` minimal selections. We need only the pairs and the rule to construct whichever one we want.
+
+An editor might also have removed the source from the procedure for finding evidence. Restoring the rule alone then leaves the source out of reach. While both can still be changed, trace the premise to both operations. Can the successor find the source and use it? One shared change can suffice for several applications if they all take their choices from that rule. Each local exclusion still needs its own review.
+
+**Can the same argument help us invent a way of searching?** Suppose we now want to explore all qualifying submissions. Generating one source per point will miss every submission containing both sources for some point. Work backwards from the check (C.40:4.11.4). For each point choose one source as evidence and then decide whether to include the other. Every submission we want is now possible.
+
+What are we counting? The submission with every source has `2ⁿ` paths to it, one for each choice of evidence. Each minimal submission has just one. If we want submissions equally often, picking each path with equal probability and keeping one predetermined path per submission succeeds with probability `3ⁿ/4ⁿ` per attempt. **Remove the repetition at each independent choice.** Pick the first source alone, the second alone or both with equal chances at each point, independently. In `n` choices we obtain any one of the `3ⁿ` submissions with the same probability.
+
+What if the pairs are `{a,b}` and `{a,c}`? The source `a` now serves both points. The nine pairs of local choices can produce the same submission in several ways. Split the construction on the shared source. With `a`, choose any subset of `{b,c}`. Without it, include both. Four possibilities and one more. To sample uniformly, choose the first branch with probability `4/5` and sample uniformly within it. Ask which choices the schools really can make independently before transferring the shortcut.
+
+**What could we teach once?** Trace a repeated result back to different grounds for accepting it. Where could we make the ways of building it mutually exclusive? Check what freedom that would remove. If users want the alternative arguments themselves, retain them. An editor can supply the three choices above. If the practitioner will face changing relationships, teach how to derive those choices and when to regroup them. Can a practitioner devise the division? Before suggesting the split, give them unfamiliar material and ask how to give different submissions equal chances. They might draw uniformly from all subsets and reject the inadmissible ones. This solves the task even if they never notice the shared source. Credit a new division only if they devised one. After a demonstration look for transfer to another task. A new explanation can help someone who cannot tell from the description which source is shared (C.2.8:4.7). It cannot give them a missing observation or permission to change the search.
+
+**Return to deriving an old rule from its own premises.** That substitution test also works for ways of constructing a method when more permissions preserve every earlier construction. Can the successor obtain just the permissions needed for the old way? If so, test the replacement there. If permissions come in bundles, check each minimal allowed combination enabling the old way in the finite set of possibilities. Can the successor make the promised choice in each case? [C.40:4.12.2](https://fpf.tools/C.40:4.12.2) derives what to retain when methods compete for further development. One working substitute can preserve a conclusion while losing a choice of explanation.
 
 **Back to the synthesis.** Which operation has the reader learned, and which conclusion still needs its own grounds? A shorter expression may encode exactly the old knowledge. Compare a familiar form with teaching the operation. If the task is revealed later, which alternatives could one preparation still support (E.23.CDI:4.2.1)? On a changed task leave the choice to the practitioner.
 
-**What new capability did the synthesis supply?** Identify a decision, construction or limit that the strongest earlier approaches left open. Show how practitioners can now reach it. They might be able to design a method for a new task, or to rule out every design of a proposed kind. When the earlier methods already give this answer, credit them. To claim both gains, show both.
+**What new capability did the synthesis supply?** Show how to make a decision, devise a method or rule out a class of designs where the strongest earlier approaches left the question open. Credit earlier results where they suffice. To claim both gains, show both.
 
-**Check the comparison.** Look again for schools you may have missed (§4.1). Who uses the operation you derived for a different purpose? Who achieves your purpose another way? [F.1:4.4](https://fpf.tools/F.1:4.4) helps you look under unfamiliar names.
-
-Compare how a practitioner could reach the stated result with each approach, including the synthesis. Start each time with the same task, information and means (§4.6). If the task is to devise an operation, supplying its name can turn invention into looking up a technique. If the task is to find the technique, naming its school can settle the very question at issue. Show how to make any choice the earlier methods still leave open. Where an earlier method already guides the choice, use it directly. Where the comparison promises action, construct it with the practitioner's actual means (A.3.1.QM:4.1.1). Which observation would separate the approaches if the present example favours both?
+**Check the comparison.** Who uses this operation for a different purpose? Who achieves this purpose another way? Look again under unfamiliar names (§4.1, [F.1:4.4](https://fpf.tools/F.1:4.4)). Start each approach with the same task, information and means (§4.6). Naming an operation can turn invention into lookup. Naming its school can settle where to look. Show how to make any choice still open. Where the comparison promises action, construct it with the practitioner's actual means (A.3.1.QM:4.1.1). Which observation would separate approaches that agree here?
 
 **What can each agent change along the way?** If the method under study includes choosing tasks to learn from, fixing a single training sequence for all agents takes that choice away. Let each method determine how its training tasks are chosen. Include the work of choosing them in the cost of developing the method. For a promised improvement on the original task, bring each result back to that task ([C.40.CD:4.4](https://fpf.tools/C.40.CD:4.4)). If the claim is that one approach gains more from additional resources, compare their results and costs at matched budgets across the range that matters ([C.19.1](https://fpf.tools/C.19.1:2)).
 
@@ -90523,61 +90628,104 @@ Compare how a practitioner could reach the stated result with each approach, inc
 
 If the guarantee fails, change the method or identify what remains open. To decide on risk, examine consequences, evidence for their likelihoods and how much risk the decision maker will bear. The two judgements can warrant different actions.
 
-When an achievement disappears, compare a change confined to one technique with a revision of the principle. Where would the two repairs change different decisions? If the loss follows from a dependence that recurs wherever the principle is used, correct the principle and revisit those uses. Keep a local repair where the cause is local. If the proposed synthesis fails, return the useful connections, the incompatibility or the open question and the work that can proceed on each account.
+**What did we lose?** Distinguish results recovered on their old grounds, claims needing correction and contributions outside the synthesis. Which question would bring an excluded contribution back? Explain each correction. Compare fixing one technique with revising the principle. Where would decisions differ? Repair a recurring dependence at its source and revisit its uses. Keep local repairs local.
 
-Distinguish a result you can recover on its original grounds, a claim you have reason to correct and a contribution outside the proposed synthesis. For each correction give the reason. For each excluded contribution say which question would make it relevant again. A useful workflow, a clearer explanation of an existing method or a set of rival hypotheses can be worth passing on even when the inquiry produces no further principle.
+Even if the synthesis fails, return useful connections, incompatibilities and open questions. What work can proceed with each account? A workflow, a clearer explanation or rival hypotheses may help.
 
 #### C.39.SMS:4.5 - Give practitioners their own long mantras
 
-The author's questions led to the synthesis. The practitioner starts with a difficulty in the subject itself. Begin there and follow the decisions back to their grounds. For each decision, which fact or judgement is missing? Which method could supply it, on what assumptions and to what accuracy? Work forwards again. What will practitioners do with that result, and where can they return if a premise fails? Give the connected questions in a form they can recall together, with access to the argument and the specialist operations where needed. A **long mantra** lets practitioners recover that whole line of reasoning from its connected questions.
+**The author’s questions led to the synthesis. Start the mantra with the practitioner’s difficulty.** Trace decisions back to their grounds. Which fact or judgement is missing? Which method supplies it, on what assumptions and to what accuracy? Work forwards again. What can practitioners do with the result? Where can they return if a premise fails? A **long mantra** lets them recall the connected questions together and recover this whole line of reasoning. Give access to the argument and the specialist operations.
 
-Several mantras can belong to one synthesis. Recover the strongest way to work with independent methods, including what each can tell the other about how to recompute its contribution when a condition changes. Try varying what each takes for granted. When a common principle explains how to revise the choices in both directions, develop it once and show where each line of reasoning uses it. If a method only needs a result from another, try replacing the supplier while preserving everything the receiving decision uses. When that settles the choice, the two methods can be used together on the strength of that agreement. If the agreement itself has to change, ask who can derive the new terms and on what grounds. If an existing method already gives that argument, make it available to both users. Replacing one supplier on one task establishes that much for this use. To decide which parts of the mantras belong together, name the inference each draws from the connection itself. Changing one external condition can alter several independent decisions. Share just the reasoning that warrants the connected choices.
+**Which mantras belong together?** How can the best independent methods help one another recompute a contribution? Change what each takes for granted. If you can replace the supplier and still meet the need, the agreement may suffice. Who can derive new terms if it changes? Give both parties access to the reasoning. If one condition affects independent choices, share the inference for revising them together.
 
-A single method can serve several syntheses. Even two mantras that share a whole line of reasoning can depend elsewhere on different principles. Where one principle links the first two mantras and a different principle links the second and third, ask what follows from the interaction of the principles. Retain the overlap until you can explain that further connection and what a practitioner can derive from it.
+One method can serve several syntheses. If one principle connects the first two mantras and another connects the second and third, retain the overlap. What further choice could practitioners derive from the interaction of the principles?
 
-**When the synthesis will enter a pattern language, decide where practitioners can recover each long mantra.** Take a recurring difficulty from the work. Starting there, can a practitioner find the whole argument, recognize the same subject as it passes between schools (§4.2), obtain the specialist result and use it in the next inference? Locate the first choice that still requires the practitioner to invent the connection. Put the explanation where that choice arises. Keep a shared inference in one place and show how to reach it from every line of reasoning that needs it.
+**Is the practitioner missing a way in or a way to reason?** Can a specialist follow the best direct references from the difficulty, recognize the same subject across schools (§4.2), obtain the result and use it to reach and revise the next decision? If so, give the references there.
 
-**How can I tell whether the missing piece is a way in or a way to reason?** Start from the judgement a specialist can already make. What would the specialist have to decide with it? Try supplying the best direct references to the existing methods. If the specialist can now obtain and revise the answer, offer those references at the point of use. Otherwise try to find two situations where that judgement is the same but the next decision has to differ. If you find them, which relation would distinguish them? Show how to establish it in time and which earlier conclusions would need revision if it changed. If you cannot find such a pair, try deriving the decision from the first judgement. Where does the argument stop? Where another specialist supplies a premise, try the account in reverse, starting from what that specialist can already establish. If the missing relation is already explained elsewhere, lead the practitioner there with the question it answers.
+Otherwise stop at the first missing inference. Could one judgement call for different decisions? How can you tell them apart in time (§4.5.1)? If you find no such pair, try deriving the decision. Try from the side supplying the premise too.
 
-Complete an existing pattern if that gives its users the promised result. When the connection itself solves a distinct recurring problem, give practitioners a pattern for that problem ([E.4.CM:4.5](https://fpf.tools/E.4.CM:4.5)). A reference can help them find the method. Try revising a premise shared by two mantras, then a premise confined to one. Can you tell which explanations and decisions change in each case? If you can find all the parts but still have to devise the passage between them, the synthesis is missing from the account.
+Complete an existing pattern where possible. Give a distinct recurring problem of connection its own pattern (E.4.CM:4.5). Reach the whole argument from each mantra. Change a shared premise, then a local one. Can practitioners tell which decisions to revisit?
 
 ##### C.39.SMS:4.5.1 - Can I recover the question without already knowing the answer?
 
-**Before shortening a line of reasoning, try entering it twice.** Start with what a practitioner can establish in one field. Which answer from another field would change the decision? Now start with that second field’s result. How can its practitioner find out where that result matters? Keep the dependence in the short wording. A list of the two fields gives no reason to turn from one to the other.
+**Try entering the argument twice.** Start with what one practitioner can establish. Which answer from the other field could change the decision? Start with that answer. How would its author discover where it matters? Keep that dependence when shortening the wording.
 
-Take away the part of the demonstration that selects the next question. Starting with the facts and means then available, which question would you ask? Try a change that makes a different question useful. What could you notice before you had to choose? If you cannot tell in time, find a question that will help in either case or change how you obtain the evidence ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). When the subject calls for doing several things together, test whether taking them in the order of the sentences would lose that possibility.
+**Remove the part that selects the next question.** What could you notice with the means then available? Look for something one practice varies and another holds fixed. Try to change it while preserving every earlier success. What would you now investigate (B.5.QD §4.2)? Change the circumstances until a different question matters. If you cannot tell in time, find one that helps in either case or change how you obtain evidence ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). Would following sentence order lose an opportunity to act jointly?
 
-**Try omitting a phrase.** Could a practitioner still find the grounds for changing course, from the remaining words, the full account and what they already know? Try to combine the beginning of one sound argument with the end of another. Could the short wording invite that combination even though the second argument relies on a different subject, time or assumption? Recover what must stay the same across the two parts. If the dependence is missing from the explanation, develop it. If the explanation supplies it but the turn is hard to notice, give the relevant phrase a place where the choice is still open ([A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1)). Let the practitioner follow a different sound route when the use allows it.
+**Try omitting a phrase.** Can the reader recover the grounds for changing course? Could they now join the start of one sound argument to the end of another about a different subject, time or assumption? Restore what must stay the same. Develop the missing dependence or make an existing turn apparent while the choice is open ([A.6.3.RT.OE:4.3.1](https://fpf.tools/A.6.3.RT.OE:4.3.1)). Allow other sound routes where the use permits.
 
-**Try a later return.** With the same earlier conclusion, change just the grounds on which it was reached. What would now make you reconsider it? Can you recover the part of the argument that would change? A compact question can direct you to an earlier calculation or agreement. The source still has to be available and interpretable. To find out whether the reminder actually helps, compare what the intended practitioners notice and do with the assistance they will have ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
+**Try a later return.** Keep the conclusion but change how it was reached. What would prompt reconsideration now? Can the practitioner recover the affected step? A compact question can point to an earlier calculation or agreement if the source remains accessible and intelligible. To assess its effect compare what practitioners notice and do with the help they will have ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
 
 #### C.39.SMS:4.6 - Reopen the method when the task or the practice changes
 
-**Name the method you use and the method you are developing.** In a synthesis for a particular field, use the method of synthesis to develop a method for work in that field. Practitioners can then use the resulting method to solve a problem there. To improve the method of synthesis itself, apply it to the ways in which researchers construct syntheses. Which choice in their work needs a better basis? Use the current method to build a proposed revision, then try that revision on a synthesis where the choice matters. Compare what an author can derive with each version.
+**Which method are we improving?** For example, researchers synthesize a method for choosing what a controller needs to observe. A designer selects observations. The controller uses them to choose an action. Suppose the researchers devised a way to find a missing school. Would it help authors working in another field?
 
-For example, researchers can use the method of synthesis to develop a method for choosing what a controller needs to observe. A control designer uses the new method to select observations. The controller uses those observations to select an action. If constructing the synthesis exposed a way to find a missing school, ask whether it also helps authors studying another field. That finding can lead back to a revision of the method of synthesis. The work of developing a method, using it and revising it can thus be connected without making any method a constituent of itself. Where the question spans several flows of work, use [E.18.NET:4.7](https://fpf.tools/E.18.NET:4.7) to describe the connections.
+**Back to the method of synthesis.** Which choice by the author needs a better basis? Use the present method to devise a revision. Compare what authors can derive with each version on another synthesis where that choice matters, then return to the original. This connects several flows of work (E.18.NET:4.7) without making the method part of itself.
 
-**When the question changes**, establish what the next practitioner is trying to accomplish, which choices are still open and what would settle them. What can the earlier conclusions supply? They may all hold and still leave a new decision open. Develop the missing argument. Reconsider the subject and the search itself if the task calls for achievements the old inquiry could never have selected.
+**When the question changes**, establish who will choose, what they can observe and change, and what would settle the choice. Even sound conclusions may leave it open. Develop the missing argument. Reopen the subject and search if they excluded the achievements now needed. When a premise changes, revisit the choices in each mantra that relied on it. Keep conclusions whose grounds hold.
 
-**When a premise changes**, trace which conclusions and mantras relied on it. Revisit those choices and retain the conclusions whose grounds still hold. Ask who will now make the choice, what they can observe in time and what they can change.
+**Can one argument cover several uses?** What must the receiving methods establish *together* about the same subject, occasion or participant? Change a use, then the claim alone, then both. Each change alone can leave ways forward that exclude each other. Where do the answers first differ?
 
-**Can one argument cover several uses?** Take a conclusion that may have to change. Before repeating the work for each application, find out what the receiving methods used from it. What did they need to be true *together* about the same subject, occasion or participant? Keep the original claim and try changing one use. Then keep the use and change the claim. Where do the answers first differ? Also try both changes together. Each change on its own can leave enough ways to proceed, yet leave different ones.
+Can a replacement meet all the premises used together whenever needed? If so, carry the argument over within that scope. On failure, does each use need the full promise? To show loss, find a promised job the old method could do and establish why the new one cannot.
 
-Work back from that first difference. Can the new method supply, whenever needed, something that meets all the premises the earlier arguments used together? If so, carry those arguments over within that scope. If you find no such replacement, ask whether a particular use actually needs everything you tried to preserve. To show that a capability has been lost, find a job in the promised range that the old method could do and establish why the new one cannot.
+For example, a team can retain its ability to act by converting new readings to jointly possible old ones for the same situation. Each separate decision maker must be able to do their part. C.32.LCA:4.4.1 derives a job exposing failure when the promise covers every job of the stated class. A possible reading cannot show what an instrument actually recorded.
 
-For example, to keep a team's ability to act, it can suffice to turn new readings into a combination of old readings that was possible in the same situation. For a team deciding separately, each person must be able to do their part of that conversion. [C.32.LCA:4.4.1](https://fpf.tools/C.32.LCA:4.4.1) derives a job that would expose a failure of this test if the promise covers every job in the stated class. A request for evidence of what the instruments actually recorded changes the premise. A possible reading cannot establish that fact.
+**Back to the synthesis.** Give the argument once. At the question in each mantra that uses it, show how to obtain its premises (§4.3.2). Develop extra premises locally. Where a common premise fails, show how to choose the argument that now applies.
 
-**Back to the synthesis.** Locate the question in each mantra at which someone uses the shared inference. Give the argument once and show how to obtain its premises in each field. Where only one application adds a new premise, develop its consequences there. When another field can no longer supply an assumption of the common argument, reconsider its reach and give the affected practitioners a way to decide which argument now applies.
+**Will one revision save work?** Which uses will the *same change* affect? When will you know? Compare with the least costly sound way available then to handle those uses together. Count shared work once on each side. Deduct from the apparent saving what still goes into finding the inputs, justifying each substitution and changing the means of execution.
 
-**Which contributions can the next practitioner use together?** Work back from the choice to the operations, specialist judgements and alternatives needed before it becomes irreversible. Trace who can supply each contribution, who can obtain it in time and who has the authority to act. The same prevalence of two methods can mean that the same groups know both or that separate groups know one each and never exchange results. Establish how the contributions can reach a single decision, then justify how to combine them.
+For example, suppose the remaining savings add. Let revision cost `c` and save `d` per affected practice, with `d < c < 2d`. Consider one change with no later reuse. If you know who needs the revision when deciding, share it only when both do. Each practice needs it half the time. If always together, the expected saving is `(2d − c)/2`. If always apart, it is zero. Committing to spend `c` before finding out gives `d − c` either way.
 
-If a specialist already makes this choice for others and can still do so under the new conditions, preserving access may suffice. Where the next practitioner is to choose independently, make the grounds for that choice and the means of recognizing its occasion available too.
+**Back to your decision.** Which changes really arrive together? What does preparation cost? Compare separately what practitioners must retain, learn and do, including recognizing the occasion and obtaining help.
 
-When different groups can bring their contributions together for the first time, let them work on a question where their proposals differ or one can supply a premise the other lacks. Give each access to the result and the opportunity to challenge the inference. What new action can they justify together? Follow any new variant through its next selection. A proposed method can itself change the population on which the next author draws.
+**Which contributions can the next practitioner use together?** Before a choice becomes irreversible, who can supply and obtain the operations, judgements and alternatives? Who has authority to act? Two methods can have the same prevalence whether the same groups know both or disjoint groups know one each. How will the contributions reach one decision? What justifies combining them?
 
-If people can perform each technique but cannot choose between them, recover the grounds on which the choice has been made and make those grounds usable. If they can choose but cannot try or transmit the variants, investigate access and selection in the community. Where a local selection practice frustrates the purpose of the encompassing method, trace that dependence with C.30.ILC. Use C.36 to decide where to intervene. Consider preserving alternatives long enough to learn what each contributes, who could bring the variants together and how the next group could revise the choice. Check what the population actually retains before attributing change to the intervention.
+If a specialist’s choice suffices, keep access to it. For independent choice, supply the grounds. Even with both techniques in hand, can practitioners tell which to use in time? Teach what they must do unaided.
 
-Leave the next author the grounds that support each choice, the conditions under which a different choice would follow, and a way to recover the relevant source results. A direct reference suffices when the recipient can use it. Where the recipient has to decide without the source, supply the deciding argument.
+**Which operation is worth teaching?** Keep records, permissions and help fixed. Try a familiar way of expressing the problem. Can practitioners build an answer or only check one? In [B.5.QD §5.3](https://fpf.tools/B.5.QD:5.3), given a path, check its endpoints and links against the measured intervals and recompute the signed sum. To find a path, visit n+1 boundaries and follow at most m links each way. Listing every way to add, subtract or omit m intervals would take `3^m` choices. The same search on permitted edits finds how to make a change or why you cannot. Compare with the best familiar construction. For one use, direct subtraction or obtaining a path from a colleague may cost less.
+
+**Back to the synthesis.** What must one practitioner learn to replace two separate arguments? Which operation could they now devise in another field? Count the cost of recognizing the occasion as well as applying the method. If the question is independent transfer, observe the choice on unfamiliar work before supplying the connection. When several practices could share the model or the way to derive it, decide what to teach together (§4.6.1).
+
+When groups can first work together, try a question where their proposals differ or one supplies a missing premise. Let each examine and challenge the inference. What new action can they justify together? Follow new variants through selection. The method itself can change the population the next author draws on.
+
+If practitioners can choose but cannot try or transmit variants, examine access and selection. Trace local choices that frustrate the encompassing purpose (C.30.ILC). Where might intervention help (C.36)? Could variants survive long enough to learn what each contributes, who could combine them and how the next group could revise the choice? Check what actually persists before attributing change to the intervention.
+
+Leave the next author the grounds for each choice, what would change it and how to recover the sources. Supply the deciding argument where the recipient cannot use a reference.
+
+##### C.39.SMS:4.6.1 - Who needs to learn to build the model?
+
+**Where did the author make a choice the reader will have to make again?** Keep an earlier answer correct on its original terms. Change what the next practitioner may do or ask. Can they still use the model? If it fails, look for a dependence the old question let them ignore. Vary it while keeping the old answers. Which observation can they still obtain, and how? Try deriving a replacement in familiar terms. What could they now build by learning another way to reason (§4.2)? Give both attempts the same sources, tools, help and time. Before crediting a paradigm, predict a choice or a construction the best familiar method would miss or find more costly. A shorter derivation in the new language may cost more to learn than several familiar ones.
+
+**Try dividing the reasoning.** One practitioner may recognize the change, another derive a new relation and a third change the instrument. Could they do it together while each contribution is still available? How will they recognize when the relation ceases to hold? If the group can do the work, what reason remains for teaching each member the whole method? For evidence of independent choice, keep the first attempt at an unfamiliar change before supplying the connection ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)).
+
+**When does it pay to teach two groups if teaching either alone costs more than it saves?** Decide before each group knows which model it will need, while all the preparations under comparison are still possible. Give each group a row and each reusable model a column. Mark each need that could arise. Try the work both ways.
+
+* Can the group recognize and use the supplied model? If the group must devise its own, what part of that choice would the model take away?
+* Can the prepared group recognize the need and build a suitable model with the means it will have? Include finding the premises and checking the result in use ([E.23.CDI §4.2.1](https://fpf.tools/E.23.CDI:4.2.1)).
+
+Set aside needs already met. Where only one route works, secure it and remove the needs it meets. If neither route works, change the offer or method.
+
+**Which models can we omit?** Suppose our only options in the remaining finite table are to teach a group for its whole row or supply a model for its whole column. Either suffices at a mark. A missed mark leaves a possible need unmet. Supply exactly the columns still needed by untaught groups. We save the cost of a model only when we teach the **last** group that might need it.
+
+Find a cheapest cover ([C.3.3 §7.2](https://fpf.tools/C.3.3:7.2)). Price each row once for teaching, each column once for supplying. Use fixed additive nonnegative costs on one scale. Include later effort if it fits these terms. Check joint feasibility. If the cheapest cover fails, compare feasible alternatives.
+
+For example, two groups might each need model X or model Y. A third needs Z. Supplying X, Y and Z costs 3, 3 and 1 respectively. Teaching costs 2 per group. Teaching either of the first two alone saves nothing on models. Teach both and supply Z for 5. Leaving either untaught costs at least 6 just for X and Y. Teaching all three costs 6.
+
+**Keep the costs and the number of marks in each row and column.** Now the second group might need X or Z and the third needs Y. Leaving anyone untaught requires supplying X or Y. With two groups taught that costs at least 7 in all. With just one taught, both X and Y are still needed. Teach all three for 6. The counts missed **which groups must all learn before we can omit a given model**. Even if two groups use the same model, they may learn to derive it in different ways.
+
+**Must we teach a particular group to achieve the minimum?** Forbid it. Supply all its columns, count them once, remove all needs they meet and solve the rest. If the total stays the same, we can dispense with that training.
+
+**What is another paradigm worth here?** Find the least cost with familiar methods. If only the cost of preparing whole rows changes and each group can adopt independently, repeat with the cheaper adequate preparation per row. The saving is the most we could also spend developing the lesson once and still break even. If groups compete for one teacher, keep costlier routes and check schedules. A forecast of lower effort needs evidence.
+
+**What if each group chooses one model and we then supply the chosen models?** How many different models might they need together? With nonempty rows and every combination possible the maximum equals the smallest **number** of rows and columns covering all marks (§4.3.3). Take one group per distinct choice to get a matching. Conversely, keep a largest matching and let the remaining groups choose freely.
+
+**If choices are linked**, the cover still bounds the count. Take a smallest cover. Can we choose jointly so that every column in the cover is used and the groups in the cover choose distinct models outside those columns? Exactly then is the bound attainable. All other groups must choose within those columns ([C.22.1 §9](https://fpf.tools/C.22.1:9)).
+
+**One strict ranking for everyone.** Each group takes its highest option. For a given ranking count distinct winners. For the maximum over all rankings, build one lowest first. From a starting set repeatedly add the sole unranked option in any row. It wins that row. If we finish, only starting models can go unchosen. Conversely, start with all nonwinners of any ranking. Add the winners lowest first, each via a row it wins. So subtract the smallest sufficient starting size from the total number of models.
+
+For pairs start with one per connected component. Otherwise try an empty start. When stuck, some unranked model must join the start. Try each in turn. Drop starts as large as the smallest success so far. This can take exponential work. If interrupted, count winners in any completed ranking for a lower bound. The cover gives an upper bound.
+
+**Return to what the synthesis can replace.** The count leaves open which models to prepare and who can build them. If a lesson covers part of a row, what else will the learners need? A new way to build models can change the table itself.
 
 ### C.39.SMS:5 - Archetypal Grounding
 
@@ -90637,7 +90785,7 @@ Publication favours achievements an author can name. Starting from what groups a
 * Can the author recover each relied-on achievement, explain any exclusion and trace a change in the shared account to the choices it affects?
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse, what does each field supply and which decision would expose a mistake in the shared rule?
 * What can practitioners now derive from one argument, and what still needs separate justification? If a new capability is claimed, where did the strongest earlier methods leave the choice open? What warrants the proposed reach, including when several circumstances apply together?
-* Can practitioners follow the reasoning from their own difficulty to a decision, obtain the specialist results it uses and reopen the right choice when their task changes?
+* Can practitioners follow the reasoning from their own difficulty to a decision, obtain the specialist results it uses and reopen the right choice when their task changes? Which choices can recipients make for themselves, which can they make together and what must they obtain from others?
 * Which long mantra lets the practitioner recover each distinct line of reasoning? Where the result is a pattern language, which pattern explains the common inference, where do the specialist methods enter, and from which working difficulty can a practitioner find the whole? Change a shared premise and follow the consequences through the affected mantras. Could the practitioner find the turn without the author's choice of the next question?
 * For a claim about how a method evolved, what establishes the variants, the population and the way transmission or selection changed it? For a design proposal, who could try it and on what grounds would they revise it?
 
@@ -90667,7 +90815,13 @@ Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-0047
 
 [Liberatore, *Common equivalence and size after forgetting*, Lemma 8](https://arxiv.org/pdf/2006.11152#page=49) shows how eliminating intermediate names can force an exponential expansion in a restricted language. Section 4.4 uses the construction for a choice of presentation. The bound on lists does not apply to a language that lets the reader combine alternatives directly.
 
+[Cerna and Kutsia, §3.1](https://www.ijcai.org/proceedings/2023/0736.pdf#page=3), explain how to generalize expressions by substitution. [Babble](https://arxiv.org/abs/2212.04596) searches among equivalent expressions for useful abstractions. In §4.3.2 the specialists must justify the equivalences. For ways to update aggregates see [Budiu et al., §7.3](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=16). [Motik et al.](https://www.cs.ox.ac.uk/boris.motik/pubs/mnph19maintenance-revisited.pdf#page=13) examine what happens to counts when deductions depend on one another cyclically.
+
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
+
+For the equality between the largest matching and the smallest cover in §4.3.3 see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). The equality is for unit costs.
+
+When assessing independent invention, leave the choice open. When teaching, a demonstration may help. In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), studying a worked solution before instruction gave better transfer scores than trying to invent a solution at that stage. Choose how to teach on evidence for the learner and the task.
 
 ### C.39.SMS:12 - Relations
 
@@ -91616,13 +91770,17 @@ A worked changed case can expose a defect in the proposed operation. The scope o
 
 ##### C.39.RO:4.5.1 - How often must we change a setting?
 
-Suppose one setting fails for a whole sequence. Can we reuse the operation on consecutive parts? For each position find the settings that work there. Plan from a known finite sequence. Each gap permits any change, the initial setting is free and a change affects neither later requirements nor the ability to switch again.
+For each position in a known finite sequence find the settings that work there and that you can actually use. Suppose the initial choice is free. At specified gaps you can switch freely, with no effect on later requirements or means of switching.
 
-Keep extending a group while some setting works throughout. When the next position would leave none, choose a common setting for the group and start again at that position. Finish the last group the same way. An empty set at a single position defeats even separate settings.
+**Where must the setting stay fixed?** Join positions across every forbidden gap. For each resulting block, keep the settings that work throughout it. An empty intersection rules out the plan. Any choice from the intersection works at every position in the block. Thus replacing blocks by single positions preserves both feasibility and the number of switches.
 
-**Why the fewest changes?** From the first position of each group to the first position that would not fit, at least one change is necessary. The next such stretch starts at that position or later. The stretches share no gaps. Each division therefore meets a separate requirement. Other placements may work.
+For example, the allowed settings are {a}, {a, b}, {b}. Only the first gap permits a change. Keeping a as long as possible would leave no way to reach b. Joining the last two positions first gives a, b, b.
 
-For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. All three together require one change. Use B twice, then A. For timing offsets (§5.1), intersect the intervals of acceptable shifts. For search weights (C.40 §4.8.3), check that the intersection of the winning intervals contains an allowed weight.
+**Back to the sequence.** Keep extending a group by whole blocks while some setting works throughout. When the next block would leave none, choose a common setting for the group and start again at that block. Finish the last group the same way.
+
+**Why the fewest changes?** From the first block of a group through the first block that would not fit, at least one switch is necessary. Successive stretches share no available gap. Each switch therefore meets a separate requirement. Other placements may work.
+
+For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. With the second gap available, use B, B, A. With only the first, use A, C, C. With neither, no setting works throughout. For timing offsets (§5.1) or search weights (C.40 §4.8.3), keep the tightest bounds and check for an available value between them, respecting any excluded endpoint.
 
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 
@@ -91665,19 +91823,17 @@ Every marker offset lies between m and M, so subtracting c leaves each residual 
 
 The reusable operation takes the marker offsets and returns c and r.
 
-For a stipulated tolerance T, r at most T supplies a feasible constant correction at the markers; r greater than T shows that no constant correction can meet that marker tolerance. One marker gives r = 0. An empty set supplies no extremes for this construction.
+For tolerance T ≥ 0 all constant corrections from M − T through m + T work, and only those. If r exceeds T, none do. Otherwise check that the editor can actually apply a value in this interval. At T = 2.5 ms the three markers require exactly 42.5 ms. With whole milliseconds the best available shifts of 42 and 43 leave 3 ms. One marker gives r = 0, attainable if its shift is available. An empty set supplies no extremes.
 
 Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r = 4. For a tolerance of 3 milliseconds, every constant correction fails. The two extreme offsets differ by 8 milliseconds, while two residuals each within 3 could differ by at most 6.
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** With offsets known in time order, nonnegative tolerance T and a free choice at each gap, use §4.5.1. For offset x the allowed corrections form the interval from x − T to x + T. The group admits one correction exactly when its extreme offsets differ by at most 2T.
+**Derive the fewest changes at the markers.** For offset x the allowable interval runs from x − T to x + T. Use §4.5.1 with the gaps where the editor can switch. Track the extreme offsets as you add blocks. With any real shift available, the group works exactly while their difference stays within 2T. Use its midpoint. With restricted settings, keep a shift you can apply inside the intersection.
 
-Track the smallest and largest offsets. Close the group just before their difference would exceed 2T and use its midpoint correction. The two conflicting markers require a change between them. Continue from the marker that would not fit.
+For 40, 42, 45 and 48 ms in order with T = 3 ms and free switching at every gap, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Use 48 ms for the last marker. One switch suffices.
 
-For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
-
-**What can the next developer recover from a refusal?** Suppose the editing system allows at most one change of correction. To use that change, the developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
+**What can the next developer recover from a refusal?** Now allow any shift and at most one switch at any gap. The developer must specify the gap and both corrections in advance. Consider three possible recordings at T = 2 ms. All three have the same sorted offsets. In each, the first and last markers alone prove that no single shift works.
 
 | Offsets in time order (ms) | What the developer can establish |
 | --- | --- |
@@ -91687,7 +91843,7 @@ For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 m
 
 The editing system can execute either of the first two plans. No single gap works for both recordings. Recovering the order before the deadline enables the choice. In the third job even perfect information leaves the developer two changes short. It lets the developer justify a request for a different operation. In all three jobs the earlier refusal remains sound.
 
-This calculation settles the marker question. To use it throughout a recording, establish the offset bounds between markers, where the edit can take effect and what it does to timing across each join. C.39:5.3 follows those responsibilities into preparation and use. If the permitted changes have different costs or some gaps cannot be used, revisit the choice of divisions.
+This settles the marker question. For the whole recording establish the bounds between markers, where the edit can take effect and how each join affects timing (C.39:5.3). A join that changes later feasibility or a goal of minimizing unequal switching costs requires a fresh argument.
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 
@@ -91768,7 +91924,7 @@ For the timing case, compare carrying the earlier 42.5-millisecond correction wi
 
 Computing the new extremes costs a scan of the markers and yields the best constant correction, with a 4-millisecond residual bound and a proof that the 3-millisecond target is unattainable. Adopt the operation when changed data or a feasibility question makes that additional work useful.
 
-For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). Each stretch with no common setting specifies an interval of gaps. For offsets, each incompatible pair already does so. A division at the last gap of the first interval to end meets that obligation. Tracking the two extremes detects this occasion without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
+For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). After joining positions that must stay together, each incompatible stretch of blocks requires a switch in the interval of gaps it spans. Choose the last allowed gap of the first interval to end. With unrestricted shifts the two extreme offsets detect a conflict without listing all pairs. The proof uses the order of gaps and equal cost per change. The unconstrained grouping in §5.2 has no such order.
 
 Section 4.6 applies the bipartite cover theorem of Harary, Hsu and Miller, [*The biparticity of a graph*](https://doi.org/10.1002/jgt.3190010208) (1977). Each extra procedure separates the pairs across one cut. The colours distinguish what must be kept apart as in C.29.1:4.4. Here reading a bit position down the table prescribes a construction. With a restricted catalogue, check whether the permitted columns can attain the bound (§4.6).
 
@@ -93209,23 +93365,29 @@ When a single present winner is eliminating other worthwhile possibilities, sect
 
 What could losing access to some methods cost? For costs that vary linearly with one weight on two workloads, C.18 §4.4.4 gives the greatest loss across the allowed weights. When a preference guides generation or testing, can one setting lead to all the choices you need (§4.8.3)? When a source withdraws, can you still tell which parent to develop (C.18 §4.4.5)?
 
-A rejection can also tell you how to generate a different family. Which decisions had to agree in every design you could generate? Could you vary them separately while retaining every requirement? Use B.5.QD.CF:4.3 when several conflicts involve the same decisions. Conversely, which changes have to go together? If a refusal identifies an incompatible pair, use it to generate the next child (§4.11.1). Check whether the record that proves the rejection still lets you work out where a change could help (C.39.RO:4.6). Trace the first new proposal back to what its developer received. Did the earlier work supply the new rule, an answer for one case or the observations from which to devise the rule? See C.39:5.3 for an example.
+Which decisions had to agree in every design you could generate? Could you vary them separately and meet every requirement? Try B.5.QD.CF:4.3 for conflicts sharing decisions. Conversely, which changes must go together? A refusal naming an incompatible pair can guide the next child (§4.11.1). Can you tell where to intervene from what proves the rejection (C.39.RO:4.6)? Trace the first new proposal back to what its developer received. Did the earlier work supply the rule, one answer or the observations for devising the rule (C.39:5.3)?
 
-**Could two independent obstacles hide each other?** When you have a candidate known to meet the revised requirement, try it on the examiner directly. Separately, check whether the search could produce it before examination. Test both contributions even if one fails. A supplied candidate bypasses generation. A rejected output may never be shown to the developer. Use section 4.11 to distinguish impossibility from an unsuccessful sample. If you lack such a candidate, begin with the former reason for rejection and try to construct a case that the new requirement admits and the old one excludes.
+**Even when every proposal passes**, look at what can change independently in the intended use. Can the generator vary one such contribution while keeping the rest? An editor might touch every position and still preserve a relation among them. B.5.QD §5.3 finds both a missing edit and a change the old tests could miss. Which of those changes can you justify in your own practice?
 
-For example, a shop must cover a two-metre opening. It can either use a continuous sheet or join two panels. In stock it has only one-metre panels. The revised specification permits an approved joint. Two such panels with that joint cover the opening and pass the load test.
+**Before designing a trial**, decide whether the successor needs any satisfactory answer, a particular alternative or a choice of continuations (C.22.1:9). Where did an option disappear? If only the filter withheld it, can you recover it? For a restriction in a shared parameter or rule of construction, change that operation (§4.11) or secure another means of generation while you can.
 
-The design program can draw a single panel of any width but has no operation for joining panels. The estimator checks the width of each panel against available stock. It also rejects every joint. Send the tested drawing straight to the estimator. Each panel passes the stock check. The refusal cites the old ban on joints. Before estimation, every change the design program permits still produces one panel. A single panel wide enough to cover the opening always fails the stock check.
+**Could two obstacles hide each other?** Take a candidate known to meet the revised requirement. Try it directly on the examiner, bypassing generation. Can the search produce it before examination? Check both. The developer may never see a rejected output. Lacking a candidate, try to build what the old refusal excluded and the new rule admits. An unsuccessful sample leaves the question open. What holds for every proposal the generator can make before examination (§4.11)?
 
-Allow joints in generation alone and the estimator still rejects every suitable design. Change the estimator alone and no such design reaches it. With both repairs the team generates the two-panel design from available stock and verifies that it passes the revised checks. If the contract still requires a continuous sheet, even the combined repair cannot make this design acceptable.
+For example, a shop can now cover a two-metre opening with a continuous sheet or two panels with an approved joint. It has only one-metre panels. A joined pair covers the opening and passes the load test.
 
-For a changed search, compare the old arrangement, each repair alone and the repairs together when their interaction could change the decision. Try the resulting route from ordinary starting material through selection and use. Then ask the reverse question. **Which bad variant can the revised generator now produce that the check might admit?** Use a distinction grounded independently of generation (§4.6). In the panel example, a second joint fits the opening but fails under load. Try that drawing too. A rule allowing every joint and a rule requiring the approved strength can accept the same good drawing. Only the strength requirement excludes this weak joint. Test both the check itself and what reaches it in ordinary operation.
+The design program can vary the width of a single panel but cannot join panels. A wide enough one fails the estimator’s stock check. Send the tested drawing directly to the estimator. Both panels pass that check but the estimator still rejects every joint.
 
-**What must the next developer be able to do?** To repeat a design, the approved drawing may suffice. To judge another joint, pass on the load requirement, the test and the limits of the observations. To redesign for another load, restore the means and permission to change the construction and run the test. Try the proposed handoff on the changed job. To isolate a loss in the handoff, keep the working generator, checks and access to both fixed. Vary only what accompanies the same result. What could the recipient now reconsider on learning why the earlier design failed? If the recipient needs the original designer to supply a missing choice, decide whether to arrange that continuing service or enable the recipient to make the choice. See §4.12 and C.40.OD §§4.8–4.9.
+Change generation alone and the estimator rejects every suitable design. Change estimation alone and no suitable design reaches it. With both repairs the team generates and verifies the joined pair. A contract requiring a continuous sheet would still exclude it.
+
+**Which bad variant could get through now?** Another joint fits the opening but fails the load test. Try that drawing too. Admitting every joint and requiring the approved strength both accept the good drawing. Only the latter excludes this weak joint.
+
+**Back to your search.** Justify the distinction independently of generation (§4.6). Compare the old arrangement, each repair alone and, where they interact, the repairs together. Test the check directly and follow ordinary material through generation, selection and use.
+
+**What must the next developer be able to do?** To repeat the design, the approved drawing may suffice. To judge another joint, pass on the load requirement, test and observational limits. For a new load, restore the means and authority to redesign and test. Try the handoff on that job. With the same generator, checks and access to both, vary only what accompanies the result. Does knowing why the first design failed reopen a choice? If the successor still needs the designer to supply it, decide whether to arrange that service or enable independent choice (§4.12 and C.40.OD §§4.8–4.9).
 
 **Can you still try the cases you dropped?** A short set of tests may suffice to tell whether every order has a suitable design. Adding a design can make an omitted test decisive for the new selection. [C.40.OP §4.4.1](https://fpf.tools/C.40.OP:4.4.1) shows how to construct a selection that passes the remaining tests while failing the omitted one, or to show why no such selection exists.
 
-To find what knowledge accumulated, change the problem and observe the next attempt before suggesting a choice. What can the same developer, or a successor, now generate, rule out or test using the earlier work? Follow the particular observation or rejection into that operation. If the question is whether inheritance helped, compare the same search procedure with and without access to that material under comparable effort and examination budgets. Establish what each developer had already seen. Removing access to a record after someone learned from it tests the value of consulting it again. Separate possession of the answer, a hint about the operation and an independently recognized occasion to use it. If the question is whether an explanation helped, give both sides the same ways to alter generation and examination. A gain from making both repairs cannot by itself establish a gain from the explanation.
+**What knowledge accumulated?** Change the problem. Before any hint, what can the developer or a successor now generate, rule out or test? Follow a prior observation or rejection into the new attempt. To assess the gain from inheritance, compare the same search with and without that material under comparable effort and examination budgets. What had each developer seen? Withdrawing a record after learning tests the value of consulting it again. Distinguish an answer, a hint and independent recognition. To assess the explanation, give both sides the same means to alter generation and examination. A gain from both repairs need not come from the explanation.
 
 ##### C.40:4.2.1 - Which part of the search must we be able to change?
 
@@ -93707,9 +93869,11 @@ A setting can also specify which test sources remain. For selection by the worst
 * First choose T, which builds tests from a table, or R, which plays a fixed list and ends development. T takes `(1, 4)` and R takes `(2, 2)`. T wins ties. Continuing with T requires `1 + 3p ≤ 2`, or `p ≤ 1/3`.
 * From T the generator offers A, which fixes the test inputs, and B, which keeps an adjustable boundary. A takes `(2, 2)` and B takes `(4, 1)`. B wins ties. Continuing with B requires `4 − 3p ≤ 2`, or `p ≥ 2/3`. The only further edit uses B to construct tests at a newly supplied limit and one unit to either side. The search then ends.
 
-At `p = 0` the log shows T then A. Rescoring the second pair at `p = 1` gives B. Starting again at that weight gives R and no second pair. **No fixed weight lets this search make the final edit.** If instead A takes `(3, 3)`, the two conditions meet at exactly `1/3`. Giving A priority at equality closes even that possibility.
+At `p = 0` the log shows T then A. Rescoring the second pair at `p = 1` gives B. Starting again at that weight gives R and no second pair. **No fixed weight lets this search make the final edit.** If instead A takes `(3, 3)`, the two conditions meet at exactly `1/3`. Giving A priority at equality closes even that possibility. If the search accepts only whole percentages, even priority for B cannot make `1/3` available.
 
-**What should the developer change?** In the original example, restoring the choice between A and B and applying the new weight there lets the developer use B. That deliberately preserves the earlier choice of T. If allowed to change search priorities, one switch from weight 0 to 1 after choosing T suffices. For a longer planned sequence, group choices while a common weight remains possible. C.39.RO §4.5.1 gives the fewest switches if each gap permits a free change with no other effect. What if only the generator of children can change? At `p = 0` it could instead produce tests directly from T’s table and the new limit `L`, if it has both when generating T’s children. Offer just one child in place of A and B. Have it test `L − 1, L, L + 1` with expected answers reject, accept, accept. At `p = 1` changing how children are made cannot help. Selection of R stops the search before that generator runs. Check the new method against the actual requirement.
+**What could the developer change?** Restoring the choice between A and B lets a new weight favour B while preserving T. If the developer may change the weight after selecting T, one switch from 0 to 1 suffices. For a longer desired path, establish that each winning prefix exposes the next choices and the weight acts only through selection. Where the weight must stay fixed, intersect the winning intervals for that whole stretch with the weights you can set. C.39.RO §4.5.1 gives the fewest switches when the remaining gaps permit free changes.
+
+**What if only the generator of children can change?** At `p = 0` and with T’s table and the new limit `L` available, offer one child in place of A and B. Test `L − 1, L, L + 1` expecting reject, accept, accept. At `p = 1` selection of R stops the search before that generator runs. Check the new method against the actual requirement.
 
 **Which old trials do I need to open?** Keep the original times. Now R always qualifies, while T needs 76 successes on 90 designated trials out of 100. Only the old total of 85 is known (C.29.1 §4.4.1). To predict the first choice at `p > 1/3`, open none. R wins either way. At `p ≤ 1/3`, check the ten excluded results. One failure there qualifies T. Ten successes leave T with 75, so R wins. If every assignment of 85 successes is possible, ten individual reads can be necessary. To decide whether T could start another line of development, its eligibility can matter even when R wins.
 
@@ -93796,7 +93960,7 @@ The useful result is an applied contribution with an examined outcome: changed m
 
 Use this branch when the material's form makes a needed variation difficult or unavailable: a shared rule changes too many parts, a grammar cannot express the proposed construction, or repeated changes never leave the same family. Also use it when choosing material for further development requires examining which useful variations it can produce. The useful result is editable material, a way to obtain its candidate result, and changes that expose worthwhile continuations while preserving the conditions that matter. A familiar direct edit or sufficient construction can finish this work without a population search. The operation-choice construction below also applies when the representation is adequate but choosing useful changes remains costly or unreliable.
 
-**Compare what can change from the same present result.** State the next difference the work needs, which properties must survive the change, the permitted operations, and the available resources. Two representations can yield identical current behaviour and admit different changes. Every permitted operation may preserve a relation that the proposed target violates in one representation. A legal sequence in the other may reach that target within the available budget. The target and the protected properties now supply a reason to choose between the representations. A different target can reverse that choice.
+**Compare what can change from the same present result.** Which change do you need next? What must it preserve? Establish the permitted operations and resources for each representation. For example, two encodings can produce the same drawing. One retains the rule that moved several parts together, the other only their final positions. With one encoding, every permitted operation might preserve a relation the target violates. With the other you might reach the target within budget. A different target can reverse the choice.
 
 When a change is expressible, distinguish its existence from the ability of the current search to find it. When running a test would resolve this difference, try a directed change of known effect and inspect the target property and the protected behaviour. If the intended change is reached but protected behaviour disappears, vary the update or its size before concluding that the representation excludes it. If a previously attainable behaviour seems to have vanished, compare access and activation conditions where they can affect observation (E.23.CAE). Reconstruct the needed response under a qualified intervention. Restoration under changed access establishes that the response remains attainable there. It leaves the original cause open if other conditions changed with access.
 
@@ -93808,13 +93972,15 @@ Construct the simplest adequate connection. Store independently adjustable parts
 
 For recombination, decide what makes two parts corresponding and what lets a transferred part fit its receiving construction. Match by role, binding or retained construction history where it supplies that correspondence, rather than by an accidental position in a list. Which other replacements would the transfer force (§4.11.1)? Carry the required connections with the part, resolve clashes, then construct and examine the whole child. Which earlier test results will still apply (§4.11.2)? For example, moving a conditional action requires its inputs and action meaning, not just its text. Alignment enables a meaningful combination; it does not establish a competent combined behavior. Keep an unchanged usable parent when the proposed combination still needs examination.
 
-**Find where the useful continuation is lost.** Before enlarging the search, establish whether the needed result can be expressed at all. If so, can allowed changes from the retained material produce it? Exhibit a sequence for the case, or a reason every permitted change preserves a relation the target violates. A finite complete traversal can establish a bounded impossibility; an unsuccessful sample cannot. If the sequence exists, ask whether it is affordable and likely to be attempted, and whether its intermediate material survives long enough to be developed. Finally, check whether the examination distinguishes the useful result. These questions locate different repairs: the representation, changes or starting material, allocation of attempts and retention, or the evaluation. Return only as far as the supported cause requires. When the cause is unresolved, compare a small discriminating case rather than declare the family incapable.
+**Find where the useful continuation is lost.** Before enlarging the search, try to express the target. Can the permitted changes from the retained material produce it? Exhibit a sequence or find an invariant the target violates. A complete finite traversal can establish a bounded impossibility. An unsuccessful sample leaves it open.
+
+If a route exists, can you afford it? Will the search try it? Will the intermediate results survive long enough to develop? Will the examination recognize success? Repair the representation, starting material, operations, allocation of attempts, retention or examination where the evidence points. When in doubt, try a small case where the explanations predict different failures.
 
 Do not infer that an intermediate candidate is useless because it first performs worse. A new component may require adjustment of its partners before its contribution appears. Give it a bounded opportunity to be tuned or keep a separate branch when the possible continuation warrants that work; specify what result would justify continuing it. This consumes resources and can still fail. Conversely, a hard admissibility condition cannot be waived merely to keep an interesting lineage. A complex construction is worth retaining only through the opportunities and results it supports; neither growth nor minimality is a universal objective.
 
-**Change the representation without losing the needed continuation.** Identify what must carry over: a particular usable result, a family of results, the means to reconstruct them, or particular future changes. Construct the receiving material from the old one and check the required correspondence. Adding an exception with an initial neutral value can retain the old family while admitting a new difference. Expanding a shared generator into separately editable parts can enable local repair, but may lose the compact operation that changed those parts together. Keep that operation, retain the generating material, or accept the loss explicitly according to the intended continuation. If exact transfer is unavailable, retain the original and compare the consequential loss before replacing it.
+**Change the representation without losing the needed continuation.** What must carry over? A usable result, a family, the means to reconstruct them, or particular changes? Construct the new material from the old and check the correspondence. For example, add an exception with a neutral initial value. Or expand a shared generator into separately editable parts. Which operation would still let you change them all together? Keep it or the generating material if you need that option.
 
-Equality of current outputs is insufficient when future changes matter. Two encodings can produce the same drawing while one keeps a shared construction and the other keeps only flattened parts. They can then admit different next operations. Likewise, a temporarily inactive part can carry a future option. Retain such material for a named continuation and its affordable recovery, rather than retaining every duplicate. If the decoder or generator itself changes, re-establish what the retained inputs now produce; unchanged parameter bytes do not preserve their result automatically.
+Even an inactive part can carry a future option. Retain it for a specified use and check the cost of recovery (§4.12.2). If the decoder or generator changes, check what the old inputs now produce. Before accepting a loss, keep the original and compare what you can still do each way.
 
 **Improve the generating arrangement only when that is the useful next change.** A collection of useful examples can support fitting a generator that proposes related material. Fit it to the selected examples, use it to construct new candidates, examine those candidates in the receiving question, and return useful outcomes to the collection. Preserve another affordable way to introduce differences that the fitted generator excludes; learning only from its own familiar outputs can confine later search. Compare the obtained continuations and total work with direct variation. When a candidate carries its own change settings or change procedure, treat those as editable material too and examine their effect through descendants. The procedure that varies material and the rule that decides what survives remain distinct even when both are implemented by one system.
 
@@ -93979,6 +94145,43 @@ Using A’s grant even once forces its point to A’s side and charges the fee o
 
 For a price bound, leave unassigned packages free in the cut. For an attainable price, choose compatible packages for the uses a plan actually makes and total their combined fees once per grant. The two prices may settle a spending limit before the cheapest assignment is known.
 
+##### C.40:4.11.4 - Can I start a construction with what I would look for at the end?
+
+*What did the old generator always do, even when it had a choice? Which admissible result does that now rule out? Where could I make a different choice? What would I have to find to show that it works? Could I pick that first? How many ways would I then have of producing the very same candidate?*
+
+**Where would the first new proposal come from?** In §4.12.2 a developer keeps a slower method C for its editable parser. Suppose it has the parser of §5.5. It splits a link at the first literal `#`, then decodes the filename once. Keep that decoding. Allow `#` inside the filename but keep it out of the anchor. At the first new link, say `a#b#c` for filename `a#b` and anchor `c`, C splits too soon. What must hold to the right of the separator? No more `#` can follow. Split at the **last** one.
+
+Now allow it in either field. Extend the catalogue so that `a#b#c` could mean filename `a` with anchor `b#c`, or filename `a#b` with anchor `c`. Both exist. Trying every split can find a match. No parser given just this string and catalogue can always recover the intended one. The same input would require two answers.
+
+**Who still knows the split?** The writer does, while the two fields are still separate. Have the writer send the separator’s ordinal alongside the text. Split there before decoding. If each of the `k` occurrences can be intended in the same text with the same catalogue, the extra signal needs at least `k` distinguishable values and the ordinal suffices. Another convention could give the length of the transmitted first field in bytes under an agreed encoding. An editable parser alone supplies neither signal. If the writer and channel are fixed, look for a distinction that already reaches the parser, restrict the language or return the ambiguity.
+
+**From repairing a parser to generating new methods.** Suppose we can build writers and parsers with different sets of conventions for conveying the split. Count a design by its two sets. For each convention we have matching implementations. We can combine them freely and set both programs to an agreed convention before use.
+
+The old generator chooses one nonempty set and copies it to both programs. Now any pair with **some common convention** will do. Even after changing the test, the generator can never propose different sets. We could generate the sets separately and reject disjoint pairs. Can we devise a change that lets the two sets differ and still ensures a match?
+
+1. What would the tester look for? A convention in both sets. **Choose it first.** Build it into both programs. Add any of the others independently to each. For example, suppose the smaller writer sending just the ordinal now wins. A successor must keep it and also read earlier texts that carry the byte length. A format tag reaches the parser with each text. Keep the writer and add the length convention to the parser alone. If the only remaining parser has fixed code for just one format, the proposal calls for a new implementation.
+2. Return to the general construction with both sets free. Could we get every permitted pair? Take any one. Start with any member of its intersection and add the rest of each set. If a required implementation is missing, this argument about sets no longer gives us working programs.
+3. What if the writer chooses freely at use and the parser must handle **every** choice? A common member no longer suffices. Give the parser the writer’s entire set, then add any further conventions to the parser. Check how it learns which convention the writer used.
+
+**Back to your search.** Can you turn what the checker has to find into a parameter of construction? Which choices remain free? Who can set them? If the new test changes which parent survives, start with the material actually available at that first divergence (§4.12.1). Try the new operation there. Which property still needs examination on the resulting child?
+
+**What will the generator favour?** A choice of convention can be just a way to construct a design. The same design can arise through several conventions. Count them separately if the search uses the chosen convention in its next step. Otherwise even a uniform choice among construction paths can favour some designs over others.
+
+Suppose we want **equal chances for distinct candidates**. Take a finite nonempty set of first choices. With each choice `i` we can generate a finite nonempty family `Dᵢ`. Let `M = Σ |Dᵢ|` and let `N` count distinct candidates across these families.
+
+* Choose `i` with probability `|Dᵢ|/M`, then draw uniformly within it. A candidate `x` in `d(x)` families has probability `d(x)/M`. Keep it with probability `1/d(x)`. Or keep it just when the chosen family is the first containing it in a fixed order. Either way each candidate survives with probability `1/M` per attempt. With fresh independent attempts the expected number to obtain one is `M/N`. A fixed allowance can run out.
+* Can you find the sizes, draw within each family and check the memberships? Include this work. If you only need to enumerate candidates once, visit each family without internal repeats and keep each candidate on its first family as above. You need no sizes.
+
+**Compare with generating first and testing afterwards.** Return to two freely chosen sets with at least one common convention. For `n ≥ 1` conventions there are `4ⁿ` pairs of sets including empty sets. Each convention belongs to neither set, either one alone or both. Avoiding “both” at every position gives `3ⁿ` disjoint pairs, so `N = 4ⁿ − 3ⁿ`. Choosing a common member first gives `M = n × 4^(n−1)` paths. With the correction above, compare `M/N` attempts on average with `4ⁿ/N` for uniform generation of all pairs and rejection of disjoint ones. Choosing a common member saves attempts on average below four conventions, ties at four and costs more above four. Compare the work per attempt too. If an incompatible pair must never be built, only the first route of these two qualifies.
+
+**Can we dispense with retries?** Build both sets together, one convention at a time. For each of the four possibilities count how many ways it leaves to finish. With `r` conventions left, there are `4ʳ` if the sets already share a member and `4ʳ − 3ʳ` otherwise. Choose in proportion to these counts. Each step divides the count of completions after the choice by the count before it. Multiplying cancels the intermediate counts, leaving `1/N` for each completed pair. One uniform integer from 1 to `N` will also do. Divide that range into consecutive parts of those sizes and follow the part containing the integer, renumbering within it. This takes `n` decisions with integers of up to `2n + 1` bits. This assumes an exact uniform integer draw and joint control of the choices. Getting such a draw from fair bits can itself take retries. For another family, try eliminating repeated paths where the independent decisions are made ([C.39.SMS:4.4](https://fpf.tools/C.39.SMS:4.4)).
+
+**What if the two developers must work independently?** They can agree on a signal first. After that, each sees only the signal and can choose any of their permitted sets. For access to every compatible pair, `n` possible signals suffice. Name the common convention. Fewer cannot work. Two pairs using different single conventions on both sides cannot share a signal. Crossing them would give a disjoint pair (C.39:4.3.4).
+
+To give every compatible pair **the same chance without retries**, with the draws independent given the signal, we need `2ⁿ − 1` signal values. We can signal the writer’s entire nonempty set. Choose it with weight equal to its number of compatible parser sets, then draw uniformly among those. For a writer set of size `s`, the weight is `2ⁿ − 2^(n−s)`. No table is needed. Let the sender draw a pair by the count of completions above and signal only its first set in `n` bits. The parser developer independently draws a uniform nonempty subset of those `s` conventions and a uniform subset of the rest. For the first draw use the `s` bits of a uniform integer from 1 to `2^s − 1`. Every compatible response has exactly one such decomposition.
+
+**Why so many?** Use a matrix with one row and column per nonempty set. Put 1 where they intersect, 0 elsewhere. The columns are linearly independent. In any combination giving zero, the row of the full set says all coefficients sum to zero. Subtract the row of the complement of any proper subset `Z`. The coefficients for nonempty subsets of `Z` sum to zero too. In increasing order of set size, each coefficient must therefore vanish. The rank is `2ⁿ − 1`. A uniform draw gives this matrix divided by `N`. Each signal contributes its probability times a product of two distributions, of rank at most one. Their sum needs at least as many terms as the rank. The same argument applies if every compatible pair must be possible under exactly one signal. Each signal then contributes the product of the two list indicators, and these products sum to the original matrix.
+
 #### C.40:4.12 - Develop and use materially different continuations
 
 Use this branch when improving one kind of result is eliminating other worthwhile possibilities, or when retained variants still provide no usable next action. The result is material that supports different examined uses or further development, together with the operation that makes those differences usable. Start with a few explained variants when that is enough. Maintaining a large collection, measuring novelty or building an ensemble adds work and needs its own reason.
@@ -94025,7 +94228,7 @@ Compare the complete cycle by the useful results and total effort obtained, incl
 
 When observations, descriptors or learned representations change, recompute affected characterizations. Can you still recover the needed observation? If necessary, examine the candidate again or leave the result open. Remove obsolete memberships, place each candidate under the current rule and resolve collisions. Keep useful old observations as history. Temporary alternatives can stand in for failed winners at the cost of upkeep and rechecking. Changing only the threshold for new entries leaves old comparisons in force.
 
-A redrawn map alone establishes no gain in behavior or coverage. Keep a way to explore beyond what the descriptor or generator learned. Which earlier rejections could change? Revisit those (§4.2). Even reinstating the old losers may leave a new line of development unexplored (§4.12.1).
+A new map alone establishes no gain in behavior or coverage. Which losers would win in the new groups (§4.12.2)? Revisit rejections whose grounds could change (§4.2) and keep a way to explore beyond what the descriptor or generator learned. Even reinstating the old losers can miss a new line of development (§4.12.1).
 
 Before discarding evidence try the proposed handover (C.18 §4.1). Can the next developer judge the earlier trial? If a repair is needed, can they also choose and make it? Two variants can fail alike yet need different repairs. If another trial is possible, group its outcomes by what the developer can tell apart in time. For a guarantee, find one feasible action per group that still secures completion in every case. Repeat at each choice with the means and time left (C.43 §4.3). If failure is allowed, compare risks and gains with and without the trial, including displaced work (C.43 §4.4).
 
@@ -94066,7 +94269,9 @@ This comparison preserves selectable alternatives. Sampling a child, matching th
 
 **Which parent should I try after moving group boundaries?** Return to the trials in §4.12. Suppose every attempt changes one parent and the selection rule uses past admissions. Assign each attempt to the **new group of the parent actually tried**, even for a parent long since displaced. Recover its features at selection, before the edit. Count success by whether its child entered the collection **at that attempt**. If the same parent feature determines all new intervals along one axis, keep attempts and successes at each distinct parent value. Sum within the new intervals. Moving a boundary past just one value recovers its two numbers by subtraction, so exact answers at every such boundary require those distinctions.
 
-Suppose the rule now prefers the larger historical success fraction between two groups that both have an available parent and partition the attempts, with at least one attempt in each. Out of `n` attempts, `s` succeeded. The first group has `a` attempts with `x` successes. It wins outright exactly when `x/a > (s−x)/(n−a)`, or `nx > as`. Give ties to the second. Test just the threshold `⌊as/n⌋ + 1` for `x`. If it exceeds `a`, the first group cannot win. With two earlier breakdowns of the same attempts, [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) can settle this comparison even if individual outcomes are missing. Check that the competing histories really could arise under the old selection rule before declaring a loss.
+Suppose the rule now prefers the larger historical success fraction between two groups that both have an available parent and partition the attempts, with at least one attempt in each. Out of `n` attempts, `s` succeeded. The first group has `a` attempts with `x` successes. It wins outright exactly when `x/a > (s−x)/(n−a)`, or `nx > as`. Give ties to the second. Test just the threshold `⌊as/n⌋ + 1` for `x`. If it exceeds `a`, the first group cannot win. With two earlier breakdowns of the same attempts and each attempt’s old and new group memberships, [C.29.1 §4.4.1.1](https://fpf.tools/C.29.1:4.4.1.1) can settle this comparison even if individual outcomes are missing. Check that the competing histories really could arise under the old selection rule before declaring a loss.
+
+**How long will that choice stand?** Keep the groups fixed. Suppose only failures of the second group follow and we want the first switch. After `r` failures test `(n+r)x > as`. While the second wins, keep a countdown of `⌊as/x⌋ + 1 − n` failures if `x > 0`. At zero successes in the first group it never overtakes. For example, give each group four trials in advance. Success counts (1,3) and (2,2) both give four successes and select the second. With (1,3) it takes nine more failures there to switch. With (2,2) it takes just one. If a success or a new grouping is possible, return to the distinctions it needs (C.29.1:4.4).
 
 **What if admission itself changes?** Suppose the archive keeps the method with the lower worst time across test sources. Use the timings in C.18 §4.4.5. Start with C, try B, then try A. Now withdraw X from scoring alone. Keep development resources and the other timings fixed. Which attempts succeeded?
 
@@ -94075,6 +94280,34 @@ Suppose the rule now prefers the larger historical success fraction between two 
 * **Let admission steer generation.** Suppose we always edit the incumbent. The same first edit still produces B from C. The recorded A came from B. After B fails to enter the archive, we would instead make a second edit to C. What can that edit produce? Recover the permitted edit, starting material and observations that still apply (§4.8.1). For example, if that edit uniquely gives D and ties favor the incumbent, we need only establish whether D finishes every remaining test in under 60 seconds to decide its admission. A previous trial under the same conditions might suffice. If none settles it, seek the missing result only if it matters (§4.8.2).
 
 Return to your search at the **first choice or change of state that could differ** (§4.8.3). Regrouping past successes can change the next parent while the archive still holds the same candidates. Conversely, an admission can change the archive even if the next parent stays the same. Carry the revised state forward. If a response is missing, what can you still conclude across possible continuations (§4.8.2)?
+
+##### C.40:4.12.2 - Which losing variants might the next developer need?
+
+*What could become possible if a restriction went away? What could win if we compared different groups? Can I still build it and make the next change?*
+
+Start with a finite collection of ways to construct candidates. Include ways you can recover even though the present generator skips them (§4.2). The successor learns which restrictions have been lifted before choosing a way. For each way x find the restrictions R(x) you must lift to use it. Suppose it works exactly when all those restrictions have been lifted. Others can be lifted without spoiling it. Check that lifting just R(x) is allowed. Keep the constructions and their results fixed. Check that the successor can actually perform them.
+
+**Which ways could we replace?** Try each under just its own permissions. Can the successor obtain the required result there with what you propose to keep? If so, the same construction works under every further relaxation. If no retained construction can do it there, that request defeats the handover. This is the same argument as testing a proposed derivation on the premises of the old rule (C.39.SMS:4.4).
+
+For one result with interchangeable constructions, keep one for each inclusion-minimal set of permissions. A larger set contains a minimal one. At a minimal set only a recipe requiring that set can work. This concerns the given constructions. A new generator can encode many of them together. If the successor must be free to choose a particular method or edit, include that choice in the result.
+
+**Which could win?** Suppose each group keeps one parent under a fixed strict total order after breaking ties. At the first opportunity for x, look for a better rival y in its group with
+
+`R(y) ⊆ R(x)`.
+
+That rival will still qualify whenever x does. Otherwise x wins when just R(x) is lifted. Keep or reconstruct the possible winners. Each excluded rival in turn loses to a better one until a retained winner is reached. For n constructions, at most `n(n−1)` pair checks suffice. Include the work of obtaining them and checking their requirements. If even the list is too large, use a shared construction where possible (C.39.SMS:4.4). A partial list establishes no absence of rivals outside it.
+
+**What if the developer can move a boundary?** Suppose the values of one characteristic form a partial order. Allow any split into a lower group and its complement, independently of permissions. A lower group containing a value must include everything below it. Keep equal values together and allow either group to be empty.
+
+Try x under just its own permissions. Its smallest possible lower group contains exactly the values at or below its own. Its smallest upper group contains exactly those at or above. Both splits are allowed. Keep x if it wins either comparison. If it loses both, every larger group on the corresponding side includes a rival that still beats it. Before discarding observations, check whether the rule for setting the boundary itself needs them.
+
+With common permissions, keep the best at each value for the calculation. If the values form a chain, scan from each end and keep each new leader. **Incomparable values need separate comparisons.** For example, suppose the only three values present are pairwise incomparable. Each can form a lower group on its own. Putting the worst between the others on a line would lose it in both scans.
+
+Use the diagram of immediate predecessors **among the distinct values present**. Two of these may be neighbours even if the full scale has intermediate values. Start each value with its own winner. Once all its immediate predecessors have contributed, pass the best so far to each immediate successor. This gives the best at or below each value, since every strictly lower value reaches it by such steps. Reverse the arrows and start afresh to find the best at or above. Each pass uses each arrow once.
+
+For example, methods A, B, C and D use successively more memory. From fastest to slowest they rank B, D, A, C. With equal permissions the scan from A keeps A and B. The scan from D keeps D and B. At a cut just after B the winners are B and D. Moving it to just after A brings back A. No single cut brings back C. With two cuts we can isolate C, so now we need all four. Now suppose D alone needs an extra permission. Without it C wins the upper group at the original cut. If the original groups can only merge and eligibility stays fixed, comparing their winners suffices.
+
+**Can we resume from the winner?** Recover the material, permission to change it and the means to perform the edit. A winner's name may settle a comparison. A parent that never wins might be the only way to produce a required child. For instance, C might be the only implementation with an editable parser. To add a new input format, retain C or a way to reproduce that parser. If the edit itself is missing, derive one in §4.11.4. Try it from the parent you can still use (§4.12.1). If a new winner changes which candidates get generated, stop using the fixed collection at the first such change. Rebuild from there.
 
 ### C.40:5 - Archetypal Grounding
 
@@ -94419,6 +94652,7 @@ A strong incumbent can suppress useful intermediates, while novelty can attract 
 - The result distinguishes a proposed variation, an available or derived consequence, and a change actually made and examined, as the receiving use requires.
 - Fixed-contribution and unsettled-contribution uses do not require one another.
 - Retained material and conditions make the stated continuation possible at a warranted burden. When retention depends on arrival order, check the promised result across the orders the process permits. When a test changes, distinguish a count of past admissions, a new selection from the same attempts and a search that generates its own attempts. At the first difference, what can the successor still obtain?
+- If we want to recover a lost choice, what can we now construct that was out of reach? Can we produce every required candidate? Which forbidden candidate could get through? If the search depends on their chances, what happens when several paths produce the same candidate?
 - Coupled use constructs meaningful problems and judges transfer on the target's own conditions.
 - A mixed or failed transfer changes the next problem or way question as its evidence permits.
 - The return supports the commissioned use. A known option can finish an order for one way. An order for a search design, a performed search or an account of what was tried is complete when its own result is supported.
@@ -94508,9 +94742,13 @@ In §4.11.2, compare [partition crossover](https://arxiv.org/pdf/2402.03918#page
 
 The newer line can develop the generator and its changes as well as its outputs. [DDE (2020), §3 and Discussion](https://arxiv.org/html/2003.04389v2) connects a learned encoding, archived examples and a mixture of exploratory operations. [Meta-evolved NCA (2024), Methods and Discussion](https://arxiv.org/html/2406.09020v2) evaluates a developing decoder through an inner search over encoded inputs; its learned regularities can also limit that search. [Self-Referential Graph HyperNetworks (2025), method and Discussion](https://arxiv.org/html/2512.16406v1) lets inherited parameters control the variation of copied networks while policy outcomes guide selection. Its demonstrated parameter variation leaves architecture mutation as future work and incurs substantial generation cost. **Adapt** the supported feedback and change relations, while choosing implementation for the receiving use and examining any claimed improvement. Reopen when a changed generator alters retained meanings, loses a needed continuation, or costs more than the direct alternative.
 
+For §4.11.4, **adapt** [Goldstein et al., *The Search for Constrained Random Generators*, §§1–3](https://arxiv.org/pdf/2511.12253#page=3). Derive a generator from a condition and check both inclusions. The resulting set leaves the probabilities open. Use the [coverage construction of Karp, Luby and Madras, §§3–4](https://www.math.cmu.edu/~af1p/Teaching/MCC17/Papers/KLM.pdf#page=4) and [sampling by degree, Aumüller et al., §3.2](https://sarielhp.org/p/21/fair_nn/fair_nn.pdf#page=9) where sizes, draws and membership checks are available. For the cost of separate choices adapt [Bun, §§2–3](https://cs-people.bu.edu/mbun/courses/591_F19/notes/lec2.pdf#page=2) on rank and rectangle covers. Reconsider the separation if the developers can coordinate again.
+
 For useful retained diversity in :4.12, **adapt** the production, local comparison and archive-reuse connection in [MAP-Elites (2015), §3](https://arxiv.org/pdf/1504.04909) and [Cully and Demiris's modular QD account (2017), §III](https://arxiv.org/pdf/1708.09251). The latter separates collection organization from parent selection and repairs an archive replacement that can erode the retained range. These historical algorithms supply constructions, not a universal requirement for grids or behavioral distance. [AURORA, §IV](https://arxiv.org/html/2106.05648), extends the line to learned descriptors and rebuilding the affected collection. [Extract-QD (2025), §§2–3](https://arxiv.org/html/2502.06585), adds budgeted reexamination, removal and reinsertion under uncertain quality and descriptors. **Adapt** those returns; the numerical parameters remain implementation choices. [Lin et al. (2026), §§2–3 and 5](https://arxiv.org/html/2602.00478v1) supplies a different set-optimization construction when differentiable quality and descriptors are available. A finite direct construction, or one conditioned way with its needed planner as in [Batra et al. (2024), §§2 and 4](https://arxiv.org/html/2407.17515v1), remains a cheaper alternative. The controller's storage bound does not establish the whole planner's cost. Reopen when changed descriptors, noise, lost intermediates or complete cost changes which collection and continuing operation are useful.
 
 Section 4.12.1 **adapts** [partition refinement for strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) to the developer's choice of edit. A [symmetry of the search problem](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can establish correspondence without listing all the states. For choosing parents, compare [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4). We derive what to keep when regrouping old attempts. The comparison by fractions uses no exploration bonus.
+
+Section 4.12.2 uses the inclusion test for [minimal supporting assumptions](https://dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf#page=18) with permissions that enable constructions. We derive the rival and boundary tests for a fixed population. The [sliding boundaries](https://arxiv.org/pdf/1904.10656#page=4) can depend on the observed distribution. The [pyribs implementation](https://docs.pyribs.org/en/latest/_modules/ribs/archives/_sliding_boundaries_archive.html) remaps the current archive and its buffer. Keeping possible winners alone need not preserve the data to set a boundary.
 
 For use of a population, **adapt** [Pardoe, Ryoo and Miikkulainen (2005), §§2–3 and 6](https://gpbib.cs.ucl.ac.uk/gecco2005/docs/p1379.pdf)'s ensemble construction, its state/history limit and the proposed development of components by outcomes of their combinations. **Adapt** [Tansey, Feasley and Miikkulainen (2012), §§2–3, 5.2 and 6](https://wesleytansey.com/tansey.gecco12.pdf)'s learning from locally useful examples with an explicit acceptability rule, learning groups and choice of whether acquired weight changes are inherited. Its foraging result does not rank inheritance arrangements for every changing environment. These historical neural implementations establish neither universal ensemble benefit nor transfer of a person's capability. Sections 4.7, 4.8 and 4.10 provide the relevant state, expert and human contribution conditions; :4.12 connects retained differences to the operation that uses them. Reopen when selector inputs arrive too late, component state no longer follows actual actions, teaching suppresses useful variation, or one sufficient way makes the combined arrangement unnecessary.
 

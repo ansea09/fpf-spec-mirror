@@ -6,12 +6,12 @@ section_id: "C.29.PO:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__001_intro.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:intro — Intro"
-line_start: 76257
-line_end: 76263
+line_start: 76304
+line_end: 76310
 dependencies:
   - "A.18"
   - "A.19"

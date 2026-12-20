@@ -6,12 +6,12 @@ section_id: "C.28:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__003_problem-frame.md"
-commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
+commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:1 — Problem Frame"
-line_start: 72297
-line_end: 72301
+line_start: 72324
+line_end: 72327
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,12 +45,12 @@ keywords:
   - "counterfactual sampling realizability"
   - "identification"
   - "intervention"
+  - "natural choice"
   - "off-policy causal evaluation"
   - "target trial"
 ---
 
 ### C.28:1 - Problem Frame
 
-
-The practical question is “what does this evidence support us to say about this causal question, and what would overturn that conclusion?”
+What does the evidence support, and what would overturn that conclusion?
 
