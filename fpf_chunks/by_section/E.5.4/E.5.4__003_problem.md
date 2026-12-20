@@ -6,12 +6,12 @@ section_id: "E.5.4:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:2 — Problem"
-line_start: 107792
-line_end: 107795
+line_start: 107750
+line_end: 107753
 dependencies:
   - "E.3"
   - "E.5"

@@ -6,12 +6,12 @@ section_id: "E.11.PUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:7 — Conformance Checklist"
-line_start: 115931
-line_end: 115943
+line_start: 115887
+line_end: 115899
 dependencies:
   - "A.13"
   - "A.15"

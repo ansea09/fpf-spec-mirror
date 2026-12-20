@@ -6,12 +6,12 @@ section_id: "C.29.PO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:4 — Solution"
-line_start: 77276
-line_end: 77394
+line_start: 76748
+line_end: 76903
 dependencies:
   - "A.18"
   - "A.19"
@@ -85,6 +85,43 @@ For each process, follow paths **before** omitting unshared events. Keep a pair 
 **After a withdrawal**, remove the named rule and trace the surviving paths again (A.6.3.NAR §4.3.1). A fixed full sequence must meet every remaining rule (C.29.1 §4.4.2). For an order of shared events, one failed placement of a local event leaves other placements to consider. The path test settles whether any works.
 
 **Cost.** From each of the `h` shared events visit each reachable event once, marking it to avoid repeats. On adjacency lists with `n` events and `m` links, this takes `O(h(n + m))` time per process for `h ≥ 1`. There can be `h!` possible orders to try by listing them. Durations, shared equipment and what a participant can know in time need their own checks.
+
+##### C.29.PO:4.2.3 - Can several decisions use thresholds on one scale?
+
+*Which cases pass each test? What else must pass with it? Can I find an exception each way? Which tests can share a scale? After a change can I still read the answer from the old grade?*
+
+A recipient wants to answer each of finitely many yes or no questions by checking whether **one grade reaches a specified level**. Fix a common domain of possible cases and the meaning of each test. Keep an unknown result open (A.19 §5.1.8).
+
+**One scale can be built exactly when the passing sets are nested.** Of two thresholds the higher admits only cases that meet the lower. Conversely, arrange a finite list of tests from weakest to strongest, putting equivalent tests together. A case passes an initial segment. Report the strongest group reached, with a level below the first for none. Each group now has its threshold. This order concerns success on these tests. A change in which cases can arise can break an implication.
+
+For example, two grades of qualification may both require inspection skills. One adds electrical testing and the other leak testing. Find a crew meeting only the first qualification and another meeting only the second. Each would have to rank above the other. A list of crews sorted by total skills cannot repair this.
+
+**Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
+
+**How many scales if we can design them afresh?** Suppose each test must use one threshold on one scale. Group equivalent tests. Put the weaker group below the stronger whenever passing the stronger guarantees passing the weaker. Partition the groups into chains. Each chain gives one scale by the construction above. Every valid assignment gives such a partition. Often a partition into *k* chains and *k* mutually incomparable groups already prove the minimum.
+
+For a larger calculation with *n* groups and established implications, make a left and a right copy of each group. Link each left copy to the right copy of **every** strictly stronger group, including indirect comparisons. Select as many links as possible with no shared endpoint (maximum bipartite matching). With *m* selected links, the minimum is `n − m`. Read each link as “next in the chain”. Each group has at most one predecessor and one successor, and strict increase precludes cycles. Each link saves one chain. Conversely, the consecutive pairs of any partition give a matching.
+
+To enlarge a matching, start at all unused left copies. Follow unused links to the right and selected links back. If you reach an unused right copy, swap selected and unused links along that simple path and repeat. Otherwise stop. A larger matching would give such a path, since after removing shared links the two matchings form alternating cycles and paths and some path must have an extra link from the larger one. With *e* links, at most *n* successful searches and one final search cost `O((n + 1)(n + e))` with adjacency lists. Include the work of establishing the implications. If some are unknown, chains made from proved links still give an upper bound. Count scales separately from the cost of obtaining the grades.
+
+##### C.29.PO:4.2.4 - Which requirements do I still have to check?
+
+A supplier reported which sets of requirements a proposal met. You want to change the sets. Work on one unchanged proposal. A set passes exactly when **all** its properties hold. A reported failure means at least one fails. A skipped check gives neither result.
+
+On a finite list draw arrows from each property to those it requires. Mark any forbidden combinations as sets that cannot hold in full. For the claims of possibility below, establish that these are the only restrictions.
+
+1. Collect any properties required throughout the domain and the properties of every passed set. Follow the arrows until nothing more follows. Call the result *L*. Add every failed set to the forbidden combinations. If *L* contains a forbidden combination, revisit the reports or assumptions. Otherwise *L* itself is possible.
+2. If *L* contains all the new requirements *Q*, they pass. Otherwise add *Q* to *L* and follow the arrows again, giving *H*. If *H* contains a forbidden combination, the proposal fails *Q*. Every passing case would need all of *H*. Otherwise *H* passes and *L* fails. Even partial constraints can prove a pass or failure on consistent evidence. To claim disagreement check that both cases can occur.
+3. **When both answers remain possible**, suppose we can read individual properties reliably on the unchanged proposal. Group those implying one another along paths. In *H* outside *L*, keep the strongest groups, those no other such group implies. For short lists, trace paths from each property. Can you check one member of each retained group in the same investigation? Any failure rules out *Q*. Success throughout supplies *Q* by implication (§4.2.1).
+4. **Why this many?** From *H* remove any one retained group. All arrows and earlier reports still hold. Removal cannot introduce a forbidden combination. Each retained group contains a member of *Q*. Otherwise a path from a stronger group would have supplied it. Only a check inside that group distinguishes the two cases. On *H* you therefore need every retained group. If no member of one group is accessible, individual checks cannot guarantee a decision.
+
+For example, a package specifies units but failed a review requiring units, code and a derivation. It might lack either or both of the last two. Finding the derivation in this package rules out code here. A separate repository might still hold it.
+
+For a fresh review, suppose a derivation must include a stated predicate. You need both and runnable code. If all combinations consistent with that implication can occur, check the derivation and the code. No check of the predicate alone can replace either.
+
+To build the order in §4.2.3, use the common domain **before** applying reports specific to one proposal. Start from the universal facts and one test's requirements. Follow the arrows. If you reach a forbidden combination the test cannot pass, so it implies every test. Otherwise the marks show exactly which tests it implies. On adjacency lists a traversal and a scan of the requirements and prohibitions take time linear in their listed size. Repeat for each test, allowing room for the resulting table.
+
+With a rule “A and B together imply C”, mark C when both premises hold and continue until nothing changes. Steps 1–2 still work. The count in steps 3–4 needs single-premise arrows. For other dependencies return to C.29.1 §4.4.
 
 #### C.29.PO:4.3 - Name the comparison in the reader’s language
 

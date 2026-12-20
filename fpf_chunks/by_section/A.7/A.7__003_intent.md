@@ -6,12 +6,12 @@ section_id: "A.7:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__003_intent.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:1 — Intent"
-line_start: 27919
-line_end: 27929
+line_start: 27948
+line_end: 27958
 dependencies:
   - "A.1"
   - "A.10"

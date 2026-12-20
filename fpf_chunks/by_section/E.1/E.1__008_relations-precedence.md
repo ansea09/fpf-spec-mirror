@@ -6,12 +6,12 @@ section_id: "E.1:7"
 section_title: "Relations & Precedence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__008_relations-precedence.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:7 — Relations & Precedence"
-line_start: 102791
-line_end: 102795
+line_start: 102749
+line_end: 102753
 dependencies:
   - "E.2"
 keywords:

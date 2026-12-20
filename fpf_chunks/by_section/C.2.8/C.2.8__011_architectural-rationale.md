@@ -6,12 +6,12 @@ section_id: "C.2.8:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__011_architectural-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:10 — Architectural Rationale"
-line_start: 59110
-line_end: 59117
+line_start: 58385
+line_end: 58390
 dependencies:
   - "A.17"
   - "A.18"
@@ -36,9 +36,7 @@ keywords:
 
 ### C.2.8:10 - Architectural Rationale
 
-The three-bearer definition explains why the same account can support different structural recoveries. The episteme identifies the expressed account, the expression identifies the sign construction available for extraction, and the observer identifies who or what can extract the structure. Reusable-form conformance can hold for several such constructions; the two-statement case shows why those constructions need separate recovery comparisons. Qualification conditions retain the resources and access that make each comparison meaningful.
+Why three bearers? Fixing E and the form F still permits the two orders in §5.3. Fixing X still leaves open who reads it and how. The comparison needs E, X and O with the relevant conditions.
 
-Articulation explicitness, structural amount and task adequacy answer different questions. A plan can state its action condition completely while its reader lacks the prerequisite procedure. A diagram can expose additional relations while remaining insufficient for a design decision. Keeping these results separate preserves both the useful gain and the next question.
-
-A common definition also allows unlike estimators without claiming universal commensurability. A path count and a justified coding estimate can address structural-information questions; their values are comparable only under an adequate scale and correspondence. The source studies therefore inform the aspect and its conditions while domain methods establish the result.
+A plan can state a prerequisite completely without teaching a procedure. A diagram can reveal a dependency without settling a design decision. These cases separate articulation, structural amount and task adequacy. Even two estimates of structural amount, such as a path count and a coding estimate, need a justified correspondence and scale before their values can be compared.
 

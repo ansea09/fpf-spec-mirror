@@ -6,12 +6,12 @@ section_id: "A.16.2:21"
 section_title: "Comparative Retreat Rule"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__020_comparative-retreat-rule.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:21 — Comparative Retreat Rule"
-line_start: 37470
-line_end: 37480
+line_start: 37490
+line_end: 37500
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,7 +36,7 @@ keywords:
 ### A.16.2:21 - Comparative Retreat Rule
 
 #### A.16.2:21.1 - Retreat kinds are not interchangeable
-`reopen`, `sketchBackoff`, `respecify`, and `retire` solve different problems. Comparing them as if they all meant "we stepped back" erases the closure, framing, route, endpoint-use, publication, or current-use change each one makes.
+Use the differences in §4.1 to compare revisions. A change of form can leave the original question open. Ending a use can leave the original answer valid.
 
 #### A.16.2:21.2 - Honest recovery over softening prose
 Authors in a context may prefer softening language such as "refined further" or "adjusted slightly" even when a retreat or retirement occurred. `A.16.2` rejects that habit. If closure dropped, framing was withdrawn, route selection or endpoint use changed, or a branch was retired, name the move directly.

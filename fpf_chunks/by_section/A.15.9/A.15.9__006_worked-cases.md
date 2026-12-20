@@ -6,12 +6,12 @@ section_id: "A.15.9:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__006_worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:5 — Worked cases"
-line_start: 35349
-line_end: 35382
+line_start: 35376
+line_end: 35411
 dependencies:
   - "A.10"
   - "A.13"
@@ -41,7 +41,9 @@ The answer about Friday is still open. The employee calendar would read the same
 
 **When would a summary settle feasibility and still leave the date open?** Consider a different scheduling request. Two groups must submit on the same day. Of three possible dates, each group can use exactly two. Each rules out only one date, so at least one of the three must work for both. Yet either group could rule out the particular date the administrator names. To schedule the submission, the administrator can ask payroll to confirm a date for both groups. Now change the summary. If one group can use all three dates, a date confirmed for the other group suffices.
 
-**Who devised the check?** In this example, a worksheet that already counts eligible groups for each date gives the specialist a way to find a common day. A count of two identifies a common day. The specialist can independently verify the counts against the calendars. To find out how the specialist would devise a check, give the scheduling requirement and access to the calendars before offering the worksheet. In any such request, identify the choice you need the specialist to make and check whether you have made it in preparing the material.
+**Who devised the check?** A worksheet counting eligible groups by date already offers a method. A count of two identifies a common day. The specialist could verify the counts independently against the calendars. To observe which check the specialist devises, give the scheduling requirement and access to the calendars before offering the sheet.
+
+**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. By §4.3, retaining Tuesday alone suffices to name one day even if either group withdraws. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
 
 #### A.15.9:5.2 - A heat-pump choice needs one acoustic result
 

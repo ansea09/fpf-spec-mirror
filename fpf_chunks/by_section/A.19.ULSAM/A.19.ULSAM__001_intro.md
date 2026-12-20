@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:intro — Intro"
-line_start: 41747
-line_end: 41754
+line_start: 41571
+line_end: 41578
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -35,5 +35,5 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-`ULSAM.IntensionRef` identifies the `U.Mechanism` declaration in §4.1 under A.6.1. CHR resolves its optional fold_Γ? stage to the local Fold_Γ operation; the declaration supplies the meanings and application/binding rules below.
+**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, stop without folding. Make the actual contributors recoverable. A separate ContributorSet result is optional.
 

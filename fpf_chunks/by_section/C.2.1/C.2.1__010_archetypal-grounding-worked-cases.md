@@ -6,12 +6,12 @@ section_id: "C.2.1:9"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__010_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:9 — Archetypal Grounding — Worked Cases"
-line_start: 56124
-line_end: 56206
+line_start: 55475
+line_end: 55557
 dependencies:
   - "A.1"
   - "A.10"
@@ -100,13 +100,13 @@ A readability score can improve while the diagram makes the connections needed f
 
 #### C.2.1:9.8 - Trained or probe-derived representation and tool-using inference
 
-A distributed activation pattern observed during inference is a system-side phenomenon. A trained probe or decoded rendering can represent it for a declared use through an identified correspondence. `A.6.3.RT` governs a same-subject representation transition; `C.29` supplies the additional grounds when a mathematical-lens choice, transfer or reliance question remains. To identify a probe report as an episteme, recover what it claims about that exact phenomenon and the interpretation scheme that gives those claims meaning. Decodability or a readable label alone leaves that identity question unanswered. Use `E.10.LRN` when *learned representation* still leaves the subject or result unclear.
+A distributed activation pattern observed during inference is a system-side phenomenon. A trained probe or decoded rendering can represent it for a declared use through an identified correspondence. Use `A.6.3.RT` for a same-subject transition and `C.29` for mathematical lens choice, transfer or reliance. To identify the probe report as an episteme, recover what it claims about that phenomenon and the effective interpretation. A readable label alone leaves this open (`E.10.LRN`).
 
-For a claim about particular inference or tool-call Work, open :4.0's Work branch. If a trace participates at an exact `A.6.1` result position, state that binding. When the trace carries claims about the call, identify its episteme through those claims, that Work as subject, and the effective scheme. A question about when the trace first existed separately opens :4.9.
+For an inference or tool call as Work, see §4.0. If the trace occupies an `A.6.1` result position, identify that binding. If it makes claims about the call, identify the episteme through those claims, that Work and the effective reference scheme. Use §4.9 only for a question about first existence.
 
-An answer may carry a proposed solution, while an evaluation report states whether it passes a named test. To rely on the solution, inspect the support relevant to its claim; to assert empirical grounding, test :4.3's exact covered-claim mappings. A successful call or score does not supply those mappings.
+**Who chose the check?** In §4.0.11, a trace can show that a solver returned a 7 m route given the entered widths. If an inspection of B–D was requested, what was the agent given? Which inspections did it have the means and authority to request? Whose choice determined the request (A.15 §4)? Trace who measured the clearance and which finding the dispatcher used. A test report can establish how a proposed solution scored. To rely on the solution, check the grounds for its claims. Grounding the clearance claim requires the observation mappings in §4.3.
 
-When a changed tool regime changes inference behavior, locate the changed method, Work or representation and the evidence used to assess it. Update the grounding occurrence if its coverage predicate changes. Reidentify an episteme only when claim content, EntityOfConcern or effective reference scheme changes.
+If changing tools changes inference, locate the change in Method, Work or representation and its evidence. Update the grounding occurrence if its coverage predicate changes. Reidentify the episteme only if claim content, EntityOfConcern or effective reference scheme changes.
 
 #### C.2.1:9.9 - Develop a naming claim in writing
 

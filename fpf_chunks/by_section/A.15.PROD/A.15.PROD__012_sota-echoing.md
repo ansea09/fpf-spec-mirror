@@ -6,12 +6,12 @@ section_id: "A.15.PROD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:11 — SoTA-Echoing"
-line_start: 36480
-line_end: 36498
+line_start: 36503
+line_end: 36521
 dependencies:
   - "A.1"
   - "A.10"
@@ -37,9 +37,9 @@ keywords:
 
 ### A.15.PROD:11 - SoTA-Echoing
 
-Scrum, NASA systems-engineering guidance, and IMO regulation are authoritative practice or regulatory sources for their named local questions. They are not treated here as SoTA merely because they are official or widely used. Manufacturing-information, product-information lifecycle, event-log, constructional-ontology, and provenance sources remain bounded comparators. None supplies a universal production ontology or a cross-domain answer to every A.15.PROD branch.
+The Method combines Work identity and parthood with criteria supplied by each practice. Scrum, NASA and IMO have authority for the particular questions below. The other sources offer comparisons in manufacturing, product information, event logs, construction and provenance.
 
-The Method combines Work identity and parthood with separate identity and completion rules supplied by the subject practice. The sources below contribute local criteria, designations or information distinctions; their authority within those uses does not establish one cross-domain production ontology.
+For the joint timing calculation in §4.5, [Abo Khamis et al., *The Complexity of Boolean Conjunctive Queries with Intersection Joins*](https://arxiv.org/abs/2106.13342) explain the test for a common point of several intervals. The identity rule determines which facts to match. Dating first satisfaction further requires an order and coverage of earlier candidates.
 
 | Source, named branch question, and classification | Answer carried into A.15.PROD | Use and limit |
 | --- | --- | --- |
@@ -52,5 +52,5 @@ The Method combines Work identity and parthood with separate identity and comple
 | Borgo and Righetti, ["Towards Applied Constructional Ontology"](https://doi.org/10.3233/FAIA250480), 2025. **Ontology-design analogy about givens, constructors, dependence, mereology, and identity choices.** | The Rationale and the construction-label and composition anti-patterns retain only the caution that a chosen ontology construction or label does not settle a product-construction fact. The paper supplies no production-work, project-world inception, or production-completion practice answer. | **Retain as a limited design analogy, not SoTA-bearing product-construction evidence.** Lexical proximity between constructional ontology and constructing products supplies no support for sections 4.3-4.6 or case 5.5. |
 | The historical [W3C PROV-DM Recommendation](https://www.w3.org/TR/prov-dm/), 2013. **Historical lineage for provenance generation and availability.** | Sections 4.1, 4.5, and 4.6 separate production-work participation, entity-identity inception, production completion, and later availability so each can have its own work, rule, boundary, and evidence. | **Reject wholesale; retain as lineage.** PROV remains useful for provenance interchange, but its generation bundle is not imported as FPF's universal production ontology. |
 
-The practical source-use result is visible in the Solution, checklist, and cases: the Scrum source supplies a bounded product-state criterion without collapsing review into release; NASA guidance distinguishes realization activities from transition; and IMO regulation supplies stable designation without status or inception. These are authoritative local constraints, not evidence that any one source is the best-known cross-domain production architecture.
+Use Scrum to test a product state, NASA guidance to distinguish realization from transition and IMO regulation to check designation. Each answers a different question about production.
 

@@ -6,12 +6,12 @@ section_id: "A.15.4:3.1"
 section_title: "Archetypal Grounding - Worked Dashboard And Approval Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__006_archetypal-grounding-worked-dashboard-and-approval-examples.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3.1 — Archetypal Grounding - Worked Dashboard And Approval Examples"
-line_start: 33278
-line_end: 33365
+line_start: 33309
+line_end: 33390
 dependencies:
   - "A.10"
   - "A.13"
@@ -54,19 +54,13 @@ keywords:
 
 ### A.15.4:3.1 - Archetypal Grounding - Worked Dashboard And Approval Examples
 
-Constructed dashboard case:
+**Constructed example of a release decision.**
 
 At 09:20 UTC on 2026-05-08, a green tile for `Release-2026.05.08-prod` points to an unavailable gate decision. The immediate question is whether the release gate passed; the engineer uses the tile for source finding and withholds that claim. The source now yields `GateDecision-May08-prod`: `pass` for that release in production during 09:00–10:00 UTC, under the applicable GateProfile, with its required evidence and currentness basis. Matching the release, environment and window supports gate-passage reliance. It establishes neither deployment nor any separate permission or readiness prerequisite. A later superseding `block` decision reopens this reliance and the decisions depending on it. The repair exposes the decision reference, scope and window on the tile, so the next receiver can follow that decision directly.
 
-| Step | Required record or relation |
-| --- | --- |
-| Question in this case | Whether the release gate passed for the named release, environment and window. The rows below identify the needed gate basis and separately conditional neighboring claims. |
-| Gate decision record | Cite the current `A.21` `GateDecisionResult` (recovered directly or through a `DecisionLogRef` that cites it), gate profile, gate version, release scope or work target, scope, window, and replay or freshness pins. Without that record, the tile is not release authorization or gate passage. |
-| Flow constraint-validity witness | Cite `A.20` `ConstraintValidityResult` and its `witnessOrReason` only when the claim is about flow constraint validity, not about the gate decision itself. |
-| Evidence and currentness relation | Use `A.10` for the dashboard query, publication-carrier integrity, evidence refs, time, window, freshness field, revocation relation or revocation record, verifier context, relying context, and rival explanation such as stale display or copied status. |
-| Assurance claim | Use B.3 when the attempted use requires a separately named assurance claim, with its target, evidence basis, limitations, and reopen condition. Safety, compliance, trust, release confidence, or a characteristic label alone does not establish that requirement. Use A.15.5 for work-entry readiness and A.21 for a gate decision. |
-| Repaired gate-use reliance | With the decision and evidence relation recovered, rely on gate passage only for the named release scope or work target, environment, gate profile, gate version, time, and window. A claim that deployment happened still needs its actual performer identified and that performer's A.13 core basis independently recovered, the dated Work independently admitted through A.15.1, and the evidence or provenance relation needed for the relying context. If that claim must also identify the assignment under which deployment was performed, check the assignment separately through F.6. |
-| Blocked overreads | The dashboard color does not create approval, deontic permission, compliance proof, rollback success, work occurrence, or assurance by display. |
+Use the §3.5 rows to check the recovered decision for this release. Resolve the current A.21 result directly or via `DecisionLogRef`. Match the profile version and check the required replay or freshness pins. Under A.10 check the dashboard query, publication-carrier integrity, evidence references, time, window, freshness field and revocation relation or record in the verifier's and user's contexts. Could a stale display or copied status explain the tile?
+
+What else must the engineer answer? For flow constraint validity recover the A.20 result and its `witnessOrReason`. For a separate assurance claim use B.3 with the target, evidence, limits and reopening condition. For readiness use A.15.5. For deployment use the performed Work row and, if the assignment matters, F.6. The tile's color alone establishes none of these claims. Approval, permission, compliance and rollback success each need their own grounds.
 
 Approval memo green-tile case:
 

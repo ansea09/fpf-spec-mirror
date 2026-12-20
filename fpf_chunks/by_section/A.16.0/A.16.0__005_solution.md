@@ -6,12 +6,12 @@ section_id: "A.16.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:4 — Solution"
-line_start: 36822
-line_end: 36957
+line_start: 36851
+line_end: 36977
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -47,7 +47,7 @@ keywords:
 
 It does not define position semantics, move admissibility, publication forms, or transformation-flow structure. Use `C.2.2a` and `A.19` for positions, `A.16` for moves, `E.24.PUB` for publication availability, and `E.17` for publication faces. `E.18` applies only when the current subject is an independently selected TransformationFlowStructure; `E.18.2` describes that structure mathematically.
 
-It answers the question: `when the history matters, which episteme edition is current, what precedes or branches from it, which moves and links connect the entries, how is each edition published when availability matters, what was lost, and which rule or use applies next?`
+Start with the later question. Which edition supplied the claim? Where did the grounds, available alternatives or responsibility change? What can the recipient still do?
 
 #### A.16.0:4.0a - Identify the account and its expression
 
@@ -87,7 +87,7 @@ The position read by this pattern is the slot-explicit claim defined in `C.2.2a`
 Early seam publications may leave some slots unknown or wide. That uncertainty is admissible only if it is explicit. A trajectory account therefore records the position claim for the current episteme edition and, when needed, for predecessor or sibling editions that justify the move reading.
 
 #### A.16.0:4.3 - Use threshold and core trajectory record
-Local `A.16` publication content is sufficient when no load-bearing branch, loss, or supersession structure needs publication and the question about who held responsibility can be settled from local evidence or does not arise. An existing version history can also supply the answer when the needed source-use, continuity and loss facts are already recoverable there; the form does not require copying them into another document.
+Reuse a local `A.16` note or an existing version history when it already answers the question, including any relevant loss or change of responsibility.
 
 Use the `LanguageStateMoveTrajectory` account form when at least one of the following changes the receiving use:
 
@@ -96,18 +96,9 @@ Use the `LanguageStateMoveTrajectory` account form when at least one of the foll
 - a question about who held responsibility that depends on the sequence of earlier moves or editions;
 - bridge or viewpoint entry that depends on upstream route, loss, or lineage structure.
 
-An account using this form identifies its own subject, claim content and effective ReferenceScheme. It makes the following history content explicit to the extent needed by the selected use:
+Use the distinctions in §§4.0a–4.2. Include the relevant earlier and sibling editions and their position claims. Name each established link, such as `derivedFrom`, `supersedes`, `forkedFrom`, `mergedFrom` or `retiredWithSuccessor`. A supported `retiredWithoutSuccessor` is a claim about the retired episteme. Keep the moves (§4.4), still-live rivals, loss and return conditions with the branch they concern. Identify the next use and any separate transfer of responsibility (§4.6). State any branch-specific authority or bridge condition the reader needs (§4.9).
 
-- the current selected episteme edition;
-- predecessor, sibling, or ancestor editions when the current reading depends on lineage;
-- the obtaining lineage link kind, such as `derivedFrom`, `supersedes`, `forkedFrom`, `mergedFrom` or `retiredWithSuccessor`; a supported `retiredWithoutSuccessor` result is a claim about the retired episteme, not a link to an invented successor;
-- the current position claim and any load-bearing predecessor position claims;
-- the typed move or move sequence;
-- the publication form and, when availability matters, the publication occurrence;
-- the MVPK face only when rendering matters;
-- the next question or use, the applicable pattern, and its concrete contribution;
-- when an actual responsibility handoff is load-bearing, the separate participants, relation, object or action, scope, interval, and instituting-act references required by `A.16.0:4.6`;
-- the grounds or witnesses and still-live rivals needed to justify the entries, with any loss note, reopen condition, branch-specific authority note or bridge-sensitive note that matters.
+**Where did a choice disappear?** Work back from the published proposal. What alternatives reached each contributor, and what did each pass on? A version comparison can locate an omission. To establish who noticed a discrepancy or selected a remedy, compare what reached that participant with what they did before any later suggestion ([A.3.1.MR:4.2.1](https://fpf.tools/A.3.1.MR:4.2.1)). If someone must reopen the choice, find the omitted alternative or how to produce it again. For successive checks on unchanged proposals, [C.40:4.2.1](https://fpf.tools/C.40:4.2.1) shows when even final outcomes locate the refusal. First establish which proposals entered and whether every survivor was published.
 
 #### A.16.0:4.4 - Recorded move-family discipline
 The `LanguageStateMoveTrajectory` account form records the `A.16` move family: `notice`, `stabilize`, `route`, `projection`, `formalize`, `operationalize`, `reopen`, `sketchBackoff`, `respecify`, and `retire`.

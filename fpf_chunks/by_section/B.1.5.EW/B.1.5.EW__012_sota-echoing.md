@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:11 — SoTA-Echoing"
-line_start: 46172
-line_end: 46181
+line_start: 45758
+line_end: 45767
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ Craver and Bechtel's [mechanistic account](https://mechanism.ucsd.edu/bill/resea
 
 [Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions with different rates and recursively refinable organization. Their formal control constructions support the control example; they do not establish the constitution of every human practice. The practical recovery operation here is a methodological synthesis under FPF's Method and Work distinctions.
 
-For the practical question here—what larger work is being done through this action, and how the conditions of that work affect the action—a lifecycle account is a serious but incomplete alternative. It usefully preserves preparation and delivery, and the precedence relations between activities. It does not by itself explain why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 therefore adopt organized-participation recovery and a changed-whole-condition comparison, retaining the lifecycle account where order matters. A short explanation can settle this question without building a full practice architecture.
+A lifecycle account preserves preparation, delivery and precedence. It leaves open why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 recover organized participation and vary a condition of the whole. For an earlier-result dependency alone, keep the lifecycle account and stop.
 
-A fixed control-layer diagram is another useful alternative when the problem already has a justified controller/reference/plant interpretation. The Matni–Ames–Doyle account helps interpret such a case and its differing rates. Section 4.4 retains the distinction between inadequate execution and an infeasible reference; section 4.2 requires the constituent connection rather than inferring it from diagram depth. For non-control work, the source's formal constructions provide an analogy, not its ontology or a guarantee. Reconsider the proposed connection if its explanation rests only on causal influence or if the comparison contradicts the claimed dependence. Use a simpler subject Method when it supplies the same useful result. Where only an earlier-result dependency matters, keep that dependency account and stop.
+Use a control-layer diagram where the controller, reference and plant have been identified. The Matni–Ames–Doyle account helps interpret their differing rates. Section 4.4 distinguishes inadequate execution from an infeasible reference. For other work the diagram can suggest an analogy. Explain participation independently of diagram depth (§4.2). Reconsider the connection if only causal influence supports it or the comparison contradicts it. Use a simpler subject Method when it supplies the same result.
 

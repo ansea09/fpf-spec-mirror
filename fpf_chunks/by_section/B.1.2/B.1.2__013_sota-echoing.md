@@ -6,12 +6,12 @@ section_id: "B.1.2:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__013_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:10 — SoTA-Echoing"
-line_start: 44966
-line_end: 44969
+line_start: 44537
+line_end: 44540
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,5 +40,5 @@ keywords:
 
 ### B.1.2:10 - SoTA-Echoing
 
-The coordination method uses A.1 for system recognition, A.14 and C.13 for parts and assembly, and the applicable characteristic or relation method for each further claim. In the pump-skid case (:5.1), assigning membership from diagram placement can include the external grid and the description. Keeping the independently established relations yields the component inventory and exposes an unresolved component relation while retaining the established ones. This is the bounded comparison the case supports. A comparative claim against a named systems-engineering or reliability-engineering method requires that method's delimitation and inference rules, assessed on the same decision at comparable effort.
+The pump example uses A.1 for recognition, A.14 and C.13 for parts and assembly. The inventory can remain incomplete even where the electrical supply is known. For §4.3 adapt the question in [Baston and Capretta, *Game Forms for Coalition Effectivity Functions*, p. 1](https://colmbaston.uk/files/types-abstract.pdf#page=1). What sets of outcomes can a participant secure whatever the others choose? Here the recipient chooses a request and the supply arrangement determines the possible deliveries. Establish those possibilities independently.
 

@@ -6,12 +6,12 @@ section_id: "B.2.3:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:8 — Consequences"
-line_start: 47993
-line_end: 48006
+line_start: 47506
+line_end: 47509
 dependencies:
   - "A.1"
   - "A.10"
@@ -36,15 +36,5 @@ keywords:
 
 ### B.2.3:8 - Consequences
 
-Positive consequences:
-
-- The practitioner can distinguish a new claim-bearing whole from a collection or changed publication.
-- C.2.1 remains the episteme identity pattern.
-- Publications, source use, synthesis work, evidence, assurance, and acting systems remain separate.
-
-Costs:
-
-- A claimed synthesis must identify and test the C.2.1 constitution, not only cite a portfolio.
-- Result-episteme assurance needs warranted applicability to the result claim and receiving use. A matching current applicability judgment may be reused; reassess when the claim, basis or relevant conditions change.
-- Some "new theory" claims return to publication, source-use, morphism, benchmark, or evidence-use patterns.
+The constitution test distinguishes a new knowledge whole from a collection, a new publication or an improved score. The cost lies in connecting the claims under one interpretation. For assurance, reuse an applicability judgment covering the result claim and receiving use. Reassess it when the claim, basis or conditions change.
 

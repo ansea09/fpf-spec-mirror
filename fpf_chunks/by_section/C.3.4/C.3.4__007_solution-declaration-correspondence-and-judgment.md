@@ -6,12 +6,12 @@ section_id: "C.3.4:5"
 section_title: "Solution — Declaration, Correspondence, and Judgment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__007_solution-declaration-correspondence-and-judgment.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:5 — Solution — Declaration, Correspondence, and Judgment"
-line_start: 60361
-line_end: 60388
+line_start: 59652
+line_end: 59690
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -35,7 +35,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-For a candidate-bearing use, first evaluate adaptation admissibility. A candidate rejected by the base signature's ValueKind, an adaptation-specific candidate requirement needed merely to form the question, or the declared slice applicability is `not-applicable`; no adaptation judgment is formed. For an admissible request, use:
+First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. Otherwise use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -43,11 +43,22 @@ The judgment concerns the conjunction of the base C.3.2 criterion and every adde
 
 An optional pinned-edition representation may list admissible candidates judged `true`. It is not `U.EntitySet`, A.14 membership, another kind, or a direct classification relation. Scope conditions stay under A.2.6 rather than becoming kind identity.
 
-When a use moves to another practice, source, or team, compare the base-kind membership distinctions first:
+**Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-- if the same kind continues, select the declaration and signature edition for the receiving use. For a candidate, establish its classification under that declaration using the grounds that apply. The locality change alone creates no `KindBridge`.
-- if the kinds are distinct and the use relies on a directional correspondence, establish the C.3.3 `KindBridge`. For a candidate, apply the receiving signature and adaptation declaration. An earlier conclusion suffices where it entails the receiving result for that case.
-- if two adaptation declarations differ in constraints or bindings, a separate `KindUseAdaptationCorrespondenceDeclaration` may name source declaration as EntityOfConcern and state target, direction, deterministic rule, definedness, loss, and effective scheme. It creates no bridge or target truth.
+For one proposed revision, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4) gives a direct test for implications and forbidden combinations.
 
-A recurring local test can distinguish members of a narrower kind. Identify that kind by its criterion, then use C.3.1 to establish its relation to the base kind. A declaration or catalogue row can record the result.
+**What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
+
+1. Take the **union** of the failure sets. If larger than `k`, just say so. The result is `true` exactly when the waivers cover the union. If it exceeds the limit, no allowed revision gives `true`.
+2. From the original rows keep only failure sets of size at most `k` that contain no smaller failure set from the table. Dropping everything in **any one** of these sets lets that row pass. If the waivers cover none, return `false`. A possible pass short of certainty gives `unknown`.
+
+Each row passes exactly when all its failures are dropped. If every such revision is allowed, the answers themselves identify the saved distinctions. Look for the inclusion-minimal sets of waivers yielding `true` and, separately, those allowing a pass. No `true` means the union exceeds the limit.
+
+For a single query scan the rows once. For repeated use, compare the short rows for inclusion only if the saving warrants up to one comparison per pair. When testing a single fixed set of outcomes, stop once `k + 1` distinct failures are established ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). Do not expand a short rule into a table that may double with each new condition. For example, if exactly five of ten signatures are missing and any five could be missing, fewer than five waivers give `false`, five through nine give `unknown` and ten give `true`. With five through nine, all omissions could be waived or one could still matter.
+
+If the earlier procedure stopped at the first failure, recover a skipped check only where it can still change the answer and can still be performed. If the supplier never sent the candidate, change the selection upstream (C.3.3 §7.2). A new signature today cannot establish who signed yesterday.
+
+**When the use moves**, compare base kinds first (KUA-09). Even for the same kind, constraints or bindings can differ. A separate `KindUseAdaptationCorrespondenceDeclaration` may record what carries over (§6.3). Establish the receiving classification on its own grounds. Only distinct kinds can call for a `KindBridge`.
+
+A recurring test may distinguish a narrower kind. Identify it by its criterion and use C.3.1 to establish inclusion.
 

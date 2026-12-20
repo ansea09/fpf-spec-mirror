@@ -6,12 +6,12 @@ section_id: "A.16.1:19"
 section_title: "Cue-Pack Continuation and Comparative Preservation Rule"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__019_cue-pack-continuation-and-comparative-preservation-rule.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:19 — Cue-Pack Continuation and Comparative Preservation Rule"
-line_start: 37273
-line_end: 37283
+line_start: 37293
+line_end: 37303
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,7 +42,7 @@ keywords:
 A cue pack should make visible which continuations apply: keeping the cue open, later route publication, a split or merge of cue packs, or retirement of the cue, publication, or branch.
 
 #### A.16.1:19.2 - Preservation worthiness test
-Keep a cue pack only when its nucleus would likely be lost or distorted without it. If the same cue already lives stably in a later receiving form with more closure, a published route selection, and any needed endpoint-use disposition, the cue pack may have become redundant.
+Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Keep the earlier pack only where dropping it risks losing or distorting something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
 
 #### A.16.1:19.3 - Comparative preservation rule
 Compare cue packs for a named preservation use and criterion, recovering their nuclei and the grounds that criterion needs. Felt intensity or urgency may explain the need for attention; neither by itself establishes stronger warrant or endpoint admission.

@@ -6,12 +6,12 @@ section_id: "B.2.P:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47411
-line_end: 47462
+line_start: 46956
+line_end: 47007
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -71,13 +71,13 @@ When a physical specimen or observed performance is used as a model, distinguish
 
 #### B.2.P:5.3 - "A Meta-Functional Transition Happened"
 
-Recover:
+What changed in the function, the functional view, the method or its performance? What capability does the evidence support, for whom and under what conditions?
 
-- Is there capability or functioning evidence?
-- Do separately governed capability or functioning facts make a whole-reidentification question live, with evidence only supporting the claim about those facts?
-- Is the concern function-like wording, a functional-structure view, a method-and-work relation, or a candidate new holon?
+For example, two teams report “Together we generated a method neither team could produce alone.” Who supplied parts? Who chose the combination? Compare what each could construct with the same starting material, permissions, time and outside help. For each team find a way to produce the method or a necessary contribution beyond its reach. One failure can leave this open.
 
-Use B.2.4 only for the B.2-facing whole-reidentification case. Otherwise use `A.6.F`, `A.2.2`, `C.16`, `A.3.4`, `C.30.TFS-REL`, `A.15`, or architecture patterns.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To learn whether they can devise a rule, preserve their first attempt before showing one.
+
+Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 
 #### B.2.P:5.4 - "The Selected Context Became A Meta-System"
 

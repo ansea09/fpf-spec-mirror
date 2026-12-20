@@ -6,12 +6,12 @@ section_id: "A.19.USCM:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 41657
-line_end: 41674
+line_start: 41486
+line_end: 41503
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

@@ -6,12 +6,12 @@ section_id: "B.5.SD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:11 — SoTA-Echoing"
-line_start: 55154
-line_end: 55165
+line_start: 54510
+line_end: 54521
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -26,9 +26,9 @@ The practice question is how a discussion produces a usable substantive result. 
 
 **Adopt** the distinction from the IAF [Core Competencies, revised 2021](https://iaf-world.org/wp-content/uploads/2025/09/Revised-IAF-Core-Competencies-December-6-2021.pdf): facilitation includes helping a group obtain useful outcomes, inquire into underlying issues and select suitable methods, while respecting professional boundaries. **Adapt** the contribution in sections 4.2–4.6 by making the subject inference, receiver and consequential variation explicit.
 
-The practitioner essay [the author’s essay on facilitators (2020)](https://ailev.livejournal.com/1520610.html) provides a critical case of orderly communication substituting for connected thought. **Adopt** its distinction between constructing a connected model and checking whether important concerns have been considered and related. **Adapt** that distinction in 4.3. Assess subject competence independently of the professional title, and examine the construction's reasoning rather than relying on checklist completion. A competent facilitator can also perform subject integration. The essay is conceptual criticism, not comparative effectiveness evidence.
+[The author’s essay on facilitators (2020)](https://ailev.livejournal.com/1520610.html) provides a critical case of orderly communication substituting for connected thought. **Adopt** its distinction between constructing a connected model and checking whether important concerns have been considered and related. **Adapt** that distinction in 4.3. Assess subject competence independently of the professional title, and examine the construction's reasoning rather than relying on checklist completion. A competent facilitator can also perform subject integration. The essay is conceptual criticism, not comparative effectiveness evidence.
 
-Against a meeting that already produces the required answer, no additional procedure is selected. Against a missing relation, the additional subject work is justified by the receiving use; its cost is made explicit. Reopen if the answer is adequate, if an unexamined condition defeats the result, or if another construction supplies the same warrant with less burden.
+Keep a meeting that already supplies the warranted answer. Reconsider the extra work when its cost outweighs the receiving gain, an overlooked condition defeats the result or a simpler construction suffices.
 
-B.5.RA supplies argument recovery and examination, including reasoning expressed in dialogue; B.5.RR supplies revision after a premise or question changes. C.39 supplies development of a missing obtaining operation or connection. These are sufficient returns when they answer the whole question. This Method retains the different joint-construction question: how capable contributors produce one usable substantive answer, route objections to the needed work and return that answer through its receiving use.
+Argument recovery (B.5.RA), revision (B.5.RR) or developing a missing operation (C.39) may answer the whole question. Where several contributors are needed, the further work is to connect their reasoning, address objections and return an answer the recipient can use.
 

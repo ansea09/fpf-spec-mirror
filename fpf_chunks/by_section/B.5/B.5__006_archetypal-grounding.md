@@ -6,12 +6,12 @@ section_id: "B.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:5 — Archetypal Grounding"
-line_start: 50199
-line_end: 50332
+line_start: 49593
+line_end: 49730
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -54,9 +54,13 @@ For a worked traversal, take vertices A–F and edges AB, AC, BD, CE, DF and EF.
 
 A has depth 0, so the groups are {A,D,E} and {B,C,F}; each of the six edges crosses between them. Now add DE. Its endpoints both have depth 2. Their parent paths D–B–A and E–C–A, joined by DE, give the five-edge cycle D–B–A–C–E–D. The added edge therefore prevents the requested two-group partition.
 
-Parity and the parent paths establish what the procedure returns for an arbitrary graph in this class. To use it for allocation, establish which items the vertices represent and which assignments the edges exclude. Suppose three items may share a group in pairs but all three together are forbidden. No edge between those three items expresses that restriction faithfully. The allocation question can stay fixed while the model gains a condition on the triple. A particular colouring that also satisfies every such condition can supply one allocation. An odd cycle of mandatory pairwise incompatibilities still rules out a two-group allocation under the additional restrictions.
+**Change the question.** What can we do if a new conflict arrives after the graph becomes unavailable? Before losing it, keep one valid colouring and identify the connected component of each vertex. Within a component, choosing the group for one vertex forces every other choice along paths. Exchanging the two groups throughout that component works because no edge leaves it. These independent exchanges generate every colouring. An added conflict between vertices already apart needs no change. For two together, exchange one component if they belong to different ones. If they belong to the same component, the path between them forces them together in every two-colouring.
 
-The practice targets are to explain the obstruction, construct a partition or failure witness for another finite graph, and handle disconnected components. Assess those capabilities on a changed graph with the references and assistance permitted in the intended work.
+Suppose the supplier returned only the groups above. Before adding DE, the two paths A–B–D and A–C–E forced D and E together. With only edges AB, BD, AC and EF we could have received exactly the same groups and could separate D and E. Identical groups can thus conceal opposite answers about the added conflict. C.39.RO:5.2 asks what to prepare if the recipient may only choose among finished allocations.
+
+For allocation, establish which items and prohibitions the vertices and edges represent. If three items may share in pairs but never all together, no edge expresses that restriction. Retain it separately. A colouring meeting it can supply an allocation. A mandatory odd cycle still rules one out. Now check each proposed exchange against the added condition.
+
+For practice, change the graph. Include disconnected components. Ask for a partition or a witness of failure and an explanation of the obstruction, with the assistance permitted in the intended work. If the learner is to devise the revision method, give the new requirement before showing the exchange or supplying a program that performs it.
 
 #### B.5:5.2 - A physical question changes the representation
 
@@ -80,7 +84,7 @@ A separately qualified operational workaround may answer the immediate service q
 
 A planner must choose whole jobs for one worker's four-hour window. At most one A-job is available; it takes three hours and has stipulated value 5. At most two B-jobs are available; each takes two hours and has stipulated value 3. For this constructed problem the values and durations add, and the question is which choice satisfying the stated availability and time limits has greatest value. The reader needs elementary algebra and can enumerate the few integer choices.
 
-Let x and y count A- and B-jobs. The intended constraints are x in {0,1}, y in {0,1,2}, and 3x + 2y <= 4; maximize V = 5x + 3y. An AI-assisted calculation instead allows real x and y with 0 <= x <= 1 and 0 <= y <= 2. It returns x = 1, y = 0.5, V = 6.5.
+Let x and y count A- and B-jobs. Require x in {0,1}, y in {0,1,2} and 3x + 2y <= 4. Maximize V = 5x + 3y. Suppose an AI-assisted planning service sends a solver the same problem with real variables, 0 <= x <= 1 and 0 <= y <= 2. The solver returns x = 1, y = 0.5, V = 6.5. To find who dropped integrality, follow the requirement from the planner’s request through the service’s translation to the input actually solved.
 
 Recover what that calculation establishes. From the relaxed time constraint, y <= (4 - 3x)/2, so V <= 6 + 0.5x <= 6.5. The returned real-valued pair attains this bound. This is an optimum of the relaxation. The proposed half B-job is excluded by the intended whole-job condition.
 
@@ -90,7 +94,7 @@ The relaxation also answers a threshold question. Every allowed whole-job choice
 
 With five hours instead, the same argument gives V <= 7.5 + 0.5x <= 8. The choice x = 1, y = 1 attains value 8 in both formulations. The planner can use that relaxed optimum as the whole-job answer because this returned choice satisfies the integer conditions.
 
-Allocate the work according to the contribution sought. A planner can use assisted optimization while being able to state what counts as a whole job, recover the constraints solved, and distinguish an attainable choice from an upper bound. If the required work is to develop the optimization Method, its construction and proof become additional capability targets. To assess a learner's own capability, change the time window or the divisibility condition. With the assistance allowed in the exercise, the learner chooses the formulation and explains which result answers the question.
+A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. For an assessment, change the window or divisibility rule. Who chose the formulation this time? If the service chose it, the learner can still explain the bound. To observe the learner’s own choice, leave it open.
 
 #### B.5:5.5 - Understand which composition a theory permits
 

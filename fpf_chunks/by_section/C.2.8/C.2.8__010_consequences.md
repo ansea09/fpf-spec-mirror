@@ -6,12 +6,12 @@ section_id: "C.2.8:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:9 — Consequences"
-line_start: 59100
-line_end: 59109
+line_start: 58379
+line_end: 58384
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,9 +38,5 @@ keywords:
 
 A shared characteristic lets an author compare forms without confusing them with the account's identity or the described architecture. It also lets a domain evaluation consume structural recovery while keeping its other results intact.
 
-The practical cost is making material preparation, selection and access conditions explicit. A measurement or a causal claim about an explanation's effect needs grounds appropriate to that claim; reuse an adequate existing basis.
-
-An additional example, prerequisite, diagram or changed order is useful when it exposes worthwhile structure under the conditions. Sometimes the current expression already supplies the needed structure. Both outcomes are compatible with this characteristic.
-
-Reconsider the qualified result when the account, expression, applicable form rules, selected structure, observer preparation, available operations, help, carrier access, budget or correctness basis changes. Reuse an unchanged result for a matching use.
+Account for material preparation, selection and access. A diagram, different order or prerequisite helps if it exposes worthwhile structure. For measurement or causal attribution use evidence suited to that claim. Reuse a result while its conditions hold. Reconsider it when the account, expression, form rules, selected structure, preparation, operations, help, access, budget or correctness criterion changes.
 

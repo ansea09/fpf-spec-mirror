@@ -6,12 +6,12 @@ section_id: "C.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:2 — Problem"
-line_start: 59534
-line_end: 59537
+line_start: 58800
+line_end: 58803
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,5 +46,5 @@ keywords:
 
 ### C.3:2 - Problem
 
-A project often needs classification before it needs another public ontology name. If the kind, its definition, the classified candidate, a record about the candidate, and a displayed set of current members are treated as one object, a label classifies by itself, evidence availability is mistaken for criterion satisfaction, missing information proves non-membership, a table becomes an entity set, or a plan row becomes actual Work. If locality is made an identity key, the same kind also fragments across teams and sources. C.3 keeps each conclusion at its direct pattern.
+Can we use this claim about a kind for this particular case? To decide, recover what makes the criterion hold. A record can supply evidence. Its absence might leave membership unsettled, or rule it out when registration itself is required.
 

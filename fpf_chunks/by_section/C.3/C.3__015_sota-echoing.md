@@ -6,12 +6,12 @@ section_id: "C.3:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__015_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:13 — SoTA-Echoing"
-line_start: 59661
-line_end: 59664
+line_start: 58925
+line_end: 58928
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,5 +46,5 @@ keywords:
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification, the ordinary conclusion in `C.3:0` can be sufficient. Creating a reusable declaration and an extension for every such answer adds products that the receiver may not consume. Keep the criterion, admissibility and needed support recoverable in the lighter answer. Add the corresponding declaration or extension when repeated interpretation or a set-consuming question needs it.
+For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In §5 a register of every compatible mount on every seat can settle the fitting order even if it omits all the desks.
 

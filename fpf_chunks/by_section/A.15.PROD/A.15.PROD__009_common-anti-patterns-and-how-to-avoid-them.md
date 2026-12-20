@@ -6,12 +6,12 @@ section_id: "A.15.PROD:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 36448
-line_end: 36461
+line_start: 36471
+line_end: 36484
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,7 +40,7 @@ keywords:
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
 | Every work-caused transformation is production | Modification of a continuing entity is treated as entity creation or completed production. | The repair first recovers work plus actual change and opens only the production question needed by the receiver. |
-| The final visible step created the product | Narrative order substitutes for first satisfaction of the applicable identity-specification episteme. | Recover the actual contributing Work and effects, the applicable specification episteme and the earliest satisfying boundary. Establish `identityClosingWork` as one occurrence when making that attribution. |
+| The final visible step created the product | Narrative order substitutes for first satisfaction. | Date first satisfaction of the applicable identity rule. For attribution also establish the contributing Work and effects. Name a single `identityClosingWork` only on evidence for that occurrence. |
 | Plan or log as production work | Intended or recorded material is treated as the dated occurrence. | The repair recovers A.15.1 work and relates plan, log, and evidence separately. |
 | Shared label as work parthood | Two occurrences called *assembly* are treated as parent and part. | The repair states the A.15.1 work-part relation or keeps the occurrences separate. |
 | Work parts imply transformation parts | Composite work is used as proof of a composite transformation. | The repair keeps transformations independently identified and returns the missing transformation-composition governor when needed. |

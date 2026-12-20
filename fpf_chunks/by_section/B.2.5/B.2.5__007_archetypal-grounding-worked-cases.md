@@ -6,12 +6,12 @@ section_id: "B.2.5:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:5 — Archetypal Grounding (Worked Cases)"
-line_start: 48380
-line_end: 48417
+line_start: 47832
+line_end: 47869
 dependencies:
   - "A.1"
   - "A.10"
@@ -63,17 +63,17 @@ A C.30.LCA description consumes the report and command relation references plus 
 
 #### B.2.5:5.2 - Scientific Theory Revision
 
-Research groups publish findings. A community can examine an anomaly and retain its theory. To report a revision, identify what changed in the theory and, when attribution matters, who made or adopted that change.
+Research groups publish findings. A community can examine an anomaly and retain its theory. Comparing editions can establish what changed. To credit a revision, identify who made or adopted it.
 
-B.2.5 can state feedback around review and revision when the reviewed object is independently admitted as a Holon and the report, returned revision influence and coupling rule are established. Otherwise retain the independently supported review or source-use claims.
-
-A comparison of the two editions can establish the change in the theory. For a claim about who reviewed or revised it, establish the contribution of the performing System or Systems. Identify their local system-role kinds and assignments when the claim depends on them. The theory remains the reviewed or revised episteme.
+For feedback on a theory, which finding prompted which intervention? Check that the observation and the return concern the same independently identified holon. A changed ClaimGraph can give a different episteme (B.2.3). A finding about the first and a change confined to the second would not suffice. A report to a research group may instead change the group's next experiment. In that case test the claim about the group. Retain the established review or source use even if the return remains unknown.
 
 For publication channels, journals, datasets, reports, and review records, keep each object's identity distinct from its publication or source-use relation; recover content, form, representation, or carrier only when the case depends on that distinction.
 
 #### B.2.5:5.3 - Product Platform Policy
 
-A product platform constrains component teams through interface rules and release gates. B.2.5 states the component reports, returned constraints and rule coupling those constraints to the reports for the admitted platform or governance system; a system-role kind or assignment is added only when separately current. For example, a release coordinator may change the shared release window in response to the total backlog. The total can support that common decision even when the same total arises from backlogs at different teams. To choose which team can release its own change, the coordinator may instead need its outstanding checks. A total that leaves that choice open can still settle the window question. What the coordinator actually used in yesterday's decision requires grounds for that occasion.
+A product platform can constrain component teams through interface rules and release gates. For example, a release coordinator may change the shared release window in response to the total backlog. The total can support that common decision even when the same total arises from backlogs at different teams. To choose which team can release its own change, the coordinator may instead need its outstanding checks.
+
+Suppose the coordinator receives a report about a platform's test generation service. A required boundary test is missing from the service's output. Under the platform policy a missing test calls for reopening its class of inputs. The coordinator acts on the finding and the service receives that instruction. This establishes the exchange for the service. To credit a repair, check which filter the service applied and what reached the next test run. Had the coordinator only delayed the release without any return to the service, the finding could still have mattered to the platform.
 
 Work alignment uses `A.15`; a separate work-authority claim needs its pattern; use the lookup in `A.15.4:3.5` when the required permission or authority claim is unclear.
 

@@ -6,12 +6,12 @@ section_id: "A.15.10:End"
 section_title: "A.15.10:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__014_a-15-10-end.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:End — A.15.10:End"
-line_start: 35665
-line_end: 35666
+line_start: 35670
+line_end: 35671
 dependencies:
   - "A.15"
   - "A.15.5"

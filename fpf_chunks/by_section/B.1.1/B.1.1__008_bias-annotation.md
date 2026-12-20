@@ -6,12 +6,12 @@ section_id: "B.1.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__008_bias-annotation.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:6 — Bias-Annotation"
-line_start: 44700
-line_end: 44708
+line_start: 44290
+line_end: 44298
 dependencies:
   - "A.1"
   - "A.10"
@@ -34,7 +34,7 @@ keywords:
 | Bias risk | Failure | Mitigation |
 | --- | --- | --- |
 | Graph as ontology | A graph node or edge is treated as the represented object or relation. | Recover the dependency structure and the relations, then use the patterns that define or test them before graph expression. |
-| One-edge-fits-all | `depends on` carries parthood, order, representation, source use, evidence, and influence at once. | Split the relation kinds and name the pattern that defines or tests each one. |
-| External influence as parthood | Supply, measurement, teaching, source use, or control is drawn as a component relation. | Use the boundary-crossing, evidence, source-use, publication-use, transformation, supply, or control relation and its defining pattern. |
+| One-edge-fits-all | `depends on` hides several contributions. | Separate them under §4.3. Could one disappear while another remains? |
+| External influence as parthood | Supply, measurement, teaching, source use or control is drawn as a component. | Establish what crosses the boundary and test parthood separately. |
 | Design-description and run-occurrence collapse | A planned dependency graph is treated as evidence of performed work. | Separate design description, work occurrence, and evidence relations. |
 

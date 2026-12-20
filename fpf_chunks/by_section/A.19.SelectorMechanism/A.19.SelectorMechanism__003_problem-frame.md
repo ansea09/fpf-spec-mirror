@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:1 — Problem frame"
-line_start: 42457
-line_end: 42471
+line_start: 42150
+line_end: 42161
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,16 +38,13 @@ keywords:
 
 ### A.19.SelectorMechanism:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats selection as a **mechanism boundary** within the suite (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set**; order has no semantics. Any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under suite conditions (`A.19.CHR:4.3`).
+The Characterization (CHR) suite places `select` after admissible comparison. Only A.19.CHR §4.5 governs ordering and optionality. The order of the members listed in A.19.CHR §4.2 has no significance. Specializations and wiring modules use the lexicon in A.19.CHR §4.2.1.
 
-Within the suite‑closed protocol, `SelectorMechanism` appears as the `select` stage (after admissible comparison; optional stages remain optional per `suite_protocols`). Under CN-Spec and CG-Spec, the declared `Select` operation:
+Under CN-Spec and CG-Spec, the declared `Select` operation:
 
 * consumes **admissible** comparison outcomes without collapsing them into a hidden scalar,
 * applies **explicit** criteria and policy references, and
 * returns a **selected-set** result under policy-bound defaults, with the `Select` application and its argument and result bindings recoverable; dated Work and evidence-provenance grounds enter when the account asserts them or the receiving use consumes them.
-
-The kernel uses the CHR suite SlotKind lexicon (`A.19.CHR:4.2.1`) to prevent SlotKind drift in specializations and SoTA wiring modules.
 
 ---
 

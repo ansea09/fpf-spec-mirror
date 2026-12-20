@@ -6,12 +6,12 @@ section_id: "A.19.USCM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:4 — Solution"
-line_start: 41463
-line_end: 41590
+line_start: 41310
+line_end: 41424
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -25,15 +25,7 @@ keywords:
 
 ### A.19.USCM:4 - Solution
 
-USCM is the **canonical scoring mechanism** in the CHR suite. It defines:
-
-* a stable **mechanism boundary** (`score` is its own stage with a canonical `Score` operation and a tri‑state eligibility predicate),
-* a stable **SlotKind surface** (via the suite lexicon),
-* an admissibility‑first **LawSet** anchored in `CG‑Spec.SCP` and CSLC,
-* an **anti‑smuggling rule** (no implicit normalization), and
-* an **audit minimum** (the evaluated bearer and input profile, editions, criteria, comparison basis, evidence used, effective evidence policy, result use, any scope or window that qualifies that use, and any relation used).
-
-USCM does not embed GateDecision/GateLog or perform publish/telemetry steps. It cites relation pins only when the score or its receiving use depends on an obtaining relation; assess loss under the applicable receiving-use rule.
+For the evaluated bearer and intended comparison, recover the input profile, criteria, evidence and applicable editions (§4.1, Audit). Check `ScoreEligibility` against `CG-Spec.SCP`, CSLC and the effective evidence policy. Apply the declared `Score` rule on the admitted branch. Keep normalization explicit. Gate decisions, publication and telemetry remain separate.
 
 Scoring-method semantics remain outside the suite core. The selected `ScoringMethodDescription` supplies them; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
 
@@ -141,13 +133,8 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 * **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations.
 
-* **USCM does not order; it scores.** USCM produces score measures. Any ordering, dominance, or set‑valued comparison is performed by CPM and SelectorMechanism (and any optional aggregation is made explicit via ULSAM). Treating the score as “the decision” is a category error in CHR terms.
-
+* **Who orders the results?** Use CPM and SelectorMechanism for comparison and selection. Make any fold explicit in ULSAM. A score alone supplies no decision.
 * **ScoringMethod is explicit (no hidden defaults).** USCM requires `ScoringMethodDescriptionSlot` with its selected edition. A formal A.3.2 U.MethodDescription claim requires an independently admitted A.3.1 Method as EntityOfConcern and substantive content about that Method as a way of doing. This keeps “how we score” evolvable (wired via method packs) without making it implicit or accidental.
-
-* **No implicit UNM is a boundary guard.** This discourages convenience implementations that “just normalize inside scoring.” USCM forbids that: if comparability requires normalization‑based routing, the UNM step is explicit in choreography (Uses/pins) and visible in audit surfaces.
-
-* **Evidence policy is explicit and auditable.** `MinimalEvidenceSlot?` is an optional override; otherwise the effective policy is `CGSpecSlot.MinimalEvidence`. Failures do not disappear; they must show up as `degrade/abstain` and be traceable.
-
-* **Relations are explicit; loss is judged for the receiving use.** When a score or receiving conclusion depends on another source-local meaning, bearer kind, or reference plane, cite the obtaining relation and supported loss. Apply the receiving rule and tolerance; a numerical assurance penalty needs the applicable B.3 domain model. A changed bearer, scope, method, basis, or use is not by itself a crossing.
+* **Check what reached the scorer.** Recover any required upstream UNM result and the effective evidence policy under §4.1. Follow its failure rule.
+* **Check what changed.** A changed bearer, scope, method, basis or use needs a new eligibility decision (§7 item 9). By itself it establishes no crossing. Use §4.1 for the actual relation and loss.
 

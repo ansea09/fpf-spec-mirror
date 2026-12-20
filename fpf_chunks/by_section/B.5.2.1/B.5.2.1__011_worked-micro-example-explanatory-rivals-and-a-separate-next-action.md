@@ -6,12 +6,12 @@ section_id: "B.5.2.1:10"
 section_title: "Worked micro-example: explanatory rivals and a separate next action"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__011_worked-micro-example-explanatory-rivals-and-a-separate-next-action.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:10 — Worked micro-example: explanatory rivals and a separate next action"
-line_start: 54469
-line_end: 54503
+line_start: 53836
+line_end: 53874
 dependencies:
   - "A.17"
   - "A.18"
@@ -45,19 +45,23 @@ A predicts O1/O2/O4 with one unverified lock-scope assumption. The seed cache mo
 
 The declared DominanceSet is exactly the two Q coordinates, with ε=0. Novelty is Hamming distance on the three Boolean flags to the preceding archive containing A only; it is an integer count from 0 to 3 and stays outside dominance. The descriptor grid has one cell per flag tuple, K=1. Exact duplicate claims are removed; none of these four is a duplicate.
 
-D’s scheduler cell is retained under the stated stepping-stone policy even though D is dominated. No D, Surprise or IlluminationSummary reading is needed in this example.
+Our archive keeps one candidate in each occupied cell, so D stays available despite domination. The comparison uses no diversity increment, Surprise or IlluminationSummary.
 
-Of the four eligible hypotheses assessed here, A, B and C form the complete front. Each trades prediction coverage against auxiliary assumptions. C.18 records that front separately from the retained archive {A,B,C,D}, and its generation record names this NQD-Generate procedure and the seed/operator provenance. No front thinning is applied. A reviewer can reconstruct this front from the four supplied rows. A request to repeat the enumeration also requires another execution under the requested conditions.
+A, B and C form the complete front. Each trades prediction coverage against auxiliary assumptions. Under C.18 record the unthinned front separately from the archive {A,B,C,D}. Name the generation procedure, seeds and operators. A reviewer can recover the front from four rows. Repeating the enumeration would require another execution under the requested conditions.
 
-To see what these two counts preserve, consider a possible rival predicting O1, O3 and O4 with one unverified assumption. Its Q vector would equal A's. The coordinates suffice to locate that vector in the stated ordering. A recipient asking about blocked threads in O2 needs to know which observations each candidate explains. Preserve the prediction for O2 and the proposed mechanism for that comparison. This hypothetical rival tests the choice of coordinates and contributes no new assessed candidate to the four-hypothesis run.
+**What do the counts hide?** A rival predicting O1, O3 and O4 with one unverified assumption would tie A on Q. For blocked threads keep the proposed mechanism and whether it predicts O2. Of these two, only A predicts O2. This comparison tests the coordinates. The run still has four hypotheses.
 
-**Qualified abductive result.** For a bounded answer to why the blocked threads in O2 occur, B.5.2 compares candidates that explain O2 with at most one unverified auxiliary assumption. A meets that stated plausibility criterion; C needs two, while B and D leave O2 unexplained. A is the qualified prime conjecture, conditional on the lock-scope assumption. A leaves O3 open. Return to the original question about all four observations. Among the candidates compared, C accounts for all four on two unverified assumptions. The one-assumption limit used for the O2 enquiry does not eliminate C as an explanation of the full contrast. Check the assumptions or establish another ground for preferring an explanation at that scope. Evidence that the blocked threads never wait on the proposed lock would defeat A’s explanation of O2. Generation and the coordinate counts supply no assurance level or empirical corroboration.
+**Qualified abductive result.** For O2, admit explanations needing at most one unverified auxiliary. Under B.5.2, A is the qualified prime conjecture, conditional on lock scope. If the blocked threads never wait on that lock, the explanation fails. C needs two assumptions. B and D leave O2 unexplained.
 
-**Next-use choice.** The separate C.11 question is which available diagnostic action fits a one-hour budget. Reading the existing lock traces takes one hour and addresses A’s open assumption; the combined intervention needed for C takes three hours. Under the declared criterion of addressing the blocked-thread question within that budget, choose the trace reading and decline C’s intervention for this action. C remains a front member and D remains an archive stepping stone. This choice authorizes no performance beyond its independently applicable permission conditions.
+A leaves O3 open. Return to the full contrast. C predicts all four on two unverified assumptions. The limit for O2 does not exclude C here. Check the assumptions or find another ground for preference. Generation and counts supply no assurance level or empirical corroboration.
+
+**Next-use choice.** The existing lock traces take the available hour to read. Choose them to check A’s assumption about O2. C’s combined intervention takes three. This C.11 choice leaves C on the front and D in the archive. Permission to act is a separate question.
 
 **Reopening the choice in this example.** Suppose a new facility brings the combined intervention within the hour. This removes the time objection. An improvement after changing both the lock and the cache could still have two independent causes. What would single out coupling?
 
 For example, add two specific accounts to guide the test. In one, a cache miss makes the thread wait for the lookup to finish before releasing the lock. In the other, the same extra wait occurs after release. Hold the request sequence and the lock settings fixed. Arrange a hit and then a miss for the same lookup in matched replays. With other delays fixed, only the first account predicts a longer holding time on the miss. Can the facility distinguish those holding times within the hour? A measurement of overall latency alone could leave both accounts open. These additional assumptions supply a new comparison (C.28.CM §§4.5–4.6).
 
 Return to the original choice. A shorter test leaves the limit of one unverified assumption for the O2 enquiry intact. Evidence against the lock-scope assumption would call for revisiting both A and C, even if only A had been investigated. The front alone would not tell the next investigator which assumption they share.
+
+**Will keeping D help the next search?** Suppose a new operator takes D as input and makes the scheduler threshold depend on queue length. The only other way to obtain D is to apply the replacement to A. With one operation left, a successor holding D can try the refinement. Starting from A would take one operation to recreate D and another to refine it. Now allow a direct refinement from A. Losing D need no longer cost that opportunity. The earlier front stays the same. To establish actual reuse, find which explanation the successor used and what they did with it.
 

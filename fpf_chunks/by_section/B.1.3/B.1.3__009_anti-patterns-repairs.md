@@ -6,12 +6,12 @@ section_id: "B.1.3:8"
 section_title: "Anti‑patterns & repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__009_anti-patterns-repairs.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:8 — Anti‑patterns & repairs"
-line_start: 45254
-line_end: 45266
+line_start: 44842
+line_end: 44854
 dependencies:
   - "A.1"
   - "A.10"
@@ -24,6 +24,7 @@ dependencies:
   - "A.7"
   - "B.1"
   - "B.1.1"
+  - "B.1.2"
   - "B.1.4"
   - "B.1.6"
   - "B.2"
@@ -44,7 +45,7 @@ keywords:
 | ------------------------ | ------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Unsupported folding** | Incomparable scores are averaged, minimized, maximized, or converted from F | Identify support roles, scales, dependencies, and the receiving model. If none warrants aggregation, retain separate support and a bounded synthesis; do not hide counterevidence. |
 | **Provenance amnesia** | Sources, methods or SCR links disappear | Restore the provenance and reconsider affected reliance. Repeat the affected synthesis when its claims, mappings or support calculation depended on what was lost. |
-| **Homonym merge** | Different concepts with the same name are merged | Declare the mapping. For cross-context meanings, identify and test the F.9 Bridge, state the bounded use and permitted loss. Decide the proposed use under its applicable correspondence and reliance rules; leave it unresolved when required grounds are unresolved. |
+| **Homonym merge** | Different concepts share a name | Recover the local meanings and the proposed correspondence. For a crossing apply the next row. |
 | **Unsupported semantic crossing** | Local senses or schemes are mixed without a tested correspondence and use boundary | Declare the mappings; for cross-context meanings identify the F.9 Bridge, separate bounded-use claim, permitted loss, and the A.10 path and same-use `RelianceDisposition`. Retain the additional B.3 result when a named assurance claim is current. |
 | **Version soup** | Labels or time slices mix unchanged epistemes, distinct epistemes, edition continuity, publication, and Work history | Apply the C.2.1 identity triple first; test `EpistemeEditionRelation` separately; use A.14 only for a proper restriction of one unchanged episteme and A.15.1 for Work. Then aggregate only the recovered temporal relations the current use needs. |
 | **Work stuffing** | Compute/curation cost blended into reliability | Remove the unsupported inference from resource expenditure to warrant. Use B.1.6/**Γ\_work** only when a separate resource-aggregation claim is current. |

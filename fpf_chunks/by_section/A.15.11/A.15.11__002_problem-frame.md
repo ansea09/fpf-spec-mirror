@@ -6,12 +6,12 @@ section_id: "A.15.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:1 — Problem frame"
-line_start: 35673
-line_end: 35686
+line_start: 35678
+line_end: 35691
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -28,15 +28,15 @@ keywords:
 
 ### A.15.11:1 - Problem frame
 
-Use this pattern when a useful way of working repeatedly goes unused because the intended practitioner does not recognize an occasion for it. The practitioner may be a person or another capable System. Use it also to introduce a promising possibility into successful work: a failure need not occur before a better way becomes worth considering.
+Use this pattern when a practitioner keeps missing an occasion for a useful method. A person or another capable System can also benefit from considering a new method while the current one still works.
 
 A colleague can know how to compare alternatives yet estimate a proposed addition without asking whether it is worth making. An assistant can retrieve an applicable method when asked while never offering it at the moment it would help. A learner can recognize a difficulty after a teacher points it out but overlook it during the whole task.
 
-The subject is the arrangement that brings a potentially useful method into consideration during work. It connects an occasion, a recognizable relation to the work, and access to the needed operation. A cue is something encountered that makes that relation available: a question in a working document, a contrasting case, a colleague's agreed intervention or an event in a tool.
+Arrange for the practitioner to encounter a cue that shows why a method could help. Make the operation reachable then. A question in a working document, a contrasting case, a colleague’s agreed intervention or an event in a tool can serve as a cue.
 
-The first useful result is a method considered at the point where it could help, followed by use, a named unresolved condition or dismissal. Someone arranging the opportunity needs a method that may help, or a question about a missed opportunity. The recipient need not already have diagnosed the omission.
+Start with a promising method or a question about a missed opportunity. The recipient may be unaware of the omission. Aim for timely consideration followed by use, identification of an unresolved condition or dismissal.
 
-When no useful method or meaningful question has yet been identified, B.5.PI helps bring ongoing work into inquiry. Arranging a reminder for a known method does not supply that preceding contribution. The cue arranged here can make that inquiry method available at an ordinary handover or demonstration, without anticipating the difficulty it may reveal. If the performer already intended to act on a particular occasion, use A.15.8:4.2.1 to check whether remembering needs support. Recognizing the relevance of a method can also be a discovery on the spot.
+If you have neither method nor question, use B.5.PI to open an inquiry. You can arrange an encounter with that method at a handover or demonstration before anyone knows what difficulty it might reveal. If the performer already intended to act on this occasion, check for a need to support remembering (A.15.8:4.2.1). They might also discover a use on the spot.
 
-If the useful method is already being considered, continue with selection or application. If its description cannot be obtained, repair access. If the performer recognizes the need but cannot perform the operation, obtain that contribution or develop the capability. More reminders alone do not supply it.
+Already considering the method? Proceed to selection or application. If its description is out of reach, repair access. If the performer sees the need but cannot act, obtain the missing contribution or develop the capability.
 

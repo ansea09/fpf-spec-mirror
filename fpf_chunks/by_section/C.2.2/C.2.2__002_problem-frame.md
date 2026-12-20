@@ -6,12 +6,12 @@ section_id: "C.2.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:1 — Problem frame"
-line_start: 56869
-line_end: 56888
+line_start: 56203
+line_end: 56214
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -49,8 +49,7 @@ keywords:
 
 ### C.2.2:1 - Problem frame
 
-KD‑CAL asks: *“What does the available support warrant for this claim and use?”*
-FPF separates expression, applicability and warrant in the F–G–R assessment. Relations traversed by a justification path are named separately:
+For one claim and use, distinguish three assessments and the relations on which they rely.
 
 * **F** (Formality) describes *how the claim is expressed* and how strongly it supports verification workflows (C.2.3).
 * **G** (Claim scope) describes *where the claim is asserted to apply* as a set-like object (A.2.6).
@@ -58,12 +57,5 @@ FPF separates expression, applicability and warrant in the F–G–R assessment.
 * **CL / CL^k / CL^plane** (Congruence Levels) describe fit or loss for the relation families that define them—for example, a semantic relation, kind relation, or reference-plane relation (B.3, C.3, F.9).
   A CL value belongs to the declared relation or traversal used by the path, not to the claim as a fourth coordinate. Shared wording about a "context" creates no relation and no loss value.
 
-In practice, the triad is frequently used before it is made explicit:
-
-* Authors implicitly “average” disparate evidence and report a single confidence.
-* Teams treat higher formality (F) as if it automatically implies higher warrant (R).
-* The claim's scope grows implicitly through phrasing instead of explicit scope operators (A.2.6).
-* A claim or its evidence is reused after a change of scope, kind, plane, notation, source-local meaning, model-use basis, or evidence basis without naming the actual relation and routing its declared loss into R.
-
-This pattern makes **R** explicit in KD‑CAL and fixes the **triad discipline** required by Kind‑CAL (C.3) and the Trust & Assurance calculus (B.3).
+A proof can settle a formal claim while the application to a plant remains open. Widening the claim in prose can hide a gap in coverage. Averaging judgements from different practices can hide an indispensable weak premise. Use the same distinctions in KD‑CAL, Kind‑CAL (C.3) and assurance (B.3).
 

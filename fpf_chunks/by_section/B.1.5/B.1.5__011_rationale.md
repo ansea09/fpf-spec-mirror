@@ -6,12 +6,12 @@ section_id: "B.1.5:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:10 — Rationale"
-line_start: 45973
-line_end: 45976
+line_start: 45555
+line_end: 45558
 dependencies:
   - "A.1"
   - "A.15"
@@ -59,5 +59,5 @@ keywords:
 
 ### B.1.5:10 - Rationale
 
-The rationale is object separation. Paying this explicitness cost exposes brittle joins and accidental external dependencies at Method boundaries before someone relies on the composite claim. Order is semantic but not structural parthood. A method can be a non-agentive holon, but a step label, graph node, phase, source section, description constituent, plan item, or work part is not a method part until the `U.Method` and `methodPartOf` occurrence are recovered. `Gamma_method` concerns ways of doing; `Gamma_work` supports occurrence-side resource analysis; B.3 evaluates assurance; A.22 selects useful relation organizations; B.2 handles a separate question about the identity of the whole. None of those neighboring objects replaces the B.1.5 construction facts.
+Tracing a part to the construction rule exposes brittle joins and accidental external dependencies before anyone relies on the Method. Order can decide whether an output will still be usable. The rule decides whether producing it belongs to the Method. `Gamma_method` concerns ways of doing. For resources actually used apply `Gamma_work`, for assurance B.3, for a selected organization A.22 and for a separate question of whole reidentification B.2.
 

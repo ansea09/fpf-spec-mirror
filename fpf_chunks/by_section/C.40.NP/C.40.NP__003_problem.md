@@ -6,12 +6,12 @@ section_id: "C.40.NP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:2 — Problem"
-line_start: 98385
-line_end: 98388
+line_start: 98318
+line_end: 98321
 dependencies:
   - "C.18"
   - "C.19"

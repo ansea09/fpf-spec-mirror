@@ -6,12 +6,12 @@ section_id: "C.2.2:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:10 — Rationale"
-line_start: 57144
-line_end: 57155
+line_start: 56469
+line_end: 56474
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -49,13 +49,7 @@ keywords:
 
 ### C.2.2:10 - Rationale
 
-The triad separates expression, applicability and warrant so that improving one is not mistaken for improving the others.
+When two reports agree, the grounds can still matter more than the agreement. Two uses of one calibration can share an error. A difference can cancel it while an absolute limit still depends on it (C.16.IR §4.3). Recovering the common term lets the recipient decide which inference to reopen.
 
-* **G states applicability.** It states where the claim is asserted to apply. If G is implicit, teams argue about “what was meant” instead of updating scope.
-* **F describes expression properties.** It identifies what the claim's terms, semantics and inferential relations make available for interpretation, scrutiny and reuse. If these properties are conflated with R, formalisation becomes a rhetorical substitute for support.
-* **R carries warrant.** It describes support for this exact claim and use under a stated meaning and any scale used. Its inputs must not erase the distinction between a necessary premise, complementary evidence, and a credible contrary result.
-
-Each changed value has its own rule. Route a traversed relation's declared congruence loss into **R**; change the claim's expression or scope only through the applicable expression or scope operation. Re-establish warrant for the receiving use instead of carrying it forward without a basis.
-
-No universal fold is conservative for every support model. Minimum can overstate a conjunctive probability and can also suppress useful complementary evidence. The small common rule is to establish input meanings and dependencies, calculate only what they warrant, and otherwise preserve a useful bounded synthesis.
+Likewise, a minimum can overstate the probability of a conjunction or obscure complementary evidence. Checkability (F) helps inspect the argument. Scope (G) lets a reader find the cases it must cover. Neither supplies the missing premise. Apply any warranted loss to R under the relation that introduced it.
 

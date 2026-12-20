@@ -6,12 +6,12 @@ section_id: "C.2.7:16"
 section_title: "Factor-Bundle Publication Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__017_factor-bundle-publication-discipline.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:16 — Factor-Bundle Publication Discipline"
-line_start: 58837
-line_end: 58847
+line_start: 58099
+line_end: 58109
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -22,6 +22,7 @@ dependencies:
   - "B.5.2.0"
   - "C.2.2a"
   - "C.2.6"
+  - "C.2.8"
   - "C.2.LS"
   - "F.9"
   - "F.9.1"
@@ -37,11 +38,11 @@ keywords:
 ### C.2.7:16 - Factor-Bundle Publication Discipline
 
 #### C.2.7:16.1 - Minimal representation package
-A bundle claim should show the readings relevant to its stated use, using the starter factors and any declared additions. A partial bundle can suffice; identify an omitted or unresolved factor when it could change the comparison or continuation. An alias must not imply that an unreported reading is known.
+Show the relevant readings, including local additions. Identify gaps that could affect the comparison or next action. An alias must not imply that an unreported reading is known.
 
 #### C.2.7:16.2 - No hidden scalar rule
-Compact overlays such as "sparse-symbolic" are admissible only when they dock to the underlying factor bundle. No compact label may behave as a hidden master score for comparison, bridge comparison, or stage/progression talk.
+“Sparse-symbolic” may summarize identified readings. It cannot serve as a single score for ranking, Bridge comparison or progression.
 
 #### C.2.7:16.3 - Alias docking rule
-Local aliases such as `EncodingBasis` are admissible only when their docking to the bundle's factors is explicit and stable. If an alias compresses several factors, the compression should remain visible.
+Keep the mapping from a local alias to each factor it summarizes explicit and stable.
 

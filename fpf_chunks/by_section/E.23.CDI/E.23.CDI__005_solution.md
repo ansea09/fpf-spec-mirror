@@ -6,12 +6,12 @@ section_id: "E.23.CDI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:4 — Solution"
-line_start: 128868
-line_end: 128940
+line_start: 128824
+line_end: 128920
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -63,7 +63,13 @@ Use this branch when deciding how a holder will acquire or obtain a contribution
 
 The holder can discover an operation through its own inquiry and practice, recover it from a retained description, or learn from another agent's demonstration and feedback. These contributions can occur in the same attempt. A live demonstration is the demonstrator's Work. A recording or manual is a source the holder may use. Identify what the holder actually tried and what the source or helper supplied. A methodologist may reconstruct and critique the way from several performances, an author may describe it, and a performer may enact it. Identify the contribution at issue even when one agent does several of these jobs.
 
-**Compare attainable arrangements.** Name the desired holder contribution before choosing among these alternatives; use the receiving domain's learning or provision Methods.
+**Which tasks will still be possible after the same preparation?** When must you start each alternative? Begin where the first option would be lost, even by waiting. For every situation you can distinguish then, try a move. What can the holder still do after each possible outcome, with the help that will remain? If you wait, what can you still start after each possible signal or delay? Continue from there (C.27.RTA:4.4). Include recognizing the task and switching to the right operation. If a teacher chose it in the demonstration, who will choose it next time?
+
+For example, a technician must qualify by Thursday night for one of two Friday jobs. The only course covering both starts on Monday. Two specialist courses run on Thursday, one per job. Only one course fits. Assume it qualifies the technician as promised. If the job will be announced on Wednesday, we can wait and specialize. If both jobs may still be possible on Friday morning, waiting past Monday loses the guarantee.
+
+Return to the offer. One plan, allowed to branch on what becomes known, must cover the entire promised range. Two successful specializations do not establish this. If even a fully informed holder cannot carry out one alternative, change the means or the offer. If each is possible separately, compare earlier routing, learning a common operation, keeping a source available for later study and arranging a service. C.39:4.3.4 gives the cost of learning the task late. Check also how the holder will notice the need to reopen a source (A.6.3.CSC:4.5.1).
+
+**Compare attainable arrangements.** Decide which choices belong to the holder before choosing among the alternatives below.
 
 | Arrangement | When it can address the limitation | Cost and receiving condition |
 | --- | --- | --- |
@@ -80,6 +86,24 @@ If a teacher's exercise conflicts with a manager's production demand, settle tim
 When learning one contribution damages another required contribution, compare the whole receiving result and revise the arrangement against the protected conditions. A control Method may already supply its own approximation; develop a separate numerical estimator only when its answer changes the decision.
 
 **Return a bounded next action.** Preserve the supported contribution and state the selected learning, provision or arrangement change, its expected effect on the gap, and the receiving check. Immediate success with help, later independent use, retention and transfer require the observations appropriate to those claims. Compare before and after under :4.3 before claiming acquisition or attributing change. The domain supplies the mechanism: a human learning model, a computational training algorithm and organizational coordination do not become interchangeable because they share this construction.
+
+##### E.23.CDI:4.2.2 - Did practice help the holder learn from the next source?
+
+Use this comparison when the answer could change the choice between teaching an operation, rewriting the material and providing help. On unfamiliar material, separate recovering a new rule (C.2.8:4.4), recognizing when to use it without prompting and carrying it out. For an AI agent distinguish its own search, a supplied passage and a supplied choice. Keep available memory, tools and help comparable.
+
+For one specified outcome let `g(a,+)` and `g(a,−)` be success rates with and without access to a new rule on otherwise equivalent facts. Use `a = 1` for prior practice of the operation on other material and `a = 0` for comparable alternative practice. When a causal comparison is needed, assign practice and access independently at random where appropriate and retain those who failed to master the operation. Prevent transfer of the answer across conditions. Use a separate exercise if withholding a rule would endanger actual work.
+
+`J = [g(1,+) − g(1,−)] − [g(0,+) − g(0,−)]`
+
+The first difference measures the gain from access after practice. Subtracting the second gives the extra gain relative to the alternative. The mechanism remains open. `J` can be positive even if practice gives worse results both with and without access.
+
+**Which practice should we offer?** If access is assured, compare the two rates **with** access. Suppose access occurs with probability `p` independently of the task, the holder and the choice of practice, and the rates carry over. Then the advantage of practice is
+
+`g(1,−) − g(0,−) + pJ`.
+
+Weight the two differences between practices by `p` and `1 − p` to see why. A disadvantage `d = g(0,−) − g(1,−) > 0` without access is overcome exactly when `pJ > d`. If access depends on the task, compare within like tasks. If practice changes who seeks or receives help, compare the resulting arrangements. Include costs and uncertainty. For a promise to serve every task use §4.2.1.
+
+To study wording instead, supply the same rule in two expressions. To study responsible use of evidence, credit a warranted request for a missing rule separately from a completed job. Suppose exactly one of two mutually exclusive rules is drawn with equal probabilities independently of the guesser's practice and available information. For a forced guess of the rule, both expected success rates without access are one half. They cancel for that outcome. There is no need to collect guesses just to estimate their difference.
 
 #### E.23.CDI:4.3 - Return the first useful result
 

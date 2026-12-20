@@ -6,12 +6,12 @@ section_id: "B.5.MR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__007_bias-annotation.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:6 — Bias-Annotation"
-line_start: 52763
-line_end: 52766
+line_start: 52152
+line_end: 52155
 dependencies:
   - "B.1"
   - "B.5.FM"

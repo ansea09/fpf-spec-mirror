@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__005_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:1 — Problem frame"
-line_start: 38826
-line_end: 38838
+line_start: 38828
+line_end: 38831
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -40,14 +40,5 @@ keywords:
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:1 - Problem frame
 
-A search, comparison or synthesis may depend on several source sets and spaces. Make the following information recoverable:
-
-- one declared source set, such as a front, archive or palette, or a composition of identified source sets;
-- one search-side reference to an `A.19` `CharacteristicSpace`;
-- one outcome-side reference to an `A.19` `CharacteristicSpace`;
-- one `SpaceRefRelationKind` over those two references, stating whether they resolve to the same declared space or to two different declared spaces;
-- one relation from the source-side line into the outcome-side line;
-- and one declared posture about whether that relation is transparent, approximate, learned, lossy, uncertain, or otherwise qualified.
-
-Without a declaration of these components, readers may use a neighbouring declaration for a question it does not answer. `A.19` gets stretched from space typing into source-set governance. `C.18` descriptor maps start masquerading as the whole search space. `G.5` and `G.10` publication fields start reading like ontology. Interpretive views or atlas views drift into default meaning instead of staying optional derived help.
+A search, comparison or synthesis may depend on several source sets and spaces. For example, a search can modify a testing procedure and compare its running times on two workloads. A list of times can support that comparison even when it leaves the procedures and the permitted edits unknown.
 

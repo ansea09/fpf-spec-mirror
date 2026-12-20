@@ -6,12 +6,12 @@ section_id: "C.3.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:intro — Intro"
-line_start: 60091
-line_end: 60109
+line_start: 59372
+line_end: 59390
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -25,7 +25,7 @@ keywords:
 
 ## C.3.3 - KindBridge and CL^k — Correspondence between Distinct Kinds
 
-> **Summary.** A changed practice, source, team, or scheme first triggers a comparison of kind definitions. If the same kind continues, reuse it without a `KindBridge`. When the receiving use is candidate-bearing, evaluate the candidate under the receiving declaration. When two independently identified kinds are distinct and a directional correspondence predicate holds, one `KindBridge` direct relation may obtain. A separate bridge-assertion episteme states direction, paired declaration editions, preservation or loss, evidence, and admitted use, with `CL^k` when the consumed assurance or calibration account requires it. It never transfers source classification truth.
+> **Use this when** a claim about one kind has to serve a purpose stated in terms of another. Compare their definitions first. A change of language or supplier can leave the kind intact. For distinct kinds establish the directional correspondence, then check what the recipient can conclude about a candidate (§5) or obtain for a whole population (§7.2).
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.3**.
 

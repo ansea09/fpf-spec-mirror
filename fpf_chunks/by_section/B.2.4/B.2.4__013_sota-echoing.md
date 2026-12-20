@@ -6,12 +6,12 @@ section_id: "B.2.4:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__013_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:10 — SoTA-Echoing"
-line_start: 48223
-line_end: 48230
+line_start: 47684
+line_end: 47689
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,9 +37,7 @@ keywords:
 
 ### B.2.4:10 - SoTA-Echoing
 
-FPF's construction in B.2.4 preserves capability and functioning claims while deciding whether whole reidentification is needed (B.2.4:4.1–4.3). The A.2.2 capability claim concerns the named System holder's ability under the conditions in its capability envelope and at the stated attained bounds. Evidence and source-use relations support or challenge that claim and qualify reliance on it.
-
-Obtaining functioning relations and selected in-life flow structures can make a new-whole question live; descriptions and diagrams remain distinct from those facts. Method, method description, work plan, and performed work occurrence must stay separate when capability evidence is interpreted.
+A.2.2 relates ability to a System, a work family, conditions and performance bounds. B.2.4 uses that qualification in the comparison of wholes. C.43:4.8 explains why developing a judgement and arranging for a provider to supply it can produce the same answer today yet call for different work tomorrow. Apply :4.3 to locate that difference.
 
 When a receiving use consumes agency-characteristic values, select the needed characteristics from A.13's profile and retain the grounds and uncertainty of those values. Use the applicable characteristic and measurement patterns; a measurement keeps C.16's measurement conditions. State a concern-specific threshold when the use makes a threshold judgment. B.2.4 does not create a binary agency kind. A.13:8 identifies the profile's FPF engineering choices and its research motivation.
 

@@ -6,12 +6,12 @@ section_id: "B.2.5:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:8 — Consequences"
-line_start: 48451
-line_end: 48464
+line_start: 47903
+line_end: 47906
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,15 +43,5 @@ keywords:
 
 ### B.2.5:8 - Consequences
 
-Positive consequences:
-
-- Supervisor-subholon language stays useful without creating false acting objects or false part-whole claims.
-- Control diagrams, publication channels, and feedback relations can be coordinated without being collapsed.
-- Stability, safety, assurance, gate, timing, and evidence claims stay inspectable.
-
-Costs:
-
-- A compound feedback description is only the beginning of stronger analysis.
-- Some control diagrams need qualification because their stronger claims remain unproven.
-- Episteme examples require naming the acting systems for review and revision.
+The observation and command channels may remain available throughout a period in which the coupling fails. Testing them together can locate the break. The cost is recovering what was actually used, by whom and when. Stronger conclusions such as stability require further work.
 

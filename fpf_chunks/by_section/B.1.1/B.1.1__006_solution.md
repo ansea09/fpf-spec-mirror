@@ -6,12 +6,12 @@ section_id: "B.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:4 — Solution"
-line_start: 44609
-line_end: 44679
+line_start: 44187
+line_end: 44267
 dependencies:
   - "A.1"
   - "A.10"
@@ -31,7 +31,7 @@ keywords:
 
 ### B.1.1:4 - Solution
 
-Work back from the proposed conclusion to the dependencies it uses. If one input changes, ask which result can change, by what interaction and under which conditions. Keep an external supplier in the account when its delivery matters. Follow a part into its own constituents when different internal arrangements can change the answer. For a proposed design, use the stipulated relations to reach a conditional conclusion. For a claim about the actual whole, establish which of those relations obtain. A diagram is useful when representing their organization helps the recipient decide.
+Work back from the conclusion. Which input could change the result, by what interaction and under which conditions? Include external deliveries that matter. Look inside a part when its arrangement could change the answer. Stipulated design relations give a conditional conclusion. For an actual whole, establish which relations obtain.
 
 #### B.1.1:4.1 - Dependency Structure Frame
 
@@ -58,7 +58,7 @@ DependencyStructure@Context:
   definingOrTestingPatternRefs:
 ```
 
-This frame records the relations established about a subject or stipulated for a proposed arrangement. In a design comparison, the stipulated dependencies can warrant a conditional result before the design is realized. The frame can also refer to a selected `U.Structure`. When the receiving use needs one selected dependency structure, recover all four A.22 identity discriminators: constituents, obtaining relation occurrences, applied constraints and named selection/use frame. The record refers to that structure and to the patterns defining its relations.
+Use this frame for established relations or for conditions of a design. To refer to one selected `U.Structure`, identify the constituents, obtaining relation occurrences, applied constraints and named use frame (A.22). Give the grounds for each relation.
 
 #### B.1.1:4.2 - Graph Representation
 
@@ -74,7 +74,7 @@ DependencyGraphRepresentation@Context:
   publicationOrViewRef?
 ```
 
-Use the graph to examine properties such as acyclicity, reachability, cutsets, weak links, flow, or traceability. These checks concern the graph expression; their results bear on the selected relation only when its rule admits the mapping. State the mathematical representation correspondence, preserved and lost distinctions, and validation boundary on which that inference depends. Use C.29 when a mathematical representation-choice, transfer or reliance question remains unresolved.
+Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To use a finding about the subject, state the correspondence, what it preserves or loses and where it holds. For unresolved questions of mathematical representation, transfer or reliance use C.29.
 
 #### B.1.1:4.3 - Relation Grounding Guide
 
@@ -86,17 +86,27 @@ Use the graph to examine properties such as acyclicity, reachability, cutsets, w
 | ordered step or branch | method, process-view, Work, or order relation | `A.3.1`, `A.3.2`, `A.15.1`, or the pattern that defines the order relation; `B.1.4` for an order-sensitive or temporal aggregation claim; `C.29` when a mathematical representation-choice, transfer or reliance question remains unresolved |
 | performed work part | work occurrence relation with evidence and timing | `A.15.1` |
 | external influence, signal, supply, measurement, or control | the obtaining relation and its participants, with the support required by the receiving claim | `A.3.4` for an actual transformation, `C.16` for measurement, and the defining pattern for the supply or control relation; `A.10` when the claim needs a source-to-use account for provenance or bounded reliance |
+| a result used in further work | who produced it, who used it, in which work and by which method. Establish separately who chose the rule or could change it. | E.18.NET §4.7, A.22 §4.5 |
 | representation, dashboard, digital twin, or architecture description | description or representation relation. Establish physical or epistemic parthood separately if the use requires it | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
 
 #### B.1.1:4.4 - Graph Checks Are Conditional
 
-Run graph checks only after selecting the graph as a lens over the dependency structure.
+Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
-Do not infer:
+**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
 
-- parthood from graph adjacency;
-- independence from graph separation without a rule that makes the selected relation support that inference;
-- performed work from a planned step graph;
-- whole reidentification from a graph property without B.2;
-- architecture from a graph without a described holon, selected structure, and architecture relation or claim.
+**For reusable inputs**, try this calculation. Fix finitely many items and operations for the comparison. Suppose an authorized performer can always deliver the stated output given all the inputs of an operation. Results stay available together. Extra items cannot interfere. Include a distinct version or source wherever it changes usability.
+
+1. Mark what the successor can use at the start. Whenever all inputs of an operation are marked, mark its output. Record which operation and earlier marks justify each new mark. Stop at the goal or when no more marks follow. For a large list, start each count at the number of inputs to one operation. On the first mark of any item, including a starting item, subtract one for each operation needing it. An operation is usable as soon as its count is zero.
+2. Follow the marks back to recover a construction. To rule one out, run to a standstill with all permitted operations for that start. If a construction produced an unmarked item, the first such item would have all its inputs marked. The procedure would have marked it too. A cycle alone supplies no first result.
+
+**Can we preserve every construction's result?** Suppose a future job can supply exactly the inputs of any old operation and request even an intermediate result. Use the same meanings for inputs and outputs. Treat a standing supply as an operation with no inputs. Write `N(I)` for everything the successor can obtain from its standing supply and inputs `I`. For each old operation `I → y`, test `y ∈ N(I)`. A failure with all permitted ways considered gives a lost job. Success on every operation suffices. In any old construction substitute the new ways in the order the old results became available.
+
+For a narrower job, start with its actual inputs and ask for the required outputs. A successor might bypass a lost intermediate. To choose what to keep for several possible jobs, see C.18 §4.4.3. If inputs are consumed, choices conflict or time matters, check the combined work under those limits (C.40.JF §§4.3–4.4).
+
+**Which alternatives must we compare?** Sometimes we already know the sufficient combinations. Think of several lists of inputs. The supply suffices exactly when it includes every item on at least one list. How can we replace the lists without ruling out any supply that used to suffice?
+
+Take each old list in turn as the entire supply. Can you find a new list contained in it, possibly the same list? If every old list passes, any supply that worked still includes a new list. A failed comparison gives the very supply that would be lost, provided that supply can occur. For equivalence check both directions. With finitely many lists, first keep one copy of each distinct list, then strike out every list that contains a smaller one in full. Why must any equivalent collection include each remaining list if every supply is possible? Offer just the items on that list. Some list in the replacement must fit. If it omits even one item, its own supply would pass where it used to fail.
+
+Keep a way to use each surviving combination if someone must do the work. Two ways needing the same inputs may differ in who can perform them. In B.1.2 §4.3 the lists specify what a supplier might deliver. In B.1.3 §4.5 they can specify which withdrawals together would break an argument. In each case establish what including a whole list means before comparing.
 

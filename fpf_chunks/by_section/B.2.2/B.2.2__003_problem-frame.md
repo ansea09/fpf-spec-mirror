@@ -6,12 +6,12 @@ section_id: "B.2.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:1 — Problem Frame"
-line_start: 47565
-line_end: 47574
+line_start: 47102
+line_end: 47107
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,11 +42,7 @@ keywords:
 
 ### B.2.2:1 - Problem Frame
 
-`B.2` is holon-general. `B.2.2` is its `U.System` specialization.
-
 B.2.2 tests whether B.2's proposed new whole satisfies A.1, is physically embodied, and has an organization through which it is eligible to act causally in work or transformation while preserving its identity—the `U.System` criterion.
 
-If it does, recover the separately governed claims about the resulting system needed by the case, such as delimitation, objective, coordination, capability, functioning, architecture, transformation, work, assurance, or time. The old constituent systems may remain parts, participants, resources, or interacting neighbors, but their claims do not automatically become claims about that recognized result system.
-
-A collection of systems is not thereby a system MHT. B.2.2 carries B.2's existing-whole/new-whole comparison through A.1 recognition and the `U.System` criterion.
+The old constituent systems may remain parts, participants, resources, or interacting neighbors, but their claims do not automatically become claims about that recognized result system.
 

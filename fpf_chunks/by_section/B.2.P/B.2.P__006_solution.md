@@ -6,12 +6,12 @@ section_id: "B.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:4 — Solution"
-line_start: 47331
-line_end: 47410
+line_start: 46881
+line_end: 46955
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -83,20 +83,15 @@ Retain the source phrase beside the recovered claim and replacement only when th
 
 #### B.2.P:4.3 - Whole-Reidentification Recovery
 
-When claim-kind recovery leaves a question about actual whole reidentification, first establish whether there is a prior holon. For a first constitution or recognition without one, use B.2:4 to return to A.1 and the applicable subject pattern. If the wording concerns a proposed arrangement, retain its design conditions and use the design branch of B.2:4 when needed. If the wording alone is in question, an adequately qualified restatement can finish the work. For a comparison with an established prior whole:
+If the wording alone is in question, an adequately qualified restatement can finish the work. For a first constitution or recognition without a prior holon, use A.1 and the applicable subject pattern. For a proposal retain the design conditions (B.2:4).
 
-1. name the receiving claim or use, the existing whole, admitted kind, and identity or reidentification rule;
-2. name each changed delimitation, constituent, constructive relation, assembly, supervision, objective, capability, characteristic, or temporal fact and its subject pattern;
-3. perform B.2:4.2's comparison: distinguish a possible continuation from the history that actually occurred and retain the whole for the conclusion the evidence supports; establish insufficiency from a violated necessary condition or an independently closed comparison; otherwise leave the deciding question unresolved;
-4. when the comparison establishes that the prior whole is insufficient, require B.2 and execute the A.1 criterion: designate the candidate as a `U.Entity`; recover its constituents, obtaining constructive relations, assembly, reidentification rule, and composition-grounded whole characteristic.
+For an established prior whole, identify the use, kind and identity rule. Which changes to its delimitation, constituents, relations, assembly, supervision, objective, capability, characteristics or timing matter? Establish those facts under their subject patterns.
 
-   Show that its boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent; then name its already admitted kind and satisfy the kind-specific criterion;
-5. return the supported result: the existing whole suffices, its insufficiency is established, or a deciding question remains unresolved. In the new-whole branch, report the candidate recognition result separately; a failed or unresolved candidate test does not establish that the old whole suffices;
-6. only when a downstream task must inspect or cite the decision, identify any separate assertion or record, supporting evidence and warrant, G.11 currentness result, and rely, decline, defer, or reopen decision.
+Apply B.2:4.2 separately to actual continuity and to possible continued use where both matter. Keep a sufficient explanation. To establish insufficiency show which necessary condition fails or why every applicable explanation fails. Otherwise name the gap.
 
-   Follow B.2:4.3–4.4 for conditional assurance and for typed references to an established result; a preliminary, failed, or unresolved evaluation can be retained in the optional assertion without declaring a positive holon result.
+When a different whole is needed, test the candidate as a `U.Entity` under B.2:4 step 4. Recover its constituents, constructive relations, assembly, reidentification rule and composition-grounded characteristic. Apply A.1 including compatibility as a constituent of a larger assembly, then the admitted kind’s criterion. Preserve a failed or unresolved result. It leaves the earlier insufficiency in force.
 
-Evidence availability, an evaluation value, a record field, and receiving reliance neither construct the candidate nor decide whether the existing whole continues or a new whole must be identified. If the candidate, a required constructive fact, or the larger-assembly compatibility condition lacks a defining rule or needed grounds, stop and name that gap.
+Use B.2:4.3–4.4 for a needed record, classification assertion or assurance. For currentness and reliance see B.2:4.8. If a deciding ground is missing, name it and stop that claim.
 
 #### B.2.P:4.4 - Collection Boundary
 
@@ -107,7 +102,7 @@ If the claim is plain collection admission:
 - use `A.14` for membership and part-whole relation vocabulary;
 - use `C.13` for collection-as-whole constructional grounding;
 - use `B.3.5` for working-model assurance grounding when that profile is elected by publication choice or a named requirement;
-- use `A.1` for an acting collective admitted as `U.System`; use `A.15` for a separate alignment question and A.2 patterns for the system-role-kind or assignment claim when either is current;
+- use A.1 for a collective as a System, A.13 for agency, A.2 patterns for role kind and assignment, A.15.1 for actual work and A.15 for alignment, as needed.
 - use `C.16` for a characteristic of the whole.
 
 Use each pattern for its corresponding claim. A C.13 collection construction does not by itself establish an integrated assembly, acting system, or A.1 holon.

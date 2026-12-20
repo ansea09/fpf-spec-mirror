@@ -6,12 +6,12 @@ section_id: "B.5.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:4 — Solution"
-line_start: 54543
-line_end: 54557
+line_start: 53914
+line_end: 53922
 dependencies:
   - "A.13"
   - "A.15"
@@ -44,16 +44,10 @@ keywords:
 
 ### B.5.3:4 - **Solution**
 
-Use this interpretation move when domain vocabulary leaves the FPF claim unclear.
+1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). **Who chose this reading?** A translation can already pick the process to explain. Hold the observation fixed and try another boundary. Would you have to investigate something else? Recover the investigator's own question before crediting them with that choice.
+2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
+3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
+4. Recover any F.17 cell the claim needs and test its basis relation. To relate two distinct local meanings, test the proposed Bridge between their cells (F.9). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
 
-1. Start from the expression, source, edition, and relevant passage. Use F.0.1 to recover the source-local claim. Recover an F.17 cell and test its basis relation when the FPF claim needs them, including when an F.9 Bridge is claimed. Add a durable term row only when the receiving use needs that packaging under F.17.
-2. Ask which FPF value or relation the claim needs, then use the pattern that defines or constrains it. For example, the answer may concern a System, characteristic, Method, Work occurrence, episteme, system-role assignment, or evidence-use relation.
-3. Use C.3 when the claim needs a kind: recover its candidate domain and membership distinction. Use E.24.UK when another durable public FPF U-kind is proposed.
-4. If the recovered source-local claim answers the question, return it and stop. If a receiving use must relate two distinct local-sense claims, use F.9 to test whether a Bridge between their F.17 cells obtains. Shared spelling alone proves no such relation.
-5. For an F.9 bounded-use claim, state the proposed use, direction, correspondence rule, loss tolerance, and whether the claim is affirmative or negative. Evidence reliance requires the A.10 path, obtaining relations, and local RelianceDisposition for that use under F.9:4.2; apply B.3 when a named assurance claim is current. State other applicability or reopen conditions when they qualify the use. The semantic relation alone neither authorizes nor performs the use.
-6. When *role* wording is material, use E.10.ROLE and A.2 to distinguish a local system-role kind, classification, assignment, participation, responsibility, or ordinary language before making the claim.
-
-The result can be one sentence. Use a note, row, or card only when a later reader or tool needs durable packaging. The package describes the result; it does not create the FPF value, local meaning, relation, or permitted use.
-
-An alias says only that `L` is another name for `V`. A B.5.3 move instead says what the source means here, which FPF value the FPF claim uses, whether any relation obtains, and what the named receiving use may rely on. Thus a component called "sensor" may lead to a System claim, measurement-capability claim, publication claim, or system-role-assignment claim; the expression alone chooses none of them.
+The result can be one sentence. A note, card or durable term row (F.17) can help a later user recover it. Neither the packaging nor the semantic relation authorizes or performs the use.
 

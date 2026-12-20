@@ -6,12 +6,12 @@ section_id: "A.16:5"
 section_title: "Worked moves and recoveries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__006_worked-moves-and-recoveries.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:5 — Worked moves and recoveries"
-line_start: 36678
-line_end: 36711
+line_start: 36703
+line_end: 36740
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -63,7 +63,11 @@ A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a control
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-Two vibration spectra each show a peak at 50 Hz. The analyst proposes that the peak follows the shaft once per revolution. To examine that interpretation, recover the shaft speed recorded during each measurement. The tachometer gives 25 revolutions per second in the first run and 50 in the second. The peak matched the once-per-revolution frequency in the second run only. Withdraw the proposed explanation for the two runs together, retain the spectra and speed records, and investigate why the 50 Hz component persisted when shaft speed changed.
+Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the tachometer reading taken during each spectrum measurement. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
+
+Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. A further run at 40 revolutions per second with the same peak would do so. The summary “each failed somewhere” would still be true.
+
+Suppose readers may select any subset of the hypotheses. They need one surviving run contradicting them all whenever such a run remains in the original collection. To choose runs for publication, use A.15.9 §4.3. The runs play the part of offers. For each run list the hypotheses it **fails to rule out**. It qualifies if the reader leaves every hypothesis on that list out of the selection. For k use the number of hypotheses. If reports can be withdrawn, count how many runs could become unavailable together. The minimum in §4.3 assumes any losses up to that count are possible. For a new hypothesis even previously interchangeable runs may differ. Keep access to the original measurements if that question matters.
 
 #### A.16:5.3 - Three identity cases in one line
 

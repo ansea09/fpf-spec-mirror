@@ -6,12 +6,12 @@ section_id: "A.15.8:10"
 section_title: "SoTA-echoing source effects"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__011_sota-echoing-source-effects.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:10 — SoTA-echoing source effects"
-line_start: 34824
-line_end: 34847
+line_start: 34844
+line_end: 34868
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,6 +56,7 @@ Use these source contributions to identify relations and select probes while ret
 | Johnson, Hashtroudi and Lindsay, [Source Monitoring](https://onlineacademiccommunity.uvic.ca/lindsaylab/wp-content/uploads/sites/4861/2020/07/JohnsonHashtroudiLindsay1993_0.pdf) (1993), and [research on the effects of retrieval](https://www.nature.com/articles/s44159-022-00115-2) (2022) | A remembered detail and its origin can come apart. A retrieval attempt can change later memory. | Check content and source separately. Use fresh material when comparing aids that may teach the answer. | These studies concern human memory. |
 | Simons and colleagues, [components of prospective memory](https://doi.org/10.1016/j.neuropsychologia.2006.01.005) (2006), and [review of completed intentions](https://pmc.ncbi.nlm.nih.gov/articles/PMC7007322/) (2020) | Noticing an occasion, recalling the intended action and ceasing to respond after completion can fail separately. | Try the occasion, a direct question and a repeat after completion. | Human task results inform probe design. The relevant mechanism needs its own evidence. |
 | [LongMemEval](https://arxiv.org/abs/2410.10813) (2025) and [TriggerBench](https://aclanthology.org/2026.emnlp-main.1319/) (2026) | Distinguish answering about prior interactions, accounting for updates and noticing a reason to act without a direct request. | Test both missed and unnecessary interventions with the actual agent, context and tools. | Report the configuration and task tested. |
+| A. Gill, ch. 3, [summary by D. von Bidder](https://archiv.infsec.ethz.ch/intranet_secured/0/S/Gill.1.pdf#page=1) and [Renkin et al., pp. 6–7](https://arxiv.org/pdf/2206.10228#page=7) | Distinguish states by responses to future inputs. When several responses are admissible, each pair of states may share a response even though none works for all. | Derive the distinctions a successor must recover (§4.2 step 4). | The count for a fixed rule measures record values. Time, rights and the ability to implement the rule need separate grounds. |
 | Bei and colleagues, [PRO-MEMORY §4.4](https://arxiv.org/pdf/2611.05731#page=7) and Liu and Gabriel, [PM-Bench Tables 2–3](https://arxiv.org/pdf/2607.12385#page=8) | Keeping an intention available, choosing evidence relevant to it, noticing changes and stopping repeat responses can affect performance separately. | Vary one aid at a time. Compare evidence at a similar reading cost. Test a missed event, a delay and a repeat after completion. | Use the actual purpose to decide when to stop. A response issued in a benchmark may leave the intended effect in the world outstanding. |
 | Peper and colleagues, [*Timing Matters*, Experiment 3](https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/1/5089/files/2026/10/Peper-et-al.-under-review-Timing-Matters.pdf#page=32), manuscript | In the block with assigned reminders, participants did better than without reminders when cued at the opportunity or six seconds before it. The study found no such improvement with a thirty-second lead. | Check what the performer still needs to remember between early preparation and action (§4.2.1). | These timings belong to the laboratory task. The result leaves open what explains any particular omission and when to prompt another performer. |
 | [From Plan to Action, §§5.1.1 and 5.3.2](https://arxiv.org/pdf/2604.12147#page=6) and [PM-Bench, prompt details](https://arxiv.org/pdf/2607.12385#page=19) | Omitting a step, repeating the standard plan and prompting an agent to check information sources are different interventions. | Compare plan content, repetition and the occasion for checking separately. | The effect of repeating an incomplete plan cannot be inferred from a comparison involving repetition of the full plan. |

@@ -6,12 +6,12 @@ section_id: "B.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 44461
-line_end: 44484
+line_start: 44060
+line_end: 44085
 dependencies:
   - "A.1"
   - "A.14"
@@ -37,7 +37,7 @@ A pump skid can be a `U.System` holon whose parts include pumps, valves, control
 
 B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries characteristics of the whole such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
-For dispatch under a specified mass limit for the assembled skid, its certified gross mass can settle that condition. A certified load or applicable bound for each lifting point can settle a question about those loads. To derive them from the assembly, account for the mass distribution, supports and loading conditions. Moving a pump, a constituent of the assembled skid, can leave its gross mass within the dispatch limit while changing the load on a lifting point. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
+A certified gross mass can settle the dispatch condition in §4.1. A certified load or applicable bound for each lifting point can settle a question about those loads. Otherwise locate the components and supports on the assembly drawing. Apply load balance under the specified conditions to find or bound the support reactions. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
 
 #### B.1:5.2 - Evidence Corpus
 
@@ -48,6 +48,8 @@ The corpus does not become an acting system. A review board, running review tool
 If it says that the System performed admitted `U.Work`, recover that performer's A.13 core and independently admit the Work under A.15.1. Add F.6 afterward only when the B.1 claim also needs assignment-bound attribution.
 
 A short B.1 sentence may omit an unused assignment identifier only when every relation it consumes remains recoverable. A local kind and a separate System-classification judgment remain independently optional. The corpus may be an episteme or publication-side object under its subject patterns.
+
+**For example, can the team test the next version?** A supplier chose boundary cases and supplied the expected answers. The team ran the tests. Now change the requirement to include the boundary value it used to exclude. Who obtains the new requirement? Who changes the expected answer? To examine the revision, supply the new requirement while leaving the team to choose the tests and expected answers. If finding the applicable requirement matters too, start before that choice. A run with the updated tests already supplied can show execution while leaving the team's ability to revise them open.
 
 #### B.1:5.3 - Method With Steps
 

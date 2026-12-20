@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 101009
-line_end: 101221
+line_start: 100967
+line_end: 101179
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"

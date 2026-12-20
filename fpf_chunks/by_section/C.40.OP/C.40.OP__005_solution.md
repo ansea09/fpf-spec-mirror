@@ -6,12 +6,12 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 97324
-line_end: 97435
+line_start: 97251
+line_end: 97366
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -98,6 +98,8 @@ Can one permitted disruption disable **every** cheaper rival while sparing the c
 
 If there is no cheaper rival, the unchanged case settles it. Otherwise cross the candidate’s requirements off each cheaper rival’s list. An empty list means that rival survives whenever the candidate does. Can one permitted disruption spare the candidate and strike each remaining list? For a single service failure look for a service on every list. A single failure can count against several rivals. Check that the losses can occur together.
 
+For up to `k` arbitrary service failures, take a shortest remaining list. Some service on it must fail. Try those services in turn, crossing out every list hit by a chosen failure and spending one unit. More pairwise disjoint lists than remaining units rule out that branch. A complete selection suffices. If the search stops before you find one or exclude them all, keep the candidate's status open.
+
 If any surviving way will do, ask what can disable them all. If you need several survivors and any such set suffices, C.29.1 §4.4.2 gives the shortest list when each needs one service and any set of up to `k` services can fail.
 
 **Which cases will the next developer have to test again?** You may be keeping a shorter list of ways to do the job. You can also shorten the list of cases you use to test them. These two choices have different consequences.
@@ -115,6 +117,8 @@ Whenever you add a way, redo the inclusion test with its results. Can the new wa
 Try the same reasoning with a new way that succeeds whenever *at least one* of the two succeeds and fails otherwise. For example, a new machine detects which tool fits and can switch tools automatically even where the operator has no way of telling which tool will work. The operator can always do the job by hand. The first group has two cases. Only the first tool works in one and only the second in the other. Neither tool serves the group on its own. In a second group neither ever works. Both old rows show manual work alone. The new machine serves only the first group. Dropping the second test could now let you approve the machine on its own.
 
 **Can I tell in advance which rules will work on grouped rows?** Take two lists of working alternatives. Apply the proposed rule for adding a mark to the ways the lists have in common. Do you get a yes exactly when you would get a yes on **both** lists separately? If this holds for every pair of lists, including intermediate lists, repeat the argument to combine any finite nonempty group. The rule also preserves earlier inclusions. When one list includes another, their common part is the smaller one. A yes there then gives a yes on both.
+
+**A shortcut for a monotone rule.** Suppose every subset of a finite list `U` is allowed and adding ways cannot change yes to no. If `U` fails, the rule always says no. Otherwise delete each way in turn from the full list. Keep in `R` exactly those whose deletion gives no. A successful list must include every member of `R`. If `R` itself passes, that condition suffices too, and combining by intersection is sound. If it fails, the successful lists obtained by deleting the other ways have a failing intersection `R`. Intersect them successively to expose a first failing pair. The decision takes at most `|U| + 2` evaluations once monotonicity is established.
 
 If applying the rule to the common part gives a different answer, compare two cases needing a common choice with a single case that allows only the ways common to both. Where both situations are possible, the same old row would call for different new marks. Before losing access to the cases, decide which ones you may have to reproduce.
 

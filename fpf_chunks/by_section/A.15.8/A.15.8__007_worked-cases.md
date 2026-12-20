@@ -6,12 +6,12 @@ section_id: "A.15.8:6"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__007_worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:6 — Worked cases"
-line_start: 34739
-line_end: 34782
+line_start: 34763
+line_end: 34802
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,17 +43,15 @@ keywords:
 
 #### A.15.8:6.1 - Literature qualification across a researcher, services, and files
 
-**Situation.** A second researcher must be able to continue a literature assessment after the first session ends. Which parts of the working arrangement carry something the next researcher needs? Recovering the papers can settle a question about what was read. To reconsider why a particular claim was rejected, look for the edition, decision and grounds for that judgment. In this constructed case `LiteratureQualificationWork-2026-08-27-AM` runs from 09:00 to 11:00 UTC on 27 August 2026 within the admitted containing System `ResearchService-3`, enacting the admitted `LiteratureQualificationMethod-2`. The independently identified performer System `Researcher-17` satisfies the local `LiteratureQualifierRole` criterion by controlling source selection and claim qualification. The declared `ResearchAssignment` species assigns `LiteratureQualifierRole` to a System when its question designation and authorized source access obtain. Those stipulated facts establish `RA-Researcher17-Question6` throughout this interval and complete the A.13 core.
+**Situation.** A second researcher must be able to continue a literature assessment after the first session ends. A copy shows what the paper says. What establishes which edition the first researcher read and why they rejected the claim? In this constructed case `LiteratureQualificationWork-2026-08-27-AM` runs from 09:00 to 11:00 UTC on 27 August 2026 within the admitted containing System `ResearchService-3`, enacting the admitted `LiteratureQualificationMethod-2`. The independently identified performer System `Researcher-17` satisfies the local `LiteratureQualifierRole` criterion by controlling source selection and claim qualification. The declared `ResearchAssignment` species assigns `LiteratureQualifierRole` to a System when its question designation and authorized source access obtain. Those stipulated facts establish `RA-Researcher17-Question6` throughout this interval and complete the A.13 core.
 
 This constructed case stipulates the full A.15.1:4.1 admission basis, including that core, the independent performance history, A.1:4.2 construction, and a declared containing-System relation covering the complete occurrence. Because this account also compares accountability, F.6 then checks attribution through that same assignment.
 
 A search service, language-model service, repository, pinned papers, claim sheet, and unresolved-question note support the Work; none becomes a performer or constituent of a new whole merely by appearing in the configuration. A reviewer may continue later.
 
-**Probe.** The fresh-session and reviewer-handoff probe removes the original model session and asks the reviewer to recover the bounded question, source editions, accepted and rejected claim reasons, open uncertainty, and next probe.
+**Handoff.** Without the original session, the reviewer must recover the question, editions, grounds for acceptance and rejection, open uncertainty and next test. The papers are available. One citation leaves the edition open and the claim sheet omits the reason for rejection. Ask the source and record owners to recover those two connections. Suspend reliance on that qualification while retaining independently supported claims.
 
-**Observation and result.** The reviewer can recover the papers but cannot distinguish why one claim was rejected because the claim sheet lacks a decision reason and one citation lacks an edition pin. The result focuses on the Work occurrence, identifies the missing source and record relations, and returns two repairs to their representation and source owners. Do not rely on the unrecovered qualification; retain independently supported claims.
-
-**What changed.** Recover the missing source edition and decision reason for that qualification, or retain the bounded stop.
+**What would reopen the assessment?** Suppose the first researcher promised a review when a missing comparison appears. Establish who took over that commitment and who will see the new edition in time. Asking for the old reason tests recovery on request. The reviewer might be reading it for the first time. Establish what the successor had learned and undertaken before the new edition arrived. To observe whether the successor spots the occasion, preserve the attempt with the new edition before asking about that comparison. A reviewer who first conceives the need for review on reading the edition can reach the same decision without recalling any such intention.
 
 #### A.15.8:6.2 - Non-human distributed computation after worker loss
 
@@ -69,9 +67,7 @@ The declared `RecoveryControllerAssignment` species assigns `RecoveryProbeContro
 
 The probe removes one worker after a message has been emitted but before its local completion record is available, then attempts recovery from the selected state mechanism.
 
-**Observation and result.** Process state is recoverable, but channel state and the completed-effect provenance relation are not mutually consistent. The branch-specific account names those state bearers and update/use relations and returns the missing idempotency or provenance condition. A Chandy-Lamport snapshot, event sourcing, transaction protocol, or another computing Method may be selected as the reusable way for the repair. If the receiving account needs a distinct repair Work, admit its performer and occurrence through A.13 and A.15.1 and ground its Method enactment. An ordinary repair need not acquire a separate occurrence identity.
-
-**What changed.** Add or repair the checkpoint, provenance, or idempotency condition.
+**Observation and result.** The process can restart. The channel state conflicts with the record of which message produced which effect. Could one history have settled the transaction and another still require payment? Replaying risks a duplicate in one, skipping risks omission in the other. Establish that settlement is final or that the original attempt can no longer take effect. If neither is known, retry only with idempotent handling for this transaction. Check what a checkpoint, Chandy–Lamport snapshot, event history or transaction protocol actually establishes about the effect. For a distinct repair Work apply §4.2 step 6. An ordinary correction can remain within the current Work.
 
 #### A.15.8:6.3 - Equipped performer in a present WorkPlan
 

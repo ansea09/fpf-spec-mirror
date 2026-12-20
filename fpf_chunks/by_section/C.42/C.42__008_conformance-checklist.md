@@ -6,12 +6,12 @@ section_id: "C.42:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:7 — Conformance Checklist"
-line_start: 99880
-line_end: 99893
+line_start: 99813
+line_end: 99826
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

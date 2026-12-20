@@ -6,12 +6,12 @@ section_id: "C.2.6:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:9 — Consequences"
-line_start: 58588
-line_end: 58590
+line_start: 57850
+line_end: 57852
 dependencies:
   - "A.10"
   - "A.16"
@@ -43,5 +43,5 @@ keywords:
 ---
 
 ### C.2.6:9 - Consequences
-The recipient can inspect the facts that make the proposed use possible and return to the particular missing basis. This requires enough source and interaction detail for that use. An account can cite existing adequate descriptions; repeating them or filling every row of :4.1 adds no necessary assurance.
+A recipient can see which conditions for use hold and seek a missing one. Cite adequate accounts directly. Only the relevant rows of §4.1 need answers.
 

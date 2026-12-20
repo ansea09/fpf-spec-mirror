@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__007_archetypal-grounding-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:5 — Archetypal Grounding — informative"
-line_start: 42689
-line_end: 42741
+line_start: 42344
+line_end: 42400
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -42,11 +42,15 @@ keywords:
 
 **Which candidates does the rule tell you to retain?** Start with the intended use. Retaining every nondominated candidate, choosing one and forming a portfolio can call for different comparisons of the same candidates. Use `CriteriaSlot` and the applicable policy to identify the pairs needed and what to do if evidence is missing.
 
-For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If `CompareEligibility` returned `abstain` for any required pair, selection stops on this basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
+For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If a required pair lacks a comparison because `CompareEligibility` returned `abstain`, stop on this basis. Using a later comparison requires a new basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
 
 **If an option disappears, which exclusions should you revisit?** For a rule retaining every nondominated candidate, use C.18 §4.4.1 to find out what still follows from earlier comparisons. To perform `Select` on the changed universe, establish the required comparison basis and eligibility for that universe (§4.1, Law 6). A proof about the revised front supplies no missing CPM return.
+
+**Can I develop the next method from any winner?** Find out which alternatives reached the developer before the choice. Who set the priorities, who carried out the selection and which method did the developer actually use? Try a change of priority. Would the same alternatives even be offered (C.40 §4.8.3)? Check access to parts and permission to change them.
+
+For example, the methods in A.19.CPM §5.1 tie on mean time. Suppose the only permitted edit adjusts a test limit and applies only to the second method. Either meets an order for one fastest method at the old weights. If the supplier sends only the first, could the developer still obtain or build the second? Without it the developer cannot make that edit. For a general test before dropping tied inputs, see C.18 §4.4.3.
 
 #### A.19.SelectorMechanism:5.2 - Deployment options
 
@@ -67,7 +71,7 @@ Use `SelectEligibility` to check admission, acceptance, evidence and coverage un
 **Outcome.**
 
 * `SelectEligibility` returns `degrade`. The attestation rule excludes OptionC from this shortlist. The comparison of A with B covers the remaining pair. Neither dominates the other, so `Select` returns `{OptionA, OptionB}` in `SelectionSlot`. The team can explain the exclusion without claiming that C has higher regulatory risk.
-* Suppose `CompareEligibility` instead returns `abstain` for either required pair involving OptionC. That pair has no `Compare` result. `SelectEligibility` returns `abstain` and there is no selected set. The two eligibility judgments remain separate from the comparison and selection results.
+* Suppose `CompareEligibility` instead returns `abstain` for either required pair involving OptionC. With no other comparison available for that pair, the basis has a gap. `SelectEligibility` returns `abstain` and there is no selected set. The two eligibility judgments remain separate from the comparison and selection results.
 * The selection or eligibility application, finite CPM application basis, policies and returned value or explicit absence preserve the branch taken. An A.10 provenance account is added for the bounded reliance at issue; any dated Work claim requires the independent grounds in §4.1. Before deploying a shortlisted option, identify who can authorize deployment and check the decision for that option.
 
 #### A.19.SelectorMechanism:5.3 - Analysis-method families

@@ -6,12 +6,12 @@ section_id: "C.3.4:8"
 section_title: "Interactions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__010_interactions.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:8 — Interactions"
-line_start: 60425
-line_end: 60445
+line_start: 59727
+line_end: 59747
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -27,7 +27,7 @@ keywords:
 
 #### C.3.4:8.1 - With Kinds and Subkinds
 
-Use an adaptation declaration for procedural tailoring. If the receiving uses need a stable conceptual distinction as a kind, identify it under C.3.1 and establish any claimed `U.SubkindOf` relation. Repeated declaration use or a catalog link does not establish that relation.
+A catalogue link or a history of reuse can prompt the KUA-07 review. Neither establishes inclusion.
 
 #### C.3.4:8.2 - With Judgment and Declarations
 
@@ -38,9 +38,9 @@ Use an adaptation declaration for procedural tailoring. If the receiving uses ne
 
 #### C.3.4:8.3 - With KindBridge
 
-A locality change first prompts kind-identity comparison. When the same base kind continues, select the receiving signature and adaptation declaration without a `KindBridge`; establish any candidate judgment under the receiving declaration using KUA-09. When two independently identified kinds are distinct and an exact directional correspondence is relied on, establish the C.3.3 `KindBridge`, its assertion, the receiving declaration, and any needed adaptation-correspondence declaration. Only justified bridge penalties affect R; F, G, admissibility, and classification truth remain unchanged.
+For the same base kind use KUA-09 directly. For distinct kinds establish the relied-on C.3.3 relation, its assertion, receiving declaration and any needed correspondence between adaptations. Only justified penalties affect R. F, G, admissibility and classification truth stay unchanged.
 
 #### C.3.4:8.4 - With Guards
 
-`Guard_KindUseAdaptation` designates exact adaptation and base-signature editions, checks admissibility, evaluates an admissible candidate, checks Scope separately, and keeps `not-applicable`, `unknown`, and refusal distinct. For distinct-kind cross-local use, it composes with the C.3.3 guard only after the bridge and receiving declarations are recoverable. For same-kind reuse, establish the receiving candidate's status under KUA-09. A prior evaluation can settle it when its grounds still apply. Perform a new receiving evaluation when the commission or the receiving conditions require one.
+`Guard_KindUseAdaptation` pins both editions, checks admissibility and Scope separately and evaluates the admissible candidate (KUA-06, KUA-10). Compose with the C.3.3 guard only after recovering the distinct-kind bridge and receiving declarations. Apply KUA-09 to earlier evidence and any independent work due.
 

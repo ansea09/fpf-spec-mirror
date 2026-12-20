@@ -6,12 +6,12 @@ section_id: "C.2.5:16"
 section_title: "Closure Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__017_closure-publication-package-discipline.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:16 — Closure Publication Package Discipline"
-line_start: 58430
-line_end: 58447
+line_start: 57692
+line_end: 57709
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -46,7 +46,7 @@ A publishable `CD` claim should name what has narrowed:
 A bare claim such as "now settled" is insufficient when closure affects routing or authority.
 
 #### C.2.5:16.2 - Narrowing-source rule
-Closure may rise because evidence eliminates rivals, governance temporarily binds a route, or protocol requires fixation under time pressure. State the source of narrowing because different sources imply different reopen expectations.
+What narrowed the field? New evidence can exclude an explanation. A rule can bind a route for a shift or require a choice under time pressure. Distinguish the event that warrants a revision, the information that can reach the decision maker, and the act that changes the commitment. Find the last opportunity for each (C.27.RTA §4.4).
 
 #### C.2.5:16.3 - Partial-closure rule
 Closure may be local rather than global. A note can be closed enough for one route while remaining open about broader explanation or classification; a prompt may be fixed enough to hold one question steady while still open enough that rival answers remain live. Publish that locality explicitly.

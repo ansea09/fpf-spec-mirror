@@ -6,12 +6,12 @@ section_id: "C.2:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__007_bias-annotation.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:6 — Bias‑Annotation"
-line_start: 55290
-line_end: 55295
+line_start: 54652
+line_end: 54657
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,7 @@ keywords:
 
 ### C.2:6 - Bias‑Annotation
 
-* **Metric worship.** Treating `[F,G,R]` as ends rather than means; mitigation: state the supporting grounds and limits for the claim and its use.
-* **Category slip.** Equating a notation, view, publication form, or carrier with claim content, EntityOfConcern, effective reference scheme, or an empirical-grounding participant; mitigation: apply C.2.1 constitution and then the pattern governing the neighboring relation.
-* **Analogy inflation.** Presenting naming similarity as identity; mitigation: establish the correspondence and preserved invariants. A claimed CL retains its rung and the substitution limits in §4.1.
+* **Metric worship.** Alongside `[F,G,R]`, give the grounds and limits for this use.
+* **Category slip.** Use C.2.1 to distinguish what constitutes an episteme and what grounds it. Identify its notation, view, publication form and carrier separately (§10).
+* **Analogy inflation.** Test correspondence and preserved invariants before relying on similar names. Apply the CL limits in §4.1.
 

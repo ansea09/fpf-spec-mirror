@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.NAR.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
-line_start: 21621
-line_end: 22080
+line_start: 21644
+line_end: 22109
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -258,7 +258,7 @@ Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39
 
 **Follow the connection in use.** If this result changed, which other answers could change? At each use, what follows here and how can the reader tell? A shared premise can settle one question and leave another waiting for a second premise. For several open questions use C.39.QR:4.6.
 
-**Who chose the route?** Look at what each participant received before writing, generating or reading the account. Who set the rule for selecting or ordering material? Who applied it? Where did the result enter the next operation? For an assertion about actual work, try to account for the same words with the choice made elsewhere. Seek evidence at the point where those histories differ (A.15:4).
+**Who chose the route?** What had each participant seen before writing, generating or reading this account? Who set the rule for selecting and ordering the material, who applied it and who used the result? Could someone else have made the choice and left the same words? Look where the histories differ (A.15:4).
 
 | What the reader has to do | What to make recoverable at the transition |
 | --- | --- |
@@ -275,7 +275,7 @@ When one operation needs a result from another, locate the dependency within eac
 
 Name the points you are comparing (C.29.PO:4.1–4.2). For example, take “A before B” to mean that A has to finish before B starts. A feasible schedule where B starts while A is still under way rules that out. The same schedule also rules out having to finish B before starting A. It leaves open whether either operation could run entirely before the other.
 
-For each arrangement you offer, find a way to complete the work with the available time, performers and means. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
+Show how to finish under the arrangements you offer. One argument can cover many schedules. For example, bound simultaneous demand on each resource and show that each required result is available by its first use. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
 **Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
 
@@ -303,7 +303,9 @@ For example, replace the earlier agreement with either of two others governing t
 
 **Back to the general case.** Try an order newly in question. Which requirements would have ruled it out? Which still apply? Look for a reason even where another once sufficed. To prepare for several possible withdrawals, use C.29.1 §4.4.2. Check physical feasibility separately.
 
-**Test the telling.** Change the presentation order without changing what is available at each choice. Can the reader still tell who can choose what? Now keep the order and change one relation, revealing the new fact when it would become available. Can the reader revise just the affected conclusions? Earlier disclosure can change the method itself. In an exercise, give learners their turn before revealing the connection they are to discover.
+**What has the order already told me?** Stop where you would have to decide what to examine. Cover the conclusion. When the account puts two facts side by side, could you have picked that pair with what you knew then? Keep that knowledge fixed and vary what happened later. If the opening changes with the outcome, it can explain a known result. To show how to find it, recover what prompted the comparison, how to choose its terms and what to do if the comparison comes out differently.
+
+**Test the telling.** Vary the order while preserving what each participant could know. Can the reader still tell who can choose what? Keep the order and change one relation. Reveal the change when it becomes available. Can the reader revise just the affected conclusions? To observe discovery, give the reader a first attempt with ordinary access to the facts before singling out the relevant ones. If that selection is essential to finish in time, keep it for the work and assess the choice it leaves open (C.44:4.6).
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 
@@ -352,13 +354,17 @@ An architecture team needs to explain a candidate selection. It can order the ac
 
 **Explanation for a colleague asking why C1 was selected.** Decision D selects C1 because it processes S’s data at Plant P as required. C2 processes them at regional site R outside P. Under the same workload W, C2’s measured median latency was 30 ms against C1’s 40 ms. That 10 ms advantage could not meet the placement requirement. Can we start implementation? D alone gives no authority to do so.
 
-**What the order explains.** Starting with the placement rule explains why C2 lost despite the difference between the two measured medians under the same load. The last question shifts from the grounds for selection to authority to act. Finding out how the team discovered the constraint or whether it implemented C1 would require further sources. A change in load or placement rule calls for a return to the measurements and decision basis.
+**What the order explains.** Leading with the rule explains why C2 lost. The last question changes the subject from selection to authority. How the team discovered the constraint and whether it implemented C1 require further evidence.
 
 When the receiver needs exact claim identity, `ArchitectureTradeoff-X` and `ArchitectureRationale-Y` concern the same project system, and `ArchitectureRationaleNarrativization : X -> Y` states the construction and return. Independently identified A.22 candidate structures are designated by the source claims. The posture is prospective during choice and retrospective when recounting the decision; publication, decision, synthesis and performed Work remain separate.
 
 ##### A.6.3.NAR:5.2.1 - Architecture narrative repair after source change
 
-Later, C2 has a new measurement and the placement rule changes. For an account of decision D, keep the rule and measurements on which D was made. For a choice today, read the new rule first. If it still excludes R for system S, a faster result at R gives no ground for selecting C2. If it permits R, C2 now meets that placement condition. Compare its new measurement with C1’s under a common workload and check the other selection criteria before reporting a preference. Both candidates can remain in the comparison throughout. To report a new selection, identify the decision actually made. For implementation, identify the decision or other current mandate that authorizes that work.
+**Which alternative deserves another look?** In my notes on D I can start from C2 and explain its rejection. When I receive a notice that the placement rule has changed, I have to follow the link in reverse. I can prepare for that by recording, under the rule I will consult, which alternatives it excluded and why. I look up the changed clause. Which other objections to those alternatives still hold? Which checks stopped at the first objection (C.39.MC:4.4.1)?
+
+Suppose the display puts the new rule beside C2. I can now reassess C2 even if I would have missed the connection. Did I arrange that reminder earlier, did a service match the notice to the decision, or did I just happen to have C2 open? Look for the instruction, the service’s selection or my own earlier query and find out what prompted it. Opening C2 on other business would leave recognition of the connection unproved.
+
+**Revising the comparison.** Keep the old rule and measurements for D. Suppose C2 has a new measurement. If today’s rule still excludes R, a faster result there cannot settle the choice in C2’s favour. If it permits R, C2 meets that condition. Compare current measurements under a common workload and check the other criteria. Either way both candidates can stay in the account. Report a new selection only on evidence of a decision. Check the current mandate separately before implementing it.
 
 Use C.33 to identify which relation the new narrative captures and what its representation leaves out. An earlier measurement can remain relevant to the history of D even when it no longer supports a comparison under the current workload. Use C.34 where a correspondence matters across the two accounts. Update the affected claims and links to their sources. In an exact case, reidentify only source epistemes whose C.2.1 identity changed and restate the affected construction `n` under A.6.3.
 
@@ -417,7 +423,7 @@ If the result may inform architecturing, use C.35 to establish which use it supp
 | `CC-NAR-3` | Readers can distinguish source relations from narrative links. The reader can tell whether either order is allowed and what would permit overlap. A reader asked to revise an ordering can recover the restrictions that still apply. For a shared premise, readers can tell which decisions to reconsider and what remains open. |
 | `CC-NAR-4` | The narrative has been compared with its source for preservation, foregrounding, omission, weakening, rearrangement, and unsupported strengthening. |
 | `CC-NAR-5` | The supported use is clear; source return is specified when omitted structure or a changed question requires it. Any excluded use passes F.19:4's full guard test. |
-| `CC-NAR-6` | Temporal posture, mediation, event-model support, viewpoint, engagement and worker history appear only when each affects use or blocks a likely error. Attribution distinguishes choosing a rule, applying it and using the result. |
+| `CC-NAR-6` | Temporal posture, mediation, event-model support, viewpoint, engagement and worker history appear where they affect use or prevent likely error. Who chose the rule, applied it and used its result? Which choice did the order of presentation already make for the reader? |
 | `CC-NAR-7` | Evidence, assurance, ethics, policy, publication, decision, and Work claims use the patterns that define or test those claims. |
 | `CC-NAR-8` | The exact branch opens when the identified receiving use depends on claim identity and preservation. Citation, distribution or generated status alone does not establish that need. |
 | `CC-NAR-9` | In that branch, `X` and `Y` are independently identified by claim content, EntityOfConcern and effective interpretation rules (`ReferenceScheme`); a model, file or prose label alone supplies none of those identities. |

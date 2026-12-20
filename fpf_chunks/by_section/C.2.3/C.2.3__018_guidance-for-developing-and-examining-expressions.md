@@ -6,12 +6,12 @@ section_id: "C.2.3:17"
 section_title: "Guidance for developing and examining expressions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__018_guidance-for-developing-and-examining-expressions.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:17 — Guidance for developing and examining expressions"
-line_start: 57735
-line_end: 57748
+line_start: 57029
+line_end: 57042
 dependencies:
   - "A.16"
   - "A.18"
@@ -39,13 +39,13 @@ keywords:
 
 #### C.2.3:17.1 - For authors
 
-Make the expression sufficient for its intended use. State a remaining ambiguity, unspecified operation or missing derivation when it changes what a reader can do. An early informal expression can be the appropriate result. Improve the property that blocks the next use, and preserve its connection to the original question.
+What ambiguity, unspecified operation or missing inference prevents the intended use? Repair that contribution, keeping its link to the question. An early informal expression may already suffice.
 
 #### C.2.3:17.2 - For reviewers
 
-Read the assessed claim or argument and its expression. Check its terms, predicates, semantics and required inferences, including essential connections. Recover the basis for any claimed checking result. Keep missing expression, missing proof, weak empirical support and inadequate readability distinct, because they call for different repairs. A complete template or named tool answers none of those questions alone.
+Inspect the actual argument, its terms, predicates, semantics and connections. Verify claimed checks. Distinguish a missing expression, a missing proof, weak evidence and a reading difficulty. Each calls for a different repair.
 
 #### C.2.3:17.3 - For integrators and assurance leads
 
-State the expression properties a receiving operation consumes. For a composition or transfer, establish their preservation through its connections. Reuse a declared local scale when it captures those needs; retain the underlying meaning when several participants use different scales. Apply separate scope, evidence, authority and language-state conditions where they matter.
+Identify the properties a receiving operation uses and check their preservation across connections. Reuse an adequate local scale, align differing scale meanings and retain the applicable scope, evidence, authority and language-state conditions.
 

@@ -6,12 +6,12 @@ section_id: "C.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:4 — Solution"
-line_start: 58712
-line_end: 58760
+line_start: 57974
+line_end: 58022
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -22,6 +22,7 @@ dependencies:
   - "B.5.2.0"
   - "C.2.2a"
   - "C.2.6"
+  - "C.2.8"
   - "C.2.LS"
   - "F.9"
   - "F.9.1"
@@ -35,17 +36,11 @@ keywords:
 ---
 
 ### C.2.7:4 - Solution
-`LanguageStateRepresentationFactorBundle` is a factor bundle, not one scalar characteristic. The core starter set for the comparison questions below is:
-
-- `LocalityDistribution`
-- `Sparsity`
-- `Symbolicity`
-
-A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
+Keep the factors of `LanguageStateRepresentationFactorBundle` separate. A local alias such as `EncodingBasis` shall identify the factors and readings it summarizes.
 
 #### C.2.7:4.0a - Factors and their readings
 
-`LanguageStateRepresentationFactorBundle` groups readings of distinct representation Characteristics. Each factor needs its own meaning and Scale, and the declared chart binds these under A.18/A.19. The bundle describes the representation identified in the position claim; a factor reading is distinct from that representation or its publication form.
+Each factor has its own Characteristic and Scale, bound in the chart under A.18/A.19. Distinguish the representation being assessed from its factor readings and the form in which you publish them.
 
 #### C.2.7:4.1 - Minimal factor readings
 | Factor | Question it answers | Typical values |
@@ -56,25 +51,31 @@ A local alias such as `EncodingBasis` shall identify the factors and readings it
 
 Before comparing factors, identify the representation and the units being described. A model-side code and its written summary need not have the same factors.
 
-For example, one scheme represents four states by four distinct units, with one unit active at a time. Another represents 28 states by the unordered pairs of eight units, with two units active at a time. Which unit is active identifies the state in the first scheme. Which pair is active identifies it in the second. The active-unit fractions are equal, `1/4 = 2/8`, although locality differs. These fractions do not define a universal sparse/dense threshold. Suppose the recipient routes pairs containing unit 2 to one queue and all other pairs to another. Reading unit 2 alone decides the route. Identifying the exact state still requires the pair. Select the value the recipient needs to recover before attributing locality to its code.
+For example, four lights can represent four states with one light on. Eight lights can represent 28 states with a different pair on for each state. The active fractions agree, `1/4 = 2/8`. Neither sets a universal sparsity threshold. One lit position identifies the first code's state. In the second code you need the pair. Yet if you route alarms with light 2 on to one queue and all others to another, reading light 2 alone suffices. **Locality for which distinction?**
 
-In the second scheme, `[0,1,0,0,0,0,1,0]` and the list of active positions `{2,7}` express the same code: positions 2 and 7 are active and the other six are inactive. Suppose decoder D1 assigns that pair to state S. Both inscriptions then denote S. If decoder D2 assigns the same pair to state T, the interpretation has changed despite the unchanged list. The shorter inscription alone changes neither the underlying code nor its factors.
-
-When the list travels separately, supply the unit order and decoding rule needed for its next use, directly or through an accessible return to the exact source content. Counting written marks instead of active units requires a different comparison basis.
+The list `{2,7}` and the vector `[0,1,0,0,0,0,1,0]` express the same pair. If decoder D1 assigns that pair to S and D2 assigns it to T, the interpretation changes even with the same list. Preserve access to the unit order and applicable decoder. Rewriting the vector as a list leaves the underlying code and its factors intact. Counting written marks would change the comparison.
 
 ##### C.2.7:4.1.1 - Why begin with these factors?
 
-The starter set separates three questions that often change how a representation can be read or transferred.
+The three questions separate where to look, how many units are active and what rules give symbols their meaning. Use only the factors that matter (§16.1). They can vary separately without being statistically independent. To compare reconstruction errors, robustness or effects of interventions use the corresponding Characteristics directly. Add a factor under §4.3 if a further property of the representation matters.
 
-- **LocalityDistribution** concerns whether one selected unit distinguishes a represented value or whether a combination is needed.
-- **Sparsity** concerns how much of the declared unit set is active or used; its reading depends on what is counted and on the local comparison criterion.
-- **Symbolicity** concerns the explicit tokens and structures available to the receiving interpretation, including the applicable decoding or composition rules.
+##### C.2.7:4.1.2 - Which positions must we record before we know the rule?
 
-These questions can matter separately: locating a report, estimating the units used to express it and recovering its interpretation require different information.
+The designer can wire a fixed selection of lights to a recorder. Later the operator will choose a routing rule. Which positions let the operator apply **any of the proposed rules** to a past alarm? Count exact on/off readings. Assume every set of *k* lights among *n* can occur, exactly *k* are on in each snapshot and there is no other source.
 
-The pair code in :4.1 explains why a count of active units cannot settle locality and why a compact inscription needs its decoder. The starter bundle keeps these distinctions available without requiring a complete model of the representation. Select only the factors that affect the receiving question, as :16.1 permits. Preserve the representation and unit basis for each reading; factors of a source model and factors of its explanation concern different representations.
+Each rule asks whether at least *h* lights are on in a specified set *S*, for a whole number *h*. For *r* positions in *S*, the count ranges from `max(0, k + r − n)` to `min(k, r)`. At most `n − r` lights can be on outside. Ignore rules with constant answers.
 
-An assessment aimed at reconstruction error, robustness or the effect of a causal intervention may need other Characteristics directly. Use those Characteristics when they answer the question; retain a starter factor only when its reading contributes. The gain from the shared triple is a reusable starting vocabulary for code organization, use of units and explicit symbolic structure. It is not an exhaustive representation-quality model, and it supplies no universal thresholds or empirical claim that the factors are statistically independent. Add a needed factor under :4.3 while keeping the meanings of the factors already used.
+**Start with all positions together. For each remaining rule split each group into positions inside and outside its set. Leave a largest final group unrecorded.** If its size is *b*, wire the other `n − b` positions. Subtract their active count from *k*. This gives the count in the omitted group, which each rule includes in full or ignores. The splits take at most one membership test per position per rule. Verify that the chosen positions can be read together.
+
+**Could fewer readings suffice?** Suppose two omitted positions fell on opposite sides of a split. Turn on `h − 1` other lights inside that set and `k − h` others outside. The count bounds for a nonconstant rule ensure room on both sides. Turn on either omitted light. The recordings agree and the routes differ. So all omitted positions must belong to one group.
+
+If the designer learns the rule before wiring, a single nonconstant test splits the positions into just two groups. Record the smaller, using `min(r, n − r)` positions. To be equipped for whichever test comes first, allow the largest such minimum if you can choose the wiring then. Constant answers cost no readings.
+
+For the pair code, take “any light in 1–4” and “any light in 3–6”. Either rule known in advance needs four fixed positions. Together they split the panel into four pairs. Record, for instance, positions 1–6. **Six** are necessary even though only two lights are on. If the supplier can instead send both active addresses, the operator can also try a rule outside this family. That changes the operation at the source. Compare its cost and availability before changing the recorder.
+
+The supplier might send just the two verdicts. Together they tell us whether any light in 1–6 was on. Can we tell whether light 1 was on? A negative first answer rules it out. But “yes, no” fits both `{1,7}` and `{2,7}`.
+
+**Can I change the rule after recording individual positions?** For the same code a new nonconstant threshold works on *all* recordings exactly when its set keeps the omitted positions together. Splitting 7 from 8 can lose an answer. Yet on one recording you may know both are off. In general let *m* of the *b* omitted positions be on. If the new set contains *u* omitted positions, add between `max(0, m + u − b)` and `min(m,u)` to the observed count inside the set. Both ends are possible by filling outside or inside first. If the answers agree, use that answer. Otherwise the recording leaves this case open.
 
 #### C.2.7:4.2 - Non-collapse rules
 

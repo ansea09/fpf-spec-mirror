@@ -6,12 +6,12 @@ section_id: "C.40.RQ:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:9 — Consequences"
-line_start: 97769
-line_end: 97774
+line_start: 97700
+line_end: 97705
 dependencies:
   - "A.10"
   - "A.10.1"

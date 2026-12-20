@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 86108
-line_end: 86422
+line_start: 85621
+line_end: 85945
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -205,10 +205,10 @@ Who will notice in time, even while doing something else? Find an occasion they 
 
 There may be enough time in total and a qualified performer for every job. Can you promise to cover all the jobs together? When two jobs compete for the same specialist, try moving one to another qualified performer. If that performer is busy, could someone else take the job that occupies them?
 
-**Which assignments could you promise?** Consider a finite set of jobs to assign in one decision, with a finite list of available slots. Each needs one slot, a particular performer available for a particular period. Each slot can serve one job. Use this construction when all other restrictions can be checked on each job and slot separately. For example, you can check independence from a known preparer for each assignment. If choosing the preparer changes who can check the work, compare complete alternatives with that choice fixed. If two slots overlap on a shared resource, assignments that work separately may still clash. Resolve that constraint in the schedule (§4.7) before treating those slots as independently available.
+**Which assignments could you promise?** Assign a finite set of jobs at once from a finite list of slots. Each job needs one slot of its own. A slot can be a particular performer’s time or a session on one test rig. Count the rig session once and check who can perform each trial then. Use this construction when all other restrictions can be checked on each pairing separately. For example, you can check independence from a known preparer for each assignment. If choosing the preparer changes who can check the work, compare complete alternatives with that choice fixed. If two slots overlap on a shared resource, assignments that work separately may still clash. Resolve that constraint in the schedule (§4.7) before treating those slots as independently available.
 
-1. When will the assignments become binding? Group the possible situations by what the person or system allocating the jobs will be able to distinguish by then. Include missing and late notices where possible. The required jobs must be the same throughout a group. Identify the slots by performer and period.
-2. For each job list the slots that work for it **in every situation in that group**. Check access to the required inputs, authority, capability and delivery to the next user in time. Remove a slot from this job's list if the pairing would fail in even one situation still possible.
+1. When will the assignments become binding? Group the possible situations by what the person or system allocating the jobs will be able to distinguish by then. Include missing and late notices where possible. The required jobs must be the same throughout a group. Identify each slot by the performer or resource and period. If the choice of performer also binds now, the same choice must work throughout the group.
+2. For each job list the slots that work for it **in every situation in that group**. Check access to the required inputs, authority, capability and delivery to the next user in time. Drop a pairing if it could fail. A later choice of performer needs a way to secure one in time with the information then available. Use distinct slots only if those arrangements can be realized together.
 3. Try assigning a distinct listed slot to each job. Repeat for every group the promise covers. If every group has a complete assignment and the allocator can select and implement it in time, you have a way to keep the promise. Conversely, a firm assignment made with the same information must work throughout the group. Every pairing it uses must be on those lists.
 
 **Find a way to rearrange the work or show where it cannot fit.** Start with any partial assignment that uses distinct listed slots. From an unassigned job follow all its listed slots. From each occupied slot you reach go to the job holding it, then try that job's alternatives. Visit each job and slot at most once per search and remember how you reached it. If you reach a free slot, move the jobs back along that path, starting with the one that can take the free slot. You have placed one more job. Repeat until all are placed or a search fails.
@@ -222,6 +222,16 @@ For example, three reports need independent review. Nobody may review a report t
 Would one question suffice? Ask before assignment whether the third reviewer helped prepare the first report. If so, give that reviewer the second. Otherwise give them the first. The other two reviewers can split the remaining reports. This works if a reliable answer arrives in time. If silence leaves all three histories open, you still need another arrangement for that possibility.
 
 When relying on an observation, test the whole group of situations left open by each possible answer (`C.39` §4.3.4). A failed search through incomplete evidence establishes a gap in the assurance you can give. To conclude that no such assignment exists, establish the actual restrictions and that all eligible slots have been included.
+
+**Which single cancellation would defeat the whole assignment?** Start with a complete assignment. The jobs stay fixed. You learn of the loss in time to reassign freely. The loss removes just that slot from the lists.
+
+Mark the free slots, including any that no job can use. From each marked slot find every job that could use it. Mark each such job's current slot if still unmarked and remember where that job could move. Continue from each newly marked slot. If a marked occupied slot disappears, follow the recorded moves to a free slot and reassign from the free end. Each move leads to an earlier mark. The jobs in unmarked slots cannot use any marked slot. They fill all the unmarked slots, so losing any one of those defeats every assignment. This single search finds all indispensable slots. To make the handover useful, give the allocator the moves or time and means to recover them.
+
+To cover up to `k` arbitrary cancellations revealed before assignment, require the following for every nonempty group of jobs.
+
+`number of distinct slots eligible for at least one job in the group ≥ group size + k`.
+
+With fewer, cancellations can leave that group short. With this many, every group still has enough slots after the losses and Hall's condition gives a complete assignment. If a loss changes who can use other slots, rebuild the lists.
 
 **Would new access actually let us use a different assignment?** Suppose you have a complete assignment that uses every slot. You are free to change who does each job. As above, each job needs one slot and the lists give all eligible pairings. The only remaining constraint is that jobs must use distinct slots. What if you could make one more pairing eligible? You might need to decide whether to arrange that access, or to give a successor the means to construct a new assignment.
 

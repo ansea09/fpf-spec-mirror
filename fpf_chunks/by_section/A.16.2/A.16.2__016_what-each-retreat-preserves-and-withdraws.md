@@ -6,12 +6,12 @@ section_id: "A.16.2:17"
 section_title: "What each retreat preserves and withdraws"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__016_what-each-retreat-preserves-and-withdraws.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:17 — What each retreat preserves and withdraws"
-line_start: 37421
-line_end: 37434
+line_start: 37441
+line_end: 37454
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,7 +39,7 @@ keywords:
 `reopen` retains the inquiry or intended use while withdrawing closure. It reintroduces rival possibilities and preserves the other supported claims; the entire earlier publication need not have been inadmissible.
 
 #### A.16.2:17.2 - Sketch-backoff
-`sketchBackoff` withdraws the closure, route selection or stronger-use disposition that the available grounds no longer support; it preserves the historical fact of any earlier test. It typically preserves witnesses, exemplars, or cue anchors while withdrawing the over-committing publication form. Establish any change in authority under its own predicate and facts, including an act when required; a changed publication form alone does not establish that change.
+In `sketchBackoff` withdraw the publication form and any closure, route selection or stronger use that the grounds no longer support. Typically the witnesses, exemplars and cue anchors survive. Preserve past test results and establish any change of authority separately (§4.3).
 
 #### A.16.2:17.3 - Respecify
 `respecify` retains the inquiry or intended use but changes its framing, route specification or facet-profile reading. Retain the supported content and identify any changed episteme under C.2.1. Assert continuity only when its relation obtains; apply governing patterns for semantic slot repair.

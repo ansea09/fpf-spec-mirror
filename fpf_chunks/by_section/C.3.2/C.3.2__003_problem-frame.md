@@ -6,12 +6,12 @@ section_id: "C.3.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:1 — Problem Frame"
-line_start: 59869
-line_end: 59874
+line_start: 59138
+line_end: 59143
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.3.2:1 - Problem Frame
 
-A kind can support useful typed reasoning without acquiring its own public `U.*` label. Its intent may need a reusable declaration, one candidate may need a current judgment, and a query may need a set representation. These are different objects. Before a judgment exists, the candidate must satisfy the declared candidate `ValueKind` and the slice must lie within declared applicability. For an admissible candidate, return `true` when the available facts establish the criterion and `false` when they establish its failure. Return `unknown` when they leave the criterion undecided.
+One kind can have a reusable declaration, individual judgements and a list of confirmed members without a public `U.*` name. A revised judgement can change who belongs on the list. Reformatting the list need not change any judgement (§§7–8).
 
-The rule about evidence is conditional, not lexical. An observation used merely to support a claim does not create an independently governed quality or relation. But a criterion may directly concern an episteme, an obtaining registration or certification relation, a publication occurrence, legal status, or another governed fact. In that case, determine whether that very condition obtains under its direct pattern; calling the same object evidence in another use does not erase its criterion role. This concept-level rule requires no particular ontology language, schema technology, rule engine, or programming type system.
+What does membership require? A flow reading can establish circulation without causing it. Registration can itself qualify a supplier (§9.7). The same certificate may only be evidence in another use. Recover the condition under its own rules, regardless of ontology language, schema, rule engine or programming type system.
 

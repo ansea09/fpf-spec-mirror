@@ -6,12 +6,12 @@ section_id: "A.20:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__007_worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:5 — Worked cases"
-line_start: 43038
-line_end: 43053
+line_start: 42675
+line_end: 42688
 dependencies:
   - "A.10"
   - "A.15"
@@ -33,13 +33,11 @@ keywords:
 
 #### A.20:5.1 - Satisfied unit-conversion constraint
 
-`TemperatureConversion-7` converts a Celsius input to kelvin. For the numerical Celsius value `c` and numerical kelvin value `k`, the named constraint requires `k = c + 273.15` and `k >= 0`; the corresponding temperature is `k K`. It is required for this use. For input 25 °C, the test obtains 298.15 K and a non-negative result, so the outcome is `satisfied`. The witness records the input, formula edition, output, and test result for this evaluation window.
-
-The local summary is `satisfied` because this is the complete required set for the stated case. That result does not say that a release gate passed or that conversion Work occurred.
+For the numerical Celsius input `c` and numerical kelvin output `k`, the only required constraint here is `k = c + 273.15` and `k >= 0`. The temperature is `k K`. In the first case in §0 the tester records the input, formula edition, observed output and finding for the evaluation window. The local summary is `satisfied`. To use it again, check the input, edition, assumptions and window against the receiving case. A gate decision requires its own rule. To attribute the work, establish separately which system performed the conversion, which checked it and which acted on the finding (§4.1).
 
 #### A.20:5.2 - Violation and missing-witness variants
 
-If the implementation returns 297.15 K for 25 °C, that output violates the formula constraint. The exact output may be unavailable while an applicable bound still settles the question. An output in the interval [296, 297] K cannot equal 298.15 K, so that bound also establishes a violation. An interval [298, 299] K establishes non-negativity but leaves exact equality open. With that evidence the combined constraint has outcome `unknown`. If the evaluation was never performed, its state is `notRun`. A separately commissioned execution is still due.
+If the implementation returns 297.15 K for 25 °C, that output violates the formula constraint. The exact output may be unavailable while an applicable bound still settles the question. An output in the interval [296, 297] K cannot equal 298.15 K, so that bound also establishes a violation. An interval [298, 299] K establishes non-negativity but leaves exact equality open. With that evidence the combined constraint has outcome `unknown`. If the evaluation was never performed, its state is `notRun`. A separately commissioned execution is still due. A lost report alone leaves even the occurrence of the test open.
 
 #### A.20:5.3 - Lossy retargeting
 

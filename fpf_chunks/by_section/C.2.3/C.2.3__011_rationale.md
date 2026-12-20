@@ -6,12 +6,12 @@ section_id: "C.2.3:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:10 — Rationale"
-line_start: 57586
-line_end: 57591
+line_start: 56874
+line_end: 56879
 dependencies:
   - "A.16"
   - "A.18"

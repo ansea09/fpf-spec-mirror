@@ -6,12 +6,12 @@ section_id: "C.39.RO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:5 — Archetypal Grounding"
-line_start: 92512
-line_end: 92582
+line_start: 92123
+line_end: 92187
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -45,9 +45,9 @@ Now add a marker with offset 48 milliseconds. The operation gives c = 44 and r =
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** Suppose the offsets are known in time order, the tolerance T is nonnegative, every gap permits a change and we count each change once. A pair of offsets more than 2T apart requires a change somewhere between those markers. Conversely, if every such pair has a division between its members, the smallest and largest offsets in each group differ by at most 2T. The midpoint rule then works throughout each group of markers.
+**Derive the fewest changes at the markers.** With offsets known in time order, nonnegative tolerance T and a free choice at each gap, use §4.5.1. For offset x the allowed corrections form the interval from x − T to x + T. The group admits one correction exactly when its extreme offsets differ by at most 2T.
 
-Start a group at the first marker and keep its smallest and largest offsets as you extend it. When the next marker would make their difference exceed 2T, close the group just before that marker. Use the midpoint of its extreme offsets and start the next group with the marker that would not fit. After the last marker, apply the midpoint rule to the final group. Each time you divide, the first marker that would not fit conflicts with a marker in the group you just closed. Every solution needs a change in one of the gaps between that pair. The next conflict you use starts at or after the new group's first marker, so it cannot use any of those gaps. Each division accounts for a separate required change, so no solution uses fewer. Other placements may work.
+Track the smallest and largest offsets. Close the group just before their difference would exceed 2T and use its midpoint correction. The two conflicting markers require a change between them. Continue from the marker that would not fit.
 
 For 40, 42, 45 and 48 ms in that order at T = 3 ms, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Start a new group at 48 and use 48 ms there. One change suffices.
 
@@ -65,21 +65,15 @@ This calculation settles the marker question. To use it throughout a recording, 
 
 #### C.39.RO:5.2 - Turn a partition construction into an allocation operation
 
-A workshop has activities A, B, C and D and two sessions. Its stated constraints are pairwise incompatibilities: AB, BC and CD cannot share a session. Activities have no other scheduling or capacity constraints in this constructed case.
+For a workshop with only pairwise conflicts and two sessions, make each activity a vertex and each conflict an edge. Use B.5:5.1. The two colours assign sessions. An odd cycle cannot alternate between two sessions, so it explains a refusal. This works for any finite set of activities under those conditions. Check capacity or precedence separately if required.
 
-B.5 supplies a construction that returns either a two-colouring of a finite undirected graph or an odd-cycle witness. To make it usable for workshop allocation, construct the connection:
+For example, conflicts AB, BC and CD admit {A,C} and {B,D}. Add AC and the triangle A–B–C–A rules out two sessions. The organizer could change a conflict, rearrange activities or obtain another session.
 
-1. Make one vertex for each activity and one undirected edge for each incompatibility.
-2. Apply the two-colouring operation.
-3. Interpret the two colour classes as the sessions. If an odd cycle is returned, read its edges as the incompatible pairs preventing a two-session allocation.
+Now suppose the original conflicts were just AB and CD. The same allocation works initially. AC can now be met by exchanging the sessions for C and D together. In general each connected component can switch independently. A new conflict between components needs a switch on exactly one of them if the activities originally shared a session. If they were already apart, use the original. Within a component the original path settles the question.
 
-For the supplied path, the operation returns sessions {A,C} and {B,D}. Every incompatibility has endpoints in different sessions.
+Suppose we expect one new conflict. We have yet to learn which, and the recipient may only select finished allocations. Use §4.6 with one row per component. Join two rows if a possible conflict could force the components to switch differently. For each column, exchange sessions throughout every component marked 1.
 
-Generalize from these four activities to any finite set with the same form of pairwise constraint. The encoding preserves the stated prohibition on sharing a session. A two-colouring therefore yields an allocation satisfying every such prohibition. An odd cycle cannot alternate between two sessions all the way around, so it gives a failure witness.
-
-Add incompatibility AC. The triangle A-B-C-A is now an odd-cycle witness. Changing only the session labels cannot repair it. The receiving choice concerns another session, a changed incompatibility or a different activity arrangement.
-
-The reusable contribution is the composition of encoding, the available graph operation and interpretation. If session capacities or precedence constraints are introduced, this operation supplies only the pairwise-compatibility part of the allocation. Those additional constraints need their own construction.
+**What if a conflict can disappear?** With AB, BC and CD, dropping BC frees us to separate A and C. Had AD also been required, A and C would still have to sit opposite D. Both originals admit the same allocation with one connected component. Keep the underlying conflicts or a way to recover the new components if such revisions matter.
 
 **Which grouping operation carries over?** Return to the third recording in §5.1, still at T = 2 ms. With free grouping, the two 40s could share a correction and the two 45s could share another. The 42 could go with either pair. Two groups suffice. In time order, the same incompatibilities require four consecutive groups. Before reusing a partition, recover which members may be brought together and what it takes to move from one group to the next.
 

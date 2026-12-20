@@ -6,12 +6,12 @@ section_id: "C.39.RO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:4 — Solution"
-line_start: 92447
-line_end: 92511
+line_start: 92033
+line_end: 92122
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -78,6 +78,16 @@ If the operation rules out a whole family of answers, which assumption did every
 
 A worked changed case can expose a defect in the proposed operation. The scope of a general conclusion comes from its argument or empirical basis. B.5.RR supplies local revision of that reasoning; B.5.QD develops a new question when the result calls for one.
 
+##### C.39.RO:4.5.1 - How often must we change a setting?
+
+Suppose one setting fails for a whole sequence. Can we reuse the operation on consecutive parts? For each position find the settings that work there. Plan from a known finite sequence. Each gap permits any change, the initial setting is free and a change affects neither later requirements nor the ability to switch again.
+
+Keep extending a group while some setting works throughout. When the next position would leave none, choose a common setting for the group and start again at that position. Finish the last group the same way. An empty set at a single position defeats even separate settings.
+
+**Why the fewest changes?** From the first position of each group to the first position that would not fit, at least one change is necessary. The next such stretch starts at that position or later. The stretches share no gaps. Each division therefore meets a separate requirement. Other placements may work.
+
+For example, any two of `{A,B}, {B,C}, {A,C}` share a setting. All three together require one change. Use B twice, then A. For timing offsets (§5.1), intersect the intervals of acceptable shifts. For search weights (C.40 §4.8.3), check that the intersection of the winning intervals contains an allowed weight.
+
 #### C.39.RO:4.6 - Make the operation usable at the receiving point
 
 What will the next practitioner do with the operation? To apply it, the practitioner needs to know what the inputs mean, which conditions to check, how to obtain the output and what decision the output supports. Sometimes a justified bound or an impossibility result already settles that decision. Give the practitioner the grounds and the conditions under which they hold.
@@ -88,4 +98,19 @@ To adapt the operation, the practitioner also needs to know why it works, which 
 
 * Take each possible case as if fully known. Could the developer construct the required result with the available means in time? A proof of impossibility can settle a feasibility question. To obtain the result itself in that case, something in the work must change.
 * If each case allows a construction, can the developer choose and carry out one that works across the whole group? If so, the missing detail may be dispensable. Otherwise, look for observations that separate the cases in time to choose. Repeat the test on the entire group left open by each possible report (C.43:4.2). C.39:4.3.4.2 shows how to choose observations when each can be made in advance without changing the work. Where would it be easier to make the choice, and who there has the means and authority to act?
+
+**Should I ask for finished variants or learn how to make them?** Start with a choice the successful construction made for you. Change it and follow everything the retained requirements force you to change with it (B.5:4.2). Can you prove that the resulting operation keeps those requirements and that it can reach a suitable variant for every promised revision? If a supplier must finish the variants in advance, ask which revisions the *same* variant can serve.
+
+For example, a test developer can switch each of several independent parts of a procedure between recording absolute test inputs and recording their offsets from a known limit. A writer and its matching reader count as one part if they must switch together (C.40:4.11.1). Suppose every combination works. The original records absolute inputs throughout. A later comparison will require two named parts to exercise different conventions, in either order. Only one pair will be requested. We know which pairs may be named. If the developer can still edit and qualify the procedure in time, switch one member of the named pair. Suppose instead the recipient can only select complete procedures approved in advance. We can have any combination approved now. How many extra procedures must we supply?
+
+**Build the variants together.** Give each part a row in a table. Add one column per extra procedure, writing 1 where that procedure switches the part and 0 elsewhere. To serve a pair, find a column where its rows differ. Thus rows must differ on every pair that could be named. To invent the procedures, design the rows first.
+
+* If any two of `k ≥ 2` parts might be named, write the numbers 0 through `k − 1` in binary, padding on the left with zeros to the width of the longest row. Read each column as a procedure. Exactly `⌈log₂ k⌉` extra procedures suffice and fewer cannot work. With `b` columns there are only `2ᵇ` distinct rows. The original separates no pair.
+* For a restricted list, join two parts by an edge if they might be named together. Assign a colour to each part so neighbours have different colours (C.29.1:4.4). Encode the colours instead. The fewest colours `χ` give the exact minimum `⌈log₂ χ⌉` because the distinct rows of any successful table also serve as colours. A colouring you can find cheaply already gives a construction. To claim the minimum, rule out all shorter codes.
+
+**What if only certain columns can be approved?** The lower bound still holds. Mark which requested pairs each permitted column separates. Can you cover every pair with that many columns? For four parts the two columns below still suffice. If each procedure can switch only one part and any pair may be requested, you need three. Two parts left untouched could never be separated. Switching each of three in its own procedure suffices.
+
+For an explicit catalogue, start with pairs still unseparated. Use a permitted column separating as many of these as possible and remove those pairs. Repeat while the approval conditions allow those columns together. If independent approvals let you use the whole catalogue, a remaining pair with no column is impossible to separate. Otherwise a failed choice may call for a different earlier column. A completed selection gives a usable upper bound. Stop if that settles the request.
+
+**What changes if requests come together?** For four parts take rows `00, 01, 10, 11`. Only the second column separates the first part from the second. Only the first column separates it from the third. Neither procedure meets both requests. Switching the first part alone meets both. Return to which changes one procedure must make together before relying on the count. How much would it cost to prepare and approve those procedures? Would it pay to qualify the recipient to make the change instead?
 

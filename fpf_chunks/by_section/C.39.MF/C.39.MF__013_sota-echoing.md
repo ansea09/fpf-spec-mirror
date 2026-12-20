@@ -6,12 +6,12 @@ section_id: "C.39.MF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__013_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:11 — SoTA-Echoing"
-line_start: 92816
-line_end: 92824
+line_start: 92423
+line_end: 92431
 dependencies:
   - "A.15.6"
   - "A.3.1"

@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 99488
-line_end: 99527
+line_start: 99421
+line_end: 99460
 dependencies:
   - "A.10"
   - "C.41"

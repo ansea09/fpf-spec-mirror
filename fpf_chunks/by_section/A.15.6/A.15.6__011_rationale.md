@@ -6,12 +6,12 @@ section_id: "A.15.6:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:10 — Rationale"
-line_start: 34208
-line_end: 34223
+line_start: 34225
+line_end: 34240
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -41,9 +41,9 @@ keywords:
 
 ### A.15.6:10 - Rationale
 
-Admit actual project Work through the full A.15.1:4.1 test for the same candidate occurrence, with every actual performer's A.13 core and any conditionally required profile. Independently grounded common construction and Work-specific facts support membership; typed enactment, containment and Work-part assertions follow under their own predicates. Use F.6 afterward for any precise assignment-bound attribution. Add an episode, continuity or aggregation claim only when the project use needs it. A short project account may omit assignment identifiers or further valid boundaries its receiving claim does not use.
+One plan can fit no attempt, a failed attempt or two separate attempts. Start with what happened (§4.1). Apply A.15.1:4.1, including common construction and each performer's A.13 grounds. The five project tests qualify that same Work. Its plans, performing organizations, Transformations and descriptions retain their own identities.
 
-State resource use, Work-to-referent facts, change, production, evaluation, delivery, acceptance and later result use as separate claims, each under its predicate and case basis. The five project-specific tests qualify that admitted Work. This preserves the performed whole's identity while keeping its plans, performing organizations, Transformations and descriptions distinguishable.
+Ground enactment, containment and Work parts separately. Then use F.6 for attribution under a specific assignment. Include assignment identifiers, further boundaries, episodes, continuity or aggregation as the claim requires. Resource use, changes, production, evaluation, delivery, acceptance, later use and other Work-to-referent claims each need their own grounds.
 
 Repeatability belongs to `U.Method`; direct method-side relations remain unbundled until the structure's constituents are identified independently, its selected relations obtain, its constraints are applied, and one use frame names the selection question, admissible action and stop or return condition. Only then select one `U.Structure` under `A.22` and, if useful for that question, call it `MethodRelationStructure`. Transformation-flow organization belongs to `TransformationFlowStructure`. None is the unique dated Work occurrence.
 

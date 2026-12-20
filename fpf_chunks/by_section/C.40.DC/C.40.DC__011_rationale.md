@@ -6,12 +6,12 @@ section_id: "C.40.DC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:10 — Rationale"
-line_start: 97042
-line_end: 97047
+line_start: 96969
+line_end: 96974
 dependencies:
   - "A.3.1"
   - "A.3.2"

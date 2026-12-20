@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.REL.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
-line_start: 17542
-line_end: 18014
+line_start: 17563
+line_end: 18037
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -227,6 +227,8 @@ Can you prove a relation held on separate occasions even if no particular pair o
 * One complete history below the minimum defeats the guarantee. Ruling them all out proves it. To establish a shortfall, reverse the question. Could any consistent history reach the minimum, including occurrences the reports may have missed?
 
 **Can you list the matches?** Suppose each report concerns one qualifying occurrence. List its possible matches. Can fewer occurrences than required cover every list? If no two cover them all, for example, the reports require at least three.
+
+With a finite list of possible matches per report, take a report with the fewest remaining alternatives. Try each match in turn and set aside the reports the chosen occurrence can also explain, where matching is independent. To challenge a lower limit of `h`, stop a branch once `h − 1` occurrences leave any report uncovered. This search needs no list of arbitrary unreported events. A claim that the actual total fell short needs separate grounds limiting what could have gone unreported.
 
 A covering choice suffices if the occurrences can coexist and reports can be matched independently. Otherwise test them jointly. For example, one clock correction must work for all reports sharing that error. For a total include other occurrences required by the evidence.
 

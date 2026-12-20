@@ -6,12 +6,12 @@ section_id: "B.2.4:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:8 — Consequences"
-line_start: 48203
-line_end: 48216
+line_start: 47676
+line_end: 47679
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,15 +37,5 @@ keywords:
 
 ### B.2.4:8 - Consequences
 
-Positive consequences:
-
-- Capability and functioning facts can make whole reidentification current, while evidence bears only on the associated claims.
-- Subject patterns remain visible, so local improvements are not overclaimed.
-- Method, work, function, module, and architecture distinctions survive high-pressure capability language; each claim remains with its subject pattern.
-
-Costs:
-
-- Teams must test the applicable subject-pattern explanations before declaring that whole reidentification is needed.
-- Many impressive capability claims will stay outside MHT.
-- B.2.4 depends on B.2 for the whole-reidentification result and any durable record required by the receiving use.
+The team can decide which contribution needs a different holder and which it could secure by changing a Method, assistance or permissions. The cost is testing the old arrangement against the actual demand. Some apparent gains turn out to depend on help that will end before the next use.
 

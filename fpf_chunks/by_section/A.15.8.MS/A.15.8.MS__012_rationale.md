@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:10 — Rationale"
-line_start: 35214
-line_end: 35223
+line_start: 35227
+line_end: 35234
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -22,11 +22,9 @@ keywords:
 
 ### A.15.8.MS:10 - Rationale
 
-Enactment assistance is relational and work-bound. A repository can hold material; a representation can expose a claim; a tool can return a value; a provider can offer a service; a user System can perform Work; a System can institute granted permission through an admitted SpeechAct under the conditions in A.2.8.PER; an assignment or authority relation can obtain. None substitutes for the others.
+A repository holds material, a representation presents a claim, a tool returns a value and a provider offers a service. Which System performed the Work? Which assignment or authority held? Who instituted a permission by an admitted SpeechAct (A.2.8.PER)? Each answer needs its own grounds.
 
-FPF supplies the generic one-receiver/one-action representation-selection discipline in `C.37`, configuration-and-recovery in `A.15.8`, and comparison and set-valued selection in `A.19.CPM` and `A.19.SelectorMechanism`. A.15.8.MS specializes those moves for Method material and adds the bounded task-set bridge across Method or candidate status, A.3.2.DE results, Method Base collection and edition facts, retrieval, tailoring, provider and AI particulars, and their receiving uses.
+The same tasks determine what to compare (A.19.CPM and A.19.SelectorMechanism) and what must survive disruption (A.15.8). That connects editions, access and provider contributions to the work each user owes.
 
-The direct branch remains cheap: use the complete one-result/one-use answer without a new profile or duplicate account. Retain the full applicable selection basis in its owning task result when a later receiver needs it. A.15.8.MS opens C.37.MP only when unlike actions need the Method-specific cross-use allocation, including source correspondences, conflicting omissions, edition relations and return conditions. Neither C.37 nor the profile selects the support configuration.
-
-A.15.8.MS brings these contributions together for Method-material tasks: identify the tasks that need support, choose the comparison and recovery approach required by those tasks, and return observed gaps to the practice responsible for the failed material, relation or condition. The constructed one-task and two-task replays and the bounded EC-417 case show how to apply this combination; they do not establish general effectiveness.
+The one-task replay shows when a direct C.37 answer suffices. The two-task replay shows why C.37.MP relates omissions and edition changes across uses. Neither selects the support arrangement. EC-417 illustrates how to return a gap to the responsible practice. These cases show how to make the comparison. Effectiveness in another setting depends on its tasks and users.
 

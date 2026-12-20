@@ -6,12 +6,12 @@ section_id: "B.4:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__013_relations.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:11 — Relations"
-line_start: 49715
-line_end: 49725
+line_start: 49105
+line_end: 49115
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -33,5 +33,5 @@ keywords:
 
 #### B.4:11.1 - Pre-abductive seam compatibility
 
-During Observe, use `A.16.1` when a cue needs publication while its interpretation remains open, and `B.4.1` when possible continuations or a justified route choice need publication. Keep multiple routes live while selection is unresolved. A selected route can enter Refine or another pattern when the receiving work calls for that continuation and its entry conditions hold. The receiving operation can use the routed cue publication or an available later typed publication such as `U.AbductivePrompt`.
+Use §4.4 during Observe. Keep the live routes until the choice is settled. The next operation may use the route publication or a later typed publication such as `U.AbductivePrompt`.
 

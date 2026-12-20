@@ -6,12 +6,12 @@ section_id: "A.15.9:10"
 section_title: "Rationale and SoTA use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__011_rationale-and-sota-use.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:10 — Rationale and SoTA use"
-line_start: 35439
-line_end: 35444
+line_start: 35468
+line_end: 35475
 dependencies:
   - "A.10"
   - "A.13"
@@ -33,7 +33,9 @@ keywords:
 
 ### A.15.9:10 - Rationale and SoTA use
 
-The Method starts with the result and its receiving use: define what the receiving decision needs, reuse a qualified result when possible, retain a useful narrower answer, identify work already owed or worth obtaining, and respect the allocation of method choice, professional judgement and decision authority. `SYSE.9` demonstrates the bounded-request, specialist-Method, authority-split, and receiving-use parts of this move in engineering, while `C.11.DUA` governs acquisition value and feasibility; the unlike administration, finance, and governance cases show that the boundary transfers while their domain content does not.
+SYSE.9 illustrates this division of judgement and authority in engineering. For an optional inquiry weigh the contribution to the recipient's decision against the cost of obtaining and using it (C.11.DUA). Each supplying practice determines what supports its own answer.
 
-`A.10` already owns evidence, provenance, currentness, and bounded reliance, while `RESULT-TO-NEXT-MOVE` already routes an obtained result to the downstream question that is current. `A.15.9` contributes only the cross-practice receiving-decision boundary, the existing-result stop, the bounded request after acquisition is selected, the supplier/receiver authority split, and local reopen.
+[Quigley-McBride et al. (2022)](https://www.sciencedirect.com/science/article/pii/S2589871X22000018) examine how to order information in forensic assessment. Apply the distinction between what must be available for a judgement and what can be introduced later. The grounds for attributing a Method choice depend on the actual assignment and attempt.
+
+[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For an infeasible request over a fixed catalogue, §4.3 uses that distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one offer, §4.3 can also use another with the same failures.
 

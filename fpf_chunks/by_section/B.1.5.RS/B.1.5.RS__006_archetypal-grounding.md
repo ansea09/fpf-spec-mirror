@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:5 — Archetypal Grounding"
-line_start: 46303
-line_end: 46342
+line_start: 45903
+line_end: 45940
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -28,13 +28,11 @@ keywords:
 
 A team proposes replacing a stable sorting Method with a faster one that need not preserve the input order of equal keys.
 
-One whole prepares a table showing how many records occur at each key. Internal order among equal keys does not affect those counts. Subject to the remaining input and performance conditions, the candidate can supply that contribution.
+One whole counts records at each key. Internal order among equal keys leaves those counts unchanged. Check the remaining input and performance conditions.
 
-Another whole schedules requests by priority while retaining arrival order among requests of equal priority. Its method first orders records by arrival and then stably orders them by priority. Used as the scheduling Method’s second sort, the proposed faster Method can reverse two equal-priority requests and violate the promised arrival order. The earlier arrival ordering no longer survives the composition.
+Another whole orders requests by arrival and then stably sorts by priority. The second sort must preserve arrival order at equal priority. One permitted reversal of two such requests with different arrival times defeats the guarantee. The implementation might pass every random benchmark.
 
-An allowed reversal of two equal-priority records with different arrival times exposes the incompatibility with the required guarantee. This is a counterexample to unrestricted replacement, not a prediction that this implementation reverses every such pair; repeated random benchmarks cannot restore the missing guarantee.
-
-Options include retaining the stable Method or sorting by a compound key of priority and arrival. The compound-key candidate has changed the operation; compare its behavior and cost before using it. The same “sorted by priority” description concealed different requirements of the two wholes.
+Keep the stable Method or try a compound key of priority and arrival. The latter changes the operation. Compare its behavior and cost before use.
 
 #### B.1.5.RS:5.2 - A bounded estimate and a threshold decision
 

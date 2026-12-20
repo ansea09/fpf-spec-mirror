@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:5"
 section_title: "Archetypal Grounding (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__007_archetypal-grounding-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:5 — Archetypal Grounding (informative)"
-line_start: 41259
-line_end: 41296
+line_start: 41123
+line_end: 41157
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -26,12 +26,9 @@ keywords:
 
 #### A.19.UINDM:5.1 - Tell
 
-Use UINDM to select the basis positions for a policy-bound projection:
+Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-* Input: “the declared characteristic basis for this bearer, claim scope and selected slices, qualification window, evidence basis, and intended use, plus an explicit indicator choice policy”
-* Output: “the selected positions of this basis, each retaining its Characteristic, Scale and meaning for downstream use”
-
-UINDM selects basis positions. A projection to those positions retains their coordinate values and Scale meanings.
+Who chose the policy, and who applied it? Before passing on just the projection, try changing an omitted value. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 

@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 50625
-line_end: 50708
+line_start: 50017
+line_end: 50098
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -42,7 +42,7 @@ Keep a simple stable place and means of addressing notes. A known capture place,
 
 #### B.5.WN:4.2 - Formulate a thought with its grounds
 
-Write the claim, question or conjecture in terms you can use in reasoning. For a source-derived note, recover the source's question, conditions and contribution before stating what follows for your own work. Distinguish the source account from your inference. A useful paraphrase preserves the source's limits; a quotation needs its context when that changes its meaning.
+Write the claim, question or conjecture in terms you can use in reasoning. Recover the source's question, conditions and contribution before drawing your inference. Where the wording fixes what was asked or agreed, copy it with the relevant context and develop your own formulation alongside it.
 
 Keep the reason with the thought. “These jobs have different total delays but equal bench occupation” needs the event choices and calculation that support it. “Delay comes from waiting” is a stronger explanation and needs another basis. Let the note retain the weaker result when that is what the material establishes.
 
@@ -64,7 +64,7 @@ Read the two thoughts with their grounds. Try the relevant operation:
 
 State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
 
-A resemblance can propose a question before it supports an explanation. Keep that difference in the note. If two cases lack the same result, their causes may differ. A consequential counterexample narrows or rejects the proposed relation; it need not erase the observations that prompted it.
+A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When a connection works, **try to use it without the help that first made it visible**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
 
 Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
 
@@ -80,13 +80,11 @@ Use the access arrangement available. A link that only the author can open does 
 
 #### B.5.WN:4.5 - Develop or defer the emerging question
 
-Follow a connection while it can yield a useful next result under the available means. The result may be a refined question rather than an answer. Ask what evidence or construction could distinguish the live possibilities. Continue with that contribution, or leave the question in a form that a later occasion can use.
+Follow a connection while it can yield a useful next result. Ask what evidence or construction could distinguish the live possibilities. If today's choice consumes the missing premise, obtain it, choose a supported alternative or withhold the dependent conclusion.
 
-Two kinds of return are useful. A known deferred intention can be recalled at its next occasion. A semantic entry can expose a relevant thought while following a different question, including when its author has forgotten that it exists.
+Otherwise consider deferral. In lazy evaluation, a later use can call for the work it needs. Can you still do that here? An interpretation can wait even when the chance to observe which cases a service discarded ends today. Secure that observation while you can if the intended comparison warrants it.
 
-For a deliberate deferral, retain the open question, the basis obtained and what would make continuation worthwhile or necessary. Use a reminder when there is a known occasion. Use a meaningful entry when the future occasion is not known.
-
-Compare deferral with the present reliance. If today's choice consumes the missing premise, obtain it, choose a supported alternative or withhold the dependent conclusion. If no current use consumes it, the question may remain open. This is the resemblance to lazy evaluation: work can wait until its result matters, provided the later use can recover the dependency and initiate the needed work.
+Retain the open question, grounds and occasion for continuing. A reminder can revive an intention. An entry by meaning can surface a forgotten note in a different inquiry and suggest a question nobody intended to pursue.
 
 #### B.5.WN:4.6 - Compose an argument for a recipient
 

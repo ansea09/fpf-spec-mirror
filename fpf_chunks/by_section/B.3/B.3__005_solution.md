@@ -6,12 +6,12 @@ section_id: "B.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:4 — Solution"
-line_start: 48554
-line_end: 48704
+line_start: 47990
+line_end: 48128
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -80,9 +80,7 @@ AssuranceResult:
 
 `targetClaimRef` identifies the C.2.1 episteme or one C.2.1 `ClaimAddress` when the use concerns one addressed claim inside a larger episteme. `basisRefs` cite the results, evidence-use relations, provenance paths, argument claims, or domain rules used. A compact result is complete when these fields decide the named use and its basis and limits are recoverable.
 
-Keep the assurance argument readable beside its result or through references that let the recipient inspect it. Explain why the cited basis supports the target claim for this use, including assumptions, limitations and contrary results. This written account is an **assurance case**.
-
-Develop it while reasoning: start with the claim and use, state the proposed support, and revise the argument when a premise or inference proves inadequate. A short coherent paragraph can suffice; add detail when review, transfer or later reconsideration needs it.
+Make the **assurance case** readable beside the result or through its references. Explain why the cited basis supports this claim for this use, including assumptions, limitations and contrary results. Revise the argument as you uncover faulty premises or inferences. A paragraph may suffice. Add detail as needed for review, transfer or reconsideration.
 
 Use C.2.1 to identify the epistemes whose claims make up the case. A claim about a system retains that system as its subject. For an assurance-result episteme, the EntityOfConcern is the target claim content or episteme whose support is being judged; `targetClaimRef` locates that subject.
 
@@ -90,11 +88,7 @@ A case can bring several such epistemes together, preserving their identities an
 
 An unfinished argument remains useful working material: identify the missing support and return the appropriate unresolved disposition. A positive assurance result requires an argument sufficient for the named use under the applicable domain rules.
 
-Add a claim scope, condition set, interpretation scheme, audience, or time window only when changing it could change the conclusion. Keep design and run conclusions separate whenever their inputs or conditions differ.
-
-Add assessment Work, performer, Method, application bindings, witnesses, or a reusable record only when the receiving use depends on competence, conflict of interest, timing, reproducibility, contest, redress, or later replay. These identities are never mandatory merely because B.3 is used.
-
-An optional assurance note may cite the result and its basis. Safety authority, contest, and redress remain governed by their domain rules, as described in §4.7.
+Give the scope, conditions, interpretation, audience and time window where they affect the conclusion. Keep design and run conclusions separate when their inputs or conditions differ (§4.8). An optional note may cite the result and its basis. For assessment Work see §4.5.
 
 #### B.3:4.3 - Name each characteristic by its bearer and scale
 
@@ -140,23 +134,15 @@ Several independent evidence lines may strengthen an argument only through the r
 
 #### B.3:4.5 - Add the proof detail the assurance use needs
 
-Add calculated or model-bearing details, replay details, or both to the compact result when the named assurance use needs them.
+**Compact path.** Stop when the six fields in §4.2 decide the use and their basis and limits are recoverable.
 
-**Compact path.** Use the six-field result in 4.2. Stop when it decides the named use.
+**Calculated or model-bearing path.** Add the model and calculation under §§4.3–4.4 and 5.2.
 
-**Calculated or model-bearing path.** Add the characteristic results, dependency structure, assumptions, aggregation rule, rival, calculation trace, and sensitivity or failure condition used.
-
-**Replay path.** Add Work, performer, Method, application bindings, witnesses, and a reusable note only when those identities change the named assurance use.
-
-For any assessment Work, use A.13 to identify the performer and A.15.1 to admit the dated occurrence independently. Add F.6 only if the replay must also say under which assignment the Work was performed. The Work, performer, Method, optional assignment check, result, witness, note, and publication remain separate.
-
-Do not select the replay path merely because the use is important. Importance may make more basis necessary, but every added field must change inspectability, contestability, or the decision.
+**Replay path.** Add only what matters for competence, independence, timing, reproducibility, contest or redress (§5.3). For each assessment Work identify the performer under A.13 and establish the dated occurrence independently under A.15.1. Add F.6 only when the question also concerns which assignment the Work fulfilled. Keep the Work, performer, Method, application bindings, result, witnesses, note and publication distinct.
 
 #### B.3:4.6 - Keep visible authority outside the result
 
-A visible artifact, such as an attestation or dashboard tile, contributes to assurance only through a claim and basis relation used by the argument. Establish whether the artifact supplies a cue, source, evidence item, or representation for that use.
-
-If the question concerns only a status, gate decision, permission, warning, or source location, use its pattern and produce no B.3 result.
+What does the recipient have in hand? A dashboard tile or attestation may point to a source, supply evidence or display another party’s decision. For a question confined to that status, decision, permission, warning or source use its own pattern (§6.2).
 
 For a question about past reliance, identify the result available to the decision maker at the time and the grounds used for that decision. A decision record can establish reliance directly. If asked whether that result changed the choice, establish what would have happened without it. A binding rule can establish what would have been permitted or required without that result. To infer what the decision maker would actually have chosen, establish that the rule controlled the choice under those conditions or use other causal grounds under C.28. A result can have been considered even if the same choice was already warranted.
 
@@ -164,9 +150,7 @@ If an assurance claim is current, cite the item only for the property it establi
 
 #### B.3:4.7 - Leave domain obligations with their patterns
 
-B.3 evaluates an assurance claim. It does not define safety duties, access rules, responsibility, affected-party disclosure, contest, redress, the status of an affected party, resource allocation, release authority, or controlled action. Cite each applicable rule as a premise or limitation.
-
-When a domain rule says a consequential use requires an assurance claim, state that claim and then apply B.3. When the rule requires a decision, permission, review, contest route, or redress relation instead, use that result. A display that affects behavior does not by itself open B.3.
+Cite each governing rule as a premise or limitation. If it requires assurance, state the claim and assess it here. For a decision, permission, disclosure, contest, redress or allocation apply the governing rule. §7 identifies other duties that remain with their domains.
 
 #### B.3:4.8 - Preserve time, currentness, and design/run distinctions
 
@@ -179,6 +163,10 @@ An argument about a design can establish what follows if its assumptions hold. E
 When an assurance argument depends on a causal-use claim, consume the `C.28` result and its stated supported and unsupported uses. B.3 does not re-run causal identification. An unsupported causal-use result narrows, blocks, or leaves the assurance claim unresolved; it does not become a low universal reliability coordinate.
 
 When Method composition, fallback, selection or family organization matters to the assurance argument, first use B.1.5, G.5 or the predicate for the relied-on fact.
+
+**Which descendants does a failure rule out?** Find a requirement each must meet and an input on which the parent violates it. Check the actual input and conditions, the observed answer and the source of the required answer. Who chose the test, who produced each answer, who compared them and who used the finding? For instance, a service that copies the running program’s answer into the test can make the comparison pass even at a wrong boundary. A reviewer with that input, the raw answer and the requirement can still detect the error. A list of discrepancies can hide it.
+
+For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, start with a set of parts whose retention from one parent proves failure. Can you change one of those parts without reintroducing an established failure? Add further grounds as you encounter them. With pairwise restrictions, C.40 §4.11.2 shows how to escape all these proofs with the available edits or establish that we cannot. The child still needs grounds for acceptance.
 
 Use A.22 only when a separately selected organization changes the assurance question; then recover its selection basis and all four identity discriminators. MethodRelationStructure is a local designator for that selected structure, not a universal kind or a required record for every composition claim.
 

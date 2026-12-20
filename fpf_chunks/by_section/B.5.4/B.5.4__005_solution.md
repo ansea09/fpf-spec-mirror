@@ -6,12 +6,12 @@ section_id: "B.5.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:4 — Solution"
-line_start: 54646
-line_end: 54658
+line_start: 54012
+line_end: 54022
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -29,7 +29,5 @@ keywords:
 5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
 6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
 
-The result can be an interpreted sketch and a next action. Record the reasoning when another participant or later use needs to recover it.
-
-To judge what a reader can do, recover which choice the work left to them. A reader given a concept can still identify the participants, establish the correspondence and derive a consequence. For a claim about choosing the concept, look for work in which the reader made that choice with the assistance allowed in practice. An earlier attempt can supply it. If transfer to different conditions is claimed, use evidence that covers the relevant change.
+An interpreted sketch and a next action can suffice. Record the reasoning when someone will need it. If a later change is in scope, ask which different grounds could produce the same sketch. Keep those whose difference can change the next answer (§5.2). Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
 

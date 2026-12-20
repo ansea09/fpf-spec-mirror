@@ -6,12 +6,12 @@ section_id: "C.2.3:14"
 section_title: "Assessing formality in practice"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__015_assessing-formality-in-practice.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:14 — Assessing formality in practice"
-line_start: 57659
-line_end: 57684
+line_start: 56947
+line_end: 56972
 dependencies:
   - "A.16"
   - "A.18"
@@ -55,7 +55,7 @@ For repeated comparisons, use the same property meanings and conditions for ever
 
 - Replace unstable terms with explicit definitions and consistent references when interpretation is blocked.
 - State a necessary acceptance condition as a predicate with its types, applicable units and meaning when it must be evaluated or reasoned about.
-- Supply operational semantics when the result must be computed.
+- For a computation, give the procedure and establish that the input representation supports its operations and stopping test (C.29.2 §4.5).
 - State the relations and obligations joining formal subsystems when the whole must be analysed.
 - Express the missing derivation when the result depends on a conclusion from premises, then obtain the checking evidence required for that use.
 

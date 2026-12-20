@@ -6,12 +6,12 @@ section_id: "C.39.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:4 — Solution"
-line_start: 93297
-line_end: 93337
+line_start: 92904
+line_end: 92944
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

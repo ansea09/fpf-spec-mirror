@@ -6,12 +6,12 @@ section_id: "B.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:4 — Solution"
-line_start: 48090
-line_end: 48149
+line_start: 47580
+line_end: 47626
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,28 +68,15 @@ Begin by testing whether the facts are already explained under an applicable sub
 
 Perform B.2:4.2's ordinary existing-whole comparison for the named receiving claim or use and the established whole's identity rule. Distinguish a supported explanation, established insufficiency, and an unresolved comparison. Materialize its optional `ExistingWholeExplanationResult` only when another use must inspect or cite the outcome. If no prior holon has been established, use B.2:4's first-constitution or recognition return to A.1 and the applicable subject pattern.
 
-Subject-pattern explanations that often stop B.2.4 include:
+**Who gained the ability to revise a method?** A supplier may have changed both the service and what the team may do with it. Compare the two services under the same permissions, then vary the permissions on one service. Keep the task, time and other help comparable. Include only feasible comparisons. If the old service could have delivered under the new terms, access alone may explain the gain. If the two changes are inseparable, qualify the gain for the arrangement you can establish.
 
-- better measurement or benchmark normalization;
-- improved component capability;
-- corrected function-like wording;
-- a clearer method relation or method family selection;
-- a new method description without corresponding in-life capability or work facts;
-- better work coordination inside the same whole;
-- module allocation repair;
-- architecture-view or transformation-flow-structure repair;
-- better evidence, measurement, or source currentness for an unchanged world-side claim.
+Who diagnosed the failure, chose the revision and put it to work? To test the team's choice, retain the evidence without giving away the supplier's answer (A.2.2:2.1). To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing the next requirement, use C.40:4.2.3.
 
-If one of these explanations is sufficient for the receiving use, retain the existing whole and finish B.2.4. Use the subject pattern for any remaining question. The same performance records may leave it open whether the holder could repeat that result when support is unavailable. Conversely, a binding provision for support and a suitable operating arrangement can establish a conditional ability before the next performance. Use the applicable identity criterion if the conclusion also names a continuing holder.
+If the same holder with a different allocation or better coordination suffices, finish the comparison here. Better measurement, a clearer account of the flow or a new MethodDescription may even leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. A promise without that help needs its own grounds.
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 
-Use B.2 when subject-pattern explanations leave a consequential question about whether the existing whole can carry the subject claim. The comparison can retain that whole, establish the need to test a proposed new whole, or remain unresolved. Examples:
-
-- a production cell has a capability envelope, obtaining coordination and functioning relations, a selected in-life transformation-flow structure, and external commitments that cannot be explained by individual machines or the old aggregate;
-- a service platform has an obtaining functioning relation and external commitments that cannot be assigned to one service or module;
-- coordination and work facts concerning a team, a toolchain, and the enacted Methods from a method family make a result-system candidate live; or
-- a candidate episteme has constitution and explanatory-use facts that leave an episteme whole-reidentification question.
+Which necessary contribution cannot be obtained while preserving the existing whole? For example, an operating cell may need coordination and external commitments beyond what the old aggregate can provide. A platform can have commitments that no one service can carry. For a team and its toolchain, trace who can change the enacted Methods. For a theory, test what its interpreted claims can explain.
 
 Use B.2 for the remaining comparison and, when required, the test of a candidate new whole. When needed, preserve the comparison in its optional result episteme or an established new whole in its reidentification record.
 

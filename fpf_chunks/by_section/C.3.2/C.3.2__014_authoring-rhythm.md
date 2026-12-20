@@ -6,12 +6,12 @@ section_id: "C.3.2:12"
 section_title: "Authoring Rhythm"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__014_authoring-rhythm.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:12 — Authoring Rhythm"
-line_start: 60028
-line_end: 60037
+line_start: 59309
+line_end: 59318
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -34,6 +34,6 @@ keywords:
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration.
 5. For an admissible request, return `true`, `false`, or `unknown` without folding in the guard decision.
-6. Create an extension only for a named set-consuming use.
+6. Create an extension only for a named set-consuming use. Does it cover what the recipient must find (§7)?
 7. If a separate assertion is required, give its C.2.1 episteme the EntityOfConcern, content, scope, support use, and edition.
 

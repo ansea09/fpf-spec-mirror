@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__008_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:4 — Solution"
-line_start: 38863
-line_end: 39044
+line_start: 38847
+line_end: 39013
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -44,22 +44,7 @@ Declare the source set, both space uses and the source-to-outcome relation with 
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.1 - Substrate declaration and related work
 
-Use this pattern to declare:
-
-- the source set, or composition of source sets, used by the search or comparison;
-- the recoverable source-set identity when the family name alone would be ambiguous;
-- the search-side reference to one declared `A.19` `CharacteristicSpace`;
-- the outcome-side reference to one declared `A.19` `CharacteristicSpace`;
-- the `SpaceRefRelationKind` over those two ref positions;
-- the source-to-outcome relation;
-- and the distortion, uncertainty, or error posture for that relation.
-
-Do not use this pattern to declare:
-
-- `A.19` space typing itself;
-- selector outcome publication, shortlist identity, or shipping closure;
-- live pool policy or enactment planning;
-- or optional interpretive-view families that interpret or reorganize an already-declared substrate.
+Recover the source, spaces and relation under §4.2. Use §0 to distinguish this work from declaring a space, interpreting the relation, choosing what to keep or publishing the selection.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:4.2 - Minimal declaration
 

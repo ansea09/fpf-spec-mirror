@@ -6,12 +6,12 @@ section_id: "C.2.6:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:2 — Problem"
-line_start: 58507
-line_end: 58509
+line_start: 57769
+line_end: 57771
 dependencies:
   - "A.10"
   - "A.16"
@@ -43,5 +43,5 @@ keywords:
 ---
 
 ### C.2.6:2 - Problem
-A common label can conceal the particular relation on which a use depends. Knowing that a reading was computed from a trace establishes its provenance; using that trace as evidence for a claim also requires the relevant observation and target claim to match. Publishing the reading in a document supplies access to its expression. A separate interaction may make the reading available for an operator's next check.
+Deriving a reading from a trace establishes provenance. To use it as evidence match the observation to the target claim. A document can carry the reading. Who can obtain it and use it at the next check?
 

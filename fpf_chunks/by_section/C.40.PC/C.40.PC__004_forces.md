@@ -6,12 +6,12 @@ section_id: "C.40.PC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__004_forces.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:3 — Forces"
-line_start: 96647
-line_end: 96657
+line_start: 96574
+line_end: 96584
 dependencies:
   - "A.15.9"
   - "A.2.3"

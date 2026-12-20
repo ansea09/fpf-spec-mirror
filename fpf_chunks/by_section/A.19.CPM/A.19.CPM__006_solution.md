@@ -6,12 +6,12 @@ section_id: "A.19.CPM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:4 — Solution"
-line_start: 42109
-line_end: 42265
+line_start: 41868
+line_end: 42011
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,20 +25,9 @@ keywords:
 
 ### A.19.CPM:4 - Solution
 
-CPM is an A.6.1 U.Mechanism declaration whose core commitments are:
+Choose the pair and identify the proposed use. Resolve the profile positions, scales and any needed mappings. Check whether the declared comparison is admissible. Preserve the distinctions the rule establishes even if the next task calls for only one candidate (§4.2).
 
-* **Comparator admissibility is declared and gated** (`CG-Spec.ComparatorSet`, and `CG-Spec.SCP` when numeric operations are involved; scale admissibility via CSLC).
-* **Results are set‑valued relation or poset tokens**; partial orders remain partial; no silent scalarization or totalization.
-* **Admissibility is tri‑state and fail‑closed** on missing admissibility and evidence; unknown never coerces into a fabricated outcome.
-* **Comparison remains distinct from selection**; CPM produces relation outcomes; `SelectorMechanism` consumes them.
-
-This pattern defines:
-1. a **stable mechanism boundary** for admissible comparison: `Compare(...) → ComparisonResultSlot` plus a tri‑state `CompareEligibility` guard;
-2. a **stable SlotKind field set** (by suite lexicon tokens) that downstream selection and Part‑G wiring can rely on without SlotKind drift;
-3. an **admissibility and evidence responsibility split**: admissibility is gated by `CG-Spec` (and CSLC), while admission and comparability relations are cited from `CN-Spec`;
-4. a minimal **replay basis**: the identified `Compare` or `CompareEligibility` application, its bound arguments and returned value or explicit absence, with an A.10 evidence-provenance path when the receiving reliance requires it;
-5. **planned and actual use:** on a P2W path an A.15.2 plan selects editions and policies; A.15.3 typed filling applies to independently declared receiving positions. Actual arguments and results belong to the comparison application; a dated U.Work claim is independently governed;
-6. a **comparison-use boundary**: claim scope, selected A.2.6 context slices, optional A.19 predicate, reference plane, and evaluation window are occurrence bindings, not generic context, comparator content, output fields, or an optional model-use structure.
+Use the CHR SlotKind lexicon for `Compare` and `CompareEligibility`. Bind actual arguments and results on their respective applications (§4.1). For planned use, an A.15.2 baseline selects comparator editions and policy ids. Apply A.15.3 and SlotFillingsPlanItem only to independently declared receiving positions (A.19.CHR §4.7.2).
 
 #### A.19.CPM:4.1 - Operation declaration (normative)
 
@@ -174,9 +163,7 @@ For example, an admitted Pareto comparison takes supplier A with cost 10 and qua
 
 #### A.19.CPM:4.2 - Interpretation notes — informative
 
-* **The output is a value, not a replay container.** The by-value set bound to `ComparisonResultSlot` contains relation or poset tokens only. Comparator, scope, predicate, plane, window, eligibility, evidence use, provenance, and currentness remain separate bindings or relations.
-* **Set-valued output is the default.** “Set‑valued” means CPM preserves incomparability, ties, and partiality as first‑class outcomes; it does not authorize silent post‑processing into a scalar or a single winner.
-* **Total orders are allowed only if declared by the comparator.** If a `ComparatorSpec` defines a total order, CPM still outputs a (singleton) set of relation tokens; the totalization is a property of the declared comparator, not an implicit kernel default.
-* **Normalization is not smuggled into comparison.** If `CN‑Spec.comparability` declares normalization‑based invariants for comparison, that dependence must be represented explicitly via the suite protocol and, where needed, Uses contours (CPM consumes admitted profiles; it does not silently normalize them).
-* **Thresholds and tie-breakers are never kernel constants.** If thresholds exist, they belong to explicit policies or specs such as `ComparatorSpec` and `AcceptanceClauses`. Keep their editions and effective use recoverable from the comparison application for replay.
+With a declared total order the answer can be a singleton set. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
+
+**Did they tie?** For a preorder ask in both directions, “Is this one at least as good as the other?” If both hold, the options tie under that rule. If both are false, the options are incomparable. If exactly one holds, it establishes a strict preference. Missing evidence may leave the answer open. If neither strictly dominates, a preorder alone allows a tie or incomparability. Under a total preorder that same finding establishes a tie.
 

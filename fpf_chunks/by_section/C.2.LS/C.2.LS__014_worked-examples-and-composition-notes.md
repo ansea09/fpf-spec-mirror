@@ -6,12 +6,12 @@ section_id: "C.2.LS:13"
 section_title: "Worked Examples and Composition Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__014_worked-examples-and-composition-notes.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:13 — Worked Examples and Composition Notes"
-line_start: 57911
-line_end: 57958
+line_start: 57182
+line_end: 57231
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -51,7 +51,7 @@ In this constructed case, the console publishes `Pump-alert-21` for an operator 
 
 For this comparison, the three candidates have these stated implications:
 
-| Candidate | Distinguishing implication in this case |
+| Candidate | What must hold if this explanation applies |
 |---|---|
 | Sensor bias | An accepted independent reference gauge would read at least 90 kPa despite the indicated 70 kPa. |
 | Low supply | The reference gauge would read below 90 kPa and the upstream pressure below 80 kPa. |
@@ -71,7 +71,11 @@ The profile states:
 
 **Changed condition.** Suppose an accepted reference-gauge reading for the same sample t21 becomes available: 72 kPa. Under the stated case implications it excludes sensor bias, while low supply and an open bypass remain live. The meaningful reduction from three candidates to two supports `CD2`; it selects neither remaining route. The updated diagnostic question still has its complete expression, and the pressure vocabulary, alarm predicate, indicator code, and operator-loop connection are unchanged. Apply the receiving pattern's own conditions when choosing the next question, check, or endpoint use.
 
-The alert has a complete question and still-open diagnostic alternatives. Its code factors and operator-loop connection answer different questions; no one facet replaces the others.
+**Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
+
+If the limit rises to 95 instead, every old alert qualifies. Which other samples would have triggered it? Suppose an unlogged sample could have read either 91 or 96. Even exact readings in an alerts-only log leave that difference invisible. Seek a trace before filtering. To try the new rule on future samples, arrange access there before the next run (C.40 §4.2). Read each code under the rule then in force. Recheck what it communicates after a rule change.
+
+Back in your own work, trace the first choice that could have kept a needed case out of view. Who can change it and test the new version? Can the person or system choosing the next check also change what gets recorded?
 
 #### C.2.LS:13.2 - Research cue before lexical repair
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
@@ -84,9 +88,7 @@ For the formality comparison, ask whether each note gives an explicit threshold 
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
-In :13.1, the facet definitions and record form remain available after the reference-gauge reading arrives. The closure assessment changes from `CD1` to `CD2`; retain the assessed alert edition and the new grounds in the updated assessment. This is reuse of the facet selection with changed claim content, not reuse of the earlier closure reading.
+After the reference reading in §13.1 the facet selection and form still apply. Keep the alert edition and cite the new grounds for CD2 in the revised assessment.
 
-Consider two uses of that assessment. A diagnostic meeting needs an explicit question and contrasting explanations. The `AE4` reading meets that condition. A dispatcher asks which check the operator chose next. At `CD2`, low supply and an open bypass are both still possible. If the protocol prescribes a check of upstream pressure, it establishes what the operator was required to do. A record of the operator’s choice can answer the dispatcher. Without evidence for that choice, it remains open.
-
-The same facet readings can therefore support the diagnostic meeting while leaving the dispatcher’s question open. Cite the common readings once if both accounts use them. The receiving purpose determines which additional grounds matter.
+A diagnostic meeting needs the explicit question and contrasts supplied at AE4. A dispatcher asks which check the operator chose. CD2 still allows low supply and an open bypass. A protocol prescribing an upstream measurement tells us what was required. Look for evidence of the choice. Without it the dispatcher's question remains open.
 

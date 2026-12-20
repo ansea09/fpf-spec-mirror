@@ -6,12 +6,12 @@ section_id: "C.3.A:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:intro — Intro"
-line_start: 60676
-line_end: 60696
+line_start: 59960
+line_end: 59980
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -33,7 +33,7 @@ keywords:
 
 ## C.3.A - Typed Guard Macros for Kinds + USM (Annex)
 
-> **Summary.** These guard macros combine C.3 declaration compatibility, C.3.2 judgment for candidate-bearing use, RoleMask and KindBridge declarations/relations, and A.2.6 Scope without collapsing them. A claim quantified over a kind can be checked at declaration level; applying that claim or a capability to one candidate additionally requires an admissibility check and, for an admissible request, `J(candidate, kind, signatureEdition, slice)`. `true`, `false`, and `unknown` remain classification values, while allow/refuse remains a separate guard disposition. KindAT never appears in a guard.
+> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which check did the refusal prevent (§7)?
 
 **Normativity:** Normative for macro obligations, evaluation order, three-valued/fail-closed discipline, and the conformance checklist; informative for decision trees, examples, and implementation-like skeletons.
 
@@ -45,10 +45,10 @@ keywords:
 
 - **A.2.6 USM:** `U.ContextSlice`, Claim/Work scope, `Gamma_time`, scope bridges, and SpanUnion.
 - **C.3/C.3.1:** local kinds and obtaining `U.SubkindOf` relations.
-- **C.3.2:** `KindSignature` declaration epistemes, candidate/slice admissibility, `J(candidate, kind, signatureEdition, slice)`, `true`/`false`/`unknown`, and optional extension representations.
-- **C.3.3:** obtaining `KindBridge` relations and separate bridge-assertion epistemes carrying loss, evidence, definedness, admitted use, and any `CL^k` required by the consumed assurance or calibration account.
-- **C.3.4:** `KindUseAdaptationDeclaration`, `KindUseAdaptationCorrespondenceDeclaration`, and `J_kindUse`. This annex abbreviates them as `RoleMask`, `MaskAdapter`, and `J_mask`, respectively; `roleMaskEdition` names the adaptation-declaration edition. Thus `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, slice)` retains C.3.4's five inputs.
-- **C.3.5:** KindAT as an editorial facet forbidden in guards.
+- **C.3.2:** `KindSignature`, admissibility and the four-input judgment.
+- **C.3.3:** the directional `KindBridge`, its separate assertion and any justified `CL^k` consequence.
+- **C.3.4:** here `RoleMask`, `MaskAdapter` and `J_mask` abbreviate `KindUseAdaptationDeclaration`, `KindUseAdaptationCorrespondenceDeclaration` and `J_kindUse`. The five inputs are candidate, kind, signature edition, adaptation edition (`roleMaskEdition`) and slice.
+- **C.3.5:** KindAT is a planning facet, never used in guards.
 - **C.2.2/C.2.3 and Part B:** F–G–R, formality on the owning episteme, bridge consequences, and scope congruence.
 - **A.15/A.15.1:** the separation of capability, plan, actual Work occurrence, and every episteme about it.
 

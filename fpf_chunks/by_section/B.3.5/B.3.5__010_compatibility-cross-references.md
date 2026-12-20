@@ -6,12 +6,12 @@ section_id: "B.3.5:8"
 section_title: "Compatibility & cross‑references"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__010_compatibility-cross-references.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:8 — Compatibility & cross‑references"
-line_start: 49306
-line_end: 49311
+line_start: 48712
+line_end: 48717
 dependencies:
   - "B.3"
   - "C.13"
@@ -22,6 +22,6 @@ keywords:
 ### B.3.5:8 - Compatibility & cross‑references
 
 * **B.3 and the proof or mathematical pattern.** CT2R-LOG makes the relied-on construction or support account inspectable; B.3 judges its contribution to the assurance claim. State the logic and proof basis when a formal conclusion is used.
-* **B.3.3 (Assurance subtypes and levels).** The declared `validationMode` and `tv:groundedBy` account contribute only what they establish for the receiving assurance claim. They do not compute a universal L0–L2 progression; a published level requires an applicable justified profile.
+* **B.3.3 (Assurance subtypes and levels).** Assess what the cited grounds establish. To endorse an assurance level, justify the profile and show how the evidence meets its criteria. Reporting a past assignment requires its own grounds.
 * **B.3.4 (Evidence ageing and currentness).** A relation assertion, its construction-trace episteme, and the warrants or evidence used for it retain their own editions and currentness. `validationMode=axiomatic` does not freeze a trace or make described world-side facts timeless; changed participants, relations, rules, or identity conditions require reinspection.
 

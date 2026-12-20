@@ -6,12 +6,12 @@ section_id: "C.2.3:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 57566
-line_end: 57576
+line_start: 56854
+line_end: 56864
 dependencies:
   - "A.16"
   - "A.18"

@@ -6,12 +6,12 @@ section_id: "B.2.4:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:5 — Archetypal Grounding (Worked Cases)"
-line_start: 48150
-line_end: 48171
+line_start: 47627
+line_end: 47644
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,15 +39,11 @@ keywords:
 
 #### B.2.4:5.1 - Production Cell Capability
 
-A milling machine, robot arm, fixture, and inspection station can remain a collection of assets even when a scheduling rule for their use is available. A proposed production-cell whole becomes current for B.2's comparison when the capability, functioning, coordination and transformation-flow facts leave a consequential question about retaining or reidentifying the existing whole. Cell-level cycle time and tolerance measurements may support the claim; they do not create the candidate or those facts.
-
-Use A.6.F for unresolved function-like wording, A.3.4 for transformations, E.18 for transformation-flow structure and C.30.TFS-REL for its bounded architecture use, A.15.1 for performed work, C.16 for cycle-time and tolerance characteristics, and B.2 when those facts leave a consequential question about retaining or reidentifying the cell whole.
+A milling machine, robot arm, fixture, and inspection station can remain a collection of assets even when a scheduling rule for their use is available. A proposed production-cell whole becomes current for B.2's comparison when the capability, functioning, coordination and transformation-flow facts leave a consequential question about retaining or reidentifying the existing whole. Cell-level cycle time and tolerance measurements may support the claim; they do not create the candidate or those facts. Use :4.2 for the flow, performed work and measurements.
 
 #### B.2.4:5.2 - CI/CD Capability
 
-A team may have methods for coding, testing, and releasing. That does not by itself create a new whole. Use the Method and Work patterns for the method relations and performed release work.
-
-B.2.4 becomes current when capability, coordination, commitment, and work facts raise a consequential question about whether the existing team or platform carries the receiving claim. Evidence may support that claim; an automated delivery label or score does not decide the ontology.
+A team may have methods for coding, testing, and releasing. Has the team acquired the means of testing a new release? Who decides which tests to run? A provider may still choose them. A release score alone cannot settle either question. Apply :4.3 before proposing a new whole.
 
 Suppose each of two teams can obtain a whole shift on a shared test bench when the other team is idle. One release yesterday establishes a performance. To decide whether both can be promised a release on the same shift, recover the test each release requires and the bench time they can use together. Suppose each release requires a separate test occupying the bench’s sole fixture for the entire shift. The fixture cannot hold both specimens at once, so these tests cannot support both releases on this shift. A two-channel bench capable of running the two tests concurrently would remove that particular conflict. If one test is valid for both releases and the teams may use the same result, that part of the promise can be met in one shift. Determine separately whether the other conditions for both releases hold. The decision can turn on the Method and the rights to use the result while both teams retain their identities.
 

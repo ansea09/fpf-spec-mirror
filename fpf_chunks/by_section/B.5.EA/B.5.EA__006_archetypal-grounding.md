@@ -6,12 +6,12 @@ section_id: "B.5.EA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:5 — Archetypal Grounding"
-line_start: 50494
-line_end: 50533
+line_start: 49884
+line_end: 49925
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -41,11 +41,13 @@ The designer's request to explain what “no room” meant can end with that dis
 
 #### B.5.EA:5.2 - A teacher's “they do not understand”
 
-A teacher can repeat this judgement but cannot identify the missing contribution. The listener asks for the moment when it became noticeable. The teacher recalls that learners waited for the name of a method, then carried out its steps correctly.
+A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. “What would help them choose?” Then the teacher remembers that only those who began immediately had a diagram.
 
-The next formulation distinguishes selecting a method from executing it when named. It makes a different teaching question possible: what in a situation should help the learner choose?
+Suppose the class was revising the two-session allocation in C.39.RO:5.2. A and C shared one session, B and D the other. The new conflict AC means that A and C have to be apart. What work did the diagram do? If it supplied conflicts missing from the assignment, make those facts available to everyone. If it also outlined which activities had to move together, someone had already worked that out for the learners.
 
-If the teacher later notices that the waiting learners lacked a diagram supplied to the others, the interpretation changes again. Unequal access to a representation may explain this episode. The original distinction remains useful, but the episode no longer supports the same capability judgement.
+To teach that step, keep the allocation and new conflict AC fixed. Compare what follows with and without BC among the original conflicts. With AB and CD alone we can exchange C and D. With BC too, both A and C must be opposite B, whichever session B gets. They cannot be apart. A learner trying allocations one by one can learn to derive what a whole family must preserve. Someone already doing that may need only the missing facts.
+
+On a different job supply the conflicts and the usual aids. If the learner must discover which activities are linked, leave that grouping open. Finding it under those conditions can show transfer. It cannot tell us who first noticed it in class.
 
 #### B.5.EA:5.3 - A familiar gesture points beyond the available term
 

@@ -6,12 +6,12 @@ section_id: "A.15.9:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__008_conformance-and-practical-checks.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:7 — Conformance and practical checks"
-line_start: 35397
-line_end: 35415
+line_start: 35426
+line_end: 35444
 dependencies:
   - "A.10"
   - "A.13"
@@ -35,16 +35,16 @@ keywords:
 
 A use conforms only when the checks needed by its claimed result pass:
 
-1. A reader can identify the recipient, the work or decision and the contribution it requires. When that contribution can have its intended effect only together with another result, the account explains the relevant condition.
-2. An adequate result is used where available and permitted. For an independent judgement, the assessor receives only the material permitted before that judgement. For a claim of independent Method choice, establish which choices the material supplied and which the assessor made. A further discretionary inquiry has a reason that warrants its cost.
-3. The first result gives the useful supported answer and its material limit or blocker. For an outstanding commitment, the request covers the contribution owed. A discretionary request is justified by its obtainable value against the whole acquisition burden under `C.11.DUA`.
+1. The recipient, receiving work or decision and required contribution are clear, including any condition on their joint use with other results.
+2. Use adequate permitted results. For an independent Method choice or judgement, establish what the assessor actually received before each, whether it was permitted and what they chose or concluded.
+3. Return the supported answer and material limit or blocker. Arrange work still due. Justify discretionary inquiry by its obtainable value and full burden (C.11.DUA).
 4. Subject, configuration or situation, interval, assumptions, intended use, and non-use boundary are present at the grain that can change the answer.
 5. The supplier uses the applicable Method and evidence standards. Any recommendation, binding decision or further action falls within the powers actually assigned to the supplier or client.
 6. Request, WorkPlan, assignment, communicative Work, dated Work, result, evidence, delivery, acceptance, reliance, authority, and receiving decision are not collapsed.
 7. A performer, capability, assignment, authority, or Work claim appears only when its basis is current. Performer recovery follows `A.13`, independent Work admission follows `A.15.1`, and `F.6` applies after that admission when the receiving claim requires assignment-bound attribution.
 8. `A.10` governs evidence, provenance, currentness, and bounded reliance rather than being copied here.
 9. A supported result, bounded objection, and blocker are all usable returns; an approval-looking label cannot erase a blocker.
-10. The reopen condition names the smallest changed fact that can alter this use, not a ritual periodic review.
+10. Identify the smallest change or combination of changes that could require reconsideration. Check omissions against the original range. Which substitutes could disappear together?
 
 **Recognition check.** Give a reader a request that mentions only a department, document, approval or tool. Can the reader establish what the result will be used for or identify what is still missing? Let the reader consult the relevant records. Keep the available answer, likely benefit and cost the same across two cases. In one the agreement requires a new examination. In the other a further inquiry is optional. Can the reader tell who may decide, what remains due and whether the optional inquiry is worthwhile? To observe independent recognition, leave the reader to discover the difference from the records before you point it out.
 

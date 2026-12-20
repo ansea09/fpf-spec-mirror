@@ -6,12 +6,12 @@ section_id: "A.15.10:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:2 — Problem"
-line_start: 35470
-line_end: 35477
+line_start: 35499
+line_end: 35504
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -31,7 +31,5 @@ keywords:
 
 A bookmark can retain the paragraph while losing the question that made it worth reading. A task list can retain the next item while losing the rule for completing it. A colleague can receive a conclusion without the condition that limits its use.
 
-Consequently, a practitioner may restart everything, repeat finished work or continue a different task. Requiring a detailed account at every pause creates another failure: preparation and record keeping consume more effort than the interruption would have cost.
-
-The practical question is how to retain or recover enough meaning to continue the work, without turning every switch of attention into a reporting procedure.
+Restarting can waste work. Picking up the next item can advance a different task. How little preparation will suffice to avoid both losses? A detailed account at every pause can cost more than the interruption.
 

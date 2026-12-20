@@ -6,12 +6,12 @@ section_id: "C.2.7:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:intro — Intro"
-line_start: 58685
-line_end: 58698
+line_start: 57947
+line_end: 57960
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -22,6 +22,7 @@ dependencies:
   - "B.5.2.0"
   - "C.2.2a"
   - "C.2.6"
+  - "C.2.8"
   - "C.2.LS"
   - "F.9"
   - "F.9.1"
@@ -42,9 +43,9 @@ keywords:
 
 **Plain-name.** Language-state representation-factor bundle.
 
-**Use this pattern when.** Use C.2.7 when a comparison or use depends on how an episteme is represented: the distribution of its code, its sparsity or its symbolic structure. Identify the representation and the units being assessed. An ordinary description can suffice when the receiving use needs no factor-bundle claim.
+**Use this when** choosing a code, comparing representations or deciding what a recipient must be able to read. Identify the representation and its units. Describe them directly if that suffices.
 
-**What goes wrong if missed.** One representation label such as `symbolic`, `distributed`, or `encoding basis` starts doing too much work: it hides articulation, closure, source or use conditions, Bridge loss, or comparison assumptions.
+**What goes wrong if missed.** Two codes with the same fraction of units active can call for very different observations. A label such as “symbolic” can conceal a missing interpretation.
 
-**What this buys.** A comparison of representation factors on explicit bases, while keeping articulation, closure and source or use claims independently grounded.
+**What this buys.** Find which units carry the distinction a recipient needs, even when the rule for acting on it will be chosen later (§4.1.2).
 

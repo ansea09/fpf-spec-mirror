@@ -6,12 +6,12 @@ section_id: "B.5.RA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:4 — Solution"
-line_start: 51833
-line_end: 51960
+line_start: 51226
+line_end: 51347
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.RA:4 - Solution
 
-Recover the reasoning at both the level of its main contributions and the transitions needed for the next use. Move between these levels when a local step changes your understanding of the whole argument.
+Recover the main reason and the steps that let you use it. Return to the whole argument when a local step changes your understanding of it.
 
 #### B.5.RA:4.1 - State the use and read the claim
 
@@ -37,11 +37,7 @@ Locate the source's definitions when a word or symbol admits different readings 
 
 #### B.5.RA:4.2 - Recover the main reason
 
-Read for the difficulty the argument overcomes and the contribution that overcomes it. Ask why a construction, lemma, decomposition or comparison appears where it does.
-
-Express the main reason in a short explanation: what is established first, what that makes possible, and how the remaining step reaches the conclusion. This may involve a reduction to an easier problem, an invariant, an exhaustive case distinction or another subject method. Use the method present in the source.
-
-The first explanation is an interpretation. Check it against the decisive steps. If it cannot explain why those steps are needed, revise it rather than retaining an attractive summary unrelated to the argument.
+What difficulty does the construction, lemma or comparison overcome? Explain what the author establishes first, what this makes possible and how it leads to the conclusion. Look for the method actually used, such as reduction to an easier problem, an invariant or an exhaustive division into cases. Reconsider your reading if it cannot account for a decisive step.
 
 #### B.5.RA:4.3 - Recover the dependencies of the conclusion
 
@@ -51,9 +47,11 @@ Keep jointly needed premises together. Preserve a sufficient alternative as a se
 
 Read a claim about a whole back onto its subject. Which parts have to work together for the conclusion to follow? Could each fact cited about a part remain true while a different arrangement changes the answer? Recover the ground for the connection that matters. In :5.2 three intact copies can share an unavailable key. The inventory can answer a question about the number of copies while leaving recovery of the drawing open.
 
-Distinguish a premise supplied for the argument, a result established earlier and a temporary assumption used inside a subargument. Recover the point at which a temporary assumption is discharged and what then follows. If this logical form is unfamiliar, obtain the relevant explanation before treating the subargument's assumption as an established fact.
+Distinguish a supplied premise, an earlier result and a temporary assumption. Recover where the argument discharges the assumption and what follows then. If this reasoning is unfamiliar, obtain an explanation before using the assumption as a fact.
 
-Use established results at the level needed for the task. If the question concerns what a lemma permits, its statement and conditions may suffice. If the question concerns how to alter the lemma's proof, recover its internal reasoning.
+**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Hold the requirements fixed and try a different construction. To show a choice is forced, start from what **every** successful construction must achieve. For example, when the required result just attains a bound, find exactly when equality can hold. Which changes would make the bound unattainable? Can you use the remaining freedom to generate alternatives (§5.1)?
+
+A lemma's statement and conditions may suffice to apply it. To change the proof, recover its internal reasoning.
 
 #### B.5.RA:4.4 - Explain the transition that is missing
 
@@ -141,13 +139,9 @@ Learning to do this reliably can require practice with feedback; a completed map
 
 #### B.5.RA:4.5 - Use the recovered reasoning and stop at a useful result
 
-Perform the use named in :4.1. Apply the result under its conditions, explain the decisive step, identify a consequential criticism, or name what must be recovered before the use is possible.
+Perform the intended use. Apply the result, explain the decisive step, raise a consequential objection or locate the missing premise and show how it limits the conclusion. Another sufficient argument can settle the question while that premise remains open.
 
-Make the conclusion no stronger than the recovered reasoning supports. If recovering the argument reveals an open premise, state its effect on the intended use. When several sufficient arguments are available, an unresolved branch may be bypassed through a branch whose premises and reasoning are adequate.
+When a premise or the question changes, follow the affected dependencies and reuse the grounds that still hold (B.5.RR). Understanding an argument, verifying it and establishing its real-world premises may call for different work. Use C.11.DUA to decide which further inquiry could change the decision.
 
-If a premise or requested conclusion changes, use B.5.RR to follow the affected reasoning and derive what still follows. The recovered dependencies supply the starting point for that work. An unchanged, adequately supported part can be reused.
-
-C.11.DUA governs whether more checking or information is worth obtaining for this decision. Understanding an argument, verifying its correctness and establishing its real-world premises can require different work. Select further work from the unresolved question.
-
-When the work is divided among agents, give the next contributor the premises at the missing transition, the result needed there and the intended use. On return, connect the supplied reasoning to the argument's main reason. Use the explanation or working notation that makes the continuation possible.
+If another agent takes up a missing inference, supply its premises and intended use. On return, try using the inference in the argument. When assessing who found a way to reason, distinguish receiving the data, receiving the decisive comparison already made and using it to draw a further conclusion.
 

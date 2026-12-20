@@ -6,12 +6,12 @@ section_id: "B.4.1:20"
 section_title: "Route Evidence and Discrimination Package"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__017_route-evidence-and-discrimination-package.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:20 — Route Evidence and Discrimination Package"
-line_start: 49958
-line_end: 49973
+line_start: 49350
+line_end: 49365
 dependencies:
   - "A.15"
   - "A.16"
@@ -36,10 +36,10 @@ keywords:
 ### B.4.1:20 - Route Evidence and Discrimination Package
 
 #### B.4.1:20.1 - Evidence-per-route rule
-Each live route in a routed cue set should cite the cue grounds that support it and any further grounds used to keep it live. Where those grounds are not published, complete the route account so readers can assess the support.
+Each live route should cite the cue and other grounds supporting it. Supply any missing grounds so readers can assess them.
 
 #### B.4.1:20.2 - Discriminator publication
-When further information is needed to decide a route's use or selection, name the missing fact or condition and which question it would resolve. Several routes may remain live because they support different needed contributions.
+Name any missing fact and the question it would resolve. For a recurring choice compare two uses that need different responses. Can the next recipient still tell them apart after the proposed change (§13.2)? Check the whole group when several responses may work (§4). If no observation survives, identify where to retain one or who could intervene earlier (B.4 §4.4).
 
 #### B.4.1:20.3 - Multi-route state is not yet a lineage fork
 One routed cue set may keep several candidate routes live without forking lineage. A fork claim requires distinct successor epistemes or project records and the lineage relation under their identity and lineage rules. State the preserved and lost content needed for that claim. Publication availability and any responsibility or authority handoff remain separate claims.

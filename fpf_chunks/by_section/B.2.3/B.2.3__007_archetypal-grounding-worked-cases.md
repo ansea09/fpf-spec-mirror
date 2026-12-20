@@ -6,12 +6,12 @@ section_id: "B.2.3:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47889
-line_end: 47960
+line_start: 47398
+line_end: 47473
 dependencies:
   - "A.1"
   - "A.10"
@@ -94,7 +94,13 @@ Systems use and cite the doctrine, use it in training, and let its claims guide 
 
 #### B.2.3:5.2 - Model Family Becomes Theory
 
-A model family can remain a toolbox. It becomes an episteme-result MHT only if B.2's candidate passes A.1 and one ClaimGraph, EntityOfConcern, and effective ReferenceScheme stand in an obtaining C.2.1 constitution relation. Empirical grounding and explanatory or predictive use are checked through neighboring relations when the receiving use needs them; they are not extra identity constituents.
+A family of models can remain a toolbox. To propose one theory, identify the claims they support together, what they concern and how to interpret them across the models. Apply :4.1. Assess empirical grounding and explanatory or predictive uses separately.
+
+For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
+
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other its filter sees one common input, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
+
+To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 
 If the change is only a new model publication or benchmark score, use the publication, source-use or characteristic pattern for that claim. Use `A.10` when its source-to-use account must be replayable and `C.29` for an unresolved representation-choice, transfer or reliance question.
 
@@ -102,7 +108,5 @@ If the change is only a new model publication or benchmark score, use the public
 
 A set of clauses, examples, and annexes can become a standard episteme only when the candidate passes A.1 and its ClaimGraph, EntityOfConcern, and effective ReferenceScheme satisfy C.2.1 constitution. Recover its terms, references, scope, and conformance claims under that constitution; identify publication forms separately.
 
-The standard is not the committee, the PDF, or the Work of enforcement. The committee may be an acting System. If committee or enforcement Work is claimed, recover each performer through A.13 and admit the Work independently under A.15.1. Add F.6 only if the account consumes precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work intact. If the same finding invalidates an admission premise, apply `CC-B2.3-5`.
-
-The PDF file carries an expression of the standard. A selected publication form supplies the reusable rules that this expression follows.
+The committee may be an acting System. For drafting and enforcement apply `CC-B2.3-5`. The PDF file carries an expression of the standard. A selected publication form supplies the reusable rules that this expression follows.
 

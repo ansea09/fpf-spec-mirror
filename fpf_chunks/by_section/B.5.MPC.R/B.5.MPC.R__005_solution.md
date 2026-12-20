@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:4 — Solution"
-line_start: 51367
-line_end: 51444
+line_start: 50775
+line_end: 50850
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -64,13 +64,15 @@ Keep a common premise visible across different contributions. An analytical calc
 
 #### B.5.MPC.R:4.3 - Locate the incompatibility without guessing its cause
 
-Work a small instance or derive a consequence that distinguishes the competing accounts. If a command is outside the admitted range, its value and range establish that incompatibility. If two physical inputs produce the same represented data but require different answers, exhibit those two inputs and their common representation.
+Derive a consequence that distinguishes the accounts. A value outside the admitted range rules out that command. A value within range can still have the wrong unit or origin (§5.4). Two physical inputs that produce identical data but need different answers expose a limit of inference.
 
-When several explanations remain, compare what each would require you to change. A motion discrepancy might come from calibration, a retained command or an incorrectly interpreted position. Recover an available observation that distinguishes those accounts, or choose a worthwhile further observation through C.11.DUA. An investigation is unnecessary when a sufficient bound or conditional answer settles the decision.
+**Can I use the reason for the ambiguity to design a measurement?** For each answer that matters, work out which readings it could produce. Keep the instrument settings at which conflicting answers cannot give the same reading (§5.2). Allow for error and check what the recipient would actually receive. An instrument may separate the readings and its report merge them again.
+
+If several actions are acceptable, look for one that works throughout each group left open by a report (B.5.MPC:4.3). A sufficient bound can end the inquiry. Otherwise compare the cost of obtaining another observation with what it could change (C.11.DUA).
 
 Account for what the observation does. Identify which processes continue during measurement or debugging, which input remains applied and which state is changed by the probe. Use A.3.3 for the state and C.16 for the measurement relation when that construction is unresolved.
 
-A mathematical account may support several physical interpretations. Compare their additional physical assumptions and the observations or interventions that distinguish them. Retain an unresolved difference when the available observations do not decide it; use the consequences shared by those interpretations when they suffice.
+For instance, a motion discrepancy could arise from calibration, a retained command or the interpretation of position. Which observations or interventions would tell these causes apart? What could you still infer if the causes remain unresolved?
 
 #### B.5.MPC.R:4.4 - Construct the repair that the receiving use needs
 
@@ -90,17 +92,13 @@ Compare the repair with a sufficient alternative. Changing a deadline may be che
 
 Use B.5.RR to derive the affected consequences. Reuse contributions whose conditions and meanings fit; revise each needed use of a changed shared premise.
 
-Compare the repaired contributions on the input or physical case. For a mathematical change, derive the needed property. For numerical work, carry the error relevant to the physical question. For an execution claim, compare the prepared state, operation and interpreted observation with the intended result.
+For a mathematical change, derive the needed property. For numerical work, carry the error relevant to the physical question. For an execution claim, compare the prepared state, operation and interpreted observation with the intended result. A prediction under stated assumptions can settle a design choice. Actual performance requires evidence from the run.
 
-Keep the comparison at the claim's scope. A conditional calculation can establish what a proposed arrangement would do under its assumptions. Actual performance requires the observations and inference appropriate to that use.
-
-If the comparison fails, follow the remaining disagreement. Seek information that can distinguish the alternatives that change the answer. If the means available cannot settle the commissioned question, return the supported result and the remaining gap. A proposed change of question then carries that information to whoever can choose the continuation.
+If the comparison fails, follow the remaining disagreement. Return the supported result and the gap to whoever can choose whether to obtain more information or revise the question.
 
 #### B.5.MPC.R:4.6 - Return the physical consequence and the next useful action
 
 State what can be understood, constructed or changed. Return a usable command, corrected interpretation, realizability bound or a remaining ambiguity with its effect on the receiving decision.
 
-When work is divided, give the next contributor the quantities and conditions at the unresolved connection, the result needed and how it will be used. The receiver must be able to reconnect the supplied contribution to the physical question. A.15.9 helps obtain that contribution.
-
-The repaired reasoning may reveal another worthwhile problem: extending an operating regime, constructing a more informative measurement or developing an operation for a changed class of questions. Carry that possibility into B.5's next inquiry when pursuing it would enable further work.
+When dividing work, identify the quantity, conditions and contribution needed at the failed connection (A.15.9). Who chose the observation, who could change the apparatus and what did the recipient use? If the answer came from a supplier, recover the operation needed to design the **next** observation. Can the developer perform it, arrange the measurement and obtain the result in time? A missing operation can become the subject of the next inquiry (B.5).
 

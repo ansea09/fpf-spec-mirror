@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:10 — Rationale"
-line_start: 42812
-line_end: 42822
+line_start: 42454
+line_end: 42459
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,12 +38,7 @@ keywords:
 
 ### A.19.SelectorMechanism:10 - Rationale
 
-Selection is where many systems accidentally convert admissible but nuanced information into an unjustified scalar decision. Making selection a separate, explicit mechanism boundary achieves two things that matter for engineering management:
-
-1. **Technical integrity:** the declared guard tests the admissibility and evidence conditions needed by this selection.
-2. **Organizational clarity:** it makes defaults and thresholds discussable, reviewable, and maintainable as explicit policy references.
-
-The set‑returning default is not a preference for large retained sets; it is a correctness safeguard when the order is not total. Single-winner outcomes remain possible when the criteria select one candidate from the admitted comparison outcomes.
+A set accommodates several incomparable candidates and a single determined winner. Which result is warranted depends on the criteria and on the comparisons actually available. Keeping the eligibility judgment separate lets the team tell a deliberate exclusion from a missing basis for selection and change the relevant policy or obtain the missing comparison.
 
 ---
 

@@ -6,12 +6,12 @@ section_id: "C.3.3:5"
 section_title: "Solution — Compare Identity, Then Relate Distinct Kinds"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__006_solution-compare-identity-then-relate-distinct-kinds.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:5 — Solution — Compare Identity, Then Relate Distinct Kinds"
-line_start: 60137
-line_end: 60149
+line_start: 59418
+line_end: 59430
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -26,13 +26,13 @@ keywords:
 ### C.3.3:5 - Solution — Compare Identity, Then Relate Distinct Kinds
 
 1. **Compare kind definitions.** Recover source and receiving candidate domains, membership distinctions, and continuity rules. A changed locality or scheme prompts this check; it does not decide it.
-2. **Stop on same-kind reuse.** If the same kind continues, use the declaration edition selected for the receiving use. When that use is candidate-bearing, establish admissibility and the judgment for that candidate, criterion and slice. Use an applicable judgment or other sufficient grounds. A separate requirement for an independent or current examination governs the work to be done. No `KindBridge` obtains merely because source, practice, team, wording, or scheme changed.
+2. **Stop on same-kind reuse.** Use the receiving declaration and KB-04. A separate requirement for a current or independent examination still governs the work. Changing practice, team, source, scheme or wording alone requires no bridge.
 3. **Open a bridge only for two distinct kinds.** A `KindBridge` occurrence is an obtaining direct relation between one source kind and one target kind. Its directional predicate states the correspondence and definedness required by the named receiving use. Identify each kind independently under C.3.1.
 4. **Keep the assertion separate.** A C.2.1 bridge-assertion episteme designates the relation when needed and carries paired `KindSignature` editions, mapping rule, selected order-preservation results, loss notes, evidence, and admitted use. Include `CL^k` when the consumed assurance or calibration account requires it. A card, row, F.9 relation, or publication does not make the bridge obtain.
 5. **For candidate-bearing use, evaluate the receiving candidate.** First check admissibility under the receiving signature and slice. For an admissible request, return `true`, `false`, or `unknown` from the target criterion. A supported source fact can determine that answer if its implication for this candidate, criterion and slice is established. Reuse those grounds. Where the mapping loses a difference the target criterion needs, retain the uncertainty or obtain the missing fact.
 6. **Route consequences narrowly.** When a receiving claim relies on the obtaining bridge, apply only the justified `CL^k` consequence to R. Scope and any sense relation retain their own objects and rules; F and G do not change.
 
-The kinds are the direct relation participants. Scheme and signature editions qualify interpretation, applicability, and the assertion. They do not identify the occurrence. For the ordered kind pair, the direct relation is participant-determined. An aligned scheme-edition change prompts reevaluation of whether the same relation still obtains; it does not mint another occurrence.
+The ordered kind pair determines the relation occurrence. A new scheme or signature edition can call for a fresh test of the correspondence (§6.2).
 
 `KindBridge` is the direct relation kind governed here under A.6.REL. This spelling does not by itself admit a public dependent U-kind named `U.KindBridge`. If admission later matters, E.24.UK must close it separately.
 

@@ -6,12 +6,12 @@ section_id: "C.3.A:3"
 section_title: "Shared outcome model"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__004_shared-outcome-model.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:3 — Shared outcome model"
-line_start: 60719
-line_end: 60734
+line_start: 59991
+line_end: 60004
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -35,15 +35,13 @@ keywords:
 
 All guards obey these invariants.
 
-1. **Exact declarations.** A kind designator never substitutes for the exact `KindSignature` edition needed by the use.
-2. **Candidate check for candidate-bearing use.** A universally quantified claim or proof can be checked for declaration compatibility without a wildcard candidate. Actual application, test attachment, capability input/output use, or other candidate-bearing action pins the candidate, checks admissibility, and evaluates the four-input judgment only for an admissible request.
-3. **Admissibility, then three classification values.** Check candidate and slice admissibility under the pinned declarations before any C.3.2 or C.3.4 judgment below. An inadmissible request gives `not-applicable`; no judgment is formed. For admissible inputs, `true` means the criterion is known to hold; `false` means it is known to fail; `unknown` means the evaluation cannot settle because evidence or a declared dependency is unavailable.
-4. **Separate guard disposition.** A guard returns an action disposition such as allow or refuse. An inadmissible request causes refusal without a classification judgment. Both `false` and `unknown` normally cause fail-closed refusal, but the guard MUST preserve which classification value it consumed.
-5. **Scope separation.** Scope coverage is a USM predicate over a named slice. It does not classify the candidate or repair kind compatibility. Scope translation enters only when exact local senses require it under A.2.6; a changed locality or scheme alone does not trigger it.
+1. **Declarations.** Identify the exact `KindSignature` editions behind the kind names.
+2. **Candidate.** A quantified claim can be checked without a wildcard candidate. To apply it, attach a test or rely on a capability input or output, identify the actual candidate.
+3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. Otherwise evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
+4. **Disposition.** Preserve the result used. Refuse on `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
+5. **Scope.** Check coverage of the exact slice under USM. This can neither classify the candidate nor repair kind compatibility. Translate scope when the local senses require it under A.2.6. A locality or scheme change alone is insufficient.
 
    The Scope Bridge shorthand below denotes the obtaining F.9 Bridge, while a separate affirmative C.2.1 claim states this translation's direction, rule, and permitted loss. Reliance uses the current A.10 disposition or, when a named assurance claim is current, a B.3 result supporting this same use.
-6. **Bridge separation.** An obtaining KindBridge relation connects exact, independently identified distinct source and target kinds when its directional correspondence predicate holds under C.3.3. Its separate bridge assertion supplies mapping, loss, evidence, definedness, admitted use, and any `CL^k` required by the consumed assurance or calibration account; neither object creates a target kind, signature, or judgment.
-
-   A locality change alone supplies no such relation. Same-kind reuse selects the receiving declaration edition and, when the receiving use is candidate-bearing, the judgment warranted under that declaration for the candidate and slice. An earlier assessment can supply it under C.3.3 KB-04.
-7. **R-only consequences.** Justified scope- and kind-bridge consequences affect R only. They do not change F, G, or classification truth.
+6. **Kind correspondence.** Compare kind identity first. For the same kind select the receiving edition and, for a named candidate, use C.3.3 KB-04. For distinct kinds, recover any required `KindBridge` and assertion as in §4.1. Neither creates the target kind, signature or judgment.
+7. **Consequences.** Justified scope and kind bridge effects concern R alone. They change neither F, G nor classification truth.
 

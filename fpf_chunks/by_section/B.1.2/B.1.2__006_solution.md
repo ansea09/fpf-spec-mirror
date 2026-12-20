@@ -6,12 +6,12 @@ section_id: "B.1.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:4 — Solution"
-line_start: 44835
-line_end: 44887
+line_start: 44404
+line_end: 44462
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,9 +40,9 @@ keywords:
 
 ### B.1.2:4 - Solution
 
-Coordinate one named system-aggregation or delimitation decision using the independently grounded results below. A record can bring those results together; establishing any further relation requires grounds.
+Which parts, allocations or external relations could make a difference to the whole?
 
-Use an established fact about the whole directly when it settles the decision. To compare proposed designs, hold their common requirements fixed and follow each proposed allocation or crossing to its consequence for the intended use. A model may group designs with the same relevant consequence and grounds. An inventory of existing components supports a different decision from choosing or realizing a new assembly. Read the questions below for the claims the result actually needs. For a proposal, identify its stipulated relations and conditions of use. Evidence that they obtain is needed for an as-built claim.
+Use an established fact about the whole directly when it settles the decision. To compare designs, hold their common requirements fixed and follow each proposed allocation or crossing to its consequence for the intended use. You can group designs with the same relevant consequence and grounds. Establish the facts for an actual assembly. Use the rows below as needed.
 
 #### B.1.2:4.1 - Recover Each Result Or Blocker
 
@@ -50,11 +50,11 @@ Use an established fact about the whole directly when it settles the decision. T
 | --- | --- | --- |
 | Which whole is being considered? | `A.1` and the kind-specific recognition pattern | For a design comparison, the proposed whole, its intended use and the arrangement under consideration. For a claim about an existing `U.System`, a recognized entity or the A.1 evaluation of its six constructive components and kind-specific condition, including any unresolved basis. |
 | Which constituents are parts, portions, phases, or members, and how do they assemble? | `A.14`, the part-relation specialization, and `C.13` for constructive assembly grounding | For an actual system, the obtaining part relations and assembly. For a design comparison, the proposed relations and their consequences under the stated assumptions; otherwise the missing governor, participant identity, obtaining fact, or assembly basis. |
-| Which facts and selected boundary-use claim delimit the system for this decision? | `A.1` for system identity; `A.14`, the part-relation specialization, and `C.13` for parthood and assembly; every crossing-relation pattern for external participants; `C.11` for a local choice among already available boundary readings; `C.32.PAD` for a post-synthesis architecture decision concerning project Work; `C.2.1` only for a separately persistent claim | First identify the system and the parts, assembly or boundary crossings that affect this question. For a proposed option identify the corresponding design stipulations. For a claim about the actual system establish the relevant facts. If those facts answer the question, stop. If the named use additionally selects a boundary reading, return the C.11 `ChoiceResult` or C.32.PAD `ArchitectureDecisionRelation@Project` that makes its inclusion, exclusion, identity-preservation, and use claim current. Another choice branch passes only after its admitted decision predicate, source, and result are named; otherwise return the missing predicate or defining pattern, participant, obtaining fact, decision governor, or information blocker. When durable reliance is needed, one separate C.2.1 episteme states that claim and cites its basis; it creates none of the world facts. A selected `U.Structure` remains a separate B.1.2:4.2 branch. |
-| Which relation crosses the selected boundary? | The source, supply, flow, coupling, control, measurement, evidence, publication, transformation, commitment, or other relation pattern; `F.9` only for a needed semantic correspondence or difference between two F.17 local senses from different semantic contexts | For an actual crossing, the obtaining relation with its participants and predicate. For a proposed crossing, the specified endpoints, relation and conditions; otherwise the missing governor, endpoint, binding, or obtaining fact. |
-| Which function is realized by which bearer? | The behavior, realization, allocation or parthood pattern; `A.6.F` or `A.6.M` only for unresolved wording; `C.30.ASV` only for architecture-view qualification | For a current arrangement, recover the functional claim, bearer and obtaining realization or allocation relation. For a proposed allocation, establish what its bearer would have to do and whether the design supports that use. Establish parthood separately when it is claimed. If a relation required by the claim cannot be established, identify the missing predicate, participant or defining source. |
+| Which boundary matters here? | A.1 for identity, A.14 and its specialization for parts, C.13 for assembly and the pattern for each crossing | If those facts or design stipulations settle the question, stop. If the use requires a choice among boundary readings, state what it includes, excludes and preserves, for what use. Cite the C.11 `ChoiceResult` or, for a project architecture decision after synthesis, the C.32.PAD `ArchitectureDecisionRelation@Project`. For another kind of choice identify the applicable predicate, source and result. If its authority is missing, report that gap (`missing-governor`). Use C.2.1 for a durable claim about the decision and its grounds. Use §4.2 for a selected structure. |
+| Which relation crosses that boundary? | The pattern for supply, flow, coupling, control, measurement, evidence, publication, transformation, commitment or the other relation at issue. Use F.9 for a needed correspondence or difference between F.17 local senses across semantic contexts. | Identify the participants, predicate and actual crossing or its proposed conditions. What relation, endpoint, binding or fact remains unresolved? |
+| Which function is realized by which bearer? | The behavior, realization, allocation or part pattern (§4.5) | What must the bearer do and how would the proposed allocation support that use? For an existing system establish the realization or allocation. Establish parthood separately when claimed. |
 | Which characteristic of the whole is claimed? | `C.16` and `A.19`; `C.29` when a mathematical representation-choice, transfer or reliance question remains unresolved | Recover the bearer, characteristic, assignment or value, and scale, together with any threshold, aggregation or inference rule, and lens-use boundary required by the claim; identify any missing basis needed for that claim. |
-| Which evidence, description, representation, or publication supports inspection? | `C.2.1` for the account; `A.2.4` for evidence-use or status-use classification. Use `A.10` for an unresolved source-to-use account, `B.3` for a requested assurance claim, `C.29` for an unresolved mathematical-lens question, or `E.17` for a needed publication face; use the applicable source or architecture-description pattern when that relation is the question | The episteme and evidence, assurance, description, representation, source-use, or publication relation; otherwise the missing identity, relation, applicability, or reliance basis. |
+| What lets us inspect the claim? | C.2.1 for the account, A.2.4 for evidence or status use, A.10 for a source-to-use question, B.3 for assurance, C.29 for a mathematical lens, E.17 for a publication face | Identify the account and the evidence, assurance, description, representation, source or publication relation needed for this use. For architecture descriptions apply their specific pattern. |
 
 If grounds are missing, check whether the remaining possibilities support the same decision. Give that decision and its grounds when they do. Otherwise return the established contribution and identify the missing result that could change the answer.
 
@@ -66,11 +66,17 @@ The selected structure is non-agentive. Selecting it does not establish systemho
 
 #### B.1.2:4.3 - Make Interface Choices About Crossing Relations
 
-When choosing an interface arrangement, identify the existing or proposed crossing and the use affected by the choice. Options include exposing the crossing, assigning it a namespace, internalizing it, excluding it, or leaving its treatment with its subject pattern. These are ordinary decision options.
+Which external contribution does the system need? What can the recipient specify and what may the provider decide? Identify the endpoints, the relation and the conditions of provision. Distinguish an obligation, a working means of fulfilling it and an actual delivery. Apply §4.1 when choosing whether to expose a crossing, give it a namespace, bring the work inside, exclude it or keep the current arrangement. Who will meet each obligation and deliver the information to the right endpoint?
 
-Name the relevant world facts or design stipulations, affected endpoints, crossing predicate and any occurrence claimed, preserved obligation or information, evidence if relied on, and the C.11 `ChoiceResult` or C.32.PAD `ArchitectureDecisionRelation@Project` that chooses among the ordinary interface options when its predicate applies. A different choice passes only after its subject assertion, predicate, and result are named; otherwise stop with the established `missing-governor` blocker, whose content identifies the absent predicate source.
+**Can the recipient still secure what the job requires?** Suppose the recipient knows the job and can make just one request. Characterize the possible outcomes of each available request. Use a list for a small menu. Otherwise try the intended request first. A bound covering its entire range can establish the guarantee. A possible violating outcome defeats it. A wider estimate containing a violation may leave it open. Count items delivered together as one outcome. Include late or missing delivery where possible. Each list must be nonempty.
 
-If a later use must inspect the choice, identify a separate C.2.1 episteme whose claim content describes it and cites that result; the episteme does not make the crossing, parthood, compatibility, or decision fact obtain. This account lets the practitioner check whether an interface change loses an external obligation or leaves an endpoint unmanaged.
+Mark the outcomes that meet the job's requirement. Can the recipient choose a request whose entire list is marked? One unmarked outcome defeats the guarantee for that request. To compare arrangements across all such jobs, apply B.1.1 §4.4. For each old request find a new one whose possible outcomes are all on the old list. If none works, a job accepting exactly the old list exposes the loss. Check whether that job matters here.
+
+**How many requests must the service distinguish?** With a finite menu and every set of acceptable outcomes possible, retain one request per distinct minimal list. This is the least number that keeps exactly those guarantees (B.1.1 §4.4). If the supplier can already tell which job it is, check whether the same request still has the same possible outcomes across jobs.
+
+**Example.** A team can order one executable test, choosing input 9 or 10. Each test includes an independently derived expected answer. Under a new agreement the team can still order one test, but the supplier chooses the input. Either test may still arrive and either will exercise the runner. Of these two inputs, only 10 distinguishes the rule “accept 10 and above” from “accept strictly above 10”. The team can no longer count on getting the test at 10. To secure either input on demand, the service must distinguish two requests, one for each input. Restoring the team's right and means to specify the input restores the choice without changing the parts of either system.
+
+**Back to the decision.** The comparison holds for fixed sets of possible outcomes per request and requirements on the outcome alone. For a sequence of requests, follow how each response affects the next choice (B.1.5.RS §4.3). To assess the recipient's own ability, identify which choices it must make without supplied answers (A.2.2 §2.1). To credit actual work, follow who chose the rule, what was ordered and delivered, and who used the result (A.22 §4.5).
 
 #### B.1.2:4.4 - Characteristics of the Whole
 
@@ -83,7 +89,7 @@ Useful families include:
 - logical or capability claims such as emergency-stop availability or vulnerability exposure;
 - architecture characteristics that depend on selected structure.
 
-Use `C.16` and `A.19` for the characteristic, scale and aggregation rule. Retain the correspondence, assumptions and limits needed to rely on a mathematical lens; use `C.29` when its choice, transfer or reliance remains unresolved. Use B.2 when changed facts leave a consequential question about whether the existing whole still supports the claim or a new whole is required. A sufficient existing-whole explanation ends that inquiry; missing deciding grounds leave the comparison unresolved.
+Use C.16 and A.19 for the characteristic, scale and aggregation rule. Retain the assumptions, correspondence and limits of any mathematical lens (C.29). For capability, check the whole's coordinated performance conditions (A.2.2 §8). Reconsider whole identity under B.2 only if changed facts leave that question open and consequential.
 
 #### B.1.2:4.5 - Functional Elements And Bearers
 

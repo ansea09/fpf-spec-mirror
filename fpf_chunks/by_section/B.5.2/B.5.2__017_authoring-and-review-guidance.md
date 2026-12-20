@@ -6,12 +6,12 @@ section_id: "B.5.2:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__017_authoring-and-review-guidance.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:16 — Authoring and Review Guidance"
-line_start: 54050
-line_end: 54070
+line_start: 53423
+line_end: 53437
 dependencies:
   - "A.10"
   - "A.16"
@@ -29,20 +29,14 @@ keywords:
 
 #### B.5.2:16.1 - For abductive-publication authors
 
-For an abductive publication, make the prompt, serious candidates considered, plausibility grounds and outcome recoverable. If a prime hypothesis is warranted, explain its preference, allowed use and interpretable implication, deduction or possible discriminating contrast. Otherwise state the abort, defer or split outcome and its grounds under §14.2. Return to prompt-shaping or lexical repair when the question, scope or intended meanings remain unclear.
+Can the recipient reopen the comparison from §13, including what the preferred hypothesis predicts and permits? If no preference is warranted, give the outcome and grounds under §14.2. Clarify doubtful scope or wording at the prompt.
 
 #### B.5.2:16.2 - For hypothesis reviewers
 
-Hypothesis reviewers should not ask only whether the chosen hypothesis looks plausible. They should also ask:
-
-- whether the prompt was typed in an admissible way,
-- whether serious alternative explanations were considered and the candidate set and limits of comparison remain recoverable,
-- whether the stated criteria and their grounds support the asserted preference, including any unresolved trade-offs,
-- whether the selected hypothesis has an interpretable implication, deduction or possible discriminating contrast, with the availability and value of any check judged separately,
-- and how the comparison answers the original explanatory question, including the grounds for using a result obtained on a narrower set of cases.
+Check the prompt's entry conditions and recover the serious alternatives considered and the limits of that set. Which stated grounds warrant the preference despite the limits and trade-offs? Try a rival against the same implication or contrast. Assess the availability and value of a check separately. What warrants extending a result on narrower cases to the original question?
 
 
 #### B.5.2:16.3 - For integrators and assurance leads
 
-Integrators receive a qualified conjecture or the justified abort, defer or split outcome. For a conjecture, preserve its prompt, candidates considered, supports, comparison rationale, fragilities and allowed use. Use B.3.3 only for a receiving assurance question, C.11 for a feasible-action or evidence-acquisition choice, and C.28 for causal support when needed. An unavailable probe can leave the explanation unresolved while an independently warranted bounded service action remains useful; do not turn the conjecture into a mandatory work item.
+Carry forward the qualified conjecture with its grounds and limits (§13) or the justified outcome in §14.2. Use B.3.3 for assurance, C.11 for action or acquisition and C.28 for causal support. An unavailable test can leave a conjecture open while a service response remains justified (§15.1).
 

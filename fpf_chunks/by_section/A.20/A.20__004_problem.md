@@ -6,12 +6,12 @@ section_id: "A.20:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:2 — Problem"
-line_start: 42905
-line_end: 42915
+line_start: 42542
+line_end: 42552
 dependencies:
   - "A.10"
   - "A.15"

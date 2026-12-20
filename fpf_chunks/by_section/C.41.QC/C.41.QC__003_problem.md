@@ -6,12 +6,12 @@ section_id: "C.41.QC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:2 — Problem"
-line_start: 99408
-line_end: 99413
+line_start: 99341
+line_end: 99346
 dependencies:
   - "A.10"
   - "C.41"

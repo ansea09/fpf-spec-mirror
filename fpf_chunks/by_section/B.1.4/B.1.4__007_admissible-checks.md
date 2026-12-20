@@ -6,12 +6,12 @@ section_id: "B.1.4:4"
 section_title: "Admissible Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__007_admissible-checks.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:4 — Admissible Checks"
-line_start: 45429
-line_end: 45466
+line_start: 45054
+line_end: 45093
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -52,7 +52,9 @@ For a temporal rule, establish how its user can determine the bearers, intervals
 - a changed identity is represented as a distinct input when appropriate, rather than hidden as another phase of the same carrier;
 - work-resource claims use `B.1.6`; positive temporal-aspect claims use `C.27.TA`, while a separate temporal-claim adequacy question uses `C.27`. Currentness uses `G.11`, and `A.10` recovers provenance and bounded reliance when needed.
 
-**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and selected operator justify it. A unique computed contextual result requires the operation, permitted order and join or independence conditions to determine that result. Before promising an execution or its result, establish that the applicable constraints admit an execution. When admissible orders give different values, check the requested conclusion across them. A bound on all returned values can establish a condition on those values. For a promise to deliver the result by a deadline, also establish timely completion under the choices the promise covers, using a feasible decision rule if those choices are entrusted to the performer. To refute a guarantee with an adverse order, establish that the order can occur. For an exact value, retain the supported alternatives or establish the additional ordering or selection that determines it. An order structure can be a sufficient aggregate without asserting a unique execution outcome.
+**B.1 invariant carry-through.** Apply an algebraic law only when the recovered relation and operator justify it. A unique prediction needs one value across all admitted orders, joins and choices or a further condition selecting it. Otherwise retain the supported alternatives. A bound can still settle a question across them (§5). An order structure can itself be the requested result.
+
+Before promising execution, establish feasibility. A delivery guarantee also requires timely completion under the covered choices and a feasible rule for any choices entrusted to the performer. To refute the guarantee with an adverse order, establish that it can occur (§2.1).
 
 Temporal aggregation follows its selected rule, temporal reference, coverage and overlap policy; one-carrier continuity is additionally required by the proper-phase profile.
 

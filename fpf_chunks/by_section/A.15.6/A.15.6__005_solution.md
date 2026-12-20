@@ -6,12 +6,12 @@ section_id: "A.15.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:4 — Solution"
-line_start: 33845
-line_end: 34083
+line_start: 33874
+line_end: 34115
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -76,11 +76,13 @@ When the rule supports a project-focus decision, give the grounds and result in 
 
 Keep any inquiry limitation or reason needed by the decision or its recipient in the same result; inactive inquiry adds no placeholder or omission account.
 
-Apply `C.11:4.2.4` to the current options. If the task accepts a set, `choose now` can retain several options. State what the comparison establishes about ties and incomparability and what remains uncertain. Choosing a problem can still leave its direct subject open. In that case name the next question. Use `reject current set` when the rule excludes every option.
+Apply `C.11:4.2.4` to the current options. Where a set is acceptable, `choose now` can retain several. Explain ties, incomparability and remaining uncertainty. If the chosen problem leaves its direct subject open, name the next question. For `reject current set` show how the rule excludes each option.
 
 Before choosing or rejecting, check that the current set is stable enough for the local choice. Could a feasible optional inquiry improve the decision or what the recipient could justifiably do with it? If the expected gain warrants the cost, use `probe again` and name the inquiry that fits the remaining budget. Use `reroute` when the question changes.
 
-If none of these results is warranted, return the comparison so far. For example, the team may have all the facts it needs to choose one project but lack agreement on which benefit takes priority. Identify the alternatives, the missing fact, priority or decision and who can settle it. The comparison remains open. If the set itself needs reframing, return to option formation.
+**What did the previous team rule out?** Find where their argument limits the options, the tests or the means of acting. Could all their findings stand even if a newly permitted method worked (C.39:4.3.5)? If the argument covers only proposals the supplier could generate, look for a permitted construction outside that family (C.40:4.2). Which limit has changed? Who can now alter the way proposals are generated or tested, and who may authorize that change?
+
+If no `ChoiceResult` is warranted, return the comparison so far. For example, the team may have all the facts it needs to choose one project but lack agreement on which benefit takes priority. Identify the alternatives, the missing fact, priority or decision and who can settle it. The comparison remains open. If the set itself needs reframing, return to option formation.
 
 Record a `ChoiceResult` only when the rule supports it. Show why it follows. Changing the selected problem, `OptionSet`, comparison or acceptance basis, direct-subject disposition, `ChoiceRule`, `ChoiceResult`, or receiving decision changes the identity-bearing claim content and therefore identifies another episteme even when the chooser remains the same. Another supporting item, evaluation, or publication does not reidentify the focus episteme unless claim content, `EntityOfConcern`, or effective scheme also changes.
 
@@ -260,17 +262,18 @@ Use `projectWorkOccurrenceRef` only for the identified project-work occurrence.
 
 #### A.15.6:4.6 - Apply work continuity rather than label or focus continuity
 
-Project-focus succession and actual-project Work continuity are different questions. A changed focus-defining claim, `EntityOfConcern`, or effective scheme identifies another C.2.1 episteme. It becomes another focus edition only through an obtaining `EpistemeEditionRelation` under the project-focus continuation rule in 4.0a; a same chooser or label is insufficient. Neither another focus episteme nor an edition relation continues or reidentifies performed Work. Conversely, one composite Work may continue under its declared A.15.1 policy while its focus episteme changes.
+A new focus can guide the same project Work. A change to the focus claims, `EntityOfConcern` or effective scheme identifies a new episteme. Section 4.0a gives the rule for recognizing another edition. Even an established `EpistemeEditionRelation` leaves the identity of the Work to A.15.1.
 
-For interrupted, resumed, split, merged or performer-changing project Work, recover the actual history and apply A.15.1's identity and Work-part rules. Use a continuity policy when the named use needs a boundary judgment:
+Recover the actual history. Use a continuity policy only for a remaining boundary question that matters to the receiving use.
 
-- performer or team replacement changes participation and A.13/F.6 bases but need not change parent-Work identity;
-- interruption and resumption may be episodes of one parent Work or later occurrences; establish their identities and the applicable part or locally declared resumption relation, using a continuity policy only for the remaining ambiguity;
-- split and merge require independently identified Works and the obtaining Work-part or other direct relations claimed; predecessor or successor wording needs its own governed predicate;
-- failed or terminated Work remains actual project Work even when its intended result is absent or adverse; and
-- continuous operations qualify as a project only when one finite composite Work first passes independent A.15.1 admission and obtaining work-parthood, then passes the five project-specific qualifications; any precise assignment-bound performer attribution is a separate later F.6 result.
+- After completion or termination, a fresh start belongs to a later Work occurrence. Both may be parts of a larger Work if each part relation holds (A.15.1:5.5).
+- After an interruption, establish whether the performances are episodes of one parent or separate occurrences. Ground each part or locally defined resumption relation.
+- A new performer changes participation and the A.13 and F.6 grounds. The parent Work may continue.
+- For a split or merge identify the Works independently. Establish the part relations or other direct links claimed, including the predicate for any claimed succession.
+- Failed or terminated project Work still took place. Its intended result can be missing or adverse.
+- To identify a project within continuous operations, find a finite composite passing A.15.1 with actual Work parts and all five tests in §4.1. Apply F.6 separately for precise assignment-bound attribution.
 
-The organization performing or coordinating project Work is a neighboring `U.System`. Organization, project-focus, DecisionSubject, or label continuity does not decide project-Work continuity.
+The coordinating or performing organization is a `U.System`. The same organization, chooser, `DecisionSubject`, focus or label can recur across projects.
 
 #### A.15.6:4.7 - Use the recovered subject and stop
 

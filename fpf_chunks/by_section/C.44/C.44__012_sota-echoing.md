@@ -6,12 +6,12 @@ section_id: "C.44:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:11 — SoTA-Echoing"
-line_start: 100810
-line_end: 100825
+line_start: 100766
+line_end: 100783
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -22,11 +22,13 @@ keywords:
 
 ### C.44:11 - SoTA-Echoing
 
-**Choosing an observation.** [Control with costly observations](https://biblio.ugent.be/publication/8082628) treats acquiring information as a decision. [Modelling low-level interrupts](https://doi.org/10.1371/journal.pcbi.1005916) shows how limited sensing can support a decision to interrupt a longer activity. In §4.2, charge the cost of making the observation to the work that must continue. Then work back from the next choice to a sign the observer can obtain at that cost. For example, in §5 the cost of reading a report tells us we can afford one reading. The office name tells us **which** report to read. The judgement still requires that reading. With the same one reading and a goal of maximizing expected correct decisions, a team without an office signal could use reliable frequencies to choose the report that would prevent more errors on average. That can still leave a mistake possible with either choice.
+**Choosing an observation.** [Control with costly observations](https://biblio.ugent.be/publication/8082628) treats acquiring information as a decision. [Modelling low-level interrupts](https://doi.org/10.1371/journal.pcbi.1005916) shows how limited sensing can guide interruption. In §4.2 charge sensing to the work that must continue. In §5, given time for one reading, the office name selects the report. The verdict still requires reading it. Without that signal, reliable frequencies might favour reading one report to prevent more errors on average. Either choice still risks error.
 
-Use this test when the work calls for a guarantee but the team lacks defensible probabilities or prices for the consequences. It can establish feasibility while leaving several arrangements unranked. When the task permits a trade-off and you can justify the probabilities, costs and how the situation evolves, compare the expected effects of the feasible arrangements. Revisit the choice when the cost or reliability of an observation changes, or when the work changes.
+A guarantee can leave feasible arrangements unranked. Where trade-offs are acceptable, compare expected effects using defensible probabilities, costs and assumptions about change. Revisit the choice as these change. For §5 the [covering number](https://dmgordon.org/papers/hcd.pdf#page=1) counts groups selected in advance. A [decision tree](https://homepages.cwi.nl/~rdewolf/publ/other/tcs.pdf#page=1) lets the next reading depend on the last answer. The argument in §5 identifies when one path already forces a covering and when a new observation makes branching useful.
 
 **When to intervene.** [Event-triggered and self-triggered control](https://heemels.tue.nl/assets/content/papers/HeeJoh_CDC12a.pdf) distinguishes detecting a condition from selecting a future check. [Iqbal and Bailey](https://interruptions.net/literature/Iqbal-CHI08.pdf) studied deferral to task boundaries. [Just-in-time adaptive interventions](https://pubmed.ncbi.nlm.nih.gov/27663578/) distinguish the occasion, suitability of support, available interventions and near and later outcomes. In §4.5 work out how far to defer contact by comparing the first useful break with the last time a response can still work. Keep the option to offer no help. Comparing two ways of delivering the same message is useful only after checking whether the recipient will still be able to act. Evidence of less frustration alone cannot settle that question.
+
+**Which gap can cost a response?** [Günzel et al. (2023), Definitions 2 and 4](https://doi.org/10.4230/LIPIcs.ECRTS.2023.10) follow a change just after a read through the next read and the ensuing work to the output. In §4.5 also check whether the evidence lasts until that read and when the response takes effect. A recorded output may still await delivery or use.
 
 **Which delays can coincide?** [Dechter, Meiri and Pearl, *Temporal Constraint Networks*, §3, Theorem 3.1 and Corollary 3.2](https://cse.unl.edu/~choueiry/Documents/DechterMeiri-AIJ.pdf#page=9) give consistency and extreme times for simple temporal problems. Section 4.5 uses the fact that taking the later of two schedules event by event preserves difference bounds. With alternative modes of operation, check what can happen within each mode before comparing channels across them.
 

@@ -6,12 +6,12 @@ section_id: "B.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:4 — Solution"
-line_start: 49558
-line_end: 49628
+line_start: 48942
+line_end: 49020
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -26,7 +26,7 @@ keywords:
 
 ### B.4:4 - **Solution**
 
-Begin with the recipient’s work. Which decision has to be made now or on later occasions? Is the requested result a recommendation, a rule for future decisions, evidence of what happened, or a change put into use? Keep any separately promised observation, trial, publication or deployment in the assignment. A question about what is already known can finish with an existing result. When you are to design the feedback, start from the actual commission before consulting the examples. Identify the choices supplied by the recipient and make the remaining choices yourself.
+Begin with the recipient’s decision. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the choices the recipient supplied and make the rest yourself. To assess unaided choice, obtain the first attempt before showing examples.
 
 Work back from what the recipient will do with the answer. When the scope or model is yours to choose, ask what difference in the subject could change the action or the ground the recipient needs. Whose use is affected? Hold one component’s behavior fixed and vary where, when or alongside what else it is used. Would the decision about the whole change? Hold an overall reading fixed and vary how it arises across parts or occasions. Would a different participant have to act, or would the stated reason cease to hold? Follow the relevant links in each direction until the decision and its grounds are preserved. A rule about each part, dependence of one use on another and an outcome of their combination can require different evidence. A direct ground about the whole can settle the question without reconstructing its parts.
 
@@ -42,7 +42,7 @@ Choose what the model must distinguish at each needed scale. A service limit may
 | **MethodDescription** | Identify each claim-bearing episteme under `A.3.2` and `C.2.1`, and any obtaining edition relation. A later description does not by itself change the Method it describes. |
 | **Work** | Identify each dated occurrence under `A.15.1`. Completed Work is not revised: later review, repair, deployment, or follow-up is other Work, even when the occurrences belong to one longer effort. |
 
-Use the branch for each subject whose identity bears on the decision. To design a change, say what must continue and under which rule a later state or successor could be recognized. To report continuity or succession that actually occurred, apply that rule to the relevant subjects and times. Not every holon is an adaptation-loop subject, and the five branches are not interchangeable. A remaining identity question may be reported explicitly.
+Apply each relevant continuity rule to the subjects and times in question. In a design say what must continue and how to recognize it. Report any consequential uncertainty about identity.
 
 #### B.4:4.2 - Separate the changed subject from the acting side
 
@@ -56,7 +56,9 @@ State authority, responsibility, permission, acceptance, or admission through it
 
 #### B.4:4.3 - Keep the four phase claims distinct
 
-For a proposed feedback rule, work from the last time an authorized response could still affect the recipient’s result. Choose what can be observed by then, who can use it and which responses remain feasible, including retaining the current way. At an irreversible choice under a guarantee, the same information must allow a choice that meets the promise in all the cases still possible, with any later decisions based on information then available. If no such choice exists, identify the missing timely distinction or the limit of the promise. For a joint result, check that their respective responses can be carried out together with the shared resources and information actually available. Deliver a commissioned recommendation and its grounds to the intended recipient. Obtain a decision or give notice to another party when the commission or an applicable duty requires it. To explain an actual adaptation, trace which observation or instruction was available and used, which response was chosen, and what that response changed wherever the conclusion depends on it. For a claim that the subject changed, compare the relevant property or relation before and after on a common basis. A new indicator, description or recording practice can change the account while the subject stays the same. Attributing an actual difference to the response also requires grounds for what would have happened otherwise. A new run cannot by itself recover a lost fact about an earlier one.
+Work back from the last time an authorized response could still affect the result. Who can observe what by then? Which responses remain feasible, including retaining the current way? For a guarantee, one choice must work in all cases still possible at that decision, allowing later decisions on what will be known then. If none works, identify the missing timely distinction or limit the promise. Check that participants can act together with their actual information and shared resources. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
+
+To explain an actual adaptation, trace the observation or instruction used, the response chosen and its effect. Compare the relevant property or relation before and after on a common basis. A new indicator or recording practice can change the account alone. Attributing a difference to the response requires grounds for what would otherwise have happened. A new run alone cannot recover a lost fact about an earlier one.
 
 The four phases distinguish questions and results. Operation and observation can overlap. Identify the activities and dependencies needed for the transitions in question. Qualify particular Work claims under B.4:4.2.
 
@@ -82,9 +84,15 @@ When asked whether something is stable, establish what the recipient needs it to
 
 The Canonical Reasoning Cycle (`B.5`) can supply reasoning Work within Observe and Refine. The B.5.1 development states and B.4 phases coordinate, but they are not a one-to-one implementation: a finding may reopen Exploration or Shaping, evidence use can support Evidence, and renewed use can enter or return to Operation.
 
-When a preserve-worthy cue needs publication while its interpretation remains open, `A.16.1` supplies a `PreArticulationCuePack`. Use `B.4.1` after stabilization when the recipient needs a publication of possible continuations or of a route choice. An operator can use an adequately grounded next action directly. If communicating a recommendation was promised, check what the intended recipient must receive. Its routed result can return to Refine or enter another subject pattern when that pattern's entry conditions hold.
+For a cue worth publishing while its interpretation remains open, use `A.16.1` (`PreArticulationCuePack`). After stabilization, use `B.4.1` to publish possible continuations or a choice when needed. For a recurring choice see B.4.1 §20.2. A grounded action may proceed directly. A selected route may lead to Refine or another subject pattern under its entry conditions.
 
-Keep the answer proportional to its use. A designer can complete a proposed rule once it gives justified responses in the situations the recipient specified. An assessment may establish suitability, establish a failure, or identify exactly what the available evidence leaves open. One reliable observation may settle a question about an occurrence. Supply a full cycle trace when it was commissioned or a relying decision, assurance case, audit or replay needs it. Retain missing phases as missing.
+**Will the change hide the next reason to revise it?** Compare two ways of correcting the same failure. What would prompt the next developer to reopen the choice? Follow that observation back through each proposed change. Which operations will still produce it? Who will see it and be able to change the rule in time?
+
+For example, a shop’s checker consults the approval register for each joint in a drawing. It rejects a particular joint because approval is pending. To save these checks the developers set the generator to omit every design with that joint. Both arrangements let the same drawings through today. Tomorrow the register may admit the joint. Even with fresh demand, the checker now receives no such drawing. A successor who knows the reason for the exclusion can still miss the approval. Arrange for the register to notify the successor of approval. Or, when demand returns, have the successor resubmit a saved drawing directly to the checker. Ask for a verdict on this joint even if another fails. Use that reply to set the filter before generating designs.
+
+**Back to development.** Compare the cost of obtaining the observation with that of enabling a different response (C.40 §4.2.4). For a claim that the revised service helped improve its own successor, trace a finding from that service to the participant who used it to change the next version. For a gain in capability compare what changes the developer can now devise, implement and test with the assistance that remains (C.43 §4.8).
+
+Supply a full trace when commissioned or needed for a decision, assurance, audit or replay. Keep missing phases visible. One observation may settle a question of fact. A proposed rule can be justified across the specified situations before anyone uses it.
 
 > **Didactic Note: four practical questions**
 >

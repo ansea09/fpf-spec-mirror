@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:2 — Problem"
-line_start: 42472
-line_end: 42491
+line_start: 42162
+line_end: 42167
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,21 +38,7 @@ keywords:
 
 ### A.19.SelectorMechanism:2 - Problem
 
-Engineering teams regularly need to make “a selection decision” under conditions that are normal in projects:
-
-* comparisons are partial, multi‑criteria, or set‑valued,
-* evidence is incomplete or policy‑gated, and
-* different stakeholders ask for different “best” notions.
-
-If selection is not a first‑class mechanism boundary with stable semantics, the same high‑risk drift happens repeatedly:
-
-* **Silent winner forcing:** partial orders get collapsed to a single winner by ad‑hoc tie‑breakers or hidden weights.
-* **Hidden thresholds and constants:** thresholds, weights, dominance regimes, and default `PortfolioMode` fields get smuggled into implementations and become invisible in discussion and audit.
-* **Scalarization by convenience:** set‑valued comparison outcomes get replaced by a scalar “score summary” that is treated as decision‑relevant without being declared as such.
-* **Evidence coercion:** missing or unknown evidence gets treated as “good enough” (implicit pass) rather than yielding explicit `degrade` or `abstain`.
-* **Boundary erosion:** selection performs comparison, scoring, aggregation, or publishing.
-* **Selection-boundary drift:** a selected-set label is reused after candidate universe, finite upstream comparison-application basis or its required coverage, selection conditions, A.19 predicate, claim scope, selected context slices, reference plane, or evaluation window changed.
-* **Guard-output collapse:** `degrade` or `abstain` is treated as a selected-set member or as a generic selection result.
+A team wants a single winner, another wants every nondominated candidate and a third needs several that work together. The same comparison results may support only some of these requests. Did the supplier silently choose weights or discard a candidate? Did a missing comparison become a tie? Can the old shortlist still be used after the customer changes the criteria?
 
 ---
 

@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:9 — Consequences"
-line_start: 53664
-line_end: 53669
+line_start: 53061
+line_end: 53064
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -25,7 +25,5 @@ keywords:
 
 ### B.5.QD.CF:9 - Consequences
 
-The method can turn a conflict into a more useful construction question while preserving the purpose of the work. It also makes an impossibility usable: contributors can stop an unproductive search or decide which demand is open to change.
-
-Recovering premises and returning a proposal to the full need costs effort. Concentrating on the inference that changes the next action keeps this effort bounded. Some conflicts remain unresolved because the replacement operation, relevant knowledge or authority is unavailable.
+Recovering the decisive premise costs effort. It may yield an alternative or a reason to stop searching. A missing operation, knowledge or authority may still keep the work open.
 

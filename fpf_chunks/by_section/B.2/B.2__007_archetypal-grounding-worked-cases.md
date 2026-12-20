@@ -6,12 +6,12 @@ section_id: "B.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47097
-line_end: 47191
+line_start: 46656
+line_end: 46750
 dependencies:
   - "A.1"
   - "A.10"
@@ -95,9 +95,11 @@ B.2.3:5.1 shows a complete constructed comparison: an existing episteme supports
 
 #### B.2:5.3 - Capability Envelope Appears
 
-Several systems, methods, and work occurrences align and a new capability envelope appears. Establish the capability claim and the contributing facts under their patterns.
+A team gains a capability with outside help. What can the same team do after that help changes?
 
-Use `B.2.4` when capability or functioning changes raise a whole-reidentification question. Evidence supports the claim about those changes; the B.2 identity comparison determines whether the existing whole still suffices.
+For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Withhold the supplier’s selections. Can the team still get the facts on which to choose (A.2.2 §2.1)? Which choices can each participant make in time? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
+
+With the facts alone, who can devise or revise the rule for combining parts? Try a newly permitted combination. Follow it through generation and checking. Which rule still blocks it and who can change that rule (C.40 §4.2.1)? Recover actual contributions under B.1.5.EW §4.3. Apply :4.2 to the team’s continuity under its own rule. Use B.2.4 when the capability or functioning change calls into question which whole can carry that claim.
 
 #### B.2:5.4 - Lathe And Workpiece
 
@@ -111,11 +113,9 @@ A.1 recognition additionally requires the cell's boundary, interfaces, relevant 
 
 Replacing Pump #37's seal is an ordinary constituent change when the pump's reidentification rule admits that maintenance phase. The same pump remains the EntityOfConcern; use the maintenance, part-relation, work, transformation, and characteristic patterns and stop B.2.
 
-In the closed-loop case in :5.1, the claim concerns a regulated system with a stated objective. To identify an actual new system, establish why the prior configuration no longer carries that claim and how the organized sensor, controller, actuator and plant together satisfy A.1 and the `U.System` criterion. Ground the objective, the supervision and the capability required by this case under their own predicates.
+For the regulated system in :5.1, recover why the prior configuration cannot carry the claim and apply the construction, larger-assembly and System tests there. Establish the objective, supervision and capability on their own grounds.
 
-Its boundary, interfaces, relevant characteristics, and identity-preservation conditions must also satisfy at least one applicable governed larger-assembly construction method or rule under which the regulated system can remain a constituent. If that condition fails, the candidate fails A.1; if the needed evidence or dependency is unavailable, evaluation returns `unknown`.
-
-If the support for the reidentification assertion is present and its edition is current, a person or system performing receiving work may rely on it. If the same evidence is unavailable, evaluation can return `unknown`; use G.11 to test whether the edition is current for this use; and the actor may decline, defer, or reopen. None of those branches changes whether the regulated-system whole exists or whether the prior configuration remains the same whole.
+Now suppose the evidence becomes unavailable. Reassessment may now give `unknown`. Check the assertion’s currentness under G.11 and whether reliance is still justified (:4.8). Rely where support still suffices, defer, decline or reopen the question. Losing support changes neither the construction nor its history.
 
 #### B.2:5.6 - Selected Structure And Transformation Stops
 

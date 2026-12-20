@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:4 — Solution"
-line_start: 46226
-line_end: 46302
+line_start: 45812
+line_end: 45902
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -51,7 +51,7 @@ Use plain statements or an existing interface or contract that lets you make the
 
 Under those conditions, follow what the replacement supplies through the whole. Include any interaction before final output that the whole relies on.
 
-Choose existing evidence, an argument, a calculation or a trial that can settle the decision at proportionate cost. One violation defeats a general guarantee. One success can show how to do the job in that case.
+Use an available argument, calculation or counterexample when it settles the decision. One violation defeats a guarantee. A targeted trial may resolve a remaining question or show how to do the job in that case.
 
 **Can a faster operation slow the job?** Suppose two operations run back to back and their only interaction is shared preparation. For each feasible pair subtract the preparation time saved from the sum of their separate times. With partner J fixed, replacing B by A takes no longer exactly when
 
@@ -74,6 +74,20 @@ For example, an adapter might announce only that a test is complete. The recipie
 Can one adapter make a suitable choice in time for every group? Check constraints shared across groups and other uses of the same information. For a conversion meant to serve a whole class of jobs, see C.32.LCA §4.4.1.
 
 If a request affects what arrives, follow each rule through the requests and responses it can produce. For later choices, carry forward the same rule, including how it learns or adapts (C.43 §4.3).
+
+**Can the same test results lead to a different parent?** A developer chooses which methods to develop further after receiving k of n test reports. Replacing the test service changes the possible orders of arrival. For each service assume the same eligible candidates, one report each, and allow exactly the orders respecting required precedence, without ties (B.1.4 §2.1). Keep the preference between candidates fixed. Among candidates reported so far select all undominated ones, or the best under a total ranking with ties settled. For a particular parent X, identify every rival that beats X under that rule (C.18 §4.4).
+
+Use the next three tests with **that fixed ranking**. The reports may arrive in different orders.
+
+* **Possible at k?** Require X among the first k and exclude every such rival. Try exactly those requirements in B.1.4 §2.1. Even one rival can make selection impossible if its report must precede X’s.
+* **Certain at k?** Let L be the latest position of X and F the earliest of any such rival, or n + 1 if none (B.1.4 §2.1). X is selected in every order exactly for `L ≤ k < F`. Outside those bounds some order leaves X out or lets a rival in.
+* **Can we decide when to stop as reports arrive?** Suppose we can stop after any count from a through b, recognize X on receipt and keep every result in play. We need `L ≤ b` and `a < F`. Otherwise X can arrive too late or a rival by the first permitted stop. X must also precede each such rival in **arrival**. Otherwise some allowed order puts a rival before X. No stop in that order selects X. Together these conditions suffice. Stop as soon as at least a reports are in and X is present. No such rival can be present at a or arrive while we wait for X.
+
+**Example.** Only one parent will be used. Rank four candidates A, B, C, D from best to worst. Choose after two reports. B must arrive before A and D, and C before A. B is certain by two and A impossible before three. Now remove just the requirement that B precede D. The latest B and earliest A now both have position three, in different orders. No fixed count guarantees B. In the order C, D, B, A the first two give C. In B, C, A, D the first three give A. Yet choosing at two if B is present and at three otherwise guarantees B. Could two observers of the same stream have found C best at two and A best at three? No. If C won at two, C and D arrived first. B must then arrive before A, leaving A fourth.
+
+**What if the ranking could depend on arrival?** With unknown results, excluding every potential rival while ensuring X is reported suffices. To disprove a guarantee, exhibit an allowed order **and** results that can occur with it. For example, X must precede B and always beats B. A beats X exactly when A arrives last. After two of these three reports X is certain to win, even though A can arrive first and can beat X on another occasion.
+
+**Back to replacement.** If acceptance depends only on comparing each completed result with a fixed threshold, the same verdicts follow for the original candidates even when the parent changes. Check the cost and authority to change the stopping rule (§§4.4–4.5), including any deadline in clock time. To try the other parent, restore the state before the first changed observation or choice (C.40 §4.8.3). If the parent was already lost there, go back to where it could still be kept or regenerated. Can the successor vary it and test the new child? Rescoring the old children leaves that open.
 
 For an approximation identify what must survive, such as a bound, ordering, feasible action or error limit. Agreement after rounding in one case may leave that open.
 

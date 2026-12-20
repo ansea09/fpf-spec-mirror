@@ -6,12 +6,12 @@ section_id: "C.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:0 — Use This When"
-line_start: 59510
-line_end: 59523
+line_start: 58778
+line_end: 58791
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,15 +46,15 @@ keywords:
 
 ### C.3:0 - Use This When
 
-Use this pattern when a claim needs a reusable kind, a subkind comparison, a judgment about whether one exact candidate satisfies one kind, or an optional representation of the candidates that satisfy it in one exact context slice. A kind may be used locally without receiving its own public `U.*` name; “local” describes the bounded use, not an identity component.
+Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A local kind needs no public `U.*` name. “Local” limits the use.
 
-**What goes wrong if missed.** A source type, practice label, programming class, schema label, mathematical set, or public `U.*` name starts doing several jobs at once. A source boundary splits one unchanged kind; several kinds inside one source collapse; the kind is confused with its declaration; evidence is treated as membership; a non-applicable request becomes `unknown`; or a current extension becomes ontology.
+**What goes wrong if missed.** Two catalogues both say “customer”. Their criteria may differ. Even if the criteria agree, one catalogue may omit a qualifying customer.
 
-**What this buys.** A practitioner can classify an admissible candidate under a known kind without confusing the kind, its declaration and the judgment. A represented set of current members remains available when a query needs it; the conditions being classified retain their own rules.
+**What this buys.** Establish membership, then decide whether a list can support the receiving use.
 
-**Primary EntityOfConcern.** One typed-reasoning question: the exact `U.Kind` individual, its intended candidate domain and membership distinction, any `U.SubkindOf` comparison needed by the claim, and the C.3.2 candidate question the use asks. The exact `KindSignature` edition makes its effective designation and interpretation rules recoverable; the scheme and practice/source provenance are not stored on the kind.
+**Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
 **First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running and was the exchanger’s only connected supply in that interval. The exchanger meter recorded coolant flow, so #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
 
-**Not this pattern when.** Use `E.24.UK` when the question is admission of another durable public FPF U-kind. Use the direct subject pattern when the question is whether a physical quality, relation, registration, certification, publication occurrence, Work, or other governed condition obtains. Use `A.2.6` for claim, work, or publication scope and `C.29` when a separate mathematical representation or transfer question remains.
+**Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 

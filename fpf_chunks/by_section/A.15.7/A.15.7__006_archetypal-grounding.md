@@ -6,12 +6,12 @@ section_id: "A.15.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:5 — Archetypal Grounding"
-line_start: 34420
-line_end: 34463
+line_start: 34432
+line_end: 34477
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,15 +61,17 @@ If the organization's admitted case-handling Method already includes this steeri
 
 #### A.15.7:5.4 - AI recommendation
 
-An AI system using a model proposes the next inspection action, but a sensor condition changed after the model's input window closed. The model and recommendation remain separate from the deciding and performing Systems. The responsible deciding System refreshes the input, tests the recommendation under the current Method and safety constraints, uses a safe fallback, or stops. A confident score establishes neither currentness, authority, capability, nor the action.
+An AI system proposes an inspection action. A sensor condition has changed since the model's last input. The deciding System can refresh the input and check the proposal against the current Method and safety constraints, use a safe fallback or stop. Keep the model and proposal distinct from the Systems using them. Identify who proposed, decided and acted, even if one System did all three. A confidence score establishes neither those roles nor current validity, capability or authority.
 
 #### A.15.7:5.5 - Can we remove a service nobody books?
 
-**Example of a list that guides the choice.** An automatic dispatcher must book one service per parcel before collection. Each parcel goes to the east or the west district. All the dispatcher knows about the destination comes from the complete list of offers it gets before booking. The booking service lists carriers A and B in that order at fixed rates for every parcel. Of these two, only A delivers on time in the east and only B in the west. The service adds a courier option for every eastern parcel and for no others. The dispatcher books A when the courier appears and B otherwise.
+**Example of a list that guides the choice.** An automatic dispatcher must book one service per parcel before collection. Parcels go east or west. Only the offers reveal the district. The booking service always lists A and B in that order at fixed rates. Of those two carriers, only A delivers on time in the east district and only B in the west. Every eastern parcel also gets a courier offer. No western parcel does. The dispatcher books A when the courier appears and B otherwise.
 
-During a shift the booking service announces it will hide the courier offer because nobody books that service. Can dispatch continue as before? Compare an eastern parcel for which the dispatcher booked A with a western parcel for which it booked B. Both bookings remain possible. With the shorter list, the dispatcher would book B for both. Even a new rule for choosing between A and B could not guarantee timely delivery. The dispatcher would have exactly the same information in both cases.
+During a shift the service announces it will hide the courier offer because nobody books it. Both carriers remain available. Can dispatch continue as before? Compare an eastern parcel booked with A and a western one booked with B. The dispatcher would now see identical lists and book B for both. No rule for choosing A or B from those lists alone can guarantee timely delivery.
 
-The shift supervisor can ask the service to keep the offer visible while a developer prepares a replacement. For example, the service could drop the courier offer and include the district in every reply before booking. That would give the dispatcher enough information to repeat the old choices. Its present rule would still send both parcels by B. The developer can change it to select A for the east and B for the west using the district directly. If only timely delivery matters, the supervisor could instead arrange for one carrier that delivers on time in both districts and use it for every parcel.
+The supervisor can ask the service to keep the offer visible until a replacement works. For example, naming the district instead of listing the courier would let the dispatcher reproduce the old choices. Its present rule would still book B for both. A developer can change it to choose A for east and B for west by district. If only timely delivery matters, the supervisor could arrange for one carrier serving both districts in time.
+
+**Suppose the dispatch rules change again.** Only A and B are available. The service knows the district and parcel size. Only A delivers on time for eastern parcels and small western ones. Only B does for large western ones. All three cases occur. The dispatcher relies on the service’s message alone. Any reliable code can be agreed in time. Booking takes two values, one per carrier. To report the district too, the dispatcher must distinguish three combinations, east with A, west with A and west with B. If a separate label already gives the district alone, two values again suffice. Both are needed in the west.
 
 A booking history may show which carrier was booked each time. Who selected the carrier, using which inputs and which rule? Who placed the order? To investigate who recognized that the offer revealed the district, compare the developer’s original assignment and the material available then with the first proposed rule. The assignment itself might have supplied the clue. If only the installed rule survives, its origin may remain open (FPF.Reference §4).
 

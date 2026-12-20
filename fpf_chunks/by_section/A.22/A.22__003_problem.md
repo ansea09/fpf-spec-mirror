@@ -6,12 +6,12 @@ section_id: "A.22:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:2 — Problem"
-line_start: 43476
-line_end: 43495
+line_start: 43117
+line_end: 43122
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -69,21 +69,7 @@ keywords:
 
 ### A.22:2 - Problem
 
-FPF needs a selected-structure EntityOfConcern that is usable across domain ontologies, mathematical formalisms, architecture notations, and publication forms. Working projects often notice that "the structure" is doing work:
+A dependency recurs across cases. A description of a method may hide it. A model that compresses a trace may preserve one relation and lose another. An architect may need the organization of a holon before describing its architecture.
 
-- dependencies repeat across cases;
-- a method or work description hides an invariant relation;
-- a model compresses a trace by preserving one relation class and losing others;
-- a diagram shows an arrangement but is mistaken for the arrangement itself;
-- a mathematical lens exposes preserved structure but is then overread as ontology;
-- an architecture discussion needs selected structure over a holon before it can describe architecture.
-
-How can FPF let a practitioner name structure as an EntityOfConcern while preserving the distinction between:
-
-- selected structure and the source-description relation, source-use relation, evidence relation, lens output, simulation, generated representation, or declared substrate from which it was inferred or declared;
-- structure and a Description episteme or view of that structure;
-- structure and a publication face, diagram, table, graph, or publication form;
-- structure and mathematical-lens application;
-- structure and another FPF claim kind whose definition or test remains in the cited pattern;
-- structure in general and architecture-specific structure selected by `C.30`.
+How can we identify that organization as an `EntityOfConcern` across domain ontologies, notations and mathematical formalisms? Which changes affect it, and which affect only our evidence, the way we recovered it, a view or its publication? Use §4.7 to separate the claims.
 

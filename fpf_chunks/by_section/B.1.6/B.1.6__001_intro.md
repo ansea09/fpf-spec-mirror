@@ -6,12 +6,12 @@ section_id: "B.1.6:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:intro — Intro"
-line_start: 46615
-line_end: 46628
+line_start: 46208
+line_end: 46221
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,11 +46,11 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Use this when.** Use this pattern when a recipient needs to design or apply an account that combines measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
+**Use this when.** You need to design or apply an account combining measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
 
-**Not this pattern when.** If the question is the Method as a way of doing, use `A.3.1`. If it concerns whether an episteme is a MethodDescription, or the use of its claims about a Method as a way of doing, use `A.3.2`. If it is a work plan, use `A.15.2`. If it is whether Work occurred or which Work temporal part, episode, operational part, retry, resumption, or later occurrence is current, use `A.15.1`. If it is work-entry readiness, full-kit condition, or resource readiness before work entry, use `A.15.5`. If it is bounded aggregation of already recovered temporal relations without resource accounting, use `B.1.4`. If it is a transformation claim, use `A.3.4`. If resource gain leaves whole identity in question, use `B.2`; use `B.2.P` only when emergence-family wording is unresolved.
+**Not this pattern when.** Use `A.3.1` to identify a Method, `A.3.2` for a MethodDescription or reliance on its claims, `A.15.2` for a WorkPlan. Use `A.15.1` for occurrence, temporal and operational Work parts, episodes, retries and resumptions, `A.15.5` for entry readiness including resources and full kit. For time relations alone use `B.1.4`, for transformations `A.3.4`, for whole identity `B.2` and for unclear emergence wording `B.2.P`.
 
 **What goes wrong if missed.** A convenient resource total is taken from a method description, plan, dashboard or phase label without warranted input values, identified accounting subjects and a combination rule that handles any overlap.
 
-**What this buys.** The practitioner can specify an appropriate resource account or justify its typed total, vector, interval or bounded estimate from its input values, included subjects, accounting scope, time basis and operative rules, and check whether the same resource contribution has been counted more than once.
+**What this buys.** Design the account or justify a total, vector, interval or bound. Establish which uses to count once and when an upper bound suffices.
 

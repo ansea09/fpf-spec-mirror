@@ -6,12 +6,12 @@ section_id: "C.40:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:7 — Conformance Checklist"
-line_start: 94958
-line_end: 94981
+line_start: 94870
+line_end: 94894
 dependencies:
   - "C.11"
   - "C.18"
@@ -36,6 +36,7 @@ keywords:
 - For persistence or recovery, continuation states are realizable and compatible with the rule; original-start ability and functioning after recovery receive the trials required by their claims.
 - Adaptive operation choice supplies execution after selection, a result-update rule and the continuation conditions of its comparison.
 - Comparing future development returns a joint account of difference, quality and admissibility to the starting material or mapping; its trial supports only the continuation performed.
+- When a change to the generator is justified by an unreachable child or a lost intermediate, show why the old search could not reach or keep it. Check the proposed child and any required intermediate changes on their own conditions.
 - Repeated contraction specifies survival, feasible regrowth and the next event, with loss and total work included in comparison.
 
 - For model-assisted policy search, action realization, model predictions, actual outcomes and translated expert behavior have separate grounds; the returned policy retains the observations and conditions it needs.

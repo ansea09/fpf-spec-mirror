@@ -6,12 +6,12 @@ section_id: "A.19.USCM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__007_archetypal-grounding-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:5 — Archetypal Grounding — informative"
-line_start: 41591
-line_end: 41620
+line_start: 41425
+line_end: 41449
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -27,12 +27,7 @@ keywords:
 
 #### A.19.USCM:5.1 - From admitted measurements to scores
 
-Think of USCM as **admissibility‑gated scoring**:
-
-* Input: “an admitted profile of measures for this bearer, criteria, comparison basis, evidence policy and result use, with any scope or window that qualifies that use, plus the CN-Spec and CG-Spec editions that declare those bounds”
-* Output: “a set of score measures that downstream steps may compare/select on”
-
-**USCM is allowed to transform measures only within the admissibility surface (SCP+CSLC), and it must not hide normalization, aggregation, or ordering.**
+What did the method assign to these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in §4.2, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
 
 #### A.19.USCM:5.2 - Evaluating plans for a product rollout
 
@@ -40,7 +35,7 @@ A program manager evaluates competing rollout plans for a product launch.
 
 * The admitted profile includes measures like `{Cost, LeadTime, Reliability, RiskExposure, CarbonPerUnit}`.
 * The CG-Spec's SCP states the allowed transforms and their output meanings. A rescaling that preserves a ratio chart uses a positive factor; an interval-chart conversion uses its admissible affine rule. A different scoring function declares its score Scale and valuation instead of claiming that any monotone function preserves the original quantity.
-* USCM runs `Score(...)` and outputs a score profile such as `{UtilityScore, RiskScore}` rather than forcing a single number.
+* The manager uses the declared scoring method to obtain a profile such as `{UtilityScore, RiskScore}`. Both dimensions remain available for comparison.
 * A plan lacks sufficient evidence for RiskExposure. In this constructed case the declared method can return a bounded risk-score interval from the available inputs, and the effective failure policy permits that qualified output. ScoreEligibility returns degrade only if the non-evidence conditions still hold. Audit retains the interval meaning, limitation and CN/CG editions. If the method has no defined result on the available inputs, the result is abstain instead.
 
 A downstream comparison can use that interval only under a rule that accepts its meaning and uncertainty. The audit identifies the grounds; it does not supply a missing comparison rule.

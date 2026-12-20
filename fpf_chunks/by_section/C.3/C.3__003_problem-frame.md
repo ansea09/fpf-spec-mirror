@@ -6,12 +6,12 @@ section_id: "C.3:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:1 — Problem Frame"
-line_start: 59524
-line_end: 59533
+line_start: 58792
+line_end: 58799
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,11 +46,9 @@ keywords:
 
 ### C.3:1 - Problem Frame
 
-`U.Kind` is the admitted meta-kind whose individuals are reusable intensional classification distinctions. One kind individual is recovered by its declared candidate domain, the membership condition that distinguishes intended members from non-members, and the continuity rule for a material declaration change. A `KindSignature` states that content for repeated use but is not the kind itself. A current extension can change while the kind continues, and two different intensional kinds can happen to classify the same current candidates.
+`U.Kind` is the admitted meta-kind of reusable intensional classification distinctions. Establish identity from the candidate domain, the operative distinction between members and non-members and the continuity rule. Two distinct kinds can agree on all current candidates. A candidate can change membership while the kind continues.
 
-A practice, source, team, or locality tells a reviewer where meaning may have changed. It does not decide kind identity. When a typed use moves, compare the exact membership distinctions. Reuse the same kind when the candidate domain and operative distinction continue. If they differ, identify two kinds; only then can C.3.3 ask whether an exact directional `KindBridge` obtains.
-
-When local wording or interpretation also differs, F.9 may relate the corresponding F.17 cells, but it neither creates the kinds nor maps a reference scheme as a whole.
+A change of practice, team or source prompts comparison. Reuse the kind if the domain and distinction continue. If they differ, identify the kinds separately before considering a directional `KindBridge` (C.3.3). F.9 can relate F.17 cells when local senses differ. It neither creates kinds nor maps a scheme as a whole.
 
 A change to the declaration's effective reference scheme identifies another episteme under C.2.1. Judge its `U.Signature` membership under A.6.0 and its `KindSignature` qualification under C.3.2 separately; call it another edition only when the C.2.1 `EpistemeEditionRelation` obtains. C.3.1 separately decides kind continuity. A changed `U.ContextSlice` alone creates neither a kind nor a bridge.
 

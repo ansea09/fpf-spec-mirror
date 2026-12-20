@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.2.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.29.2 — Computational Formulation"
-line_start: 76281
-line_end: 76669
+line_start: 75749
+line_end: 76141
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -125,13 +125,17 @@ Limit the claim to what the argument or observation supports. A trace establishe
 
 #### C.29.2:4.5 - Resolve accuracy and computational limits that affect the use
 
-A well-defined mathematical object need not have the finite representation or uniform procedure being assumed. Ask what information the input representation provides and which operations are effective on it. Replacing “all real numbers” by finite strings, an evaluation oracle or a family of increasingly accurate approximations changes the computational problem. If a computability or impossibility claim matters, obtain the applicable subject argument rather than inferring it from a failed attempt.
+What operations can the recipient perform on the actual input? A finite string, a service answering questions and a sequence of approximations can represent the same value with different consequences.
 
-For a finite search domain with an effective test, explicit enumeration can provide a terminating baseline. It may be too expensive, but it separates an obtainable procedure from an open construction. For an unbounded search, failure to find an answer in the allotted time leaves a different result; it does not establish nonexistence.
+**Can finer readings settle the comparison?** To decide `x ≤ c` for a rational limit *c*, obtain certified bounds `l ≤ x ≤ u`. Accept when `u ≤ c`, reject when `l > c`. Otherwise tighten the bounds, compare directly or reformulate (§5.2). If the distance from *x* to *c* is known to be at least *δ > 0*, an interval narrower than *δ* suffices. Establish what it costs to get one.
 
-For numerical work, connect the stopping test to the result the recipient will use. An error bound sufficient for reporting a value may still allow both answers to a threshold question. Compare the full error interval with that threshold. If it crosses the threshold, try a direct comparison, a tighter enclosure or a reformulation of the test. Locate the errors from input representation, approximation, arithmetic and output conversion and justify how they combine. To use the result for a physical decision, also account for consequential model and measurement uncertainty.
+Justify the combined bound from input, approximation, arithmetic and output conversion errors. For physical decisions include relevant measurement and model uncertainty. A common error in two readings can cancel in a difference and persist in their average (C.16.IR §4.3). A precision adequate to report a value may leave a threshold decision open.
 
-If finite precision can reverse a decisive comparison, increase precision, use a justified enclosure, reformulate the test or return that comparison as unresolved. If an iteration no longer changes its stored state, a limit of the ideal iteration does not show that the implementation will reach the requested tolerance. Return to the representation or stopping rule. Narrow the claim only when the narrower answer remains useful and the change is explicit.
+Suppose instead that for any positive rational width the supplier can return any closed rational interval of that width containing the same real *x*. You must decide for every *x*. At `x = c` the supplier can always centre the interval on *c*. After any finite number of such answers, a slightly larger *x* fits them all. The procedure would give the same answer where the two cases require different ones. **No procedure using only these replies guarantees an exact verdict in finitely many steps.** The entire sequence with widths tending to zero determines *x*. The recipient cannot wait for the entire sequence.
+
+Change what the supplier provides or what the recipient must decide. Exact counts on a known grid can support exact comparison (C.2.3 §16.4). If either verdict is permitted in a band `[c − ε, c + ε]` for rational `ε > 0`, request width below `2ε`. Accept when `u ≤ c + ε`, otherwise `l > c − ε` permits rejection. This needs authority to use that band. With the original requirement, report an unresolved comparison if the available means leave both answers possible.
+
+If you can list a finite domain and test each item, enumeration gives a terminating baseline. Estimate its cost. Stopping an unbounded search without an answer does not prove nonexistence. If the stored state stops changing, verify that the required accuracy is already attained or return to the arithmetic and stopping rule. The limit of the ideal iteration alone cannot warrant that conclusion.
 
 #### C.29.2:4.6 - Calculate costs from the chosen representation
 
@@ -382,9 +386,9 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 #### C.29.2:11.2 - Choose numerical methods by their guarantees and costs
 
-The [SciPy bisection documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states the bracketing premises and its absolute-plus-relative termination criterion. **Adopt** explicit tolerance selection in :4.5; library defaults need not match the receiver's requirement.
+[Park et al., §1](https://lmcs.episciences.org/13822) give semantics for exact real computation with partial comparison and a choice between overlapping alternatives. Section 4.5 derives the obstruction from the permitted replies. It calls for agreement on acceptable outcomes before using overlap.
 
-[The documented Brent routine](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) is an alternative combining bracketing, bisection and interpolation. **Adapt** the choice in :5.2: retain bisection for its simple bound and small exact case, while considering Brent's method when function evaluations are costly. The trade-off is a simpler argument for potentially more evaluations. Reopen for a changed function class, tolerance, evaluation cost or finite precision failure.
+[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Use the receiver's accuracy requirement. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
 
 #### C.29.2:11.3 - Cost the represented objects, not the problem label
 

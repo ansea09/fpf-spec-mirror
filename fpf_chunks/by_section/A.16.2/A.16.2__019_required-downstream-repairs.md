@@ -6,12 +6,12 @@ section_id: "A.16.2:20"
 section_title: "Required Downstream Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__019_required-downstream-repairs.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:20 — Required Downstream Repairs"
-line_start: 37459
-line_end: 37469
+line_start: 37479
+line_end: 37489
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,10 +36,10 @@ keywords:
 ### A.16.2:20 - Required Downstream Repairs
 
 #### A.16.2:20.1 - Stale downstream publication/work-target rule
-A retreat or retirement often leaves stale downstream publications or Work targets behind: prompts, claims or questions recovered through `A.6.A`, evaluative notes, requirement candidates, or Work hooks that were admissible only under the prior closure, route selection, or endpoint-use disposition. A conforming retreat should therefore name which downstream publications or Work targets remain valid, which must be revised, and which must be withdrawn.
+Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
 
 #### A.16.2:20.2 - Narrow retreat propagation
-Retreat propagation should be as narrow as truth permits. If only one framing scaffold failed, then only the downstream publications or Work targets that depend on that scaffold need revision. Over-broad rollback is wasteful; under-broad rollback leaves false route, endpoint, publication, or current-use claims in circulation.
+If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](https://fpf.tools/C.40:4.2.1)).
 
 #### A.16.2:20.3 - Retreat timestamping and witness continuity
 Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.

@@ -6,12 +6,12 @@ section_id: "C.3.A:6"
 section_title: "Conformance checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__007_conformance-checklist-normative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:6 — Conformance checklist (normative)"
-line_start: 60855
-line_end: 60875
+line_start: 60121
+line_end: 60141
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -35,14 +35,14 @@ keywords:
 
 | ID | Requirement |
 | --- | --- |
-| **GC-01** | A universally quantified claim pins both kind declarations. Its restriction uses identity, subkind inclusion or a justified correspondence that covers the intended receiving domain and preserves the required inference. For a producer output, check compatibility towards the consumer's input over the output domain claimed. Declaration-level use needs no individual candidate. |
-| **GC-02** | Every claim-to-candidate use pins candidate, claim kind, receiving kind, both needed signature editions, and slice; it checks admissibility before evaluating the target receiving judgment and consuming `true`/`false`/`unknown`. An inadmissible request retains `not-applicable` without a judgment. |
-| **GC-03** | `not-applicable`, `unknown`, and known `false` remain distinct from each other and from guard refusal. |
-| **GC-04** | RoleMask use recovers the declaration episteme and, when the use is candidate-bearing, the exact masked judgment; any MaskAdapter remains a separate declaration. |
-| **GC-05** | Cross-context use compares kind identity and recovers each bridge channel required by its own applicability, the exact target declaration, and a target judgment supported for the candidate and slice when the receiving use is candidate-bearing; penalties route to R only. |
-| **GC-06** | Scope, `Gamma_time`, freshness, type compatibility, admissibility, classification, and disposition remain separate. |
-| **GC-07** | SpanUnion preserves one typed claim and line independence; candidate-specific evidence names exact candidates and judgments. |
-| **GC-08** | KindAT appears in no guard, and no plan, row, card, log, or slice substitutes for an actual candidate or Work occurrence. |
+| **GC-01** | Pin both kind declarations. For a universal claim establish coverage and preservation of the inference (§4.1). For outputs check towards the consumer over the claimed domain (§4.3). Neither declaration check needs an invented candidate. |
+| **GC-02** | For each claim application recover candidate, claim and receiving kinds, signature editions, slice and the §4.2 result. |
+| **GC-03** | Preserve `not-applicable` without judgment, `unknown`, known `false` and the separate disposition. |
+| **GC-04** | Recover RoleMask and any distinct MaskAdapter. For candidate use apply §4.4. |
+| **GC-05** | For cross-context use apply §4.6, with each required bridge and the target declaration. Route justified effects only to R. |
+| **GC-06** | Keep E-06 distinctions and check `Gamma_time` separately from freshness. |
+| **GC-07** | Preserve one claim, independent lines and per-candidate results in SpanUnion. |
+| **GC-08** | Exclude KindAT from guards. Plans, rows, cards, logs and slices cannot stand in for candidates or Work. |
 
 #### C.3.A:6.1 - Proven-equivalent aliases
 

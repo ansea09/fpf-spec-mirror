@@ -6,12 +6,12 @@ section_id: "C.41:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:intro — Intro"
-line_start: 98524
-line_end: 98529
+line_start: 98457
+line_end: 98462
 dependencies:
   - "A.3.1"
   - "A.3.2"

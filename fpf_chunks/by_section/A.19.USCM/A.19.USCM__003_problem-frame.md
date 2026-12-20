@@ -6,12 +6,12 @@ section_id: "A.19.USCM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:1 — Problem frame"
-line_start: 41421
-line_end: 41436
+line_start: 41280
+line_end: 41283
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -25,17 +25,5 @@ keywords:
 
 ### A.19.USCM:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats scoring as a **mechanism boundary** (authoritative membership: `A.19.CHR:4.2`). Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite conditions (`A.19.CHR:4.3`).
-
-Within the canonical suite-closed protocol, USCM appears as the `score` stage (after `normalize` and `indicatorize`, before comparison and selection). USCM’s surface is admissibility-first: it produces **score measures** from admitted profiles while remaining constrained by the ScaleComplianceProfile (`CG-Spec.SCP`) and by scale-lawfulness (CSLC).
-
-USCM exists to keep a distinction between:
-
-* **normalization** (UNM),
-* **indicatorization** (UINDM),
-* **scoring** (USCM),
-* **aggregation/folding** (ULSAM), and
-* **comparison/ordering/selection** (CPM + SelectorMechanism),
-
-so that each commitment has a single place to live, can be audited, and can evolve without smuggling extra semantics into adjacent steps.
+In the CHR suite (A.19.CHR §§4.2–4.5), membership fixes no order. The canonical protocol scores admitted profiles after normalization and indicator choice, before optional aggregation, comparison and selection. Each operation can be checked and changed separately. The scoring rule must satisfy the ScaleComplianceProfile (`CG-Spec.SCP`) and scale lawfulness (CSLC).
 

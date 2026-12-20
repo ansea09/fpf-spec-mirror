@@ -6,12 +6,12 @@ section_id: "A.16.0:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:9 — Consequences"
-line_start: 37000
-line_end: 37002
+line_start: 37020
+line_end: 37022
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -43,5 +43,5 @@ keywords:
 ---
 
 ### A.16.0:9 - Consequences
-Readers can recover which epistemes supplied later claims, what changed or was lost, and how that history constrains the next use. The trade-off is more explicit publication of position claims, lineage links, move kinds, loss notes, next-use docking, and any actual responsibility handoff when history is worth publishing.
+Readers can recover which epistemes supplied later claims, what changed or was lost and how this constrains the next use. Explaining how the selection was made may require evidence from before publication. Weigh the cost of keeping that evidence against what the next user would have to reconstruct.
 

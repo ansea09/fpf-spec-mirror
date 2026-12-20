@@ -6,12 +6,12 @@ section_id: "B.1.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:0 — Use This When"
-line_start: 44559
-line_end: 44583
+line_start: 44150
+line_end: 44165
 dependencies:
   - "A.1"
   - "A.10"
@@ -31,20 +31,11 @@ keywords:
 
 ### B.1.1:0 - Use This When
 
-Use this pattern when an aggregation, architecture, assurance, or construction claim depends on how candidate parts, members, phases, portions, or external relations depend on each other.
+Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-Typical moments:
+**First useful move.** What change could reverse the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
-- a dependency diagram is used to justify a claim about the whole;
-- a graph mixes parthood, mapping, order, time, resource, and boundary-crossing relations;
-- a project needs to know whether a relation is part-whole, dependence, representation, influence, source use, publication use, or evidence relation;
-- a selected dependency structure will be expressed with a graph, table, matrix, or another mathematical or representation lens.
-
-**First useful move.** Start with the decision and what would make its answer differ. Identify the participants and the relation that could transmit that difference before choosing graph notation. Use B.1.1:4.3 to distinguish common relation kinds, then follow the pattern that defines or tests the relation in question.
-
-**What goes wrong if missed.** A generic "depends on" edge can conceal different relations. External influence, order, or temporal dependence may be mistaken for parthood, and mathematical checks may appear precise while the relation being checked remains unclear.
-
-**What this buys.** The practitioner can use dependency evidence in a B.1 aggregation claim while keeping the relations distinct from their graph representation.
+**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 
 **Not this pattern when.**
 

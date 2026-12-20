@@ -6,12 +6,12 @@ section_id: "C.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:5 — Archetypal Grounding"
-line_start: 55282
-line_end: 55289
+line_start: 54636
+line_end: 54651
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,9 +42,17 @@ keywords:
 
 ### C.2:5 - Archetypal Grounding
 
-**Composition rule.** *Compose knowledge by Γ_epist with explicit support roles, dependence, scope, input meanings and any scales used. Use the receiving model for any R calculation; where no common model is justified, retain a bounded synthesis with its separate support and limitations. Identify the episteme by claim content, EntityOfConcern, and effective reference scheme; keep empirical grounding, edition, viewpoint selection, view conformance, representation, publication form, publication occurrence, and carrier in their own direct relations.*
+*What claim must hold here? Which premises do we need together? Which share a source? Where does each apply? Who established the connection, and on what grounds? What can we infer without a common measure of support? Which argument can I still make if a premise changes?*
 
-**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. The design team uses a heat-flow model and a fast-charge operating envelope to decide whether the subsystem can keep the cells within the specified temperature range. “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” To combine the sources for that decision, trace each premise. The bench report establishes a test result for the pump. The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects the resulting heat removal to the cells’ temperature under fast charge. A validated bound on that temperature under the specified conditions could also settle the decision directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
+**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
+
+**Which reports will the next team need?** Suppose five reports establish the bound directly for particular charging settings. The next team can retrieve only the ones we keep. They will be told which report, if any, has been withdrawn. They must then present one valid report for whichever setting is requested.
+
+* A covers low and medium. B covers medium and high. C, D and E cover low, high and medium respectively.
+* Low forces us to keep A and C. High requires B and D. At medium A and B already give two choices. We can omit E ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)).
+* Now allow a calibration fault invalidating A and B together as an alternative to a single withdrawal. Keep E too. It could be the only valid report for medium. The argument from installed flow could still settle the temperature question. A request for the report still needs the report.
+
+**Now suppose the next team can still check a calibration.** They have kept A through D. C and D are confirmed. A and B each depend on approval of the same calibration. No further withdrawals are possible. The team must say whether it holds a valid report for a setting to be named later and supply one if so. Low and high are covered. Only medium needs a check. One verdict on that calibration settles both reports. If A and B instead depend on separate calibrations and all outcomes are possible, either approval suffices but one refusal leaves the other decisive. Secure both answers if you have to ask in advance. A confirmed E would save both inquiries (C.29.1 §4.4.2). A new trial could support the temperature claim. Check whether the recipient may accept a new report.
 
 **Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` names historical forcings, resolution, and assumptions. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Its representation may include domain equations and a tabular schema; reasoning between them uses their correspondence and any preservation limits. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
 

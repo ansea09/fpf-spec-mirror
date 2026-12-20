@@ -6,12 +6,12 @@ section_id: "B.4.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:4 — Solution"
-line_start: 49752
-line_end: 49843
+line_start: 49142
+line_end: 49235
 dependencies:
   - "A.15"
   - "A.16"
@@ -38,11 +38,13 @@ Begin with the decision the recipient can make and the time they have to make it
 
 Choose how far to follow the cue. Hold the local observation fixed and vary its use elsewhere. Then hold an overall reading fixed and vary the affected parts or occasions. Which variation changes someone’s next decision or invalidates its grounds? Retain that distinction and the link to the recipient’s use. A common instruction applicable to all remaining cases can settle the action while their identities or causes remain open. Where the answer differs, look for a timely way to distinguish the cases, state the condition to the recipient, or identify what remains undecidable on the available evidence.
 
+**What would make the recipient choose differently next time?** If the recipient will have to choose again, vary a ground for today's choice while keeping the published result fixed. What would tell them it had changed? Check that following the proposed route leaves them a way to learn that in time (§20.2).
+
 Some continuations are alternatives. Others supply different results the recipient needs together. In that case establish how those results could be combined, by whom and by when. Choices that each participant could carry out alone may require the same unavailable hour or depend on information the participants cannot share in time. If asked for one justified continuation, give it with its grounds. If asked to identify every admissible continuation, establish why the set covers them. The publication sequence for a stabilized cue is:
 
 `Observe -> Notice -> Stabilize -> Route`
 
-For the requested or needed route publication, use the `RoutedCueSet` form, normally downstream of `PreArticulationCuePack`. `RoutedCueSet` names the reusable publication rules defined below. The filled account states candidate routes and selection claims; C.2.1 governs its episteme identity. Its expression follows the route-form rules and, when selected, the presentation rules of an MVPK face under E.17.
+For publication use the `RoutedCueSet` publication rules below, normally after `PreArticulationCuePack`. The resulting account states the routes and selection claims. C.2.1 governs its identity. Apply E.17 for any selected MVPK face.
 
 The route publication should identify:
 
@@ -54,7 +56,7 @@ The route publication should identify:
 - any **conditions that would change the candidate set or its selection**,
 - and any published **typed downstream publication**.
 
-Use an existing publication if the intended users can obtain what they asked for in the agreed form. They may need one way to proceed, a comparison of alternatives, a recommendation with its grounds or an account of who selected a route and why. A reasoned choice by the authorized operator or body, a recommendation delivered to its intended recipient, a publication available to its recipients, and an intervention that actually took place each have their own grounds.
+Reuse a publication that meets the agreed need and form. Establish separately any claims of an authorized choice, delivery of a recommendation, availability of the publication or actual intervention.
 
 For specialization-sensitive routes, state the declared task family or utility target, any budget condition that qualifies the proposed continuation, any unresolved fact needed for its use or selection, and the downstream subject pattern with its entry conditions.
 
@@ -76,15 +78,15 @@ A conforming route account may include these fields:
 
 `RoutedCueSet` is not the late endpoint. `articulationThresholdStatus` and `closureStatus` report guard state only; their governance remains with `C.2.4` and `C.2.5`, and route discrimination may cite `C.2.6` or `C.2.7` when source or use conditions or representation-factor differences affect the route choice.
 
-`candidateRouteSet` is the core here. When reporting a selection, use `routeDecision`, `selectedRoute`, `routeRationale` and `routeSelectionStatus` to distinguish the decision, its status and what is known about its grounds. A record can identify a past choice while leaving the chooser's reasons unknown. They do **not** belong in `PreArticulationCuePack`.
+`candidateRouteSet` is the core here. When reporting a selection, use `routeDecision`, `selectedRoute`, `routeRationale` and `routeSelectionStatus` to distinguish the decision, its status and what is known about its grounds. A record can identify a past choice while leaving the chooser's reasons unknown. Route decisions and their grounds do **not** belong in `PreArticulationCuePack`.
 
 The status reports which candidate routes remain live and any selection made; endpoint admission, publication availability, current use or retirement, and any authority relation remain separate claims under A.16 and their patterns.
 
 Use `sourceCuePackRef` when the originating early form is a cue pack; otherwise identify the equivalent early form and the stabilized cue it preserves.
 
-Use `publicationFaceRefs` when publication or review needs to identify the selected MVPK face forms. An expression of the route account or a later typed account follows its content form's rules and the presentation rules of any selected MVPK face. Selecting a face alone does not establish that the content rules are satisfied.
+Use `publicationFaceRefs` to identify any MVPK faces needed for publication or review. A face supplies rules of presentation. Check the route or downstream content against its own form.
 
-One `RoutedCueSet` can describe several candidate routes. A lineage fork requires distinct successor epistemes or project records under their identity and lineage rules. Use `C.2.1` for episteme identity; publication availability remains separate under `E.24.PUB`.
+One `RoutedCueSet` can describe several routes. For a lineage fork see §20.3. For publication availability use `E.24.PUB`.
 
 #### B.4.1:4.2 - Starter route family and conditional extension species
 The candidate route set may contain, among others:

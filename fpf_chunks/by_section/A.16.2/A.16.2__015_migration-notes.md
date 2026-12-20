@@ -6,12 +6,12 @@ section_id: "A.16.2:15"
 section_title: "Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__015_migration-notes.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:15 — Migration Notes"
-line_start: 37413
-line_end: 37420
+line_start: 37433
+line_end: 37440
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,5 +39,5 @@ keywords:
 Older language often talks about "going backwards" or "regressing". The preferred migration is to name whether the change is reopen, sketch-backoff, respecify, or retire, and which route, endpoint, publication, current-use, or actual relation claim changes.
 
 #### A.16.2:15.2 - Integration reminder
-When retreat affects a subject result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15`, identify which action claim, question, evaluation, Work hook or current use relied on the withdrawn ground. Revise the conclusion you are authorized to maintain. Where another party controls the decision or publication, communicate the changed basis through the applicable route if that party needs it for the affected use. Preserve the earlier act as history and identify any new decision when made.
+When a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes, which action claim, question, evaluation, Work target or current use depended on it? If another party needs the correction, send it through the applicable channel. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](https://fpf.tools/A.15.10:4.5)). Keep the earlier act and any new decision distinct.
 

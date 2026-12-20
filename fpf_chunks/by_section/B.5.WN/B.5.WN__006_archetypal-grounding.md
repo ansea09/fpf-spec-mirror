@@ -6,12 +6,12 @@ section_id: "B.5.WN:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:5 — Archetypal Grounding"
-line_start: 50709
-line_end: 50780
+line_start: 50099
+line_end: 50170
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -56,15 +56,15 @@ The records already account for the 25-minute difference between receipt and res
 
 A writer is asked whether knowing that both of two real addends are irrational determines whether their sum is rational. The writer knows the usual proof that `sqrt(2)` is irrational. One note contains a theorem about a different pair of addends. Adding a rational number to an irrational one yields an irrational sum. If the sum were rational, subtracting the rational addend would make the other addend rational.
 
-A rough second note asks whether adding two positive irrational numbers must also yield an irrational number. Keeping the quantifiers in the formulation makes a counterexample searchable. The writer tries `sqrt(2)` and `2 - sqrt(2)`. Both are positive. The second is irrational, since making it rational would make `sqrt(2)` rational by subtraction. As a counterexample to the positive-irrational-sum conjecture, this pair suffices because its entries are positive irrationals and their sum is 2.
+A rough second note asks whether adding two **positive** irrational numbers must also yield an irrational number. To break the conjecture, the writer chooses a rational sum first. Split 2 into `sqrt(2)` and `2 − sqrt(2)`. Both are positive. If the second were rational, subtraction would make `sqrt(2)` rational. The writer keeps the pair with the short proof and links it to the earlier note. The earlier argument by subtraction now helps **construct** a counterexample.
 
-The new note retains the two values and that short justification. Its link to the first says: “The first proof requires a rational addend; replacing that condition by an irrational addend permits a rational sum.” Separating the counterexample from its positivity and irrationality grounds would make later use require reconstruction. A small connected note is sufficient.
+The writer also needs an irrational total. Take `sqrt(2)` twice. If `2sqrt(2)` were rational, division by 2 would make `sqrt(2)` rational. Both examples meet the stronger positivity condition. Together they settle the assignment.
 
-The writer also needs grounds that an irrational total is possible. A second pair satisfying the note’s stronger positivity condition suffices. Using `sqrt(2) + sqrt(2) = 2sqrt(2)` gives such a pair: if that sum were rational, division by the nonzero rational 2 would make `sqrt(2)` rational. The two cases support the bounded answer that the sum can be rational or irrational.
+A reader asks for **every attainable total with unrestricted signs**. An assistant suggests splitting the targets by rationality. The writer uses that suggestion. For a rational target `t`, replace 2 in the subtraction argument by `t`. For an irrational one, use `t/2` twice, since doubling a rational half would give a rational total. Every real total is attainable.
 
-The writer can now answer the assignment. Both examples satisfy its premises, and their sums have different rationality. The first note explains why its theorem cannot decide between them. If a reader asks for **every attainable total with unrestricted signs**, the same two examples supply only two totals. For any rational target `r`, take `sqrt(2)` and `r − sqrt(2)`, which are both irrational. For an irrational target `t`, take `t/2` twice. If `t/2` were rational, doubling it would make `t` rational. Thus with unrestricted signs every real total is attainable. The second question needs this argument across targets. The first can end with the two examples.
+The writer notices a new question. **Can I generate candidates without knowing which case applies?** Keep the subtraction and vary the first addend. Pair each of `sqrt(2)` and `2sqrt(2)` with its complement to `t`. If both complements were rational, their difference `sqrt(2)` would be rational. The list always contains a solution. One fixed first addend cannot suffice across all targets, since the target could equal that addend.
 
-A later question about squares can enter through the same concern with what an operation preserves. The present note does not answer it. The writer either develops that question through the relevant mathematics or retains the possible connection for another occasion.
+What if the recipient needs **one guaranteed pair**? Suppose the writer can pass on exact expressions in `t`, but must choose between these two first addends knowing only an interval of positive length containing `t`. For either choice, subtract it from the interval. The resulting interval contains a rational number, so the chosen complement could be rational. Generating a sufficient list and selecting a valid member require different help. That distinction is worth keeping with the proof.
 
 #### B.5.WN:5.3 - Carry a developing question into operational case work
 

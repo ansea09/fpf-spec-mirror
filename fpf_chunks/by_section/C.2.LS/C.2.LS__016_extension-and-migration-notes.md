@@ -6,12 +6,12 @@ section_id: "C.2.LS:15"
 section_title: "Extension and Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__016_extension-and-migration-notes.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:15 — Extension and Migration Notes"
-line_start: 57976
-line_end: 57996
+line_start: 57249
+line_end: 57262
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -48,18 +48,11 @@ keywords:
 Contexts may extend the profile with local threshold refs, route notes, or additional descriptive aids, but they shall not add a new master facet that collapses the named facet set into one summary factor.
 
 #### C.2.LS:15.2 - Migration from surrogate prose
-When a stage label carries a claim used in routing, comparison or another decision, recover the readings and conditions it abbreviates. Examples include:
-
-- "the episteme is still early",
-- "the issue is not mature enough",
-- "the note is ready",
-- "the cue is still raw".
-
-For that use, state the relevant readings or relation claims and their grounds, whether any relied-on threshold is met, and the governing rule for the resulting move. An ordinary description with no such operational claim needs no profile expansion.
+When “early”, “immature”, “ready” or “raw” affects a decision, recover the readings, conditions and grounds behind it. Test any threshold and recover the rule for the move. For a change of use start with C.2.2a §4.10. Ordinary descriptions without such a claim need no expansion.
 
 #### C.2.LS:15.3 - Boundary reminder
 Use the profile to refer to facet readings and applicable thresholds. Definitions and tests for moves, Bridges, Scales and bundles remain with their governing patterns.
 #### C.2.LS:15.4 - Use a facet selection in an assessment
 
-A record containing only references to facet definitions supplies a selection of Characteristics and any separate source or use questions to be answered. To use it for a position assessment, add or cite the required readings and relation claims, identify the episteme edition being assessed and state the assessment scope. Retain the definition references so the meaning of each reading remains recoverable.
+To turn a selection into an assessment, retain its definition references. Add or cite the assessed edition, scope, readings and relation claims.
 

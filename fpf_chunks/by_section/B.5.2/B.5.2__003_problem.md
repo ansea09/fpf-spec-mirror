@@ -6,12 +6,12 @@ section_id: "B.5.2:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:2 — Problem"
-line_start: 53793
-line_end: 53807
+line_start: 53184
+line_end: 53191
 dependencies:
   - "A.10"
   - "A.16"
@@ -27,16 +27,9 @@ keywords:
 
 ### B.5.2:2 - Problem
 
-Abductive work can fail in several ways:
-
-1. **Inquiry stalls at surprise.**
-   A team encounters an anomaly, opportunity, or probe question but does not know how to form and compare candidate explanations.
-2. **Origin is lost.**
-   Once a conjecture appears, the initiating prompt, rival candidates, and early plausibility grounds disappear from the record.
-3. **Candidate space collapses too early.**
-   The first plausible-seeming explanation is treated as the explanation, even though alternatives were never exposed.
-4. **Selection becomes opaque.**
-   A chosen conjecture moves downstream without a visible record of why it outranked alternatives.
-5. **Untestable hypotheses survive too long.**
-   A candidate with no interpretable implication or possible discriminating contrast is treated as a useful explanation. Distinguish this from a meaningful conjecture whose possible check is presently unavailable.
+1. **Inquiry stalls at surprise.** Which contrast needs explaining? What else could produce it?
+2. **Origin is lost.** The initiating prompt, early rivals and grounds disappear.
+3. **Candidate space collapses too early.** The first plausible explanation wins before any serious rival is sought.
+4. **Selection becomes opaque.** Why did this conjecture outrank the others?
+5. **Untestable hypotheses survive too long.** A conjecture with no interpretable implication or discriminating contrast passes as an explanation. A meaningful check that is temporarily unavailable poses a different problem.
 

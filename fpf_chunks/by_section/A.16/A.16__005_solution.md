@@ -6,12 +6,12 @@ section_id: "A.16:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:4 — Solution"
-line_start: 36583
-line_end: 36677
+line_start: 36606
+line_end: 36702
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -102,7 +102,9 @@ The same discipline applies to project records through their own identity patter
 
 #### A.16:4.4 - Minimum content for a move
 
-Make the following content recoverable in the publication or, where needed, a short move note. Include conditional details only when they change the use:
+**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, preserve access to the difference or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
+
+In the publication or a short note make the following recoverable to the extent needed for that use.
 
 | Field | Minimum content |
 | --- | --- |
@@ -117,11 +119,11 @@ Add an `EpistemePublicationRelation` occurrence only when bounded availability m
 
 #### A.16:4.5 - Work crossing and actual relation changes
 
-Some `formalize` and `operationalize` moves only re-express available content. Others require measurement, experiment, installation or use of instrumentation, or execution. Expose the needed action and use the applicable measurement, experiment, gate, or endpoint pattern. If the receiving claim requires a distinct dated `U.Work`, establish its A.13 basis and independent A.15.1 admission; use F.6 afterward only for precise assignment-bound attribution. A.16 records the pending or separately established crossing; it does not establish that the action occurred or produced a result.
+A `formalize` or `operationalize` move can just re-express content. If it needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
 
-A recipient can use the content or start work under existing authority, responsibilities, permissions and commitments. If one of those relations changes, record it as a separate claim: the relation under its governing pattern; participants in that relation's own roles, including giving and receiving admitted systems when its predicate requires them; any `U.SystemRoleAssignment` occurrences through which they participate; its object or action, scope, and effective interval; and the assigning, instituting, revoking, or superseding act when its pattern requires one. A.2, A.2.1, and the applicable deontic or authority pattern establish and test that claim.
+A recipient may already have authority to act. Establish any change of authority, responsibility, permission or commitment separately under A.2, A.2.1 and the governing pattern. Identify the participants in that relation's roles, including any required giving and receiving admitted systems and the `U.SystemRoleAssignment` occurrences through which they participate. Specify the object or action, scope, effective interval and any required act of assignment, institution, revocation or supersession.
 
-Use `A.16.0` when deciding who retained or acquired responsibility depends on the sequence of earlier moves or editions. When local evidence settles the receiving question, use it directly.
+Use local evidence when it settles responsibility. If the answer depends on earlier moves or editions, use A.16.0.
 
 #### A.16:4.6 - Keep coordination claims separate
 

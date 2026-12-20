@@ -6,12 +6,12 @@ section_id: "A.15.10:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:9 — Consequences"
-line_start: 35619
-line_end: 35624
+line_start: 35630
+line_end: 35633
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -29,7 +29,5 @@ keywords:
 
 ### A.15.10:9 - Consequences
 
-A return becomes an act of reconstructing and using the work, rather than locating an item or rereading its history. Useful preparation can reduce reconstruction and wrong continuation. Its cost includes writing, retrieving, interpreting and maintaining the support.
-
-The method can expose that a different result is now needed, that help is required or that the work should stop.
+Using the recovered method can reveal a changed objective, a need for help or a reason to stop. Weigh preparation and reconstruction together, including writing, retrieving, interpreting and maintaining any aid.
 

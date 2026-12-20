@@ -6,12 +6,12 @@ section_id: "B.5.2:13"
 section_title: "Prompt, Candidate, and Hypothesis Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__014_prompt-candidate-and-hypothesis-package-discipline.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:13 — Prompt, Candidate, and Hypothesis Package Discipline"
-line_start: 53939
-line_end: 53979
+line_start: 53331
+line_end: 53346
 dependencies:
   - "A.10"
   - "A.16"
@@ -31,38 +31,13 @@ Keep the **prompt**, the **candidate set**, and the **selected prime hypothesis*
 
 #### B.5.2:13.1 - Prompt package
 
-A conforming prompt package should make explicit:
-
-- the **prompt species** under `B.5.2.0` and its applicable conditions,
-- the **open question** that makes abduction necessary,
-- the **declared scope** under which the question is being posed,
-- the **witnesses or provenance cues** that made the prompt worth preserving,
-- and any **limitation of an existing explanation or model** that motivates the question.
-
-Use the wording-restoration pattern when the explanatory question, its scope or its intended meanings remain unclear: `A.6.P` for a relation, `A.6.A` for action-first wording, or `C.16.Q` for an evaluative term. Use an adequate question account under `B.5.2.0`'s entry conditions.
+A prompt account should give the `B.5.2.0` species and its conditions, open question, scope, witnesses or provenance cues and any limitation of an existing account that prompted inquiry. Clarify doubtful meanings before comparing answers. Use `A.6.P` for relations, `A.6.A` for action-first wording and `C.16.Q` for evaluative terms.
 
 #### B.5.2:13.2 - Candidate-set note
 
-A candidate-set note preserves the candidates considered and the comparison they support. Make visible:
-
-- candidate identifiers or short names,
-- the differentiating claim each candidate adds,
-- the principal plausibility supports and liabilities of each candidate,
-- whether the candidate remains live, is deferred, or is rejected,
-- and the interpretable implications, deductions or possible discriminating contrasts relevant to the comparison, with an availability limitation when it changes the receiving use.
-
-Keep the serious alternatives considered and the limits of the comparison recoverable, including when no preference is warranted.
+Name each candidate and its distinctive claim, supports, liabilities and relevant implications or possible contrasts. Say which remain live, are deferred or are rejected and why. Preserve the limits of comparison even when it warrants no preference. Include limits on obtaining a check when they affect use.
 
 #### B.5.2:13.3 - Prime-hypothesis record
 
-For a selected prime hypothesis, make these contents recoverable:
-
-- the **selected candidate**,
-- the **prompt** it answers,
-- the **criteria and grounds** supporting its preference, with the limits of that comparison,
-- the **scope** within which it is being advanced,
-- the **allowed downstream use or next question**, which may concern deduction, a possible probe, a separately justified action or reconsideration; include availability limits when they change that use,
-- and any **known fragilities** visible at selection time.
-
-These terms let the recipient choose a permitted continuation from the conjecture.
+Link the selected candidate to the prompt it answers. Give the criteria, grounds and limits of the preference, scope and known fragilities. What can the recipient use it for now? Specify the allowed use or next question, such as deduction, a possible probe, a separately justified action or reconsideration. Include any availability limit that changes that choice.
 

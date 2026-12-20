@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__007_worked-slices.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:5 — Worked slices"
-line_start: 59351
-line_end: 59449
+line_start: 58617
+line_end: 58717
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -30,6 +30,7 @@ dependencies:
   - "A.7"
   - "B.3"
   - "C.16"
+  - "C.18"
   - "C.2.1"
   - "C.2.P"
   - "C.29"
@@ -75,9 +76,9 @@ Repair: the release instruction requires a passing test report and the publisher
 
 Wording: "The query plan calls the production work sequence."
 
-Repair: in the optimizer’s proposed plan, `Index Scan` selects an access operation for this table. An engineer comparing proposed ways to evaluate the query can use that selection directly. To find out how the query actually ran, examine the matching execution record for the operations and counts observed in that run.
+Repair: the optimizer proposes an `Index Scan` for this table. An engineer can compare plans on that basis. To establish what ran, find the operations and counts in the matching execution record (A.15.1).
 
-Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescription membership or a use of the method claims is the question; apply the test in 4.4 and retain its positive, negative or unresolved membership result. Use A.15.1 for a performed query run, together with the exact evidence or source-use relation when that later claim is current.
+**Can the successor try a different plan?** Changing a condition in the query can change which rows qualify. To compare access methods instead, hold the query meaning and data fixed. Can the engineer get the optimizer to consider another access path, establish which plan was selected and observe its execution? A saved plan may leave all three questions open. For a reusable method use A.3.1. For a claim about its description return to §4.4.
 
 #### C.2.P.DR:5.4 - Dashboard predicate
 
@@ -95,11 +96,13 @@ Repair: if the current relation is "use `A.10` when the source-to-use account mu
 
 Wording: "The solver algorithm is the mechanism."
 
-Repair: a planning group needs the fastest feasible schedule. Its MILP states the constraints and how finishing times compare. The solver uses branch-and-bound. It has found a feasible 12-hour schedule and has certified that every schedule in one branch takes at least 13 hours. It can prune that branch while preserving the best achievable finishing time. This gives the author a law for the pruning operation. To identify the A.6.1 mechanism, inspect the declaration of the operation family, its typed arguments and the conditions under which the bound justifies pruning.
+Repair: a planning group wants the shortest schedule. Its mixed integer linear program states constraints and the objective. The solver uses branch and bound. It has a feasible 12-hour schedule and a certified lower bound of 13 hours for one branch. It can skip that branch without losing a fastest schedule. A trace can show whether it did.
 
-The reusable semantic way of solving may be `U.Method`; the MILP formulation may expose a formal substrate; a declaration episteme for a reusable operation family, with its required laws and applicability, may qualify as `U.Mechanism` under A.6.1; a solver run may be `U.Work`; and a run result may support another claim through its direct evidence relation.
+**May the next developer skip it too?** Recover what proves the bound and check that a feasible schedule matching or beating it is still available. Adding a constraint can rule out the 12-hour schedule while leaving the bound valid. Relaxing one can admit a faster schedule in the branch.
 
-Use A.6.1 to recover and test the proposed declaration. Use E.20 when an FPF introduction or revision triggers its protocol.
+Suppose only the objective changes. Minimize hours plus a penalty of `p` hours per handover, `0 ≤ p ≤ 2`. Every schedule in that branch needs at least two handovers. Hence `13 + 2p` bounds its cost below even if no schedule attains both minima. The 12-hour schedule has four handovers. Another available schedule takes 14 hours with none. The first beats or matches the bound through `p = 1/2`, the second from there on. Together they let the developer skip the branch when seeking **one** optimum for any specified penalty (C.18 §4.4.4). If tied optima matter, check whether the branch actually attains a winning cost at equality. Keep the schedules or a way to recover and verify them.
+
+Return to the wording. The pruning argument supplies a law. For a `U.Mechanism`, inspect the declaration of the reusable operation family, its typed arguments, laws and applicability under A.6.1. Apply E.20 for an FPF introduction or revision in its scope. The formulation, reusable way of solving, solver run and use of its result as evidence each have their own grounds (§4.4).
 
 #### C.2.P.DR:5.7 - Reactor-cooling flow graph
 

@@ -6,12 +6,12 @@ section_id: "C.2.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:5 — Archetypal Grounding"
-line_start: 58130
-line_end: 58136
+line_start: 57394
+line_end: 57400
 dependencies:
   - "A.13"
   - "A.15"
@@ -48,7 +48,7 @@ keywords:
 ### C.2.4:5 - Archetypal Grounding
 “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
+On an operator’s console “P7 low” can draw attention to the pump. “P7 indicates 70 kPa, below the alarm setting of 90 kPa” makes the triggering observation explicit. Did this reading trigger the alarm? Check that the rule was enabled and that applying it to this reading raised the alarm. An earlier alert could still be latched. To choose a repair, distinguish instrument error from a change in the installation.
 
 A research note may name a contrast and exemplars before it has a fully articulated claim.
 

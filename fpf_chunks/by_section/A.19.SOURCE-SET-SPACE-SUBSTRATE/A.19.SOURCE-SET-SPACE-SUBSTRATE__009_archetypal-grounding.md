@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__009_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:5 — Archetypal Grounding"
-line_start: 39045
-line_end: 39112
+line_start: 39014
+line_end: 39081
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -63,7 +63,7 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. A gap in this archive establishes a gap in what it covers. To conclude that no attainable candidate could fill it, the reader needs a constraint on the candidates that could occur or adequate coverage of that broader domain.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Which changes could produce one (§4.8)? If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Start with a candidate that could undergo the change. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 

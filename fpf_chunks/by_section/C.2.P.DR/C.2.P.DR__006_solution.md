@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:4 — Solution"
-line_start: 59211
-line_end: 59350
+line_start: 58484
+line_end: 58616
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -30,6 +30,7 @@ dependencies:
   - "A.7"
   - "B.3"
   - "C.16"
+  - "C.18"
   - "C.2.1"
   - "C.2.P"
   - "C.29"
@@ -46,19 +47,14 @@ keywords:
 
 ### C.2.P.DR:4 - Solution
 
-Repair declarative-representation overread by separating the visible expression, the direct object or relation, and any representation use before naming the subject pattern for the current claim.
+**What are you looking at? What does it say? What, if anything, does it represent? What conclusion would someone act on?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
 
-The repair order is:
+1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
+2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
+3. State the disputed inference. Is someone classifying, planning, authorizing or reporting an action? Apply the rule for that claim (§4.2). Keep the supported use. A graph can settle a comparison while permission remains unknown. Distinguish missing evidence from an actual prohibition.
+4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
-1. **Read the expression under the conventions used to produce it.** Identify the filled row, solver constraint or other construction and recover the assertion it expresses. Use the column definitions, bindings, units or interpretation that determine its meaning. If the same marks admit two readings with different consequences, obtain the convention needed to choose between them or leave that claim open.
-2. **Recover the object or relation at issue.** For example, distinguish a graph path, an evidence relation and a reported state value. Use its subject pattern when that rule is already clear; the selection table below helps when it is not.
-3. **Distinguish the direct object from any representation or correspondence use.** When the visible expression represents a separately identified object or claim, name the exact relation and target. When the direct object or relation itself is current and no separate representation claim is needed, keep that direct use; do not relabel the direct object as a representation kind. Record `none` only when the receiving use needs an inspectable account of that distinction.
-4. **Recover a source or publication relation when it matters to this claim.** Use the pattern governing that relation and its actual participants.
-5. **State the disputed inference.** Identify what someone would classify, conclude, plan, carry out or authorize on the strength of the expression.
-6. **Apply the claim's subject pattern.** Establish its required grounds or identify what is missing. An actual permission or gate condition comes from that rule.
-7. **Preserve the supported use.** The graph may still support a comparison, for example, while leaving action permission unresolved.
-8. **Delimit the unsupported claim.** Do not assert the stronger result from appearance alone. Distinguish that missing basis from a use blocked by an applicable rule; a separately established result remains usable under its own conditions.
-9. **Stop or reopen.** Stop when the repaired statement supports the intended use or the subject pattern supplies the remaining question. Reopen when a changed source, correspondence or intended use can invalidate that result.
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Could the same record survive a change in any of those answers? Find the earliest choice the developer must be able to vary. Can the developer reach it, obtain the alternatives and check a different result (§§4.5, 5.6)?
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -77,9 +73,7 @@ DeclarativeRepresentationRepair:
   StopOrReopenCondition:
 ```
 
-The ordinary result is the repaired statement and any unresolved condition that changes its use. In the optional note, give the disputed inference and say what the available grounds establish. If a classification remains open, identify the missing criterion or fact. If an applicable rule prohibits an action, identify the rule and the condition that triggers it. Reuse a suitable subject-pattern record without copying it into another repair note.
-
-Use four plain questions before the claim-and-pattern table: What visible thing am I looking at? What direct object or relation is current? What, if anything, does it represent? What further conclusion is being drawn, and do the interpreted content and governing rule establish it?
+Normally return the repaired statement and any remaining condition that changes its use. In the optional note, mark an absent representation use as `none`. For an open classification name the missing criterion or fact. For a prohibition identify the rule and its triggering condition. Reuse an adequate subject record.
 
 | Visible expression or artifact | Direct object or relation at issue | Representation or correspondence use | What the interpreted content establishes and what else the inference requires |
 | --- | --- | --- | --- |

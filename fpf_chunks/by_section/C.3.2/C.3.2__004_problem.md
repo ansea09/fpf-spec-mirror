@@ -6,12 +6,12 @@ section_id: "C.3.2:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:2 — Problem"
-line_start: 59875
-line_end: 59878
+line_start: 59144
+line_end: 59147
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.3.2:2 - Problem
 
-The shorthand `MemberOf(e,k,slice)` is unsafe because readers can take it as an A.14 collection relation, an ontic occurrence, a classification result, a database lookup, or a guard. It also hides whether the request was applicable. C.3.2 restores a declaration, an admissibility result, a three-valued judgment only for admissible candidates, and an optional representation while leaving candidate identity and the criterion's governed conditions with their direct patterns.
+Does `MemberOf(e,k,slice)` assert membership in a collection (A.14), record a classification, name an occurrence, report a lookup or express a guard decision? Could the criterion even apply? Each reading calls for different grounds.
 

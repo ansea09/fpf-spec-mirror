@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:1 — Problem frame"
-line_start: 46021
-line_end: 46030
+line_start: 45603
+line_end: 45612
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ Use this pattern when you need to understand, perform, teach, divide or change a
 
 Start from the work the recipient needs to explain, carry out or change. If the question starts from an action, ask what encompassing work is being done through it and how. If it starts from a delivery, an ongoing service or a shared performance, work back to the actions that constitute it and to the contributions it receives from elsewhere.
 
-The first useful result is an explanation you can use: the selected action, its relevant constituents and encompassing work, the connections that make the whole possible, and any difference that requires changing the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
+Show how the action and its constituents perform the encompassing work and what, if anything, needs to change in the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
 
-Use an already understood connection. This pattern does not require reanalysing every familiar act or finding the smallest possible action and largest conceivable whole. Stop where further detail would not change the present performance, learning, division of work or correction. Use B.1.5 when the separate question is whether identified Methods qualify as one composite Method; use C.32.MWA when several structures need to be synthesized into a practice architecture.
+Reuse understood connections. Stop where further detail would leave performance, learning, division of work and correction unchanged. Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
 

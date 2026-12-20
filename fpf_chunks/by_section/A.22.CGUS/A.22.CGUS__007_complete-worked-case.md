@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:5"
 section_title: "Complete Worked Case"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__007_complete-worked-case.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:5 — Complete Worked Case"
-line_start: 44151
-line_end: 44240
+line_start: 43772
+line_end: 43863
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,7 +45,7 @@ keywords:
 
 ### A.22.CGUS:5 - Complete Worked Case
 
-Return to the design review from `4.1`. The team now needs to determine whether reviews across editions use the same qualified unfolding structure or a different one. Recover the formal basis below for that comparison.
+Return to the design review in §4.1. Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
 
 ```text
 selectedCGUSRef: DesignReviewAlternatives@DR-27
@@ -118,7 +118,9 @@ If the proposal-to-design relation cannot be established, this formal structure 
 
 A later passing thermal check is a different result episteme and supplies a new case input. With service still satisfied, acceptance becomes enabled and repair becomes disabled. The selected design, proposal, continuation candidates, proposal-to-design relation, constraints, use frame, loci and potential topology are unchanged, so the same CGUS remains available for that new case.
 
-Now hold the original facts fixed and change the review rule. In the second edition acceptance still requires both checks to pass. Under its remit the repair branch can take a targeted proposal only when the service check is violated. In DR-27 the thermal check failed and the service check passed. The first edition therefore makes repair available. The second makes neither acceptance nor repair available for this case. The applied repair constraint has changed. The second structure binds its four loci to the same design, proposal, acceptance continuation and repair continuation respectively. It keeps the proposal-to-design relation and the selection use. Its potential repair continuation now takes the service-violation constraint. The unavailable repair in this case remains a potential branch for a case with a service violation and a targeted proposal. A new printed edition that merely rephrased the original rule while preserving the selected constituents, relations, applied constraints, use frame, bindings and potential branches could still describe the same structure.
+Now keep the original thermal failure and service pass. In the second edition acceptance still requires both checks to pass, but repair with a targeted proposal requires a service failure. Neither continuation is enabled. Repair remains a potential branch for a case with a service failure.
+
+**Compare the editions.** Both bind the four loci to the same design, proposal and two continuations. Both keep the targeting relation and selection use. The changed repair constraint identifies a different structure. Rewording the first rule alone would leave the structure and its potential branches unchanged.
 
 #### A.22.CGUS:5.1 - A missing intermediate capability changes the continuation
 

@@ -6,12 +6,12 @@ section_id: "B.5.TC:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:9 — Consequences"
-line_start: 53169
-line_end: 53174
+line_start: 52572
+line_end: 52575
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -27,7 +27,5 @@ keywords:
 
 ### B.5.TC:9 - Consequences
 
-The practitioner gains a reasoned division of use between accounts, or a located disagreement that can guide the next inquiry. That result also supports collaboration: contributors can work on the missing mathematical operation, physical premise or computational approximation instead of repeating the whole dispute.
-
-Reconstruction costs effort. Reuse an applicable comparison and stop at the explanation needed for the work. A comparison remains dependent on its question and premises; a changed use can make previously irrelevant distinctions decisive.
+Contributors can now work on the missing mathematical operation, physical premise or computational approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
 

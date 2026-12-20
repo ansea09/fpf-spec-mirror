@@ -6,12 +6,12 @@ section_id: "B.5.2:14"
 section_title: "Admissible Transitions, Abort Paths, and Reopening"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__015_admissible-transitions-abort-paths-and-reopening.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:14 — Admissible Transitions, Abort Paths, and Reopening"
-line_start: 53980
-line_end: 54015
+line_start: 53347
+line_end: 53374
 dependencies:
   - "A.10"
   - "A.16"
@@ -31,10 +31,7 @@ The abductive loop keeps its outcomes distinct so the recipient can tell whether
 
 #### B.5.2:14.1 - Relation to `B.4.1` and `A.16`
 
-`B.4.1` and `A.16` can help preserve and clarify an initiating publication until it supplies an abductive prompt. `B.5.2` begins only once the publication is ready to function as an abductive prompt. This boundary matters because it prevents two opposite errors:
-
-- **premature abduction**, where a cue is used to begin rival comparison before its question account meets B.5.2.0's entry conditions;
-- **delayed abduction**, where an admissible prompt needs candidate comparison for the receiving question but remains in early cue form without that contribution.
+`B.4.1` and `A.16` help preserve and clarify the initiating publication. Starting comparison before the question meets `B.5.2.0`'s entry conditions is premature. Once it meets them and the recipient needs rival explanations, keeping it as a cue delays the inquiry.
 
 #### B.5.2:14.2 - Abort, defer, and split cases
 
@@ -47,14 +44,9 @@ Not every abductive run should end in a prime hypothesis. Three non-selection ou
 
 #### B.5.2:14.3 - Reopening and rival reinstatement
 
-A prime hypothesis may later lose support under deduction, probe results, or new evidence. When that happens, `B.5.2` prefers explicit reopening to silent replacement.
+On reopening, name the prior prime hypothesis and the new evidence, changed scope or contradiction that prompted review. Which rival returns or enters? Has the ranking changed, the account of the question, or the question itself? A changed question needs its own entry grounds (`B.5.2.0:4.2.1–4.2.2`).
 
-A conforming reopening note should identify:
-
-- which prior prime hypothesis is being reopened,
-- whether a stored rival is being reinstated or a new candidate is entering,
-- what change in evidence, scope, or internal contradiction triggered the reopening,
-- and whether the explanatory question, its prompt account, or only the candidate ranking has changed. Apply `B.5.2.0:4.2.1–4.2.2`: a revised account may concern the same question; a changed question needs its entry grounds.
+**What if the rival is missing?** Did a filter exclude it, or did an observation contradict it? For a known entrant, trace the first exclusion if the records allow it (C.40:4.2.1). Reconsider the grounds. If it was never proposed, try constructing it (§4.2). If you can express it but the search missed it, try a directed change. If the form itself rules it out, change the representation (C.40:4.11).
 
 
 #### B.5.2:14.4 - Scope discipline during iteration

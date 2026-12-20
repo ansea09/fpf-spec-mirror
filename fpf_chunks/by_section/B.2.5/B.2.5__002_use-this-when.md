@@ -6,12 +6,12 @@ section_id: "B.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:0 — Use This When"
-line_start: 48246
-line_end: 48272
+line_start: 47705
+line_end: 47726
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,18 +45,13 @@ keywords:
 
 Use this pattern to describe two-sided feedback between one supervising acting system and one or more supervised holons, or to specify that coupling in a proposed control arrangement. If the supervision is conditioned by a local system-role kind or assignment, recover that classification and assignment separately.
 
-First identify the decision for which feedback matters. Is the question about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Use the observations and actions that could change that decision to select the relevant participants, scope and interval. For a claim about an exchange that took place:
+First identify the decision for which feedback matters. Is the question about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Use the observations and actions that could change that decision to select the relevant participants, scope and interval.
 
-1. Name the supervised holons and the admitted system supervising them.
-2. State the feedback use, policy, and time window. Add a local supervisor system-role kind and assignment when that classification matters.
-3. Identify the observation, report, signal, publication, or source relation that conveys state.
-4. Identify the influence, constraint, objective, mode, or Work change returned to each holon.
-5. State the rule and case facts coupling each return to its observation.
-6. Separate any additional transformation, Work, architecture, evidence, assurance, timing, or causal claim.
+**Follow one observation into the choice, then follow the response back.** Whose state was reported? Did the response reach that same holon? Which rule connected them on that occasion? For a claim about every member, apply §4 to each.
 
 **What goes wrong if missed.** A control diagram, policy note, dashboard, publication channel, or supervisor word starts carrying part-whole, agency, safety, assurance, timing, gate, or architecture claims that belong elsewhere.
 
-**What this buys.** B.2.5 gives a compound claim: for each named holon, this system receives the stated observation and returns an influence coupled to it under the applicable rule. The observation, influence and coupling facts remain separately governed; the assertion can support a control description without introducing a fused feedback occurrence.
+**What this buys.** A compound claim about the participants can support a control description. Each observation, influence and coupling retains its own grounds.
 
 **Not this pattern when.**
 

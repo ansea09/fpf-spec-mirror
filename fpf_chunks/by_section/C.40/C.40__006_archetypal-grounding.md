@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 94635
-line_end: 94953
+line_start: 94541
+line_end: 94865
 dependencies:
   - "C.11"
   - "C.18"
@@ -158,7 +158,7 @@ The receiver seeks mean time at most 20 minutes and mean errors at most 5 for th
 
 The first model keeps the measured times and estimates the missing F interaction by adding the separate error reductions. P reduces F errors by 5 and R by 12, so the additive prediction for both is `20−5−12=3`. The same construction gives `8−4−3=1` for S, agreeing with its observed joint case. Agreement at S motivates a candidate assumption for F; it does not establish it.
 
-A policy chooses one action at S and one at F. There are only 16 such policies, so enumerate them; an evolutionary algorithm would add needless overhead here. The enumeration expresses the same representational choices a larger search must make: combine specialists across contexts, combine operations within a context, and compare the resulting whole. Five useful candidates are:
+A policy chooses one action at S and one at F. What can a child inherit? Taking either expert’s whole action at each context gives four policies. Taking the decision to use P and the decision to use R separately in each context gives sixteen. Consider five candidates.
 
 | Policy: action at S; action at F | Mean minutes | Mean errors under the first model |
 | --- | ---: | ---: |
@@ -170,7 +170,9 @@ A policy chooses one action at S and one at F. There are only 16 such policies, 
 
 C improves both measures relative to B by combining the experts across contexts. Neither selection of A nor selection of B as one unchanged whole obtains C. D adds an untested within-context combination. Under the first model D meets both requirements and dominates E, so it is the tempting selection. E already supplies one admissible policy on the two test batches from observed responses. Return E for that commission. To decide whether the faster D qualifies, compare D with E, or recover every qualifying policy in the named family, the unknown joint response on F now matters.
 
-Suppose the permitted test of P and R on the F batch returns 13 errors. Inspection shows that preflight's rewrites disrupt this alternate parser's handling of the fragile template. The additive prediction missed an interaction of `13−3=10` errors. Add that interaction for F while retaining the already established S responses. D now has `(4+13)/2=8.5` mean errors at 19.5 minutes and is dominated by C's 6 at 17 minutes. E, whose two component responses were already tested, meets the requirements at 20 minutes and 4.5 errors. Re-enumeration of the 16 policies shows E is the only one meeting both stated limits. Return E for these batches, with the type-dependent rule and the source test; do not call this production effectiveness or a learned general law of parser interaction.
+Suppose the permitted test of P and R on the F batch returns 13 errors. Inspection shows that preflight's rewrites disrupt this alternate parser's handling of the fragile template. The additive prediction missed an interaction of `13−3=10` errors. Add that interaction for F while retaining the already established S responses. D now has `(4+13)/2=8.5` mean errors at 19.5 minutes and is dominated by C's 6 at 17 minutes.
+
+**Could any policy besides E qualify?** At most ten errors in total are allowed. Only R on F leaves any room, with eight errors. To stay within the remaining two, use both operations on S. This gives E, with 20 minutes and 4.5 errors on average. Neither expert offers both operations at S. No amount of selection among the four policies could produce E. Let the generator inherit the two decisions separately where they have to be combined. Return E for these batches, with the type-dependent rule and the source test. Production effectiveness and the interaction on other templates remain open.
 
 A direct test of all eight context/action combinations would also have been inexpensive in this toy setting. The surrogate is useful here for exposing where prediction-guided selection needs a return, not for claiming an economic saving. In a large processing family, test cost, the number of context/action combinations and the consequences of a miss can favor different mixtures of modeling and direct trials.
 
@@ -257,9 +259,13 @@ The retained sparse tile is 0101. It has two black cells and three transitions, 
 
 From 1101, flipping its last cell gives 1100: two black cells and one transition. It belongs to the sparse group and fails to replace 0101 there. Its parentage does not keep it in the dense group. This failed local replacement supplies no reason to discard the retained dense parent. The designer can choose a tile now or continue from either retained tile if another useful difference warrants the work.
 
-All sixteen tiles can be enumerated cheaply in this exercise. Doing so finds maximum quality 3 in the sparse group and 2 in the dense group. It also gives several tied candidates. Direct enumeration is therefore a sufficient alternative to an ongoing evolutionary search here. The example explains the local retention connection without claiming a need for expensive search.
+**Can we get the best tile directly?** Three transitions require alternating colors. Both alternating tiles have two black cells. Thus 0101 is best among sparse tiles and 1101 reaches the dense upper bound of two transitions. The reverse 1011 ties it.
 
-Now change the receiving request: the two kinds are tiles whose first cell is white and tiles whose first cell is black. Reclassifying the retained 0101 and 1101 puts one in each new group; the observed tiles themselves have not changed. Their prior black-count groups no longer answer the new request. The two retained qualities are still 3 and 2, but the dense-group winner's previous qualification does not show that it is best among first-cell-black tiles. The available enumeration finds 1010, quality 3, in that group, so 1101 is replaced for this receiving use. Retaining 1101 for some future density-sensitive use requires that separate reason. A note saying only “two groups filled” would hide this changed comparison.
+**Now group by the first cell.** The retained 0101 and 1101 still fill both groups. But the best black-first tile is 1010, with three transitions. A designer who can set every cell directly can supply it. Can our search?
+
+Suppose only retained parents can be changed, one flip per attempt. Keep only strict improvements in the child's group. A new tile must beat three transitions for white-first or two for black-first. Only 1010 can enter. It differs from 1101 in three cells and from 0101 in four. No first replacement is possible. Repeating the search with those parents cannot help.
+
+Suppose the supplier had also offered the tied dense tile 1011. Keeping that one instead would now let us flip its last cell to get 1010. With 1101, let the generator change three cells at once, or keep intermediate parents. For example, `1101 → 1001 → 1011 → 1010` uses single flips. The two intermediates each tie the black-first incumbent. The ability to use them changes the answer. Retain a dense winner separately if the old use continues.
 
 #### C.40:5.16 - Two good encoders need one real output history
 

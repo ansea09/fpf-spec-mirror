@@ -6,12 +6,12 @@ section_id: "C.3.A:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:2 — Problem"
-line_start: 60710
-line_end: 60718
+line_start: 59987
+line_end: 59990
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -33,10 +33,5 @@ keywords:
 
 ### C.3.A:2 - Problem
 
-Using one two-valued “membership defined” question for several jobs hides the candidate and signature edition, conflates unavailable support with known failure, and makes refusal look like a classification result. A record or bridge assertion can then appear to establish target truth. In Method–Work use, a JobSlice, plan or log can likewise be mistaken for the performed Work occurrence.
-
-C.3.A distinguishes two levels:
-
-- **declaration level:** which exact local kind and `KindSignature` edition a claim quantifies over, and whether that kind is compatible with the receiver's expected kind under C.3.1 order or an obtaining KindBridge; and
-- **candidate-use level:** whether one exact target-side candidate satisfies the receiver's exact declaration in that exact slice, with the claim-kind consequence supplied only by the already established C.3.1 order or obtaining KindBridge.
+One “membership defined” bit hides two questions. Are the declared kinds compatible? Does this particular candidate meet the receiving criterion here? Refusal can follow from a known failure, inconclusive evidence, missing correspondence or uncovered scope. Recover the reason before choosing the repair. For work, even a valid entry decision and a log can leave actual performance unestablished.
 

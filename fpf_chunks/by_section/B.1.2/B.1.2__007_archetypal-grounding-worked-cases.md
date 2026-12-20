@@ -6,12 +6,12 @@ section_id: "B.1.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 44888
-line_end: 44911
+line_start: 44463
+line_end: 44482
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,13 +42,9 @@ keywords:
 
 #### B.1.2:5.1 - Pump Skid
 
-A pump skid may be one entity proposed for recognition under the already admitted `U.System` kind. Pumps, frame, valves, controller, and connectors become its components only when their A.14 part-relation occurrences obtain and C.13 grounds the assembly; the proposal, drawing, and component list establish none of those facts.
+Suppose inspection and assembly records establish the complete inventory of skid S, recognized under A.1. Pump P, frame F, valve V and controller C are its components (A.14, C.13). Grid G supplies power to S. Dashboard D displays a description of S. For the inventory, list the four components with their grounds. Keep the external supplier and the description separate.
 
-The power grid, maintenance crew, telemetry dashboard, and supplier are not skid components merely because the skid depends on them. Recover the systems or epistemes and their supply, work, telemetry, publication, source-use, or other relations. If a maintenance-isolation decision needs their joint organization, an A.22 selected structure may include the obtaining crossings without turning them into parts.
-
-**Coordination result.** In an illustrative component-inventory case, skid S is already recognized under A.1. Inspection and assembly evidence have established the A.14 component relations of pump P, frame F, valve V and controller C to S, with the C.13 assembly basis. The inventory is complete for this example. A documented electrical-supply relation has grid G as source and S as receiver; dashboard D is an episteme describing S. These independently supplied facts are the inputs to the decision, not conclusions inferred from the drawing.
-
-Because inspection and the assembly record identify P, F, V and C as components of skid S, its inventory lists all four with the basis for each entry. G remains an external supply participant and D remains a description. The inventory establishes no total mass, reliability or safe-isolation conclusion: each would need its characteristic rule or decision basis. If inspection instead leaves V's part relation unresolved, return the three established components and that gap; do not present the inventory as complete. Changed assembly or supply facts reopen the affected result.
+If inspection leaves V's part relation unresolved, give the three established components and that gap. Reopen affected results after changes to assembly or supply. A maintenance crew deciding how to isolate the skid may need to include the electrical supply in the structure it examines (§4.2). G remains external. Mass, reliability and safe isolation each require further grounds.
 
 #### B.1.2:5.2 - Resistor In A Circuit
 

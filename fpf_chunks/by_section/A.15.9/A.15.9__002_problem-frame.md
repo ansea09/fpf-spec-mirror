@@ -6,12 +6,12 @@ section_id: "A.15.9:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:1 — Problem frame"
-line_start: 35254
-line_end: 35271
+line_start: 35265
+line_end: 35280
 dependencies:
   - "A.10"
   - "A.13"
@@ -33,19 +33,17 @@ keywords:
 
 ### A.15.9:1 - Problem frame
 
-**Plain name.** Use the outside-practice result the recipient needs. Obtain a new contribution when it is owed or worth obtaining for the decision.
+**Plain name.** Use a result from another practice or ask for the contribution still needed.
 
 **Use this when.** An agreement requires an outside contribution, or a decision or piece of Work can change because of a legal interpretation, safety limit, tax consequence, privacy condition, calculation, objection, observation, or another result governed by a different practice. A title, department, document, meeting, approval, provider or tool may be all the request identifies. Even with the answer in hand, you may need to establish who must examine the matter independently or who can act on the result.
 
 **Reader.** The person, team, organization or other System responsible for obtaining or using the outside contribution. When you need a supplier, look for a System capable of producing the result under the rules of the supplying practice. The words *supplier*, *specialist*, *profession* and *professional result* introduce no new FPF kinds.
 
-**First useful result.** Give the useful answer the present basis supports, with the limitation that changes its receiving use. A conditional conclusion or an available action can settle a commission that calls for it. If a related action remains possible while the requested fact is unknown, give that distinction to the recipient.
+**First useful result.** Give the answer the available grounds support and the limit that matters. A conditional conclusion may suffice. If a question remains open, what can the recipient already do?
 
-A missing result can limit an answer. When further inquiry is discretionary, choose the contribution by what it would enable and what it would take the supplier and recipient to obtain and use it. A more complete return may spare them a second inquiry or substantial reconstruction. If the commission requires a new examination or a particular supplier’s judgement, arrange it under that commission or report the actual obstacle. An adequate existing result can settle a question about the subject.
+**What changes in practice.** Decide separately what the current result settles, who may advise, decide or act, and what work is still due. Arrange an agreed second opinion even if the action is settled. If further inquiry is optional, compare what it could enable with the cost of obtaining and using it. A fuller answer can save a second inquiry or substantial reconstruction.
 
-**What changes in practice.** The receiver establishes what an existing result supports and who may advise, decide or act under the order. It can finish a question about the subject or supply grounds for part of the work. If a second opinion is owed, arrange it on the agreed terms even where the recipient's next action is already settled.
+**When to go directly elsewhere.** Use a sufficient current result within its permitted limits. For evidence, currentness or bounded reliance alone use A.10. For the next question after a result use `RESULT-TO-NEXT-MOVE`.
 
-**Cheap non-use.** Do not open this pattern merely because another practice originally produced a source. If the current result, its limits and its permitted use already settle the receiving work, use the result under the pattern governing it and stop. Use `A.10` directly when the only open question is evidence, currentness, or bounded reliance. Use the `RESULT-TO-NEXT-MOVE` entry when a result already exists and only its next downstream question is open.
-
-**Not this pattern when.** Use the supplier's domain Method for the specialist answer itself; `A.2.2` for capability; `A.13` for agency; `A.15.1` for dated Work; `A.2.9` for communication; `C.11` for a live choice among an existing `OptionSet`; and `C.38` only when the question has changed from one bounded contribution to several complete ways of obtaining the same receiving result.
+Use the supplying practice for the specialist answer, A.2.2 for capability, A.13 for agency, A.15.1 for dated Work, A.2.9 for communication and C.11 for a choice among existing options. C.38 compares complete ways of obtaining the same receiving result.
 

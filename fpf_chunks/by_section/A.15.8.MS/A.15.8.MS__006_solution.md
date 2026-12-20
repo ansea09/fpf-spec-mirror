@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:4 — Solution"
-line_start: 34921
-line_end: 35010
+line_start: 34942
+line_end: 35019
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -22,27 +22,13 @@ keywords:
 
 ### A.15.8.MS:4 - Solution
 
-A.15.8 develops an arrangement that can maintain or recover a service and tests it for the required disruptions. Here the design question is how performers obtain and apply methodological material across the named tasks. It can return a small arrangement or a justified shared Method Base. Use A.15.8 when interruption or loss could keep that support from reaching its users, including when the arrangement must be designed before individual work is scheduled.
+Which tasks must the arrangement support together? What must remain possible if a supplier leaves? For a small reversible task, keep an affordable arrangement that meets mandatory criteria and respects every stop. Access or shared capacity can settle feasibility. Actual use needs its own evidence.
 
-Build a bounded set of named-user task criteria and assess the available configuration. For a small reversible task, a configuration with acceptable burden that meets every mandatory criterion and respects every stop can be the sufficient result.
+Compare alternatives when the choice matters. Hold the tasks fixed. For a non-trivial comparison use A.19.CPM and, when selecting, A.19.SelectorMechanism (§4.1 step 6). Keep several candidates or split the work where warranted. Return the first failure to whoever can change the material, connection or conditions. Use A.15.8 to design for disruption or assess recovery for particular Work or a WorkPlan.
 
-Use the grounds the claim needs. A rule about access or shared capacity can decide whether the proposed arrangement could serve the tasks. A claim about what a user actually did needs evidence of that performance. Open comparison when a live choice could change that result; compare alternatives against the same task set and repair the first defeated material, relation, condition, or task.
+Choose content by its use (§4.1 step 2). For one result in one use, the C.37 basis includes the receiver and action, subject result, claim, applicable reliance, receiving task result, exposure, loss, disposition and return. For complementary representations serving different actions, C.37.MP relates their selections. Neither choice settles how to provide support. In both cases preserve Method or candidate status, source and edition, collection, retrieval and tailoring conditions, provider and AI contributions and limits.
 
-Return several candidates, a stated split boundary, or a missing priority or test when that choice remains unresolved.
-
-Use a cheap ordinary task-and-gap account for a small reversible case. When the support that a service needs under disruption is unresolved, use `A.15.8` to design for the promised service or to assess a particular Work or WorkPlan. Derive the conditions from what performers must be able to obtain in time. When several criteria, missing evidence, or incomparability make the configuration choice non-trivial, consume current `A.19.CPM` comparison results and `A.19.SelectorMechanism` selected-set semantics rather than forcing one route. A.15.8.MS specializes these patterns for Method material through two content branches.
-
-In the direct branch, take the `C.37` direct exit when one owning result already supplies the complete one-result/one-use selection and limits. When the A.15.8.MS task row owns that use, keep the same logical basis: receiver/action, subject result, claim, applicable reliance, receiving task result, exposure and loss, disposition and return.
-
-Retain it in that row only when later use needs it; a sufficient immediate answer needs no new C.37 record or C.37.MP profile.
-
-In the profile branch, consume one complete C.37.MP profile when complementary governed representations must be allocated to unlike named Method-related actions.
-
-That profile contains one complete C.37 claim group per action and a separate Method-specific result showing the shared source, correspondences, conflicting omissions, edition relations, decisions to keep representations separate, and conditions that require reconsidering several selections.
-
-Both branches preserve Method and candidate status, the A.3.2.DE source account, Method Base collection and edition facts, retrieval and tailoring particulars, provider and AI boundaries, and the named-use task content and return conditions they require. Neither a C.37 row nor the C.37.MP cross-use result selects the support configuration.
-
-If the task set, a required comparison basis, or the task evidence needed to judge adequacy cannot be recovered, return `missing-task-set`, `missing-configuration-basis`, or `missing-task-test`. If retained candidates require an absent priority or decision, return `unresolved-configuration-choice[...]`; do not improvise a platform or call a local minimum the arrangement.
+For missing tasks, comparison grounds or task evidence return `missing-task-set`, `missing-configuration-basis` or `missing-task-test` respectively. If retained options still need a priority or decision, return `unresolved-configuration-choice[...]` with what would settle it.
 
 #### A.15.8.MS:4.1 - Pattern-Use Unfolding
 
@@ -78,9 +64,11 @@ If the task set, a required comparison basis, or the task evidence needed to jud
 
     For a simple case, observing the user performing the task can be enough. Identify a dated task Work only when the receiving claim needs that occurrence; then supply A.13 and independent A.15.1 admission, with F.6 only for needed assignment-bound attribution.
 
-    **Which work used the answer?** If someone credits an aid with a decision outside the test, find the result used in that decision. When did it become available to the one making the choice? Try reconstructing the same decision from a previous copy or another source. What evidence distinguishes those histories? A later retrieval can show that the aid worked then. An earlier retrieval can establish availability. To credit the aid with a contribution to the decision, trace how the decision maker used that result. If the aid had already selected the alternatives, establish which choices were still open to its user.
+    **Which work used the answer?** Could the decision have come from an earlier copy or a different source? A later retrieval shows what was available then. Trace what reached the decision maker in time and how they used it. Which alternatives had the aid already selected?
 
-    When an interruption, handoff, stale state or support loss could affect delivery, use `A.15.8` to design for the promised service or assess the arrangement of the particular Work or WorkPlan. Derive the separate or combined disruptions to cover from the promised support. For example, two editing teams each have a local adviser. Both must be able to obtain a separate half-hour consultation in the same half-hour, including during an absence. The sole standby adviser is qualified and authorized for either team, is free in that window and learns the assignment in time. This arrangement covers loss of either local adviser alone. If both may be absent together and both teams may call then, the standby adviser would owe an hour in half an hour. Separate successful trials leave that common limit in place. Use the applicable rule, records or a discriminating probe. Admit a distinct probe Work when its occurrence is claimed.
+    **What can the next user change?** If a rejected option might become eligible, recover what ruled it out. Change that condition. Can the successor obtain or generate the option, check it under the revised conditions and use the result before the deadline? Try without the retiring supplier. If the successor must continue development, can they revise how options are generated and checked, then test both changes together? A saved rejection can explain the old choice even when the successor lacks a generator, permission to change a check or access to a required trial.
+
+    For separate or combined disruptions use A.15.8. For example, two editing teams each have a local adviser and can each need a separate consultation for the same half-hour. The one qualified, authorized standby adviser is free then and learns of a call in time. Either local absence alone is covered. If both advisers can be absent and both teams call, the standby owes an hour in half an hour. That bound settles the question even if both separate trials passed. Use records or a trial where needed. Admit distinct test Work when you claim it occurred.
 12. **Repair, recompare, and rerun only the affected position.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Rerun the same criterion. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.
 13. **Return the bounded result and any needed continuation.** Report the applicable per-task evidence status, supported configuration, retained candidate set, split boundary, failed task, changed position, rerun result, or named missing premise. When a receiving use needs a continuation, state what the result supports—for example, a representative Method trial, a description or representation correction, a collection or user-task repair, or later capability development. Reopen only the affected task, configuration comparison, or result.
 

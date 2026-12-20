@@ -6,12 +6,12 @@ section_id: "B.5.TC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__011_architectural-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:10 — Architectural Rationale"
-line_start: 53175
-line_end: 53182
+line_start: 52576
+line_end: 52581
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -29,7 +29,5 @@ keywords:
 
 The unit of comparison is an application because a theory's objects alone leave its useful inference undetermined. Reconstructing that inference makes differences in representation, premises and operations comparable without first imposing a common ontology on every source concept.
 
-Working a shared case provides a place to connect the accounts. Following the dependency that causes a difference then supports a broader argument or a discriminating example. These operations complement one another: a derivation establishes scope, while an example can reveal that the chosen scope misses the work's question.
-
-Separating agreement, complementary use and unresolved difference keeps the result productive. An account may remain preferable for a cheap prediction and insufficient for an intervention. Another may be harder to use now yet expose a construction worth developing. This preserves the connection between obtaining knowledge, applying it and improving the available ways of inquiry.
+A shared case can expose a missing premise. Following the dependency back through the arguments shows where to intervene. A derivation shows where the result holds. An account sufficient for cheap prediction may fail for intervention. Another, more costly to use, can expose a construction worth developing.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 91548
-line_end: 91561
+line_start: 91126
+line_end: 91141
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -35,6 +35,8 @@ keywords:
 [Le Masson, Hatchuel and Weil, *C–K Design Theory*](https://www.tmci.minesparis.psl.eu/wp-content/uploads/2021/01/1.2.pdf) distinguish what the designer can already establish from a concept whose feasibility is open. A new concept directs inquiry and new knowledge can change the concept. Section 4.3 uses this movement to develop a contribution missing from the methods at hand.
 
 Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-00473-6) (2025), derive requirements for a missing component from a requirement on a composition and a given component. Where their quotient exists, it gives the most permissive such specification in the chosen order. Section 4.3.1 takes the question in both directions. When there is no single most permissive choice, compare the alternatives the specialists can actually supply. The subject work must establish which contributions can occur together.
+
+[Liberatore, *Common equivalence and size after forgetting*, Lemma 8](https://arxiv.org/pdf/2006.11152#page=49) shows how eliminating intermediate names can force an exponential expansion in a restricted language. Section 4.4 uses the construction for a choice of presentation. The bound on lists does not apply to a language that lets the reader combine alternatives directly.
 
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
 

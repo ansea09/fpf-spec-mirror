@@ -6,12 +6,12 @@ section_id: "C.2.2a:0"
 section_title: "First useful chart"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__002_first-useful-chart.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:0 — First useful chart"
-line_start: 57222
-line_end: 57237
+line_start: 56538
+line_end: 56551
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -54,9 +54,7 @@ When a chart position is needed, make the following content recoverable; a row i
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
-**Filled example.** `Pump-alert-17` is the alerting episteme publication being positioned. Its affected asset and discrepant reading are visible, but the claim structure is not yet complete; rival diagnostic routes remain open; the alert enters the operator's acknowledgement-and-check procedure; and its representation mixes text with telemetry. Formality is omitted because the present routing decision does not depend on it. The grounds are trace `T-17` and operator note `N-4`. The local rule permits routing to the diagnostic-question seam once the affected asset and discrepant reading are explicit. Form, face, and carrier are omitted because none changes that decision.
+**Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
 
-**Sufficient result and non-use.** Use an ordinary account, a direct facet reading or an existing chart directly when it supplies the distinctions, grounds and conditions required by the receiving use. Where that use needs a chart position, comparison or predicate evaluation not yet supplied, declare or reuse the needed chart basis and state the missing readings or result.
-
-**Practical result.** The position account helps the practitioner decide whether to continue, stop, or route the publication to the pattern that governs the next question; it does not itself authorize that action.
+**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the decision needs them. The position informs the decision. Authority to act has its own grounds.
 

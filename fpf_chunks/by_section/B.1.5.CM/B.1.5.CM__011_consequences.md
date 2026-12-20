@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:9 — Consequences"
-line_start: 46583
-line_end: 46588
+line_start: 46179
+line_end: 46182
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -23,7 +23,5 @@ keywords:
 
 ### B.1.5.CM:9 - Consequences
 
-Projects can move from architecture proposal to realization and learning under identity and relation conditions. An established composition and a supported proposal remain distinguishable, and either can support the use for which its grounds are sufficient.
-
-The cost is a visible open identity or relation question. Some proposed methodologies will remain candidate accounts after useful trials, and some will split into several Methods or a relation structure instead of maturing as one whole.
+The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
 

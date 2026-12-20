@@ -6,12 +6,12 @@ section_id: "C.2:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__009_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:8 — Consequences"
-line_start: 55304
-line_end: 55308
+line_start: 54666
+line_end: 54671
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,6 +42,7 @@ keywords:
 
 ### C.2:8 - Consequences
 
-**Benefits.** A compact map for knowledge epistemes; visible support dependencies and limitations; useful formal and qualitative results alongside justified calculations; disciplined reuse across domains with stated correspondence and preservation limits; consistent separation of meaning from material carriers.
-**Trade-offs.** Authors must identify the support relation and any calculation model; multi-notation work keeps its relation-specific basis. Some useful syntheses have no common scalar. *Mitigation:* the C.2.1 constitution test and the patterns governing neighboring objects and relations keep the ordinary entry brief while preserving recoverable precision.
+**Benefits.** The recipient can see which support survives a change of claim, scope or expression.
+
+**Trade-offs.** Establishing the dependencies and any calculation model costs work. A bounded synthesis with separate grounds can suffice when no common scalar is warranted.
 

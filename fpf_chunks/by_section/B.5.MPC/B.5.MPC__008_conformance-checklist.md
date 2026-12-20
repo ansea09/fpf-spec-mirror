@@ -6,12 +6,12 @@ section_id: "B.5.MPC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:7 — Conformance Checklist"
-line_start: 51185
-line_end: 51202
+line_start: 50593
+line_end: 50610
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -47,7 +47,7 @@ Use these checks on the claimed joint result and its explanation. They establish
 | CC-MPC.6 — Joint and alternative dependencies | Jointly needed contributions remain together; alternative routes each satisfy the receiving need under their own conditions. A shared premise remains shared across alternatives. |
 | CC-MPC.7 — Notation in use | The expression supports the needed operation under explained or familiar rules; new subject conclusions are justified by that operation rather than presented as mere re-expression of givens. |
 | CC-MPC.8 — Supported return | The consequence is interpreted in the physical question with the bounds and uncertainties its use consumes. Conditional design and observed performance remain distinguishable. |
-| CC-MPC.9 — Useful continuation | The explanation ends with an adequate use, a specific missing contribution or a justified next question. A change returns to its affected contribution and dependents. |
+| CC-MPC.9 — Useful continuation | The explanation settles the use, identifies a missing contribution or justifies the next question. For adaptation, the developer can trace the changed requirement to the first operation to redo and determine who can perform it with the remaining means. |
 
 A short sufficient calculation can satisfy these questions without separate records for each row. A shared or consequential result retains enough of the derivation, interpretation and evidence for its receiver to inspect the connections.
 

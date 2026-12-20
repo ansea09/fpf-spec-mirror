@@ -6,12 +6,12 @@ section_id: "B.5.WN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:11 — SoTA-Echoing"
-line_start: 50823
-line_end: 50840
+line_start: 50213
+line_end: 50230
 dependencies:
   - "A.15.10"
   - "A.15.11"

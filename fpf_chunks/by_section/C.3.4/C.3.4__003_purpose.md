@@ -6,12 +6,12 @@ section_id: "C.3.4:1"
 section_title: "Purpose"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__003_purpose.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:1 — Purpose"
-line_start: 60326
-line_end: 60329
+line_start: 59617
+line_end: 59620
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,5 +25,5 @@ keywords:
 
 ### C.3.4:1 - Purpose
 
-Teams often need a local projection of a widely used kind: `Vehicle` with ABS for one procedure, or local spelling `X-Auth` for `AuthHeader`. Cloning a kind for every use fragments catalogs and creates false bridge pressure. A local-use declaration keeps the base-kind identity, makes constraints and bindings explicit, and gives a guard one versioned episteme to designate.
+A guard can refer to one versioned declaration instead of requiring a new kind for every procedure. This keeps the constraint inspectable and avoids spurious bridges.
 

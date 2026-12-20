@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0 — Use this when"
-line_start: 39207
-line_end: 39252
+line_start: 39167
+line_end: 39196
 dependencies:
   - "A.0"
   - "A.19"
@@ -62,25 +62,9 @@ Not this pattern when:
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.1 - What goes wrong if missed
 
-If this pattern is missed, interpretive-view work usually fails in one of four ways:
-
-- the substrate is forced to carry every inspection question itself, so `A.19.SOURCE-SET-SPACE-SUBSTRATE` starts reading as if it also governed interpretive views, atlas readings, or palette interpretation;
-- the word `view` appears as one fresh local theory, detached from existing `U.EpistemicViewing` and `U.MultiViewDescribing`, so viewpoint, view, and publication face start collapsing again;
-- one atlas-form reading quietly becomes the default meaning of the whole family, so a fuller interpretive form starts redefining the base palette or base source set;
-- or qualifier refs such as `OutcomeMapRef`, `SpaceMetricRef`, `TransitionRelationRef`, and `BridgeDistortionNote` either disappear into vague prose or are promoted into mandatory core everywhere.
-
-The reader then cannot tell whether a visible interpretation is one optional interpretive view, one fuller atlas reading, one publication face, or one new semantic head.
+The reader can mistake a front for the whole palette or read a display’s limits as limits on the candidates. A single rendering may then dictate the interpretation of every use.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.2 - What this buys
 
-An interpretation helps the reader inspect the declared substrate while keeping the following distinctions explicit:
-
-- the substrate remains the semantic center;
-- thinner interpretive views remain admissible when a full atlas form is unnecessary;
-- `DeclaredSubstrateAtlasView` remains available as one fuller reusable specialization, but not as the default head;
-- derived palette or tradition views keep their base palette and base source sets recoverable;
-- active set results, cited spaces, declared map refs, and qualifiers stay recoverable when the current reading uses them;
-- and publication, shipping, and pool-policy questions stay outside the view.
-
-The practical payoff is simple: the reader can use one interpretive view to understand the declared line better without mistaking that interpretive view for the line's ontology, output, or policy.
+Readers can check which conclusions follow from the view and return to the source for distinctions it leaves out. A direct explanation often suffices. Keep several views together when the inference depends on their connections.
 

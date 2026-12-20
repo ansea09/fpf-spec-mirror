@@ -6,12 +6,12 @@ section_id: "B.5.EA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:11 — SoTA-Echoing"
-line_start: 50568
-line_end: 50579
+line_start: 49960
+line_end: 49971
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -29,7 +29,7 @@ Adopt those operations from [Gendlin's account and appendix, steps 3–8](https:
 
 [Schoeller's account, §3.1–3.2](https://doi.org/10.1007/s11097-022-09861-3), 2022/2023, develops the human experiential and listening branch. Its listener initially refrains from adding suggestions. Preserve that first opportunity in §4.2.
 
-Adapt the later interaction for joint work by allowing a tentative reformulation that the participant can amend or reject. The possible gain is a usable expression sooner; the cost is a greater risk that the listener's interpretation displaces the participant's contribution. Continued agreement alone cannot resolve that risk. Return to reflection of the participant's words when they cannot develop or correct the suggestion.
+For joint work, allow a tentative reformulation the participant can amend or reject. It may save time or displace their contribution. Agreement alone cannot tell us which. Return to their own words if they cannot develop or correct the suggestion. The teaching case applies the distinction between prompted use and noticing an occasion (A.15.11:11, C.39:11). The analogy experiments described there concern human transfer. In §5.2, inspect what the diagram itself supplied.
 
 The complete Thinking at the Edge practice is another choice when the person wants sustained experiential inquiry and theory development. This shorter method stops at the contribution needed for the work and leaves the practice's training and later development outside its promise. It preserves return to experience and correction while accepting that narrower result. The sources motivate this choice; they do not establish comparative speed or effectiveness of the combined method. Reopen it if the participant repeatedly loses their meaning through suggestions, the needed result exceeds ordinary articulation, or another elicitation method supplies the same contribution with less interference or effort.
 

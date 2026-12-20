@@ -6,12 +6,12 @@ section_id: "B.2.4:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:9 — Rationale"
-line_start: 48217
-line_end: 48222
+line_start: 47680
+line_end: 47683
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,7 +37,5 @@ keywords:
 
 ### B.2.4:9 - Rationale
 
-Capabilities and functioning relations are often where a new-whole question first becomes visible. Their facts, not the availability of supporting evidence, determine whether the existing-whole explanation still works.
-
-B.2.4 asks whether the capability and functioning facts can be explained while retaining the existing whole. Use B.2 for the whole-identity question that remains, including a deciding ground that is missing. This keeps local capability improvement available without overlooking a change of whole.
+Capabilities and functioning relations are often where a new-whole question first becomes visible. Their facts, not the availability of supporting evidence, determine whether the existing-whole explanation still works. B.2 resolves the remaining question of identity.
 

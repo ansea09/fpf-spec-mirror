@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__014_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:10 — Rationale"
-line_start: 39165
-line_end: 39177
+line_start: 39134
+line_end: 39137
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -40,14 +40,5 @@ keywords:
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:10 - Rationale
 
-Beyond the space structure defined by `A.19`, this declaration identifies:
-
-- which declared source set is active;
-- which declared space is named in the search-side position;
-- which declared space is named in the outcome-side position;
-- what `SpaceRefRelationKind` says about those two refs;
-- how source members are connected to outcome values;
-- and the transparency, distortion, uncertainty or error claimed for that connection.
-
-That is why this pattern stops before interpretive views and before publication metadata. If it tried to say less, the load would collapse back into vague `space` or `projection` talk. If it tried to say more, it would start absorbing views, fronts, archives, shortlists, or shipping semantics that belong elsewhere.
+Two archives can use the same space and contain different candidates. Even for the same candidates a different outcome model can change the ranking. Retaining both the source basis and the relation lets a reader locate the difference before relying on a comparison.
 

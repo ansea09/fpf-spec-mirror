@@ -6,12 +6,12 @@ section_id: "C.3.3:7"
 section_title: "Interactions (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__008_interactions-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:7 — Interactions (informative)"
-line_start: 60197
-line_end: 60220
+line_start: 59478
+line_end: 59511
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -37,7 +37,17 @@ Open only the channels the receiving claim consumes. Keep their definedness, los
 
 #### C.3.3:7.2 - With Receiving Classification
 
-After same-kind reuse or an obtaining bridge, use the receiving `KindSignature` edition. Check candidate and slice admissibility. If admissible, evaluate the receiving judgment. If a mapping motivates another signature, author that declaration episteme separately. Use KB-04 to decide whether the source judgment already settles the receiving question.
+For a named candidate apply KB-04 under the receiving `KindSignature`. Author a new signature separately if the mapping calls for one.
+
+**Who else could qualify?** Which members of the receiving kind could the supplier miss? Find out how each needed candidate could reach you (C.3 §5). Suppose the supplier only releases whole groups. If there is one partition, request each group that could contain a required case. With two partitions, you may be able to pay less.
+
+* There are finitely many batches. Each case belongs to one row and one column. Its record comes with either batch and bears the same identity in both. These are the only sources. You must obtain every required record. Choose once, before learning which cases occur. All requests can be met together at fixed additive nonnegative fees.
+* Mark each crossing where a required case can occur. Request rows and columns covering every mark. This suffices, counting duplicate deliveries once. It is necessary because an uncovered mark allows a missing case. Establish that the source itself would receive the case.
+* With many marks, use the [minimum cut in C.40 §4.11.2](https://fpf.tools/C.40:4.11.2). Give each row an arrow from the source at its fee and each column an arrow to the sink at its fee. At each mark add a compulsory arrow from row to column, with capacity greater than all fees combined. **Buy rows on the sink side and columns on the source side.** A compulsory arrow crosses forward exactly when neither is bought. Every cover therefore gives a cut at its price and every minimum cut gives a cheapest cover. Buying all rows costs less than one compulsory arrow.
+
+**What if we do not know all the crossings?** Start with those shown possible, even in different admissible situations. Find a cheapest cover for those marks. Its price is a lower bound. Try to construct a required case with both groups unbought. If successful, add that mark and choose again before ordering. Each return adds a new crossing. Ruling out all such cases proves optimality. An unsuccessful search alone leaves it open. For a sufficient order cover the known marks and all crossings still in doubt. If its price meets the lower bound, stop. Otherwise compare the cost of further inquiry with the saving still possible.
+
+If a source cannot supply a missing candidate at all, change where you look or what you can generate (C.40 §§4.2.1, 4.11). If only counts are available, [C.3.2 §7](https://fpf.tools/C.3.2:7) examines what can still be inferred. Inferring membership cannot meet an order for an original record.
 
 #### C.3.3:7.3 - With Kind-use Adaptations
 

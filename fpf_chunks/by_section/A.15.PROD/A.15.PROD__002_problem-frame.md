@@ -6,12 +6,12 @@ section_id: "A.15.PROD:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:1 — Problem Frame"
-line_start: 35950
-line_end: 35993
+line_start: 35967
+line_end: 36010
 dependencies:
   - "A.1"
   - "A.10"
@@ -37,17 +37,17 @@ keywords:
 
 ### A.15.PROD:1 - Problem Frame
 
-**Use this when.** Practitioners **SHOULD** use this pattern when work is said to have *made*, *produced*, *built*, *assembled*, *grown*, *generated*, *finished*, or *completed* something and the receiving decision needs to know which production question is true. They **SHOULD** prefer it when one work occurrence is nested in larger work, several work parts occur concurrently, an entity becomes identifiable before all work ends, or completion is being confused with delivery, acceptance, release, publication, or availability.
+**Use this when.** You **SHOULD** separate the claims behind “made”, “assembled”, “grew”, “generated” or “finished” when the distinction affects a decision. Look especially for concurrent or nested work, a product identifiable before work ends, or a report of acceptance being used to date completion.
 
 **EntityOfConcern by selected branch.** Production wording is the umbrella. A production-work-participation claim concerns `currentWork`; an entity-inception claim concerns `producedEntity` after inception. Completion needs two claims when Work closure is asserted: the state-satisfaction claim concerns `completionSubject`, while the production-work-completion claim concerns `productionWork` and cites the separate closure governor.
 
 Keep each in its own C.2.1 episteme when persisted; never manufacture a union concern.
 
-**Working reader.** A practitioner or modeler responsible for settling one of these production, identity, or completion questions for a current engineering, manufacturing, construction, lifecycle, audit, or scientific use before relying on delivery, acceptance, release, publication, or availability.
+**Working reader.** Anyone who must settle a production, identity or completion question in practice, from assembly and construction to research and audit.
 
-**Viewpoint.** The practitioner **SHOULD** recover the smallest receiver-relevant claim: select one branch, identify its `EntityOfConcern`, and stop when that branch is decided or its blocker is known. This pattern is not a form to fill in.
+**Viewpoint.** You **SHOULD** identify the `EntityOfConcern` for each answer you need and stop once you can give that answer or explain what prevents it.
 
-**First useful move.** The practitioner **SHOULD** first ask which answer the receiving action or decision needs now:
+**First useful move.** You **SHOULD** ask what the next decision depends on.
 
 1. Is this dated Work the whole production Work for this use, or a declared proper part of it?
 2. Under the applicable identity rule, when did this entity first exist? If the recipient also asks which Work brought it into existence, establish how that Work changed the conditions in the rule.
@@ -55,11 +55,11 @@ Keep each in its own C.2.1 episteme when persisted; never manufacture a union co
 
 The practitioner **MUST NOT** substitute one branch's conclusion for another branch's answer. Shared facts may support more than one branch only through each branch's own predicate and applicability.
 
-**What goes wrong if missed.** Any work-caused change is called production; an entity is treated as existing before its identity rule first holds; a finishing operation is mistaken for entity creation; a plan, log, post-state picture, or first observation is treated as the change-producing link; and a later delivery or acceptance claim is used to revise historical completion without a new basis and claim.
+**What goes wrong if missed.** The first observation becomes the date of creation. A timestamp alone is taken to prove which Work made the change. A later rejection appears to undo earlier completion.
 
-**What this buys.** Teams can attribute production work at the right work boundary, state when one entity first exists, and preserve historical completion without inventing a universal relation kind. Narrow and larger production readings can coexist through work-part relations. Identity, completion, rework, delivery, acceptance, release, publication, and availability remain independently inspectable.
+**What this buys.** Identify the contribution of a finishing operation on a product that already existed. Keep the date of completion when deciding whether damage calls for rework.
 
-**Cross-domain recognition test.** These three non-exhaustive recognition situations show that the same three production questions remain separate across heterogeneous practice:
+**Cross-domain recognition test.** Try the questions on these reports.
 
 | Recognition situation | First current question | Blocked overread |
 | --- | --- | --- |
@@ -69,11 +69,11 @@ The practitioner **MUST NOT** substitute one branch's conclusion for another bra
 
 **First worked replay — Car 42.** Apply the common performer/Work route in section 4.2 to `FasteningCell-7`, `NutFasteningWork-42`, and their enacted fastening Method. The named Work-to-change predicate, finishing-state criterion, and separate closure rule establish that the Work completed the required fastening; Car 42 already existed. A missing Work-to-change or Work-closure governor returns the blocker shown in case 5.1 while preserving the independently established Work, transformation, or state-satisfaction claim.
 
-**So-what adoption test.** Would replacing the separate branch answers by one broad production sentence change what the receiver may rely on, schedule, audit, accept, release, or reopen? If yes, the practitioner **SHOULD** apply this recovery. If only one already-governed neighboring claim is current, the practitioner **SHOULD** use the pattern that governs that claim instead.
+**So-what adoption test.** If the distinction changes what you can schedule, accept, release, audit or reopen, you **SHOULD** recover the separate answers.
 
-**Not this pattern when.** Practitioners **SHOULD** use `A.15.1` when the only question is what work occurred; `A.3.4` when the only question is what changed; `A.3.1` when the only question is the reusable way of doing; the pattern that defines entity identity when only entity identity is current; or the pattern governing evaluation, delivery, acceptance, release, publication, availability, evidence, or assurance when only that neighboring claim is current.
+**Not this pattern when.** For a single adjacent question you **SHOULD** go straight to its source. Use A.15.1 for the work performed, A.3.4 for the change, A.3.1 for the Method and the subject pattern for identity. Evaluation, evidence, assurance, delivery, acceptance, release, publication and availability each have their own grounds.
 
-This pattern coordinates those objects only for a selected production-recovery question.
+For example, to establish use of a tool, trace its contribution to the operation (A.15:4). Date first use only if its boundary is at or before every other qualifying use in the history. Several uses can share that date.
 
 **Local claim and ontology boundary.** This pattern introduces neither a production-Work U-kind nor universal production, inception or completion relation kinds. The default result is a local compound claim under A.6.RCD disposition 2; identify its C.2.1 episteme when a receiving use needs that separate identity.
 

@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:11 — SoTA-Echoing"
-line_start: 46379
-line_end: 46396
+line_start: 45977
+line_end: 45988
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -30,13 +30,7 @@ The stable-sort case illustrates contextual preservation by an elementary algori
 
 [D’Amour and colleagues](https://jmlr.org/papers/v23/20-1335.html) show how predictors with comparable test performance can behave differently in deployment. [El-Yaniv and Wiener, §2.3](https://jmlr.org/papers/volume13/el-yaniv12a/el-yaniv12a.pdf#page=5) describe disagreement among classifiers consistent with the observations. Section 4.3 uses that idea to choose a trial when several rules fit the record. For replacement the question is whether the resulting actions meet the receiving requirements. Disagreement alone need cause no loss. The print example assumes a fixed controller with the stated inputs.
 
-For the practical question of substituting a constituent, a local performance benchmark is an alternative: it can reveal speed, cost and errors on its tested inputs. It does not establish that a replacement preserving totals also preserves arrival order, or that its error bound supports the required threshold decision.
+A local benchmark can reveal speed, cost and errors on tested inputs. For the scheduling and threshold uses an allowed reversal or an error bound can settle the question directly. For asynchronous search, [Harada, §3.2](https://arxiv.org/pdf/2107.12053#page=3) adjusts selection using search frequency. Section 4.3 instead asks which parents can or must be selected under a given arrival order constraint. It requires no distribution of evaluation times and predicts no frequency.
 
-Sections 4.2–4.4 therefore select receiving-use conditions first, then derive or test only the preservation those uses need. The worked counterexample or an available bound can settle the stated question at less effort than an additional benchmark; an unresolved performance question can still justify a targeted trial.
-
-Formal compositional contracts offer a stronger alternative where the constituent, interfaces and encompassing system fit their mathematical assumptions. The cited control theory makes those assumptions and guarantees explicit.
-
-This Method adapts that conditional comparison into ordinary statements of inputs, interactions, results and permitted losses; it keeps the formal proof when its additional assurance is useful and attainable. It does not treat every professional practice as a control-system instance.
-
-Reopen the selected comparison when an unmodeled interaction, shared realization, changed receiver or unsupported adaptation defeats the preservation claim. If one constituent cannot satisfy the uses together, retain different variants or change the encompassing arrangement instead of declaring one universally better Method.
+Use formal contracts where the constituent, interfaces and whole fit their assumptions. Elsewhere state the required inputs, interactions, results and permitted losses. Reopen the comparison if an overlooked interaction, shared realization, changed receiver or unsupported adaptation defeats it. Separate variants may serve where no common replacement works.
 

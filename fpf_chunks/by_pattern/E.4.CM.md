@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.CM.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
-line_start: 103804
-line_end: 104311
+line_start: 103762
+line_end: 104269
 dependencies:
   - "A.3.1"
   - "B.1.5"

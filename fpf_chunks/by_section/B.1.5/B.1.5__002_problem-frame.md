@@ -6,12 +6,12 @@ section_id: "B.1.5:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:1 — Problem Frame"
-line_start: 45549
-line_end: 45594
+line_start: 45176
+line_end: 45208
 dependencies:
   - "A.1"
   - "A.15"
@@ -61,22 +61,15 @@ keywords:
 
 Use this pattern when you need to decide whether identified Methods constitute one reusable Method, or to find which larger Methods, if any, include a known operation. Their contributions may depend on order, guards, joins, shared constraints or satisfying distinct requirements of the whole. If the recipient must devise the arrangement, begin with B.1.5.CM and use the qualification below on the resulting proposal.
 
-Typical moments:
-
-- a procedure, algorithm, or protocol has named steps or branches;
-- changing the order of two candidate submethods changes the result or the admissible conditions of use;
-- a diagram or code file looks like a method, but it may be only a method description, a work plan, a dated work trace, a selector registry, or a mathematical lens;
-- a larger method must expose some interactions at its boundary while hiding internal steps;
-- assurance needs to know which joins, adapters, cutsets, or exposed interfaces make the composite method reliable enough to enact.
-- a source presents Methods as a first–then list even though representative Work may also require several of them to contribute at the same time.
+A change of order can invalidate a protocol. A caller can depend on an interaction the implementer meant to hide. A “first–then” list may include contributions needed together. Look for the joins, adapters, cutsets or exposed interfaces on which the result depends.
 
 **Primary EntityOfConcern.** When qualifying a proposed composition, take one candidate `U.Method` identified under A.3.1. Whether its part Methods and whole-forming facts qualify it as composite is a further claim. A C.2.1 episteme can carry that claim in its ClaimGraph with the candidate Method as its EntityOfConcern under the effective ReferenceScheme. An inquiry that starts with a known operation takes its search range from the question. Within that range it can identify several encompassing Methods or establish that none includes the operation.
 
-**First useful move.** Establish whether the recipient wants to test a proposed composition, construct a way to obtain a whole result, or find which larger Methods include an operation already known. For construction use B.1.5.CM. To find which Methods include the operation, start at §4.1 with the known operation and the uses whose rules matter. A step, plan item, dated action, diagram position or registry entry can lead to relevant evidence. Determine what it denotes before using it as a Method or a part of one.
+**First useful move.** For a proposed whole, take one contribution and locate the rule admitting it. To find the wholes that include a known operation, follow its uses (§4.1). For construction use B.1.5.CM.
 
-**What goes wrong if missed.** A flowchart becomes the method, a plan item becomes a submethod, an event log becomes proof that a method was enacted, an order edge becomes a part, or a registry of alternatives is treated as one composed method. Then work starts from a description or label whose method identity, joins, interfaces, and failure conditions were never recovered.
+**What goes wrong if missed.** A flowchart becomes the method, a plan item a submethod, a log proof of enactment, an order edge a part, or a registry of alternatives a composite. A successor may then receive test reports without the means to test a revision.
 
-**What this buys.** A practitioner can qualify a proposed composite Method or establish which of the larger Methods under consideration actually include an operation. A description, plan, identified structure or selector result can remain useful when the composition claim lacks grounds. Use `A.15.4` when the claim depends on appearances.
+**What this buys.** Decide which operations belong to each Method and what a successor must be able to obtain. Retain a useful description, plan, structure or selector result even if composition is unresolved. Use A.15.4 for reliance on appearances.
 
 **Not this pattern when.**
 
@@ -89,15 +82,9 @@ Typical moments:
 
 #### B.1.5:1.1 - Composition Question And Object Boundaries
 
-`U.Method` is a non-agentive method holon kind. A method can have submethods and can participate as a submethod in a larger method. This does not mean every step-looking node, document section, file module, graph edge, work-plan item, or work occurrence is a method part.
+`U.Method` is a non-agentive holon kind. A Method can have submethods and belong to several larger Methods.
 
-For a proposed composition, ask:
-
-```text
-Given independently recovered U.Method parts,
-which methodPartOf occurrences, whole-forming claims, and constraints qualify one already identified candidate as composite,
-and what commitments for the whole let a practitioner identify, reidentify, and enact that method?
-```
+Given independently identified Methods, which `methodPartOf` occurrences, claims and constraints qualify a candidate as composite? Which commitments let a practitioner identify, reidentify and enact the whole?
 
 The whole method is not the diagram, code, schedule, event log, card, or work history that may describe, plan, record, or evidence it. Work enacts the method; the method does not perform work. An A.22-selected `U.Structure` may organize several methods and obtaining relations for one use without constructing another method.
 

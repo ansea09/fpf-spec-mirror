@@ -6,12 +6,12 @@ section_id: "A.15.8:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:1 — Problem frame"
-line_start: 34539
-line_end: 34565
+line_start: 34553
+line_end: 34575
 dependencies:
   - "A.1"
   - "A.10"
@@ -48,11 +48,7 @@ keywords:
 - **Actual-Work branch:** start from one dated `U.Work` occurrence already admitted under `A.15.1`. Name actual performers, assignments, and attribution only where the rules governing those claims pass. If the only starting point is a reminder, a service call or a report, first use A.15 §4 to establish what happened and who used what. A reminder of intended work may still belong with the plan.
 - **Present-WorkPlan branch:** start from one present `U.WorkPlan` under `A.15.2`. Intended performers and intended performance remain declaration-local plan content; they are not an existing future `U.Work`, obtaining assignment, or actual attribution.
 
-For an assessment of a particular performance or plan, the following two forms show how to state the conclusion.
-
-> **Actual Work.** These Systems performed this Work. Here is the attribution to particular assignments where required. These Systems or values supplied support, including any support from the performers themselves. This is where we can recover the state needed to continue. Given this evidence of continuation or recovery, we can proceed under the following conditions, must repair the identified connection or must stop.
->
-> **Present WorkPlan.** The plan names these Systems as intended performers. These Systems or values would support the proposed arrangement. This is where we would recover the state needed for performance. Here is what the plan and the evidence establish about the promised service under the specified changes. On those grounds we need further evidence, must revise the plan, can proceed within the stated conditions or must stop.
+For an assessment, say who performed the Work or whom the plan names, what supports the performance and how to recover what the next performer needs. Give the grounds for proceeding, revising the arrangement or stopping (§4.3).
 
 **What to return.** For a design, describe an arrangement that can maintain or restore the promised service, the conditions it covers and what it needs. If the design relies on a handoff, explain how the next performer can take up the work in time. For a particular Work or WorkPlan, identify the performers or intended performers, supports and continuation state relevant to the decision. Return the supported conclusion and the conditions that remain open.
 

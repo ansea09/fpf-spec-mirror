@@ -6,12 +6,12 @@ section_id: "B.1.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:2 — Problem"
-line_start: 44590
-line_end: 44599
+line_start: 44170
+line_end: 44177
 dependencies:
   - "A.1"
   - "A.10"
@@ -31,11 +31,9 @@ keywords:
 
 ### B.1.1:2 - Problem
 
-When these distinctions are missed:
-
-1. **Edge drift spreads.** `ComponentOf`, a collection's belongs-to relation, `PhaseOf`, `SerialStepOf`, `RepresentationOf`, source use, evidence relation, and control relation all become generic graph edges.
-2. **Boundary crossing becomes parthood.** A power grid, supplier, teacher, measuring instrument, model, or source record is drawn as a part because it affects the holon.
-3. **Design and run objects mix.** Planned structure, design description, work occurrence, and telemetry are placed in one dependency expression without a DesignRunTag or a distinction among the patterns that define those claims.
-4. **Acyclic graph discipline overclaims.** A graph property is used to support a claim about the object without grounding the represented relation.
-5. **Mappings become parts.** A reader counts a digital twin, dashboard or diagram as a component solely because it represents the system. A display installed as part of the system can also represent it. Installation and representation each have their own grounds.
+1. **Ambiguous edges.** A single “depends on” obscures `ComponentOf`, collection membership, `PhaseOf`, `SerialStepOf`, `RepresentationOf`, source use, evidence or control.
+2. **External suppliers counted as parts.** Supplying power, instruction or measurements can affect a holon from outside.
+3. **Plans taken for performances.** Design, description, work and telemetry can share labels.
+4. **Graph properties transferred without grounds.** For example, what does acyclicity tell us about the plant?
+5. **Mappings treated as parts.** A display can both represent the system and be installed in it. Establish each relation separately.
 

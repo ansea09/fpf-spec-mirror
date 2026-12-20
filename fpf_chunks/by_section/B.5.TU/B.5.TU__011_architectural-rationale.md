@@ -6,12 +6,12 @@ section_id: "B.5.TU:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__011_architectural-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:10 — Architectural Rationale"
-line_start: 52967
-line_end: 52976
+line_start: 52360
+line_end: 52367
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -27,9 +27,7 @@ keywords:
 
 The method joins two directions of reasoning. Working backward from the question reveals the needed contribution. Working forward through the theory tests whether the available objects and operations supply it. Returning the consequence to use exposes conditions a correct internal calculation can leave unresolved.
 
-B.5.RC and B.5.RA recover constructions and arguments. Here they contribute to assembling an application whose meaning and needed output may be unsettled. C.29 constructs and tests mathematical correspondence; it can start before a mathematical object has been selected. This method adds recovery of how the unfamiliar theoretical account becomes usable at that point. A theory can also be used within its mathematical setting, as in the composition case.
+B.5.RC and B.5.RA recover constructions and arguments. C.29 constructs and tests mathematical correspondence. Here the meaning of the application and the required output may themselves be unsettled. A theory can also be used within its mathematical setting, as in :5.1.
 
-A complete explanation of the theory can be the appropriate learning project. For one urgent use, however, an adequate supplied application or bounded specialist result may settle the question sooner. The choice depends on the work the receiver must perform, including any need to criticize or change the method later.
-
-A small successful application provides something to use and a basis for further inquiry. Broader generalization requires its argument. If the application exposes a limitation in the theory, the resulting construction or counterexample can become material for developing its objects, rules or questions.
+Learning the full theory can be a separate aim. A small successful application supplies a result. A broader claim needs its own argument. A limitation can lead to new objects, rules or questions for the theory itself.
 

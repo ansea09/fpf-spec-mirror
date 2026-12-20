@@ -6,12 +6,12 @@ section_id: "A.19.CN:4"
 section_title: "Solution — Specify the comparison basis and maintain it when reused"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__005_solution-specify-the-comparison-basis-and-maintain-it-when-reused.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:4 — Solution — Specify the comparison basis and maintain it when reused"
-line_start: 39667
-line_end: 39758
+line_start: 39577
+line_end: 39668
 dependencies:
   - "A.19"
   - "A.6.1"
@@ -49,7 +49,7 @@ CN‑Spec {
   edition           : <edition>
   bearer_ref        : <evaluated bearer or bearer kind>
   characteristic_space_ref : <CharacteristicSpaceRef>
-  characteristicSpaceDescriptionRef? : <U.EpistemeRef to the exact defining/description episteme>
+  characteristicSpaceDescriptionRef? : <U.EpistemeRef to the exact defining/description episteme>  // required for UNM and UINDM
   scope_ref?        : <ClaimScopeRef>
   window?           : <qualification interval>
   reference_or_comparison_basis : <corpus, baseline, reference state, or declared comparison set>
@@ -64,11 +64,11 @@ CN‑Spec {
   normalization?    : {
     UNM_id?,
     methods: [NormalizationMethodId],
-    instances?: [NormalizationMethodInstanceId],
+    instances?: [NormalizationMethodInstanceId],  // identify each instance used
     method_descriptions: [NormalizationMethodDescriptionRef],
     admissible_reparameterizations,
-    invariants,
-    fix?: <NormalizationFixSpec>
+    invariants,  // state what is preserved and what is lost
+    fix?: <NormalizationFixSpec>  // when a class representative is needed
   }
   comparability     : { mode ∈ {coordinatewise, normalization-based}, minimal_evidence }
   intended_use      : <claim, comparison, admission, or aggregation use>

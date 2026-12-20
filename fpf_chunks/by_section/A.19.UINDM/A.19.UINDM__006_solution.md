@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:4 — Solution"
-line_start: 41153
-line_end: 41258
+line_start: 41020
+line_end: 41122
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -122,9 +122,6 @@ For example, select Celsius temperature twice from CS7 under the same policy in 
 
 * **Subspace views are derived, not mandatory.** If a project needs a subspace view, treat it as a derived support view `CS|_S`, with `S = IndicatorSetSlot` over the base `CS = CharacteristicSpaceSlot`. Restrict its ordered basis and any state `x|_S` to S without reordering the retained positions. Do not add a new mandatory output to the kernel signature; declare a separate support-view result only when needed, and justify any extension claim under §7 item 9.
 
-* **Justification is optional and externalized.** The CHR SlotKind lexicon includes `JustificationSlot`, but the canonical UINDM intension does not require it.
-  If a project needs a separately declared justification output, specify the additional result and test the claimed extension under §7 item 9,
-  and model the justification as a justification `U.Episteme` (e.g., `JustificationSlot : ⟨ValueKind = U.Episteme, refMode = U.EpistemeRef⟩`).
-
-* **Evidence-gated indicatorization is explicit.** Evidence gating is activated only by the chosen `IndicatorChoicePolicy`. In that case `CGSpecSlot` is required and the effective MinimalEvidence is explicit: use `MinimalEvidenceSlot` when supplied, otherwise `CGSpecSlot.MinimalEvidence`. The override remains optional.
+* **Justification** is optional. To return one separately, declare a justification `U.Episteme` (e.g., `JustificationSlot : ⟨ValueKind = U.Episteme, refMode = U.EpistemeRef⟩`) and test the extension under §7 item 9.
+* The chosen policy alone activates evidence gating. See §4.1 for the CG-Spec minimum and optional override.
 

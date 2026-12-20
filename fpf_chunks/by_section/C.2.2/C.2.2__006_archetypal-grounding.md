@@ -6,12 +6,12 @@ section_id: "C.2.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:5 — Archetypal Grounding"
-line_start: 57062
-line_end: 57092
+line_start: 56375
+line_end: 56417
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -74,7 +74,19 @@ If track telemetry is used as evidence for the road claim, establish the grounds
 * `c2:` “A terminates for all inputs in domain D.” (axiomatic / proof-carrying)
 * `c3:` “A achieves ≥ 0.92 F1 on dataset family F under deployment preprocessing P.” (empirical)
 
-`c2` can achieve high VA through its proof under the stated axioms and domain; an empirical LA contribution may be N/A. If the conclusion is also used for an implementation, establish the correspondence between “domain D,” the proved algorithm and that implementation’s input and execution model.
+`c2` can have strong VA under its axioms with empirical LA inapplicable. To use the proof for an implementation, connect D and the proved algorithm to its actual inputs and execution model. Termination permits a run too long for the intended use.
 
-`c3` needs empirical support for its stated dataset and preprocessing conditions. For production use, establish the dataset/preprocessing applicability and the grounds for reusing that evidence, then apply the warranted loss of that reuse to `R_eff`; change `G` separately if the production claim has another scope. Use B.3.4 when changed conditions or an applicable review rule can alter that support; retain any required validity window or shift condition. An unchanged bounded use with still-applicable support needs no new freshness policy.
+**Can the recipient recheck `c3`?** Recover which datasets, preprocessing and scoring rule the claim requires and which the evaluator used. Suppose the rule is binary F1 pooled across a fixed set after P. Use §4.3 again. Of *n* items, *a* have a positive reference label, *b* a positive prediction and *x* both. For `a + b > 0`, `F1 = 2x/(a+b)`, so F1 is at least 0.92 exactly when `50x ≥ 23(a+b)`. Try the overlap bounds first. With *a = b = 90* the required count is at least 83. A pooled score can conceal a failure on one dataset. If each must meet the target, apply the comparison to each.
+
+**What if preprocessing changes?** Keep the items and reference labels fixed, with *a > 0*. Find the predictions you can still justify. A change to a shared normalization can affect even unedited items. Of the predictions you can keep, let *b₀* be positive and *x₀* true positives. Let *u* and *v* count the items still in question with positive and negative reference labels respectively.
+
+For a required F1 of at least *t* in [0,1], test whether `2x − t(a+b) ≥ 0`. Start with `s = 2x₀ − t(a+b₀)`. Each further positive prediction adds *2 − t* on a positive item or subtracts *t* on a negative one. Hence
+
+`s − tv ≤ 2x − t(a+b) ≤ s + (2 − t)u`.
+
+A nonnegative lower bound settles a pass. A negative upper bound settles a failure. Otherwise tighten the bounds using shared constraints or request predictions under the new preprocessing and update the counts. Either extreme may be unattainable. If you cannot obtain the missing grounds, leave the verdict open.
+
+Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
+
+For production, check dataset and preprocessing applicability, assess loss on reuse for R and revise G separately if the claim changes. Apply B.3.4 to material shifts and required review or validity windows. An unchanged use with current support needs no new freshness rule.
 

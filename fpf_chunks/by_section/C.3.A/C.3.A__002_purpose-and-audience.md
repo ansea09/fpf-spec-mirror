@@ -6,12 +6,12 @@ section_id: "C.3.A:1"
 section_title: "Purpose and audience"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__002_purpose-and-audience.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:1 — Purpose and audience"
-line_start: 60697
-line_end: 60709
+line_start: 59981
+line_end: 59986
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -33,14 +33,7 @@ keywords:
 
 ### C.3.A:1 - Purpose and audience
 
-Use this Annex when a receiving action must check one or more of these without blending them:
+Use §4.1 for a claim about a whole kind, §4.2 for an application to one candidate, §4.3 for connecting producers and consumers, §4.4 for a tailored use, §4.5 for combining support and §4.6 for reuse across contexts. Annexes A–C apply these to regulation, evidence, state transitions and actual work.
 
-1. the declaration-level compatibility of a claim's quantified kind with a consumer's expected kind;
-2. the classification of one exact candidate under one exact signature edition and slice;
-3. Claim or Work scope coverage;
-4. cross-context kind and scope bridges and their R consequences;
-5. a RoleMask declaration and exact masked judgment; or
-6. an actual capability use or Work occurrence whose input/output candidates are typed.
-
-When a receiving rule already makes the needed predicates and disposition clear, apply it directly; no macro notation is required. The practical gain of these macros is a readable refusal reason. “The kinds are incompatible”, “the candidate is known not to satisfy the criterion”, “classification is unknown”, “scope does not cover”, “a bridge is unavailable”, and “the guard refuses use” remain different outcomes.
+When the receiving rule already makes the checks and disposition clear, apply it directly. No macro notation is required.
 

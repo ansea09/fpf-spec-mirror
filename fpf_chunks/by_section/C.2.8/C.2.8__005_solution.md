@@ -6,12 +6,12 @@ section_id: "C.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:4 — Solution"
-line_start: 58916
-line_end: 59015
+line_start: 58178
+line_end: 58285
 dependencies:
   - "A.17"
   - "A.18"
@@ -84,6 +84,14 @@ More selected structure correctly extractable under comparable conditions is the
 
 A scale can be ordinal, a count, a fraction, a nonnegative structural weighting or a bit estimate. Its meaning and method must fit the declared use. A fraction has a fixed denominator; a weighted amount has an explicit structural interpretation. Changing the selected structure, granularity, denominator or weights changes the comparison basis. A task-utility weighting defines a separate score rather than silently becoming structural amount.
 
+**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. For each, find a change that matters and a nearby change that should leave the inference intact. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
+
+**Who knows the question when the material is selected?** Compare the relations a reader can recover from one selection with what they can recover if a supplier makes a fresh selection for each request. To test the former, hold the selection fixed while changing the request (§5.3).
+
+For a fixed set of required distinctions, report the number demonstrated out of the number required. With `s` established, `u` unresolved and `n > 0` required, the fraction consistent with these observations ranges from `s/n` to `(s+u)/n` before using further constraints. Report false additions separately. A missing reply can settle whether a service delivered while leaving the reading unresolved.
+
+To choose an edition, compare expressions for the intended readership. If reading one teaches the operation needed for the other, compare first readings by separate, comparable readers or study the sequence as a lesson. Compare readers at the same expression to locate a possible prerequisite. A table of which distinctions each reader recovered from each expression supports both readings. Keep the identities of the distinctions. Equal counts can hide a loss that defeats the use.
+
 An ordered ESI scale declares the positive direction under A.17/A.18. A numeric comparison uses only operations legal for that scale. C.16 supplies the measurement chain when a measurement is claimed: the tuple and measurand, scale, method and model, obtained result and relevant uncertainty. Qualitative comparisons and conditional design estimates remain available without a validated human bit estimator.
 
 A missing observation, unspecified denominator or unresolved criterion is missing basis for a value. It is not an observed zero. A zero has meaning only under a defined scale and a result that supports it.
@@ -116,7 +124,11 @@ S_T(D) = |P*|
 H_T(D) = E[-log2 P*(D)]
 ```
 
-Ties select the shorter program. The model term describes structural information; the residual is time-bounded entropy. Conditional versions allow side information, and practical estimators have their own assumptions. The execution bound and the effort of finding or estimating a model are distinct costs. [Finzi et al., v2, §3–4](https://arxiv.org/pdf/2601.03220v2)
+Ties favour the shorter program. Its length `S_T(D)` is the structural information, or epiplexity. The expected residual data length `H_T(D)` is the time-bounded entropy. Use the same prefix machine and coding convention. Each eligible program must sample its distribution and evaluate its probabilities within the bound. Give both sides the same declared prior information for a conditional comparison. Charge any decoding work the budget covers. Finding the program can cost much more than running it. [Finzi et al., v2, §§3–4](https://arxiv.org/pdf/2601.03220v2#page=10)
+
+**What if I can try only a few programs?** For each eligible candidate separate program bits from expected data bits under the same source distribution. Choose the smallest sum among those tried, breaking ties as above. If those expectations are known, this gives an upper bound on the optimum **sum**. The length of the chosen program need not bound the structural term from either side. An untried improvement could spend more bits on the program and save even more on data, or do the reverse. With sampled losses report an estimate and its uncertainty. If the class itself is a declared finite catalogue, an exact comparison throughout that catalogue settles its own optimum.
+
+A reader who has learned an operation may now need only a short call to recover a larger structure. To test a prediction about that reader, say which additional relation they should recover on fresh material. Compare with a prediction using their prior performance, available time and help alone. Where do the predictions disagree? Which errors would change what you teach or supply?
 
 For an ESI estimate, explain how the episteme E and expression X map to the data D, how the model class represents the observer's available operations, and which selected structure the model term estimates. State how prior knowledge is represented. Conditional model description given side information need not count all familiar structure a reader can recover.
 
@@ -124,13 +136,9 @@ Use epiplexity as a formal specialization where that correspondence holds. Other
 
 #### C.2.8:4.7 - Articulation, effort and useful change
 
-Articulation explicitness (`AE`, C.2.4) orders progression from a cue to explicit branch-appropriate meaning and stable receiving use. ESI compares the selected structure extractable by an observer under a budget. Two complete descriptions at the same AE level can have different ESI; a reader's difficulty alone does not establish that the semantic branch was left unarticulated.
+C.2.4 rates how explicitly the meaning is articulated. At the same AE level a reader may recover more structure from one expression than another. Conversely, difficulty alone leaves open whether the writer expressed the meaning.
 
-Measure or compare extraction effort separately. Two expressions may expose the same structure at different cost. Additional selected structure may also be irrelevant to the next task or displace more valuable work. C.11.CRC/C.11 make the marginal choice using the structural result, cost, protected results and receiving value. The chosen result may be the current sufficient explanation.
+Compare extraction effort separately. Additional structure may displace more valuable work. Use C.11.CRC/C.11 to judge the change against cost, protected results and value. A sufficient explanation may already be in use. For changes consider C.37 for representations, A.6.3.NAR for narrative order and source recovery, or the relevant instructional or domain method.
 
-Use the method appropriate to the proposed change: C.37 for selecting representations, A.6.3.NAR for narrative ordering and source carry-through, or the applicable domain description or instructional method. ESI states the aspect being compared; it does not prescribe adding a diagram, example or lesson.
-
-When the account describes a Method, carry the recovered operations and relations into A.2.2:2.1 if the next question is which of them the holder can use. Keep the extraction result about the episteme, expression and observer: correctly explaining a rule supplies different evidence from performing it with specified support.
-
-E.23.CDI:4.2.1 uses the Method-relative profile to choose learning or provision and to revise an acquisition arrangement when its feedback and receiving result disagree. Stop at the ESI result when structural recovery alone answers the question.
+For a Method, distinguish explaining its operations from using them with specified support. Take the recovered relations to A.2.2:2.1 to assess capability. E.23.CDI:4.2.1 addresses learning or provision and revising practice when its feedback and the receiving result disagree. E.23.CDI:4.2.2 asks what a new source adds after practice and when the gain justifies teaching. Stop at ESI if structural recovery answers the question.
 

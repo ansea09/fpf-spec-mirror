@@ -6,12 +6,12 @@ section_id: "C.39.SA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:9 — Consequences"
-line_start: 92392
-line_end: 92395
+line_start: 91978
+line_end: 91981
 dependencies:
   - "B.1"
   - "B.5.MR"

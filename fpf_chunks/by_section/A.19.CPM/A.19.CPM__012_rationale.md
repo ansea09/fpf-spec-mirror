@@ -6,12 +6,12 @@ section_id: "A.19.CPM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:10 — Rationale"
-line_start: 42384
-line_end: 42391
+line_start: 42086
+line_end: 42089
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,9 +25,5 @@ keywords:
 
 ### A.19.CPM:10 - Rationale
 
-1. **Set‑valued by design:** partial orders are common in multi‑criteria settings; pretending they are total creates false certainty and brittle decisions.
-2. **ComparatorSet gating:** declaring which comparisons are admissible, and under what scale or evidence rules, prevents “algorithm by convenience”.
-3. **Tri‑state guards:** explicit `pass|degrade|abstain` keeps unknown from being converted into an outcome.
-4. **Comparison, scoring and selection remain separate:** separating compare from score and select prevents hidden semantic coupling and improves evolvability (methods change via wiring; kernel stays stable).
-5. **Single governing pattern:** one governing definition lets other descriptions cite the comparison semantics they use.
+Keeping the evidence judgment separate lets a team distinguish “we know neither dominates” from “we cannot tell.” Keeping selection separate lets another team use that same comparison for a different decision. A single comparison declaration supports both uses while comparator methods evolve through declared editions.
 

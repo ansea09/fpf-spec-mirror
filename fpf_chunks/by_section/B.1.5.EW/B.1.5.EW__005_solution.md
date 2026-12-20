@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:4 — Solution"
-line_start: 46048
-line_end: 46110
+line_start: 45630
+line_end: 45696
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -36,9 +36,9 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
 
-For example, “Yesterday's selection of sampling points was part of the sampling operation, which in turn was part of receiving the shipment.” Sampling here is one performed operation, both encompassing work for the selection and a constituent of the receipt. If an earlier selection record was reused, date the original work and identify what the receiving crew actually did. The same written record can support a new decision without the earlier action being performed again.
+For example, a receiver can explain why choosing the sampling points was part of receiving a shipment. “On yesterday’s receipt we were assigned to choose the locations and draw samples there. Our work record shows us doing both on that assignment.” Sampling encompasses the choice and is itself part of receipt.
 
-A receiver can explain the evidence too. “For yesterday’s receipt we were assigned to choose the sampling locations and draw the samples there as part of the on-site acceptance operation. Our work record describes us carrying out those two actions on that assignment. This is why the choice of locations belongs to yesterday’s sampling work. If the same crew had prepared the same map earlier that morning on a separate survey order, then merely used that map to accept the shipment, producing the map would belong to the survey. Using it would belong to the receipt.” Both histories could give the receiver exactly the same list of locations. To distinguish them, establish when and for which job the locations were chosen.
+The same crew might have prepared the same map that morning on a separate survey order. Producing the map would belong to the survey. Using it would belong to the receipt. Either history gives the receiver the same locations. Establish when and for which job they were chosen.
 
 For an actual occurrence, this connection must concern the performed work. Merely intending to obtain a later benefit is insufficient. A contribution can constitute part of an ongoing attempt even when that attempt fails; successful completion is a further question.
 
@@ -54,9 +54,13 @@ A useful test is to explain the positive connection, not just what would fail if
 
 #### B.1.5.EW:4.3 - Follow constituent and encompassing work
 
-Follow the constituent–whole connections needed for the action, decision or explanation entrusted to the reader. Different work arrangements can produce the same output. Recover which one occurred when it matters who performed the work or how the participants coordinated. A known organizing rule can justify a connection across several scales. Inspect an intermediate whole where its arrangement could change that connection. If the action serves several wholes, include those whose conditions or outcomes bear on the question.
+Different arrangements can produce the same output. To establish who did what, follow each relevant use back to the action that supplied it. A known organizing rule and evidence of its application can settle several scales at once. Inspect an intermediate whole where its arrangement could change that connection.
 
-For a decision about who will perform the action or what the performer needs to learn, determine what they must be able to do and which contributions others may supply. A question about whether an action formed part of a completed Work can already be settled by the organizing rule and evidence about that occurrence. If a described construction remains unclear, use B.5.RC to recover its inputs, operations, conditions and a small execution. If you lack the domain know-how, obtain an explanation or demonstration. If you understand the operation but cannot perform it in the combination, practise with the encompassing conditions, obtain support or use another qualified contributor. Stop a branch at an understood operation or an available contribution sufficient for this use.
+**Which work used this test?** For example, a service built a test for “accept 10 and above”. A runner tried 9, 10 and 11 on several candidate methods. Which result did the developer use to choose a parent for the next attempt? Find who made the choice, which versions they compared and whose finding about the boundary at 10 they acted on, if any (A.22 §4.5). A finding first available to the selector after that choice could still have been used to accept the parent later. Even a timely result may have been ignored. Follow the chosen parent into the new proposal. Who tested that child, against which requirement? Acceptance alone does not tell us which report guided selection, which parent the developer used or how the child was tested.
+
+For each use, distinguish having the test built as part of that job from applying one supplied independently (§4.2). To replace the test, check the choices each use requires (B.1.5.RS §4.3).
+
+For assignment or learning, establish what the performer must be able to do and what others may supply. If a described construction remains unclear, use B.5.RC to recover its inputs, operations, conditions and a small execution. If you lack the domain know-how, obtain an explanation or demonstration. If you understand the operation but cannot perform it in the combination, practise with the encompassing conditions, obtain support or use another qualified contributor. Stop a branch at an understood operation or an available contribution sufficient for this use.
 
 These moves need not end in one tree. Nor does following several connections establish an unrestricted transitive parthood rule. Carry the conditions through the intervening wholes. A move from an action to its enabling tool, or from a Method to a more general Method, changes the relation; describe it accordingly.
 

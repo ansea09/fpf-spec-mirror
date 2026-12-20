@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.QM.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
-line_start: 11316
-line_end: 11493
+line_start: 11324
+line_end: 11512
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -93,10 +93,20 @@ Several difficulties can occur together. Follow each finding to the decision it 
 1. **State the subject and status.** Name the identified Method or candidate account and cite the identity or account basis already available. Reject unlike support facts as qualification subjects.
 2. **Bound the use.** Name the receiving Work or result, the situations and time window, the decision at issue, the applicable criteria, which ones are binding and what variation they allow. Identify what would count as success for this contribution and for the work that relies on it.
 3. **Recover the individual contribution.** Name the input, result or preserved condition, procedure or invariant as far as known, applicability, and important source meaning. Establish which choices come with the input and which the performer must make. Do not credit the subject with another Method's result.
-4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question.
+4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question. When a model supplies the answer, use §4.1.1.
 5. **Test local connections only.** Check an input/result handoff, schema correspondence, or adapter feasibility when it can be assessed independently of a whole synthesis. Record its scope and any known failure condition relevant to the receiving use.
 6. **Return the result.** An identified Method is qualified or not qualified for the bounded use. For a negative verdict, name the criterion that failed or the missing grounds for judging it. State which part of the Method or the proposed arrangement the finding concerns. A candidate account is retained or excluded *as an account*, with unresolved identification conditions unchanged. A local connection is supported, unsupported, or unresolved.
 7. **Choose the stop.** Stop when the individual qualification or local-connection result is sufficient for the receiving decision and no whole question remains. Enter C.32.MWA.PP only when a several-structure choice can change the decision.
+
+##### A.3.1.QM:4.1.1 - Can the performer realize the answer?
+
+**Which way does the argument run?** If every permitted performance gives a solution of the equations, failure of the equations rules out performance under those assumptions. A solution may still have no permitted realization. Try to build one. Put back the units, indivisible operations, shared equipment and permissions that the calculation left open. Work out what the resulting actions do to the original subject. Check the required effect and tolerance there.
+
+For example, two qualified workers have three hours each and separate stations. Three inspections are ready. Each needs one worker at one station for two hours without a handover. Six worker-hours cover the total, yet each worker can finish only ⌊3/2⌋ = 1 inspection. A third qualified worker with two hours and another station would suffice. If handovers are allowed, check their duration and conditions before dividing the work.
+
+**How can the performer obtain that realization?** Start just before the first commitment. For a guarantee, find one move that works across the cases the performer cannot yet distinguish. What can the performer learn after that move? Check the continuation for each possible report, including silence where possible (C.27.RTA:4.4). Can the performer secure the means together (C.40.JF:4)? An algorithm for an unavailable processor may suggest a simulation. Establish its operations, precision and cost on the actual machine (C.29.3:4). The original resource estimate need not carry over.
+
+Include finding the answer, recognizing when to stop and delivering enough of it to act (C.29.2:4.5–4.7). For a proposed guarantee over a range, try to bound the worst effect of one available procedure throughout that range. If optimizing, compare an attainable result with a bound on possible improvement. Stop when the gap cannot affect the choice. If the work stops earlier, what is already supported? Failure to find an action leaves feasibility open unless the argument excludes every permitted action.
 
 #### A.3.1.QM:4.2 - Record the Result
 
@@ -153,6 +163,7 @@ The criterion for an individual contribution determines when to stop. A project 
 - [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
 - [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
+- [ ] If a model gave the answer, which permitted actions realize it, how can the performer select them and what effect follows in the work? If only a bound was sought, which direction of inference warrants it?
 - [ ] No subject receives credit for another Method or whole arrangement's result. If the contribution includes finding an answer, what happens on an occasion when nobody proposes one?
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.

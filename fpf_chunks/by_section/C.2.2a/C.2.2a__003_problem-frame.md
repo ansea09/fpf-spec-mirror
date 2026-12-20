@@ -6,12 +6,12 @@ section_id: "C.2.2a:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:1 — Problem frame"
-line_start: 57238
-line_end: 57246
+line_start: 56552
+line_end: 56556
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -45,11 +45,7 @@ keywords:
 ---
 
 ### C.2.2a:1 - Problem frame
-In engineering, inquiry, operator, and management practice, teams often need to say where a `U.Episteme` publication stands before it has reached an endpoint subject pattern. That publication may appear through several cue-bearing, route-bearing, or endpoint-bound publication forms. The chart claim remains about the `U.Episteme` publication rather than about a local alias or a carrier lane.
+Practitioners often need to place a published `U.Episteme` before they know which subject pattern will use it. A disturbance, bodily tension, model output or discrepancy with telemetry can prompt the assessment or supply evidence for it. The question here concerns the episteme.
 
-Reusable arrangements or notations for cue packs, routed cue sets, abductive prompts, typed route-bounded projection publications, partial normal forms, and endpoint records are publication forms. A completed cue or record can express the episteme being assessed; its arrangement does not determine its chart position. An MVPK face is a selected publication form under E.17; it remains separate from the episteme, publication occurrence and carrier under E.24.PUB.
-
-By contrast, a service disturbance, a model-vs-observation discrepancy, a bodily tension, a telemetry trace, a model output, or a carrier document may trigger, witness, or carry that episteme, but none of those is itself a coordinate in the space.
-
-Practitioners still have to determine the relevant readings, any threshold used, the publication form needed and the claims those readings support. Labels such as `raw`, `early`, `settled`, or `ready` can hide these separate values and decision conditions.
+A cue pack, routed cues, abductive prompt, typed projection, partial normal form or endpoint record can express that episteme. Distinguish the completed record from the reusable arrangement or notation. Neither the form nor a change of carrier determines the chart reading.
 

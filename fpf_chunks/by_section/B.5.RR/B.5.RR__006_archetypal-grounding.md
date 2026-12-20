@@ -6,12 +6,12 @@ section_id: "B.5.RR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:5 — Archetypal Grounding"
-line_start: 52299
-line_end: 52334
+line_start: 51682
+line_end: 51719
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -25,17 +25,19 @@ keywords:
 
 #### B.5.RR:5.1 - Changing the range of a sum
 
-A reader has established S(n)=n² for the sum of the first n positive odd integers, with S(0)=0 and n a nonnegative integer. The argument uses the shared initial value and increment: S(n+1)−S(n)=2n+1, also the increment from n² to (n+1)².
+B.5.RA §5.1 derives S(n)=n² for the first n positive odd numbers, starting at S(0)=0 and adding 2n+1 to go from n terms to n+1. For n terms beginning at 3, remove the initial 1 from a longer sum. Then T(n)=S(n+1)−1=n²+2n. For n=4 we get 24 where the old substitution gave 16.
 
-The new question asks for n terms beginning at 3: 3+5+...+(2n+1). The change is the range of summation. Reuse the established result on the first n+1 terms and remove the initial 1:
+For n terms beginning at a with step 2, add a−1 to every original term. The total is n²+n(a−1). Now require four terms totalling 28. Solving 16+4(a−1)=28 gives a=4, and 4+6+8+10=28. Requiring odd terms makes this impossible since the only start is even. With zero terms no start yields a positive sum. Changing the step would require another derivation.
 
-T(n)=S(n+1)−1=(n+1)²−1=n²+2n.
+**Change the generator in the ordering problem from B.5.RA §5.1.** The old one emitted the first n positive odd numbers in increasing order. We now let the generator permute those terms, still using each once. We still require the running total after k terms to equal k² at certain positions. Set aside the positions where this is already established for the very run in question. Suppose every order meeting those guarantees remains possible.
 
-For n=4, the new sum is 3+5+7+9=24. The old formula applied unchanged would return 16. The proof of S survives; the application of that proof changes.
+**What must we inspect?** Suppose we can only ask for the actual running total at one position per query. For each required interior position k still open, swap terms k and k+1 in the increasing order. Only the total at k changes, by 2. The swap respects all retained guarantees. A procedure skipping k on the increasing order would receive the same replies and accept this failure too. With m required positions still open, m queries are necessary in the worst case. Asking once at each suffices. The final sum follows from using each term once.
 
-This repair also exposes a reusable construction. For n terms starting at a and increasing by 2, term j, counted from j=0, is (2j+1)+(a−1). Summing the established odd-number terms and the n equal additions gives n²+n(a−1). Changing the increment would require another derivation. The worked extension makes the next question precise.
+**Can one report suffice?** Yes, for a fixed choice of positions. For each, subtract k² from the actual total. Every difference is nonnegative by the minimum argument in B.5.RA. Their sum is zero exactly when all pass. A supplier observing the run can send that one bit. The shorter message alone saves no observations. Computing k² again without observing the emitted order would miss every violation.
 
-Suppose a recipient keeps four terms and the increment 2, allows any integer starting value, and requires a sum of 28. The starting value is now the unknown. Solving 16+4(a−1)=28 gives a=4, and 4+6+8+10=28 checks the result. If the terms must still be odd, this same calculation proves impossibility since the only possible starting value is even. For zero terms, the empty sum is zero for every a, so a positive required sum is impossible. Either impossibility answers a feasibility question. Changing the term count, permitted values or total would be a new design choice.
+**What if the recipient chooses later?** Suppose any of the m checks can be requested separately and the report will be the only evidence. Mark zero, n, every guaranteed position and just the checks you want to pass. Reverse the increasing sequence within each block between marks. At each mark the same smallest terms have appeared. Every interior position of that block includes a larger term in place of a smaller one and fails. All `2^m` pass patterns are possible. A fixed-length report needs at least m bits. One per check suffices. If the generator imposes further restrictions, return to the orders it actually permits before sizing the report.
+
+For example, suppose the generator can emit only (1,3,5) or (5,3,1). We require totals of 1, 4 and 9. Checking the final total alone misses the reversal. Both earlier totals fail together, so either one suffices to detect it.
 
 #### B.5.RR:5.2 - Losing one way to recover a report
 

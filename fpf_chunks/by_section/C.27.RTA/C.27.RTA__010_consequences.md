@@ -6,12 +6,12 @@ section_id: "C.27.RTA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:9 — Consequences"
-line_start: 73353
-line_end: 73356
+line_start: 72651
+line_end: 72654
 dependencies:
   - "A.1.STM"
   - "A.15.8"

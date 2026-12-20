@@ -6,12 +6,12 @@ section_id: "B.5.RA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:5 — Archetypal Grounding"
-line_start: 51961
-line_end: 52089
+line_start: 51348
+line_end: 51478
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -29,7 +29,7 @@ keywords:
 
 Consider this compressed argument: “The sum of the first n positive odd numbers is n²: the sum and the square start at zero, and both increase by 2n+1 when n increases by one.” The statement concerns every nonnegative integer n. A reader recognizes the formula but needs to explain the steps compressed in that reason.
 
-Write S(0)=0 and S(n+1)=S(n)+(2n+1). The main reason is that both the sum and the square start at zero and grow by the same amount when n increases by one. The algebraic identity (n+1)²−n²=2n+1 supplies that connection.
+Write S(0)=0 and S(n+1)=S(n)+(2n+1). The identity (n+1)²−n²=2n+1 explains the equal increments.
 
 Recover the general transition. Assuming S(n)=n² for an arbitrary nonnegative integer n gives:
 
@@ -41,9 +41,13 @@ For n=3, the sum is 1+3+5=9. Adding the next odd number, 7, gives 16. This insta
 
 A square drawing gives another way to follow the increment: grow an n-by-n square with a row of n cells and a column of n+1 cells. That adds 2n+1 cells. The drawing and algebra expose the same increment under the counting interpretation.
 
-The reader can explain the role of the initial value and successor step. If the next task instead asks for the sum of n odd terms beginning at 3, the changed range opens a revision: use the established sum through the (n+1)th odd number and remove the first term, giving S(n+1)−1=n²+2n. For four terms, 3+5+7+9=24. The reusable contribution is the recovered relation between range, initial value and increment.
+For the sum of n odd terms beginning at 3, remove the first term from the longer sum. This gives S(n+1)−1=n²+2n. For four terms, 3+5+7+9=24. If the only question was 1+3+5, direct addition would have sufficed.
 
-If the original question asked only for 1+3+5, direct addition would supply the result. Recovering the general argument earns its effort when explanation, general use or revision needs it.
+**Now ask a design question.** A procedure must add the first n positive odd numbers, each once. Did the proof force the designer to add them in increasing order? Any order gives the right final total. But suppose that after k additions the total must already equal k². The k smallest terms attain that sum. Replacing any of them by a term from outside this group strictly increases it. So those k terms must come first, in some order.
+
+Mark zero, n and each intermediate position at which the square total is required. The sets forced at consecutive marks tell us exactly which terms go between them. Permute those terms freely. Every resulting order works and every valid order arises this way. A block of length d allows `d!` orders (d choices, then d−1, down to one), so multiply the factorials of the block lengths. For example, with n = 4, requiring 4 after two steps and 16 after four allows `2! × 2! = 4` orders, including 3, 1, 7, 5. Requiring the square at every step forces increasing order.
+
+**Back to the argument.** The extra requirement did the forcing. If only the recorded totals at positions two and four survive, even perfect agreement there cannot establish which order the procedure used. Was the incoming list already sorted, did the procedure sort it, or did someone sort the record later? Compare the input and the emitted order before any editing. If the input was already sorted, matching output leaves open whether a sorting step ran. That claim needs evidence of the step itself.
 
 #### B.5.RA:5.2 - Understanding a drawing-recovery argument
 
@@ -146,9 +150,7 @@ Ask, “Did Noah receive or see this parcel, or infer its arrival from the troll
     --inference from a clue--> P: this parcel has arrived
 ```
 
-Noah's claim about the trolley can remain credible while his conclusion about the parcel is unsupported. The observation and inferred arrival were compressed into one attributed statement. The repair separates them and locates the missing connection.
+Noah can be a credible witness to the trolley while the inference about the parcel lacks support. Ask what else moves the trolley and whether this delivery was due to use it. Suppose today's dispatch record explains the trolley’s return after an outgoing delivery. If a witness had seen the parcel and we doubted the report, we would have to examine the testimony. Here the observation stands. The disputed step is from trolley position to arrival.
 
-Ask what other work moves the trolley and whether this delivery was due to use it. Suppose the workshop uses the same trolley for outgoing parcels, and today's dispatch account explains its position. That removes the offered clue's claimed discrimination for this arrival. A receiving record or inspection can provide fresh evidence of arrival. Its bearing on collection depends on what happens to the parts after receipt.
-
-This differs from a disagreement over the trustworthiness of a witness who saw the parcel. In that case the disputed ground would be the report. Here the observation is accepted and the disputed transition is from trolley position to this parcel's arrival. The dispatch record explains the trolley’s return and leaves the parcel’s arrival open. The assembler still needs to know whether these parts are ready to collect. A current collection record can settle that question. Receipt can suffice if the receiving arrangement makes these parts immediately available and they remain so at collection time. If parts may have been issued, held or moved, check their present availability. For a request confined to what Noah saw, his report already supplies the answer.
+For a question about what Noah saw, his report suffices. For arrival, seek a receiving record or inspect the parcel. Receipt can settle readiness for collection if it makes the parts available immediately and they stay available. If the parts may have been issued, held or moved, check current availability, for example in the collection record.
 

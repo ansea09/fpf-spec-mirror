@@ -6,12 +6,12 @@ section_id: "B.5.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:5 — Archetypal Grounding"
-line_start: 54558
-line_end: 54596
+line_start: 53923
+line_end: 53962
 dependencies:
   - "A.13"
   - "A.15"
@@ -47,7 +47,7 @@ keywords:
 An engine report uses “system” for the working gas. The equipment register uses it for the engine. Which energy transfers belong in the engineer’s balance? First recover the boundary used in the source.
 
 * During a closed-valve part of the cycle a fixed mass of gas expands against the piston. For a balance on that gas, work done on the piston crosses the system boundary. For a balance on gas and piston together, the same exchange is internal. Use the boundary of the subject whose energy change the engineer needs.
-* "Macrostate" makes a source-local claim about a state description or characteristic bundle over, for example, pressure, volume, temperature, and particle amount. State the scheme and units; recover an F.17 cell and its basis relation when the receiving claim needs them, and add a durable term row only when reuse needs one.
+* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units.
 * In [Reynolds and Colonna's control-volume formulation](https://www.cambridge.org/core/books/abs/thermodynamics/control-volume-energy-analysis/420AFDFE9F5A1CA8ACE69378F42A4F2A), "control volume" denotes a selected region of space. Identify its boundary and the matter and energy transfers across it considered by the model. An engineer could say, “If we choose the outer surface of this casing as part of our control-volume boundary, heat leaving through that surface counts as an outward transfer in our energy balance.”
 
 
@@ -56,13 +56,14 @@ Physical-system claims in this example use `A.1` for system identity. `A.14` dis
 The control-volume boundary and exchange claims require the thermodynamic rule. If that rule is unavailable, retain the local description and name the missing rule rather than asserting the relation.
 
 
-What this achieves:
+The reports may concern the same engine. The gas and the gas with the piston are different subjects of the balances. A change of label cannot move the work term across that boundary.
 
-* Domain constraints become reviewable without turning every domain word into a root kind.
-* Verification can use the pattern that defines or constrains the recovered value: boundary discipline for a control volume, characteristic-space discipline for state variables, system-role-assignment discipline when an assignment is claimed, and publication-use or evidence-use discipline for reports and dashboards.
-* The heat engine remains the same System across the accounts that discuss it. Any F.9 relation states how two distinct local meanings correspond; the named receiving-use claim states which losses block that use.
+**Which process slowed down?** Return to the rise from 8 to 40 ms in [B.5.2.0 §13.5](https://fpf.tools/B.5.2.0:13.5). Suppose a monitor labels the interval from sending a request to receiving the reply “service delay”. For two comparable requests let that time be processing plus the rest of the trip, with no overlap. Even exact readings allow either of these changes.
 
-The same expression can be reused in an architecture view, a requirements document, and a simulation model only after each local claim identifies its value. If the claims use distinct local meanings, test any required F.9 relation and its receiving use separately.
+* Processing stays at 6 ms and the rest grows from 2 to 34 ms.
+* Processing grows from 6 to 38 ms and the rest stays at 2 ms.
+
+The change in processing time plus the change in the rest of the trip is 32 ms. If the rest of the trip grew by less than 32 ms, processing took longer. An upper bound of 32 still admits the first account. Before asking why processing slowed, recover the events timed and what limits the rest of the trip.
 
 **Conformance Checklist**
 

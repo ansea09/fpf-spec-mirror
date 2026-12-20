@@ -6,12 +6,12 @@ section_id: "B.1.6:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:1 — Problem Frame"
-line_start: 46629
-line_end: 46634
+line_start: 46222
+line_end: 46225
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,5 @@ keywords:
 
 ### B.1.6:1 - Problem Frame
 
-Practitioners need resource totals across identified Work occurrences and their A.15.1 temporal parts or episodes. A non-Work carrier phase can enter the account when its identity and `PhaseOf` relation are established. The recurring error is to treat a method, method description, plan, phase label, dashboard, or expected efficiency as if it were measured performed Work or as if the label established a Work relation.
-
-Use `B.1.6` for the work-resource aggregation claim. Treat dated work occurrence, Method, MethodDescription, WorkPlan, resource ledger, holon delimitation, transformation, evidence, and whole reidentification as separate claims under their applicable patterns.
+One test can serve both selection and acceptance. Two trials may use one preparation. The resource question determines whether to count a contribution once, allocate it among users or find how much of it would be needed again. A Method, description, plan, phase label or dashboard alone establishes neither measured use nor the relations among the Works.
 

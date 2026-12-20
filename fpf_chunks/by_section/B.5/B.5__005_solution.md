@@ -6,12 +6,12 @@ section_id: "B.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:4 — Solution"
-line_start: 50012
-line_end: 50198
+line_start: 49404
+line_end: 49592
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -139,7 +139,9 @@ For example, a stand specification calls for a portable display. Its assembly ru
 
 If the supplied panel does not fit, the next contribution is a compatible panel, an adapter with its connection rules, or another assembly design. The construction result here is the assembly design; whether the erected stand is stable needs its physical-design argument.
 
-Construction and deduction can work together: an auxiliary object can make a proof possible, and a theorem can suggest a new construction. Novelty does not belong exclusively to one inference type.
+**When does one successful construction suggest a new method?** Suppose the result has to survive a new requirement. At the first choice it could upset, ask “What forced this choice?” Follow the argument both ways. Which other parts must change if you choose differently? What must *any* successful construction preserve? Try making the forced changes together. Check which choices are still free. You may have just devised an operation for generating alternatives (C.39.RO:4.6). If none of its outputs works, could a construction it misses still succeed?
+
+A construction can supply the missing object in a proof. A proof can supply the rule for a new construction. Novelty can arise in either contribution.
 
 For a hypothesis-led test, derive the consequences needed to interpret the test. Check whether those consequences conflict with retained premises, and follow their implications through the part of the model relevant to the question. Return inconsistent premises for revision before relying on their joint prediction.
 
@@ -201,11 +203,11 @@ Retain a construction or unresolved alternative when a named future inquiry make
 
 #### B.5:4.5 - Allocate and assess contributions to reasoning
 
-For calculation, conjecture, proof, explanation, criticism and question formation, choose which agents will do the work and which tools they will use. Base that choice on the participants' capabilities, available support, constraints and the evidence needed for the receiving use. Revisit it when those conditions change.
+Allocate question formation, calculation, conjecture, proof, criticism and explanation according to the work, the available capabilities, tools and constraints, and the evidence the recipient needs. Reconsider the allocation when these change.
 
-When the question depends on a result from another practice, use [A.15.9][fpf-a15-9-ref] to establish what you can reuse, what must still be supplied and whether to ask for more. State the working question, available inputs, result needed and intended use in terms the receiver can check. When requesting a formal formulation, ask the provider to show how it corresponds to the working question.
+Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what the result already settles. When requesting more, say what is given, what you need and how you will use it. Ask how a proposed formalization answers the working question.
 
-Derive the required capability from the holder’s later work. What must the team, service or individual be able to understand, ask, construct, criticize or arrange with the assistance then available? A service can supply a checked proof through a specialist and a checking tool. An engineer asked to explain a proof needs to interpret its main idea. An engineer using a calculated mean to advise on overheating may need to recognize that it leaves the maximum temperature open. Constructing or modifying the theory calls for a different depth of mathematical study.
+**Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Check who was assigned each contribution against what they actually did on that occasion (A.15.1). An AI-assisted report can satisfy the commission even when the source of an inference remains unknown.
 
-Assess the capability at the scale the commission names. Examine how the service obtains the result with its available performers, tools and access. A service can arrange the required operations across a specialist and an automated checker, or provide them through a qualified running system. To assess a learner’s own judgement, leave the relevant choice to the learner with the permitted help and examine how they made it. An AI-assisted report can satisfy the delivery while leaving the author of a particular inference unknown.
+Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? A service may deliver a proof through a specialist and a checker or through an automated prover. Explaining the proof, recognizing that a mean leaves overheating unresolved and revising the underlying theory call for different capabilities. To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation.
 

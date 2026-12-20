@@ -6,12 +6,12 @@ section_id: "C.3.4:11"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__013_authoring-and-review-guidance.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:11 — Authoring and Review Guidance"
-line_start: 60479
-line_end: 60500
+line_start: 59781
+line_end: 59790
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,23 +25,11 @@ keywords:
 
 ### C.3.4:11 - Authoring and Review Guidance
 
-A card can express an adaptation or correspondence declaration, or point to its exact edition and show the content needed for the receiving use. Keep the declaration's claim-bearing content distinct from the card's arrangement as publication form and from its carrier under C.2.P. A pointer-only card needs an accessible source for the declaration content required by the use. The declarations retain all applicable conditions in section 6; changing their presentation does not change the base kind.
-
-Rules of thumb:
-
-- Keep candidate conditions small and governed.
-- Check ValueKind and applicability before the three-valued judgment.
-- Put claim-scope conditions in Scope, not kind identity.
-- Treat locality as a comparison cue. Require a bridge only for distinct kinds with an obtaining correspondence.
-- If several teams reuse one stable conceptual constraint, review whether another kind is warranted; reuse alone establishes none.
+A card can express either declaration or point to its accessible content. Changing the presentation under C.2.P leaves KUA-01 through KUA-10 in force. Keep the candidate conditions as small as the use allows.
 
 Reviewer questions:
 
-1. Are the exact base kind and declaration editions recoverable?
-2. Is the type—constraint, vocabulary, or composite—correct?
-3. Are candidate conditions, applicability, and ClaimScope separated?
-4. Does evaluation distinguish `not-applicable`, `true`, `false`, `unknown`, and guard refusal?
-5. On locality change, was kind identity compared before any bridge was claimed?
-6. For distinct-kind use, do the bridge predicate, receiving declaration, any required candidate judgment, any adaptation correspondence, and only justified R consequence remain separate?
-7. Does a stable conceptual distinction warrant another kind, or is the declaration sufficient?
+1. Can a recipient recover both editions, tell a constraint from a vocabulary binding and distinguish their applicability from ClaimScope?
+2. Could an earlier refusal stand for a failed condition, insufficient information or an inapplicable request? After dropping one condition, which cases need another inquiry (§5)?
+3. Does the change warrant a new kind? If relying on a distinct-kind correspondence, can the recipient recover the bridge, any adaptation correspondence, the receiving classification and the justified R consequence separately?
 

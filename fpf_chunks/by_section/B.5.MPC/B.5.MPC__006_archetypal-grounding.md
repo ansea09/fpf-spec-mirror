@@ -6,12 +6,12 @@ section_id: "B.5.MPC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:5 — Archetypal Grounding"
-line_start: 51027
-line_end: 51171
+line_start: 50415
+line_end: 50579
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -59,9 +59,9 @@ N_ideal = 1 m / (2π × 0.05 m) × 10 × 1,000
 N_command = nearest integer to N_ideal = 31,831
 ~~~
 
-The computational procedure reads the target distance and the three parameters, computes the ideal count and rounds it to the nearest integer. Use enough numerical precision to determine that integer; if arithmetic uncertainty straddles a rounding boundary, refine the calculation or retain the resulting command uncertainty.
+Compute the ideal count from the target and the three parameters, then round. If arithmetic uncertainty straddles a rounding boundary, refine the calculation or retain the uncertainty.
 
-Now supply the realization input. The interface accepts signed relative motor-increment commands in the range −32,768 to 32,767. It performs a command to completion before reporting successful completion. Thus 31,831 is representable and its unit and relative-command meaning agree with the calculation. A different interface would require its own preparation relation.
+The interface accepts signed relative motor-increment commands from −32,768 to 32,767. It completes a command before reporting success. Thus 31,831 fits, with the intended unit and relative meaning. An absolute target would require the initial position.
 
 Read the completed command back through the physical model:
 
@@ -74,13 +74,35 @@ maximum error from rounding to the nearest increment
           = 0.0000157079632679 m
 ~~~
 
-The rounding bound concerns discretization of the command. It leaves slip, effective-radius error and unsuccessful motor execution outside that numerical bound. If the engineering question is actual travel within a tolerance, those contributions determine whether this command is adequate. For example, motor counts alone cannot discriminate successful rolling from wheel rotation with slip; a displacement measurement needs its own relation to position.
+This bounds rounding alone. Slip, radius error and incomplete execution can change actual travel. Motor counts alone cannot distinguish rolling from slip. Measuring travel needs a relation to position. The largest single positive command here represents about 1.0294056648 m. If even the smallest acceptable distance exceeds that, justify combining commands or change the realization.
 
-The joint result is the command 31,831 and its modeled consequence under the physical and interface conditions. Physics supplies the rolling and transmission account. Mathematics supplies the relation, its inversion and the error bound. Computation supplies the integer and range check. The coordination connects their meanings and returns the supported displacement.
+**Change the motion task.** After replacing the wheel we need one move of 1,000 ± 20 μm. Travel per increment `h` stays fixed but can be anywhere from 30 to 32 μm. Keep the other assumptions. Exact calibration leaves at most 16 μm rounding error. How coarse a report can we use?
 
-The same interface's largest positive relative command represents about 1.0294056648 m under this model. If the requested distance and tolerated error require a larger positive count, use another realization or a procedure using several commands whose combination is justified.
+We need `980 ≤ Nh ≤ 1,020`. For a report leaving `[a,b]` possible, take `N = ceil(980/a)`, rounding up. This works if the count fits the interface and `Nb ≤ 1,020`. A larger count cannot cure an overshoot. At 30, 31 and 32 the possible counts are {33, 34}, {32} and {31}. We need at least three replies if the reply alone determines the command.
 
-If the wheel radius, the count's meaning or the use of initial position changes, reconstruct the affected relation before reusing the command. Those changes can affect the physical parameter, mathematical expression and command preparation together; recover the disagreement and its dependent contributions as in :4.6.
+**Build the report from the commands.** Each positive count N covers `[980/N, 1020/N]`. Start at 30. Among ranges containing that point take the one reaching furthest right. Repeat at its right end until reaching 32. This gives 33, 32 and 31. A calibration service can send the index of a range it can certify. In overlaps either will do.
+
+**What if we learn the target after calibration?** Suppose we may be asked for either 1,000 ± 20 μm or 2,000 ± 20 μm at **any** allowed h, with only the report and the target to guide us. The reply for 33 could mean 30 or 30.8. The longer move needs at least 66 increments at 30 but at most 65 at 30.8. Redesign the report while the service can still measure h.
+
+At each step choose the furthest reach for each target separately, using `[1980/M, 2020/M]` for the longer move. One reply must support either choice, so stop at the nearer end. Repeat from there. The successive pairs (N,M) are (33,66), (33,65), (32,65), (32,64), (32,63), (31,63). The service certifies the common range and sends the pair index. Once the target arrives, use its count.
+
+**Why is this a minimum?** Take finitely many targets and commands. A reply commits us to one command per target, as in [C.39 §4.3.4](https://fpf.tools/C.39:4.3.4). Each command works on a closed interval. All targets remain possible throughout, so intersect the intervals. If we can combine commands freely, find the furthest reachable end for each target. The smallest of these ends limits the reply.
+
+Each command tuple now supplies one interval, and each possible step size needs coverage once. The [exchange argument in C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2) gives the minimum. Here we can find the furthest extension without listing the tuples. With finitely many closed intervals, any extension past the current end without a gap must include that end. If none extends, no cover works.
+
+**Would it help to tell the service the target earlier?** With exact calibration the longer move alone needs four possible codes by the same rule (66, 65, 64, 63). If the service knows the target before coding and the operator knows it before acting, reuse the codes. Four suffice for either move. If only the operator learns the target early and cannot pass it on, the service still needs six codes. With late disclosure, even before calculating the pairs we can budget one code plus one per switch in the separate plans. Cut the range at every switch. Within each piece both counts are fixed. Here the two and three switches give at most six codes. The joint construction shows we need all six.
+
+**How accurate must the instrument be?** Return to the two moves. Let `y` be the only reading of h before rounding, in μm per increment. Allow every `30 ≤ h ≤ 32` and every error `|y − h| ≤ e`, with `e ≥ 0`. At each change of command pair above, the next pair works from `L` and the previous one up to `R`. Where can we put the switch?
+
+At a switch `t` in the reading, the old pair may have to work up to `t + e` and the new one from `t − e`. Choose `L + e ≤ t ≤ R − e`. Either pair works at the switch. The five overlaps are disjoint, in order, with widths `62/429, 25/88, 29/208, 15/112, 65/248`. Their midpoints therefore suffice for `e ≤ 15/224` with the same six codes.
+
+**Could more codes help?** At each overlap one count drops by one. For that target, just below L we need at least the old count and just above R at most the new one. For the longer move, 63 increments work from `1980/63` and 64 up to `2020/64`. If `e > 15/224`, even the unrounded reading midway between these limits fits steps on both sides of the entire overlap. No count works for both.
+
+**Check an actual display.** Suppose it reports only the nearest multiple of `δ > 0` without saturation. A switch now needs a boundary `(k + ½)δ` between displayed readings. For each overlap try the first boundary at or above `L + e`. Does it fall at or below `R − e`? Five checks suffice. If an interval has no boundary, one display value can come from a step just below L or one just above R. The required counts conflict.
+
+The bound `e + δ/2 ≤ 15/224` suffices for any grid alignment. Even outside it, a particular grid can work. For example, take `δ = 1/7` and `e = 1/224`. The five switches can be `427/14, 429/14, 435/14, 441/14, 443/14`. Shift the grid by half a division. Now one boundary at `220/7` falls exactly at L for the change from 64 to 63 and the next at `221/7` exceeds R. Neither allows for the error.
+
+Use the calculation to specify the instrument before qualification (B.5.1:3). With saturation or restricted errors, test both targets on the actual steps consistent with each display value (§4.3).
 
 #### B.5.MPC:5.2 - Use two-colouring to answer a gear question
 
@@ -97,7 +119,7 @@ Obtain either a colouring or a witness of failure by the following procedure.
 3. For a coloured neighbour, compare colours. If they agree, use that edge and the two parent paths to construct the odd-cycle witness explained below, and return it.
 4. Continue until the list is empty. Start another root if an uncoloured vertex remains. If every edge joins different colours, return the colouring.
 
-A vertex is added to the waiting list only once. Each recorded parent has smaller depth, so parent paths reach their root. A finite graph therefore yields a result after all relevant vertices and edges have been examined, or after a contradiction has been found. With adjacency lists, constant-cost access to a vertex's recorded data, and constant-cost insertion and removal in the FIFO waiting queue, the work is proportional to the number of vertices plus edges.
+Each vertex enters the queue once at most. Parent paths reach a root because depth decreases. The procedure terminates on a finite graph. With adjacency lists and constant-cost vertex records and queue operations, the work is at most linear in vertices plus edges, including recovery of a witness. A contradiction may stop it early.
 
 Work a square contact cycle with gears A, B, C and D and contacts AB, BC, CD and DA. Starting at A gives A colour 0; B and D colour 1; and C colour 0. Every contact joins opposite colours. The groups {A,C} and {B,D} therefore give compatible direction choices. Reversing both groups gives the other choice.
 
@@ -174,7 +196,5 @@ A second entrance needs access to the same total stock. A copied stock of three 
 
 Partitioning those cards, for example two at one entrance and one at the other, also preserves it. The partition can make a visitor wait at one entrance while a card is free at the other; redistribution then needs a transfer of an existing free card.
 
-The result is a conditional admission design and an interpretation of its observable stock. Its computational contribution is a finite-state procedure that answers whether an admission can proceed and maintains the relevant count. People and material transfers can execute it without a digital program.
-
-The coordinating Method makes the physical card and room-boundary rules, mathematical invariant and executing procedure agree. This is also why changing the stock or the return rule changes the joint result even when the counting arithmetic remains correct.
+The stock and transfer rules let attendants execute a finite-state admission procedure with material cards. Changing the stock or the return rule can break the occupancy guarantee even when the counting arithmetic stays correct.
 

@@ -6,12 +6,12 @@ section_id: "C.3.2:17"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__019_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:17 — SoTA-Echoing"
-line_start: 60079
-line_end: 60082
+line_start: 59360
+line_end: 59363
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.3.2:17 - SoTA-Echoing
 
-A refusal can suffice when the receiver needs only the guard decision. If the receiver needs classification or a further action, `C.3.2:6` preserves the relevant differences: an unsuitable request yields `not-applicable` and no judgment; an admissible request yields `unknown` when the available facts leave the criterion undecided; an admissible candidate's known criterion failure yields `false`. Collapsing them into `false` would assert non-membership for a mismatch or missing grounds. Correct the request or seek missing grounds only when a further answer is needed; an adequate negative or unresolved answer can finish the work.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
 

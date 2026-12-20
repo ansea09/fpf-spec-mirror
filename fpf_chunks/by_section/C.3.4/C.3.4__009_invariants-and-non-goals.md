@@ -6,12 +6,12 @@ section_id: "C.3.4:7"
 section_title: "Invariants and Non-goals"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__009_invariants-and-non-goals.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:7 — Invariants and Non-goals"
-line_start: 60419
-line_end: 60424
+line_start: 59721
+line_end: 59726
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.3.4:7 - Invariants and Non-goals
 
-- **No Scope leakage.** A constraint adaptation adds a test of candidate features. A vocabulary-only adaptation binds a local name and preserves the base judgement. Each declaration identifies the slices in which its constraint or vocabulary binding applies. A separate claim has its own scope G under A.2.6. To use the declarations as models and claim strict refinement, compare them for the same inquiry under B.5.MR. An additional condition already implied by the base criterion can leave every answer unchanged.
-- **Identity preservation.** The base kind remains `k`; the declaration does not change its `EntityOfConcern`.
-- **Aggregation unaffected.** Adaptation and correspondence declarations do not change the applicable F rule under C.2.3 or the justified support-composition model or non-aggregate synthesis under C.2.2; guards route candidate-feature predicates to the adaptation judgment and context predicates to Scope.
+- A constraint tests the candidate. A vocabulary binding names something locally. Both have declared applicability. A separate claim has its own scope G (A.2.6).
+- The base kind remains `k`. For strict model refinement compare the declarations on the same inquiry (B.5.MR). A condition already implied by the base criterion can leave every answer unchanged.
+- Neither declaration changes the formality rule (C.2.3) or the justified support composition or non-aggregate synthesis (C.2.2).
 

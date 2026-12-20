@@ -6,12 +6,12 @@ section_id: "A.15.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:4 — Solution"
-line_start: 35489
-line_end: 35562
+line_start: 35516
+line_end: 35573
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -29,15 +29,13 @@ keywords:
 
 ### A.15.10:4 - Solution
 
-Recover the question, the method and the useful state of the work together. Reconstruct only what the next operation needs; then perform that operation. Prepare for an interruption only when doing so is likely to be worthwhile.
+Recover the question, method and results needed to continue. Before acting, check what a delay could put out of reach. Then do the work.
 
 #### A.15.10:4.1 - Decide what could be lost
 
-Ask what would make a return go wrong: losing the purpose, a condition of the method, an unfinished reasoning step, the location of a result, an access route or the occasion for returning.
+What could you lose during the pause? Consider the purpose, a condition of the method, an unfinished argument, the location of a result, access or the occasion to return. An open calculation, marked physical arrangement, working document or shared task may already preserve it. Another copy can introduce discrepancies.
 
-Use what already holds that contribution. An open calculation, a marked physical arrangement, a working document or a shared task may be enough. Retaining another copy adds a consistency problem unless it serves a different use.
-
-Choose a small preparation when reconstructing the contribution is likely to be difficult, costly or consequential. If it is cheap to reconstruct, leave it to the return. If the interruption is sudden, start with recovery in §4.3. This judgement needs no new estimate, form or justification record merely to make an ordinary reversible choice.
+Leave cheap reconstruction until you return. Prepare now where loss or recovery could be costly. Which later choice would disappear before you need to make it? For example, a service can answer today's query from a shortlist while still holding the rejected offers. Before the service discards them, use the recipient's future question to decide which offers or grounds to retain (A.15.9 §4.3). If the interruption has already happened, start with §4.3.
 
 #### A.15.10:4.2 - Leave a usable return when preparation helps
 
@@ -49,55 +47,41 @@ Preserve the contributions that are at risk:
 - the material needed to continue, and where it can be obtained; and
 - the next useful operation or open choice, together with a cue that will bring the work back when appropriate.
 
-Keep these in the working material when possible. A short comment beside a calculation may do more than a separate summary. A pointer to a method is useful only if the returning performer can reach and interpret the needed instructions.
+Use the working material. A comment beside a calculation may suffice. Can the performer open and interpret the source it points to? Keep sensitive material in its protected location.
 
-Arrange the return cue where it will be encountered: on reopening the work, at the relevant event, or through an agreed reminder. A saved file that the performer will not know to open does not supply that cue. Distinguish noticing the occasion from recalling what you intended and whether you have already done it. A.15.8:4.2.1 helps decide which contribution needs support, including during uninterrupted work.
+Arrange a cue the performer will encounter on reopening, at the relevant event or through an agreed reminder. Noticing the occasion, recalling the intention and knowing whether it was fulfilled can fail separately, even without a pause (A.15.8 §4.2.1).
 
-Use a time reminder only when time is the relevant trigger. Avoid copying sensitive material into a reminder when an accessible protected source can supply it.
+**What if the expected reply never arrives?** Can you safely switch if the supplier may already have acted? For an authorized fallback, work back from the deadline `D`. Allow `a` units of time from starting the check through switching to the fallback and `b` more to complete it. Start the check by `D − a − b`. This suffices if the allowances cover the two successive intervals including delays. If the full sum can be needed at every later start, none of those starts guarantees completion. A clock cue can prompt that check. Silence alone leaves the supplier's actions unknown. If an event can pass between checks, will you still detect it and act in time? [C.44 §4.5](https://fpf.tools/C.44:4.5) gives both time limits.
 
-Choose a pause point with a recoverable distinction between established and unfinished work when circumstances allow. Do not assume that every subtask boundary is equally easy to resume, and do not delay a necessary interruption merely to complete a record.
+When possible pause where you can distinguish completed from unfinished work. Some boundaries are easier to recover than others. Never delay a necessary interruption to complete a record.
 
 #### A.15.10:4.3 - Reconstruct the working question and method
 
-On return, recover why this work was undertaken and whether that purpose applies. Read the relevant working material, including the operative part of the method when the summary or bookmark does not preserve it.
+Recover the purpose and ask whether it still applies. Open the working material, including the operative part of the method if the bookmark or summary omitted it. When in doubt, try completing this thought for yourself or a colleague.
 
-For an uncertain continuation, try stating:
+> We need this result. Here is the open question and the rule for proceeding. We established this much. This part is still pending.
 
-> We are trying to obtain this result. This is the open question. These rules govern the next operation. This contribution is established; this other part has not yet been completed.
+Recover a decisive link from its source. Redo a small calculation, reconstruct an argument (B.5.RA) or construction (B.5.RC), ask for help or return to the last reliable point. Repeat the whole task only if no smaller safe operation can recover what you need under the applicable rules.
 
-This can be an internal or spoken reconstruction. It is not a required written formula.
-
-If you cannot recover a decisive relation, use its source rather than filling the gap with a plausible story. Reconstruct a small missing calculation or argument, ask for the unavailable contribution, or return to the last reliable point. B.5.RA helps recover an argument; B.5.RC helps reconstruct a construction.
-
-Repeat the whole task only when the needed contribution cannot be recovered adequately through a smaller safe operation under the applicable rules.
-
-A remembered intention, a selected next step and a performed operation support different conclusions. If the next action depends only on the result, use adequate existing material or obtain what is missing through a permissible operation. If it depends on whether someone performed an earlier step, when or under whose authority, use evidence about that occurrence. Repeating the operation can supply a current result. Before any repetition, consider the effects, including whether it would repeat an irreversible action.
+An intention, a choice and its execution support different claims. Repeating a step can supply a result now. Check the effects first, especially for irreversible actions. If it matters whether anyone acted earlier, who did so, when or under whose authority, obtain evidence about that occurrence.
 
 #### A.15.10:4.4 - Restore the conditions needed now
 
-Compare the recovered account with conditions that can change the continuation: the question, inputs, material state, definitions, decision criterion, available tools, access or responsible performer. Inspect only the dependencies that matter to the intended use.
+Which premise could have changed? Check the question, inputs, physical state, definitions, decision criterion, tools, access, permission or responsible performer where the continuation depends on them. A surviving record can show what was once intended without establishing present conditions.
 
-A retained record says what was known or intended when it was made. Assess whether its claims apply to the physical state, access or permission needed now; continued availability of the record alone establishes none of those conditions.
-
-If a changed premise affects a result, revise the affected reasoning; B.5.RR supplies that operation. If a support dependency is missing or its recovery is in question, use A.15.8. When the working basis is usable but entry conditions remain unresolved, A.15.5 supplies the readiness question.
-
-Retain a result whose conditions hold. Reopen a result whose changed condition matters. Set aside a continuation that no longer serves the purpose. Do not require a complete recheck merely because time has passed.
+Keep results that still hold. Revise the reasoning affected by a changed premise (B.5.RR). For missing support use A.15.8 and for unresolved entry conditions A.15.5. Abandon a course that no longer serves its purpose.
 
 #### A.15.10:4.5 - Continue far enough to use the recovered basis
 
-Perform a bounded, useful next operation under the recovered method. For example, finish the pending comparison, derive the next consequence, or use the recovered observation to select the next action. A.15.7 helps if that action is open.
+Perform the next useful operation under the recovered method. For example, finish a pending comparison, derive a consequence or use a recovered observation to select the next action (A.15.7). If this reveals a missing link, recover that link. Stop or obtain help if access, capability or a protected operating condition is missing.
 
-Let the operation expose a consequential missing link. If it does, recover that link rather than treating the difficulty as proof that all previous work is unusable. Stop or obtain help when access, capability or a protected operating condition is missing.
-
-Update the working result in its normal place. Correct a misleading return cue or retire an obsolete one if it would cause a later mistake. An uninterrupted continuation requires no extra “resumed successfully” report.
+Update the result in its usual place. Correct or retire a cue that could mislead on the next return. Ordinary continuation needs no separate report.
 
 #### A.15.10:4.6 - Transfer the contribution to another performer
 
-When someone else continues, supply what they need to act, not a transcript of everything the previous performer did. Preserve the purpose, governing method, established and unfinished contributions, relevant conditions and accessible source material.
+Supply the purpose, governing method, results, unfinished work, relevant conditions and access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
 
-The recipient reconstructs and uses those contributions. Where misunderstanding would change the work, a brief explanation of the intended next operation or a small continuation can expose the mismatch. Do not demand a ceremonial read-back when shared material and ordinary performance already make it clear.
+**Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
 
-A handoff needs a recipient who can use the material and is authorized to continue. For a service answer, another qualified performer can finish the reasoning. When the commission requires a particular participant to make a judgement or develop a capability, preserve that participant’s contribution through the interruption. Another performer can supply the support permitted by the commission. Obtain missing contributions from the appropriate participant, using A.15.9 for a bounded request when useful.
-
-If responsibility must change, make that change through the applicable arrangement rather than inferring it from receipt of a message.
+Another qualified performer with authority to continue can complete a service answer or provide the help the commission permits. Request missing contributions from the appropriate participant. Use the governing arrangement to determine when responsibility changes. Does receipt of a message itself effect the transfer?
 

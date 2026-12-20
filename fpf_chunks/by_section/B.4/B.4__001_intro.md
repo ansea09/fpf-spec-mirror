@@ -6,12 +6,12 @@ section_id: "B.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:intro — Intro"
-line_start: 49526
-line_end: 49537
+line_start: 48910
+line_end: 48921
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -28,7 +28,7 @@ keywords:
 > **Status:** Stable
 > **Type:** Pattern
 
-**Use this when.** A recipient needs to decide how a subject should respond to repeated use or changing conditions, or to establish how it actually responded. What may they keep, change or rely on, for whom and over what period? Use the loop to design feedback, assess an existing arrangement or explain its history. Follow the subject and the relations on which that answer depends. Use B.4:4.2 for claims about particular dated Work.
+**Use this when.** You need to design or assess a response to repeated use or changing conditions, or establish what actually changed. What may the recipient keep, change or rely on, for whom and over what period? Use B.4:4.2 for claims about particular dated Work.
 
 **What goes wrong if missed.** Teams treat drift, learning, release, and improvement as unrelated events. Specifications become stale, findings lose the evidence needed for their use, and changes appear without a clear basis or treatment of the subject's continuity. When particular Work is asserted, its performer and admission grounds can also be missing. At the opposite extreme, one generic loop is imposed on every subject: a description edit is called a Method change, completed Work is said to be revised, or an internal adaptation is rejected because its acting System is not external.
 

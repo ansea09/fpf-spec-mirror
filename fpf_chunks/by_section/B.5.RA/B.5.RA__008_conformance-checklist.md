@@ -6,12 +6,12 @@ section_id: "B.5.RA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:7 — Conformance Checklist"
-line_start: 52098
-line_end: 52115
+line_start: 51487
+line_end: 51504
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -29,7 +29,7 @@ For the argument and use being recovered:
 
 1. The intended use and the conclusion's domain and conditions are recoverable.
 2. The explanation states the main reason for the result and connects it to the decisive steps.
-3. The needed transitions identify their premises, inference or operation and result.
+3. The decisive transitions identify the premises, inference or operation and result. A claim that a choice was compulsory accounts for the alternatives the requirements allow.
 4. Joint premises, sufficient alternatives, shared assumptions and temporary assumptions retain their different roles.
 5. The reader can perform the intended use or identify the missing transition or premise that prevents it.
 6. A general conclusion has grounds covering its stated domain. Any instance used supports the claim made on its basis.

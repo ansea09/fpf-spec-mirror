@@ -6,12 +6,12 @@ section_id: "A.15.1:12"
 section_title: "Existing work-log repair applications"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__014_existing-work-log-repair-applications.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:12 — Existing work-log repair applications"
-line_start: 32329
-line_end: 32340
+line_start: 32367
+line_end: 32378
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,13 +56,13 @@ keywords:
 
 ### A.15.1:12 - Existing work-log repair applications
 
-1. **Recover occurrence assertions.** For existing logs, apply the full §4.1 test: recover the exact candidate action and its A.1:4.2 construction, the §4.0 performer basis for the occurrence the record supports, at least one Method actually followed, the extent, and containment facts under at least one declared local rule. Admit the Work from those independent facts, then assert the typed relations. If precise assignment-bound attribution is current, then recover the same covering assignment occurrence and its separate F.6 relation. Add optional `methodDescriptionRef` and only those independently obtaining work-to-referent, binding, and resource-use relations on which the receiving claim relies. Do not create Work by creating a record.
-2. **Recover the work-judgment basis.** Name the direct occurrence facts first. Add exact `workContinuityPolicyRef`, effective reference scheme, scope, or qualification window only when the identity, episode, retry, resumption, or aggregation judgment has more than one defensible branch. Keep any selected MethodDescription episteme, aggregation policy, criterion, and evidence-use relation outside the Work.
-3. **Record a continuity policy only for an actual ambiguity.** Cite exact `workContinuityPolicyRef` and its named use when an interruption, resumption, replacement, switch, or composite boundary could support more than one segmentation. If direct facts already close a simple uninterrupted case, omit the policy.
-4. **Separate temporal aspect, temporal Work part, episode, and operational part.** Keep a bare interval or aspect with C.27.TA or its direct domain object. Use `TemporalPartOf_work` only between independently admitted Work individuals when the proper temporal-sub-occurrence predicate passes; use `EpisodeOf_work` only for an independently admitted event-bounded Work sub-occurrence; and use `OperationalPartOf_work` only for an independently admitted performed constituent of the whole. Recover any Method factor separately.
-5. **Name only useful Work parts.** Apply §5.1's threshold to the current or later use. Preserve the independently established relation, evidence or telemetry slice when it is sufficient, without adding a Work-part identity.
-6. **Use B.1.4 for temporal roll-up.** Cite the temporal aggregation's result and selected combining rule, including the coverage and overlap conditions it uses, in the KPI; keep that account separate from Work.
-7. **Use B.1.6 for resource roll-up.** Recover the typed resource result, its attribution basis and the aggregation rule, with any allocation, overlap or deduplication conditions used by that account; an adequate statement or existing ledger can suffice. Each contributing performed resource-use relation remains independently obtaining with a Work occurrence as a participant.
-8. **Pull plans out.** Keep calendars and planned fillings in exact `U.WorkPlan` content; establish performed values only through direct relations in which the Work occurrence participates and through exact A.6.1 bindings.
-9. **Bind actual values directly.** For an operation argument or result, name the identified A.6.1 application and its exact binding. For any other participant or parameter, name the declared subject predicate, participant order, and actual values; return the matching missing-governor result when that predicate is absent. Retain MethodDescription defaults and WorkPlan choices as non-actual neighbors.
+1. **Recover the performances.** Apply §§4.0–4.1 to each candidate action (A.1:4.2). Establish its performers, enacted Method, extent and containment from facts about the performance. Compare histories across entries (§5.4). For example, suppose `n` reports cover the inspections in question. Each covers `p` distinct inspections and each inspection appears in `q > 0` reports. Counting these pairs both ways gives `n × p / q` inspections. To revisit one, find which reports cover it.
+2. **What did each order require?** For example, two clients may each accept the result of one inspection (§4.6, A.6.C:4.1). If the orders require separate inspections, find both performances. For a claim of performance under an assignment, establish the F.6 attribution separately for each pairing.
+3. **Resolve ambiguous boundaries.** When several segmentations remain defensible, recover the applicable `workContinuityPolicyRef` and its criterion for this use, reference scheme, scope and window (§4.2 item 8, §§5.4–5.5). Leave the grouping open if the criterion or its applicability is missing.
+4. **What kind of part?** Keep a time interval or aspect with its subject or C.27.TA. Test each proposed Work part for admission in its own right. Then apply the §4.1a tests for a proper temporal sub-occurrence (`TemporalPartOf_work`), an event-bounded episode (`EpisodeOf_work`) or a performed constituent (`OperationalPartOf_work`). Recover Method factors separately.
+5. **Is the part needed?** Use §5.1 for current and later uses. A relation, evidence or telemetry slice may suffice.
+6. **Time.** Report the B.1.4 result, combining rule, coverage and overlap in the KPI (§9.1).
+7. **Resources.** Establish each performed use (§4.2 item 7). In the B.1.6 account give the result, attribution, combining rule and any allocation, overlap or deduplication conditions used. An existing ledger can suffice (§9.2).
+8. **Plans and descriptions.** Keep calendars and planned fillings with the `U.WorkPlan`, defaults with the MethodDescription and any exact description reference with the claim that needs it (§4.2 item 3).
+9. **Actual values.** For an operation’s argument or result, recover the exact binding in the identified A.6.1 application. For other participants and parameters, recover the declared predicate, participant order and actual values. For a missing rule, return the corresponding `missing-governor` result (§4.2 items 5–7). Follow each claimed consequence through §4.6.
 

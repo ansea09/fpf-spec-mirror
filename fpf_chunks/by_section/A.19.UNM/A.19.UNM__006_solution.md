@@ -6,12 +6,12 @@ section_id: "A.19.UNM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:4 — Solution"
-line_start: 40721
-line_end: 40961
+line_start: 40593
+line_end: 40830
 dependencies:
 keywords:
   - "CV→NCV"
@@ -214,10 +214,7 @@ UNM is applicable when:
 
 UNM is typically skipped when `comparability.mode = coordinatewise` (unless an explicit downstream step requires a declared quotient/fix anyway).
 
-**Relation and reuse boundary**
-- A normalized value retains the method instance and edition, its declared validity window, characteristic space, separately referenced description episteme, CN-Spec edition, bearer, reference or comparison basis, evidence and intended comparison, with any scope or data window.
-- If a receiving use depends on a relation between distinct source-local meanings, cite the F.9 Bridge, its direction, what it preserves or loses, and that receiving use. If reference planes differ and the comparison depends on their relation, cite the plane relation as a separate claim.
-- A changed bearer, scope, corpus, scale, method or window does not by itself establish either relation. A correspondence between bearer kinds has its own grounds. Retain the receiving-use rule and its loss limits; quantify an assurance effect only under an applicable B.3 domain model.
+**Relation and reuse boundary.** Apply UNM-L2a to the normalized value and UNM-L5 to each relation the receiving use needs. Keep the preservation and loss grounds with the use they support.
 
 **Γ_timePolicy**
 - Default: `point` (no implicit “latest”).

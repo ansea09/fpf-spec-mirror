@@ -6,12 +6,12 @@ section_id: "B.5.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:4 — Solution"
-line_start: 52679
-line_end: 52750
+line_start: 52058
+line_end: 52133
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -49,19 +49,23 @@ A claim of greater accuracy needs a reference and an error criterion. A bound ca
 
 ##### B.5.MR:4.2.1 - Refine a model for a further decision
 
-Identify what the next decision needs determined: a value, a construction choice, a permitted performance or another answer left open. Obtain the subject grounds for that determination. Add or bind the corresponding assertion and compare the resulting model with the starting model by section 4.2. Explain the preserved assertions, show a surviving completion and identify any excluded answer.
+Choose a value, design decision or permitted performance the next decision needs settled. Obtain grounds for binding it and apply §4.2. An added assertion may already follow. If the new model admits a previously excluded answer or contradicts an earlier assertion, reconsider the claim of refinement.
 
-An added assertion can repeat what already follows. For that inquiry the two models then admit the same answers. If the new model admits a previously excluded answer or contradicts an earlier assertion, identify what changed and reconsider the claim of refinement.
+For example, a certified stock total determines how much is owned at close of business. Two distributions compatible with that total can allow different quantities to be issued at a branch. For issue, the crate must be there and available at collection time. This tells us what to check. Finding out where the crates actually went takes evidence about their movements (C.39.SA:4).
 
-A reviewer can establish that the present account answers one question and leaves another open without knowing what caused the observed outcome. For example, a certified stock total determines the quantity owned at close of business. Two distributions of that stock among branches, both compatible with that total, can allow different quantities to be issued at a named branch today. Derive the field to inspect from how issue works there: a crate must be at that branch and available at collection time. The two permissible distributions establish the limit of the total as evidence for issue. Finding out where the crates actually went takes evidence about their movements. See C.39.SA:4.
+**Which restriction would let us offer a method?** Keep the success criterion fixed. Narrowing the range of possible situations can enlarge the choice of methods guaranteed to work (C.39:4.3.5). Restricting what your generator can produce can remove a suitable method.
+
+Suppose you can specify any nonempty subset of a finite range S and must choose one method before learning which situation will occur. For each of the finitely many methods you can supply, find its range of success R within S. A restriction to nonempty T works with that method exactly when `T ⊆ R`. Find **all the maximal ranges** without trying every subset. Keep the nonempty ranges that no other method’s range strictly contains. Each works as it stands. Every feasible T fits in one of them, since the family is finite. If only some restrictions can be imposed, find the maximal permitted subsets inside each range before comparing them.
+
+To support one specified range T, try a method you have. Seek a case in T where it fails or a bound establishing success throughout T. Keep the method with the argument. When comparing many implicit ranges, an unresolved inclusion cannot justify discarding a method. Before losing access to a generator, compare the ranges for methods you can still build. A discarded range may now be maximal. If S describes existing conditions, excluding a case calls for evidence.
 
 ##### B.5.MR:4.2.2 - Construct or select an abstraction
 
-Start from the conclusion the recipient must draw or the choice they must make. Try releasing a determination in the starting model. What additional completion would this admit, and could it change that conclusion or the grounds the recipient has to give? When the model describes several parts, try varying their arrangement while keeping the proposed facts about each part. Retain a relation between them if it rules out a joint possibility that would change the answer. Construct an abstraction from the determinations still needed, or select one whose assertions preserve them.
+What must the recipient still conclude or choose? Which grounds must they be able to give? Try leaving one condition open. What new cases does the model admit? For several parts, try varying their arrangement while keeping the proposed facts about each. Retain a relation if its loss would admit a joint possibility that defeats the conclusion or its required grounds.
 
-Compare the starting model as C with the proposed abstraction as A under section 4.2: C must have a completion, and every completion of C must satisfy A under the established interpretation. Then check the needed conclusion over the answers A admits. Identify any prior conclusion that no longer follows and the determination on which it depended; report when no conclusion is lost for the inquiry. If the needed conclusion is lost, retain that determination or choose a different abstraction.
+Apply §4.2 with the starting model as C and the abstraction as A. Check the conclusion across A’s answers. Even if it holds, which earlier conclusions no longer follow, and which condition did each need? Restore what the intended uses still need or choose another abstraction. Several abstractions can serve different inquiries. Several concrete models can refine one abstraction.
 
-Several abstractions can serve different inquiries about the same starting model; several concrete models can refine one abstraction. The comparison supplies no unique inverse construction. Leaving a variable open also does not prove that a result observed at one value holds at every newly admitted value. Wider empirical or methodological claims need their subject grounds. Retaining the same assertions in clearer wording is clarification of their expression; it does not change this model order.
+Leaving a variable open does not establish that a result at one value holds at every newly admitted value. Wider claims need their subject grounds. Clearer wording with the same assertions leaves this order unchanged.
 
 #### B.5.MR:4.3 - Read the levels of model abstraction and refinement
 

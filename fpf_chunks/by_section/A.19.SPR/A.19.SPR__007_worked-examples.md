@@ -6,12 +6,12 @@ section_id: "A.19.SPR:5"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__007_worked-examples.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:5 — Worked examples"
-line_start: 38653
-line_end: 38688
+line_start: 38671
+line_end: 38706
 dependencies:
   - "A.10"
   - "A.16"
@@ -67,9 +67,9 @@ For replay, make the plan item, criterion, input facts, result and reliance wind
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. The ordinary compensation range in edition E2 included that temperature. The current E3 range starts at −10 °C. For this release, use the calibration evidence for the particular unit at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. The ordinary compensation range in edition E2 included that temperature. The current E3 range starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
 
-When the decision relies on a claim from E7, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
+When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 
 #### A.19.SPR:5.4 - Other repairs
 

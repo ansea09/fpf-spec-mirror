@@ -6,12 +6,12 @@ section_id: "C.29.PO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:7 — Conformance Checklist"
-line_start: 77405
-line_end: 77408
+line_start: 76914
+line_end: 76917
 dependencies:
   - "A.18"
   - "A.19"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can the reader say what x ⪯ y means for the two things in question and check that this relation has the claimed order properties? Can they distinguish a pair known to be incomparable from a comparison still open? If the conclusion is used at another scale or for another decision, what makes it hold there? For a transferred precedence check, could the reader construct a sequence that one process permits and the other excludes, or show why none exists in the claimed direction?
+Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. In §4.2.4, show two possible cases that only a check within the required group can separate.
 

@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:2"
 section_title: "Problem (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__004_problem-normative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:2 — Problem (normative)"
-line_start: 41789
-line_end: 41799
+line_start: 41593
+line_end: 41597
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -31,12 +31,6 @@ keywords:
 
 ### A.19.ULSAM:2 - Problem (normative)
 
-How do we define an aggregation step that:
-1) is **explicit** (separate from scoring/comparison/selection),
-2) is **scale-lawful** and admissibility-gated (`CSLC` + `CG-Spec.SCP`),
-3) is **Γ‑fold-policy-bound** (`CG‑Spec.Γ_fold` or explicit override),
-4) is **evidence-gated** with tri‑state guards (no `unknown → 0/false` coercions),
-5) is **auditable** (editions, effective fold, contributor surface),
-6) preserves **kernel stability** while allowing SoTA evolution via wiring.
+How can a team change the aggregation method while keeping the CHR operation stable, separate from scoring and selection, and able to explain the result? It needs an explicit fold policy, admissible scales, recoverable contributors and a way to handle insufficient evidence.
 
 

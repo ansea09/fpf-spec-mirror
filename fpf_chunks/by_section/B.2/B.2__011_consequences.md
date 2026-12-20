@@ -6,12 +6,12 @@ section_id: "B.2:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:9 — Consequences"
-line_start: 47231
-line_end: 47245
+line_start: 46790
+line_end: 46795
 dependencies:
   - "A.1"
   - "A.10"
@@ -48,16 +48,7 @@ keywords:
 
 ### B.2:9 - Consequences
 
-Positive consequences:
+Use the same comparison across system, episteme, method, work and discipline changes. A trigger or calculation can direct the inquiry. The identity rule and construction facts decide it. Often the practical repair concerns a characteristic, method, performance, measurement or architecture.
 
-- MHT becomes a whole-reidentification move rather than a synonym for improvement.
-- Cases involving a candidate new system, episteme, method, work occurrence, or discipline use the same B.2 whole-reidentification solution while retaining their subject patterns.
-- Trigger language helps locate the changed facts that need examination.
-- Mathematical and benchmark evidence can be used without replacing the holon claim.
-
-Costs:
-
-- Users must try existing-whole explanations before declaring MHT.
-- MHT records require a reference to the candidate new whole, a reference to its already admitted public kind, A.1 recognition, and the evidence needed by any classification assertion used downstream.
-- Some attractive emergence claims will return to ordinary characteristic, method, work, architecture, or measurement repair.
+Trying explanations that retain the old whole takes work. A new-whole record also requires the established candidate and kind, plus support for any judgement the recipient will use.
 

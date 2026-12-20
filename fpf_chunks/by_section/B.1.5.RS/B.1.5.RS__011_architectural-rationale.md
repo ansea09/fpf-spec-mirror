@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__011_architectural-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:10 — Architectural Rationale"
-line_start: 46373
-line_end: 46378
+line_start: 45971
+line_end: 45976
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -26,5 +26,5 @@ keywords:
 
 Substitution is a relation to a receiving use. A constituent's attractive property does not establish that relation. Recovering the whole's dependence avoids both unrestricted replacement and unnecessary preservation of detail.
 
-When the receiving uses are already understood, the practitioner can begin with their requirements and compare the replacement. The result is a directed substitution decision across one or several uses, including a candidate that changes the whole to accommodate the new constituent.
+When the uses are understood, start directly from their requirements. Adapting a whole to accommodate the replacement changes the candidate.
 

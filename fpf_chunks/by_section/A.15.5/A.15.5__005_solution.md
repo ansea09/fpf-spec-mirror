@@ -6,12 +6,12 @@ section_id: "A.15.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:4 — Solution"
-line_start: 33589
-line_end: 33672
+line_start: 33614
+line_end: 33701
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,6 +75,10 @@ The result episteme states the readiness judgement. If a current claim says that
 #### A.15.5:4.2 - Readiness criterion and full-kit inputs
 
 Start from the decision about entry. If the question is whether the item passes a specified criterion, apply it and state the scope of that verdict. To design a criterion for the promised work, work back from the results due, their recipients and deadlines. Follow the contributions each result needs, when each input must be available and who can secure it. Include a handoff when the next contribution depends on what it receives. Check shared capacities and reservations across the combinations of demand the agreement permits, including successive claims on a stock before it can be replenished. A resource needed later can be secured by a dependable arrangement for obtaining it in time. Separate a choice the team can make at entry from one another party may make later. If a promise covers either choice, establish that the team can honour it with the information and authority it will then have.
+
+**Who can use the reserved time?** For example, on a shared test rig, list the sessions each required trial could use. Keep a session only if the inputs will be ready, a qualified performer with the necessary permission can use that rig then and the result can reach its user in time. A Tuesday permit cannot cover Monday's booking. Count one rig session once even if several performers qualify.
+
+When each trial needs one session and distinct sessions are compatible, try assigning a different listed session to each trial. If a session may be cancelled, will the team know in time to rearrange the trials? C.32.MWA.PP:4.7.1 shows how to assign the trials and find indispensable sessions.
 
 For example, a workshop is to issue one replacement cartridge to each of two crews on the same day. It has one cartridge and can obtain another only the following morning. Each issue considered alone fits the stock. The first issue exhausts it before the second crew can be served. Under an agreement for just one issue to whichever crew claims it first, that same stock covers the quantity due. These terms determine which stock condition belongs in the criterion.
 

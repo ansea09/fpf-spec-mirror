@@ -6,12 +6,12 @@ section_id: "B.4.1:15"
 section_title: "Migration and worked continuation boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__016_migration-and-worked-continuation-boundaries.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:15 — Migration and worked continuation boundaries"
-line_start: 49928
-line_end: 49957
+line_start: 49320
+line_end: 49349
 dependencies:
   - "A.15"
   - "A.16"
@@ -35,7 +35,7 @@ keywords:
 
 ### B.4.1:15 - Migration and worked continuation boundaries
 
-`B.4.1` governs route publication. Use the subject pattern under its entry conditions when the receiving work needs further abductive reasoning, lexical repair, an inquiry into a need or a commitment, or work execution.
+Use §15.4 to identify the subject pattern and its entry conditions for any further work.
 
 #### B.4.1:15.1 - Migration from anomaly-first prose
 If a publication labels a cue as an anomaly before the anomaly's entry conditions hold, recover the stabilized cue. Publish its candidate routes when the receiving question needs them.
@@ -46,7 +46,7 @@ An operator-facing disturbance may support both:
 - an immediate intervention-oriented route,
 - and a slower explanatory route.
 
-A publication for both needs preserves the two continuations with their grounds and selection conditions. For an immediate response alone, act on the grounds for that response when authorized. The explanatory question can remain open.
+For both needs publish both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
 
 #### B.4.1:15.3 - From a request to a question about commitment
 A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.

@@ -6,12 +6,12 @@ section_id: "A.19.CHR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:7 — Conformance Checklist"
-line_start: 40482
-line_end: 40567
+line_start: 40357
+line_end: 40439
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -97,13 +97,10 @@ If `suite_protocols` is present, a conforming `CHRMechanismSuiteDescription` SHA
 2) satisfy WF‑MS‑2: every step resolves to one member declaration edition and one operation in that declaration, with no unresolved edition choice.
 
 **CC‑A67CHR‑8a (Canonical protocol is available when protocols are published).**
-If `suite_protocols` is present, a conforming `CHRMechanismSuiteDescription` SHALL include at least one protocol equivalent to:
-`normalize (UNM) → indicatorize (UINDM) → score (USCM) → fold_Γ? (ULSAM) → compare (CPM) → select (SelectorMechanism)`,
-where `fold_Γ` is optional.
-Any publish/telemetry continuation follows its applicable rules: G.10 for Part-G pack shipping and E.24.PUB for episteme availability, form or carrier claims. It MUST NOT be encoded as a `ProtocolStep` inside `suite_protocols` (to preserve WF-MS-2 closure).
+If `suite_protocols` is present, a conforming `CHRMechanismSuiteDescription` SHALL include at least one protocol equivalent to the canonical protocol in §4.5, where `fold_Γ` is optional.
 
 **CC‑A67CHR‑9 (Packaging separation).**
-A publish/telemetry continuation is outside `suite_protocols` and follows its applicable rules. G.10 governs Part-G pack shipping; E.24.PUB governs episteme availability, form and carrier claims. The suite description itself is not the shipping publication.
+A publish/telemetry continuation MUST NOT be encoded as a `ProtocolStep` inside `suite_protocols` (WF-MS-2). G.10 governs Part-G pack shipping; E.24.PUB governs episteme availability, form and carrier claims. The suite description itself is not the shipping publication.
 
 #### A.19.CHR:7.2 - Planned baseline checks
 

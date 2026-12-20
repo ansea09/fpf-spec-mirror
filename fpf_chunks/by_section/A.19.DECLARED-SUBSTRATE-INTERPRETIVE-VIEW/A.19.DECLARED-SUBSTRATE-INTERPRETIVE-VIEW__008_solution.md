@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__008_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4 — Solution"
-line_start: 39325
-line_end: 39508
+line_start: 39260
+line_end: 39418
 dependencies:
   - "A.0"
   - "A.19"
@@ -44,25 +44,7 @@ Declare interpretive views as substrate-side only readings over one already-decl
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4.1 - Interpretive-view content and related work
 
-Use this pattern to declare:
-
-- one `DeclaredSubstrateInterpretiveView`, the ordinary/common head of this interpretive-view family;
-- one substrate-side only reading over one already-declared substrate-bearing basis: either one explicit `A.19.SOURCE-SET-SPACE-SUBSTRATE` line or one already-declared source set or declared set result whose declared spaces, declared map refs, and qualifiers remain recoverable through such a line;
-- the inspection question that makes this view worth showing;
-- the recoverable source set or source sets that the interpretive view is reading;
-- any active set result, derived view, or base palette that the current reading keeps in play;
-- any cited spaces or declared map refs that the current reading depends on, provided those remain recoverable through declared refs or the cited substrate-bearing line;
-- and any optional qualifiers that the current view genuinely needs.
-
-`DeclaredSubstrateAtlasView` is one fuller specialization inside that same family. It is not the common head.
-
-Do not use this pattern to declare:
-
-- `CharacteristicSpace` itself;
-- the substrate role/relation stack from `A.19.SOURCE-SET-SPACE-SUBSTRATE`;
-- selector outcomes, shortlist heads, or shipping outputs;
-- live pool policy or enactment policy;
-- or a new generic law for views, viewpoints, or publication faces.
+Start with the distinctions the reader needs. Choose the content under §4.2 and the profile under §4.4. Apply §4.8 for formal viewing and §4.10 for subsequent decisions about publication or retention.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4.2 - Minimal interpretive view declaration
 
@@ -76,13 +58,6 @@ A conforming interpretive view makes the following explicit:
 - which cited spaces and declared map refs, if any, the current reading depends on, and how they remain recoverable;
 - which optional qualifiers are genuinely doing work in the current case;
 - and any use boundary needed to distinguish this interpretation from a substrate revision, publication or policy decision.
-
-The minimum ordinary interpretive view declaration is therefore:
-
-1. one declared substrate-bearing basis from `A.19.SOURCE-SET-SPACE-SUBSTRATE`: either the explicit base substrate line or one declared source set or declared set result whose substrate remains recoverable with it;
-2. one explicit inspection question;
-3. one recoverable active source-set basis, plus any active set result drawn from it when the reading uses one;
-4. any cited spaces, maps and applicable uncertainty or distortion qualifications remain recoverable.
 
 These are content requirements. Existing prose or a model can supply them; a separate record or repeated boundary statement is unnecessary when the content and use are already clear.
 

@@ -6,12 +6,12 @@ section_id: "C.3:14"
 section_title: "Detail Map"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__016_detail-map.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:14 — Detail Map"
-line_start: 59665
-line_end: 59678
+line_start: 58929
+line_end: 58938
 dependencies:
   - "A.1"
   - "A.11"
@@ -45,16 +45,12 @@ keywords:
 ---
 
 ### C.3:14 - Detail Map
-C.3 is the head pattern for typed reasoning. It leaves each detailed mechanism at its direct neighboring pattern while preserving a discoverable route to that mechanism.
-
-| Needed detail | Direct locus | Content carried there |
+| I need to… | Use | Recover |
 | --- | --- | --- |
-| Kind identity, subkind relation, and continuity | `C.3.1` | admitted `U.Kind` and `U.SubkindOf`, criterion-entailment or exhaustive closed-domain obtaining, preorder and classification equivalence, participant-determined relation identity, and operational before/after continuity. |
-| Declaration, candidate judgment, and extension | `C.3.2` | `KindSignature`, exact four-key judgment, `true`/`false`/`unknown`, optional `KindExtension`, and scope/formality/evidence boundaries. |
-| Cross-local kind use | `C.3.3` | Compare kind identities. Reuse the same kind directly. For reliance on a correspondence between distinct kinds, establish the directional `KindBridge`, its assertion, preservation and loss. For a candidate, use the grounds for its classification in the receiving case. |
-| Local adaptation without cloning a kind | `C.3.4` | A `KindUseAdaptationDeclaration` for one named local use of an exact base kind, its pinned base-kind judgment and additional candidate-feature constraints, the exact three-valued `KindUseAdaptationJudgment`, and any separately declared `KindUseAdaptationCorrespondenceDeclaration` between two exact adaptation declarations. |
-| Abstraction facet | `C.3.5` | `KindAT` as an editorial planning facet on one exact local kind, with no effect on the kind, declaration, judgment, extension, bridge assessment, guard, or F–G–R. |
-| Typed guards and applied examples | `C.3.A` | Declaration-level kind compatibility and exact candidate-use judgments kept separate across regulatory, assurance, ESG, and Method–Work uses, including the independently grounded actual `W : U.Work` boundary. |
-
-When a case needs detail on declaration, classification, extension, Bridge, kind-use adaptation, abstraction, or applied guards, use the neighboring C.3 pattern that defines or constrains that detail.
+| check continuity or inclusion | C.3.1 | Kind identity, the two ways to establish inclusion and its preorder. |
+| declare, judge or count | C.3.2 | `KindSignature`, admissibility, four-input judgment and optional `KindExtension`. |
+| transfer across kinds | C.3.3 | Directional correspondence, assertion, grounds and losses. |
+| tailor a use | C.3.4 | `KindUseAdaptationDeclaration`, `KindUseAdaptationJudgment` and any `KindUseAdaptationCorrespondenceDeclaration`. |
+| plan work on a kind | C.3.5 | The editorial `KindAT` facet. |
+| decide whether to allow use | C.3.A | Declaration and candidate checks for regulation, assurance, ESG and Method–Work. |
 

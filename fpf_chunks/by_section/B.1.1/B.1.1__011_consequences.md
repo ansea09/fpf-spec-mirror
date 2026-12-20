@@ -6,12 +6,12 @@ section_id: "B.1.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:9 — Consequences"
-line_start: 44730
-line_end: 44744
+line_start: 44320
+line_end: 44323
 dependencies:
   - "A.1"
   - "A.10"
@@ -31,16 +31,5 @@ keywords:
 
 ### B.1.1:9 - Consequences
 
-Positive consequences:
-
-- Dependency views expose the relations they represent.
-- External influence and parthood are assessed as separate claims.
-- Graph checks keep their value and their limits.
-- B.1 aggregation can rely on grounded part-whole inputs.
-
-Costs:
-
-- Name the relation kinds and the patterns that define or test them, in the diagram or its accompanying explanation.
-- Some compact dependency graphs need multiple relation layers or views.
-- Graph-based checks may need C.29 when the mathematical lens is relied on.
+The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
 

@@ -6,12 +6,12 @@ section_id: "B.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:4 — Solution"
-line_start: 47595
-line_end: 47674
+line_start: 47128
+line_end: 47198
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,9 +76,7 @@ When the candidate is recognized as `U.System`, state each additional result-sys
 - evidence under its subject pattern; use `A.10` when a replayable source-to-use account is needed, `B.3` for a named assurance use or binding requirement, and `B.3.5` only when its additional relation-assurance profile is elected;
 - temporal claims under their patterns, with `C.27` for a dynamics question and `A.19` for a characteristic-space claim.
 
-Do not reuse old component evidence as if it automatically covered the proposed new whole after recognition under `U.System`. Carry an unchanged component claim only through its continuing relation; establish each changed result-system fact under its subject pattern.
-
-Where evidence is relied on, recover its relation to the result claim. Apply B.3 for a named assurance use or binding requirement as in B.2:4.3; reuse existing support when it is adequate for that claim and use.
+For component evidence, follow :4.5. Establish each changed result-system fact under its subject pattern.
 
 #### B.2.2:4.3 - System Trigger Interpretation
 
@@ -109,14 +107,7 @@ A lathe making a workpiece, a controller steering a plant, or a teacher changing
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
-When a receiving use or binding requirement needs assurance about the recognized `U.System`, test whether existing support applies to that system and claim. Reuse an applicability assessment when its claim, use and conditions match.
+When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-Ask:
-
-- Which component evidence applies unchanged?
-- Which evidence applies only through explicit correspondence or source-use relation?
-- Which assurance claims must be rewritten for the result system?
-- Which architecture, capability, functioning, work, temporal, or evidence claims now have different subject patterns?
-
-A claim about the recognized result system may reuse component evidence where its evidence or source-use relation supports that claim and applicability is established for the receiving use. Reuse a matching judgment; reassess when the claim, basis or relevant conditions change. That system does not inherit safety, reliability, responsibility, or performance claims by label.
+**When a service changes, who can still do what?** Recover the input and conditions of a component test. Can the new assembly supply that input in operation? Trace the result to whoever must act on it. If continued adaptation matters, vary what that party may change while the provider keeps its rules fixed. A service can still pass its test after the assembly loses the ability to use it.
 

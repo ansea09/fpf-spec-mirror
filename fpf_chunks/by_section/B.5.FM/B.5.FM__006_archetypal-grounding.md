@@ -6,12 +6,12 @@ section_id: "B.5.FM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:5 — Archetypal Grounding"
-line_start: 52518
-line_end: 52583
+line_start: 51897
+line_end: 51962
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -62,11 +62,9 @@ Allowing ambient air to reach the gas space changes the model: gas pressure can 
 
 #### B.5.FM:5.3 - Construct classes that permit a counting inference
 
-We need counts of binary strings at several lengths under a rule that forbids consecutive 1s. Use length four as a small case. The question supplies symbols and a restriction, but no recurrence.
+How many binary strings of each length avoid consecutive 1s? We have a restriction but no recurrence.
 
-Start with short valid prefixes and examine their allowed next symbols. A prefix ending in 1 may receive only 0. A prefix ending in 0 may receive either symbol; the empty prefix has the same two permissions. Group prefixes by those extension permissions.
-
-Let r_n count valid length-n prefixes that are empty or end in 0; let b_n count those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1:
+Let r_n count valid length-n prefixes that are empty or end in 0 and b_n those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1. The appended symbol determines the new group. Deleting it recovers a unique predecessor, so each extension counts once.
 
 ```text
 r_0 = 1, b_0 = 0
@@ -76,9 +74,11 @@ b_(n+1) = r_n
 
 The pairs for lengths 1 through 4 are (1,1), (2,1), (3,2), (5,3). There are eight valid strings of length four.
 
-The inference works because each extension produces a distinct string, deleting its final symbol recovers its unique predecessor, and the two resulting classes exhaust the permitted cases. The total alone does not tell how many prefixes permit appending 1; keeping the two classes makes that operation possible.
+Suppose a service supplied just the totals. Even the totals at **all** lengths would fit a ban on consecutive 0s, by interchanging 0 and 1. Yet after the prefix `1` the two rules offer different choices. To build a generator, recover the rule or its labelled transitions. If you computed the totals from a supplied table, look at how its author selected the classes.
 
-If the restriction changes to “no three consecutive 1s”, the same grouping loses a needed distinction. Separate prefixes with zero, one or two trailing 1s and reconstruct the permitted transitions. This change identifies what the state must retain; the subsequent recurrence or program is a further computational contribution.
+Now allow runs of up to two 1s. The empty prefix and `1` now both permit either symbol. Append 1 to each. Only the first result permits another 1. The split in :4.2 reaches back one step. We must also open the old generator to the prefix `11`. Reclassifying its old outputs cannot supply it.
+
+For any positive integer run limit m, keep the trailing run length j. A 0 resets j to zero. Offer 1 only for j < m and increase j by one. This generates exactly the allowed strings. For i < j, appending `m − j + 1` ones is legal after a run of length i and forbidden after j. Thus m + 1 states suffice and are necessary for a deterministic generator that offers every legal choice from its state alone.
 
 #### B.5.FM:5.4 - Find the limiting relation in a workshop plan
 

@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:1"
 section_title: "Problem frame (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__003_problem-frame-normative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:1 — Problem frame (normative)"
-line_start: 41780
-line_end: 41788
+line_start: 41589
+line_end: 41592
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -31,10 +31,5 @@ keywords:
 
 ### A.19.ULSAM:1 - Problem frame (normative)
 
-Within CHR, teams frequently need an **explicit aggregation step** (Γ‑fold) to produce an aggregated measure that is later consumed by comparison and/or selection. Without a dedicated mechanism boundary, aggregation tends to:
-- leak into scoring (“the score function also averages everything”),
-- leak into selection (“the selector silently computes a scalar”),
-- become an “implementation default” rather than a declared policy,
-- violate scale lawfulness (especially via ordinal arithmetic or unit-mixing),
-- become unauditable (“what got folded, and under what evidence posture?”).
+A team needs a total, risk measure or aggregate score for comparison or selection. An existing score may already conceal an average. A selector may silently add measures with different units or average ranks. Before using the resulting number, establish which measures contributed, which were excluded, and what rule and evidence justified combining them.
 

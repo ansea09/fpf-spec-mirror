@@ -6,12 +6,12 @@ section_id: "A.15.9:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__003_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:2 — Problem"
-line_start: 35272
-line_end: 35279
+line_start: 35281
+line_end: 35288
 dependencies:
   - "A.10"
   - "A.13"
@@ -37,5 +37,5 @@ A receiver often asks for *legal approval*, *a safety review*, *an architect sig
 
 The opposite failure is to rebuild an organization around a small question. A reversible exchange acquires a fixed role catalogue, responsibility matrix, approval workflow, supplier account, and mandatory record even though an existing qualified answer could have closed the issue. The administrative apparatus grows while the result remains vague.
 
-Start with the receiving decision and the available grounds. Reuse a sufficient result. Identify any separately owed examination, judgement or action. For a discretionary inquiry, compare the contribution it can obtain with its full burden. The agreement and applicable practice determine who chooses the Method, performs the work, issues a conclusion and may decide on its use. A request, a plan, actual Work, a communicated result, acceptance and the receiving decision each need their own grounds when claimed.
+Which question can the other practice settle? Which choices and obligations survive the answer? The same signed conclusion may satisfy a request for an opinion yet leave its recipient unable to check an exclusion or adapt the choice.
 

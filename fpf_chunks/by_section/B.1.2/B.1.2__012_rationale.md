@@ -6,12 +6,12 @@ section_id: "B.1.2:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:9 — Rationale"
-line_start: 44962
-line_end: 44965
+line_start: 44533
+line_end: 44536
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,5 +40,5 @@ keywords:
 
 ### B.1.2:9 - Rationale
 
-A decision about a system may depend on several relations involving the same participants. A service provider can take part in the operation of an organization while remaining outside the organization. Drawing them inside one box can obscure which objects are parts and which participate through other relations. B.1.2 coordinates the independently grounded results and selects an A.22 structure only when their joint organization changes the decision.
+A service provider can contribute to the operation of an organization while remaining outside it. A change to the interface can transfer a choice even while the same parties deliver the same items. A parts inventory alone would miss the change.
 

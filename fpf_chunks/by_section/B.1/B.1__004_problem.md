@@ -6,12 +6,12 @@ section_id: "B.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:2 — Problem"
-line_start: 44349
-line_end: 44358
+line_start: 43970
+line_end: 43979
 dependencies:
   - "A.1"
   - "A.14"
@@ -36,6 +36,6 @@ When these distinctions are missed:
 1. **Mereology and notation collapse.** A graph or algebra is treated as the part-whole structure itself.
 2. **Decomposition by label.** A parameter, guard or entry in a procedure is counted as a constituent Method. A Method can itself have constituent Methods when their contributions realize its purpose or maintain its required condition under their rule of combination.
 3. **Work occurrence is inferred from plan.** A method decomposition or schedule is treated as evidence that performed work had those parts.
-4. **Collections become acting systems.** A set, list, batch, fleet, or community is treated as an admitted acting System or responsibility bearer from plural naming, a system-role kind or assignment, a Method, or Work. Admission of the acting collective remains an A.1 question; responsibility also needs the predicate, participants, and pattern or rule that defines it.
+4. **Collections become acting systems.** A list, fleet or community acquires agency or responsibility by plural naming. Establish an acting collective under A.1. For responsibility, establish the applicable predicate and its participants separately.
 5. **Emergence becomes rhetoric.** A gain for the whole is explained by "synergy" or "more than the sum" without checking existing-whole explanations or B.2 whole reidentification.
 

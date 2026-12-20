@@ -6,12 +6,12 @@ section_id: "C.3.4:10"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__012_worked-examples.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:10 — Worked Examples"
-line_start: 60457
-line_end: 60478
+line_start: 59759
+line_end: 59780
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -39,9 +39,9 @@ When another team uses the same request kind, establish the classification its d
 
 #### C.3.4:10.3 - `AdultPatient@Clinic` Composite Use
 
-`ClinicAdultPatientUse-2026` pins the base adult-patient signature. For this illustrative composite use, it binds local spelling `ClinicAdultPatient` to the base kind's `AdultPatient` designator and adds the candidate condition `ageAt(patient, slice) >= 21`, with age expressed in years; the chosen clinic and claim window remain separately governed scope/applicability values.
+`ClinicAdultPatientUse-2026` binds `ClinicAdultPatient` to the base kind's `AdultPatient` designator. It pins that signature and adds `ageAt(patient, slice) >= 21` in years. Keep clinic and claim window in the appropriate applicability and scope conditions.
 
-At an applicable slice, a person in the declared candidate domain is admissible. With a `true` base judgment, ask which ages the available evidence still permits on the date of classification. A verified lower bound of 22 years settles the added condition. If both 20 and 22 remain possible, that condition is `unknown`. A birth-date record is one way to settle it. A request specifically for that record has a different completion condition.
+For an admissible person with established base membership, apply the age test from C.3.3 §9.3. The same bounds work here without a second kind. Removing the extra threshold restores the base answer. A separate examination or record expressly required in Jurisdiction Y remains due.
 
-In Jurisdiction Y, first compare the exact patient-kind membership distinctions. If the same kind continues, use the Y declaration and establish whether the available classification covers the candidate under Y’s conditions. A separate examination required by Y remains due. If the threshold or interpretation makes a distinct target kind and a directional correspondence is relied on, establish the `KindBridge`. A separate adaptation-correspondence declaration may then state how the two exact use declarations differ. Neither object transfers source truth.
+For a change of jurisdiction compare the patient kinds first. If the same kind continues, apply Y's declaration. If the age distinction defines another kind, establish any needed `KindBridge`. Either case may call for a separate comparison of constraints and bindings (§5).
 

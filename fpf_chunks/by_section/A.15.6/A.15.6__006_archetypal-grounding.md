@@ -6,12 +6,12 @@ section_id: "A.15.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:5 — Archetypal Grounding"
-line_start: 34084
-line_end: 34150
+line_start: 34116
+line_end: 34167
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -63,35 +63,20 @@ Apply section 4.2 to the process question. `BearingDiagnosisMethod-4` is the reu
 
 Expected and actual results remain apart. A vibration target in the plan is intended. A pump Transformation, production result, evaluation episteme, delivery, acceptance, and later use each need their own pattern and facts. If result wording hides the relation, apply A.6.P.WMR and return its one applicable outcome. Whole-project roll-up requires an obtaining Work-part basis and one policy for the stated relation and measure.
 
-After the project completes, `PumpingRunWork-8` is separate Work unless an obtaining Work-part relation says otherwise. Likewise, controller-production and pump-test transformation-flow structures remain independent. Select an E.18.NET network only when the engineering question needs both and the required cross-boundary relation occurrences obtain. The selected network has its own A.22 structure identity.
+Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has ended. Even with the same crew and pump, the run is later Work (§4.6). The controller production and pump test also have distinct transformation-flow structures. Select an E.18.NET network with its own A.22 identity when their connection matters and the cross-boundary relations hold.
 
 **Receiving decisions.** A cost question requires the resource-use facts and accounting rule in addition to Work parthood; this case supplies no cost ledger, so the total remains open. To improve diagnosis across upgrades, the team compares outcomes of independently grounded `BearingDiagnosisMethod-4` enactments under the same diagnosis criterion. To decide whether PumpUnit-3 may return to service, it applies the pump case's acceptance and release conditions. If the final vibration test fails, that last use remains blocked while the performed upgrade and diagnosis observations remain available. Repair is planned from the failed condition; the failure does not erase earlier Work or establish a new Work-part relation.
 
-**Construction case: bricks become a wall.** Vasya performs one bounded wall-building occurrence. For the project question, the stipulated full A.15.1:4.1 basis admits that occurrence as composite `U.Work`; its independently admitted parts and obtaining Work-part relations support the project qualifications in section 4.1. Keep the intended wall description, resources, completion condition, and any actual-change, identity-inception, or completion claim separate.
+**Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-For the process question, select the repeatable bricklaying `U.Method`; use an A.22-selected `U.Structure` only when its four discriminators make method-side organization matter, or `TransformationFlowStructure` when transformation-flow organization matters. Vasya's Work supports an enactment observation only when A.15.1 states that it enacts the Method. A declared operation application instead needs its A.6.1 declaration and typed binding.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. Start the process inquiry with the reusable Method. When its organization matters, use §4.2 to select a method-side structure under A.22 or a transformation-flow structure, according to the question. For each observation of practice, establish actual enactment under A.15.1 or the declared operation and typed application bindings under A.6.1, as the claim requires.
 
-For the case question, follow the subject named by closure: pre-existing bricks or other continuing materials for actual A.3.4 changes, a production or identity-inception claim while the wall comes to exist, or the continuing wall only after inception. Do not give a not-yet-existing wall a transformation history. These are related project, process, and case subjects, not three kinds of one object.
+* **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
+* **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner actually mastered separately.
+* **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
-**Medicine case: a patient episode.** Consider a hospital improvement initiative whose composite occurrence passes the full A.15.1:4.1 test and whose independently admitted Work parts are connected by obtaining Work-part relations. It introduces and evaluates a new care arrangement; apply section 4.1's five tests to qualify it as project Work.
-
-The clinical-pathway concern selects `U.Method`, an A.22-selected `U.Structure` only when its four discriminators make care-method organization change the next action, or `TransformationFlowStructure` when the question concerns care-flow organization. Evaluation across Work occurrences uses only occurrences for which A.15.1 states the enacted Method, or for which a declared A.6.1 operation and typed application binding support the observed fact.
-
-One patient's changing condition is the case concern only when that is what the claim asserts; diagnostic claims, treatment Work, evidence, and decisions remain separate subjects and relations. The improvement plan, care team, patient record, and performed clinical Work likewise retain their own identities.
-
-**Learning case: a course redesign.** The finite redesign effort is composite project Work when its occurrence passes the full A.15.1:4.1 admission test and section 4.1's project qualifications, with independently admitted parts and obtaining Work-part relations.
-
-The teaching `U.Method`, an A.22-selected `U.Structure` used only when its four discriminators make teaching-method organization change the next action, and `TransformationFlowStructure` for learning-flow organization are distinct possible process subjects tested across cohorts.
-
-One learner's changing mastery is a case concern only for claims about that learner or condition. Use C.2.1 and E.24.PUB to distinguish the epistemes and publications encountered through a syllabus, progress card, and course dashboard; none is the performed redesign, teaching Method, structure, or learner.
-
-**Research case: an experimental materials campaign.** The finite campaign prepares alloy specimens, performs load tests, and analyzes measurements. Admit its composite occurrence under the full A.15.1:4.1 test, then assert the grounded relations to independently admitted preparation, testing and analysis Work parts and apply section 4.1's five project qualifications.
-
-Identify the reusable experimental `U.Method` separately from the protocol episteme; the latter is a MethodDescription only under A.3.2. The selected preparation-test-analysis organization is a transformation-flow structure only when that organization changes the research decision. Each specimen remains the affected referent followed through preparation and testing. Identify the claim-bearing epistemes under C.2.1, keeping the hypothesis, preregistration claims and measurement results distinguishable. Use E.24.PUB to identify their expression and publication uses, including the article. A surprising measurement becomes a Problem only when the C.22.PFR condition and applicability relations obtain.
-
-Project progress, protocol improvement, specimen history, result interpretation and publication can therefore change independently.
-
-A grounded result that rejects the proposed alloy hypothesis can meet the research acceptance criteria. If the campaign informs a product or creator-capability decision, assess that contribution separately; it establishes neither a usable product nor the capability itself.
+**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which one does the next decision require?
 
 **Situation-wording contrast.** The Plain word *situation* does not select one common kind.
 

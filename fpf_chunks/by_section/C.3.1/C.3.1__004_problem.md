@@ -6,12 +6,12 @@ section_id: "C.3.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__004_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:2 — Problem"
-line_start: 59713
-line_end: 59716
+line_start: 58973
+line_end: 58976
 dependencies:
   - "A.1"
   - "A.11"
@@ -44,5 +44,5 @@ keywords:
 
 ### C.3.1:2 - Problem
 
-Calling one kind a subkind of another makes a claim about all its members under the stated conditions. For example, “a cooling pump is a pump” requires a criterion for a cooling pump that warrants this inclusion, or a check covering the whole declared finite domain. A current extension table can hide a bad proposal, and different intensional kinds can happen to classify the same candidates. Conversely, a unit rewrite, source move, or clearer declaration need not create another kind. The core needs an obtaining test for the relation and a before/after test for kind continuity without treating a signature, sample, locality, or extension as the kind.
+Calling a cooling pump a pump claims inclusion for all members under the stated conditions. Does it follow from the definition? Can we establish it just for the plant inventory? A change of units can preserve the kind. Changing the criterion can break an inclusion even if today's two lists still agree.
 

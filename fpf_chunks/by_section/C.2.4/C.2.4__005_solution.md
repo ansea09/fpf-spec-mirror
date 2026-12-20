@@ -6,12 +6,12 @@ section_id: "C.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:4 — Solution"
-line_start: 58075
-line_end: 58129
+line_start: 57339
+line_end: 57393
 dependencies:
   - "A.13"
   - "A.15"
@@ -56,9 +56,9 @@ A.18 distinguishes the Characteristic from its Scale and values. A chart slot bi
 
 #### C.2.4:4.5 - Choose a sufficient articulation claim
 
-Start with the intended question or action and the meaning it requires. Read the available expression to recover its subject, semantic branch, and the participants, conditions and bounds that matter to that use. State what is already explicit and what is still missing. A direct condition can be sufficient for the next action; in that case, use it without assigning an `AE` level.
+Start with what the recipient must decide. Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** Suppose a condition holds. Could two courses of action still fit the text? Suppose it fails. Which action does that rule out? Before adding a missing condition, find out who can establish it. Adding an instruction can change a plan (§13.2).
 
-Use an `AE` reading when the receiving work needs comparison on this Scale, a position in a declared chart, or a test against a declared `AE` threshold. Match the available content to the anchors in :4.2 and state the grounds for the reading. Reuse an applicable assessment when its edition, scope, branch and receiving conditions still match. If the grounds do not determine the needed value, retain the supported possibilities or a decision-relevant unknown. The applicable rule for the receiving action supplies its condition; an `AE` value supplies only the articulation input that condition uses.
+Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
 
 #### C.2.4:4.6 - Develop and revise the content in writing
 

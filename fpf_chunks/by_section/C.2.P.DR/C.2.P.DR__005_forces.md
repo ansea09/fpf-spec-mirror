@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__005_forces.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:3 — Forces"
-line_start: 59201
-line_end: 59210
+line_start: 58474
+line_end: 58483
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -30,6 +30,7 @@ dependencies:
   - "A.7"
   - "B.3"
   - "C.16"
+  - "C.18"
   - "C.2.1"
   - "C.2.P"
   - "C.29"

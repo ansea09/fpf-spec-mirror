@@ -6,12 +6,12 @@ section_id: "A.21:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:0 — Use this when"
-line_start: 43131
-line_end: 43154
+line_start: 42766
+line_end: 42789
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -34,11 +34,11 @@ keywords:
 
 ### A.21:0 - Use this when
 
-Use A.21 when a named gate must decide whether one bounded action or transition may proceed under an applicable profile rule. Identify every check that the rule requires, including the subject and criterion of each check.
+Use A.21 to decide whether a bounded action or transition may proceed under a named gate profile.
 
-**First useful move.** Name the action being decided and identify each check the applicable profile requires. Apply its rule to each available result or to the absence of a required result. Use the worst mapped value. A `block` that already follows from one requirement settles the gate value even while another check is outstanding. For a decision to start the work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
+**First useful move.** Identify the action and the rule that applies. For each check it requires, establish the subject and criterion. Apply the rule to each result or its absence. The worst mapped value wins. One `block` settles the value even while another check is outstanding. To start work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
 
-**Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires two checks: `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`, and `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks are evaluated and satisfied, so each maps to `pass`. The gate returns `pass` for this cycle before 16:00. If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
+**Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Both checks are performed and satisfied. Both results map to `pass`, so the gate returns `pass` (§5.1). If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
 
 If the state of `WorkshopEnclosure-2` is unknown, that check remains `unknown`. `WorkshopEntryProfile-E5` maps the uncertainty to `block`, not to `abstain`, so the cycle stays on hold until the enclosure is checked. A different policy may accept a bounded uncertainty only through an explicit rule that names the subject, tolerance, consequence, and validity window.
 

@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:5 — Archetypal Grounding"
-line_start: 53591
-line_end: 53636
+line_start: 52984
+line_end: 53033
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -37,11 +37,15 @@ Recover the extra premise: the setting is fixed across those operating condition
 - p_quiet ≤ 2;
 - p_work = p_quiet.
 
-Keeping the two requirements and reconsidering the equality produces a construction question: **Can the device select different settings in the two distinguishable conditions?** The values (6,2) satisfy the revised inequalities. They identify what a switching construction would have to supply.
+Release just the equality. The pair (6,2) fits. If both inequalities concern the same operation at the same time, the equality must stand and `6 ≤ p ≤ 2` remains impossible.
 
-That answer is conditional. The device must be able to recognize the condition and reach the required setting in time, using the resources permitted by the task. If a transition takes three seconds while the retained requirement allows one second, this proposed transition fails. A faster operation, another construction or an authorized requirement change is needed.
+**How early must the controller know which value to supply?** Suppose the next period starts in T seconds. The device starts at 2 and either setting can be requested. During preparation it can move freely between 2 and 6 at any speed up to r units per second (r > 0) in either direction, reversing instantly. The setting must meet the new requirement from the deadline onwards. A reliable signal first tells the controller which one to supply h seconds before the deadline, with `0 ≤ h ≤ T`.
 
-If instead both inequalities concern the same operation at the same time, separating their names would misrepresent the task. The inequality 6 ≤ p ≤ 2 remains impossible. The result then identifies the requirements that cannot both be retained.
+Even with advance knowledge, reaching 6 needs `rT ≥ 4`. Until the signal, either destination is possible. The setting then must be within `rh` of each, yet they are four units apart. Thus `2rh ≥ 4`.
+
+**Both conditions together suffice.** Hold at 2 until `4/r` seconds remain. Move to 4 at full speed. At 4 there are `2/r` seconds left. By then the signal has arrived, since `h ≥ 2/r`. If the message arrived early, retain it until this choice. Continue to 6 for work or reverse to 2 for quiet. The controller can start preparing before it knows the destination.
+
+If the full trip takes three seconds and T ≥ 3, one second of notice still fails. A second and a half suffices. **Change one condition.** Suppose the quiet requirement holds until the signal arrives. The device must wait at 2. Now the controller needs all three seconds of notice.
 
 **An example with several ties.** Suppose a designer can choose a setting for each of four successive periods A, B, C and D. A and D require at least 6, C at most 2. B allows either value. The controller initially holds one setting throughout. At which boundaries must the designer enable a change? For this calculation assume that a change at any boundary is instantaneous and that all settings between 2 and 6 are available.
 

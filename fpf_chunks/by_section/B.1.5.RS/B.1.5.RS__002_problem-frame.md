@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:1 — Problem frame"
-line_start: 46201
-line_end: 46210
+line_start: 45787
+line_end: 45796
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -28,7 +28,7 @@ Use this pattern when a constituent Method could be replaced, simplified or impl
 
 Start with the direction of replacement and the practical gain sought. Ask: **“What do the receiving wholes rely on, and does this candidate still supply it under their conditions?”**
 
-An assessment identifies the uses preserved, uses needing adaptation or restriction, and uses for which the replacement is incompatible or unresolved. This can finish a request for a compatibility judgement. Choosing and introducing a replacement can be a further assignment. One decisive comparison may be enough. Use an available argument or counterexample when it decides compatibility. A trial commissioned as a separate deliverable remains due on its agreed terms.
+Identify uses preserved, uses needing adaptation or restriction and those incompatible or unresolved. A compatibility judgement may suffice. Choosing and introducing a replacement can be a further assignment. A trial commissioned separately remains due on its agreed terms.
 
-To find which larger Methods include this operation, follow their construction rules in B.1.5:4.1. To identify which actions made up a particular job, use B.1.5.EW. If the revision changes only a description or diagram, check how the revised account represents its Method. If the replacement supplies an entire standalone Method, use the relevant fit and choice Methods; this pattern contributes only the constituent-in-whole question.
+Find the receiving Methods by their construction rules (B.1.5 §4.1) and the actual uses in a job by B.1.5.EW §4.3. For a change confined to a description or diagram check how it represents its Method. For an entire standalone Method use the relevant fit and choice Methods.
 

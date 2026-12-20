@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__011_architectural-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:10 — Architectural Rationale"
-line_start: 53670
-line_end: 53677
+line_start: 53065
+line_end: 53068
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -25,9 +25,5 @@ keywords:
 
 ### B.5.QD.CF:10 - Architectural Rationale
 
-An incompatibility is relational: it depends on statements used together. That is why inspecting one requirement in isolation often misses the constructive opening. Separating a needed outcome from an assumed necessary means exposes a question about how else the outcome could be obtained.
-
-The return to the original need prevents successful reformulation from becoming accidental goal substitution. A conditional construction, an achieved result and an impossibility make different contributions to the encompassing work. Keeping those contributions distinct allows division of work between people and AI.
-
-Conflict-driven reformulation is a constituent of question development with its own recurring difficulty and operation. B.5.QD supplies the broader development of a question from either failure or success. This pattern unfolds the move from conflicting premises to an alternative construction or a useful limit, leaving subject construction and validation with their methods.
+A need that conflicts with a familiar means invites a different construction. Returning to the whole need prevents a conditional solution to a revised problem from displacing the assigned one. B.5.QD develops questions from failure and success. Here the useful question comes from finding which premises conflict when used together. Subject methods determine whether the replacement works.
 

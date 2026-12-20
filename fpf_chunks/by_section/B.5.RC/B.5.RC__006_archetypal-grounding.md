@@ -6,12 +6,12 @@ section_id: "B.5.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:5 — Archetypal Grounding"
-line_start: 51698
-line_end: 51727
+line_start: 51089
+line_end: 51120
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -36,13 +36,15 @@ The property follows from how C was obtained: AC and BC are radii of circles of 
 
 To see why the same two-circle construction works for any two distinct endpoints in the Euclidean plane, use their midpoint as origin and AB as the horizontal axis. For a side of length d, the circle equations give a horizontal coordinate of zero and a vertical coordinate of either √3 d/2 or −√3 d/2. Both points are at distance d from each endpoint. Either point answers an order for one triangle. An order for every possible third vertex needs both, and the circle equations give only those two. Coincident endpoints cannot be the side of a nondegenerate triangle.
 
-The Euclidean account supplies the circle and segment operations and their justification.
+**Who chooses the vertex in this example?** A geometry service receives the two endpoints and returns either third vertex C. We need both. Calling twice can give C twice. Both vertices lie on the perpendicular bisector of AB, equally far from its midpoint M on opposite sides. Continue CM past M by the same length. The other vertex is `2M − C`. One reply and the midpoint suffice.
 
-**Variation on the triangle example. Who chooses the vertex?** Suppose a geometry service takes the two endpoints and returns either possible third vertex C. We now want both vertices. Calling twice can give us C twice. What does C tell us about the other point? Both points lie on the perpendicular bisector of AB, equally far from the midpoint M and on opposite sides of it. So continue the segment CM past M by the same length. In coordinates the other vertex is 2M − C. With this operation available, one reply and the midpoint suffice.
+With only C, compare the side from (0,0) to (2,0) with that from (0,2√3) to (2,2√3). Either can yield (1,√3). The missing vertices are (1,−√3) and (1,3√3) respectively. The recipient cannot always recover the pair. Any information that does suffice with C must also let the recipient recover M, the midpoint of that pair.
 
-Could the recipient do this with the returned point alone? For a counterexample, compare the side from (0,0) to (2,0) with the side from (0,2√3) to (2,2√3). The service may return (1,√3) for either. The missing vertex is (1,−√3) for the first and (1,3√3) for the second. A recipient who receives only the point cannot always return the correct pair. The midpoint can be recovered from the pair itself. Given C, any information that lets us construct the pair must therefore let us recover M as well.
+**Now require the vertex on the left going from A to B.** Reverse A and B. The service may send the same C, and M stays fixed. The required vertex switches. Even the complete pair loses the direction we now need.
 
-**Back to the construction.** To find what to keep, try working backward from a completed result. What could you recover from it that the intermediary might have discarded? Check both that the recipient can recover it and that it suffices for the remaining operations. Here the midpoint passes both tests together with C. For a single vertex either reply was enough.
+One additional yes or no suffices, even if recorded before calling. With shared oriented axes and exact comparisons, turn the arrow AB a quarter turn to the left. Does it point up, or right if horizontal? Save that answer. The two arrows from M to the possible vertices point in opposite directions. Exactly one matches the saved answer. Use C if MC matches and `2M − C` otherwise.
+
+**Back to the method.** A change that defeats recovery can suggest the operation to add. Here reversing the input shows what must be distinguished. Reversing the arrow from the midpoint constructs the other answer.
 
 #### B.5.RC:5.2 - Recovering a display-stand assembly design
 

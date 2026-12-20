@@ -6,12 +6,12 @@ section_id: "A.15.PROD:13"
 section_title: "Lowering, Repair, and Refresh Conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__014_lowering-repair-and-refresh-conditions.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:13 — Lowering, Repair, and Refresh Conditions"
-line_start: 36506
-line_end: 36537
+line_start: 36529
+line_end: 36560
 dependencies:
   - "A.1"
   - "A.10"
@@ -37,11 +37,11 @@ keywords:
 
 ### A.15.PROD:13 - Lowering, Repair, and Refresh Conditions
 
-An ordinary production-work claim lowers when its Work, Method enactment, Method applicability, intended production effect, affected referent, Work-part relation, Work-to-change predicate or local claim, or the criterion and its applicability consumed by the receiver is missing.
+For a production-work claim recheck the Work, Method enactment, applicability, intended effect, affected referent, Work-to-change links and applicable criterion in §4.3. Loss of the part relation defeats the proper-part claim. The whole can still qualify.
 
-An inception claim lowers when its identity specification and applicability, identity-closing Work, actual effects, Work-to-change and change-to-identity bases, or after-side entity cannot be recovered. A claim that this is the first satisfying boundary additionally needs an ordered candidate-boundary domain and an earliest-satisfying rule.
+If attribution loses a Work contribution or a necessary link to first satisfaction, withdraw only what depended on it. For timing, recheck the after-side entity, identity rule, applicability and first-satisfaction history. Retain a supported date or bound even when attribution fails (§5.9). If the lost evidence also excluded earlier satisfaction, reconsider the date too.
 
-A completion use preserves a valid state-satisfaction claim whenever possible. That claim lowers only when its completion subject, criterion and applicability, boundary, boundary-state facts, or state-satisfaction predicate is missing. The separate Work-completion claim lowers when production Work or its closure predicate or local claim is absent; loss of that link does not erase the state-satisfaction claim.
+Retain state satisfaction while the subject, applicable criterion, boundary facts and predicate still support it. If the Work or its closure rule is missing, withdraw the Work-completion claim.
 
 An ordinary positive claim needs no materialized substrate document. A negative claim needs the selected substrate's applicable negation law. A pin-triggering or earliest-boundary use needs only the constructor, witness, polarity, ordering, or time semantics it consumes; missing required semantics yields the missing-substrate blocker. A representation, record or publication may carry the required declared semantics or evidence. Its form or presence alone supplies no missing operator or rule.
 

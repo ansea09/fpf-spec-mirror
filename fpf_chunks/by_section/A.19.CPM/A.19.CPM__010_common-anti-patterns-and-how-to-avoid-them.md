@@ -6,12 +6,12 @@ section_id: "A.19.CPM:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 42334
-line_end: 42375
+line_start: 42074
+line_end: 42081
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,43 +25,9 @@ keywords:
 
 ### A.19.CPM:8 - Common Anti‑Patterns and How to Avoid Them
 
-* **Anti‑pattern: “Comparison returns a score.”**
-  *Symptom:* `Compare(x,y)` returns a numeric margin or a single rank position.
-  *Avoid:* keep numeric scoring in `USCM`; CPM returns relation tokens (set‑valued). If a numeric comparator is desired, it must be an explicit `ComparatorSpec` and still yields relation tokens as the kernel output.
-
-* **Anti‑pattern: “CPM picks the winner.”**
-  *Symptom:* comparison logic embeds winner selection or selected-set truncation.
-  *Avoid:* CPM only compares; selection is `SelectorMechanism`, which consumes comparison outcomes and remains policy‑bound.
-
-* **Anti-pattern: Implicit comparator choice.**
-  *Symptom:* comparator choice is implicit (e.g., “we usually do lexicographic by safety then cost”), not edition‑pinned.
-  *Avoid:* require an explicit `ComparatorSpecRef` from `CG-Spec.ComparatorSet`; the `Compare` application binds the effective edition.
-
-* **Anti‑pattern: “GateDecision leakage.”**
-  *Symptom:* the `compare` step emits or assumes GateDecision, GateLog, or DecisionLog records as part of suite closure, or uses reserved gate‑lexemes (`…Guard`) for mechanism‑level predicates.
-  *Avoid:* keep `CompareEligibility` as the mechanism-level tri-state predicate and assign gate decisions to their governing pattern.
-
-* **Anti‑pattern: “SlotKind drift.”**
-  *Symptom:* renaming or re‑purposing `LeftProfileSlot`, `RightProfileSlot`, `ComparatorSpecSlot`, or `ComparisonResultSlot` in CHR mechanism descriptions and their specializations.
-  *Avoid:* use the suite SlotKind lexicon (`A.19.CHR:4.2.1`) and keep SlotIndex as a derived projection.
-
-* **Anti‑pattern: “Smuggling plan‑binding into CPM.”**
-  *Symptom:* hard‑coding comparator editions, policy ids, or “launch values” inside the CPM intension or pattern prose.
-  *Avoid:* resolve the intended editions and policies, recording them in A.15.2 on a P2W path; use A.15.3 typed filling only for independently declared positions. Establish Compare bindings under §4.1.
-
-* **Anti‑pattern: “Tie‑breakers as hidden constants.”**
-  *Symptom:* forced total order via untracked thresholds, epsilons, or “if equal then compare cost” logic.
-  *Avoid:* make tie-break policy part of explicit comparator and acceptance policies, pin their editions, and keep their effective use in the `Compare` application recoverable.
-
-* **Anti‑pattern: “Unknown coerces to outcome.”**
-  *Symptom:* missing evidence treated as equal, zero, or worse, producing decisive comparisons from absent information.
-  *Avoid:* tri‑state guard; fail‑closed on missing evidence; explicit failure behavior via evidence policy.
-
-* **Anti-pattern: `ComparisonResultSlot` as a replay record.**
-  *Symptom:* comparator, scope, predicate, window, evidence, or currentness fields are placed inside the set-valued output.
-  *Avoid:* keep the output to relation or poset tokens; recover effective arguments from the operation application and neighboring relations.
-
-* **Anti-pattern: Using one F.9 Bridge rule for both semantic and ReferencePlane crossings.**
-  *Symptom:* an F.9 Bridge is required merely because reference schemes or planes differ; the separate C.2.1 bounded-use claim is absent; or `CL` and a bare `R_eff` penalty are treated as mandatory.
-  *Avoid:* cite an obtaining F.9 Bridge and separate bounded-use claim only for the semantic branch; cite the ReferencePlane relation and policy for the plane branch; state both when both facts are current. Make only consumed refs recoverable for the `Compare` application. Add `CL` only when needed. Open B.3 only for a named assurance claim, and use a local `R_eff` only if its declared domain model and calculation define it. Use A.2.4 for evidence-use classification and A.10 when the bounded source-to-use account must remain replayable; the crossing patterns establish their relations.
+* **A score or winner comes back from comparison.** Obtain scores with USCM, compare with CPM, select with SelectorMechanism. A numeric comparator still returns relation tokens.
+* **“We usually compare safety first.”** Recover the actual ComparatorSpecRef from CG-Spec.ComparatorSet. Identify the editions carrying priorities, thresholds, epsilons and tie rules. If missing evidence became zero, equality or a loss by default, return to CompareEligibility.
+* **The plan stands in for the invocation.** Resolve the planned baseline under A.15.2 and independent receiving positions under A.15.3. Recover actual bindings under §4.1. Keep scope, predicate, window, comparator and evidence outside ComparisonResultSlot.
+* **A specialization repurposes profile, comparator or result slots.** Use the A.19.CHR §4.2.1 lexicon and derive SlotIndex. Keep GateDecision, GateLog and DecisionLog with their own patterns. Use the `…Eligibility` suffix for mechanism predicates. Avoid the reserved `…Guard` suffix.
+* **Every difference of scheme or plane is called a Bridge.** Check the semantic endpoints, Bridge predicate and separate bounded use. Check the plane relation and policy independently. Cite both when both apply. See §4.1 for evidence use and reliance. Neither CL nor a penalty follows automatically.
 

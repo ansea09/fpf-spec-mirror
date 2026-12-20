@@ -6,12 +6,12 @@ section_id: "B.5.2:15"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__016_worked-examples.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:15 — Worked Examples"
-line_start: 54016
-line_end: 54049
+line_start: 53375
+line_end: 53422
 dependencies:
   - "A.10"
   - "A.16"
@@ -33,11 +33,25 @@ A service team notices recurring latency spikes during one operating window. The
 
 Follow one slow request from arrival to completion. A stable count of arrivals can coexist with a growing downstream queue. A separate evening job could reduce the rate at which requests are served. A scheduled backup on the same storage path could also make a request wait. With other traffic held fixed, a cache invalidation regression could generate extra reads per arrival. Each mechanism can lengthen the wait, and several can act in the same window. A trace showing where this request waited may settle its own delay. To explain the recurring spike, establish how the observed requests contribute to the latency statistic and why the proposed relation holds over the relevant windows.
 
-The evening timing and a plausible mechanism keep the backup-interaction conjecture in consideration. The longer queue can fit each proposed mechanism. To prefer one explanation, identify what that mechanism or combination predicts beyond the shared delay and compare those consequences with available observations or constraints. Keep explanations that the available grounds leave tied. A prospective test can still be worth doing. Isolating backup traffic and comparing latency against prior windows is a possible discriminator. When that probe is obtainable and its expected contribution justifies its cost and delay, it can be selected as separate work. The conjecture records no observation from that unperformed probe.
+The evening timing keeps the backup conjecture live. The queue alone cannot rank the accounts. Isolating backup traffic could help if the team can keep the other relevant conditions comparable. Weigh the expected gain against cost and delay before ordering the test. If the test window closes, keep the warranted conjectures and defer any unsupported preference.
 
-Now keep the same observations and rival set but make the probe window unavailable. The qualified conjecture and its uncertainty remain; if the available comparison cannot select a winner, defer that selection. No new test, waiver or study proposal is needed to finish the present abductive result.
+**Suppose we can still vary the number of reads per request.** In a controlled replay, two accounts of extra elapsed time remain. One adds a fixed wait per request. The other adds a known positive delay `q` per read. Each allows an arbitrary timing offset fixed across replays. Assume the errors of §4.4. Which two requests should we try?
 
-In both variants, suppose an existing operational qualification independently supports a bounded diversion to a spare instance for this traffic and interval, with sufficient capacity and permission, across the causal possibilities still open for this decision. C.11 can support that service response on the available basis. Diverting traffic does not identify the cause; a causal claim about the mechanism needs the appropriate C.28 support. If that operational basis is absent, do not infer a justified diversion from conjecture plausibility.
+Ask for the least and greatest feasible read counts in one series. If they differ by `k`, the predicted increases are zero and `qk`. We need `qk > 4e` for a guarantee. With that margin, an increase above `qk/2` picks the second account if one of the two holds. Applying the result to the original spikes still requires comparable conditions.
+
+**What should a successor ask the supplier for?** Who chose the counts, who ran the pair and who used the comparison? If the timing offset can reset arbitrarily between runs, even both readings leave the added delay open. With one offset keep the signed change `d` and the conditions. A new rival predicting change `p` fits exactly when `|p − d| ≤ 2e`. For example, with `e > 0`, changes of `qk` and `qk + 2e` both favour the second account over the first. Only the latter admits `p = qk + 4e`.
+
+**How short a report will do if we choose the rival later?** Suppose the report is our only clue to `d`. Sort the agreed `m ≥ 1` distinct predictions. Those that fit form one block in `[d − 2e, d + 2e]`. Each possible block needs its own mark ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)).
+
+**How can we read the mark without a table of blocks?** Both sides know the sorted list and `e`. For the window `[x − 2e, x + 2e]`, count the predictions strictly below its left end and those at or below its right end. Call their sum `r(x)`. Send zero for an empty block, otherwise `r(d)`. For a nonempty block the first count is at most `m − 1` and the second at least one. Including zero, `2m` marks suffice.
+
+As the window moves right, neither count falls. When a prediction enters or leaves, at least one count increases. A listed prediction `p` enters at `p − 2e` and stays through `p + 2e`. It therefore fits exactly when `r(p − 2e) ≤ mark ≤ r(p + 2e)`. Find each count by binary search. Compare the cost of maintaining this common list with sending `d`.
+
+Allow **any real prediction** and every difference matters. For `d₁ < d₂`, prediction `d₁ − 2e` fits only the first. No finite codebook covers a continuous range exactly.
+
+**What if the supplier kept only a range?** Suppose every `d` in `[a,b]` and no other is possible. The prediction fits throughout if `b − 2e ≤ p ≤ a + 2e`. It fits nowhere if `p < a − 2e` or `p > b + 2e`. Otherwise the lost reading matters. For a finite set of possible differences, check the nearest to `p`. At least one fits if and only if that distance is at most `2e`. For rounded readings first check the error model.
+
+**Return to the service decision.** C.11 can support diverting this traffic to a spare instance if an independent qualification covers the interval, capacity, permission and remaining causal possibilities. Conjecture alone cannot justify diversion. A successful diversion still leaves the causal question to C.28.
 
 #### B.5.2:15.2 - Opportunity-driven materials inquiry
 

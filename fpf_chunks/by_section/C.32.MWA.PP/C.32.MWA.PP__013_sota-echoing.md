@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__013_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:11 — SoTA-Echoing"
-line_start: 86722
-line_end: 86749
+line_start: 86245
+line_end: 86273
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -39,6 +39,7 @@ The practice question is how to make a family of Methods performable through a j
 | [MIT CISR, Designing Decision Rights for AI](https://cisr.mit.edu/publication/2026_0601_AIDecisionMatrix_SebastianWeillHaskampVomBrocke), June 2026 | Its distinction among framing, acting and learning makes allocation more precise than “AI assistance.” Adapt that distinction to §§4.5 and 5.6. Interview-informed recommendations for current human accountability are not treated as an invariant allocation for every stronger-AI scenario. |
 | [MIT CISR, Establishing Guardrails on the AI Roller Coaster](https://cisr.mit.edu/publication/2026_0901_AIRollerCoaster_ThorogoodReynoldsGill), September 2026 | Its cases make distributed subject work, common controls and their coordination burden visible. Use those as candidate mechanisms and costs, not proof that a permanent central unit is always necessary. Reopen when capability, risk, access or provider conditions change. |
 | ETH Zürich, [*Matchings*](https://ti.inf.ethz.ch/ew/lehre/GT03/lectures/PDF/lecture5f.pdf), Hall's condition and the augmenting path algorithm | In §4.7.1 a chain of reassignments frees a slot or a set of jobs exposes a shortage. This works when the only remaining conflict is competition for distinct slots. |
+| Sylwia Cichacz and Karol Suchan, [*Minimum k-critical bipartite graphs*](https://arxiv.org/pdf/1907.04844#page=14), §1 and Theorem 5.2 | §4.7.1 applies Hall's condition to the loss of slots on one side. The loss allowance can be smaller than the total spare capacity. The reverse search supplies the moves for a single loss. |
 | Tamir Tassa, [*Finding All Allowed Edges in a Bipartite Graph*, §2.1, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) | Adapt the alternating cycle test for a perfect matching to a prospective addition in §4.7.1. The new pair closes the cycle if an old chain goes back to the freed slot. The comparison of records for a successor is a separate application. |
 | A. Ben-Tal and colleagues, [*Adjustable robust solutions of uncertain linear programs*](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf), §1. J. V. Alves and colleagues, [*Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints*](https://arxiv.org/pdf/2403.06906#page=7), §3.2 | Distinguish commitments fixed in advance from choices that can use later observations. Count capacity in the period of the actual assignments. Section 4.7.1 combines these considerations for a guarantee on discrete jobs. Minimizing expected error under a workload limit answers a different question. |
 | A. Gupta, V. Nagarajan and R. Ravi, [*Thresholded Covering Algorithms for Robust and Max-Min Optimization*](https://arxiv.org/pdf/0912.1045#page=4), §2. P. Vayanos, A. Georghiou and H. Yu, [*Robust Optimization with Decision-Dependent Information Discovery*](https://arxiv.org/pdf/2004.08490#page=9), §§3.1–3.2. | In two-stage covering, one preparation must admit a completion for each possible demand. What can vary at the second decision depends on what has been observed. Section 4.7.2 combines these ideas for fixed capacities and distinct required results. It derives a feasibility test for that case. The cost criteria and approximation results of the two studies have their own assumptions. |

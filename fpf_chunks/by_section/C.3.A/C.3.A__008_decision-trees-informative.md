@@ -6,12 +6,12 @@ section_id: "C.3.A:7"
 section_title: "Decision trees (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__008_decision-trees-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:7 — Decision trees (informative)"
-line_start: 60876
-line_end: 60906
+line_start: 60142
+line_end: 60169
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -35,30 +35,27 @@ keywords:
 
 **D1 — Admit a quantified claim.**
 
-1. Pin the quantified claim kind, receiving kind, and both exact signature editions.
-2. Require the receiving kind to be identical to or a subkind of the claim kind, or establish the receiving use's required correspondence between distinct kinds through the exact source-claim to target-receiving KindBridge relation and assertion.
-3. Check Claim scope against the exact TargetSlice, preserving its declared selectors and any `Gamma_time` required by A.2.6.
-4. Apply R consequences and freshness/threshold checks.
-5. Return the separate action disposition. Do not ask for a candidate unless the receiving use applies the claim to one.
+Apply §4.1. Is every receiving case covered, in the direction the claim needs? Check Scope and time, then R, freshness and policy. For individual use take D2 instead.
 
 **D2 — Apply the claim to a candidate.**
 
-1. Identify the candidate under its direct governor.
-2. Complete D1 steps 1–3: declarations, kind compatibility, and Scope/time.
-3. Check receiving admissibility. On `not-applicable`, refuse without a judgment; otherwise evaluate the four-input target judgment.
-4. On `true`, use the established order or bridge for the claim-kind consequence and complete D1's R, freshness, and threshold checks before allowing use; on `false`, refuse as known failure; on `unknown`, refuse and retain the non-settlement reason.
+Identify the candidate. After §4.1 steps 1–3 ask whether this candidate can be judged here. Apply §4.2 steps 3–7. A refusal for lack of support leaves a different task from a known failure.
 
 **D3 — Compose or cross a context.**
 
-1. Pin source and target declarations.
-2. Recover declaration compatibility through identity, the required subkind relation, or an obtaining KindBridge with its separate assertion; recover Scope Bridge separately when Scope translation is required.
-3. Check the serial or translated scope.
-4. For a candidate-bearing receiving use, check admissibility of the output or other candidate and evaluate it under the target declaration only when admissible.
-5. Apply R consequences and decide separately.
+Producer to consumer? Use §4.3. For successive stages check the reachable inputs to the next stage. For a delivery promise follow through to the result. Cross-context claim? Use §4.6 and translate scope where required. Establish the status of each actual candidate under the receiving declaration before allowing use.
 
 **D4 — Publish a union.**
 
-1. Complete the relevant D1/D2 checks per line.
-2. Demonstrate support-line independence.
-3. Publish only the supported union; retain line-specific classifications and bridge consequences.
+Apply §4.5 to the same claim on independent lines. Publish only the supported union with line-specific judgments and bridge consequences.
+
+**D5 — Reconsider a refusal after a change.**
+
+*What was refused? What did we actually test? Would the same reason still suffice? Which candidates never got this far? Who can now make the missing check?*
+
+1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
+2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For changed combinations of requirements see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Trace the missing case back to the first such operation. Change admission, selection or production there. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+
+For example, a shop examined brake readings only for vehicles fitted with ABS. Removing that condition can leave a newly eligible vehicle without a reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
 

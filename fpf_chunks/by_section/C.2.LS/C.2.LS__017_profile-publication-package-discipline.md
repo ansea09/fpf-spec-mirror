@@ -6,12 +6,12 @@ section_id: "C.2.LS:16"
 section_title: "Profile Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__017_profile-publication-package-discipline.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:16 — Profile Publication Package Discipline"
-line_start: 57997
-line_end: 58016
+line_start: 57263
+line_end: 57280
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -55,9 +55,7 @@ A publishable `LanguageStateFacetProfile` carries what its receiving use needs:
 One-line publication is admissible only if the applicable facet definitions and tests, and the grounds of any relation claims, remain recoverable.
 
 #### C.2.LS:16.2 - Partial-profile rule
-A partial profile identifies its selected facets and any missing reading that could change the receiving judgement. Publishing `AE` and `CD` can suffice when a source or interaction condition is irrelevant to that use. When such a condition matters, state the relation and its grounds or the decision-relevant unknown under C.2.6:4.3. For an independently defined local Characteristic, use C.2.2a:4.2 for its reading and uncertainty.
-
-One facet can be sufficient for the named use. Refer to other readings only when that use needs them; no note about irrelevant omissions is required.
+Include just the necessary facets. One can suffice. If AE and CD settle the question, leave unrelated conditions out. Mark consequential gaps in readings (C.2.2a §4.2) and relations (C.2.6 §4.3) separately.
 
 #### C.2.LS:16.3 - Overlay discipline
 Local overlays such as "explicit-but-open", "derived from trace T", or "requires operator acknowledgement" are admissible only when their meanings are recoverable from the readings or relation claims stated or cited in the profile. Overlays remain secondary to the declared profile and must not replace the facet bundle.

@@ -6,12 +6,12 @@ section_id: "A.15.10:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:10 — Rationale"
-line_start: 35625
-line_end: 35636
+line_start: 35634
+line_end: 35641
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -29,13 +29,9 @@ keywords:
 
 ### A.15.10:10 - Rationale
 
-A continuation depends on more than a position. Purpose selects what matters, the method determines what the next operation means, and prior results constrain what can be used. Retaining any one of these while losing another can produce plausible work toward the wrong result.
+The purpose selects what matters, the method gives the next operation its meaning and prior results constrain reliance. A bookmark alone might preserve none of these.
 
-Preparing a cue and resuming later are temporally related contributions. During continuation, applying the subject method and regulating the return can contribute simultaneously to the encompassing work.
+Preparation and later use are related in time. Applying the subject method and regulating a return may occur together. Establish Method parthood separately (B.1.5). A.15.8 can test a recovery dependency when that matters.
 
-Their occurrence does not by itself establish Method parthood; use B.1.5 when that relation matters.
-
-Configuration recovery testing asks whether a dependency withstands a condition; this method supplies the ordinary preparation and reconstruction that can be performed or tested. A configuration test is not a mandatory predecessor of every return.
-
-The smallest useful support is receiver-relative. A familiar short cue can work for the original performer while a colleague needs the rule behind it. Conversely, a full narrative can obscure the two lines the colleague needs. Existing material plus a bounded reconstruction is an alternative to writing a new account.
+The smallest useful support depends on the recipient. A colleague may need the rule behind a familiar cue. A full history can bury the two lines they need.
 

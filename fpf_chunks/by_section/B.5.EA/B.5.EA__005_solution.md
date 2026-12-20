@@ -6,12 +6,12 @@ section_id: "B.5.EA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:4 — Solution"
-line_start: 50438
-line_end: 50493
+line_start: 49836
+line_end: 49883
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -49,31 +49,23 @@ Their correction can identify the limit of the listener's account without establ
 
 #### B.5.EA:4.3 - Let episodes change the candidate distinction
 
-Return to the details that matter. If another relevant episode is available, examine what each one contributes. One can reveal a relation the other made difficult to notice. Try the relation on the other episode and inspect both its contribution and its failure to fit.
+Return to a detail the familiar phrase obscures. If you have another episode, use it to read the first one again. What can you now point to? Try the distinction in the other direction. Where does it fail? Keep recollection, observation and imagined changes distinct.
 
-A shared generic label is one possible result. The useful finding may instead be a contrast, an exception, a previously unnoticed participant or a distinction between two conditions. Keep recalled events, available observations and hypothetical changes distinguishable.
-
-Ask what the formulation allows someone to notice, ask or do. When a relation can be stated, B.5.FM can develop its consequences. When the result is an explanatory question, B.5.2 can develop candidate explanations. Use the contribution that is missing; a full inquiry is unnecessary when the new distinction settles the use.
+You may find a common name, a contrast, an exception or a participant you had overlooked. What can you now notice, ask or do? Use B.5.FM for consequences of a relation, B.5.2 for possible explanations. Stop if the distinction settles the question.
 
 #### B.5.EA:4.4 - Separate intended meaning from the claim made with it
 
-Distinguish three questions:
-
-1. Can the participant use this expression to continue what they were trying to say?
-2. Can the intended recipient recover the relevant distinction?
-3. What grounds support a conclusion about the situation beyond that expression?
-
-The first can be answered through the participant's continued account. For the second, invite an interpretation or next move when shared use needs checking. For the third, use the grounds appropriate to the claim and its consequences. C.11.DUA helps decide whether obtaining more information could change the action enough to warrant its cost.
-
-If a new observation defeats the account, B.5.RR revises the affected reasoning. Preserve what remains useful. A formulation can be faithful to a person's experience while their diagnosis of its cause is mistaken.
+1. **Does that say what I meant?** Try continuing the account. What would you keep or correct?
+2. **What did the recipient understand?** When it matters, ask them to use the distinction. What would they now examine or change, and why?
+3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Use the grounds the claim requires. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
 
 #### B.5.EA:4.5 - Carry the contribution into the work
 
-Return the distinction, the conditions that make it meaningful and the next use it supports. A short statement may suffice. Preserve the original episode or phrase when later interpretation would otherwise lose the point.
+For help with wording, a phrase the participant can use and correct may suffice. Preserve the original episode or words where further use depends on them. For a question about the practice, follow the distinction to the operation it concerns. What does the episode establish about it? In open inquiry you may pursue a question you can now put into words.
 
-Ask which question the formulation settles. A participant who wanted help saying what they meant can finish with a phrase they can use and correct. If their experience raised a question about how a whole practice works, use the distinction to locate the operation or rule that matters for that question. Establish what the episode or the participant's further account actually shows about it. When the conversation is open to discovering new questions, the participants can choose one that has just become expressible.
+**How did the distinction emerge?** Start with the words or gesture before any suggestion. Which correction first let you ask a different question? Who noticed the difficulty, who found words for it and what did anyone actually do with that distinction? They may have developed it together. An AI assistant may propose a contrast from records it can inspect. The participant can correct it from private experience the assistant lacks. A specialist can supply the explanation. One participant may do several of these things.
 
-Stop when the contribution is usable, when further articulation cannot improve the decision, or when the participant cannot recover enough to continue. An unresolved but better located question is a result.
+**When will I need this distinction again?** Find what you relied on in the episode to tell the cases apart. How could you recognize that relation when the familiar words or signs change? If recognition is what you need to learn, compare an occasion where the usual advice works with one where it misses the point. If the needed difference was invisible when you had to act, first recover access to it. B.5:4.5 and A.15.11:4.5 help distinguish choosing for yourself from using a suggestion.
 
-For joint work, the participant supplies experiential correction, the listener supports expression, and a subject specialist may supply the account needed for a subsequent inference. One person may perform several contributions. An AI can help formulate, compare and reason from available material; the participant's private experience is not made accessible to the AI merely by assigning it that role.
+Stop when the contribution is usable or further articulation cannot help. If the participant cannot recover enough to continue, say what remains open. Locating the question more precisely can itself help.
 

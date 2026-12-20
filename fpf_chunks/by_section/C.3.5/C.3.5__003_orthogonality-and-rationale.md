@@ -6,12 +6,12 @@ section_id: "C.3.5:2"
 section_title: "Orthogonality and rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__003_orthogonality-and-rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:2 — Orthogonality and rationale"
-line_start: 60550
-line_end: 60557
+line_start: 59832
+line_end: 59839
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -33,7 +33,7 @@ keywords:
 ### C.3.5:2 - Orthogonality and rationale
 
 - **G** says where a claim or Work use applies.
-- a **local kind** says what the declaration and claim are about.
+- a **local kind** supplies a membership distinction. An admissible candidate can receive `true`, `false` or `unknown`. An extension lists confirmed members under the selected declaration and slice.
 - a **KindSignature declaration episteme** states the reusable criterion; assess its formality under C.2.3 when the receiving use needs that assessment.
 - **R** says how well a receiving claim or use is supported.
 - **KindAT** is only a catalog and planning tag on the local kind.

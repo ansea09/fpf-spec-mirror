@@ -6,12 +6,12 @@ section_id: "B.5.4:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__011_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:10 — Rationale"
-line_start: 54708
-line_end: 54711
+line_start: 54074
+line_end: 54077
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -22,5 +22,5 @@ keywords:
 
 ### B.5.4:10 - Rationale
 
-Concepts become useful through their relations to a situation. Recovering these relations and following a consequence connects interpretation to action. Reversing that passage after a failed consequence makes the interpretation correctable. A sketch and an equation can serve this work differently; their usefulness depends on the distinctions they expose.
+Following a consequence connects interpretation to action. Reversing that passage after a failed consequence makes the interpretation correctable. A sketch and an equation can expose different constraints.
 

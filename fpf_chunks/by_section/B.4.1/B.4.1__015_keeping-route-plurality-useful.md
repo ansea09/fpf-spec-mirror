@@ -6,12 +6,12 @@ section_id: "B.4.1:14"
 section_title: "Keeping route plurality useful"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__015_keeping-route-plurality-useful.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:14 — Keeping route plurality useful"
-line_start: 49910
-line_end: 49927
+line_start: 49302
+line_end: 49319
 dependencies:
   - "A.15"
   - "A.16"
@@ -41,13 +41,13 @@ State the grounds for the live route or routes, the selection status, and the ba
 Use the minimal route package in §4 (Solution).
 
 #### B.4.1:14.2 - Selected route is not endpoint governance
-When one route is selected, the routed cue set states the route choice. If the receiving work calls for a further claim or result, apply its subject pattern under that pattern's entry conditions. Publishing the routes and selection can be the sufficient result.
+Publishing the choice can complete the commission. For a further result apply the receiving pattern under its own conditions (§15.4).
 
 #### B.4.1:14.3 - Review prompt and threshold reminder
-Review what the cue supports and the grounds for any recommendation or reported choice. Explain an exclusion when claiming that another route ceased to be suitable. Selecting a suitable route can leave other routes suitable. Which question, commitment or claim about work does the proposed next step depend on? State it and check the conditions for the proposed form under §4.3. If they are unmet, keep the route account in `RoutedCueSet`.
+Review the grounds for the recommended or reported choice. Choosing one suitable route can leave others suitable. Justify any exclusion. Which question, commitment or claim about work underlies the next step? Check the proposed form under §4.3.
 
 #### B.4.1:14.4 - Deferred selection and route splitting
-In a route publication, describe deferred selection through the live candidates, their grounds and any unresolved condition that matters to the recipient. Attribute an actual selection when one has been made.
+For deferred selection give the live candidates, grounds and consequential open conditions. Attribute an actual selection under CC-B.4.1-3.
 
-One cue cluster may also split into several routed cue sets if different sub-cues support different destinations. Explain a split to later readers when their decision depends on how the sub-cues and destinations relate.
+If different cues in a cluster lead to different route sets, explain the split wherever a later choice depends on it.
 

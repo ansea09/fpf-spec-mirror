@@ -6,12 +6,12 @@ section_id: "B.5.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:11 — SoTA-Echoing"
-line_start: 53921
-line_end: 53924
+line_start: 53313
+line_end: 53316
 dependencies:
   - "A.10"
   - "A.16"
@@ -27,5 +27,5 @@ keywords:
 
 ### B.5.2:11 - SoTA-Echoing
 
-Iterative comparison keeps a candidate explanation open to revision as rival explanations and plausibility grounds change. A short publication can preserve the prompt, rival candidates and comparison rationale.
+[Heirung and Mesbah](https://doi.org/10.1016/j.arcontrol.2019.03.002) distinguish separating possible outputs in active fault diagnosis from controlling the probability of an error. [Niu, Shen and Yong](https://doi.org/10.1016/j.automatica.2026.113067) design inputs for uncertain affine models using information that arrives during the experiment. The bound in §4.4 follows here from the fixed offset and the admitted errors. It also shows when adapting the settings cannot help with a guarantee.
 

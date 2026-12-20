@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__006_problem.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:2 — Problem"
-line_start: 39301
-line_end: 39313
+line_start: 39245
+line_end: 39248
 dependencies:
   - "A.0"
   - "A.19"
@@ -40,14 +40,5 @@ keywords:
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:2 - Problem
 
-How should one declare an interpretive view so that:
-
-1. it is explicitly one domain-specific use-site of existing `U.EpistemicViewing` and `U.MultiViewDescribing` law, not one fresh autonomous theory of views;
-2. it keeps the already-declared substrate recoverable instead of replacing it;
-3. it allows both ordinary thinner interpretive views and one fuller atlas-form interpretive view;
-4. it keeps `OutcomeMapRef`, `SpaceMetricRef`, `TransitionRelationRef`, and `BridgeDistortionNote` optional and substrate-side only;
-5. it keeps derived palette or tradition views recoverable through `DerivedViewKind` and `BasePaletteRef` when those are active;
-6. it does not mint new set-result family heads, selector policy, publication policy, or shipping semantics;
-7. it lets `G.2` keep `TraditionAtlasView` as one local specialization rather than as the generic head of the whole family;
-8. and it fails closed when the line would really be retargeting, new view-law work, substrate repair, publication, or policy?
+What must readers see together to answer their question? Where could the presentation conceal a difference they need, and how can they recover it without changing the underlying claim?
 

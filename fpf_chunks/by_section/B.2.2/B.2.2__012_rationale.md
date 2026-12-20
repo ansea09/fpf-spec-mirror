@@ -6,12 +6,12 @@ section_id: "B.2.2:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:9 — Rationale"
-line_start: 47751
-line_end: 47756
+line_start: 47268
+line_end: 47271
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,5 @@ keywords:
 
 ### B.2.2:9 - Rationale
 
-Valentin Turchin's meta-system transition remains a useful intuition for the system case: components can become a new operating whole when coordination and control create a new object of management and assurance. FPF generalizes that intuition in B.2, then uses B.2.2 to keep the classical system case precise.
-
-Recognizing the candidate requires construction and acting eligibility under A.1 and the `U.System` criterion. A description or coordination claim supplies only its contribution; every additional claim about the recognized system needs its subject-specific grounds.
+Valentin Turchin's meta-system transition remains a useful intuition for the system case: components can become a new operating whole when coordination and control create a new object of management and assurance. FPF generalizes that intuition in B.2, then uses B.2.2 to keep the classical system case precise. Coordination can change without changing the identity of the operating whole. Use B.2 for that comparison and :4.1 to establish construction and acting eligibility.
 

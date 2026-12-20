@@ -6,12 +6,12 @@ section_id: "A.15.PROD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:4 — Solution"
-line_start: 36015
-line_end: 36225
+line_start: 36032
+line_end: 36248
 dependencies:
   - "A.1"
   - "A.10"
@@ -41,9 +41,9 @@ The practitioner **MUST** choose one of the three production questions, identify
 
 When the receiving use needs the separately referable claim, identify its C.2.1 episteme. When the receiving use also depends on availability to an audience through a form or carrier, establish the separate E.24.PUB publication occurrence.
 
-**Core and branch cut.** The common recovery core is receiver-first question selection, object recovery, closure through declared predicates or one local claim selected under A.6.RCD disposition 2, and a stop. The production-work, entity-identity-inception, and production-completion branches add only their own `EntityOfConcern`, criterion or boundary, and branch-specific base.
+**Core and branch cut.** Start from the decision. For each answer identify the participants and connect the facts through declared predicates or a local compound claim under A.6.RCD disposition 2.
 
-One branch neither inherits facts from another nor turns the common method into an omnibus production object. Work identity, transformation identity, subject identity, evidence, assurance, delivery, acceptance, release, publication, and availability remain with their subject patterns.
+Recover Work, transformations, identity, evidence and later uses under their own rules. Carry over a fact only where it supports the selected claim.
 
 #### A.15.PROD:4.1 - Split the three questions before recovering evidence
 
@@ -53,7 +53,7 @@ One branch neither inherits facts from another nor turns the common method into 
 | Entity-identity inception | `producedEntity` first satisfied the applicable `productIdentitySpecification` at `inceptionBoundary`. Attribution identifies the governed effects of the Work that first satisfied the rule, including the joint effects of separate Work occurrences where applicable | the first time or a supported bound on it. When attributing inception, the supported Work claim or claims, or the missing ground | production completion, later persistence, acceptance, or a reusable binary relation kind |
 | Production completion | `completionSubject` satisfies applicable `productionCompletionCriterion` at `completionBoundary`, and a separate declared closure predicate or local claim connects that satisfaction to `productionWork` | one state-satisfaction claim plus, when asserted, one historically indexed Work-completion claim; otherwise the closure blocker | entity inception, delivery, acceptance, release, publication, or availability |
 
-The three claims may cite overlapping facts. They remain different claims because they answer different receiving questions and can have different boundaries, criteria, and truthful C.2.1 `EntityOfConcern` values.
+A single record can support claims about different subjects at different times.
 
 #### A.15.PROD:4.2 - Recover the smallest base
 
@@ -118,27 +118,33 @@ If the selected production claim uses only independently identified transformati
 
 Plain: **when this entity first exists**. `inceptionBoundary` is a case-local boundary designator, not a second technical term, claim kind, or relation kind.
 
-For a question about time, recover the applicable identity rule, its candidate basis and the period that could contain first existence. Establish that the rule held at the proposed boundary and that every earlier admissible boundary is excluded. A complete history of the relevant state can establish this time even when the worker is unknown. If only a later satisfying state is known, report existence by that time. When the recipient asks for the Work that brought the entity into existence, complete the following five steps:
+**When did it first exist?** Find the boundaries where the identity rule applied and held for this candidate. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
-1. recover `productIdentitySpecification` as one C.2.1 predicate-definition episteme in the subject pattern that states the identity rule.
+**When must several conditions hold together?** Use the rule for the same candidate throughout. For example, suppose a bilingual issue first exists when both approved versions of the same edition are available together. Match the edition before comparing dates. If approval for the first version expired before the other appeared, the later release date alone tells you too little. Check for renewed approval.
 
-   Before inception, the governed question remains about work, method, effects, that specification episteme, and its candidate basis; no future `producedEntity` participant exists;
-2. recover the named applicability predicate or filled local claim that applies that specification episteme to the candidate basis, subject context, and candidate `inceptionBoundary`, together with the effects of work and the declared links by which those effects bear on that rule;
-3. find the earliest `inceptionBoundary` at which the rule in that applicable specification episteme becomes true and designate the resulting `producedEntity` only on the after-side of that boundary; the pre-inception candidate basis remains distinct from that entity;
-4. identify the Work contribution or contributions whose effects brought about first satisfaction. Name one `identityClosingWork` when its identity as a single occurrence is grounded. Several independently admitted Work occurrences can establish jointly necessary conditions. Relate their effects to the same candidate and boundary. If the claim concerns one composite Work, establish its A.15.1 admission and the required work-part relations; and
-5. once `producedEntity` exists, state the applicable `productIdentitySpecification`, `inceptionBoundary`, contributing Work and the governed Work-to-change and change-to-identity grounds. Explain why their effects first satisfied the rule at that boundary. A time-only conclusion uses the first-satisfaction grounds in the opening paragraph.
+For each condition, collect all the times it holds, including renewals. Intersect these sets for the conditions required together, including applicability. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
 
-   Identify its C.2.1 episteme when a receiving use needs the separately referable claim. Add an E.24.PUB occurrence only when a receiving use also needs that episteme to be available through a named form or carrier.
+**Which Work brought it about?**
+
+1. Identify the C.2.1 predicate-definition episteme `productIdentitySpecification` stating the subject rule.
+
+   Before inception refer to the candidate basis and to Work and its effects.
+2. Give the applicability predicate or filled local claim for that specification, basis, context and boundary.
+3. Establish `inceptionBoundary` as above. Designate `producedEntity` only on the after-side of that boundary.
+4. Identify the contributions to first satisfaction. Several separately admitted Work occurrences may supply jointly necessary conditions. Name one `identityClosingWork` only with grounds for a single occurrence. For a composite establish its A.15.1 admission and work-part relations.
+5. Connect each contribution through its governed Work-to-change and change-to-identity grounds to first satisfaction for that candidate, specification and boundary.
+
+   Identify the claim's C.2.1 episteme for separate reference. Add an E.24.PUB occurrence if a named form or carrier must make it available.
 
 A local inception claim **MUST** be indexed by the specification episteme and applicability basis used at `inceptionBoundary`. A later specification episteme does not silently rewrite that earlier claim.
 
-If a C.2.1 `EpistemeEditionRelation` connects the two specifications, the lineage can trigger refresh of a current dependent use, but the later specification needs its own applicability basis at the boundary being judged.
+A C.2.1 `EpistemeEditionRelation` can trigger refresh of a dependent use. Check the new specification's own applicability at the boundary in question.
 
-When that relation is unestablished, leave continuity unresolved and evaluate the later specification's applicability independently. Call it non-continuing only when the applicable continuity rule supports that negative result.
+Without that relation assess applicability independently. Reject continuity only on grounds supplied by the continuity rule.
 
-Changed applicability yields either a separately qualified claim under its new basis or a blocker; it does not move the earlier indexed boundary.
+If applicability changes, qualify a new claim or identify its blocker. Preserve the earlier indexed claim.
 
-Supporting material enters the account through the claim it supports. For instance, if a bilingual issue first exists when its two approved language versions are available for the same edition, separately attributed releases by two publishers can jointly establish its first availability. Establish the contribution of each release, the edition match and the earliest time the two required conditions held together. A claim that the publishers’ works were parts of one production Work needs its own work-part grounds. Missing granularity blocks attribution to that composite. Preserve independently established contributions and inception time. Several incomparable minimal work composites remain separate unless a selection rule applies.
+In the bilingual example, establish what each publisher released. If the two releases jointly met the rule, you can credit both even when you lack grounds for treating their works as parts of a single Work. Keep incomparable minimal work composites separate unless a selection rule applies.
 
 **Regulated-identification boundary.** Identifier allocation and entity inception are separate claims. If the applicable subject-identity rule makes allocation constitutive, apply that rule. When a practice keeps allocation at build or registration separate from entity status, the identifier supplies designation and continuity only. First existence then requires a separate applicable identity rule; its absence yields the identity-governor blocker.
 
@@ -189,7 +195,7 @@ Open author-side semantic replay only when A.6.RCD:4.2 requires a substrate pin�
 
 | Branch | Least constructor over governed base claims | Hidden-participant, polarity, and time policy |
 | --- | --- | --- |
-| production-work participation | one typed conjunction over A.15.1 work identity, actual method enactment, method applicability and intended production effect, affected referent, direct work-to-change facts, the receiver's current criterion, and either work identity or one A.15.1 proper-part relation | every participant and conjunct remains named; no projection hides work, transformation, or criterion witnesses; a negative result requires the selected substrate's explicit negation law rather than absence of a base assertion |
+| production-work participation | establish §4.3 for `productionWork` with its Method, affected referent, changes and applicable criterion. Identify `currentWork` with it or establish the admitted part and the particular A.15.1 work-part relation | retain each participant and conjunct, including transformation and criterion witnesses. A negative needs the substrate's negation law |
 | entity-identity inception | select the first boundary satisfying the applicable identity rule over the declared ordered domain. For attribution, include the Work, its governed effects and the Work-to-change and change-to-identity links that establish which Work brought this first satisfaction about | the candidate basis remains distinct from the after-side entity; work parts and actual transformations remain named or follow the substrate's explicit witness policy; incomparable minimal work composites remain plural, and A.15.PROD supplies no arbitrary minimization rule |
 | production completion | one boundary-indexed conjunction first states criterion satisfaction for `completionSubject`; a second conjunction states `productionWork`, that satisfaction claim, and the declared closure predicate or local closure rule | the claims keep their different entities of concern; no earliest-boundary operator is implied unless separately required, and missing closure semantics preserves satisfaction while blocking only Work completion |
 
@@ -228,7 +234,7 @@ A conformance use checks that the selected branch reaches one grounded answer or
 
 #### A.15.PROD:4.9 - Run the recovery sequence and stop
 
-The ordinary sequence is section 4.7 applied to the selected branch. If several production questions are current, handle each as a separate claim. For production-work participation, choose the whole-work or proper-part branch in section 4.3; for inception or completion, use sections 4.5 or 4.6. Stop after the readable answer or blocker.
+Use §4.7 for each question. Go to §4.3 for the whole or part, §4.5 for inception and attribution, §4.6 for completion. Stop with an answer or its blocker.
 
 If later reuse needs a durable claim, identify its C.2.1 episteme; if the receiving use also needs availability through a form or carrier, establish the separate E.24.PUB occurrence.
 

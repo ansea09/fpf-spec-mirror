@@ -6,12 +6,12 @@ section_id: "B.1.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:intro — Intro"
-line_start: 45302
-line_end: 45315
+line_start: 44890
+line_end: 44903
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -40,11 +40,11 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Use this when.** Use this pattern to specify how order or time is to affect an aggregate, or to determine such an aggregate from the relevant relations. Typical cues are ordered steps, order-sensitive argument chains, asset histories, proper temporal restrictions of one enduring carrier, rolling windows, use-bounded roll-ups, time-sliced evidence, or a bounded chronology over C.2.1 episteme identities and already obtaining edition relations.
+**Use this when.** Which result depends on the order, timing or coverage of the inputs? Specify the rule or use it to combine ordered steps, arguments, asset histories, phases, rolling windows or time-sliced evidence. For instance, could a replacement arrive too late even if issued before its predecessor expires (§2.1)?
 
-**Not this pattern when.** If the question is ordinary part-whole or collection admission, use `B.1`, `A.14`, and `C.13`. If it is episteme identity or historical edition continuity, use `C.2.1` before any aggregation. If the question is the method as such, method description, work plan, dated work occurrence, or Work temporal part or episode, use `A.3.1`, `A.3.2`, `A.15.2`, or `A.15.1`. If the question is work-resource accounting, use `B.1.6`. If the question is changed identity, use the pattern that defines the subject's identity or change; for a clear whole-reidentification question, use `B.2` directly to test whether the existing whole suffices or a new whole must be reidentified. Use `B.2.P` first only when emergence-family wording hides the claim kind. If the question is temporal adequacy of a claim, use `C.27`.
+**Not this pattern when.** For ordinary parts and collections use B.1, A.14 and C.13. For episteme identity or edition continuity start with C.2.1. For a method, its description, a plan, dated Work or a Work temporal part or episode use A.3.1, A.3.2, A.15.2 or A.15.1 respectively. B.1.6 covers work-resource accounting and C.27 temporal adequacy of a claim. For changed identity use the subject pattern. For whole reidentification test the existing whole under B.2. Use B.2.P first only when emergence wording hides the claim kind.
 
 **What goes wrong if missed.** A reader may mistake an ordering for parthood, a planned sequence for performed work, a phase for a new whole, or temporal coverage for evidence currentness.
 
-**What this buys.** The practitioner can specify or compute the order-sensitive or temporal aggregate needed by a receiving use, with its combining rule and limits. Method, Work, transformation, work-resource, temporal-adequacy and MHT claims retain the patterns that define or test them.
+**What this buys.** Determine what the order already settles, which timing differences matter and whether one additional precedence suffices. Use the same intervals to distinguish covered time from elapsed span.
 

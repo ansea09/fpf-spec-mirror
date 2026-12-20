@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:9 — Consequences"
-line_start: 11282
-line_end: 11287
+line_start: 11290
+line_end: 11295
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

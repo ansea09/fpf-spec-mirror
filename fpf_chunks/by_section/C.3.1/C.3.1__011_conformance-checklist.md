@@ -6,12 +6,12 @@ section_id: "C.3.1:9"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__011_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:9 — Conformance Checklist"
-line_start: 59801
-line_end: 59815
+line_start: 59070
+line_end: 59084
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,14 +46,14 @@ keywords:
 
 | Check | Requirement |
 | --- | --- |
-| `CC-C31-1` | Each `U.Kind` individual has a recoverable candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule. Practice/source provenance is a comparison cue, not an automatic identity discriminator. |
-| `CC-C31-2` | `U.SubkindOf` has ordered kind participants, declared applicability, one valid obtaining branch, and participant-determined occurrence identity. |
-| `CC-C31-2a` | Predicate content, C.2.1 assertion, evidence item, representation edge, scheme and signature editions, and optional occurrence designator remain distinct; none makes the relation obtain by form. |
-| `CC-C31-2b` | Obtaining facts form a preorder. Mutual facts between distinct kinds record classification equivalence for the alignment; a partial order is formed only over equivalence groups when needed. |
-| `CC-C31-3` | Criterion entailment compares exact membership rules under aligned interpretation, or exhaustive evaluation covers a deliberately closed finite domain. Non-exhaustive observations support only the assertion. |
-| `CC-C31-4` | Only candidates admissible under both declarations enter the comparison. `unknown` neither establishes nor refutes a universal proposal; `not-applicable` forms no judgment. |
-| `CC-C31-5` | Reference schemes and declaration editions qualify interpretation, applicability, and assertions but do not identify the relation occurrence. An aligned edition change triggers reevaluation of the same participant-determined relation. |
-| `CC-C31-6` | Kind continuity uses before/after candidate-domain, membership-discriminator, member/non-member probes, and receiving-use tests; old judgments retain their cited edition. |
-| `CC-C31-7` | A locality change prompts the continuity test; C.3.3 is used only after two distinct kinds and a correspondence proposal exist. |
+| `CC-C31-1` | Recover each candidate domain, membership criterion, intended boundary and continuity rule. |
+| `CC-C31-2` | Identify ordered participants, applicability, obtaining branch and participant-determined occurrence identity. |
+| `CC-C31-2a` | Distinguish predicate, assertion, evidence, edge, editions and any designator from the relation. |
+| `CC-C31-2b` | Use the preorder under one alignment. For a partial order group mutually included kinds without merging identities. |
+| `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
+| `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
+| `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
+| `CC-C31-6` | Test continuity on the domain, criterion, contrasting candidates and receiving use. Preserve old judgments under their own editions. |
+| `CC-C31-7` | On a locality change test identity before any proposed C.3.3 correspondence. |
 | `CC-C31-8` | Scope is absent from the kind, and `U.Work`, one `W : U.Work`, and any episteme about W remain distinct. |
 

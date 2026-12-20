@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:4"
 section_title: "Solution (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__006_solution-normative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:4 — Solution (normative)"
-line_start: 41811
-line_end: 41913
+line_start: 41609
+line_end: 41705
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -31,13 +31,7 @@ keywords:
 
 ### A.19.ULSAM:4 - Solution (normative)
 
-ULSAM is the **canonical scale‑aggregation mechanism** in the CHR suite. It defines:
-* a stable **mechanism boundary** (`fold_Γ?` is a stage with its own operation and eligibility predicate),
-* a stable **SlotKind surface** (via the suite lexicon),
-* a **tri‑state admissibility guard** (fail‑closed on missing admissibility/evidence),
-* and an **audit minimum** (admitted set and membership basis, fold and policy editions, scope and window, evidence, contributors, result, and any relation used).
-
-Method semantics (“which aggregation family to use”) remain out of suite core: they belong in SoTA packs (`G.2`) and wiring‑only extension modules (`GPatternExtension` blocks), while ULSAM remains the stable mechanism boundary.
+Resolve the fold and policy editions. Use `FoldEligibility_Γ` to check the grouping, contributors, scales and evidence before applying `Fold_Γ`. Make the actual calculation recoverable under §4.1. Method families can come from `G.2` packs. Wiring extensions (`GPatternExtension`) cite the governing content.
 
 #### A.19.ULSAM:4.1 - Operation declaration (normative)
 
@@ -87,7 +81,7 @@ An argument's **bindingPredicate** holds when that application uses the resolved
 
 **ApplicationExtentRule.** The fold extends from use of its operands and rule through aggregate/contributor return or termination. The guard extends from proposal assessment through judgment or termination. An unfinished invocation has an open extent and no unreturned result binding. A time window qualifying the measures or a declared time-fold does not supply the occurrence interval of the calculation that processes them. Ordinary folding mathematics needs no asserted dated U.Work.
 
-For example, two separate lawful sums of admitted 2 kg and 3 kg measurements under the same fold, grouping and policy both return 5 kg, with contributor set {2 kg, 3 kg} if requested. Law 5 holds for both contents. The first and second operand-to-return episodes nevertheless supply different aggregate/contributor bindings. A copied pair (5 kg, {2 kg, 3 kg}) is not evidence of another performed sum; two descriptions of the first sum still describe one application.
+For example, sum the admitted masses of boxes A and B twice under the same grouping, fold and policy. Each sum returns 5 kg. If requested, both contributor sets identify the same entries, A at 2 kg and B at 3 kg (Law 5). The two calculations have distinct result bindings. A copy or a second description of the original return establishes no second calculation.
 
 * **LawSet** (minimum; explicit, scale‑lawful folding only):
   1. **No hidden aggregation:** any Γ‑fold MUST be explicit as `Fold_Γ` (no folding hidden inside `Score/Compare/Select`).

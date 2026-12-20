@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 21687
-line_end: 21914
+line_start: 21710
+line_end: 21939
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -193,7 +193,7 @@ Start with [Tracking structural coordinates in reasoning](https://fpf.tools/C.39
 
 **Follow the connection in use.** If this result changed, which other answers could change? At each use, what follows here and how can the reader tell? A shared premise can settle one question and leave another waiting for a second premise. For several open questions use C.39.QR:4.6.
 
-**Who chose the route?** Look at what each participant received before writing, generating or reading the account. Who set the rule for selecting or ordering material? Who applied it? Where did the result enter the next operation? For an assertion about actual work, try to account for the same words with the choice made elsewhere. Seek evidence at the point where those histories differ (A.15:4).
+**Who chose the route?** What had each participant seen before writing, generating or reading this account? Who set the rule for selecting and ordering the material, who applied it and who used the result? Could someone else have made the choice and left the same words? Look where the histories differ (A.15:4).
 
 | What the reader has to do | What to make recoverable at the transition |
 | --- | --- |
@@ -210,7 +210,7 @@ When one operation needs a result from another, locate the dependency within eac
 
 Name the points you are comparing (C.29.PO:4.1–4.2). For example, take “A before B” to mean that A has to finish before B starts. A feasible schedule where B starts while A is still under way rules that out. The same schedule also rules out having to finish B before starting A. It leaves open whether either operation could run entirely before the other.
 
-For each arrangement you offer, find a way to complete the work with the available time, performers and means. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
+Show how to finish under the arrangements you offer. One argument can cover many schedules. For example, bound simultaneous demand on each resource and show that each required result is available by its first use. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
 **Choose the signal from the possible misreading.** In a transition the reader uses one result to reason about something else, or considers the same subject in a different way. A marker is a cue in the expression. For example, “Next we examine” can order the account. “Only after” can restrict the work. A repeated name, a shared heading or a reference in a diagram can identify what a later conclusion concerns. Put the cue where the reader needs it, including in an extract that circulates alone. Where a sentence already carries the relation unambiguously, keep it. If readers must repeatedly reconstruct several connections, let them see the diagram or table while reading, and show how to match its entries to the text (A.6.3.RT.OE:4.3).
 
@@ -238,7 +238,9 @@ For example, replace the earlier agreement with either of two others governing t
 
 **Back to the general case.** Try an order newly in question. Which requirements would have ruled it out? Which still apply? Look for a reason even where another once sufficed. To prepare for several possible withdrawals, use C.29.1 §4.4.2. Check physical feasibility separately.
 
-**Test the telling.** Change the presentation order without changing what is available at each choice. Can the reader still tell who can choose what? Now keep the order and change one relation, revealing the new fact when it would become available. Can the reader revise just the affected conclusions? Earlier disclosure can change the method itself. In an exercise, give learners their turn before revealing the connection they are to discover.
+**What has the order already told me?** Stop where you would have to decide what to examine. Cover the conclusion. When the account puts two facts side by side, could you have picked that pair with what you knew then? Keep that knowledge fixed and vary what happened later. If the opening changes with the outcome, it can explain a known result. To show how to find it, recover what prompted the comparison, how to choose its terms and what to do if the comparison comes out differently.
+
+**Test the telling.** Vary the order while preserving what each participant could know. Can the reader still tell who can choose what? Keep the order and change one relation. Reveal the change when it becomes available. Can the reader revise just the affected conclusions? To observe discovery, give the reader a first attempt with ordinary access to the facts before singling out the relevant ones. If that selection is essential to finish in time, keep it for the work and assess the choice it leaves open (C.44:4.6).
 
 #### A.6.3.NAR:4.4 - Event model, viewpoint, and agency
 

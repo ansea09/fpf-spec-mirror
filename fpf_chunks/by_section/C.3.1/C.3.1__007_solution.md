@@ -6,12 +6,12 @@ section_id: "C.3.1:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__007_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:5 — Solution"
-line_start: 59752
-line_end: 59763
+line_start: 59012
+line_end: 59032
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,11 +46,20 @@ keywords:
 
 1. **Recover each kind before comparing it.** For each kind, state the candidate domain, membership condition, intended member/non-member contrast, and continuity rule. Use practice/source provenance to locate the declaration, not to decide identity.
 2. **Check admissibility first.** Compare only candidates admissible under both aligned declarations and the stated applicability. `not-applicable` forms no C.3.2 judgment.
-3. **Select one obtaining branch.** Use exact criterion entailment when the membership rules can be compared directly. Use exhaustive evaluation only for a deliberately closed finite domain. State which branch and where it applies.
+3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For requirements with implications and prohibitions see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
 4. **Keep observations in their proper role.** A non-exhaustive sample, test run, or extension can support the subkind assertion and expose a counterexample. It cannot close an open-domain obtaining claim.
-5. **Keep a preorder over obtaining facts.** Reflexivity and transitivity apply. Mutual facts between distinct kinds record classification equivalence for that alignment; they do not imply kind identity. Use the equivalence groups only when a receiver needs a partial order.
+5. **Use transitivity within one alignment.** If A implies B at one plant and B implies C at another, where do both implications hold together? Within common applicability inclusion is reflexive and transitive. Mutual inclusion gives classification equivalence. Order the groups if useful, retaining kind identities.
 6. **Separate relation, predicate, and assertion.** Use the readable relation sentence first. Add `R_sub`, a C.2.1 assertion, evidence, or publication only when a named receiver consumes that object.
 7. **Diagnose counterexamples at the rule.** Repair a false relation proposal, incompatible declaration alignment, or missing distinct-kind bridge. Do not edit an extension row to make the order appear true.
 8. **Decide kind continuity independently.** Apply the before/after test in section 6 whenever criterion, candidate domain, assumptions, dependencies, effective scheme, or locality changes. Another `KindSignature` edition neither proves nor denies kind continuity.
 9. **Keep scope and Work outside the kind.** A kind carries no claim scope. A `W : U.Work` remains a dated work occurrence under its direct pattern; keep it distinct from a plan, log, label, classification record, or episteme about W.
+
+**What must we recheck?** Suppose every A was a B. Now both criteria change. Work where the old inclusion held, matching the same candidates. A new exception belongs to the new A and falls outside the new B. Where could one arise?
+
+* Did it join A? Check entrants against the new B.
+* Was it already in A? Then it had to be in B. Check departures from B for membership in the new A.
+
+These two searches suffice. If A can only shrink and B can only grow, both are empty. Cover newly applicable cases separately. Include changes of state as well as changes of rules. Use change lists that cover every possible exception, counting what it takes to obtain them. An item missing from both lists of confirmed members might have qualified for the first time without anyone checking (C.3.2 §7).
+
+For example, one key opened every cabinet due for inspection. The supervisor brings some inspections forward and replaces the key. Try the new key on cabinets now due that were due later under the old schedule. For locks that the old key opened and the new one cannot, check which cabinets are due now. Without a reliable way to locate those locks it may cost less to try every cabinet now due.
 

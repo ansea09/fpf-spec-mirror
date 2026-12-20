@@ -6,12 +6,12 @@ section_id: "A.15.11:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__012_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:11 — SoTA-Echoing"
-line_start: 35899
-line_end: 35922
+line_start: 35914
+line_end: 35939
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -28,7 +28,9 @@ keywords:
 
 ### A.15.11:11 - SoTA-Echoing
 
-The practice question is how to make a useful method available before a recipient asks for it, without imposing more burden than the contribution warrants. The selected answer is a methodological synthesis: arrange an encounter, expose the relation, preserve access and prerequisites, and compare use with non-intervention. No single cited experiment validates this complete method across domains.
+The method combines arranging an encounter, showing relevance, enabling use and comparing the cost and result with leaving the work alone. No study below establishes the whole method across domains.
+
+**Consider what the helper selected.** In [Shafto, Goodman and Griffiths (2014)](https://doi.org/10.1016/j.cogpsych.2013.12.004), §6, learners’ judgements depended on how they believed examples had been selected. Section 4.3 asks what selecting the occasion can disclose. Its deduction concerns possible answers under a known rule. It does not predict what a recipient will infer.
 
 **Adapt relational comparison; reject a hint as proof of spontaneous use.** Gick and Holyoak's [Schema Induction and Analogical Transfer](https://doi.org/10.1016/0010-0285(83)90002-6) (1983) remains a historical experimental anchor for this distinction. Their comparison of example structures informs §4.2; their prompted and unprompted conditions inform §4.5. A principle or diagram added to one story did not reliably produce the same benefit as their richer comparisons.
 

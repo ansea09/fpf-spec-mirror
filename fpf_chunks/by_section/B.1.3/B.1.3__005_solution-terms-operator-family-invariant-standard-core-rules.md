@@ -6,12 +6,12 @@ section_id: "B.1.3:4"
 section_title: "Solution — Terms, operator family, invariant Standard, core rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__005_solution-terms-operator-family-invariant-standard-core-rules.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:4 — Solution — Terms, operator family, invariant Standard, core rules"
-line_start: 45028
-line_end: 45172
+line_start: 44598
+line_end: 44754
 dependencies:
   - "A.1"
   - "A.10"
@@ -24,6 +24,7 @@ dependencies:
   - "A.7"
   - "B.1"
   - "B.1.1"
+  - "B.1.2"
   - "B.1.4"
   - "B.1.6"
   - "B.2"
@@ -62,7 +63,9 @@ keywords:
 
 When one operation application matters, use A.6.1 for that application and its argument and result bindings.
 
-A practitioner sentence may still say "the engineer compiled the guidance". If no dated `U.Work` claim is current, that ordinary sentence needs no classification or assignment apparatus. If one is current, establish the A.13 basis for each System credited at the scale of the claim. Apply A.15.1 to the dated Work, including its performance history, enacted Method, temporal extent and containing System. The editorial office can have compiled the guidance even if the records leave the editor of one entry unidentified. Add F.6 afterward only when assignment-bound attribution is current. A short B.1.3 projection may omit an assignment identifier unused by its receiver only when every relation it consumes remains recoverable.
+**Who did the work?** Supplying records, choosing a mapping, justifying it and applying it can be different contributions. A researcher can demonstrate how they chose a mapping even with anonymous records. An editorial office may have compiled the guidance even when the editor of one entry is unknown. To establish who used a result follow its actual use (A.10 §4.6).
+
+An ordinary sentence such as “the engineer compiled the guidance” needs no assignment apparatus. For dated `U.Work` establish each credited System's A.13 basis at the scale of the claim. Apply A.15.1 to the performance history, enacted Method, temporal extent and containing System. Add F.6 for assignment-bound attribution. Omit an unused assignment identifier from a short account only where all relations it uses remain recoverable.
 
 An operation result binding says which value the application returned; it establishes neither production nor first existence of that value, publication, release, acceptance, nor a carrier. Open A.15.PROD or the publication patterns only when one of those separate questions is current.
 
@@ -124,7 +127,7 @@ When computing **Γ_epist^synth(D_know)**:
 **2. SCR construction.**
    Keep a recoverable account of every material source contribution, method, mapping and dependency. Include carriers and source versions where their identity, currentness, integrity or participation matters to the named use. When that use requires reconstruction of the aggregation, retain the SCR and the information needed for that reconstruction.
 
-   Use the developing record to expose a missing source, shared data or an unsupported inference. Keep contrary contributions visible under rule 4. Pass the recoverable account with the aggregate or through resolvable references. When a source changes, reconsider the retained claims that depended on it.
+   Use the developing record to expose a missing source, shared data or an unsupported inference. Keep contrary contributions visible under rule 4. Pass the recoverable account with the aggregate or through resolvable references. When a source changes, reconsider the retained claims that depended on it. For several uses, follow A.10 §4.6c. For a change the recipient will have to assess later, see §4.5.
 
 **3. Object alignment.**
    Identify the result's one **EntityOfConcern**. Reuse the same already identified entity when the inputs concern it. A governed least common ancestor in a domain taxonomy may support that identification, but the calculation does not create the entity. If the claim requires a collection, relation occurrence, or other joint subject, identify that entity under its pattern and show that its identity rule obtains. A list, dependency graph, shared label, or mapping cannot create a joint subject; if none is governed, stop with the missing composition governor instead of inventing a generic composite entity.
@@ -140,7 +143,7 @@ When computing **Γ_epist^synth(D_know)**:
    * **Different scope slices:** retain their populations, outcomes, conditions, and time extents separately unless an explicit transport or combination rule supports the joint claim.
    * **Counterevidence:** retain credible results that conflict with the proposed conclusion. Weak support, absence of decisive support, an uninformative study, and evidence against a claim have different consequences.
 
-   Deduplicate evidence, not just citations. Account for overlapping data and shared biases before treating agreement as additional corroboration. State what each live limitation changes in the resulting claim.
+   Trace agreement back to data and methods. Deduplicate the evidence itself. Account for overlap and shared biases before treating agreement as additional corroboration. State how each limitation affects the claim.
 
 **5. Compose under the receiving model, or synthesize without a score.**
    Assess F under C.2.3 from the expression properties of essential constituents and their connecting inferences. A minimum applies only under a justified composition rule on a shared local ordered scale; it concerns that expression assessment, not R. Form G through the applicable C.2.2/A.2.6 scope rules; adding a study does not by itself extend applicability. For R, name the target quantity, compatible scales, dependencies, and warranted operation under B.3/C.2.2. This can justify a bottleneck minimum, a sufficient-argument choice, a probabilistic calculation, or a statistical synthesis; none is the universal default.
@@ -175,11 +178,21 @@ When computing **Γ_epist^{compile,S}(E_synth)**, retain the fixed rules `S` and
    C.2.1 identifies the compiled episteme from its resulting claims, EntityOfConcern, and target scheme. A changed identity discriminator identifies another episteme; it does not by itself open a whole-reidentification question.
 
 **2. Re-express the assurance basis.**
-   Re-express F, G, and the support account in **S**. Preserve the formal conclusion and empirical limitations separately. Recalculate R or a mapping loss only if the target use has the required meanings, scales, and model under B.3/C.2.2; a change of vocabulary or increased formality is not additional warrant. Without a justified aggregate, carry the separate support and bounded synthesis. A quantitative or formal result needs grounds for its claimed calculations or derivations; its mode alone requires no additional numerical tuple.
+   Re-express F, G and the support account in **S**. Preserve the formal conclusion and empirical limitations separately. Recalculate R or mapping loss only with the meanings, scales and model required under B.3/C.2.2. Otherwise retain the separate support and bounded synthesis. A change of expression or formality adds no warrant by itself.
 
 **3. Compilation trace.**
    Carry the recoverable source-contribution account with the compiled episteme or through resolvable references. Add carrier hashes or other reconstruction details when the receiving claim requires carrier integrity or replay of the compilation. Require independent re-hash verification when the receiving claim needs independent carrier-integrity evidence under B.3 or an applicable B.3.3 assurance profile. A level label alone does not select that check. The trace establishes neither publication nor release.
 
 **4. Order/time hooks.**
    If the compiled conclusion depends on derivational order, carry the ordered relations, positions and **OrderSpec** required by that use. If it selects knowledge for a time-bounded use, name the C.2.1 episteme identity and link to the already recovered proper temporal restriction, edition relation order, applicability window, or B.1.4/**Γ_time** aggregation used.
+
+**Could the recipient still revise the conclusion?** Work back from a change they might have to assess. If you express an intermediate concept without naming it, how will they recognize which sources support the same point? Compare the answers they could derive under each account. For example, a corrected result may remove one argument and leave another intact. An unsupported conclusion need not be false.
+
+**When each required point has alternative sources**, there is a short test. Hold the claim and use fixed. Take the same finite set of records. In each account ask what must be established. For each point ask which records, taken one at a time, would establish it. Put them in one group. A record can serve several points. Suppose the support suffices exactly when every group has at least one remaining record. Start with full support in both accounts and assume for now that any records can be withdrawn separately or together. Keep all other contributions and the rules fixed.
+
+1. Take one group in the receiving account. Suppose just those records are withdrawn. Does the original account also lose support? It does exactly when this group contains a whole original group. Otherwise you have found a loss in transfer.
+2. Do this for every receiving group. If all pass, any loss of support in the receiving account entails a loss in the original. Every withdrawal that empties a receiving group takes a whole original group with it. This is B.1.1 §4.4 applied to lists sufficient for **loss**. Reverse the comparison to catch unwarranted gains.
+3. The smallest group exposing a difference in either direction gives the fewest withdrawals needed to separate the accounts. Any difference requires emptying at least one such group. If each record has one source and any set of whole sources can withdraw, use sets of sources in place of sets of records (§5.3). For linked withdrawals ask whether the restriction permits losing the entire receiving group while keeping at least one record from each original group. One feasible withdrawal proves a loss. To exclude that direction rule it out for every receiving group. A smallest single group need no longer give the minimum withdrawal.
+
+Compare groups directly even when the number of ways to support the claim is large (C.39.SMS §4.4). If you have a complete list of **alternative arguments** instead, try each argument with just its premises available. Can the recipient still make the inference? Check the reverse for equivalence. Keep the mappings and grounds from rules 1–3 above. Agreement on sufficiency alone leaves open whether the recipient can find the surviving argument, change a rule or obtain a fresh observation.
 

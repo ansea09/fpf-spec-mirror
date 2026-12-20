@@ -6,12 +6,12 @@ section_id: "B.5.RR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:7 — Conformance Checklist"
-line_start: 52341
-line_end: 52349
+line_start: 51726
+line_end: 51734
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -26,7 +26,7 @@ keywords:
 - The present question and the consequential change are stated.
 - The reasoning used by the receiving conclusion is recoverable at the needed depth.
 - Joint prerequisites, shared premises and sufficient alternatives are preserved.
-- Affected transitions are reworked under their applicable inference or construction rules.
+- The revision covers the affected inferences and constructions, including checks previously left to a restriction on what could be generated.
 - The revised conclusion retains its domain, conditions and any unresolved premise.
 - The receiver can identify the next action, useful stop or contribution required.
 

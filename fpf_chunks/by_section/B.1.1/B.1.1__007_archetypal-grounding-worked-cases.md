@@ -6,12 +6,12 @@ section_id: "B.1.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 44680
-line_end: 44699
+line_start: 44268
+line_end: 44289
 dependencies:
   - "A.1"
   - "A.10"
@@ -48,4 +48,6 @@ Suppose the edge means “represents.” The maintenance planner can follow it f
 Source graph: `Prep -> Weld -> Paint`.
 
 The shop foreman needs to know whether this bracket can go to paint. In the routing sheet the arrow means that welding must precede painting. Suppose that sheet releases the bracket to paint upon weld completion. A completion entry for the weld on this bracket then lets the foreman send it on. In an execution view, link the dated entries to the work they report.
+
+**Change the route.** Suppose the welding station also translates the job's colour code into a mixing recipe. A supplier now delivers welded brackets with the code alone. The shop no longer has its welding station. The shop can translate between two recipe formats in either direction. Suppose these conversions are all it has. Can it start mixing? Neither conversion gives it the first recipe. Secure a recipe for this job or a way to derive it from the code. A supplied recipe can cover today's order. A translation from codes can serve new orders throughout its range.
 

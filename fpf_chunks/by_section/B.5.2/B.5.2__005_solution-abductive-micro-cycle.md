@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 53818
-line_end: 53881
+line_start: 53202
+line_end: 53273
 dependencies:
   - "A.10"
   - "A.16"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.2:4 - Solution - Abductive micro-cycle
 
-`B.5.2` begins from an account that meets `B.5.2.0`'s `U.AbductivePrompt` entry conditions, develops candidate explanations and compares them under explicit plausibility criteria. Return a qualified conjecture when the grounds support it, or an abort, defer or split outcome under §14.2. Preserve the prompt, candidates considered, supports, limitations and allowed downstream use. Abduction alone assigns no `AssuranceLevel`.
+Start from the question admitted under `B.5.2.0` (§4.3). Use the four steps below. Preserve enough of the comparison for another investigator to reopen it (§14.3). Abduction alone assigns no `AssuranceLevel`.
 
 #### B.5.2:4.1 - Nature of abduction in FPF
 
@@ -60,9 +60,17 @@ The filtering step is local and context-sensitive, but the criteria used **SHALL
 - **Falsifiability / probeability.** What implication, deduction or possible observation could discriminate the candidate from its rivals? Keep that question separate from whether a check is obtainable and worth performing now.
 - **Scope fit.** Is the candidate framed for the declared prompt scope rather than for an inflated or shifted target?
 
-Select the filters needed to judge explanatory adequacy and preference for this prompt and intended use. Make their grounds, any decisive comparison and unresolved trade-offs explicit.
+Choose the filters for the explanatory question and intended use. Give their grounds, any decisive comparison and unresolved trade-offs. If a causal conjecture lacks a testable implication because the mechanisms are unclear, construct comparable accounts with C.28.CM and bring their conditional consequences back here.
 
-When a causal hypothesis cannot yield a discriminating implication because its mechanisms and rival accounts are unspecified, use C.28.CM to construct comparable causal models. Return their conditional consequences and unresolved premises to these plausibility filters. A useful hypothesis whose present question is answered needs no additional model to remain a candidate.
+**Can two observations settle what each leaves open?** What can you adjust in each model to fit one observation? Would the *same* adjustment have to fit a second? Vary a condition under which the rivals predict different changes. Derive the pairs of readings each allows, then the reports the investigator would receive. If the reports can coincide, exhibit how. Guaranteed separation requires disjoint sets of reports.
+
+For example, suppose the rivals predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. There are no other constraints. A single reading fits either account. For a series, subtract `f(x)` from each reading at its setting `x`. One constant fits exactly when the largest and smallest residuals differ by at most `2e`. Their midpoint then works. Repeat for `g`. If neither fits, reopen the assumptions.
+
+**Which settings should we request?** First check that we can produce both settings in one series with the offset unchanged and receive the signed change at the assumed precision. Subtraction cancels the constant. The two predicted changes differ by the absolute difference between the values of `f − g` at our settings. Each change can err by `2e`. Stop as soon as a feasible pair gives a difference greater than `4e` (§15.1).
+
+If any two settings in an explicit finite menu can be combined, keep the smallest and largest values seen and their settings in one pass. Their final spread is `D`. For a monotone difference on a closed interval use its endpoints if attainable. To exclude separation, an upper bound of `4e` on the spread suffices. A search cut short without such a bound may leave the question open.
+
+If `D ≤ 4e`, add the midpoint of those extremes to `g`. These curves differ by at most `2e` everywhere. At every setting their halfway reading fits both. Even choosing each new setting from earlier readings cannot guarantee separation. For `0 < D ≤ 4e` a particular change can still fit just one account. Recalculate for a constrained offset, a different error relation or a coarser report.
 
 #### B.5.2:4.5 - Abductive Unfolding Structure Block
 

@@ -6,12 +6,12 @@ section_id: "C.3.A:4"
 section_title: "Normative guard macros"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__005_normative-guard-macros.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:4 — Normative guard macros"
-line_start: 60735
-line_end: 60838
+line_start: 60005
+line_end: 60106
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -41,10 +41,10 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 
 `Guard_TypedClaim(C, k_claim, claimSignatureEdition, k_receive, receiveSignatureEdition, TargetSlice, thresholds?)` SHALL:
 
-1. recover the exact `KindSignature` declaration episteme editions whose respective `EntityOfConcern` values are `k_claim` and `k_receive`, and whose evaluation domains and effective reference schemes cover the declared use; when both roles use the same kind and edition, state that identity rather than duplicating the declaration;
-2. establish declaration-level kind compatibility:
-   - the kinds are identical or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` holds under C.3.1, with an identified `R_sub : U.SubkindOf` occurrence only when occurrence identity is needed; or
-   - for a required directional correspondence between independently identified distinct kinds, an obtaining KindBridge relates exact source `k_claim` and target `k_receive` under the paired source and target `KindSignature` editions, and a separate current bridge assertion states the mapping, applicability, loss, evidence, admitted receiving use, and any `CL^k` required by the consumed assurance or calibration account;
+1. recover both exact `KindSignature` editions with the respective kinds as `EntityOfConcern`. Their domains and effective schemes must cover the use. Record an identical declaration once.
+2. Establish declaration compatibility by one of these means.
+   - Identity or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` under C.3.1. Identify `R_sub : U.SubkindOf` only when occurrence identity matters.
+   - An obtaining directional KindBridge from `k_claim` to the independently identified distinct `k_receive` under the paired editions. Recover the current separate assertion with mapping, applicability, definedness, pinned editions, loss, evidence, admitted use and any `CL^k` the assurance or calibration account requires.
 3. require `U.ClaimScope(C)` to cover the exact `TargetSlice`, preserve every declared slice selector, and name an explicit `Gamma_time` when membership depends on time under A.2.6;
 4. apply only the justified bridge consequences to R;
 5. check evidence freshness separately when the admission implies reliance; and
@@ -52,9 +52,7 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 
 The subkind direction above is contravariant only for restricting a universally quantified claim: a claim over `Vehicle` may enter a `PassengerCar`-restricted use when `PassengerCar` is a subkind of `Vehicle`. It is not a generic compatibility direction for producer outputs, operation arguments, mutable positions, or arbitrary typed slots; each such use states its own variance rule.
 
-The inclusion or correspondence must cover the receiving candidates for which the claim will be used. Inclusion established on one closed roster supports restriction to that roster. Applying the rule to an additional candidate needs grounds covering that candidate. For distinct kinds, establish that the mapping covers the required target cases and preserves the premise and consequence the receiver needs. An unrestricted target use requires that ground across its entire domain.
-
-This guard MUST NOT invent an anonymous candidate or infer a candidate classification from declaration compatibility.
+Cover the receiving candidates for which the claim will be used. Inclusion proved on a closed roster supports that roster. Check any addition. For distinct kinds using a correspondence, establish target coverage and preservation of the required premise and consequence over the intended domain. This guard MUST NOT invent a candidate or infer classification from compatibility.
 
 #### C.3.A:4.2 - Guard_CandidateUse — apply a typed claim to an exact candidate
 
@@ -67,10 +65,10 @@ This guard MUST NOT invent an anonymous candidate or infer a candidate classific
 3. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`;
 4. continue candidate-bearing use only on `true`: for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone claim-kind consequence; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
 5. refuse on known `false` while retaining that value;
-6. refuse on `unknown` while retaining the missing dependency or unavailable support reason; and
+6. refuse on `unknown` and retain what remains unsettled and why, including any missing dependency or support.
 7. for a `true` receiving judgment, complete the R, freshness, and policy checks in `Guard_TypedClaim` steps 4–6 before allowing use.
 
-Evidence may support a classification assertion, but record presence, bridge presence, or guard invocation MUST NOT make the candidate satisfy the receiving criterion. When `k_claim` and `k_receive` are identical under one declaration edition, record that identity and evaluate the candidate once.
+When both roles use the same kind and declaration, evaluate once. A record can support a classification. Neither its presence, a bridge nor a guard invocation makes the criterion hold.
 
 #### C.3.A:4.3 - Guard_TypedJoin — compose typed producers and consumers
 
@@ -78,15 +76,15 @@ Evidence may support a classification assertion, but record presence, bridge pre
 
 `Guard_TypedJoin(A, k_A, edition_A; B, k_B, edition_B; TargetSlice)` SHALL:
 
-1. pin both declaration episteme editions;
-2. establish output-to-input compatibility in the covariant flow direction:
-   - the kinds are identical or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)` holds; or
-   - for a bridged flow, an obtaining KindBridge maps `k_A` to exact, independently identified distinct target-side kind `k_A'`, its separate assertion carries the current mapping and loss basis, and `k_A'` is identical to `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)` holds;
-3. compute serial scope as the intersection of the two governed scopes and require coverage of `TargetSlice`;
-4. when a produced candidate enters B, check admissibility and evaluate `J(candidate, k_B, edition_B, TargetSlice)` only for an admissible request; continue only on `true`, retaining `not-applicable`, `false`, and `unknown` as distinct refusal grounds; and
-5. route justified bridge consequences to R and check freshness before allowing use.
+1. Pin both declaration editions.
+2. Establish output-to-input compatibility in the covariant direction. Use identity or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)`. For a bridged flow, establish the §4.1 correspondence from `k_A` to a distinct receiving `k_A'` with its own declaration. Require identity of `k_A'` with `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)`.
+3. Require coverage of `TargetSlice`. Intersect essential conditions expressed on that same slice. For successive stages trace what A can deliver from it and check B's conditions on those outcomes ([A.2.6 §7.2](https://fpf.tools/A.2.6:7.2)).
+4. For each actual output entering B check receiving admissibility. Only if admissible evaluate `J(candidate, k_B, edition_B, receivingSlice)`, using the slice reached at B. Continue only on `true`. Retain the exact refusal ground (§3).
+5. Apply justified bridge consequences to R and check freshness and required policy conditions before allowing use.
 
-Declaration compatibility alone MUST NOT classify a future or actual output. Scope widening MUST NOT repair a type mismatch. The universal-claim variance rule in `Guard_TypedClaim` does not reverse this producer-to-consumer direction. For a promise covering every permitted output, check that compatibility holds over the producer's full permitted output domain. An inclusion proved on one batch covers that batch.
+**What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
+
+A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 
@@ -125,11 +123,11 @@ If lines quantify over different kinds, normalize through separately justified k
 
 `Guard_XContext_Typed(C, sourceKind, sourceSignatureEdition, targetKind, targetSignatureEdition, TargetSlice, candidate?)` SHALL:
 
-1. compare source and target kind identity and establish declaration-level compatibility under §4.1 steps 1–2; if that compatibility relies on a directional correspondence between distinct kinds, recover the obtaining KindBridge and its assertion with pinned scheme/signature editions, mapping, definedness, loss, evidence, admitted use, and any `CL^k` required by the consumed assurance or calibration account;
-2. recover the independently identified target `KindSignature` edition;
+1. compare kinds and apply §4.1 steps 1–2 from source to target, including any required KindBridge and assertion.
+2. Retain the independently identified target declaration.
 3. when the receiving claim requires Scope translation, recover the obtaining Scope Bridge and its applicable congruence assessment, the separate affirmative translation-use claim, and the current reliance branch under A.2.6;
 4. require Claim scope, translated when needed, to cover the exact `TargetSlice` with all its declared selectors, including any `Gamma_time` required by A.2.6;
-5. when the receiving use is candidate-bearing, check receiving admissibility and evaluate `J(candidate, targetKind, targetSignatureEdition, TargetSlice)` only for an admissible request; continue candidate-bearing use only on `true`, retaining `not-applicable`, `false`, and `unknown` as distinct refusal grounds;
+5. for a named candidate, apply §4.2 steps 3–6 with `targetKind` and `targetSignatureEdition`.
 6. apply only justified scope- and kind-bridge consequences to R and complete required freshness and policy checks; and
 7. make the separate allow/refuse decision.
 

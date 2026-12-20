@@ -6,12 +6,12 @@ section_id: "C.3.A:5"
 section_title: "Evaluation semantics and order (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__006_evaluation-semantics-and-order-normative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:5 — Evaluation semantics and order (normative)"
-line_start: 60839
-line_end: 60854
+line_start: 60107
+line_end: 60120
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -33,17 +33,15 @@ keywords:
 
 ### C.3.A:5 - Evaluation semantics and order (normative)
 
-**E-01 (Order).** Recover exact declarations and kind compatibility first; check Scope coverage second; when the receiving action is candidate-bearing, check admissibility and evaluate the candidate judgment only for an admissible request; then apply R consequences, freshness, and policy thresholds before the separate action disposition.
+**E-01 (Order).** Check declarations and compatibility, then Scope. For an actual candidate check admissibility and, only if admissible, evaluate the judgment. Apply R consequences, freshness and policy thresholds before allowing use. Reuse checks with unchanged inputs for the same use and apply each justified bridge consequence once on the receiving R path. A decisive refusal can stop further checks unless those checks are themselves required. Preserve which ones ran.
 
-When composing macros, reuse checks whose inputs and receiving use are unchanged, and apply the same justified bridge consequence only once on the receiving R path.
+**E-02 (Determinism).** Fix the use, policy, available grounds, candidate if any, declaration and bridge assertion editions, dependencies, slices and time selectors. Judgments and guard predicates MUST be reproducible on those inputs. Never assume “latest”.
 
-**E-02 (Determinism).** With fixed candidates when any, kind/signature editions, slices, bridge/assertion editions, dependencies, and time selectors, the judgments and guard predicates MUST be reproducible. Implicit “latest” is forbidden.
+**E-03 (Admissibility and three values).** Retain the §3 result for every classification consumed. Keep `not-applicable` outside the three values. Missing support or an unavailable dependency does not itself mean `false`.
 
-**E-03 (Admissibility and three values).** Every C.3.2 or C.3.4 classification consumed by a guard MUST retain `true`, `false`, or `unknown`. Keep `not-applicable` outside the classification range. Missing evidence or an unavailable declared dependency in an admissible evaluation MUST NOT be coerced to `false`.
+**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
 
-**E-04 (Fail-closed without truth rewrite).** A required check returning `false`, `unknown`, or `not-applicable`, a missing declaration, non-obtaining relation, unavailable bridge assertion, or uncovered Scope causes refusal. The refusal is not itself a classification value or an assertion that the relevant world-side relation fails to obtain.
+**E-05 (Composition).** For a chain apply C.3.3 KB-10. Establish joint definedness and preservation of the needed distinctions across the intermediate interpretations. A minimum of comparable ranks summarizes only the links. On the receiving R path record each bridge and assertion used and apply §3 item 7.
 
-**E-05 (Bridge composition and consequence).** Apply C.3.3:KB-10 to a relied-on chain. Establish joint definedness and preservation of the source distinctions needed by the receiving use from its mappings and intermediate interpretations. A minimum of comparable link ranks is a link summary, not that preservation result. The receiving R path records each relied-on bridge and assertion and applies only its justified consequences; neither F nor G nor a judgment value is modified.
-
-**E-06 (Predicate separation).** Declaration compatibility, candidate admissibility, candidate classification, Scope coverage, evidence freshness, bridge applicability, capability fit, and action disposition SHALL remain separately inspectable predicates.
+**E-06 (Separation).** Keep declaration compatibility, admissibility, classification, Scope, freshness, bridge applicability, capability fit and disposition separately inspectable.
 

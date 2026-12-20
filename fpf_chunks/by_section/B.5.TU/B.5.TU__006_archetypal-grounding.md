@@ -6,12 +6,12 @@ section_id: "B.5.TU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:5 — Archetypal Grounding"
-line_start: 52889
-line_end: 52933
+line_start: 52278
+line_end: 52328
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -33,7 +33,13 @@ In a cartesian account, a copying operation `Delta_X: X -> X x X` supplies the p
 
 Compare a resource-sensitive account generated only by `f`, `g`, identities, serial composition, tensoring and exchange of factors. Tensoring `f` with `g` takes `X tensor X` to `Y tensor Z`: it requires two inputs. Each given generator preserves the number of atomic factors, and serial composition, tensoring and exchange preserve that property. These rules therefore cannot construct `X -> Y tensor Z`. Supplying another input or adding an admissible copying operation changes what can be built. This is a result about the stated generated account.
 
-Now apply the distinction. For a reusable data value interpreted through pure functions, both uses can receive that value. For a physical specimen consumed by an assay, obtain a physical way to supply what each assay needs. Dividing a specimen may supply those inputs if the assays admit the resulting portions. The word “copy” would leave that physical contribution unexplained.
+**Keep the one input and change what we copy.** Now we are allowed to change the operations, provided we obtain both answers for each input x. We may consume x once to obtain a reusable reading r(x). The two later operations receive only that reading. What must the reading tell us?
+
+For a finite set of inputs with known answers, group the inputs by reading. Within each group both f and g must be constant. Otherwise identical readings require different outputs. If we can implement lookup tables, the test also gives the construction. For each reading enter the group’s common f value in one table and its g value in the other. Copy the reading and look up both answers. In symbols, find u and v with `f = u ∘ r` and `g = v ∘ r`.
+
+If free to design the reading, assign one mark to each distinct pair of answers. This attains the minimum because different pairs must have different marks. For example, asking both “at least 10?” and “above 10?” for an integer requires three marks when values below, at and above 10 all occur. A tool reporting only the first verdict merges 10 and 11. Duplicating that verdict cannot recover the second.
+
+Before committing the only specimen to a destructive assay, establish whether the assay can deliver the required distinctions. If the order requires both assays themselves, the tables cannot replace them. Dividing the specimen may supply both inputs if the assays admit the resulting portions.
 
 The common method discovers the needed theory operation and returns its consequence to use. The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
 

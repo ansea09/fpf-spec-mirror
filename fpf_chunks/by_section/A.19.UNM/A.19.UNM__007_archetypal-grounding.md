@@ -6,12 +6,12 @@ section_id: "A.19.UNM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__007_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:5 — Archetypal Grounding"
-line_start: 40962
-line_end: 40992
+line_start: 40831
+line_end: 40864
 dependencies:
 keywords:
   - "CV→NCV"
@@ -36,10 +36,11 @@ Use the normalization declaration to re-express coordinate values with their pre
 - CN-Spec declares:
   - `comparability.mode = normalization-based`
   - `normalization.invariants = {unit-alignment, polarity}`
-  - a method instance `M_unitScale` with validity window `VW_2026Q1` and evidence pins.
-- UNM applies `M_unitScale` to each coordinate value, producing NCVs.
-- CPM compares the NCV-profiles (not raw profiles).
-- If required evidence pins are missing for a slice, UNM returns `GuardDecision = abstain`; this comparison cannot rely on a new admitted NCV.
+  - a method instance `M_unitScale` with validity window `VW_2026Q1` and evidence pins,
+  - a rule requiring abstention if the supporting evidence is missing.
+- The team uses `M_unitScale` to normalize each coordinate value.
+- The team compares the NCV-profiles under CPM.
+- With required evidence missing for a slice, `UNM_Eligibility` returns `abstain` under this rule. Another policy could permit `degrade` for that evidence gap (§4.1).
 
 **A many-to-one LUT.** Let D be `{0,1,2}` and `n(0)=0`, `n(1)=n(2)=1`. Applying n to 2 returns the transformed value 1. Equality of outputs partitions D into `{0}` and `{1,2}`: it is reflexive, symmetric and transitive. The directed edge `2→1` supplies no edge `1→2`.
 
@@ -47,12 +48,14 @@ The query `x>0` is constant on each class and can be answered from the class. Th
 
 Now let a partial operation f be defined at 0 and 1 but not at 2, with `f(1)=0`. Because `1 ≡_UNM 2` while availability differs, f cannot descend to a representative-independent operation on these classes. Matching only the outputs that happen to exist would miss the failure. Preserve the distinguishing input or refine the class before applying f.
 
+**A use in developing methods.** Let `x` count the remaining compulsory replacements in a feasible combination (C.40:4.11.1). Suppose at most two remain and the generator knows which parts they are. A report that records only `n(x)` from the table above tells the developer whether any replacement remains. It cannot tell whether one part or two remain to be replaced. Two parts might have to change in a single step. Even an exact count of one leaves open which part the developer must obtain if the generator is withdrawn.
+
 **Reversible conversion and partial normalization.** For exact temperature values in the declared physical domain, Celsius-to-kelvin conversion `n(c)=c+273.15` has inverse `c=k-273.15` on its image. For example, 20 °C maps to 293.15 K and back to 20 °C. Measurement uncertainty remains governed by its measurement result; the exact coordinate law does not remove it. More generally, a strictly monotone encoding has an inverse on its image, not automatically everywhere in the named target.
 
 Restrict the LUT above to D=`{0,1}`. Input 2 is then undefined, has no NCV and belongs to no kernel class of that partial normalizer. A policy's degraded-evidence allowance does not define n(2). Likewise, an idempotence claim needs composability and `n(n(x))=n(x)` on the named domain; a function's fibers do not prove it.
 
 **Missing or stale inputs in a transformation flow.**
 - A selector (or comparator) requires comparability under `normalization-based` mode.
-- UNM finds that a required coordinate value is missing/stale for the current slice and the instance validity window.
-- UNM returns `GuardDecision = abstain` (fail-closed) and identifies the missing current measurement. The receiver may reuse an adequate existing result, choose a justified acquisition, or leave this comparison unresolved; any acquisition has its own planning and enactment basis.
+- Suppose the receiving team has no coordinate value covering the required time. In the absence of an operand, `UNM_Eligibility` returns `abstain` even under a policy that permits degraded evidence.
+- The receiver may reuse an adequate existing result, choose a justified acquisition, or leave this comparison unresolved. Any acquisition has its own planning and enactment basis.
 

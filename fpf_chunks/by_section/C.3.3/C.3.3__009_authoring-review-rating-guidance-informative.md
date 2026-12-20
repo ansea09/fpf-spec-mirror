@@ -6,12 +6,12 @@ section_id: "C.3.3:8"
 section_title: "Authoring, Review & Rating Guidance (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__009_authoring-review-rating-guidance-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:8 — Authoring, Review & Rating Guidance (informative)"
-line_start: 60221
-line_end: 60246
+line_start: 59512
+line_end: 59535
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -27,12 +27,10 @@ keywords:
 
 #### C.3.3:8.1 - Authoring a KindBridge assertion
 
-* **Compare identity before authoring a bridge.** For a changed locality, source, team, spelling, or scheme, first repeat the kind-definition comparison under C.3.1. Stop without a bridge when the same kind continues.
-* **Declare the needed correspondence and order facts.** For two distinct kinds, declare only the directional correspondence and subkind facts the receiving use relies on; mark any required but unsettled order result unknown.
-* **Prefer an existing suitable target kind.** If the target already has a suitable kind and declaration edition, relate that kind directly. If a new target declaration is required, author it separately before asserting bridge obtaining; list what the mapping predicate preserves, relaxes, or drops.
-* **Write loss notes in plain language.** Example: “EV vs ICE subkinds collapsed; battery‑health invariants dropped.”
-* **Fix the definedness area.** Bind to target Standards/versions and any environment selectors essential to classification.
-* **When `CL^k` is required, assess it from exemplars.** Calibrate on concrete counter-examples and preserved properties; resist optimistic ratings.
+* Compare kind definitions first (§5). For distinct kinds prefer a suitable existing target. Author a needed new declaration before asserting the bridge.
+* Name the relevant standards, editions and environmental conditions. Give the direction, the properties preserved, relaxed or lost and the order facts needed. Mark unresolved order claims `unknown`.
+* Say what the loss changes. For example, “The catalogue groups electric vehicles with combustion vehicles. The import also drops battery readings, so we can no longer select by battery health from these data.”
+* Calibrate any required `CL^k` against preserved properties and concrete counterexamples.
 
 #### C.3.3:8.2 - Review prompts
 
@@ -45,7 +43,7 @@ keywords:
 
 #### C.3.3:8.3 - Rating `CL^k` (rules of thumb)
 
-* **High `CL^k`**: signature equivalence or **up‑to‑iso**; `⊑` fragment preserved; only cosmetic losses.
-* **Medium `CL^k`**: some invariants relaxed or lost; selected subkinds collapsed; the source-order facts required by the use remain preserved.
-* **Low `CL^k`**: name-only correspondences; properties diverge; order not preserved. Establish that the KB-01 correspondence predicate holds before bridge use, even for a name-only match. Determine which inferences remain justified; narrow the use or repair the correspondence if a required distinction is lost. A numerical R penalty requires the receiving model under C.2.2/B.3.
+* **High.** Equivalent signatures for the use, possibly up to isomorphism. Required order preserved, losses cosmetic.
+* **Medium.** Some invariants relaxed or lost, some subkinds collapsed, required order facts preserved.
+* **Low.** Properties diverge, order lost or only names match. A bare match of names still needs a correspondence predicate that holds (KB-01). Narrow the use or repair the correspondence if needed. For a numerical effect on R apply KB-09 and the receiving model (C.2.2, B.3).
 

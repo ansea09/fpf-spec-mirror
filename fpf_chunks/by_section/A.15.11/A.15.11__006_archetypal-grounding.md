@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 35794
-line_end: 35851
+line_start: 35803
+line_end: 35866
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -62,7 +62,13 @@ I could keep each sample's original mark or compute both pair counts now and lab
 
 Beside the export command I put the question “Which answers could I still give from the exported file alone?” When the pair counts suffice, I save them with the batch identifier and have the review tool open the counts for that batch. I check the link on a batch where a different pair would give a different answer.
 
-**Back to arranging the encounter.** Find where a useful question would first become unanswerable. Make the method available before that loss to whoever can still prevent it. A later cue can direct the recipient to the evidence saved then. Check that they can tell which question it answers.
+**Could the prompt let the assistant skip a report?** Before export, ask how many of reports A and B say “below 5”. All four pairs of marks are possible. A service sees both marks and uses a fixed rule known to the assistant. Before opening either report, the assistant knows whether the service sent a prompt or chose silence. The assistant has no other clue to the marks.
+
+How can we keep both reports necessary in every case? With A fixed, changing B changes the count. If it also changes the signal, the assistant can infer B from A and the signal. So keep the signal the same when only B changes. For the same reason keep it the same when only A changes. Changing one mark at a time connects all four pairs. To keep the count open after either first report, prompt the same way on all four or on none.
+
+Now suppose the assistant has already read A and only the need to check B matters. You could prompt just when A says “below 5”. Giving that prompt before either reading would reveal A’s mark, so the assistant could get the count from the signal and B alone.
+
+**Back to arranging the encounter.** Arrange the cue before evidence disappears so that someone can still save it. When the later cue brings the evidence back, can the recipient tell which question it answers? To observe independent work, find what choice remained open and what the performer actually used. Having to find out more does not show how they did it.
 
 #### A.15.11:5.3 - A teacher distinguishes noticing from movement capability
 

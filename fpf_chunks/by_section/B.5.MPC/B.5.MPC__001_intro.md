@@ -6,12 +6,12 @@ section_id: "B.5.MPC:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:intro — Intro"
-line_start: 50854
-line_end: 50859
+line_start: 50244
+line_end: 50249
 dependencies:
   - "A.15.9"
   - "A.3.3"

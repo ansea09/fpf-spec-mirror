@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:5"
 section_title: "Worked Build and Test Replays"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__007_worked-build-and-test-replays.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:5 — Worked Build and Test Replays"
-line_start: 35011
-line_end: 35159
+line_start: 35020
+line_end: 35172
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -68,7 +68,11 @@ In a separate repeat of the same task the worksheet rejects F5. It covers 5 V, b
 
 These are stipulated observations in the constructed replay. A receiving claim that distinguishes dated Work occurrences must supply each occurrence's A.13 and A.15.1 basis.
 
-The receiving result is bounded: the repaired worksheet supports this permitted plan adaptation under the named edition, register and task conditions. The earlier retrieval result alone supplied none of this evidence. A changed fixture register reopens its coverage and currentness premises; a changed tailoring rule reopens the affected plan construction; a failed repeat returns to the defeated worksheet check. Neither the successful preparation nor the worksheet's ready label establishes release authority, general user capability, Method fit, or the result of performing the calibration.
+The repaired sheet supports this plan adaptation under the stated v4, register and task conditions. A new register reopens approval, coverage and currentness. A new tailoring rule reopens plan construction. Return a failed repeat to the check that failed. Retrieval, a ready label or success here cannot establish release authority, general capability, Method fit or calibration performance.
+
+**When should the successor try again?** Take a further case under v4. A 0–12 V sensor awaits confirmation of class B and approval of a suitable fixture. The planner agrees to reopen planning once, as soon as both arrive. Either confirmation may come first and repeat. With a current register and class record, check both and whether planning has already reopened. For notices alone, assume no withdrawals or unfinished processing at handoff and use A.15.8 §4.2 step 4. A reminder that says “still waiting” loses which confirmation is missing. On receiving a class notice, the successor cannot tell whether to reopen or keep waiting.
+
+For a test that includes preparation, give access to the current records through the agreed route. Before pointing out the approvals, observe who notices their joint effect. Can the successor now prepare a valid plan with the new fixture? A monitor can reopen the case without making that choice. A worksheet can select the fixture before its user ever sees the alternatives.
 
 #### A.15.8.MS:5.2 - Two-Task Trade-off with Two Retained Candidates
 

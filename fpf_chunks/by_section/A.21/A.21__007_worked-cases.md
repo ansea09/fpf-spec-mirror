@@ -6,12 +6,12 @@ section_id: "A.21:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__007_worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:5 — Worked cases"
-line_start: 43331
-line_end: 43346
+line_start: 42972
+line_end: 42987
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -36,7 +36,7 @@ keywords:
 
 #### A.21:5.1 - Ordinary local pass
 
-The workshop case at the entry uses two required checks. Each application names its subject and criterion: `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`, and `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. `WorkshopEntryProfile-E5` maps both satisfied results to `pass`. Worst-result aggregation gives `pass` for the gate on starting `CalibrationCycle-17` before 16:00. Suppose the operating rule makes that pass the final condition for the assigned operator, whose authorization is current. The operator may start within the window. Where another release is required, those same two results settle the equipment gate and the operator still needs the release. No publication or replay record is required.
+At the workshop in §0, `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`. `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks were performed. The pass completes the assigned operator’s start conditions if the operating rule so provides and the authorization is current. Where a further release is required the same pass settles only the equipment question. Neither publication nor a replay record is required here.
 
 #### A.21:5.2 - Unknown and failed checks
 

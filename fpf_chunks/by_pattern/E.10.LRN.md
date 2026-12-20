@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.LRN.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
-line_start: 112245
-line_end: 112464
+line_start: 112203
+line_end: 112422
 dependencies:
   - "A.10"
   - "A.15"

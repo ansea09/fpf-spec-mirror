@@ -6,12 +6,12 @@ section_id: "B.4:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__007_bias-annotation.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:6 — Bias-Annotation"
-line_start: 49669
-line_end: 49676
+line_start: 49061
+line_end: 49068
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -28,7 +28,7 @@ keywords:
 
 | Bias | Symptom | Correction |
 | :--- | :--- | :--- |
-| Self-evolution bias | The subject is said to observe, refine, or deploy itself, so the acting participant and activity disappear. | Name the changed subject, the work and its performer at the scale needed to explain the change. Ordinary actor wording can remain short. When one dated `U.Work` is identified, recover the A.13 basis for each System credited at the scale of the claim and independently admit the occurrence under A.15.1; add F.6 only when the claim needs assignment-bound attribution. A short account may omit an unused assignment identifier only when every relation it consumes remains recoverable. The same System may organize and perform its own practice. Use the `A.12` split when a claim attributes a change in one part to the action of another. |
+| Self-evolution bias | The subject is said to observe, refine or deploy itself. The acting participant disappears. | Name the performer and what changed. One System can organize its own practice. Use §4.2 for dated Work and for an interaction between established parts. |
 | Design-time/run-time smear | A live operational change is treated as if it had updated the design-time episteme, or a design-time edit as if it had changed the System in operation. | Keep the design-time episteme, run-time System or use, deployment activity, evidence relation, and renewed use distinct. |
 | Method/description smear | A MethodDescription edit is called a Method change, or a changed Method is hidden as a documentation update. | Test Method identity under `A.3.1` and composition under `B.1.5`; identify MethodDescription editions separately under `A.3.2` and `C.2.1`. |
 

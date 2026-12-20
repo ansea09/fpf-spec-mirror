@@ -6,12 +6,12 @@ section_id: "B.2.3:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:1 — Problem Frame"
-line_start: 47807
-line_end: 47814
+line_start: 47318
+line_end: 47321
 dependencies:
   - "A.1"
   - "A.10"
@@ -36,9 +36,5 @@ keywords:
 
 ### B.2.3:1 - Problem Frame
 
-A collection does not become a theory merely because its items are stored together. Distinguish the claim-bearing whole from its publication form and carrier.
-
-A group of papers, models, datasets, design notes, forecasts, standards, or local doctrines may remain a collection. Use B.2.3 when B.2's candidate new whole is to be tested under A.1 and the C.2.1 constitution criterion for one interpretable claim-bearing episteme.
-
-B.2.3 tests B.2's candidate under A.1 and C.2.1, then retains B.2's one `resultHolonRef` and `resultHolonKindRef` for the established result. Each neighboring relation keeps its subject pattern.
+A group of papers, models, datasets, design notes, forecasts, standards, or local doctrines may remain a collection. Test B.2's candidate new whole under A.1 and the C.2.1 constitution criterion for one interpretable claim-bearing episteme. Distinguish it from its publication form and carrier.
 

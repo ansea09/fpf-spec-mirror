@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__009_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:7 — Conformance Checklist"
-line_start: 46562
-line_end: 46572
+line_start: 46158
+line_end: 46168
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -23,7 +23,7 @@ keywords:
 
 ### B.1.5.CM:7 - Conformance Checklist
 
-- [ ] The returned claim states the whole semantics it needs: intended result or preserved condition, situation, reusable operations/invariant, applicability, participants and relevant variation, bounds and reidentification conditions. When construction was commissioned, the proposed arrangement shows how the designer selected and connected the required contributions for the admitted uses. A supplied list of participants supports only the choices actually made from it. Missing grounds remain explicit in a prospective or partial result.
+- [ ] Does the result supply the whole semantics in §4.2? For commissioned construction, show how the designer selected and connected contributions across the admitted uses. A supplied list of participants supports only the choices actually made from it.
 - [ ] Whole and participant identification are judged separately; candidate and unresolved statuses remain explicit.
 - [ ] Method composition, Work order/overlap, result use, allocation, support, authority, and description relations are not inferred from one another.
 - [ ] The positive branch requires identified whole and parts plus obtaining `B.1.5` relations.

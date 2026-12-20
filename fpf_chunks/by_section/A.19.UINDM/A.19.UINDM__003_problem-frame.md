@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__003_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:1 — Problem frame"
-line_start: 41118
-line_end: 41127
+line_start: 40990
+line_end: 40994
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -24,11 +24,6 @@ keywords:
 
 ### A.19.UINDM:1 - Problem frame
 
-FPF’s Characterization (CHR) suite treats indicatorization as a **mechanism boundary** (authoritative membership: `A.19.CHR:4.2`).
-Suite membership is a **set** (order has no semantics); any intended ordering is expressed only via `suite_protocols` (`A.19.CHR:4.5`), under the suite conditions (`A.19.CHR:4.3`).
-
-Within the canonical suite‑closed protocol, UINDM appears as the `indicatorize` stage (after `normalize`, before `score/compare/select`; optional stages remain optional per `suite_protocols`).
-
-UINDM is governed by CN-Spec and, for an evidence-gated policy, CG-Spec: it selects an **indicator subset** over an existing `DeclaredCharacteristicSpace` under `CN‑Spec.indicator_policy`, using the suite-wide SlotKind lexicon to prevent SlotKind drift across the CHR mechanism chain and across SoTA wiring modules.
+In the CHR suite (A.19.CHR §§4.2–4.5), membership fixes no order. Its canonical protocol selects indicator positions after normalization and before scoring. Use the shared SlotKind lexicon across mechanisms and SoTA wiring. CN-Spec supplies the indicator policy for the existing `DeclaredCharacteristicSpace`. An evidence-gated policy also needs CG-Spec.
 A “subspace view” (if needed) is treated as a **derived support view** over the chosen set (see `A.19.UINDM:4.2`), not as an extra mandatory output of the kernel signature.
 

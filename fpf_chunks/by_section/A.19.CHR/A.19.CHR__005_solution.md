@@ -6,12 +6,12 @@ section_id: "A.19.CHR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:4 — Solution"
-line_start: 40095
-line_end: 40453
+line_start: 39967
+line_end: 40328
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -292,6 +292,24 @@ select (SelectorMechanism)
 * `suite_protocols` encodes a pipeline/Uses contour between mechanisms; it does **not** define a specialisation relation (`⊑/⊑⁺`). A claimed refinement, conservative extension or equivalence uses its own `A.6.1 §4.8` content-preservation test, predicate and endpoint facts, including the applicable A.6.RCD missing-governor/substrate branch. Project extensions retain their independently declared restrictions; a pipeline order or ⊑/⊑⁺ label establishes no such comparison.
 * Any publish/telemetry step is **outside** `suite_protocols` (to preserve WF-MS-2 closure) and follows the rules for that separate use. `G.10` governs shipping Part-G outputs as a `SoTA-Pack`; `E.24.PUB` governs episteme availability, form and carrier claims. These steps are not hidden continuations of CHR mechanisms.
 
+##### A.19.CHR:4.5.1 - At which step did we lose the answer?
+
+*What will the next developer have to decide? What will they receive? Which different inputs could leave them with that same result? Would the decision change? Who chose that rule and who can still recover the inputs?*
+
+For an exact answer, look for two admissible cases that require different answers. Follow both through the actual operations. Find the first place where everything still available to the recipient agrees, including what they can recover elsewhere. Later calculation on that information alone cannot separate the cases. That locates the loss for this pair. To identify the first loss for the question, show that the preceding evidence still determines the answer over the entire admitted range (C.29.1:4.4). Otherwise look earlier, even at the original observations. Change what passes the affected step or secure another source in time. For a choice of any one acceptable action, check for a feasible common action across the whole group.
+
+**Example of selecting a method.** On two workloads a method takes `a` and `b` minutes. Tomorrow only the second workload will matter. Can this method beat a rival taking three minutes on it? Suppose the developer receives only the indicated result. Consider three alternative losses.
+
+| First loss | What the developer receives | Two possible time pairs with opposite answers |
+|---|---|---|
+| Projection after indicator choice | Only the first time | (2, 2) and (2, 4) |
+| Scoring both times as billable minutes, capped at two per workload | Two charges of two minutes | (2, 2) and (2, 4) |
+| Folding both exact times with equal weights | A mean of three minutes | (2, 4) and (4, 2) |
+
+Projection can serve a report on the first workload, capping can serve billing and the mean can describe an equal mix. For tomorrow's comparison keep `b`. If the mix will be chosen later, two exact weighted means at distinct known weights recover every linear blend (C.18:4.4.4). This works on the original times. Changing weights on capped charges cannot restore them.
+
+**Back in your own comparison**, could the service have chosen for the developer? Find a case where its default and the new criterion favour different methods. What alternatives and inputs reached the developer in time? Which choice did the next trial actually use (A.3.1.MR:4.2.1)? If selection also steers generation, recover the alternatives at the first choice that would change (C.40:4.8.3).
+
 #### A.19.CHR:4.6 - P2W hook: planned edition and reference baseline
 
 For each P2W path that uses the suite, record the chosen suite and member declaration editions, CN-Spec and CG-Spec, method/comparator references, time selection, and applicable guard or crossing references in A.15.2 WorkPlan content. That baseline selects the contracts expected by the protocol and remains separate from actual values and gate decisions.
@@ -310,24 +328,7 @@ CHRMechanismSuiteDescription := ⟨
   mechanisms           : [UNM.IntensionRef, UINDM.IntensionRef, USCM.IntensionRef,
                           ULSAM.IntensionRef, CPM.IntensionRef, SelectorMechanism.IntensionRef],
 
-  suite_conditions    : SuiteConditions {
-                          semantic_correspondence_conditions,
-                          independent_correspondence_conditions,
-                          transport_declarative_only,
-                          penalties_route_to_r_eff_only,
-                          guard_decision_tristate(pass|degrade|abstain),
-                          unknown_never_coerces_to_pass,
-                          gate_decision_separation,
-                          guard_lexeme_reservations,
-                          no_thresholds_in_suite_core,
-                          cg_spec_cite_required_for_numeric_ops,
-                          no_silent_scalarisation_of_partial_orders,
-                          no_silent_totalisation,
-                          crossing_visibility_required,
-                          planned_filling_in_workplan,
-                          actual_launch_facts_and_witness,
-                          implementation_export_discipline_when_cited
-                        },
+  suite_conditions    : SuiteConditions { <all clauses of §4.3, once each> },
 
   suite_spec_pins  : SuiteSpecPins {
                           required_spec_refs := {CNSpecRef, CGSpecRef},
@@ -364,7 +365,7 @@ The plan pins `OfferCHR-CN@1`, `OfferCHR-CG@1`, the methods and policies below, 
 
 **Case specifications, outside the suite.** Take the two offers, lower-price/higher-quality Pareto rule and all-nondominated selection rule defined as `OfferPareto@1` and `OfferSelection@1` in A.6.7 §4.6. The raw case values here are A=(1000 eurocents, 0.8), B=(1200 eurocents, 0.9), stipulated exact rather than measured in a claimed real-world episode.
 
-`OfferCHRSpace@1` has basis positions `cost` and `quality`, with the price and defect-free-proportion Characteristics. Its input price chart uses eurocents; its normalized price chart uses EUR. Quality uses the same dimensionless ratio scale in both charts.
+`OfferCHR-CN@1` cites `OfferCHRSpace@1` and its separate description `OfferBasis@1`. The latter identifies the basis positions `cost` and `quality`, with the price and defect-free-proportion Characteristics. Its input price chart uses eurocents; its normalized price chart uses EUR. Quality uses the same dimensionless ratio scale in both charts.
 
 | Pinned case reference | Content used by the protocol |
 | --- | --- |
@@ -397,6 +398,8 @@ The useful result is the justified retained set under one resolved contract chai
 ##### A.19.CHR:4.8.2 - Variant — archive retention with report-only illumination
 
 For an Archive-mode use, retain the selected set under the selected selector policy. The two-offer case can retain {A,B}; archive maintenance requires its own admitted policy and declarations. Record the DescriptorMap and DistanceDef editions when computing illumination, together with the policy declaring that result report-only. A separate CAL policy is required before illumination influences dominance. An archive label, descriptor display or diversity summary cannot silently change the comparison or discard either offer.
+
+**What if the buyer wants to develop another offer?** Retaining both offers leaves open which design the supplier will vary. Identify who could change each design and who actually chose a starting point. The buyer may have received only the two profiles. To combine parts, find out which versions the developer can obtain and which substitutions must go together (C.40:4.11.1).
 
 #### A.19.CHR:4.9 - Evolution rules
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.3.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.29.3 — Computational Realization"
-line_start: 76670
-line_end: 77030
+line_start: 76142
+line_end: 76502
 dependencies:
   - "A.3.3"
   - "A.6.1"

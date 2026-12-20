@@ -6,12 +6,12 @@ section_id: "B.3.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__006_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:4 — Solution"
-line_start: 49159
-line_end: 49228
+line_start: 48563
+line_end: 48638
 dependencies:
   - "B.3"
   - "C.13"
@@ -49,12 +49,18 @@ The applicable branch above selects the allowed modes and grounding targets. The
 
 > **Relation, grounding, and assurance.**
 > **Published relation claim:** `:PumpA ut:ComponentOf :Skid12`. Assess its expression properties under C.2.3 when that assessment matters to the use.
-> **Grounding account:** the assertion links to `:trace_Γm_sum_456`, a C.2.1 episteme about the construction facts.
+> **Grounding account:** the assertion links to `:trace_Γₘ_sum_456`, a C.2.1 episteme about the construction facts.
 > **Assurance posture:** `tv:validationMode=axiomatic` is the author's declaration. B.3.3 assesses the grounding for the receiving claim and use; a level is published only through an applicable justified profile. The declaration does not alter formality or establish empirical adequacy.
 
 #### B.3.5:4.1 - Inspect correspondence to a target kind or logical representation
 
 When a constructive trace, Working-Model relation and target kind or logical representation must be used together, state the question and the direction of the inference. Consider the permitted source arrangements that a target description can represent. If it describes two different arrangements alike, see whether that difference could change the required answer. A dated entry certifying the installation of a pump of an approved class can establish that class for the installation. If it omits the unit identifier, several individual pumps may still fit the entry. For a claim about that unit, find its binding to the installation or give the narrower conclusion. A difference lost in the mapping can be immaterial to another question. An argument covering the relevant arrangements settles whether the inference holds.
+
+**Can the next developer reuse a trial after changing one operation?** If an argument covers every method in a family, establish that the revised method still qualifies and the trial conditions fall within its scope. A register of candidates (G.5) alone supplies no such argument. For a prediction from a particular run, follow the answer to what produced it.
+
+For example, both versions of a method prescribe a fallback on timeout. Only the fallback changes. Predict what the revised method would have returned on the old input with the same external replies and timing. The former trial returned 10. The primary service might have answered in time, or the old fallback might have supplied the same 10. One description of the old method and its family, even with the final answer, fits both histories. In the first, the answer carries over if the same request and timely reply still determine it. In the second, find what the new fallback would return. If the two histories lead to different predictions, seek the old timing and source. Protect the opportunity to test the new fallback if the present choice needs it (B.3.4:4). A new run alone cannot identify the earlier path.
+
+**Back to the relation claim.** Distinguish inclusion in a collection, `methodPartOf` in a reusable Method (B.1.5), and what a performer actually did (A.15.1). A Method can include a submethod that a performer skips on a particular input. Even an invocation may leave the answer unaffected. Establish the dependence needed for the prediction (B.1.5.CM §4.1). Under this profile the collection’s `set` trace serves the inclusion claim. Keep submethods and their performances out of structural component trees (A.14).
 
 The optional block records the correspondence and its limits. Use `A.22.CGUS` for a remaining question about potential continuations and their conditions.
 

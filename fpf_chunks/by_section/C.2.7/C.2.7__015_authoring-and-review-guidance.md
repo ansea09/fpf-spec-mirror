@@ -6,12 +6,12 @@ section_id: "C.2.7:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__015_authoring-and-review-guidance.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:14 — Authoring and Review Guidance"
-line_start: 58811
-line_end: 58826
+line_start: 58073
+line_end: 58088
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -22,6 +22,7 @@ dependencies:
   - "B.5.2.0"
   - "C.2.2a"
   - "C.2.6"
+  - "C.2.8"
   - "C.2.LS"
   - "F.9"
   - "F.9.1"
@@ -45,8 +46,8 @@ What must the recipient distinguish, and which units and decoding rule are avail
 - which additional factor changes the intended comparison or use?
 
 #### C.2.7:14.2 - Review prompt
-Check whether the reported factors support the intended comparison. Do not infer unreported factors from one label without a relation that establishes them.
+Which comparison do the reported factors support? Can the same readings call for different inspections (§4.1)?
 
 #### C.2.7:14.3 - Cross-facet reminder
-Assurance readers should also watch for silent replacement of the source and use claims recovered through C.2.6, `AE`, or `CD` by representation talk.
+Check expression, closure, source and use on their own grounds (§4.2).
 

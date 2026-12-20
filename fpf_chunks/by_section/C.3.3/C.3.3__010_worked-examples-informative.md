@@ -6,12 +6,12 @@ section_id: "C.3.3:9"
 section_title: "Worked Examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__010_worked-examples-informative.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:9 — Worked Examples (informative)"
-line_start: 60247
-line_end: 60268
+line_start: 59536
+line_end: 59559
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -27,21 +27,23 @@ keywords:
 
 #### C.3.3:9.1 - Vehicle → TransportUnit (manufacturing)
 
-A catalogue editor is importing a factory's vehicle classifications. Two catalogue queries may depend on different distinctions. Can a query over transport units include entries classified as passenger transport units? Can the same import distinguish units by battery health? For each question, trace the receiving distinction back to the source definition and look for the relation that preserves it.
+A catalogue editor imports a factory's vehicle classifications. Can a query over transport units include passenger transport units? Can the editor select units by battery health?
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
 The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
 
-A candidate is first checked for admissibility and, if admissible, then classified by the receiving declaration; source classification is not copied. If the receiving claim also relies on an independently established scope translation, that relation's consequence remains separate from the kind-bridge consequence; the kind-bridge consequence leaves F and G unchanged.
+The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 
-The preserved subkind relation lets the editor include receiving passenger transport units in a query over transport units. Two source entries with different battery health can have the same receiving classification. For a query that depends on battery health, the editor needs a source that retains that distinction.
+**Now require the original battery test record for each unit that could need service.** Two units with different battery health can have the same imported classification. The factory supplies records in batches by model or by depot (§7.2). Suppose the only possible model and depot pairs for the affected units are R–D, R–E and S–D. The R and D batches cost 2 each. S and E cost 5 each.
+
+Request R and D for 4. Match duplicates by unit and test. Can we spend less? R–E requires R or E, and S–D requires S or D. These two demands share no batch, so together they cost at least 4. If S could also have reached E, our order could miss a test record. Order both models for 7. Covering the disjoint pairs R–D and S–E costs at least that much. If S at E was never tested, no choice of batches can recover that missing result.
 
 #### C.3.3:9.2 - Same AuthenticatedRequest kind across services — no bridge
 
-Frontend and gateway services use the same `AuthenticatedRequest` kind: the candidate request domain, signature-validity condition, and intended member/non-member distinction are aligned. Each service uses the declaration edition and conditions that apply at its boundary. A trusted earlier judgment can settle the gateway’s question when it concerns the same request and covers the gateway’s criterion and validity window. A rule requiring the gateway to run its own check still calls for that check. The gateway spelling `x-auth` may require a C.3.4 vocabulary binding when that wording use is relied on; an F.9 sense relation is added only if that use also needs a relation between distinct local senses. The service boundary and spelling alone create neither another kind nor a `KindBridge`.
+The frontend and gateway use the same request domain, signature-validity condition and membership distinction. A trusted earlier judgment suffices for the same request if it covers the gateway’s criterion and validity window. A requirement for the gateway's own check still stands. The name `x-auth` may need a C.3.4 vocabulary binding. Use F.9 only for distinct local senses. Neither spelling nor the service boundary creates a kind or bridge.
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 
-The obtaining bridge relates source kind `AdultPatient` to independently identified target kind `AdultPerson_Y`. In this example the source age threshold is 18 and the target threshold is 21. The assertion gives `CL^k=1` and states the jurisdictional editions and the age distinction lost in the correspondence. For an admissible candidate who meets the other target conditions, a verified source classification at 18 or older leaves the target age condition open if both 20 and 22 are possible. A verified lower age bound of 22 on the target date settles it without an exact date of birth. The receiving guard can refuse a use that requires positive classification while the age condition is unresolved. A later request for classification can use any evidence admitted by the target rule that settles the threshold. A separately required birth-date record remains a distinct deliverable.
+In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion gives the jurisdictional editions, the age distinction lost and `CL^k=1`. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
 

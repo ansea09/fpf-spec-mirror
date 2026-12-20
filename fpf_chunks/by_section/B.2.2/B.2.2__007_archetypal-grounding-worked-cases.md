@@ -6,12 +6,12 @@ section_id: "B.2.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47675
-line_end: 47703
+line_start: 47199
+line_end: 47230
 dependencies:
   - "A.1"
   - "A.10"
@@ -55,11 +55,14 @@ Choose the assurance claim about the swarm. If it requires every current member 
 
 #### B.2.2:5.2 - Cloud Platform
 
-Consider independent services proposed as one platform with a shared control plane, service objective for the platform as a whole, deployment and rollback coordination, platform-level evidence, and external commitments. Establish those case facts under their patterns and test the proposed whole under :4.1.
+Consider independent services proposed as one platform with a shared control plane, service objective for the platform as a whole, deployment and rollback coordination, platform-level evidence, and external commitments. Establish those case facts under their patterns and test the proposed whole under :4.1. If the prior whole accommodates a better dashboard or another service under its identity rule, use the relevant description, publication, measurement or component pattern.
 
-If a better dashboard or an additional service is sufficiently explained as a change of the existing whole under its identity rule, use the relevant architecture-description, publication, measurement, or component pattern.
+For example, a platform generates questions and checks whether the answers distinguish the required cases. A new contract permits three answers per question. The team wants a particular three-way question that distinguishes the cases. Before choosing a replacement service, find out which restriction stands in the way.
 
-Use B.2.2 when B.2 identifies the operating platform as the candidate new whole to be tested under A.1 and the `U.System` criterion. Claim a system result only after those tests pass; retain a failed or unresolved evaluation under :4.1.
+* If the generator can express the question but withholds it, the team needs control of that restriction. Changing only the check cannot help.
+* If the generator submits it and only the service rejects it under the old limit, changing that check suffices.
+
+Observe submission. If the generator withholds the question, can you present it separately under the same conditions (C.40:4.2.1)? If access is restricted, seek a trace of the check or derive the verdict from the rule in force. Without either, its response may remain unknown. A successful direct test of the replacement, under matching conditions, settles the check for that input. The team still needs a way to generate it. Where both would refuse, changing either alone leaves the other refusal in force. If the generator lacks a way to express the question, the team must first extend or replace it (C.40:4.11).
 
 #### B.2.2:5.3 - Production Cell
 

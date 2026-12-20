@@ -6,12 +6,12 @@ section_id: "B.5.SD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:1 — Problem frame"
-line_start: 54990
-line_end: 54997
+line_start: 54346
+line_end: 54353
 dependencies:
   - "A.3.1"
   - "B.5.RA"

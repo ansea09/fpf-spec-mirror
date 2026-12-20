@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:0 — Use This When"
-line_start: 46415
-line_end: 46436
+line_start: 46007
+line_end: 46028
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -27,9 +27,9 @@ Use this pattern when someone needs a reusable way to achieve a result or mainta
 
 Begin with what the recipient must be able to do or rely on, the circumstances covered and the choices entrusted to the designer. If an arrangement is already proposed, recover its semantics and the relations that carry its contributions. If construction is commissioned, use §4.1 to choose those contributions and organize them into a candidate.
 
-The first useful result is two-branched. If the whole and participant Methods are identified and the required relations are shown to obtain, record the bounded composition result. Otherwise return the prospective account or partial claim supported by the evidence. That account can finish a present design comparison while whole identity or relation truth remains unresolved. For a discretionary trial, compare its attainable contribution with its burden and feasibility. A separately commissioned realization or trial remains due on the agreed terms.
+A design comparison can finish with a prospective account. To conclude that the parts form one Method, identify the whole and the participant Methods and establish the relations that carry their contributions. A separately commissioned realization or trial remains due on its agreed terms.
 
-Do not require prior performance of C.32.MWA.PP when equivalent proposal content is already available. Do not treat a coherent description, selected architecture, WorkPlan, tool implementation, or successful first trial as Method construction or identification by itself.
+Use a proposal from C.32.MWA.PP or equivalent content directly. A coherent description, selected architecture, WorkPlan, tool implementation or successful first trial alone leaves the Method’s identity open.
 
 #### B.1.5.CM:0.1 - Working Distinctions
 

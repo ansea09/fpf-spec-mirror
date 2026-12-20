@@ -6,12 +6,12 @@ section_id: "B.2.2:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:8 — Consequences"
-line_start: 47737
-line_end: 47750
+line_start: 47264
+line_end: 47267
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,15 +42,5 @@ keywords:
 
 ### B.2.2:8 - Consequences
 
-Positive consequences:
-
-- Meta-system transition remains usable for engineering and organizational systems without making B.2 system-only.
-- A.1 and the `U.System` criterion apply to the candidate; each additional system claim retains its grounds.
-- Assurance, responsibility, architecture, work, and evidence claims are kept with their subject patterns.
-
-Costs:
-
-- A system-result MHT cannot be declared by name, diagram, dashboard, or metric jump alone.
-- Teams must separate old component evidence from result-system evidence.
-- Some emergence claims return to ordinary system aggregation, capability, measurement, or architecture repair.
+B.2 remains applicable to other kinds of whole. For a System, :4.1 and :4.5 let a team reuse a component result while locating what still needs proof about the assembly. The cost is tracing those dependencies. A metric jump alone may call only for a capability, measurement or architecture review.
 

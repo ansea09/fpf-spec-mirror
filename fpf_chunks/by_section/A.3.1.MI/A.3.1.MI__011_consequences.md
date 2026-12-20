@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:9 — Consequences"
-line_start: 12656
-line_end: 12661
+line_start: 12675
+line_end: 12680
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"

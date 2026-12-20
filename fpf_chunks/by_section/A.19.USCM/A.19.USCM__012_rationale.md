@@ -6,12 +6,12 @@ section_id: "A.19.USCM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:10 — Rationale"
-line_start: 41689
-line_end: 41699
+line_start: 41518
+line_end: 41523
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -25,12 +25,7 @@ keywords:
 
 ### A.19.USCM:10 - Rationale
 
-Scoring can lose semantic precision through hidden normalization, illegal arithmetic, implicit thresholds or uncertainty coercion. USCM requires the following commitments to remain explicit:
-
-* **Admissibility first:** transformations satisfy the restrictions in `CG‑Spec.SCP` and CSLC.
-* **No hidden steps:** normalization is explicit (UNM), aggregation is explicit (ULSAM), ordering is explicit (CPM/SelectorMechanism).
-* **Uncertainty is visible:** admissibility is tri‑state; unknown is not coerced.
-* **Recoverable audit basis:** effective editions and the effective evidence policy remain traceable.
+A lawful score can still conceal a distinction the next comparison needs. Trace that loss to its first occurrence (A.19.CHR:4.5.1). Keeping the method, inputs and admission evidence recoverable (§4.1) lets a later user recalculate under a different valuation. Changing the valuation cannot repair a missing observation.
 
 
 

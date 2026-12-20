@@ -6,12 +6,12 @@ section_id: "B.2.P:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:8 — Consequences"
-line_start: 47502
-line_end: 47515
+line_start: 47047
+line_end: 47052
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -47,15 +47,7 @@ keywords:
 
 ### B.2.P:8 - Consequences
 
-Positive consequences:
+Recovering the claim takes an extra step. A broad claim may turn out to hold only under specific conditions. Use old labels only as cues or quotations until the thing or claim and its pattern are identified.
 
-- Readers can distinguish emergence-family claims without inferring a new kind from the wording.
-- B.2, B.2.2, B.2.3, and B.2.4 stay centered on their subject claims instead of carrying repeated first-stage precision restoration.
-- Collections, capabilities, functions, characteristics, architecture residuals, mathematical expressions, and publications keep their subject patterns.
-
-Costs:
-
-- Ambiguous emergence-family phrases take one recovery step before use.
-- Some attractive umbrella claims become narrower subject-pattern claims.
-- Old mnemonic labels may survive only as quoted source wording or reduced-use cues unless the thing or claim and its pattern are identified.
+The benefit is a single place to clarify the wording. B.2 and its specializations address whole identity. Claims about collections, capabilities, functioning, characteristics, architecture, mathematical results, evidence and publications remain with their subject patterns.
 

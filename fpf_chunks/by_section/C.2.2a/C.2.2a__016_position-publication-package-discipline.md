@@ -6,12 +6,12 @@ section_id: "C.2.2a:14"
 section_title: "Position Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__016_position-publication-package-discipline.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:14 — Position Publication Package Discipline"
-line_start: 57427
-line_end: 57438
+line_start: 56713
+line_end: 56722
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -46,13 +46,11 @@ keywords:
 
 ### C.2.2a:14 - Position Publication Package Discipline
 
-An account of a chart position identifies the episteme publication, the decision-relevant facet readings or intervals, their grounds, and any local threshold used by the named next action. Add form, face, carrier, freshness, or inherited pins only when the receiving use relies on them.
+Make any relied-on freshness or inherited references recoverable. Check the account in §0.
 
-Minimum self-check:
-
-1. Does the account name the positioned episteme publication rather than a ground, form, face, or carrier?
-2. Does it state every facet that can change the named next action and mark a relevant unknown as unknown? Does it preserve the combinations on which the action depends?
-3. Are the grounds and any relied-on local threshold recoverable?
-4. Does the account supply the position facts needed by the receiving question and, if a local threshold is used, say whether the readings meet it, fail it or leave the result undecided, while the receiving pattern governs the action?
+1. Can the recipient identify the episteme edition through changes of form or carrier and distinguish it from the evidence?
+2. Are the relevant readings, uncertainties and dependencies available together?
+3. Can the recipient recover the grounds and local threshold?
+4. Can the recipient distinguish meeting that condition, failing it or lacking evidence from the decision that uses the result?
 5. If the use depends on distinct local meanings, was F.9 tested on the two exact local senses rather than inferred from similar wording?
 

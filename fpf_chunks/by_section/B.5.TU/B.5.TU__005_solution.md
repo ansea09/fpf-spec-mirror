@@ -6,12 +6,12 @@ section_id: "B.5.TU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:4 — Solution"
-line_start: 52835
-line_end: 52888
+line_start: 52224
+line_end: 52277
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -47,11 +47,13 @@ Make an unfamiliar expression operative at the point of difficulty. Determine th
 
 Connect each consequential object and condition to the selected case. Some are supplied by observation or design; some are assumptions of the model; others belong to the theory's mathematical construction. Keep their roles clear where they affect the conclusion.
 
-Take the givens and the required output from the question. Where you must choose a representation, work back from what the recipient must be able to do. For example, a planner choosing an attainable combination of jobs needs to know which jobs fit together and which must be performed whole. For a question about excluding a target value, a bound over a larger set of plans can suffice if it covers every permitted plan, as in :5.3. For a theoretical question the construction can stay within the theory. For a physical use, identify which system, quantity or interaction the theoretical object represents. C.29 supplies the mathematical correspondence and the comparison of what it preserves, omits or introduces.
+Work back from what the recipient must do. A planner choosing a combination of jobs needs to know which fit together and which must be performed whole. To exclude a target, a bound over a larger set covering every permitted plan can suffice (:5.3). For physical use, identify which system, quantity or interaction the theoretical object represents. C.29 helps establish that correspondence.
 
-Compose the required operations. Check the connection between successive contributions: an operation's output must supply the next operation's required input. An integration procedure, for example, needs a function of its integration variable; a formula with unfilled path or parameter arguments does not supply that function.
+Compose the operations. Does each output supply the next input? An integrator needs a function of its integration variable. A formula that still needs a path or parameter value leaves that input open.
 
-If a source case cannot be adapted by the available rules, identify the missing contribution. Another formulation, a specialist result or a developed operation may supply it. A.15.9 supports obtaining and using bounded help; C.39 supports developing a way when none is known.
+**What can I now build?** What is missing? Can you supply it or do the rules prevent the construction? If an operation is forbidden, is it essential to the result or only to this way of getting it? Try the same operation on an object for which the theory allows it. For example, if you cannot copy the input, could you copy an intermediate result? Work back from both later uses to determine what that result must distinguish (:5.1). Check that the new sequence supplies everything the question requires.
+
+A.15.9 helps obtain a missing contribution. C.39 helps develop a way when none is known.
 
 #### B.5.TU:4.4 - Obtain and inspect a consequence
 
@@ -71,9 +73,7 @@ For a new physical reliance, address the model assumptions whose failure could c
 
 #### B.5.TU:4.6 - Return the result and choose the continuation
 
-Return the interpreted answer and the conditions its receiver needs. An ordinary explanation, calculation or demonstration can carry it. Preserve a separate account when another participant or later use needs to reconstruct the application.
+Return the interpreted answer with its conditions. Preserve the reasoning if someone will need to reconstruct or change the application. Stop when the contribution suffices. B.5.RR follows a changed premise and B.5 coordinates a changed inquiry.
 
-Stop when the contribution suffices. Otherwise identify what remains: a source explanation, missing operation, changed model, competing theoretical account or newly worthwhile question. B.5.RR follows the effect of a changed premise; B.5 coordinates a changed inquiry.
-
-Use this result to choose the next learning or work contribution. When the work requires one participant to apply or alter the method independently, that capability needs its performed use under the relevant conditions. A supplied answer can serve work that does not require that independence.
+To credit someone with an adaptation, find where the new operation entered the construction. What did the tool already supply? Who selected the change and who used it? Judge independent capability from what that participant did under the relevant conditions.
 

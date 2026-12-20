@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.PO.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
-line_start: 77257
-line_end: 77440
+line_start: 76729
+line_end: 76951
 dependencies:
   - "A.18"
   - "A.19"
@@ -38,7 +38,7 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-**Use this when** you must decide what follows from “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. If the claim compares positions, choose two things whose comparison matters to the decision. Say what it would mean for the first to be above the second, then test the comparison in both directions (§4.1). For a new set of precedence rules, find which old rejections still hold (§4.2.2). If the question is how a change at one scale affects another, trace that connection (C.39.SA:4.1). For a method applied at different sizes or a physical law under rescaling, see §4.4. A known rule may already settle the question.
+**Use this when** a conclusion depends on “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. Try a consequential pair in both directions (§4.1). Which cases can we omit (§4.2.1)? Which sequences remain impossible (§4.2.2)? Can we issue one grade (§4.2.3)? Which checks must we repeat (§4.2.4)? Trace an effect across scales with C.39.SA §4.1. For a method applied at different sizes or a physical law under rescaling see §4.4. Use an adequate known rule directly.
 
 ### C.29.PO:1 - Problem frame
 
@@ -103,6 +103,43 @@ For each process, follow paths **before** omitting unshared events. Keep a pair 
 **After a withdrawal**, remove the named rule and trace the surviving paths again (A.6.3.NAR §4.3.1). A fixed full sequence must meet every remaining rule (C.29.1 §4.4.2). For an order of shared events, one failed placement of a local event leaves other placements to consider. The path test settles whether any works.
 
 **Cost.** From each of the `h` shared events visit each reachable event once, marking it to avoid repeats. On adjacency lists with `n` events and `m` links, this takes `O(h(n + m))` time per process for `h ≥ 1`. There can be `h!` possible orders to try by listing them. Durations, shared equipment and what a participant can know in time need their own checks.
+
+##### C.29.PO:4.2.3 - Can several decisions use thresholds on one scale?
+
+*Which cases pass each test? What else must pass with it? Can I find an exception each way? Which tests can share a scale? After a change can I still read the answer from the old grade?*
+
+A recipient wants to answer each of finitely many yes or no questions by checking whether **one grade reaches a specified level**. Fix a common domain of possible cases and the meaning of each test. Keep an unknown result open (A.19 §5.1.8).
+
+**One scale can be built exactly when the passing sets are nested.** Of two thresholds the higher admits only cases that meet the lower. Conversely, arrange a finite list of tests from weakest to strongest, putting equivalent tests together. A case passes an initial segment. Report the strongest group reached, with a level below the first for none. Each group now has its threshold. This order concerns success on these tests. A change in which cases can arise can break an implication.
+
+For example, two grades of qualification may both require inspection skills. One adds electrical testing and the other leak testing. Find a crew meeting only the first qualification and another meeting only the second. Each would have to rank above the other. A list of crews sorted by total skills cannot repair this.
+
+**Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
+
+**How many scales if we can design them afresh?** Suppose each test must use one threshold on one scale. Group equivalent tests. Put the weaker group below the stronger whenever passing the stronger guarantees passing the weaker. Partition the groups into chains. Each chain gives one scale by the construction above. Every valid assignment gives such a partition. Often a partition into *k* chains and *k* mutually incomparable groups already prove the minimum.
+
+For a larger calculation with *n* groups and established implications, make a left and a right copy of each group. Link each left copy to the right copy of **every** strictly stronger group, including indirect comparisons. Select as many links as possible with no shared endpoint (maximum bipartite matching). With *m* selected links, the minimum is `n − m`. Read each link as “next in the chain”. Each group has at most one predecessor and one successor, and strict increase precludes cycles. Each link saves one chain. Conversely, the consecutive pairs of any partition give a matching.
+
+To enlarge a matching, start at all unused left copies. Follow unused links to the right and selected links back. If you reach an unused right copy, swap selected and unused links along that simple path and repeat. Otherwise stop. A larger matching would give such a path, since after removing shared links the two matchings form alternating cycles and paths and some path must have an extra link from the larger one. With *e* links, at most *n* successful searches and one final search cost `O((n + 1)(n + e))` with adjacency lists. Include the work of establishing the implications. If some are unknown, chains made from proved links still give an upper bound. Count scales separately from the cost of obtaining the grades.
+
+##### C.29.PO:4.2.4 - Which requirements do I still have to check?
+
+A supplier reported which sets of requirements a proposal met. You want to change the sets. Work on one unchanged proposal. A set passes exactly when **all** its properties hold. A reported failure means at least one fails. A skipped check gives neither result.
+
+On a finite list draw arrows from each property to those it requires. Mark any forbidden combinations as sets that cannot hold in full. For the claims of possibility below, establish that these are the only restrictions.
+
+1. Collect any properties required throughout the domain and the properties of every passed set. Follow the arrows until nothing more follows. Call the result *L*. Add every failed set to the forbidden combinations. If *L* contains a forbidden combination, revisit the reports or assumptions. Otherwise *L* itself is possible.
+2. If *L* contains all the new requirements *Q*, they pass. Otherwise add *Q* to *L* and follow the arrows again, giving *H*. If *H* contains a forbidden combination, the proposal fails *Q*. Every passing case would need all of *H*. Otherwise *H* passes and *L* fails. Even partial constraints can prove a pass or failure on consistent evidence. To claim disagreement check that both cases can occur.
+3. **When both answers remain possible**, suppose we can read individual properties reliably on the unchanged proposal. Group those implying one another along paths. In *H* outside *L*, keep the strongest groups, those no other such group implies. For short lists, trace paths from each property. Can you check one member of each retained group in the same investigation? Any failure rules out *Q*. Success throughout supplies *Q* by implication (§4.2.1).
+4. **Why this many?** From *H* remove any one retained group. All arrows and earlier reports still hold. Removal cannot introduce a forbidden combination. Each retained group contains a member of *Q*. Otherwise a path from a stronger group would have supplied it. Only a check inside that group distinguishes the two cases. On *H* you therefore need every retained group. If no member of one group is accessible, individual checks cannot guarantee a decision.
+
+For example, a package specifies units but failed a review requiring units, code and a derivation. It might lack either or both of the last two. Finding the derivation in this package rules out code here. A separate repository might still hold it.
+
+For a fresh review, suppose a derivation must include a stated predicate. You need both and runnable code. If all combinations consistent with that implication can occur, check the derivation and the code. No check of the predicate alone can replace either.
+
+To build the order in §4.2.3, use the common domain **before** applying reports specific to one proposal. Start from the universal facts and one test's requirements. Follow the arrows. If you reach a forbidden combination the test cannot pass, so it implies every test. Otherwise the marks show exactly which tests it implies. On adjacency lists a traversal and a scan of the requirements and prohibitions take time linear in their listed size. Repeat for each test, allowing room for the resulting table.
+
+With a rule “A and B together imply C”, mark C when both premises hold and continue until nothing changes. Steps 1–2 still work. The count in steps 3–4 needs single-premise arrows. For other dependencies return to C.29.1 §4.4.
 
 #### C.29.PO:4.3 - Name the comparison in the reader’s language
 
@@ -183,7 +220,7 @@ Lists and diagrams tend to suggest a vertical ranking. A declared preference for
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can the reader say what x ⪯ y means for the two things in question and check that this relation has the claimed order properties? Can they distinguish a pair known to be incomparable from a comparison still open? If the conclusion is used at another scale or for another decision, what makes it hold there? For a transferred precedence check, could the reader construct a sequence that one process permits and the other excludes, or show why none exists in the claimed direction?
+Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. In §4.2.4, show two possible cases that only a check within the required group can separate.
 
 ### C.29.PO:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -210,6 +247,8 @@ Order theory supplies the pairwise laws and the distinction between maximal and 
 In OSI the model distinguishes the layer, the entities within it and the service across its boundary. An actual interface can have several lower interfaces. In N-tier design logical layers and physical deployment tiers can be allocated separately. These practices inform §4.3.1’s distinction between naming an arrangement, assigning a member and following a relation across arrangements. [ITU-T X.200, §5.2](https://www.itu.int/rec/T-REC-X.200-199407-I/en) · [IETF RFC 8343](https://www.rfc-editor.org/rfc/rfc8343.html) · [Azure N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
 
 [Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of requirements. A recorded trace alone cannot establish those requirements.
+
+[Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
 
 ### C.29.PO:12 - Relations
 

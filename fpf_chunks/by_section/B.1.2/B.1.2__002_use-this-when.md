@@ -6,12 +6,12 @@ section_id: "B.1.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:0 — Use This When"
-line_start: 44771
-line_end: 44798
+line_start: 44348
+line_end: 44367
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,21 +40,13 @@ keywords:
 
 ### B.1.2:0 - Use This When
 
-Use this pattern when deciding what belongs to a system, where its boundary lies or what an assembly can do requires several independently grounded claims about the same whole: its part-whole relations, delimitation, boundary crossings, functions and their bearers, or characteristics of the whole. The entity may already be recognized under `U.System` or still be under evaluation through A.1.
+Use this pattern when you need several relations to decide what belongs to a system, where its boundary lies or what the assembly can do. Use A.1 if the machine, building or organization still needs recognition as a `U.System`.
 
-Typical moments:
+**First useful move.** Start from the decision and the system or proposed assembly it concerns. Follow its use outward when the enclosing arrangement can change that decision, and inward when two possible internal arrangements give different answers. For example, could a change in who selects what a supplier delivers change what the receiving team can guarantee, even with the same equipment and staff?
 
-- a machine, building asset, or organization is proposed as a whole assembled from identified constituents;
-- a characteristic of the system as a whole is to be rolled up from constituent characteristics;
-- a supply, signal, measurement, control, source, publication, evidence, or transformation relation is being mistaken for a part relation;
-- a functional element must be distinguished from and allocated to physical, organizational, software, or operational bearers;
-- a named decision needs one recoverable view of the system boundary, crossings, and compatibility choices without turning that view into the system.
+**What goes wrong if missed.** A reader may infer components from placement in a diagram, treat a function as a physical part or attribute the supplier's contribution to the team.
 
-**First useful move.** Start from the receiving decision and the system or proposed assembly it concerns. Follow its use outward when the enclosing arrangement can change that decision, and inward when two admissible internal arrangements give different answers. Identify the whole's A.1 recognition status when systemhood matters to the claim. For each claim, use the applicable subject pattern to recover its result or identify the missing defining rule or information. Then ask whether considering the results' joint organization changes the decision.
-
-**What goes wrong if missed.** A reader may infer components and containment from placement in a diagram, treat a functional element as a physical part, or mistake an external transformation or measurement relation for parthood. A coordination record then appears to establish facts that each need grounds.
-
-**What this buys.** The practitioner can decide which constituents form the assembly, which relationships cross its boundary and which conclusions about the whole their combination supports.
+**What this buys.** Decide which constituents form the assembly, which relations cross its boundary and which conclusions about the whole their combination supports.
 
 **Not this pattern when.**
 

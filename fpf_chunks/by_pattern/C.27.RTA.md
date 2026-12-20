@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.RTA.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
-line_start: 73194
-line_end: 73380
+line_start: 72490
+line_end: 72678
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -114,6 +114,8 @@ For your own earlier reasoning, first ask which question you are answering. To e
 **When is action still useful?** Find the latest opportunities to produce the effect. When does the participant have to commit to one alternative? Work common to several alternatives may start before the choice. A reservation or an instruction can also rule out an alternative before work starts. Allow for preparation, execution, transmission, uptake and the response of the system. Subtract durations along a single sequence only where the steps really have to follow one another. For work that can overlap, share a resource or recur, trace the actual dependencies and feasible combinations (A.22.CGUS). There can be several separate opportunities. Establish whether acting at the boundary still works.
 
 **What must I distinguish by then?** For a guarantee, start with the evidence the participant can still use at a choice (§4.3). Can the participant make one choice in time that works for **all the cases still indistinguishable to them** and leaves a way to finish? After that choice, repeat the inquiry for every possible next observation, including no report where that is possible. Keep the effects of earlier choices on what can be observed. Check that the participant can find and apply the rule in time (C.43:4.2). Planning separately for each completed history can give them advance knowledge of the outcome.
+
+**How far must I look ahead?** For a bounded job, work back from acceptable finishes. Keep a choice if every observation it can leave permits a continuation already secured. Reuse the result for an earlier history only where the same choices, resources, local observations and future possibilities apply. If information is lost, check a common continuation for the cases now indistinguishable. For a continuing service, establish an initial condition and show how one service cycle preserves it under the admitted arrivals. Can an individual job still wait forever? To promise completion, also bound its wait or show how a remaining count must decrease (C.43:4.2).
 
 **If you cannot find a way, check feasibility and access separately.** Suppose you knew in advance which case would occur. Keep the actual means, authority and durations. If even then the action would come too late, change the means, timing or intended effect. A plan for each known case establishes only that much. Restore the limits on what each participant can know.
 

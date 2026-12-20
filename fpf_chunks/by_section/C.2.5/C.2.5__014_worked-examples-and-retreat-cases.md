@@ -6,12 +6,12 @@ section_id: "C.2.5:13"
 section_title: "Worked Examples and Retreat Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__014_worked-examples-and-retreat-cases.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:13 — Worked Examples and Retreat Cases"
-line_start: 58391
-line_end: 58403
+line_start: 57651
+line_end: 57665
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -41,8 +41,10 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
+Tonight’s duty order names Mira as the recipient of timeout alerts. The shift supervisor alone may amend the order on evidence of a roster change. This fixes the recipient under a guard (CD4). The choice of investigation can remain Mira’s. To establish delivery check the channel and what the dispatcher actually did (A.15 §4).
 
 #### C.2.5:13.3 - Reopen case
-The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
+A corrected roster shows Mira off duty. Only the North and West crews cover the site. Does that change the order? Here the correction gives the shift supervisor grounds to amend it. Only that supervisor can do so. Until then the assignment can stand even if Mira cannot be reached. Who will see the correction and reach the supervisor while the alert can still be acted on?
+
+Suppose the supervisor withdraws Mira’s assignment and leaves the choice open between those two eligible crews. Revise the published assignment under A.16.2. The newly restricted field supports CD2. The guard on changing the order still applies. If a different order assigned alerts automatically by roster, recover that rule and the inputs the dispatcher used.
 

@@ -6,12 +6,12 @@ section_id: "B.5.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:5 — Archetypal Grounding"
-line_start: 52751
-line_end: 52762
+line_start: 52134
+line_end: 52151
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -23,11 +23,17 @@ keywords:
 
 ### B.5.MR:5 - Archetypal Grounding
 
-A project commissions a temperature recorder for one installation. The earlier specification permits records at whole-minute intervals of one or two minutes. The new specification permits only one-minute intervals and preserves the units, clock and operating conditions. A one-minute record is still eligible. A two-minute record is excluded. For the inquiry about permitted sampling intervals, this is strict refinement. If the recipient asks only whether every hour contains a reading, both specifications give the same answer. Whether the installed recorder met its specification last night requires observations of that recorder.
+A temperature recorder specification allows a reading every one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
 
-Suppose a receiving comparison needs to know whether each recorder specification ensures at least one reading in every hour, without deciding between one-minute and two-minute intervals. We can use the earlier recorder specification as an abstraction of the one-minute specification for this comparison because every completion of the latter satisfies the former and both permit a completion. The abstract specification retains the hourly conclusion over all its permitted intervals. It no longer entails that the interval is one minute. For an inquiry that distinguishes the intervals this is strict abstraction. For the hourly inquiry the answers remain equivalent.
+Two recorders must use the same interval. Specifying their ranges independently retains (1,1) and (2,2) and adds (1,2) and (2,1). This strict abstraction preserves hourly coverage but loses agreement. To guarantee agreement, retain the shared setting and leave its value open.
 
-Now consider two recorders required to use the same interval, either one or two minutes. Describing each by its allowed intervals and allowing the settings to vary independently admits the former pairs (1,1) and (2,2), as well as (1,2) and (2,1). For the inquiry about permitted pairs this is a strict abstraction. Each recorder still supplies an hourly reading under either setting. If the recipient must also be sure the intervals match, retain the common setting while leaving its value open. Both comparisons concern the same two recorders. The difference lies in what the models permit.
+**Now design a reporting method.** A supplier offers periodic recorders with intervals `p ∈ {2,3,4}` minutes. Specify which to accept and set one fixed report interval q of one to six whole minutes. Readings and reports start together at time zero. Each report must coincide with a reading. We can skip readings.
+
+The first report after time zero requires q to be a multiple of p. This also suffices for every repeat. The shortest common interval for all three would be 12. How much choice can we leave the supplier? With q = 4 we retain {2,4}, and with q = 6 we retain {2,3}. These are all the maximal ranges. No permitted q is divisible by both 3 and 4. Any range missing either fits inside one of the two.
+
+Suppose the scheduling tool offers only multiples of three minutes. It can still produce the second design. To keep both 2 and 4, only q = 4 would work. To recover that option, find where the three-minute rule entered generation and who can change it. Selecting again from the same output cannot give you q = 4.
+
+Instead suppose the tool offers only 3 and 4. Now {3}, previously contained in {2,3}, is maximal alongside {2,4}. Retaining only the old maximal ranges and dropping the one we lost would hide this way to accept a three-minute recorder.
 
 A work method screens requests under a criterion and then refers unresolved ones for a second judgement. A local revision adds a deadline to the referral while preserving the screening rule. A referral after the deadline was admissible under the earlier timing rule and now falls outside the local prescription. A second revision silently accepts some requests previously requiring referral. Compare that changed decision with the original rule before relying on it. An excellent record of one compliant case cannot settle the claim for the newly admitted cases.
 

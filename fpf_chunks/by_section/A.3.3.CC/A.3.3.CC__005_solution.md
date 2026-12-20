@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:4 — Solution"
-line_start: 13627
-line_end: 13706
+line_start: 13646
+line_end: 13727
 dependencies:
   - "A.17"
   - "A.18"
@@ -71,9 +71,11 @@ When replacing one representation with another, reconstruct the participant valu
 
 A designer can describe a configuration more precisely than the operator can observe it. Before choosing what to measure, ask what the operator must be able to decide. To find an action that will work, the operator may need only part of what you used to describe the configuration.
 
-**What could the operator actually see?** Start with one configuration. Which combinations of readings could reach the operator together by the time of the choice? Make one row for each possible combination with that configuration. Each row describes one case. Include a missing reading where a device can fall silent. Before combining separate lists of readings, establish which combinations can actually occur. For example, can two devices fall silent together? Repeat for the other configurations. Record what else the operator will know in each case.
+**What could the operator actually see?** Start with one configuration. Which combinations of readings could reach the operator together by the time of the choice? For a small explicit table, make one row for each possible combination with that configuration. Each row describes one case. Include a missing reading where a device can fall silent. Before combining separate lists of readings, establish which combinations can actually occur. For example, can two devices fall silent together? Repeat for the other configurations. Record what else the operator will know in each case.
 
 **Test the proposed observations.** Group the rows by the readings you propose to supply and what else the operator will know at the choice. For each case, find which actions would achieve the required result in time. In each group look for an action common to every case. If each group has one, choose one such action per group (C.43 §4.2). This test assumes one choice, freedom to assign a response separately to each group and enough time to carry it out.
+
+**What if the readings vary continuously?** Start with a proposed response rule that the operator can carry out. Could a reachable reading lead it to choose an action that fails in some compatible configuration? A bound on the effect throughout a range of readings can settle that range at once (B.5.MPC:5.1). An actual counterexample defeats this rule. To exclude any response at one reading, rule out every available action there. For the full guarantee, check how the rule covers boundaries and missing signals.
 
 **Why keep several cases for one configuration?** Different readings can put it in different groups. The operator can respond differently to each reading. Joining groups just because they share a possible configuration can hide a working rule. Conversely, treating all the readings possible in one configuration as if they arrived together can credit the operator with information that no single observation supplies.
 

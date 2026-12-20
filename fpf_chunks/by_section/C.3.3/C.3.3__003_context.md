@@ -6,12 +6,12 @@ section_id: "C.3.3:2"
 section_title: "Context"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__003_context.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:2 — Context"
-line_start: 60114
-line_end: 60117
+line_start: 59395
+line_end: 59398
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -25,5 +25,5 @@ keywords:
 
 ### C.3.3:2 - Context
 
-Different sources or practices may use the same kind, or different kinds may coexist inside one source. Names, source labels, compatible schemes, and matching current extensions decide neither. First compare the candidate domains and membership distinctions under C.3.1. Same-kind reuse needs no bridge. Distinct-kind reuse may need a `KindBridge` when its correspondence predicate can be established. F.9 is additional only when distinct local senses and their bounded use are current.
+One source can use different kinds, several sources the same kind. Names, compatible schemes and even identical current extensions leave kind identity open.
 

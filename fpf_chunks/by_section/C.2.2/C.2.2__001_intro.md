@@ -6,12 +6,12 @@ section_id: "C.2.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__001_intro.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:intro — Intro"
-line_start: 56862
-line_end: 56868
+line_start: 56196
+line_end: 56202
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -49,7 +49,7 @@ keywords:
 
 ## C.2.2 - Reliability R in the F–G–R triad
 
-> Reliability (R) concerns the warrant for one typed claim under an explicit claim scope (G). Keep the support useful and its limitations visible. A numerical R needs a receiving model for its meaning, scale, inputs, and dependencies; no universal fold is supplied. On reuse, name the actual relation and apply only its warranted loss to **R**, not to F or G.
+> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). For example, two reports each give a 90% pass rate on the same lot. How many units passed both tests? Section 4.3 shows what the separate reports settle and which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
 
 > **Type:** Architectural (A)
 > **Status:** Stable

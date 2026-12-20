@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:9 — Consequences"
-line_start: 46367
-line_end: 46372
+line_start: 45965
+line_end: 45970
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -26,5 +26,5 @@ keywords:
 
 Useful replacements can be adopted where they work without silently breaking other wholes. An incompatibility can also expose a better architecture: different variants, an explicit interface or a changed combination.
 
-The method requires knowledge of receiving uses. Its cost grows with meaningful differences among them, not necessarily with the number of documents or callers. A common argument may cover differing conditions and contributions when its bounds establish each required result.
+Cost depends on which uses differ. One argument can cover many uses if its bounds establish each required result.
 

@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__011_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:9 — Consequences"
-line_start: 42795
-line_end: 42811
+line_start: 42446
+line_end: 42453
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,18 +38,9 @@ keywords:
 
 ### A.19.SelectorMechanism:9 - Consequences
 
-**Benefits**
+Teams can retain incomparable candidates, inspect the effects of weights and thresholds and introduce new method families through declared specializations. For replay of the old choice, recover the original rule and its basis (§4.1). Existing descriptions may suffice.
 
-* Preserves incomparable candidates when the criteria require them.
-* Makes thresholds, weights and scalarization choices inspectable; correct selection still depends on applying the admitted criteria to the justified inputs.
-* Supports replay through application bindings and the relations that the receiving use consumes.
-* Supports evolvability: new method families and selection styles can be wired without changing the kernel signature.
-
-**Costs and trade-offs**
-
-* Selected-set results can require downstream handling when a single decision is needed.
-* Evidence discipline increases early `degrade` or `abstain` until criteria and evidence policies are explicit.
-* Teams must make the selection criteria recoverable; existing descriptions may already suffice.
+A selected set can leave the decision maker with several options. Incomplete evidence or unclear policy may delay selection or restrict its use.
 
 ---
 

@@ -6,12 +6,12 @@ section_id: "A.15.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:5 — Archetypal Grounding"
-line_start: 35563
-line_end: 35590
+line_start: 35574
+line_end: 35601
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -45,7 +45,7 @@ The recipient recovers the price comparison method and the condition for the cre
 
 With the other selection conditions unchanged, B is now the cheaper option. If another criterion would change the selection, price alone would not settle it.
 
-The handoff did not justify accepting the old choice or rerunning every part of the procurement study. Recovering one condition identified the reasoning that needed revision.
+Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint.
 
 #### A.15.10:5.3 - An ordinary pause needs no checkpoint
 

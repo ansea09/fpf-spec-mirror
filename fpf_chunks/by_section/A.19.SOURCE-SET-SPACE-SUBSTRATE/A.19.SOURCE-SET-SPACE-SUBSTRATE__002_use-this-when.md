@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:0 — Use this when"
-line_start: 38748
-line_end: 38790
+line_start: 38766
+line_end: 38792
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -59,25 +59,9 @@ Not this pattern when:
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:0.1 - What goes wrong if missed
 
-If this pattern is missed, authors usually collapse several different things into one vague "space" or one vague "projection":
-
-- the declared source set disappears behind bare words such as `front`, `archive`, `palette`, or `portfolio`;
-- `SearchSpaceRef` and `OutcomeSpaceRef` never become explicit, or `SpaceRefRelationKind` never becomes explicit, so one line hides whether search and outcome use one declared space twice or two different declared spaces;
-- `DescriptorMapRef` or `DistanceDefRef` gets mistaken for the space itself rather than one representation or metric qualifier;
-- publication metadata in `G.5` or `G.10` starts standing in for substrate semantics;
-- and distortion, uncertainty, or error is either hidden or treated as if every non-trivial case were only one bridge-loss story.
-
-The result looks tidy, but the reader cannot tell what is being searched, what is being evaluated, what is only being published, and where uncertainty enters.
+A published front can hide which candidates were examined. A descriptor or distance can tell you how two candidates compare without telling you which changes could produce one from the other. A learned map can add uncertainty even when both uses refer to the same space.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:0.2 - What this buys
 
-This pattern buys one conservative but expressive substrate declaration:
-
-- the source set stays visible;
-- the search-side and outcome-side references over `A.19` spaces stay distinct;
-- the relation between those refs becomes inspectable instead of being hidden in one overloaded noun or verb;
-- heavier qualifier refs remain available without being forced into every case;
-- and interpretive-view or publication neighbors can reuse the substrate without changing what it means.
-
-The practical payoff: readers can tell what the line is acting on, what relation between the two space refs it assumes, what kind of qualification they must keep in view, and which neighboring pattern governs the next use or action if that requirement grows.
+Readers can recover the source set, both space uses and the limits of the mapping. They can tell which conclusions survive a change of presentation and which require another assessment.
 

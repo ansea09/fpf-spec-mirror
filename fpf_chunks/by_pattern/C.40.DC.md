@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 96820
-line_end: 97074
+line_start: 96747
+line_end: 97001
 dependencies:
   - "A.3.1"
   - "A.3.2"

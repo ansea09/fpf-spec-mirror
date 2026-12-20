@@ -6,12 +6,12 @@ section_id: "B.5.EA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:1 — Problem frame"
-line_start: 50414
-line_end: 50421
+line_start: 49812
+line_end: 49819
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -23,9 +23,9 @@ keywords:
 
 ### B.5.EA:1 - Problem frame
 
-Use this pattern when a participant recognizes something consequential in their experience but cannot yet express what it is. A familiar phrase keeps replacing the point they are trying to make. The participant can return to an episode, an impression of the work or a partly expressed concern; a colleague needs a contribution they can understand and use.
+Use this pattern when a familiar phrase keeps replacing the point you are trying to make about your experience. You can return to an episode, an impression of the work or a partly expressed concern.
 
-The result is a provisional distinction, relation or question with enough explanation to continue the work. The method can be used alone or with a listener. A listener, including an AI assistant, needs access to the participant's corrections; generating a fluent account cannot supply those corrections.
+Work alone or with a listener towards a distinction, relation or question you can use and correct. A listener, including an AI assistant, needs access to your corrections.
 
 Use an adequate answer. If the relevant contrast is expressible and a model is needed, B.5.FM can develop it. If you understand an available concept but cannot yet connect it to the situation, B.5.4 helps construct that correspondence. Articulation is useful while it can reveal a consequential part of the question.
 

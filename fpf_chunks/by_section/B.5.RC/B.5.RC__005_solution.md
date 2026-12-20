@@ -6,12 +6,12 @@ section_id: "B.5.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:4 — Solution"
-line_start: 51624
-line_end: 51697
+line_start: 51015
+line_end: 51088
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -24,7 +24,7 @@ keywords:
 
 ### B.5.RC:4 - Solution
 
-Recover the construction in two connected directions: from the required result toward its prerequisites, then from the available inputs toward a result. Keep the needed property in view throughout. The following actions form an order; return to an earlier action when a missing condition changes the construction.
+Work backward from the required result to its prerequisites, then forward from the available inputs. Keep the needed property in view. Return to an earlier operation when a missing condition changes the construction.
 
 #### B.5.RC:4.1 - Fix the result and starting situation
 
@@ -66,20 +66,20 @@ Begin with the available inputs. Apply an operation when its prerequisites and c
 
 If the construction uses a notation you can read but cannot operate with, use A.6.3.RT to prepare a usable expression under its rules. If interpreting the notation remains the difficulty, obtain that missing preparation. A more legible expression helps only when it preserves the relation required by the operation.
 
-If the source guarantees that a suitable object exists, does it also give you a way to obtain one? If you already have a result that meets the present need, use it. When you must be able to repeat the construction, look for a choice hidden in the example. Could the operation have produced something else?
-
-Retain the difference between the construction being described and the trial. One successful trial can reveal the method and expose a gap. A claim about a whole class of inputs additionally needs the argument or other subject support appropriate to that claim.
+If the source guarantees existence, can you obtain a suitable object? Use one you already have if it meets today's need. To repeat the construction, look for a choice hidden in the example. Your own successful trial shows one way the author could have proceeded. For a whole class of inputs, recover what makes the construction work across the class.
 
 ##### B.5.RC:4.4.1 - Who gets to choose the result of an operation?
 
-Try replacing the result in the example with another one the operation allows on the same input. Where would your construction first fail? If the performer can select the result, recover how to make that selection. If a service can return either result, the performer may be able to reject the unsuitable one and still have no way to get the other. Could every retry return the same answer?
+Substitute another result allowed on the **same input**. Where would the construction first fail? If you can select the result, recover how. If a service can return either, you may be able to reject one without ever getting the other. Every retry could return the same answer.
 
-**When you need a guarantee**, start with a request you can actually make. Establish that the service will answer in time or show how to finish even if it does not. Can you use every answer it may give to that request (C.39.SA §4.3)? If one would defeat the construction, work back from that answer in two directions.
+For a guarantee, start with a request you may make. Establish timely delivery or show how to finish without it. Can you use every permitted answer (C.39.SA §4.3)?
 
-* **Before asking**, what makes that answer permissible? Find the part of your request that lets the supplier offer it. How would you have to change that part to rule out this answer and others that fail for the same reason? Check that you may make the new request, that it still has a solution and that every remaining answer works for the original task.
-* **After receiving the answer**, what property does it still have? What operation could use that property to produce what you need? Try the operation on the other answers too. If you would act differently, how would you tell when to do so? Try using just what reaches the performer. To find what to keep from the original input, imagine you have finished. What could you recover from the required result that the performer could have lost along the way? Can you put that information back, and would it suffice together with the reply?
+* **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task.
+* **After receiving**, what does even an unsuitable answer give you? Look for an operation that preserves the required properties while changing the choice the service made. Can you reach a suitable result from **each** possible starting point? To find what else to keep, work backward from the completed construction. What could you recover from it that the service may discard?
 
-You can change both the request and how you use the reply. To find a gap, look for different jobs that could reach the performer with the same information. A procedure using only that information must work for the whole group. If it cannot, ask where someone can still distinguish the jobs and use that distinction in time (C.39 §4.3.4). If you devised the request or conversion yourself, distinguish it from what the source supplied. Establish why it works under the allowed operations. If the job permits occasional failure, assess the proposed procedure against that allowance.
+You can change both request and conversion. Try changing the original input while keeping everything the recipient sees the same. Would one continuation still work throughout the group (C.39 §4.3.4)? If a change swaps the required answers, look for a distinction you could save **before** the reply that lets the recipient undo the swap (§5.1). Check sufficiency by constructing the result.
+
+Separate any operation you devised from what the description supplied. Did the request prescribe this reply or did the supplier select it? Recover the actual request, available alternatives, selection rule and evidence of the choice (A.3.1.MR §4.2.1). Then follow the reply into the operation that used it. If the job permits occasional failure, assess the proposed procedure against that allowance.
 
 #### B.5.RC:4.5 - Establish the property and continue
 

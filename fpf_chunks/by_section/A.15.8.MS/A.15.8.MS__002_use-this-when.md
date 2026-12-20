@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__002_use-this-when.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:0 — Use This When"
-line_start: 34875
-line_end: 34897
+line_start: 34896
+line_end: 34918
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -22,9 +22,9 @@ keywords:
 
 ### A.15.8.MS:0 - Use This When
 
-Use this pattern to design or repair how named users obtain and apply Method material. Work out which tasks require them to find the current edition, distinguish status, compare alternatives, tailor a branch, use a tool or automation, give feedback, or stop at a boundary. A named user may be human, automated, biological, organizational, computational, or mixed; performance, capability, permission, and authority require their own facts. Begin with the work that needs support, including a future task. Identify who must obtain or use which Method material from the result they owe. A failure in current use can expose a dependency that the design must address.
+Design or repair how users obtain and apply Method material. From the result each user owes, identify what they must find, distinguish, compare or tailor. Will they need the current edition, a tool or automation, feedback or a stop rule? Include future tasks. A failure in use can expose a missing dependency. Users may be people, organizations, deployed services, other biological or computational Systems, or combinations. Establish performance, capability, permission and authority separately.
 
-The first useful result identifies the bounded tasks and any gaps that affect their use: the named users and actions, material or aids, receiving Work or decisions where applicable, criteria, evidence status, and required relations or conditions. Include time qualifications and stops when they change the task or its admissible result. Use task rows when they help comparison or later reliance; an ordinary answer can be sufficient. Keep distinct task and Work identities. A small manual arrangement can be enough; a curated Method Base is added only when its collection and current-edition discipline change a named task.
+For each task, say who needs what for which action or decision, by when and under which conditions. What would count as success or require a stop? What does the evidence establish and what is missing? Keep a task distinct from the Work that performs it. Use rows for comparison or later reliance when helpful. A manual arrangement may suffice. Add a curated Method Base only if maintaining the collection and current editions changes a named task.
 
 “Method Base and enactment-support arrangement” is a Plain practice name for the separately identified Method or candidate accounts, descriptions, representations, collections, editions, Systems, relations, assignments, permissions, authority, capabilities, constraints, user Work, and results configured for the named uses. It is not one FPF technical kind and does not make a repository, interface, provider, tool, prompt, or proposed organization a Method, actor, authority, capability, Work occurrence, or selected `U.Structure`.
 

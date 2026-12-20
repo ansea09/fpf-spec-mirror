@@ -6,12 +6,12 @@ section_id: "B.5.4:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__010_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:9 — Consequences"
-line_start: 54702
-line_end: 54707
+line_start: 54070
+line_end: 54073
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -22,7 +22,5 @@ keywords:
 
 ### B.5.4:9 - Consequences
 
-The practitioner obtains an interpretation they can use and revise. A mismatch becomes a question about an object, relation, condition or domain account. A later calculation receives identified quantities; a model receives interpretable elements; further inquiry receives a next question or observation to pursue.
-
-The cost is constructing and examining the correspondence. This work can be small when the relations are clear.
+The practitioner obtains an interpretation they can use and revise. A calculation receives identified quantities, a model receives interpretable elements and further inquiry receives a next question. The cost is constructing and examining the correspondence.
 

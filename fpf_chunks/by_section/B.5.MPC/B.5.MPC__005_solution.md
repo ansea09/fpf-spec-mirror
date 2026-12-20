@@ -6,12 +6,12 @@ section_id: "B.5.MPC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__005_solution.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:4 — Solution"
-line_start: 50893
-line_end: 51026
+line_start: 50283
+line_end: 50414
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -69,9 +69,11 @@ Choose mathematical objects and operations that retain the distinctions needed b
 
 Construct the relation that connects the physical rules to the mathematical constraints. Derive a distance per motor increment from wheel circumference and transmission ratio; derive an opposite-colour constraint from the external-contact rule; derive a count invariant from a fixed stock and its permitted transfers. C.29:4.1 supplies the general correspondence-and-return method. When an operation or a compressed representation must preserve a result, use C.29.1 to compare performing the source operation and then transferring its result with transferring the inputs and then performing the receiving operation.
 
-Work the distinction that could defeat the representation. A wheel orientation repeats after one turn; accumulated travel can continue to increase. A graph of opposite-direction contacts answers a different question from a graph in which an edge merely means “these parts are connected.” If two physical cases receive one mathematical representation but require different answers, retain their distinguishing information, restrict the cases or seek a weaker consequence.
+Try to defeat the interpretation. A wheel orientation repeats after one turn while travel accumulates. A graph of opposite-direction contacts answers a different question from one whose edges mean only “connected”. If one representation hides a difference that changes the required answer, retain the difference, restrict the cases or seek a weaker consequence.
 
-Keep the relation available when the question changes. Identify which quantities are given and which must be obtained, then derive the computational direction that serves that question.
+**For a choice of action, several answers may work.** Which commands meet the requirement in every case still possible at decision time? To specify the instrument, reverse the calculation. For each command derive the physical conditions under which it works. Which readings tell you in time that those conditions hold? Start with all cases compatible with the reading (C.16.IR:4.3). When the target arrives, could that too tell you something about the device? Choose a command that works for every case still possible given both and any other evidence available then. Where two command ranges overlap, find **where the instrument can switch** between them. Allow for measurement error on each side. A coarse instrument can suffice if its actual reporting boundaries fall in the right places (§5.1).
+
+When the question changes, keep the relation, identify the new givens and unknowns and derive the computational direction that serves the question.
 
 Under a model `d = v*T` and `v = k*u`, where u is a motor command setting, positive k, u and T permit `T = d/(k*u)` for a duration question or `u = d/(k*T)` for a command question. Obtain k and the range in which the speed model applies from the physical account. The device's word “power” needs its interface meaning; u is not assumed to be physical power in watts. A resulting command outside the supported range returns a realizability question.
 
@@ -135,11 +137,9 @@ AND (sufficient direct consequence OR sufficient interpreted computation)
 → consequence for the physical question
 ~~~
 
-The computational branch additionally depends on a procedure and an adequate realization for any claimed execution. A claim about observed physical behavior adds the observations and measurement relation it consumes. These are different claims and can end the work at different places.
+A computation needs a procedure, an execution needs an adequate realization, and a claim about observed behavior needs observations and a measurement relation. Stop where the question is answered. An adequate upper bound can save the cost of finding an exact optimizer.
 
-Keep a shared premise attached to every contribution that consumes it. Both an analytical calculation and a numerical simulation can depend on the same no-slip assumption. Switching between them does not remove that dependency. Conversely, when an upper bound answers the decision, the exact optimizer need not be obtained.
-
-Enter a result at the place where it is used. Recover its inputs and conditions backward, then continue forward with its consequence. When a missing input blocks one route, compare another sufficient route using the available inputs. Do not combine an output from one route with the assumptions of another without establishing their compatibility.
+Enter a result where it is used. Recover its inputs and conditions backward, then continue forward with its consequence. If an input is missing, try another sufficient route. Check its own assumptions. Both calculation and simulation may depend on the same no-slip premise.
 
 A failed connection can send the inquiry back to its physical account, mathematical construction, notation, procedure, realization or question. Use B.5.MPC.R to locate the incompatibility, construct a sufficient repair and carry it through the affected contributions. If several causes remain compatible with the observations, obtain a discriminating contribution or use a sufficient conditional result.
 
@@ -157,13 +157,11 @@ Stop when the supported result answers the intended use. When development is the
 
 #### B.5.MPC:4.8 - Divide work by the result each contributor must supply
 
-Allocate work around the dependencies above. A contributor can supply a physical account, a mathematical construction, a proof, a computation, a proposed realization or an explanation of the connection. State the question, available inputs, missing result and intended use when obtaining help through A.15.9. Ask for the formulation when the equation has not yet been constructed.
+Allocate work around the dependencies above. Ask for the formulation when the equation itself is missing. State the question, available inputs, needed contribution and intended use (A.15.9). One agent can supply the physical model, proof and computation. Several can share the work if each can get the explanations needed at the point of use.
 
-Retain enough understanding at each receiving point to use and question its input. The receiver of a motion count should be able to identify its unit, the rotation it counts, its sign and its dependence on the motion model. The receiver of a two-colouring result should be able to connect the returned labels or odd-cycle witness to the contact list. The receiver of an occupancy bound should be able to identify the material and procedural conditions that preserve the stock.
+Follow one result into action. Who chose the contact rule, who ran the colouring procedure and which meshes did the designer reconsider because of the returned cycle? Who set the admission rule and what did each attendant do with the cards? Distinguish authority to act, execution and use of the answer.
 
-That understanding can be held by one agent or distributed across contributors with an effective way to obtain a missing explanation. Arrange a capable contributor for each consequential connection. A completed report alone does not establish that this capability is available when a premise changes.
+**What could the developer still change without the supplier?** To use a motion count, recover the unit, sign, counted rotation and applicable model. To adapt it, change the motion requirement and find the first operation the supplier did for you. Try to construct that operation from the retained physical relation. Which observation, skill or right to change the procedure would you have to obtain while you can?
 
-Choose depth from the later work. Using a stable formula may require interpretation and checks at the connection. Changing the formula requires understanding its derivation. Designing a new algorithm or physical theory requires the additional specialist capability.
-
-When assessing a person's preparation, examine their contribution on representative work with the assistance that will be available. Include a change of the requested result or a relevant premise when later work requires that adaptation. Ask the practitioner to recover the retained relation, the new unknown and the dependent physical operation.
+To assess an agent's preparation for that work, use a changed requirement with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation.
 

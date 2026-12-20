@@ -6,12 +6,12 @@ section_id: "C.3.1:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__015_sota-echoing.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:13 — SoTA-Echoing"
-line_start: 59836
-line_end: 59839
+line_start: 59105
+line_end: 59108
 dependencies:
   - "A.1"
   - "A.11"
@@ -44,5 +44,5 @@ keywords:
 
 ### C.3.1:13 - SoTA-Echoing
 
-For a subkind question restricted to a deliberately closed finite domain, account for every admissible case in which a narrower member could fall outside the broader kind. The exhaustive branch in `C.3.1:4.1` can use established membership judgements or records whose coverage and interpretation establish inclusion throughout that domain. Evaluate any unresolved case that could change the conclusion. Requiring criterion entailment beyond that domain would demand a stronger result than this use needs. A non-exhaustive sample leaves unexamined candidates and cannot supply this warrant. Keep the domain and aligned interpretation on the conclusion; recheck it when either changes. An open-domain claim still needs criterion entailment.
+For a closed inventory the exhaustive branch can use records that cover every possible exception (§4.1). [Incremental checking of SQL assertions](https://doi.org/10.1016/j.is.2025.102550) treats changes to stored data. In §5 the rule itself may change. Derive the affected cases from what the change means. A single change to the key may affect an entire plant. An open-domain claim still needs criterion entailment.
 

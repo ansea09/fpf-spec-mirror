@@ -6,12 +6,12 @@ section_id: "B.1.4:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__008_archetypal-grounding-worked-slices.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:5 — Archetypal Grounding (Worked Slices)"
-line_start: 45467
-line_end: 45482
+line_start: 45094
+line_end: 45109
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -44,7 +44,7 @@ keywords:
 
 Any cross-basis conversion or comparison retains its operation rule and loss or uncertainty conditions. Use `C.29` when a separate mathematical correspondence or reliance question remains. If the required compatibility is unestablished, retain separate results or narrow the claim rather than pool them as one supported aggregate.
 
-**Order-dependent calculation.** In this constructed case, start with `x = 1` and combine `f(x) = x + 1` and `g(x) = 2x` by sequential application. Applying f then g gives `g(f(1)) = 4`; applying g then f gives `f(g(1)) = 3`. An OrderSpec permitting both orders does not establish one numerical answer or the independence needed to ignore order. For a unique prediction, establish which order applies or that every permitted order gives the same value on the input in question. In this example the two attainable values establish that the result is at least 3. A trusted observation of the final value can answer a question about an actual run even if its order is unknown. To explain how that value arose, establish the facts on which that explanation depends. If the task needs only the partial-order specification, that specification already answers it.
+**Order-dependent calculation.** For example, start with `x = 1` and combine `f(x) = x + 1` and `g(x) = 2x` by sequential application. Applying f then g gives `g(f(1)) = 4`. Applying g then f gives `f(g(1)) = 3`. An OrderSpec permitting both orders suffices to predict at least 3. Neither one answer nor independence follows. Here an exact reading of the result identifies the order. Now let `g(x) = x + 2`. Both orders give 4. The same reading leaves open which intermediate value occurred.
 
 **Work-interval aggregate.** In this constructed case, independently admitted Work occurrences W1 and W2 occupy `[0,2)` and `[3,5)` hours under one declared clock reference, within window `[0,5)`. For covered time, take the union `[0,2) ∪ [3,5)`: its duration is 4 hours. For elapsed span from first start to last end, take the convex hull `[0,5)`: its duration is 5 hours, including the gap. These are different warranted answers to different questions, following the A.15.1:9.1 Work-interval profile.
 

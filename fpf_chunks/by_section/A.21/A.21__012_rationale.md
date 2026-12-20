@@ -6,12 +6,12 @@ section_id: "A.21:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__012_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:10 — Rationale"
-line_start: 43393
-line_end: 43398
+line_start: 43034
+line_end: 43039
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -34,7 +34,7 @@ keywords:
 
 ### A.21:10 - Rationale
 
-Constraint truth, evidence about that truth, policy application, and bounded action are different claims. The source patterns define the claims and tests; their evaluations establish the check results. A.21 applies one current profile and records the consequence. Keeping those claims separate makes the decision independent of evaluation order and keeps failures useful for repair.
+A.21 combines policy consequences. The source methods establish the findings. Preserving each finding lets a practitioner revisit the action even when the aggregate stays the same (§4.6).
 
 The join lattice defines the aggregate for the complete effective check set. A partial evaluation can determine that value when the remaining possibilities all yield the same join. Applicability, the source results, and authority for the ensuing action have their own grounds.
 

@@ -6,12 +6,12 @@ section_id: "B.1.3:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:5 — Archetypal grounding"
-line_start: 45173
-line_end: 45220
+line_start: 44755
+line_end: 44808
 dependencies:
   - "A.1"
   - "A.10"
@@ -24,6 +24,7 @@ dependencies:
   - "A.7"
   - "B.1"
   - "B.1.1"
+  - "B.1.2"
   - "B.1.4"
   - "B.1.6"
   - "B.2"
@@ -85,4 +86,10 @@ Selecting that target within one replaceable-scheme argument also requires the d
 | Fit | Semantic mappings and their calibration evidence, with a separately warranted receiving use | Interfaces, crossings and compatibility choices under B.1.2:4.3 and their relation rules |
 | Order/time | Argument order; C.2.1 episteme identities and edition relations; A.14 proper temporal restrictions; B.1.4 aggregation of recovered order or temporal relations | A.15.1 for assembly Work and its temporal parts; A.14 for proper phases of enduring carriers; B.1.4 for aggregation of recovered order or temporal relations |
 | Work/cost | Resources spent in synthesis, compilation or validation Work, aggregated under B.1.6 | Resources spent in assembly or operation Work, aggregated under B.1.6 |
+
+**Example of a lost distinction.** In B.1.2 §4.3 a team needs a test at a particular input. Suppose now that two laboratories each report separate tests at 9 and 10. Each record identifies the version, input and result. For this version the developer needs a report on **each input**, from either laboratory. An editor groups the records by laboratory. The recipient now checks for a report from **each laboratory**.
+
+With all four records, or after any one withdrawal, both checks succeed. Suppose both records for 10 are withdrawn. Both laboratories are represented but the developer must recover a result for 10. Withdrawing both records from one laboratory would leave both inputs covered yet fail the recipient's check. Two withdrawals are necessary and sufficient to expose a difference. If withdrawals are by laboratory, either laboratory covers both inputs. The recipient's rule requires both laboratories. Losing one laboratory now separates the accounts in one event.
+
+**Back to the transfer.** Keep the link from record to input when reports must establish input coverage. The recipient can regroup the records even if the publication sorts them by laboratory. If a fresh test is needed, use B.1.2 §4.3 to decide whether the recipient can secure that test. If the test ran, establish separately whose result informed the decision.
 

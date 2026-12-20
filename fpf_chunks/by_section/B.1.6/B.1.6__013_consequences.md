@@ -6,12 +6,12 @@ section_id: "B.1.6:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__013_consequences.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:9 — Consequences"
-line_start: 46833
-line_end: 46838
+line_start: 46400
+line_end: 46403
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,5 @@ keywords:
 
 ### B.1.6:9 - Consequences
 
-This pattern grounds typed resource aggregation in attributed input values, identified accounting subjects, operative rules and the conditions of the receiving use. Measurement, performed Work, aggregation policy/application, result episteme, subject relations and provenance retain their separate grounds whenever claimed or needed.
-
-The cost is establishing the accounting basis. A comparison can then use totals whose value-attribution bases, boundaries and aggregation rules are compatible, within the limits of their evidence.
+The cost is establishing the accounting basis. A comparison can then use totals whose attribution, boundaries and aggregation rules are compatible, within the limits of their evidence.
 

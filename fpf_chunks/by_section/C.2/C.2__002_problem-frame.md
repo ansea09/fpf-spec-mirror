@@ -6,12 +6,12 @@ section_id: "C.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__002_problem-frame.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:1 — Problem Frame"
-line_start: 55214
-line_end: 55217
+line_start: 54564
+line_end: 54567
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,5 +42,5 @@ keywords:
 
 ### C.2:1 - Problem Frame
 
-**`U.System`** (physically embodied and acting) and **`U.Episteme`** (knowledge holon) are two admitted holon kinds. When several accounts bear on one conclusion, use KD-CAL to identify what each account contributes and what connects those contributions. As the primary composition pattern for `U.Episteme`, it lets the reader establish (a) which expression properties an episteme supplies for the receiving use (**F**), (b) where its claim is asserted to apply (**G**), (c) how well that claim is warranted for the receiving use (**R**), and (d) how closely **two** epistemes coincide (**CL**). C.2.1 supplies the constitution test: claim content, one EntityOfConcern, and one effective reference scheme. Grounding, edition, viewpoint, view, representation, publication, form, and carrier remain neighboring objects or relations governed by their respective patterns.
+A **`U.System`** is physically embodied and can act. For example, a controller can switch on a pump. A **`U.Episteme`** is a knowledge holon. It can state the result of a pump test. To assess cooling of the installed assembly, which claims can you bring together? What connects those observations to the conclusion? KD-CAL addresses the composition of the accounts. Establish the physical connections with the relevant system and domain methods (§5).
 

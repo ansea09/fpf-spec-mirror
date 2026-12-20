@@ -6,12 +6,12 @@ section_id: "B.1.4:8.1"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__013_rationale.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:8.1 — Rationale"
-line_start: 45517
-line_end: 45524
+line_start: 45144
+line_end: 45149
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -36,9 +36,7 @@ keywords:
 
 ### B.1.4:8.1 - Rationale
 
-Order-sensitive and temporal aggregation combine already grounded inputs under a selected operation. One continuing carrier may be considered through proper phases; separate Work occurrences or observations may supply intervals for a different temporal aggregate; and an order structure may be the desired result or an input to a further calculation.
+One continuing carrier can supply proper phases (A.14). Separate Work occurrences (A.15.1) or observations can supply intervals without a common carrier. Episteme histories depend on C.2.1 identity and edition relations. Each temporal aggregate needs the corresponding temporal facts (C.27.TA).
 
-Each case keeps its grounds: carrier identity and `PhaseOf` for proper phases, C.2.1 identity and obtaining edition relations for episteme history, A.15.1 for Work, C.27.TA for temporal facts, and the ordered relations, operation and conditions for the aggregate. Resource, transformation, evidence and whole-reidentification claims retain their rules.
-
-Distinguish design-time possible order from run-time history. When both contribute to one use, state the correspondence between their claims; keep one or several accounts according to what that use needs.
+An order structure can be the result or an input to a further calculation. When design-time order and run-time history both matter, establish the correspondence between them. Keep one or several accounts as the use requires.
 

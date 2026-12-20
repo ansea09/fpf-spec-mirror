@@ -6,12 +6,12 @@ section_id: "A.16:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__008_conformance-checklist.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:7 — Conformance checklist"
-line_start: 36728
-line_end: 36746
+line_start: 36757
+line_end: 36775
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -67,8 +67,8 @@ Use this checklist for authoring and review:
 6. Route plurality or selection, endpoint disposition, publication availability, and current-use or retirement claims remain separate.
 7. A multi-route publication is not called a lineage fork. A fork names separate successor identities, losses, and lineage relations.
 8. Reopen, backoff, respecify, and retire say which witnesses remain and which closure, route selection, endpoint use, publication, or current-use claim changes.
-9. Any dated Work and Work-result claim is established separately under its own patterns.
-10. When content passes into a later task or work begins, establish any claimed change of authority, responsibility, permission or commitment on its own grounds. A change names the relation and its own participants, object or action, scope, interval, and any instituting or ending act required by its governing pattern. An unchanged-relation claim requires an applicable negative criterion or complete closure basis.
+9. Establish dated Work and its result separately. When crediting a discovery, distinguish who selected the evidence from who drew the inference (§4.4).
+10. Check each claimed change of authority, responsibility, permission or commitment under §4.5. Claim continuity only with an applicable negative criterion or complete closure basis.
 11. Use `EndpointAdmissionProfile` to decide whether content qualifies as input for the later task. Apply all conditions of the pattern governing that task.
 12. Sufficient local publication content stands alone. A.16.0 opens only at the §4.7 threshold, and E.18 opens only for an independently selected TransformationFlowStructure.
 13. A summarized chain leaves intermediate move identities, endpoint-rule changes, losses, and material status changes reconstructible.

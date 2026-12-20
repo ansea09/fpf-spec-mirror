@@ -6,12 +6,12 @@ section_id: "B.5.TC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__006_archetypal-grounding.md"
-commit_sha: "4d7650afcd350a22dce87d42393b9429ebf96001"
+commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:5 — Archetypal Grounding"
-line_start: 53110
-line_end: 53141
+line_start: 52499
+line_end: 52544
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -47,7 +47,21 @@ The force account gives m q'' = -k q. The variational account uses L(q,v) = m v�
 
 Suppose a computation appears to disagree. Take m = k = a = 1 and use the forward Euler updates q_next = q + h v and v_next = v - h q. From q = 1, v = 0 and h = 0.1, it returns q_next = 1, v_next = -0.1. The energy (q² + v²)/2 rises from 0.5 to 0.505. In fact these updates multiply energy by 1 + h² at each step, whereas the differential equation conserves it.
 
-The discrepancy is produced by the approximation used in the computation. Compare an adequate step size or another numerical method under C.29.2 for the requested horizon and error. If the real oscillator loses energy, examine friction and other physical interactions; that changes the model question. The equality of the two ideal derivations remains available within its premises.
+**Can we preserve the energy exactly and still advance the motion?** Work in exact arithmetic in these units. As h tends to zero, the step must at least reproduce the initial rates of change. Write Q,V for the next position and velocity. Twice the energy change is
+
+`(Q − q)(Q + q) + (V − v)(V + v)`
+
+Make the terms cancel. Use the average of the two velocities instead of just the initial velocity, and likewise for position. Set `Q − q = h(V + v)/2` and `V − v = −h(Q + q)/2`. With `s = h/2`, solving gives
+
+`Q = ((1 − s²)q + 2sv)/(1 + s²)`
+
+`V = ((1 − s²)v − 2sq)/(1 + s²)`
+
+**What if my tool allows only a fixed sequence of additions, subtractions and multiplications?** From q = 1 and v = 0, with h the only variable input, these operations keep both outputs polynomial in h. Exact conservation on an interval would give `Q² + V² = 1` throughout it. If either polynomial varies, the leading coefficient of `Q² + V² − 1` is a sum of positive squares. Such a polynomial cannot vanish on an interval. But constant outputs cannot give the initial rate `dV/dh = −1` at zero required by the equation of motion.
+
+If a supplier gives us the reciprocal of `1 + s²` for each chosen h, those same operations now suffice. To vary h independently we need a way to obtain the new factor. The theories agreed all along. The restriction concerned the construction.
+
+The new step rotates clockwise by `2 arctan(s)`, as the double-angle identities show. For h > 0 this is less than h, since the derivative of arctan is less than one there. After n equal steps the accumulated phase lag is `n(h − 2 arctan(s))`. Check whether that error and the effects of rounding fit the required use (C.29.2). If the real oscillator loses energy, examine friction and other physical interactions. The equality of the two ideal derivations remains available within its premises.
 
 #### B.5.TC:5.3 - Agreement in observation, disagreement under intervention
 
