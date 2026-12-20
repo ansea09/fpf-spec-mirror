@@ -6,12 +6,12 @@ section_id: "C.3.3:7"
 section_title: "Interactions (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__008_interactions-informative.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:7 — Interactions (informative)"
-line_start: 59478
-line_end: 59511
+line_start: 59497
+line_end: 59530
 dependencies:
   - "A.2.6"
   - "A.6.REL"

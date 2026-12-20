@@ -6,12 +6,12 @@ section_id: "C.17:13"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__015_consequences.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:13 — Consequences"
-line_start: 64857
-line_end: 64864
+line_start: 64759
+line_end: 64766
 dependencies:
   - "A.1.1"
   - "A.10"

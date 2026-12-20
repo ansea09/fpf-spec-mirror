@@ -6,12 +6,12 @@ section_id: "C.29.BB:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__011_architectural-rationale.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:10 — Architectural Rationale"
-line_start: 76695
-line_end: 76702
+line_start: 76223
+line_end: 76230
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

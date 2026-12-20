@@ -6,12 +6,12 @@ section_id: "F.13:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__004_forces.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:3 — Forces"
-line_start: 136823
-line_end: 136831
+line_start: 136380
+line_end: 136388
 dependencies:
   - "F.1"
   - "F.17"

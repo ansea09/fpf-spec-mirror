@@ -6,12 +6,12 @@ section_id: "C.25:20"
 section_title: "Review Matrix and Repair Tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__021_review-matrix-and-repair-tests.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:20 — Review Matrix and Repair Tests"
-line_start: 69980
-line_end: 69991
+line_start: 69821
+line_end: 69828
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,29 +20,26 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:20 - Review Matrix and Repair Tests
 
-A checking reader can test a Q-Bundle with five questions:
-
-1. **Is the endpoint shape admissible?** One characteristic where one characteristic is live, one bundle where several typed contributors are load-bearing.
-2. **Are scope and mechanism slots kept distinct from measures?**
-3. **Is any summary number being used to replace the bundle?**
-4. **Would a gate still be auditable if the family label were removed?**
-5. **If comparison needs cross-context semantic correspondence, is the `F.9` Bridge predicate tested separately from the family bundle?**
-
-Repair from bare family prose should therefore recover the endpoint shape first, then choose whether any narrow slice deserves a separate CHR publication.
+1. Could one Characteristic settle this use? Could a different case with the same figure reverse the decision?
+2. Have scope, mechanisms, status and measures kept their distinct roles?
+3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
+4. Can the reader apply the gate without the family label or a report-only proxy?
+5. Where comparison needs cross-context correspondence, has the separate F.9 Bridge predicate been tested?
 

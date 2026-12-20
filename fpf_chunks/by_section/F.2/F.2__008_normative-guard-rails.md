@@ -6,12 +6,12 @@ section_id: "F.2:7"
 section_title: "Normative guard-rails"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__008_normative-guard-rails.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:7 — Normative guard-rails"
-line_start: 132870
-line_end: 132880
+line_start: 132427
+line_end: 132437
 dependencies:
   - "A.11"
   - "A.7"

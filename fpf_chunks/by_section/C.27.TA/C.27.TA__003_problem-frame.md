@@ -6,12 +6,12 @@ section_id: "C.27.TA:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__003_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:1 — Problem Frame"
-line_start: 72246
-line_end: 72251
+line_start: 71779
+line_end: 71782
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,7 +45,5 @@ keywords:
 
 ### C.27.TA:1 - Problem Frame
 
-Distinguish two concerns. One concern is temporal-claim adequacy: whether an authored claim about speed, rhythm, rate-change, recovery, or stabilization can carry a named use. The other concern is positive temporal subject matter: windows, duration, cadence, synchronization, freshness, currentness, inertia, effort over time, recovery, stabilization, and trajectory as aspects of objects or claims.
-
-C.27.TA addresses the second concern. It lets a practitioner state what temporal aspect is in play without immediately opening an adequacy card, a dynamics model, a work plan, a causal-use record, or a transformation statement.
+“The crew will check weekly” gives the intended cadence. “Weekly checks suffice to detect loss of alignment” also depends on what could happen between checks. Which recurrence rule (§4.4)? One check in each calendar week permits a gap of thirteen days (§5.1). An eight-day loss can go unseen. Compare the longest gap with how long the event remains visible (C.44 §4.5). To infer alignment throughout from spot readings, use C.27 §3.5.
 

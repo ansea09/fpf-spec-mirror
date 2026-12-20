@@ -6,12 +6,12 @@ section_id: "C.16.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:5 — Archetypal Grounding"
-line_start: 62876
-line_end: 62931
+line_start: 62809
+line_end: 62865
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -27,42 +27,43 @@ keywords:
 
 #### C.16.MR:5.1 - Recover an open-circuit voltage from a loaded indication
 
-The sought value is a source's open-circuit voltage E. The supplied ideal circuit represents the source by E in series with resistance Rs. Connecting a voltmeter of input resistance Rm completes the circuit. Assume positive resistances, a stable source and a meter whose indication equals its terminal voltage.
-
-The common current I satisfies
+An ideal source of voltage E in series with resistance Rs ≥ 0 drives a voltmeter of input resistance Rm > 0. It reads the terminal voltage V exactly. For their common current I,
 
     E = I*Rs + I*Rm
     V = I*Rm
-
-Eliminating I gives
-
     V = E*Rm/(Rs+Rm)
     E = V*(1+Rs/Rm)
 
-For Rs=Rm=1 megohm and V=5 volts, the inferred open-circuit voltage is 10 volts. Substitution returns I=5 microamperes and the original 5-volt indication. The two voltage drops explain both the sign and magnitude of the correction.
+For Rs = Rm = 1 MΩ and V = 5 V we get I = 5 µA and E = 10 V. Substitution gives 5 V across each resistance. For terminal voltage we already had the answer.
 
-If the desired quantity were instead the connected terminal voltage, V would already be the value in this ideal model. The measurement question determines which result is needed.
+Can we ignore loading? The correction E − V = V·Rs/Rm is at most 0.005 V at 5 V if Rs/Rm ≤ 0.001. It tends to zero as Rm increases with E and Rs fixed. Compare it with the required accuracy and other uncertainties.
 
-As Rm becomes large relative to Rs, loading becomes small and V approaches E. For a use that needs only a bound on this effect, E-V=V\*Rs/Rm supplies it. If Rs/Rm is at most 0.001 and V is 5 volts, the loading correction is at most 0.005 volts. Whether that is negligible depends on the receiving question and the other uncertainties.
-
-If Rs is unknown, the same relation can expose an unresolved contribution. With V=5 volts, Rm=1 megohm and Rs between 0.8 and 1.2 megohms, E lies between 9 and 11 volts under the ideal assumptions. The interval may be enough. A performed measurement additionally accounts for indication and resistance uncertainty and relevant model inadequacy.
+Even with unknown Rs, a bound may suffice. With V = 5 V, Rm = 1 MΩ and 0.8 ≤ Rs ≤ 1.2 MΩ, the ideal model gives 9 ≤ E ≤ 11 V. For an actual measurement include uncertainty in readings, resistances and model adequacy.
 
 #### C.16.MR:5.2 - Build the relation for an assessment of independent performance
 
-The sought quantity p is the fraction of a stated population able to perform a specified action independently under specified conditions. An applicable assessment account supplies s, the probability of a positive response when that capability is present, and f, the probability when it is absent.
+**When could they do it?** Fix the action, population, working conditions and time. Let p be the fraction able to perform independently then. Suppose the probabilities of a positive response among those able and unable are s and f respectively. Splitting the population gives the expected positive fraction
 
-Partition the population by the capability. The probability of a positive response is
+    q = s*p + f*(1-p) = f + (s-f)*p.
 
-    q = s*p + f*(1-p)
-      = f + (s-f)*p
+Thus p = (q − f)/(s − f) when s differs from f. At equality the expected fraction cannot distinguish any two values of p. The expected q must lie between the rates. For s = 0.9 and f = 0.1 a sample positive fraction of 0.7 gives the estimate 0.75. Account for sampling, rate uncertainty and applicability. A sample fraction can fall outside the expected range. Reconsider the estimate if it gives an impossible fraction.
 
-For s=0.9 and f=0.1, q=0.1+0.8\*p. A sample positive fraction of 0.7 gives the estimate p=0.75 obtained by substituting the sample fraction. Its use also depends on sampling uncertainty, uncertainty in s and f and whether those rates apply to this population and procedure. The formula describes the expected response; the sample proportion estimates it.
+**Suppose help was given.** If the rates for this procedure were calibrated against ability **before** help, the same calculation already addresses the earlier question. If calibrated against ability **after** help, it addresses the later one. With unknown rates a change in responses alone need not mean a change in ability.
 
-If s=f, q is independent of p and the test does not distinguish the two conditions through this response. The failure is visible in the constructed relation. Further estimates of that same marginal positive rate cannot identify p through this relation.
+**How much could have changed?** Follow the same population. Of those initially unable, let a fraction g gain the ability. Of those initially able, let a fraction d lose it. Add those who gained to those who retained it.
 
-Now change the procedure by offering hints. The earlier rates may cease to apply. Recover rates for the changed procedure or restore independent performance if that remains the target. The subject's capability and assessment Methods establish those conditions; the general construction shows where they enter the inference.
+    p_after = g*(1-p_before) + (1-d)*p_before
+    p_before = (p_after-g)/(1-d-g)    if d+g differs from 1.
 
-This population estimate does not identify which individual holders have the capability. That different question requires an individual assessment account.
+Use actual fractions of gains and losses with whole counts. An empty group contributes zero. With transition probabilities these equations concern the **expected** later fraction. One observed count generally cannot determine that expectation. If the same g and d apply to all starting fractions compared and g + d = 1, all give g. This later fraction alone cannot distinguish them.
+
+**How much difference survives?** With fixed g and d, a difference Δ between earlier fractions becomes (1 − d − g)Δ. Substitute into the response equation with fixed rates for the later assessment. The difference in expected responses is (s − f)(1 − d − g)Δ. If an estimate of each expected fraction has a guaranteed error at most ε, the ranges are disjoint when |(s − f)(1 − d − g)Δ| > 2ε.
+
+For example, three of four can now do the work. Nobody lost the ability and at most half the initially unable **actually gained** it. Thus p_before ≤ 0.75 and 0.75 ≤ p_before + (1 − p_before)/2, so p_before ≥ 0.5. Three with no gain or two with one gain fit. At least half could do it before help. We cannot tell whether at least two thirds could.
+
+A learning probability of 1/2 supplies no such bound. Even four beginners learning independently could produce three successes. With uncertain inputs carry their joint limits through the calculation ([C.16.IR §4](https://fpf.tools/C.16.IR:4)).
+
+Three in four leaves open which three. Individual assessment needs individual evidence. The fractions alone establish neither first choices nor causes.
 
 #### C.16.MR:5.3 - Interpret a wrapping event counter
 

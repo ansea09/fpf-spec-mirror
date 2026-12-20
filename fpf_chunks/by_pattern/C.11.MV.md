@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.MV.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
-line_start: 61866
-line_end: 62139
+line_start: 61809
+line_end: 62082
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"

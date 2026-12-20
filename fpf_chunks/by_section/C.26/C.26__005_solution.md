@@ -6,12 +6,12 @@ section_id: "C.26:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__005_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:4 — Solution"
-line_start: 70136
-line_end: 70476
+line_start: 69916
+line_end: 70150
 dependencies:
   - "A.10"
   - "A.15"
@@ -40,6 +40,7 @@ dependencies:
 keywords:
   - "QL-NQ"
   - "QL-lite"
+  - "QQ equality"
   - "incompatible probes"
   - "instrument update"
   - "minimal admissible output"
@@ -63,48 +64,9 @@ Application sequence:
 3. State the proposed inference: for example, reading pre-probe state from an output, combining local probabilities, exporting a state claim or using a coarsened representation. Identify the premise that is unsupported or contested.
 4. Use the available observations, procedures or formal objects to test that premise. The ordinary subject method may settle it. For a joint-probability question, compare local outcomes, their overlap marginals and the conditions of the proposed common law; :5.1 gives a finite construction and impossibility argument. For a probe effect, use C.26.1's procedure-and-timing reconstruction; for another formal obstruction, use its stated definition and argument.
 5. Return the supported result: an adequate ordinary account, an unresolved premise, or a named obstruction and its consequence. A QL-lite note can carry the last result in ordinary prose; the vocabulary alone supplies no argument.
-7. Identify what the result will be used to establish. Add the applicable account when prediction, model adoption, comparative performance, assurance or another relied-on conclusion needs it. A reusable conditional explanation within the same assumptions can remain small; apply :12b and reuse adequate existing support.
+6. Identify what the result will be used to establish. Keep a short local explanation when it prevents a false reading. A mathematical consequence needs its definitions, assumptions and argument. A prediction, model adoption or comparative advantage needs the evidence appropriate to that use (§§4.3, 4.5 and 12b).
 
-C.26 ordinary output: produce one of these, then stop or select the neighboring applicable pattern body:
-
-- an adequate ordinary account without QL;
-- the exact unresolved premise that prevents the requested inference;
-- a QL-lite explanation of a supported obstruction and its bounded consequence;
-- a C.26 child result, which may stand without QL;
-- further mathematical, empirical or assurance work only when its contribution is needed by the receiving claim.
-
-Keep the entry cost proportional to the use. A QL situation does not begin with a full record.
-
-| Working view | Use it when | Ordinary output |
-| --- | --- | --- |
-| Recognition note | A concrete probe, frame or export question could change the receiving answer. | A short explanation of that question and the useful next action; a cue alone does not establish QL activation. |
-| Decision-bearing account | The QL reading changes a boundary, bridge, work, measurement, viability or representation decision. | The premises, construction, support and use limits needed by that decision; add carrier, time, rival or further-route details only when they affect it. |
-| Assurance account | A receiving question needs a justified prediction, model-adequacy, comparative-performance or other assurance conclusion that the current explanation does not support. | The mathematical argument, observations, measurement relation, comparison or assurance result needed for that claim. Reuse adequate existing contributions; select the remaining subject work. |
-
-The everyday pattern move is a small recognition note plus a bounded action. Add a decision-bearing or assurance account when its receiving use requires one.
-
-Choose detail by the receiving question:
-
-| Receiving question | Useful account |
-| --- | --- |
-| Recognize a possible probe, frame or export mistake | A short explanation of the cue and the action it changes. |
-| Derive or reuse a conditional consequence | The assumptions, construction and comparison needed to recover that consequence. |
-| Predict behavior or adopt a model for a consequential use | The model-adequacy account required by :12b for that use, using existing validation where adequate. |
-| Claim an advantage over an alternative | A comparable baseline, result quality, cost and mathematical or empirical support for the stated advantage. |
-| Establish a mathematical property | The definitions, assumptions, argument and limits needed for the mathematical claim. Empirical premises require their own support when the use consumes them. |
-| Answer an assurance question | The applicable `B.3` and `A.10` contributions, and `C.16` when a measurement relation is needed. |
-
-Apply the same selection when writing, checking or reusing a pattern. The role of the reader does not determine the form or amount of support. Use `C.11.DUA` when deciding whether additional work can improve the receiving decision enough to justify its cost.
-
-Checking discipline:
-
-| Checking failure | Repair |
-| --- | --- |
-| "QL word appeared, escalate to assurance." | Ask what claim and evidence demand are being made. |
-| "This sounds metaphorical, remove it." | Ask what representational mistake the wording prevents. |
-| "Use ordinary FPF only." | Name the ordinary FPF pattern that carries the residual claim. |
-| "No quantum-like unless mathematically formalized." | Allow QL-lite when it prevents local false reading and no formal claim is made. |
-| "Everything with feedback is QL." | Apply `C.16`, `C.25`, or `A.15` first to ordinary feedback, control, and metric-gaming cases. |
+**When checking the explanation**, try to recover the result with the ordinary account. Where it suffices, use it directly. Where it fails, identify the specific construction that fails and what the alternative supplies. Neither unfamiliar language nor a feedback loop settles that question. A conditional result may need a proof and still need no empirical claim.
 
 Cluster maxim: retain the support adequate for the receiving question. Add assurance work when a consequential unresolved premise requires it; reuse, publication or a formal notation alone does not change what has to be established.
 
@@ -112,18 +74,7 @@ Use a cited pattern for the contribution needed by the claim you are making. A c
 
 **Model-use structure and crossing boundary.** Select a `BoundedModelUseStructure` only when the organization of one exact model episteme, admitted model-use holons, obtaining applicability/use/coherence relations, applied constraints, invariants, and one named receiving use changes the decision. Compare two such structures only after each is independently selected on that basis. Assert a subject crossing only when an exact direct governor makes one direction-sensitive crossing occurrence obtain among those exact structures. When the direct governor is absent, return the missing-governor blocker.
 
-QL boundary selection:
-
-| Gate question | Applicable FPF pattern |
-| --- | --- |
-| Is this ordinary boundary, interface, API, or protocol ambiguity? | `A.6` and the direct boundary or interface pattern. |
-| Is this ordinary Bridge between exact local senses, publication/export, substitution, or declared loss? | `F.9`, publication, representation, and loss-accounting patterns. |
-| Is this ordinary measurement, metric gaming, scale, coordinate, or noise? | `C.16`. |
-| Is this ordinary evidence, provenance, method, or carrier issue? | `A.10` and, when assurance-bearing, `B.3`. |
-| Is this ordinary work, routine, incentive, alignment, or authority issue? | `A.15` and neighboring work/authority patterns. |
-| Is this ordinary quality-bundle, viability, feedback, or dynamics tuning? | `C.25`, `U.Dynamics`, and measurement or work patterns. |
-| Is this ordinary representation transition or controlled coarsening? | `A.6.3.RT`, `A.6.3.CSC`, and ordinary representation patterns. |
-| After the ordinary subject patterns, does one named contextual-model obstruction such as no-global-section, incompatible probe algebra, or order-sensitive instrument behavior still change the admissible inference or action? | Use `C.26` or the relevant `C.26.*` child with the minimum sufficient field set; otherwise omit QL wording. |
+For the appropriate subject method see §4.2. A QL-lite note can keep the obstruction and its consequence together. For a quality ascription or a model claim, keep the identity and use boundary with it.
 
 The following questions can organize a retained QL use in ordinary prose or a record. Include the identity, grounding and viewpoint distinctions only where the claim or receiving use consumes them.
 
@@ -148,60 +99,13 @@ Examples of the decision difference to recover, whether the ordinary account is 
 | Service is healthy because latency is green. | The latency reading meets its bound. The service commitment also covers the currency of information shown to customers. | Check that condition before confirming the joint commitment. A verified breach already settles a decision requiring both. |
 | Summary preserves architecture state. | The summary omits distinctions from the source. | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
 
-Minimum ordinary-pattern return from the QL activation test:
+For example, did DeliverySystem-12 meet all release checks at the end of W? The recorded decision to reprioritize work after publication and the work log showing its enactment during W explain the change of priorities (C.16 and A.15). To decide about release, match the timestamped results to the required checks at the required times. One failure settles this joint rule. Confirm a pass when every required condition is supported. Where both verdicts remain possible, look for evidence of the condition that could change the answer.
 
-```text
-Ordinary patterns: C.16 + A.15.
-Disposition: no QL wording. The stated facts establish a performative metric effect; no contextual-model obstruction surviving those ordinary patterns is established.
-Claim: Did DeliverySystem-12 meet all required release checks at the end of W?
-Probe effect: In this constructed case the team recorded its decision to reprioritize work in response to the published dashboard. Its work log shows that change taking effect during W.
-Decision: Match the timestamped results to the required checks and their times. One established failure answers the question for this joint rule. Report a pass when every required check is supported at the required time. If the existing evidence still permits either verdict, recover evidence for the condition that could change it.
-Stop: The recorded decision and its enactment explain the change in work priorities.
-```
+**When can I stop?** A corrected reading, an unresolved premise with its consequence or a mathematical result may finish the job. Use C.11 if a choice remains. Weigh an optional inquiry against what its attainable result could change (C.11.DUA §4.2). A separate obligation to measure or report still stands. Drop QL wording when the ordinary account suffices.
 
-The changed priorities can be assessed under the work and measurement patterns. Reopen C.26 when a named contextual-model obstruction survives that account and changes a conclusion or action. Existing evidence can settle the decision.
+Retain the lens when **both** conditions hold. The argument identifies a remaining obstruction, such as incompatible probe algebras, no global section or an order-sensitive instrument result under the specified model. And the obstruction changes a permissible inference or action. A Bridge loss, feedback, locality, complexity, a graph or a short description alone establishes neither.
 
-Finish with the useful result the receiving question needs. A mathematical consequence or corrected reading may be sufficient. Use `C.11` only when a choice remains.
-
-| Result | Continuation |
-| --- | --- |
-| Supported bounded reading or consequence | Use it within its established conditions and stop if it answers the receiving question. |
-| Action-changing uncertainty | Name the missing premise. Reuse available grounds, or consider a further probe or inquiry when its attainable answer justifies the cost. |
-| Another subject question | Use the pattern that supplies the needed operation or criterion. |
-| No QL contribution needed | Keep the sufficient ordinary account. |
-
-Retire QL when the residual cue disappears. If `A.6`, `F.9`, `C.16`, `A.10`, `B.3`, `A.15`, `C.25`, `A.6.3.CSC`, `A.6.3.RT`, or another ordinary FPF pattern now carries the claim without a false passive read, false shared frame, false faithful export, unsupported distributed-state reading, or QL-specific coarsening residue, remove QL wording from the active working note or pattern prose.
-
-Retain the lens only when both sides of the activation test support its use. C.26 remains active only when one named contextual-model obstruction survives the ordinary subject patterns and changes an admissible engineering inference or action: for example, a no-global-section result, an incompatible-probe algebra, or an order-sensitive instrument effect.
-
-Bridge loss, feedback, coupling, openness, compression, coarsening, vocabulary, graph shape, and DDD locality are not QL cues by themselves.
-
-Preserve each local result in its own algebra unless an independently admitted joint-comparison route exists; do not assume a global frame or infer a structure crossing from comparison.
-
-Cue families for examining a proposed obstruction. Every row remains subject to the activation test above; the listed effect alone is insufficient.
-
-| Cue family | Question to examine |
-| --- | --- |
-| Probe, order, or frame | The operation changes the admissible reading of the output, comparison, or represented state. |
-| Export or bridge | The export is not faithful enough for the intended use, and ordinary bridge and loss discipline does not fully carry the remaining export/use issue. |
-| Distributed-state reading | Coordinated behavior, traces or work support a collective-state reading that a single report may not preserve. Its causal explanation is separate; QL still needs a contextual-model obstruction. |
-| Viability envelope | Probe, sensor, actuator, export, boundary condition, or coarsening changes the admissible viability reading. |
-| Coarsening | A reduced representation may lose a distinction needed for this use. Establish the loss and its consequence; retain QL only when the separate contextual-model obstruction condition is met. |
-
-Apply both sides of the activation test:
-
-| Positive activation pressure | Negative activation test |
-| --- | --- |
-| A named obstruction is established under the specified model, probe and receiving-use conditions and changes the inference or action. | General uncertainty, complexity, feedback, distributed work, locality or representation change alone does not establish that obstruction. |
-
-Keep incompatible-probe outputs in their own algebras. A common label or diagram does not supply a joint probability space, comparison relation, grounding relation, or cross-structure occurrence.
-
-Read the observation and its intended use before choosing a more precise formulation. Ordinary FPF methods can settle the following questions:
-- For “the metric reported readiness,” identify which check passed. To claim that publication changed behavior, trace the change in the work through which the metric was produced or used.
-- "two risk scores disagree" becomes "the two scores may come from non-shared comparison frames with no declared admissible joint comparison route";
-- For “the workshop discovered the split,” identify what participants recorded or agreed. Attribute a change to the order of questions only when the procedure and evidence support that effect.
-- "the team knows" becomes a bounded claim about the coordinated work evidenced, with its relevant interpretation limits;
-- "this smaller model is enough" becomes a claim that its retained distinctions suffice for the named use, with any actual loss and limit stated.
+Keep local results in their own algebras pending a justified comparison or joint construction. For example, two risk scores with the same name may have different comparison frames. Establish a common basis before ranking them. A shared diagram supplies no automatic grounding, joint probability space or crossing between structures.
 
 #### C.26:4.1 - Inherited QL boundary
 
@@ -326,50 +230,23 @@ Evidence-use class scales by use:
 
 Use this section when a fuller state representation is too costly or detailed for the work and you need to establish what a coarser representation can still explain or support. Begin with the ordinary account of the reduction. Use the QL lens if the remaining obstruction meets the conditions in section 4.
 
-For a shorter rendering of the same claims, use `A.6.3.CSC`. For another way to represent the same selected entity, use `A.6.3.RT`. When comparing a more abstract model with a more concrete one, use `B.5.MR:4.2–4.3` to establish what the concrete model preserves and which alternatives it excludes. `A.19` and `U.Dynamics` govern state and change. Use C.26 when the decision also encounters the contextual-model obstruction tested in section 4.
+Use A.6.3.CR for ordinary rewording. For an account of the same subject intended for a narrower use, with controlled loss and a way back to the source, use A.6.3.CSC. For a change of representation language or reasoning medium with the same selected entity, use A.6.3.RT. When comparing a more abstract model with a more concrete one, use B.5.MR §§4.2–4.3 to establish what the concrete model preserves and which alternatives it excludes. A.19 and U.Dynamics govern state and change. Use C.26 when the decision also encounters the contextual-model obstruction tested in §4.
 
-Question-to-pattern map:
-
-| Main question | First FPF pattern or relation |
-| --- | --- |
-| Coarsened rendering of source episteme or source publication for narrower use | `A.6.3.CSC` |
-| Same-selected-entity representation-language or reasoning-medium transition | `A.6.3.RT` |
-| Cross-context equivalence, substitution, projection, export, or loss | `F.9` for an exact SenseCell Bridge and its bounded-use claim; `F.9.1` only for an optional stance note about that claim. Use the subject pattern for other export or loss claims. Keep the lens-specific preserved and lost structure here. |
-| Measurement coordinate, scale, score, result, or dashboard reading | `C.16` |
-| Evidence carrier, provenance, method, support, or time window | `A.10` |
-| Assurance claim, release support, audit, readiness, or compliance use | `B.3` |
-| Search-space pruning, option generation, or missing alternatives | `B.5.2` for new explanations, `C.40` for constructing and testing variants, `C.18` for what was generated or kept, `C.19` for treatment of the live pool, `A.19` for the space in which the change is described |
-| Named contextual-model obstruction remaining after the applicable ordinary account | `C.26` |
+Recover the measured quantity under C.16, its evidence and time window under A.10 and any assurance under B.3. For a transfer between exact local senses use F.9, with F.9.1 only for an optional stance note. For other exports use the applicable subject method. For pruning and missing options use §4.2, step 6. Keep the preserved and lost state distinctions here.
 
 To decide from a coarser reading, identify what detailed states or histories could produce it under the model. If none can, check the reading and the model before using them together. If every compatible history permits the proposed action, the missing detail cannot rule out that action. A shared reading may still leave open which action is best. If one compatible history permits an action and another rules it out, recover what distinguishes them before relying on the reading for that choice. For a decision based on probability or expected value, use the applicable probability model and its evidence.
 
 When the commission is to explain a result, follow the proposed explanation through the histories that the coarser representation treats alike. Different mechanisms can warrant the same immediate action. A common ground for the result may explain it across all those histories. If the recipient needs to know which mechanism operated on this occasion, recover the distinguishing relation or report the alternatives the evidence still supports.
 
-For a bounded coarsening use, start with these questions. An adequate ordinary explanation can answer them without a separate card.
+Where the use requires a more detailed account, preserve the following distinctions.
 
-| Mini-entry | Question |
+| Question | What to establish |
 | --- | --- |
-| Source | Which fuller state representation, trace set, model, measurement scheme, or dynamics account loses distinctions in the shortcut? |
-| Shortcut | What smaller representation will the recipient use, and which explanation, comparison or action must it support? |
-| Loss | Which precision, distinction, uncertainty, comparability, traceability, or relation structure is lost? |
-| Admissible use | Which requested conclusion, explanation or action does the reduced representation still support, and on what grounds? |
-| Return condition, when needed | Which change in premises or receiving use would require recovering omitted detail or re-evaluating the shortcut? |
-
-When the receiving use needs a more detailed account of the shortcut, add the relevant distinctions below to that same explanation.
-
-| Field | Question |
-| --- | --- |
-| Source representation | Which fuller model, state space, trace set, measurement scheme, probability model, dynamics model, or representation loses distinctions in the shortcut? |
-| Coarsened representation | Which typed, symbolic, finite, operator-like, Hilbert-like, rough-set, low-bit, or source-loss-affected representation is used instead? |
-| Shortcut mechanism | Which projection, typed-state reduction, finite-dimensional representation, operator-like update, rough-set approximation, state aggregation, compression, or linearization is doing the representational work? |
-| Shortcut purpose | What work requires this representation, and what must the recipient be able to establish or do with it? |
-| What is lost | Which precision, distinction, uncertainty, compatibility, traceability, causal detail, or cross-context relation is lost? |
-| Loss budget | Which distinctions, accuracy and grounds must survive for the commissioned use? |
-| Admissible use | For which conclusions, explanations or operations does the shortcut preserve the distinctions and grounds they require? |
-| Non-admissible use | For which claims, audits, bridges, comparisons, future actions, or high-stakes decisions does the shortcut lack the required distinctions, source support, or recoverability? |
-| Ordinary explanations still active | Which ordinary abstraction, causal abstraction, approximate causal abstraction, state aggregation, representation learning, POMDP simplification, heuristic compression, CSC, RT, or low-bit implementation account remains sufficient if the QL cue is absent? |
-| Evidence or formal source | Which model, trace, experiment, source, or formal argument supports the shortcut? |
-| Reopen trigger | Which dispute, drift, threshold crossing, failure, audit, bridge demand, or decision change requires consulting the source representation or checking the exact subject assertion under an ordinary FPF pattern? |
+| What did we replace and how? | Identify the fuller model, traces, measurement scheme or dynamics, the reduced representation and the map between them. A projection, rough-set approximation, finite aggregation and low-bit implementation may each discard different information. |
+| What must the recipient still be able to do? | Derive the required distinctions, accuracy and grounds from the explanation, comparison or action. |
+| What did we lose? | Compare actual losses of precision, uncertainty, traceability, compatibility, causal or cross-context relations against that need. Identify which uses still work and which claims, audits or actions lose support. |
+| Why trust the shortcut? | Give the model, observation, experiment or proof. Check whether ordinary abstraction, aggregation, learning, compression or partial observation already accounts for it (§4.3). |
+| When do we need more? | Locate the change in use, drift, threshold, dispute or assurance demand that requires the omitted detail. Recover it from the source or re-establish the claim. |
 
 For a linearity claim, identify the operator or equation, its domain and the argument establishing linearity. A proof of the required property can finish that question; any performance advantage needs a separate comparison.
 
@@ -390,4 +267,22 @@ If the shortcut carries a transition-speed, stabilization or control claim, supp
 | Damping or resistance | What absorbs, slows, filters, or resists the transition? |
 | Effort or actuator capacity | Which action, probe, resource, or authority relation can change the transition fast enough? |
 | Evidence | Which trace, model, experiment, or operational observation supports the dynamic reading? |
+
+#### C.26:4.6 - What can reversing two questions predict?
+
+If the first question can change the answer to the second, a single table of fixed answers may fail (C.26.1 §4.4.1). An ordinary model can draw the first answer, remember the question and answer, then draw the next answer according to that history. With unrestricted conditional probabilities it can fit any two such ordered tables. **Which observation could show that a more specific account is wrong?**
+
+**Change from counts on the same cases to probabilities.** Consider two consecutive binary questions A and B. Use the same initial state or mixture for either order. Keep the questions and their coding fixed, with no intervening information or evolution. In the [projective model of Wang and colleagues](https://jbusemey.pages.iu.edu/quantum/PNAS2014.pdf#page=5), each answer projects the state onto its answer subspace, with the usual squared-length probability and normalization. The **QQ equality** predicts the same probability of disagreement in both orders. Individual answer probabilities and the probability of two yeses may change.
+
+To derive it, let P and Q be the orthogonal projectors for yes to A and B respectively. With a unit initial vector, the probability of yes then no is the squared length left after applying P then I−Q. Add the probability of no then yes. The operator whose expectation gives the sum is
+
+    P(I−Q)P + (I−P)Q(I−P) = P + Q − PQ − QP.
+
+Interchanging P and Q leaves it unchanged. Averaging over the same mixture preserves the equality. The calculation needs no physical quantum device. More general instruments can change the update and lose this prediction.
+
+**What if questioning stopped at the first no?** Write a and b for the respective first-yes probabilities in AB and BA, and u and v for the probabilities of two yeses among all starts. If the second answer after a first yes is always known, disagreement in AB lies between a−u and 1−u. The missing contribution comes from the first no, of probability 1−a. Likewise BA gives [b−v, 1−v]. Use this argument for a proposed complete questioning procedure only if continuing after no would preserve the observations you used. Disjoint intervals rule out the equality. Their overlap gives the possible common values under this equality alone. Other requirements of the model can restrict them further.
+
+**For example**, suppose A always gets yes when first. B gets yes half the time when first. The probabilities of two yeses are 1/2 in AB and 1/4 in BA. A fixed pair of answers cannot give both. The projective model can. Start on the yes axis of A and put the yes axis of B at 45 degrees to it in a plane. Each switch then gives the other yes with probability 1/2 after either answer. In AB the disagreement probability is 1/2. In BA the observed yes then no accounts for 1/4. To reach 1/2, no then yes must account for another 1/4. **Among those who first said no to B, half should say yes to A.** A rule that always answers yes to A after that no fits the same screened results and predicts all of them will.
+
+This gives a reason to obtain the previously omitted response if the difference matters. Arrange comparable fresh starts, assign order independently of preparation and ask both questions throughout when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
 

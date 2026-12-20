@@ -6,12 +6,12 @@ section_id: "D.3:5.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__009_bias-annotation.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5.1 — Bias-Annotation"
-line_start: 102111
-line_end: 102120
+line_start: 101668
+line_end: 101677
 dependencies:
   - "A.1"
   - "A.10"

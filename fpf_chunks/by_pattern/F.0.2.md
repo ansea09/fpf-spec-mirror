@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
-line_start: 131714
-line_end: 131969
+line_start: 131271
+line_end: 131526
 dependencies:
   - "A.2.4"
   - "C.2.1"

@@ -6,12 +6,12 @@ section_id: "C.26:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__002_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:1 — Problem frame"
-line_start: 70026
-line_end: 70108
+line_start: 69855
+line_end: 69888
 dependencies:
   - "A.10"
   - "A.15"
@@ -40,6 +40,7 @@ dependencies:
 keywords:
   - "QL-NQ"
   - "QL-lite"
+  - "QQ equality"
   - "incompatible probes"
   - "instrument update"
   - "minimal admissible output"
@@ -52,15 +53,11 @@ keywords:
 
 ### C.26:1 - Problem frame
 
-FPF already has local patterns for decisions, boundaries, bridges, work, measurement, search, and quality bundles. Some architecture cases break when those patterns are applied as if every read, question, dashboard, workshop, bridge, or simplified representation were a passive view of a stable state.
+**What did reversing the questions change?** Perhaps different cases reached the second question, an earlier answer changed a later one, or the report lost the link between them. Start with the ordinary account of the work. For two checks with early stopping use C.26.1 §4.4.1. If an explanation already settles the choice of order, use it.
 
-Use this pattern to examine a possible contextual-model obstruction that the ordinary subject account does not yet settle and that could change the inference or action.
+Use this pattern to examine a possible **contextual-model obstruction**. Which inference requires a shared value, state or probability law across the different conditions of observation? Does the proposed construction permit it? For example, matching all individual distributions may still leave no joint law (§5.1). A different representation may impose a testable restriction on the next observation (§4.6).
 
-Retain a QL use only when a named obstruction is established under stated assumptions—for example, failure of a proposed joint probability law, incompatible probe algebra or an order-sensitive instrument result. A label, diagram, ordinary locality or model plurality does not establish that result. The claim is relative to the specified construction and use; it is not proof that every non-QL treatment must fail.
-
-**What goes wrong if missed.** A dashboard, workshop, metric, bridge, export, or coarsened model is treated as a passive faithful readout even when the probe, frame, publication, or representation shortcut changes what can be inferred.
-
-**What this buys.** The user keeps the ordinary FPF pattern in charge and adds the minimum quantum-like lens needed to prevent that representational mistake.
+Retain a quantum-like (QL) use only when you can establish the specific obstruction under the stated assumptions and show what changes for the inference or action. This leaves open other ways to reach that result. Treating an output as a faithful passive read can cost you the distinction needed for the decision. A bounded finding can tell you which reading to keep, which comparison to drop or what to observe next.
 
 **Identify the claim before the lens.** Name its subject and the interpretation, scope, probe/model frame and comparison conditions on which it depends. Recover an exact C.2.1 episteme or `U.ClaimScope` when the receiving use consumes that identity. For an empirical-grounding claim, test the exact covered claims and direct mappings under C.2.1:4.3; known absence and an unresolved grounding assertion remain different.
 
@@ -72,26 +69,9 @@ Cite the same obtaining A.13 assignment occurrence, its declared species, and F.
 
 In FPF, `quantum-like` names a detached mathematical and representational lens, not a physical claim about the target. It is comparable in use to probability, calculus, optimization, or state-space modeling. A QL-lite note can supply a small recognition or conditional comparison. Choose additional mathematical or empirical support from what the receiving use needs the claim to establish, following :12b.
 
-| Working view | Value |
-| --- | --- |
-| Primary reader | Architect, method author, steward, or manager deciding whether QL wording improves a concrete FPF representation. |
-| Primary EntityOfConcern | A local use of quantum-like mathematical language in pattern prose or work guidance. |
-| Admissible move | Admit, select another applicable pattern body, narrow, or escalate the QL wording by ordinary FPF pattern, QL cue, payoff, minimal admissible output, and local stop. |
-| Outside work | Physical quantum claims, general ontology, ordinary uncertainty/complexity, ordinary DDD locality, ordinary compression, and search/regime generation. |
-| What changes in practice | The writer identifies the representational mistake that the lens prevents. |
+An architect, method author, steward or manager can use this test to admit, narrow, replace or further support a particular use of QL mathematics. For a dashboard or API, C.26.1 can tell you whether a read helped create the reported state. For a team, C.26.2 can recover coordination from what the participants did. To protect a function under several constraints, C.26.3 can identify the observations and changes that keep the system viable. Each can answer its own question without QL.
 
-Ordinary modeling questions that can expose a QL need are listed below. C.26.1–C.26.3 also supply independently useful ordinary accounts of probe effects, distributed-state evidence and viability envelopes. Using one of those accounts does not activate QL; the lens requires the residual obstruction stated above.
-
-| Modeling question | Practical gain |
-| --- | --- |
-| Probe-aware design | Design a workshop, dashboard, API read, survey, readiness check, or metric publication as a state-shaping interaction when it is not only a readout. |
-| Comparison-frame discipline | Notice earlier that two options, scores, or judgments cannot be compared in one frame without a bridge, coupling, or declared joint-comparison route. |
-| Export limits | Prevent false cross-context substitution: a carried value, report, or label may not export the same state for the intended use. |
-| Low-recoverability distributed-state reading | Talk about team, organization, market, or service-mesh behavior without reducing the state to one report. |
-| Envelope-first viability | Move from "which single metric wins?" to a viability envelope with variables, sensors, actuators, costs, and failure modes. |
-| Admissible coarsening use | Use a cheaper state representation when it helps, while keeping source, loss, admissible use, non-admissible use, and reopen condition visible. |
-
-Plain glosses:
+**Read the terms in the proposed inference.**
 - `quantum-like`: a detached mathematical or representational lens, not a claim about what the target is made of.
 - `probe`: an operation that both produces an output and may change the represented state or admissible use of the output.
 - `frame`: the exact probe frame, measurement frame, comparison frame, or model frame selected by its subject pattern; the effective reference scheme remains a separate part of the claim-use account.
@@ -101,35 +81,7 @@ Plain glosses:
 - `export`: a carried representation whose use may lose timing, coordination, system-role or participation relations, use conditions, confidence, or relation structure.
 - `coarsening`: an intentionally cheaper state representation with declared loss and reopen conditions.
 
-Phrase hygiene:
+A state reading is a claim about that condition. An *instrument* in a model can specify how the interaction yields an outcome and changes the state. In the work itself identify what carried out the operation, including any physical sensor, and what happened to the subject. A claim about a distributed state needs the observations and the organization they support. Any new entity needs its own grounds.
 
-| Risky phrase | Better FPF phrase |
-| --- | --- |
-| Dashboard changed the state. | Name the reported measure and its time. If publication changed how the work was done, identify the change and how it was established. |
-| Metric acted as observer. | Measurement/publication regime functioned as a probe interaction. |
-| Organization knows. | Coordinated work traces support a low-recoverability state reading over a declared collective bearer. |
-| Market is entangled with product team. | Market participants and the product team respond to each other; identify the observed responses and the model used to relate them. |
-| Boundary collapsed after workshop. | State which boundary participants agreed to use, or which practice changed and how the change was established. |
-| State cannot be copied. | No faithful-enough export supports the named receiving use under its effective reference scheme and declared loss. |
-| Same metric in two contexts. | Same-named results under independently recovered measurement and comparison frames; compare only through an admitted joint-comparison route. |
-| Quantum-like service health. | Viability-envelope reading affected by probe, export, or coarsening cue. |
-
-Example style:
-
-| Style | Example |
-| --- | --- |
-| Bad | The team's quantum-like distributed state collapsed after the readiness dashboard observation. |
-| Better | A snapshot captured before publication shows which checks had passed at that time. After publication the team gave priority to the displayed checks. |
-| Best | Use the dated snapshot for the checks it records. If release also depends on later work or on a condition the display omits, recover evidence for that condition under `A.15`, `C.16` or `B.3`. Use `C.26.1` if sampling or publication leaves the reading in doubt. |
-
-Read these terms by the distinctions the model needs.
-
-| Term | What to preserve in use |
-| --- | --- |
-| Probe | An interaction that elicits a reading. Measuring an existing quantity and inserting a physical sensor are two possible cases. |
-| State reading | A claim about the state inferred under the stated conditions. |
-| Frame | Say what governs the comparison, probe or model. A reference to the surrounding context alone leaves this open. |
-| Instrument | The operation that produces a reading may be carried out with a physical device. Identify what the operation does. |
-| Distributed state | Give the observations and the distributed-state reading they support. A new entity requires its own grounds. |
-| Faithful-enough export | State which properties the receiving use needs the transfer to preserve and which losses it permits. |
+For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Recover any later or omitted conditions of release from the work and its evidence. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
 

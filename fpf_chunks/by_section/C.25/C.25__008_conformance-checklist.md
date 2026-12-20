@@ -6,12 +6,12 @@ section_id: "C.25:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__008_conformance-checklist.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:7 — Conformance Checklist"
-line_start: 69695
-line_end: 69706
+line_start: 69562
+line_end: 69573
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,24 +20,25 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:7 - Conformance Checklist
 
 - `CC-C.25-1` If an engineering quality claim is intended as one measurement characteristic, the publisher **SHALL** bind it to one named `U.Characteristic` with one declared scale.
-- `CC-C.25-2` If the claim requires multiple measures, scope slots, mechanism slots, status slots, or qualification windows, the publisher **SHALL** use Q-Bundle-shaped ClaimGraph content rather than an undeclared scalar surrogate.
+- `CC-C.25-2` For a composite claim the publisher **SHALL** state the Q-Bundle contributors and how they combine, including any requirement for the same occurrence, configuration or interval.
 - `CC-C.25-3` `ClaimScope` and `WorkScope` **SHALL** remain USM set-valued scope objects; they **MUST NOT** be treated as ordinal or numeric quality levels.
 - `CC-C.25-4` Mechanism or status slots **MUST NOT** be conflated with `Measures[CHR]`.
 - `CC-C.25-5` Any scalar comparison or thresholding inside a Q-Bundle **SHALL** apply only to declared CHR measures, not to scope slots.

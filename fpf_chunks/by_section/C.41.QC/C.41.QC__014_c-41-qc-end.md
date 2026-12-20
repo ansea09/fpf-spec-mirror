@@ -6,12 +6,12 @@ section_id: "C.41.QC:End"
 section_title: "C.41.QC:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__014_c-41-qc-end.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:End — C.41.QC:End"
-line_start: 99530
-line_end: 99531
+line_start: 99077
+line_end: 99078
 dependencies:
   - "A.10"
   - "C.41"

@@ -6,12 +6,12 @@ section_id: "C.25:19"
 section_title: "Gate, Proxy, and Reporting Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__020_gate-proxy-and-reporting-discipline.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:19 — Gate, Proxy, and Reporting Discipline"
-line_start: 69969
-line_end: 69979
+line_start: 69794
+line_end: 69820
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,18 +20,19 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:19 - Gate, Proxy, and Reporting Discipline
@@ -43,5 +44,21 @@ Apply the report-only proxy rule in section 14.4 to the exact source episteme or
 When a gate uses a quality family, take its acceptance conditions from the receiving decision. Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
 
 #### C.25:19.3 - Roll-up caution
-A roll-up is a separate claim-bearing episteme. Cite the exact source epistemes or ClaimAddresses and explain how their claims support the property the recipient needs. A direct observation of the service may already establish the property. When drawing a conclusion from the parts, identify how their states or contributions determine the property in question. Suppose a service can accept a request precisely when both stages are available. Each stage was available on 99 of the same 100 request opportunities. If their outages coincided the service was available on 99 opportunities. If they occurred separately it was available on 98. These records settle a target of at least 98. To decide a target of 99, establish whether the outages coincided or use records of service availability itself. When a summary is used for local engineering action, return to the source claims and the Q-Bundle slots that action depends on.
+A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
+
+**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. If one reply must meet all conditions, judge all conditions on the designated reply for that request. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
+
+Count each affected request once in the union. Its size lies between the largest count and the sum capped at `N`. In either reading the corresponding number of successes satisfies
+
+`max(0, N − Σ fᵢ) ≤ joint successes ≤ N − maxᵢ fᵢ`.
+
+With only these totals both ends are attainable. Nest the smaller sets inside the largest or spread them over distinct requests until you run out of requests or marks. Use C.2.2:4.3.1 when a specified number of passes suffices.
+
+A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
+
+For example, two stages each missed one of 100 opportunities. Together they meet a target of 98. For 99, find out whether they missed the same request. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+
+Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
+
+Before losing access, ask which revised requirements the next developer must handle. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. For alternatives excluded before testing or never generated, reopen selection or generation (C.40:4.2). Establish separately who actually resumed the search.
 

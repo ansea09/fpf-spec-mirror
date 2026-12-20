@@ -6,12 +6,12 @@ section_id: "C.16.RM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__005_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:4 — Solution"
-line_start: 63260
-line_end: 63329
+line_start: 63174
+line_end: 63254
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -54,7 +54,7 @@ Follow the target-to-indication relation far enough to identify the consequentia
 
 The table locates choices; the domain Method supplies the physical law or diagnosis that makes one choice appropriate. A common influence can cross several rows. For example, a change in illumination can alter both the subject response and the detector response.
 
-For a suspected computational fault, run a supplied or constructed input whose answer follows from the intended relation. Compare intermediate values, units and branch choices until the divergence is located. A successful calculation on that input checks implementation of the relation. Compare the relation with the actual subject separately when its adequacy is in question.
+Suspect a computational fault? Derive what the calculation should return. Compare units, intermediate results and branch conditions on the affected input. Use a separate known-answer case if you need to isolate or exercise an operation. Test the adequacy of the underlying relation separately.
 
 #### C.16.RM:4.3 - Compare changes by their predicted contribution
 
@@ -66,7 +66,22 @@ Prefer an available comparison or a small reversible change when it can settle t
 
 The needed conclusion sets the reach of diagnosis. Replacing a defective assembly and obtaining the required response may restore the measurement without identifying which internal component failed. Retain the unresolved cause if later reliability, maintenance or causal explanation depends on it. Use C.28 when the required result is a causal attribution.
 
-**Will the comparison still be possible after the change?** Imagine taking the new readings. Could two different old errors give those same readings? If the present value suffices, you may be able to proceed. To correct an earlier result, first find what relates the two measurements. Look for an unchanged reference, a retained reading or a comparison you can still make with both arrangements. Work out which earlier results it would let you correct. If you need a comparison under the old conditions, secure it while they still hold. To find out why a reading changed, account for effects on both the subject and the instrument ([C.28.CM:4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
+**What will be lost when we put things right?** Work back from the intended use. Could two different original states leave identical evidence after the change? Include surviving traces elsewhere. [What would even a perfect later observation fail to distinguish](https://fpf.tools/C.28.CM:4.6.1)? Look for an unchanged reference, an earlier reading or a comparison still possible with both arrangements. Check [which changes still permit an answer](https://fpf.tools/C.16.IR:4.2). To explain why an indication changed, include effects on both subject and instrument.
+
+**What must we keep now?** Separate the contribution about to disappear from whatever we can still establish later. For each possible later finding, what does the recipient need to know about that contribution? Can the first observer tell, and can the recipient get the record in time?
+
+For example, did at least seven of ten parts arrive clean? Eight are about to be washed. The other two are sealed in another container until later. Suppose we can inspect the first eight now. Only our message about them will survive. The last two will stay as received. Every combination is possible. Send just [how many clean parts we still need](https://fpf.tools/C.29.1:4.4).
+
+| Clean among the first eight | What to tell the next inspector |
+|---|---|
+| 0–4 | Already impossible |
+| 5 | Need both |
+| 6 | Need at least one |
+| 7–8 | Already enough |
+
+Send one message. To see why we need four possibilities, take any two rows. The smaller number of clean parts still needed, possibly zero, gives opposite answers. Stop at seven clean or four dirty. Even after six clean and one dirty we need the eighth inspection. A shorter record can still take as much work to obtain.
+
+If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
 #### C.16.RM:4.4 - Carry the selected repair through the measurement
 
@@ -82,15 +97,11 @@ A planned change supports a conditional result. Once performed, use the resultin
 
 #### C.16.RM:4.5 - Test the repaired contribution at the needed scope
 
-Choose a comparison capable of exposing the defect the repair addresses. For computation, compare with an independently obtained result for the same mathematical input. For an omitted influence, use a relevant reference condition, intervention or already available contrast. For a claimed operating range, include the range boundary or change of behavior on which the claim depends.
+Choose a comparison capable of exposing the defect. For computation check the same mathematical input independently. For an omitted influence use a reference condition, intervention or existing contrast. Hold other influences fixed or account for them. For an arrangement change establish what actually happened to the subject and the instrument.
 
-Read the result through the repaired measurement relation. Propagate the uncertainty that could change the receiving answer, and use C.16.IR when compatible alternatives or an outer bound require interpretation. A closer numerical match can still leave a consequential ambiguity.
-
-When the comparison leaves the needed answer unresolved, return to the remaining contribution. A further repair may be justified, or the useful result may be a narrower claim, a changed use or a stop. Do not expand a successful local comparison into a wider range claim without the corresponding basis.
+Interpret the result with the revised relation and propagate consequential uncertainty (C.16.IR). A closer match can still leave competing answers. For a range claim include the critical boundary or change of behaviour. Which cases does this settle? If too little is resolved, revisit the remaining influence, narrow the claim, change the use by agreement or stop.
 
 #### C.16.RM:4.6 - Return the usable result
 
-Give the corrected value or comparison, the conditions under which it applies and the consequence for the receiving work. Keep the reason for a changed interpretation where another user could otherwise continue using the old one.
-
-Stop when the result is adequate for that use. Further investigation may have value for another question, such as broader operating conditions or the origin of the fault; it is a separate continuation whose gain should be clear.
+Give the supported value or comparison, applicable conditions and consequences. Tell anyone who could still rely on the old interpretation why it changed. Stop once this use is covered. Justify further investigation of a wider range or the origin of a fault by what that work could change.
 

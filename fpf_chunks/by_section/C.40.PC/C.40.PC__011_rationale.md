@@ -6,12 +6,12 @@ section_id: "C.40.PC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__011_rationale.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:10 — Rationale"
-line_start: 96716
-line_end: 96721
+line_start: 96263
+line_end: 96268
 dependencies:
   - "A.15.9"
   - "A.2.3"

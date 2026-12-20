@@ -6,7 +6,7 @@ section_id: "A.3.1.WT:End"
 section_title: "A.3.1.WT:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__015_a-3-1-wt-end.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:End — A.3.1.WT:End"

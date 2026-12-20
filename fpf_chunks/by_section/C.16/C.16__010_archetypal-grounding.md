@@ -6,12 +6,12 @@ section_id: "C.16:8.3"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__010_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:8.3 — Archetypal Grounding"
-line_start: 62630
-line_end: 62655
+line_start: 62571
+line_end: 62590
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -63,19 +63,13 @@ keywords:
 
 #### C.16:8.3.1 - A voltmeter changes the voltage it reads
 
-The sought quantity is the open-circuit voltage E of a source. Model the source as an ideal voltage E in series with resistance R_s; the connected voltmeter has input resistance R_m. The meter closes the circuit. Ohm's law gives current I=E/(R_s+R_m), and the indication is V=I R_m. The measurement relation is therefore E=V(1+R_s/R_m).
+A voltmeter of resistance Rm > 0 closes a circuit through a source of open-circuit voltage E and internal resistance Rs ≥ 0. It reads the terminal voltage V exactly. From the common current V/Rm we get E = V(1 + Rs/Rm). With equal resistances of 1 MΩ, 5 V at the terminals means 10 V open circuit.
 
-For E=10 V and R_s=R_m=1 megohm, the indication is 5 V. The known resistance ratio recovers the open-circuit value as 10 V. The difference comes from the measurement interaction.
-
-If both E and R_s are unknown, one indication leaves several pairs compatible with it. For V=5 V, R_m=1 megohm and an available bound 0.8≤R_s≤1.2 megohm, the conditional voltage interval is 9≤E≤11 V. That interval may answer the question. When a narrower answer is needed, a second indication with a different known input resistance supplies another equation, provided the source stays unchanged and the circuit model still applies. Repeating the original arrangement supplies the same relation and leaves this ambiguity.
-
-These calculations use an ideal circuit. For an obtained measurement result, include uncertainty in the indications and resistances and any model inadequacy that affects the use.
+If we know only that Rs is between 0.8 and 1.2 MΩ, the same indication gives 9 to 11 V. Repeating it under unchanged ideal conditions leaves that range. A [different load](https://fpf.tools/C.16.IR:5.1) gives a second equation. What must stay the same between readings? For an actual result include relevant uncertainties in indications, resistances and the model.
 
 #### C.16:8.3.2 - Interpreting an assessment of independent performance
 
-The sought quantity p is the fraction of a population able to perform a specified action independently under stated conditions. An applicable assessment calibration supplies a, the probability of a positive test when the capability is present, and b, the probability when it is absent. Partitioning the population by that capability gives the expected positive fraction q=ap+b(1-p).
+For a specified action, population, time and working conditions, let p be the fraction able to perform independently. Suppose an assessment gives a positive response with probability s for those able and f for the others. The expected positive fraction is q = s·p + f·(1 − p). If s = f it tells us nothing about p. With s = 0.9 and f = 0.1 an observed fraction 0.7 gives an estimate of 0.75, subject to sampling and calibration uncertainty.
 
-With a=0.9 and b=0.1, the relation is q=0.1+0.8p. An observed positive fraction 0.7 gives the estimate p=0.75 under this model. Sampling uncertainty, uncertainty in the calibrated rates and their applicability determine how precisely that estimate can be used. When a=b, the expected positive fraction is independent of p, so this test supplies no such distinction.
-
-Now allow hints during the assessment. The earlier a and b may no longer describe the procedure. With the changed rates unknown, the positive fraction alone no longer determines p. If the independent-performance claim is still needed, return to that performance condition or obtain a calibration applicable to the changed procedure. The model explains which inference is available; it uses the subject's account of the capability and its assessment.
+**Now give a hint.** It may change the response rates, teach the way to do the work, or both. To estimate the fraction capable **before** the hint, [check which capability the rates refer to](https://fpf.tools/C.16.MR:5.2). A new attempt without help can show what someone does **now**. To find out who chose the method in the original attempt, [recover what each participant saw and did](https://fpf.tools/C.44:4.6).
 

@@ -6,12 +6,12 @@ section_id: "C.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__002_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:1 — Problem frame"
-line_start: 60487
-line_end: 60513
+line_start: 60506
+line_end: 60532
 dependencies:
   - "A.10"
   - "A.13"
@@ -66,7 +66,7 @@ When a choice is still open, give the recipient the comparison available now, th
 - Who makes each choice the outcome depends on? If the outcome requires several decisions, how do they take effect together?
 - What options are already on the table now?
 - What current basis is being used to compare them?
-- What could a further observation or calculation change about the choice or what the recipient can rely on?
+- What could another observation or calculation change about the choice or its warranted use? What could we still do after getting the answer?
 - Is this still local choice, or has the question moved to a neighboring problem—for example, search, pool policy, selector-result declaration, publication availability, or enactment?
 
 **When advice still hides the decision.** Use `C.11.DUA` when a recommendation or evidence demand still needs its receiving question, demanded work or requirement merits recovered. Return here when a current chooser and options support a local choice. An already adequate choice uses this pattern directly.

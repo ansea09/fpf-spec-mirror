@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.9.1.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
-line_start: 135653
-line_end: 135863
+line_start: 135210
+line_end: 135420
 dependencies:
   - "A.10"
   - "A.6.3.CSC"

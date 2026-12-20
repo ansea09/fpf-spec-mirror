@@ -6,12 +6,12 @@ section_id: "C.27.TA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__008_bias-annotation.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:6 — Bias-Annotation"
-line_start: 72427
-line_end: 72438
+line_start: 71932
+line_end: 71935
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,13 +45,5 @@ keywords:
 
 ### C.27.TA:6 - Bias-Annotation
 
-Lenses: **Onto**, **Prag**, **Epist**, **Arch**, **Gov**.
-
-Distortions to watch for:
-
-- **unqualified rhythm:** rhythm or cadence appears without its bearer, timing reference or the extent needed to interpret the claim;
-- **freshness-as-permission:** currentness is treated as permission, evidence, or gate passage;
-- **time-as-transformation:** timing language is treated as the transformation relation;
-- **temporal aspect mistaken for dynamics:** a temporal aspect is treated as a state-space or transition-law episteme;
-- **temporal aspect mistaken for measurement:** a temporal aspect is treated as a completed measurement construction.
+**Onto, Prag, Epist, Arch, Gov.** A rhythm can lose its bearer or reference in retelling. A date can be mistaken for permission or evidence. An interval can be mistaken for a measurement, transformation or law of change. Recover the missing relation before drawing the stronger conclusion.
 

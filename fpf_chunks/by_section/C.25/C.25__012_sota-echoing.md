@@ -6,12 +6,12 @@ section_id: "C.25:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__012_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:11 — SoTA-Echoing"
-line_start: 69729
-line_end: 69748
+line_start: 69596
+line_end: 69615
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,18 +20,19 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:11 - SoTA-Echoing
@@ -45,7 +46,7 @@ The comparison below selects lines by the quality-family problem they can solve.
 | [NIST SP 800-160 Vol. 2 Rev. 1, *Developing Cyber-Resilient Systems*](https://doi.org/10.6028/NIST.SP.800-160v2r1) | Treats cyber resilience through distinct goals, objectives, techniques, approaches, and design principles for anticipating, withstanding, recovering from, and adapting to adverse conditions. It keeps resilience from becoming one score. | The line is security-specific and intentionally broad; applying its life-cycle and risk constructs can be expensive. It does not provide one lightweight local claim identity or universal aggregation law. | Adopt the separation of scenario, measures, mechanisms, and outcomes when they are load-bearing; reject a universal resilience scalar. |
 | [OMG SACM 2.3](https://www.omg.org/spec/SACM/2.3) | Separates structured claims, argument links, artifact references, counter-evidence, and interchange packages, making an assurance case inspectable across tools. | A complete assurance case and its interchange structure can be much heavier than an ordinary quality claim. SACM does not decide which quality contributors make the claim true or whether one bundle guard is admissible. | Keep quality claim content distinct from evidence and assurance. Open `A.10` or `B.3` only on their own trigger instead of embedding an assurance case in C.25. |
 
-**FPF-local synthesis.** C.25 combines the contributions needed to express the local quality claim: one exact bearer; a single-Characteristic exit; otherwise a typed separation of load-bearing measures, scopes, windows, mechanisms, statuses, and evidence references; and a guard over only the conditions the claim states. The tuple and this conditional guard are FPF synthesis, not a claim that contemporary practice already shares one universal Q-Bundle.
+**FPF-local synthesis.** Keep the family name, distinguish the contributors and derive the recipient's conclusion at the scope where they must coincide.
 
 **Defeating and reopen conditions.** Prefer a direct domain pattern when it already supplies a clearer composite-quality identity, aggregation law, and practitioner route. Reopen C.25 when:
 

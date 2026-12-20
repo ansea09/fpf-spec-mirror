@@ -6,12 +6,12 @@ section_id: "C.40:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__012_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:11 — SoTA-Echoing"
-line_start: 94919
-line_end: 94984
+line_start: 94465
+line_end: 94531
 dependencies:
   - "C.11"
   - "C.18"
@@ -31,6 +31,7 @@ In §4.2.4 several selection rules may satisfy one report. [Javdani et al., Theo
 | --- | --- | --- |
 | Where could a proposal have stopped when only final outcomes remain? [Aldridge, Johnson and Scarlett, *Group Testing: An Information Theory Perspective* (2019), Definition 2.1 and §§2.3–2.4](https://arxiv.org/pdf/1902.06002#page=47). | **Adapt** elimination from a negative test. A proposal that passes rules out refusal on each of its rows. In §4.2.1 try the whole prefix of a failed proposal together. Use the same test to decide which later checks need a separate trial. The minimum number of trials to book follows from changing one answer at a time. | Rebuild the comparison if the rules changed between submissions or the observed result need not reveal a refusal. |
 | Which preference could make a search develop a different parent? | **Adapt** the first changed branch in [Godefroid, Klarlund and Sen, *DART* (2005), §2](https://www.cs.purdue.edu/homes/xyzhang/spring07/Papers/dart.pdf#page=2) and the partition by branching choices in [Balcan et al., *Learning to Branch* (2018), Appendix D.1.1](https://proceedings.mlr.press/v80/balcan18a/balcan18a-supp.pdf#page=28). In §4.8.3 the same conditions locate where to restart and which sequences one preference cannot produce. | If a setting also changes an observation before the first different choice, restore that dependence before reusing the history. |
+| What can I recover after a new comparison changes the archive? [Gallotta et al., *Dynamic Quality-Diversity Search*, §3](https://arxiv.org/pdf/2404.05769#page=3). | Reexamine entries and resolve new collisions. In §4.12.1 also reconstruct the successive incumbents to determine what a fixed stream of offers would produce. | When those incumbents affect generation, check which offers would still arise. |
 | How can retained material support a useful next attempt before its ultimate contribution is settled? The selected line is examined variation with warranted intermediate retention. | **Adapt** the branching-discovery argument in Stanley and Lehman's [Why Greatness Cannot Be Planned](https://link.springer.com/book/10.1007/978-3-319-15524-1) (2015, especially chapters 3–6) in sections 4.1–4.2. The historical argument supplies an action-changing alternative to keeping only the present winner; its anecdotes do not establish universal institutional policy or inevitable progress. A sufficient attainable objective remains a cheaper choice. | Reopen if receiving use shows that retention cannot support the named continuation or a cheaper direct Method supplies the whole result. |
 | What does a later search gain from inherited work? | Chao Wang, Lingling Li, Fang Liu and Licheng Jiao, [Evolutionary Intelligence for Scientific Discovery](https://arxiv.org/html/2607.09025v2), preprint, §§2–4 and 6, connect variation with retention across searches and propose comparing the same search procedure with and without access to earlier records under comparable evaluation budgets. Section 4.2 uses that comparison and also traces a changed operation back to a prior rejection. Supplying a candidate directly tests examination independently of generation. | Reconsider what to retain when the same continuation is cheaper to reconstruct, or when a changed task exposes a branch the retained material cannot reopen. |
 | Which changes to selection rules can we test in time? | §4.2.1 derives the lists to hit from what the participants can distinguish. For the underlying problem see [Chandrasekaran et al., §§1–2](https://arxiv.org/pdf/1102.1472). With one rig, ordering trials by input availability uses the single-machine argument in [Rischke, §3.6.1](https://mediatum.ub.tum.de/doc/1304664/1304664.pdf). Here the bound is attainable without interrupting a trial. | If earlier trials determine what to test next, the fixed list of trials needs revision. |

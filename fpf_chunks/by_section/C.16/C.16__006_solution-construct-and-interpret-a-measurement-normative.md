@@ -6,12 +6,12 @@ section_id: "C.16:5"
 section_title: "Solution - Construct and interpret a measurement (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__006_solution-construct-and-interpret-a-measurement-normative.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:5 — Solution - Construct and interpret a measurement (Normative)"
-line_start: 62463
-line_end: 62582
+line_start: 62406
+line_end: 62523
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -99,13 +99,11 @@ Start writing before every choice is settled: identify the wanted distinction, p
 
 ##### C.16:5.3.1 - Construct the measurement relation
 
-1. **Start with what is being measured and why.** Specify the subject, Characteristic, conditions and required range of interpretation under §§5.1-5.2. Separate what is already known from values the proposed measurement must resolve.
-2. **Follow how the indication is produced.** Describe the procedure connecting the subject to the indication. Recover the measurement principle, applicable calibration relation, or combination of both that connects the quantities. Include intermediate conversions when they change the answer. Physical laws, assessment models and instrument-specific relations come from the relevant subject knowledge; B.5:4.2 helps recover their construction.
-3. **Include influential conditions.** Consider how the apparatus interacts with the subject, what it samples or averages, and its resolution and operating range. Include an influence when its omission could change the interpretation needed for this use. Explain a correction through the relation that gives its direction and magnitude. Retain an unknown influential quantity as unknown, using available bounds or distributions when justified.
-4. **Determine what the relation resolves.** With actual or proposed indications, derive the compatible sought values and their uncertainty under §5.4. If different sought values can produce the same indication, identify that ambiguity. Work a small case or limiting case to expose an omitted influence, inconsistent units or a failed inversion. C.16.IR constructs the joint cases and distinguishes feasible alternatives from bounds that may include unattainable values.
-5. **Choose the useful return.** Supply the interpreted value, interval or conditional result when it answers the question. Otherwise identify which change could resolve the remaining ambiguity: refine the relation, change the measurement arrangement, obtain an applicable calibration or narrow the conclusion. Choose further observation by the distinction it can resolve and the work it demands, using C.11.DUA when that choice needs deliberation. C.16.RM compares changes to models, arrangements and calculation, then carries the selected repair through the interpretation while retaining the wanted quantity.
-
-When an observed discrepancy matters, compare its plausible sources in the subject account, measurement relation and actual arrangement. Change the contribution that can alter the answer; sometimes removing an unwanted influence from the arrangement is more useful than modeling it in greater detail. A model-development result states the relation and what it would establish. A claim about a performed measurement also identifies the work and obtained result under §§5.3-5.5.
+1. **What do you need to know?** Fix subject, Characteristic, conditions, range and intended use (§§5.1–5.2). Which values are known? Which must the procedure resolve?
+2. **How does the indication arise?** Connect the measuring principle, calibration and any conversions that matter. Use subject knowledge for physical laws, response models and instrument relations. [C.16.MR §4](https://fpf.tools/C.16.MR:4) develops the relation. B.5 §4.2 helps recover its construction.
+3. **What could change the answer?** Include relevant interactions, sampling, averaging, resolution and operating limits. Derive each correction with its sign and magnitude. Keep unknown influences, with justified bounds or distributions where available.
+4. **What was true when?** If the test changes the subject, [work back to the requested state](https://fpf.tools/C.16.IR:4.2). Which readings could still settle the question about it? Which could only tell us about the changed subject? Establish compatible values and uncertainty (§5.4). Try a small or limiting case to expose missing influences, unit errors or a lost solution.
+5. **What would help?** Return a sufficient value, interval or conditional result. If several answers fit, [find an observation that separates them](https://fpf.tools/C.16.IR:4.5). If a reading conflicts with an expectation, compare explanations in the subject, model, calculation and arrangement. Consider a better relation or calibration, removing an influence or narrowing the claim. [What must you record before the change](https://fpf.tools/C.16.RM:4.3)? Compare gain and work (C.11.DUA). Claiming an actual measurement requires the work and result in §§5.3–5.5.
 
 Instrument resolution describes how small a change in the measured quantity can produce a perceptible change in indication. Extra display digits alone establish neither that capability nor a smaller uncertainty in the result. When comparing two measurement models, hold the question, subject and conditions fixed or establish how the observations bear on the same quantity. Apply B.5.MR:4.2 if the claim is that the second model strictly refines the first. A change of instrument may supply new evidence for that comparison.
 

@@ -6,12 +6,12 @@ section_id: "C.16.IR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:5 — Archetypal Grounding"
-line_start: 63106
-line_end: 63157
+line_start: 63037
+line_end: 63071
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -27,31 +27,20 @@ keywords:
 
 #### C.16.IR:5.1 - One source, two loads and an unidentified influence
 
-Suppose a source has unknown open-circuit voltage E ≥ 0 and finite internal resistance Rs ≥ 0. An ideal meter of known input resistance Rm > 0 reads the connected voltage:
+Was the open-circuit voltage E at most 8 V? For E ≥ 0, finite internal resistance Rs ≥ 0 and meter resistance Rm > 0 the [ideal model](https://fpf.tools/C.16.MR:5.1) gives V = E·Rm/(Rs + Rm). A reading of 5 V at 1 MΩ gives E = 5 V·(1 + Rs/(1 MΩ)). Thus E ≥ 5 V. Both 5 V at Rs = 0 and 10 V at Rs = 1 MΩ fit.
 
-`V = E*Rm/(Rs + Rm).`
+**Change the load.** Repeating an ideal reading adds nothing if conditions stay fixed. Increasing meter resistance raises a positive reading when Rs > 0 and leaves it unchanged when Rs = 0. At 3 MΩ suppose we read 7.5 V. If E and Rs stayed fixed,
 
-The relation and passive-source assumptions are supplied. The question is whether E is at most 8 V.
+    V1*(1 + Rs/R1) = V2*(1 + Rs/R2)
+    Rs = (V2 - V1)/(V1/R1 - V2/R2)   for a nonzero denominator.
 
-A reading of 5 V with Rm = 1 MΩ gives:
+This gives Rs = 1 MΩ and E = 10 V, ruling out E ≤ 8 V. Substitution returns both readings. If the denominator vanishes, return to the original equations. For two zero readings E = 0 and any allowed Rs fits.
 
-`E = 5 V*(1 + Rs/(1 MΩ)).`
+**Can we still answer about the first moment if E changed?** Keep only Rs fixed. Write r for Rs in MΩ. In volts the two equations give E₁ = 5 + 5r and E₂ = 7.5 + 2.5r. Subtract. The drop d = E₁ − E₂, in volts, is −2.5 + 2.5r. Eliminating r gives
 
-Rs = 0 and E = 5 V fit the reading; Rs = 1 MΩ and E = 10 V also fit it. The threshold question is unresolved. The reading does establish E ≥ 5 V under the stated domain.
+    E₁ = 10 V + 2d.
 
-What else could distinguish the 5 V and 10 V sources? Under this ideal model another reading with the same meter leaves exactly the same possibilities. Its input resistance is something we can vary: changing the load changes the voltage drop when the source has internal resistance. Choose a second known load and work out what the two readings can establish together. Here a meter with Rm = 3 MΩ reads 7.5 V. Assume E and Rs stayed unchanged between the readings and both meters obey the given model. The equations then share those two unknowns. Express E from each equation and equate:
-
-`V1*(1 + Rs/R1) = V2*(1 + Rs/R2).`
-
-Hence, when the denominator is nonzero,
-
-`Rs = (V2 - V1)/(V1/R1 - V2/R2).`
-
-The supplied readings give Rs = 1 MΩ and E = 10 V. Substitution recovers both 5 V and 7.5 V. The answer to E ≤ 8 V is now no.
-
-The inference depends on the shared-source condition. If E changes between readings, replacing it with E1 and E2 leaves the original inference unsupported. A second number is useful through the relation connecting its measurement to the first.
-
-For two zero readings under the same model, E = 0 follows while Rs can be any finite nonnegative value. A zero denominator in the derived formula is a reason to return to the original equations. Full recovery of Rs is unnecessary for this voltage result.
+If the voltage could only fall or stay level, E₁ ≥ 10 V still settles the question. If it could rise by 1 V, r = 0.6 gives 8 and 9 V. With no change, r = 1 gives 10 V twice. Both fit the indications but give opposite answers. With changing Rs the elimination itself needs revision.
 
 #### C.16.IR:5.2 - A saturated reading can settle one threshold
 
@@ -65,13 +54,7 @@ The reading still settles y ≥ 8. It no longer settles y ≥ 10, since y = 9.8 
 
 #### C.16.IR:5.3 - Combining counter remainders
 
-A device starts at zero, increments once per event and stores N modulo 16. No reset or missed event occurs. A supplied count bound is 0 ≤ N < 100. The stored value 5 permits:
+A counter starting at zero advances once per event, without misses or resets. It records N modulo 16. A reading of 5 with 0 ≤ N < 100 gives N = 5 + 16k for integers k from 0 to 5. Thus N < 90, but 21 and 37 give different answers to N < 30.
 
-`N in {5,21,37,53,69,85}.`
-
-These six values come from `N = 5 + 16*k` with an integer k in the range allowed by the bound. They all satisfy the original operation. The reading settles N < 90, while N < 30 remains unresolved; 21 and 37 are witnesses.
-
-Suppose a second counter starts at the same event boundary, counts the same events, and stores N modulo 17. It reports 4. Test the six candidates against this second relation: only N = 21 remains. The physical event correspondence and initialization make the mathematical intersection appropriate.
-
-If the supplied bound is relaxed to N < 300, both 21 and 293 satisfy the two remainders. The earlier uniqueness conclusion therefore depended on the bound. If the counters cover different event intervals, use separate counts and recover the relation between them before combining their readings.
+A second counter starting at zero over **the same events** reports 4 modulo 17. Since 16 is one less than 17, we need 5 − k to leave remainder 4. Hence k = 1 + 17j and N = 21 + 272j for integral j. Only 21 fits. With N < 300, 293 fits too. A counter installed later needs a relation between its own interval and the earlier one.
 

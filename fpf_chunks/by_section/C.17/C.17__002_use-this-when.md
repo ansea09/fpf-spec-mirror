@@ -6,12 +6,12 @@ section_id: "C.17:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__002_use-this-when.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:0 — Use this when"
-line_start: 64495
-line_end: 64516
+line_start: 64404
+line_end: 64417
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,21 +51,13 @@ keywords:
 
 ### C.17:0 - Use this when
 
-Use C.17 to judge the novelty, usefulness or eligibility of a design, code change, theory, policy proposal, dated Work occurrence or finite candidate set. A claim about novelty names what the bearer differs from. A claim about usefulness names what it helps achieve. A claim about eligibility names the conditions it must meet.
+Use C.17 to judge the novelty, usefulness or eligibility of a design, code change, theory, policy proposal, dated Work occurrence or finite candidate set.
 
-If the claim arrives as *learning progress*, *learned novelty*, or information gain described as *learning*, and the bearer or result is still hidden, apply `E.10.LRN` and the direct result owner first. Enter C.17 only after identifying the bearer and the novelty, use, surprise, creativity, or other characterization question. Stop at the direct result when there is no characterization question to answer.
+For *learning progress*, *learned novelty*, or information gain described as *learning*, first resolve any hidden bearer or result through `E.10.LRN` and the direct result owner. Continue here if a question of novelty, use, surprise, creativity or other characterization remains.
 
-Begin with the smallest useful answer:
-1. identify the bearer being discussed;
-2. for a claim of novelty, identify what the bearer is compared with.
-3. for a claim of usefulness or eligibility, identify the objective or applicable must-criterion.
-4. state what the evidence supports for that claim and where its support ends.
+**What changes in practice.** Replace a creativity label with a supported judgement. What does this bearer differ from? What does it help achieve? Which conditions must it meet? Give the difference or consequence, the evidence, uncertainty and limits. Stop if the recipient can act on that qualitative answer. Another team can reuse it where those grounds still hold.
 
-Stop when the qualitative answer meets the intended use. Another team can reuse that answer with its evidence, comparison basis or criterion, and limits. Check that those grounds still apply to its question.
-
-Develop a coordinate when the receiver needs its value. A direct qualitative comparison can answer which features differ between two designs. Prepare profiles when the receiving use needs to compare their coordinates under a declared comparator, for example to test dominance across criteria. For later inspection, preserve the grounds for the claim actually made.
-
-**What changes in practice.** A team can replace an unqualified creativity label with the comparison basis, practical criterion, supported difference, consequence, uncertainty, and stopping point. When numbers matter, it can also reproduce the complete result chain.
+If a value matters, develop its coordinate. To compare profiles, for example by dominance, use a declared comparator. For later inspection preserve the grounds for each claim. Can the next team still reconstruct the comparison if a source withdraws (§4.1)?
 
 **Not this pattern when.** To produce candidates, use the generation Method for the task. Use `C.40` when you need to develop and examine a variation. Use `C.18` for the generation account and for Archive or Front maintenance. Use `C.19` to change pool treatment, `G.5` to declare selector-facing set results, `C.11` to make a choice and `A.13` to characterize agency or autonomy. Use C.17 to report characteristics and bounded conclusions, not to generate, retain, rank, approve, fund, enact, make a service promise, classify a person as creative, measure a person's creative capacity, organize a team, or prescribe a workflow.
 

@@ -6,20 +6,23 @@ section_id: "C.27.RTA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__010_consequences.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:9 — Consequences"
-line_start: 72651
-line_end: 72654
+line_start: 72171
+line_end: 72174
 dependencies:
   - "A.1.STM"
   - "A.15.8"
   - "A.22.CGUS"
   - "A.6.P.RI"
+  - "C.27"
   - "C.27.TA"
+  - "C.29.1"
   - "C.39"
   - "C.43"
+  - "C.44"
   - "E.18.NET"
 keywords:
   - "anticipation"

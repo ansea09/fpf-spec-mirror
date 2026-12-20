@@ -6,12 +6,12 @@ section_id: "C.24:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__002_use-this-when.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:0 — Use this when"
-line_start: 69124
-line_end: 69232
+line_start: 69027
+line_end: 69113
 dependencies:
   - "A.10"
   - "A.15"
@@ -23,7 +23,10 @@ dependencies:
   - "C.16"
   - "C.18"
   - "C.19"
+  - "C.25"
   - "C.28"
+  - "C.40.JF"
+  - "C.44"
   - "C.5"
   - "E.17"
   - "E.23"
@@ -44,14 +47,7 @@ keywords:
 Use `A.15.7` first when ongoing Work still needs the next action to be chosen from current facts within a domain Method. Enter `C.24` only after that action is fixed and tool or service calls must be planned. A call plan is neither the situation-responsive decision nor proof that the chosen action was performed.
 
 
-Use `C.24` when an operative instruction, commitment, domain prescription or decision has fixed the action or option and the practical question is now:
-
-- which admitted Methods to call, in what order;
-- which applicable time, compute, cost or risk budget to reserve;
-- what stops or replans the route; and
-- whether the useful output is a `CallPlan` or a `CheckpointReturn`.
-
-Do not use it to generate candidates, keep a live pool, choose among unresolved options, execute calls, or score completed Work.
+Once the action is fixed, **what will the performer still be able to do after each call?** Plan the Methods, order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). Keep generation, selection among open options, execution and scoring with their own Methods.
 
 #### C.24:0.1 - What goes wrong if missed
 
@@ -71,9 +67,7 @@ Do not use it to generate candidates, keep a live pool, choose among unresolved 
 
 **First useful move.** Recover what fixes the action and its completion conditions. An accepted one-off commission may already name the required result and recipient while leaving the route for the planner to choose. Establish which required results are already available and what still has to be done with them. If a usable result can be delivered as ordered, plan its delivery. If the order requires a fresh performance, include it. Reuse an adequate known route for the remaining work.
 
-Otherwise, work backwards from the required result to admitted Methods and their needed inputs, then follow the proposed route forwards from the available inputs as in section 4.1.
-
-Return the supported ordered calls, applicable budget and stop or replan conditions, or the particular missing contribution or condition. Add route-description refs where they are needed to understand or qualify the route.
+Otherwise work backwards to admitted Methods and their inputs, then forwards to delivery (§4.1). Return the order, budget and stopping conditions or identify the missing contribution. Cite a route description where it helps resolve the choice.
 
 **Not this pattern when.** Use `C.11` while fixed-option choice is unresolved, `C.19` while treatment of a live pool is unresolved, `G.5` when the current task is selector-facing result declaration, `A.15.5` for work-entry readiness, and `A.15.1` when the question is what Work actually occurred or which Method it enacted.
 
@@ -81,7 +75,7 @@ Return the supported ordered calls, applicable budget and stop or replan conditi
 
 1. What fixes the action or option, who can change it, and which choices about the route remain yours?
 2. What still has to reach the recipient? Work back to the available inputs and choose the admitted Methods whose results can supply the missing contributions.
-3. Which budget is current: a still-upstream probe budget or an enactment/call budget?
+3. Who pays for checking the route? What must remain available on each answer, even if the check succeeds?
 4. What event stops or replans the route?
 5. Is the useful output a plan, a checkpoint, or a return to a neighbouring pattern?
 
@@ -115,20 +109,11 @@ CallPlan:
   nextPlannedAction
 ```
 
+Reuse the same `actionBasis` in a checkpoint.
+
 ```text
 CheckpointReturn:
-  actionBasis:
-    commissionedAction?:
-      operativeInstructionOrCommitmentRef
-      actionAndCompletionConditions
-    domainPrescribedAction?:
-      methodRef
-      prescriptionRef
-      prescribedAction
-      applicabilityAndStop
-      intendedWorkPlanRef?
-    situationResponsiveDecisionEpistemeRef?  # A.15.7
-    fixedOptionChoiceResultRef?               # C.11 choose-now result
+  actionBasis
   objectiveOrTaskFamily
   testedMethodRefs
   testedMethodDescriptionRefs?
@@ -140,11 +125,7 @@ CheckpointReturn:
 ```
 
 
-`nextPlannedAction` and `recommendedNextAction` are local fields. Cite the grounds sufficient to fix this action. Where an instruction fixes the deliverable and a binding prescription fixes a further condition, retain both. One sufficient ground can stand on its own.
-
-Add one of the branch-specific refs in C.24:4.4 only when that constraint still affects the plan. A plan with no current policy branch needs no policy placeholder.
-
-If neither output can cite its accepted action basis and state what happens next, the C.24 work is unfinished.
+Give sufficient grounds for the action and state what happens next in the applicable local field. Keep a binding prescription alongside an order when both matter. Add a constraint from §4.4 only while it applies.
 
 When an instruction, prescription or decision changes, establish what still fixes this action under the governing terms. Another sufficient ground can keep the action fixed. A withdrawal that cancels the work calls for stopping it. If a choice reopens, return it to the holder of the commission, the domain Method, A.15.7 or C.11 as appropriate. A changed live-pool branch returns to C.19.
 

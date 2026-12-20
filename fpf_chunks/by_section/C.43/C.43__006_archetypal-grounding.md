@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:5 — Archetypal Grounding"
-line_start: 100286
-line_end: 100402
+line_start: 99833
+line_end: 99951
 dependencies:
   - "A.12"
   - "C.11"
@@ -35,7 +35,9 @@ Without another observation, either action has expected score 40. A test costing
 
 Testing pays when the workshop chooses by expected score. For a guarantee, consider what can happen on bad material. Even after a good report the material can be bad. Running fast then scores −25 after the test fee. Cautious operation scores 35. With these two operating choices, paying for the test would put a guaranteed 40 out of reach.
 
-Return to the expected score. If the workshop has to choose how to run the batch before it sees the report, either fixed choice gives an expected net score of 40 − 5 = 35. If testing instead consumes the only fast-operation window, the available post-test action is cautious and again gives 35. The same informational accuracy then has a different practical value because the continuation changed.
+**Return to expected scores. How can two different obstacles bring the expectation down to 35?** If the workshop must commit before seeing the report, either fixed choice gives `40 − 5 = 35` on average. If testing instead consumes the only fast-operation window, the operator has to run cautiously and earns 35 for certain.
+
+**Suppose both difficulties occur together.** Restoring the report alone still leaves only cautious operation. Restoring the window alone still forces a choice without the report. Restore both and the expected score rises by `53 − 35 = 18` before paying for the repairs. If we can skip the test, however, we can already earn 40. The two repairs together must cost less than 13 to make testing strictly preferable to that course. [Compare the two changes together](https://fpf.tools/C.11:4.2.2) before rejecting either for its performance on its own.
 
 Return to the case where both operating choices remain open when the report arrives. Now suppose outsourcing the batch is feasible, gives 55 under the same basis, and remains available after the test. Without testing, outsourcing is the best available continuation. With testing, choose fast operation after a good result and outsource after a bad one. The expected net score is 0.5 × 76 + 0.5 × 55 − 5 = 60.5. The net informational gain is now 5.5 because the workshop could already earn 55 by outsourcing. Comparing 60.5 with the 40 from cautious operation would wrongly attribute the benefit of outsourcing to the test. Adding a feasible alternative changes both the conditional policy and the value of testing.
 

@@ -6,12 +6,12 @@ section_id: "C.22.2:22"
 section_title: "First Practical Entry Aid"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__023_first-practical-entry-aid.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:22 — First Practical Entry Aid"
-line_start: 68724
-line_end: 68751
+line_start: 68628
+line_end: 68651
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,14 +73,10 @@ These likely practitioner entry phrases point to `C.22.2`:
 Direct-entry cues that are not `C.22.2`:
 
 - accepted method or work planning: use `A.15`;
-- proof, provenance, reliability or assurance claim: use its direct subject rule; add `A.10` for a needed replayable account, `G.6` for a needed graph representation, or `B.3` for a named assurance claim;
+- Use A.2.4 for evidence or status use of an episteme. For proof, provenance, reliability or assurance apply the rule for the particular claim. Add A.10 for a replayable account, G.6 for a graph and B.3 for an assurance claim where required.
 - local choice among explicit options: use `C.11`; use `G.5` when selector-facing set-result declaration is current; when that result already exists and actual audience availability is current, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability;
-- agent tool-call, gate, or autonomy claim: use `C.24`, `E.16`, or `A.21`; `ProblemCard` may only name the problem-side cue or relation named by value;
+- For a tool call use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
 - ordinary discussion with no downstream receiving use: no `C.22.2` use.
 
-First-use Thin-card test:
-
-Aim for a Thin card that fits on one page when only the core content is needed. Use `2.1` to recover: signal; one joint EntityOfConcern, effective ReferenceScheme, and ClaimScope; claim family; not-wish or not-preselected-Work reason; improvement check or acceptance probe when needed; and one governed next use.
-
-That use may be `P2W-ready`, characterize, compare or parity, search or pool, refresh, retire, `abstainOrNoChange`, or apply the FPF pattern that defines or constrains the claim, relation, or boundary outside the card.
+For a first card, try the six questions in §2.1 on one page. Which of the listed next uses can you support? If the recipient needs to know who could change the result even after a successful delivery, start with §2.2.
 

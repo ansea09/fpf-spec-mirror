@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 64960
-line_end: 65262
+line_start: 64863
+line_end: 65196
 dependencies:
   - "A.15"
   - "A.19"
@@ -245,7 +245,7 @@ For example, take rectangular cooling layouts with the same connection operators
 
 For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings.
 
-**Who can reach the front after withdrawals?** With fixed comparisons a surviving front member stays there. For any candidate ask whether an allowed loss can remove every dominating rival **and leave the candidate eligible**.
+**Who can reach the front after withdrawals?** With fixed comparisons a surviving front member stays there. For any candidate ask whether an allowed loss can remove every dominating rival **and leave the candidate eligible**. If a source takes away tests that determine the comparison, see §4.4.5.
 
 If up to *k* candidates can leave, stop at *k* + 1 distinct rivals. One must survive. If any set of up to *k* can leave, every candidate with fewer rivals can reach the front. Remove all its rivals.
 
@@ -337,6 +337,37 @@ In the example the remaining lines cross at `p = 1/2`. The original minimum chan
 Apply §4.4.3 to these requests. Even for one optimum, consider alternative ways to meet the request when choosing inputs. Two methods on the same line may need different parts. The method your supplier omitted might reuse a part needed elsewhere. To rule out a cheaper package account for those alternatives, including the operations and rights needed to build the methods.
 
 If the preference also directs which variants get generated or tested, use C.40 §4.8.3 to find the first choice that would change. Changing the scores of old attempts cannot supply missing trials.
+
+##### C.18:4.4.5 - Which choices could change after a source withdraws?
+
+A supplier withdraws a collection of test cases. You can still build every candidate. Could the choice of what to develop next change? Here the **comparisons** change. Counting lost rivals (§4.4.1) would miss the effect.
+
+**Put the candidates in rows and the sources in columns.** Suppose each choice minimizes the worst cost over the same remaining sources. For example, use the longest time on any test, taking the maximum within each source first. For greatest Novelty under C.17 §4.1 use the greatest similarity instead. For the remaining sources R take each row maximum `M(A,R) = max { cost(A,r) for r in R }`. Choose the smallest maximum with a fixed priority at ties.
+
+Use a finite table of known comparable costs. A withdrawal removes a whole column everywhere. It leaves the other entries, offers and eligibility unchanged at each choice under study. Allow any loss of up to `k` columns leaving at least one. If the actual loss is known, cross out just those columns and compare again.
+
+**What suffices for a new score?** Before giving up access, keep the largest `k + 1` entries per row with their source identities, or the whole row if shorter. At least one must survive. The largest survivor gives the exact new maximum. Break ties between sources arbitrarily for this purpose. Keeping several tests from the same source can lose them all at once. Check permission to retain and use the values. If the recipient must reproduce a test or build a discarded candidate, secure that access separately (§4.1).
+
+**Could one set of withdrawals explain several choices together?** For each desired winner A and each rival B in that offer require `M(A,R) ≤ M(B,R)`. Require strict inequality if B wins ties. Start with every column present.
+
+1. Find a failed comparison. Cross out a column where the desired winner attains its current maximum. Repeat across **all** the requirements.
+2. Stop if you would exceed the allowance or lose the last column. The choices are impossible together. If all comparisons pass, the columns left give the largest set that works.
+
+Why is that deletion forced? Keeping the column would preserve the losing cost. The rival’s maximum could only stay put or fall. Even a tie lost by priority would remain a loss. Thus every solution omits that column. With the short rows above, make at most `k + 1` passes. On each pass take the first surviving entry per row in descending order and check the comparisons. This establishes sensitivity to withdrawals. For the actual decision use the agreed sources.
+
+**Example.** A team must pick a method from A and B. Another must pick from B and C. Both minimize the longest time, in seconds.
+
+| Method | X | Y | Z |
+| --- | --- | --- | --- |
+| A | 90 | 30 | 5 |
+| B | 80 | 70 | 10 |
+| C | 85 | 60 | 40 |
+
+Could they choose A and B respectively? A loses to B, forcing loss of X. Now A beats B but B loses to C, forcing loss of Y. On Z both choices hold. Each choice alone is possible with at most one loss. Together they require two.
+
+**Return to the search.** To find the earliest vulnerable choice in a recorded run, take the offers in order. Ask of each rival separately whether it could beat the recorded winner. If one can beat it, the old winner is displaced even if a third candidate wins. Stop at the first such offer. All earlier winners survive every allowed loss, so this offer will still arise if the conditions in C.40 §4.8.3 hold. See C.40 §4.12.1 for what happens when the winner generates the next candidate.
+
+Changing the encoder, averaging over neighbors or changing eligibility calls for a fresh derivation. Here one surviving entry fixes one maximum while its rival’s cannot rise.
 
 #### C.18:4.5 - Cultural And Architecture Variant Boundaries
 

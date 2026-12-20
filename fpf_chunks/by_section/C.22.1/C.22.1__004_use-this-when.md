@@ -6,12 +6,12 @@ section_id: "C.22.1:3"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__004_use-this-when.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:3 — Use this when"
-line_start: 67558
-line_end: 67563
+line_start: 67499
+line_end: 67504
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,7 +39,7 @@ keywords:
 
 ### C.22.1:3 - Use this when
 
-- the live task-family adaptation claim is not only that a holder or dyad solved a task, but how fast it acquired usable specialization on a declared task family
+- you need to know what the holder or dyad learned to do, how soon and with whose help
 - comparison must account for the work-measure threshold target, prior exposure, adaptation budget, transfer field, and reuse window
 - movement into a new solution corridor or stepping-stone family is part of the novelty claim
 

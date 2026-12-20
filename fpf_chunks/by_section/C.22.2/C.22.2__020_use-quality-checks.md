@@ -6,12 +6,12 @@ section_id: "C.22.2:19"
 section_title: "Use-Quality Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__020_use-quality-checks.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:19 — Use-Quality Checks"
-line_start: 68635
-line_end: 68646
+line_start: 68551
+line_end: 68554
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,13 +58,5 @@ keywords:
 
 ### C.22.2:19 - Use-Quality Checks
 
-These checks protect the card's practical use.
-
-| Check | Quality question |
-|---|---|
-| Recognition | Can the practitioner recognize the working situation before outside-governed relation material appears? |
-| Thin affordance | Can the Thin contract in `C.22.2:2.1` fit under one page when only its core items are current? |
-| Next use | Does the card choose `P2W-ready`, characterize, compare, search, refresh, retire, archive, `abstainOrNoChange`, or the FPF pattern governing the named claim kind, relation kind, or boundary? |
-| Record budget | Are heavier fields present only because they change the current move? |
-| P2W export | Does the card state what P2W may use now and which subject-pattern cues remain outside the card? |
+Can someone recognize the situation before having to classify the relations? Try putting the Thin form (§2.1) on one page. Keep additional fields only where they change the next step. Can the recipient tell which of the uses in §2.1 they can support, what may go into P2W, and where they must turn for a separate decision?
 

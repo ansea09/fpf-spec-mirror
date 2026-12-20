@@ -6,12 +6,12 @@ section_id: "C.17:4"
 section_title: "Core characteristics"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__006_core-characteristics.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:4 — Core characteristics"
-line_start: 64587
-line_end: 64637
+line_start: 64488
+line_end: 64539
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,18 +55,19 @@ Each selected characteristic has a declared Scale, polarity, admissible operatio
 
 #### C.17:4.1 - Novelty: unlike which admitted set?
 
-Novelty describes supported difference from a finite comparison corpus under one declared similarity Method. When that Method returns a calibrated similarity result on `[0,1]` for each like-for-like comparison, that source result keeps its declared Similarity Scale. The following transformation defines a bounded value on a corresponding declared Novelty Scale, whose meaning is difference from the corpus and whose positive polarity increases as maximum similarity falls:
+Novelty describes supported difference from a finite corpus. Suppose the declared Method gives a similarity calibrated or lawfully normalized to `[0,1]` for each like-for-like comparison. Keep each result on its Similarity Scale. On the corresponding Novelty Scale a smaller maximum similarity gives greater Novelty.
 
 `Novelty = 1 - max similarity(bearer, corpus member)`
 
-The maximum requires a nonempty set of comparable members. To report it for the whole declared corpus, establish the largest value, either directly or by bounding the remaining similarities by a value already attained. With partial coverage, report the supported bounds or identify the subset for which a value is known. An empty corpus needs a separately defined initialization convention if a value is required. A declared normalization to `[0,1]` may be part of the Method; state its source Scale and transformation. If the Method uses another similarity or distance Scale, state the lawful coordinate construction and resulting Scale instead of reusing this formula. Subtracting an unrestricted result from one does not make it bounded.
+Use a nonempty set of comparable members. Establish the maximum directly or bound every remaining similarity by an attained value. Otherwise report bounds or name the subset assessed. For an empty corpus a value requires a separate initialization rule. For normalization to `[0,1]` name the source Scale and transformation. On another Scale give its own coordinate construction and resulting Scale.
 
-When the Method compares representations or observations rather than the evaluated bearers themselves, name each bearer and the value compared, together with the describing, projection, measurement, or other stated relation that lets the comparison support the bearer-level claim. Use a compatible basis for corpus members, or state the mapping and relevant loss. A direct like-for-like comparison of epistemes needs no extra representation relation.
+When comparing representations or observations, identify the bearers and what was compared. How does the description, projection or measurement support a claim about those bearers? Use compatible representations or give the mapping and its loss. Direct comparison of like epistemes needs no such step.
 
-A robust top-k variant is allowed when declared. The result identifies the Novelty Characteristic and Scale editions, corpus and inclusion rule, source editions, comparison window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence, and intended use. Changing any load-bearing element creates a different comparison basis or result edition.
-Those identifiers make the result reproducible; they do not by themselves show that the value is robust. When the value materially affects a comparison or pool treatment, use diagnostics suited to the claim. For example, inspect the nearest corpus members and their distances, repeat the reading with a plausible alternative corpus or similarity Method and report the sensitivity, and remove a claimed invariance to see whether it materially changes the result. If no robustness check was performed, report the supported value and uncertainty without calling it robust.
+Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
-Novelty is neither timeless originality nor a property detached from its comparison basis. A label such as `Novelty@context` is not an executable input and must not substitute for the result chain.
+**Can I reuse the old maximum?** After withdrawals alone it stands if a closest match remains and similarities stay fixed. Suppose two closest designs come from one supplier. Losing that supplier can remove both. If up to `k` suppliers might withdraw, take each supplier’s maximum first. Keep the leading `k + 1` **distinct suppliers** with their values, or all if fewer. With disjoint collections and at least one supplier left, use the largest surviving value. C.18 §4.4.5 shows why and tests whether the same withdrawals could reverse several choices together.
+
+These extra values serve to recover one maximum. A top-k measure such as a mean over neighbors is a different Method. When a comparison or pool decision depends on Novelty, check sensitivity. For example, examine the nearest matches and distances, vary a plausible corpus or Method, or remove a claimed invariance and report the effect. Claim robustness only to changes the evidence covers.
 
 #### C.17:4.2 - Use-Value: useful for which objective?
 

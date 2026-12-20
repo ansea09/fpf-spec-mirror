@@ -6,12 +6,12 @@ section_id: "C.25:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__003_problem.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:2 — Problem"
-line_start: 69606
-line_end: 69620
+line_start: 69489
+line_end: 69492
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,32 +20,22 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:2 - Problem
 
-Without a normal form for engineering quality families:
-
-1. **Composite families are scalarized illegally.**
-   Terms such as *resilience*, *security*, or *maintainability* are treated as if one number exhausted them.
-2. **Scope is confused with measurement.**
-   A claim's `ClaimScope` / `WorkScope` is spoken of as if it were a magnitude rather than a USM set-valued applicability object.
-3. **Mechanism and status are mistaken for evidence or metrics.**
-   Presence of redundancy, certification, or audit controls is described as if it were itself a measurement value.
-4. **Guards become unstable.**
-   Admission checks silently mix scope coverage, numerical thresholds, mechanism presence, and evidence freshness in one phrase.
-5. **The governing pattern for the quality claim remains unclear.**
-   After `C.16.Q` repairs a bare quality term, or `C.16.P` repairs characteristic, scale, score, metric, or proxy wording inside that term, the admissible endpoint is unclear unless FPF distinguishes single-CHR cases from bundle-shaped quality families.
+A family name such as *resilience* can hide a measurement, a scope of application, a required mechanism and the status of its evidence. The reader needs to know which can fail separately and which combination carries the claim. Use C.16.Q to clarify the quality in question and C.16.P to resolve ambiguous measurement terms.
 

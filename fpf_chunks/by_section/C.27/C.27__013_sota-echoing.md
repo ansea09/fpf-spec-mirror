@@ -6,12 +6,12 @@ section_id: "C.27:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__013_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:11 — SoTA-Echoing"
-line_start: 72152
-line_end: 72179
+line_start: 71719
+line_end: 71748
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -50,7 +52,9 @@ keywords:
 
 ### C.27:11 - SoTA-Echoing
 
-The source set below is the June 2026 basis for C.27's claim-adequacy rules. Reopen the source use when newer work changes one of the named obligations.
+**From readings to a limit.** [Hong, Ghoukasian and Kratsios, Appendix B](https://arxiv.org/pdf/2609.03129#page=31) use the McShane and Whitney bounds in Lipschitz regression. Section 3.5 uses the upper envelope construction with bounded reading errors. To guarantee a ceiling we need the greatest admissible error, even when the best estimate is much lower. The rate constraint needs grounds in the actual process.
+
+The following sources informed the June 2026 account of changes in rate and rhythm. Revisit them when the use or the available methods change.
 
 | Source line | Lesson retained in C.27 | Boundary |
 | --- | --- | --- |

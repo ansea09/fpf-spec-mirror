@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.6.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
-line_start: 107810
-line_end: 107895
+line_start: 107367
+line_end: 107452
 dependencies:
   - "E.2"
 keywords:

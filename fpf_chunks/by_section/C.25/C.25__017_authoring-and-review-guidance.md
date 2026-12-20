@@ -6,12 +6,12 @@ section_id: "C.25:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__017_authoring-and-review-guidance.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:16 — Authoring and Review Guidance"
-line_start: 69885
-line_end: 69914
+line_start: 69726
+line_end: 69740
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,47 +20,33 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:16 - Authoring and Review Guidance
 
 #### C.25:16.1 - For authors
 
-Begin with *what would make this claim false?* Then:
-
-1. identify the exact bearer and the quality-family label used in the claim;
-2. if one measure on one declared Scale carries the claim, state that Characteristic and stop;
-3. otherwise add only the differently typed contributors that jointly carry the claim;
-4. omit scope, window, mechanisms, status, or evidence when changing that slot would change neither the claim nor the receiving action;
-5. identify the enclosing C.2.1 episteme through its claim content, bearer, and effective ReferenceScheme; and
-6. add a proxy, gate, publication, evidence relation, or assurance result only when its own receiving question is current.
-
-The schema remains available for a demanding case; it is not the authoring order for every bundle.
+Start from the failure the reader must distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
 
 #### C.25:16.2 - For assessors
 
-A checking reader should ask:
-
-- whether the chosen endpoint shape is admissible,
-- whether any scope slot is described as a scalar,
-- whether mechanism presence has been mistaken for a metric,
-- whether the window is optional or load-bearing,
-- and whether any summary proxy is being used to replace the underlying bundle.
+Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. Find out which combination was actually used. Apply §20 to the resulting account.
 
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-Resist a guard such as *resilience must be high*. Cite the exact quality-claim episteme or addressed claim and name only the slots the decision uses—for example one scope, one measure threshold, a load-bearing window, or a required mechanism. Do not require an absent slot merely because the source claim uses Q-Bundle-shaped content.
+Translate *resilience must be high* into the acceptance conditions of this decision (§19.2). Leave unused slots out.
 

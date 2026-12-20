@@ -6,12 +6,12 @@ section_id: "C.26.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__002_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:1 — Problem frame"
-line_start: 70693
-line_end: 70712
+line_start: 70368
+line_end: 70389
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -43,6 +43,8 @@ keywords:
 Use this pattern when a boundary read, meeting, metric, API read, dashboard, workshop, survey or message is used as evidence of state, and a possible effect of that interaction on the reported state could change the decision. Recover which state the output supports before deciding whether the read is passive, probe-coupled, or unresolved.
 
 The useful move is to recover what the interaction read, what it changed and which state its output can support. That ordinary result can finish the use. Add QL only under the separate C.26 activation test.
+
+If reversing two checks seems to change the result, begin with the cases that actually reached each check (§4.4.1).
 
 | Working surface | Value |
 | --- | --- |

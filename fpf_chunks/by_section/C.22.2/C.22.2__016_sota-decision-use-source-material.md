@@ -6,12 +6,12 @@ section_id: "C.22.2:15"
 section_title: "SoTA Decision-Use Source Material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__016_sota-decision-use-source-material.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:15 — SoTA Decision-Use Source Material"
-line_start: 68579
-line_end: 68604
+line_start: 68503
+line_end: 68527
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,15 +70,14 @@ The following external sources are adopted or adapted only where they change thi
 
 For a claim extending beyond these uses, obtain its support under the pattern that defines or tests that claim; the dispositions above supply no additional warrant.
 
-The following questions connect the source contributions to decisions in the card. Use the row whose distinction is current:
+**Which part of the formulation needs another look?** Trace the change back to the claim or next use that depended on the old answer. Check the Thin items (§2.1) it affects. Reconsider each affected conclusion even when the final disposition stays the same.
 
-| Source or relation cue | Shortcut rejected | Required local result | Reopen condition |
-|---|---|---|---|
-| Problem framing is ambiguous and abstraction shifts matter. | Symptom, root-cause story, request, or ticket is treated as the problem. | Recover signal, framed problem representation, EntityOfConcern, effective ReferenceScheme, ClaimScope, viewpoint qualification, and an improvement check or rival formulation when the current use needs them. | Reopen when scheme, scope, viewpoint, rival formulation, evidence need, or improvement or acceptance probe changes. |
-| P2W uses only a reviewable problem-side record. | `P2W-ready` is treated as Work authorization, gate passage, method selection, evidence proof, assurance, or selected solution. | State problem-formulation follow-up reason, validation boundary, readiness disposition, retained P2W use, blocked attempted use, and subject-pattern cue when an outside claim is current. | Reopen when the signal, EntityOfConcern, ReferenceScheme, ClaimScope, acceptance probe, follow-up reason, validation boundary, freshness, or named outside claim changes. |
-| QD, OEE, and set-return work produce archives, fronts, pools, and selected sets. | A score or winner label substitutes for the source-set and selection basis. | Preserve `sourceSetRef`, source set kind, selection or retention criterion, and a declared next use; apply the governing set, parity, archive, pool, or refresh pattern when current. | Reopen when the source set, retention criterion, parity relation, archive, pool, front, selected set, budget, window, or freshness disposition changes. |
-| Open-ended agents, problem variants, evaluator feedback, and stepping stones change signal interpretation. | Generated output is accepted on its origin without examining its content and needed support. | Recover what the source contributes to the claim or proposed continuation; retain adequate support and obtain validation, currentness or action-entry grounds still needed for that use. | Reopen when the contributing content, its support or a condition of the proposed use changes. |
-| First-principles or mathematical structure can improve formulation. | Naming a formalism or using mathematical or ontological language is treated as sufficient for adequacy or rigor. | Record the candidate structure, either its relation to the problem-side EntityOfConcern or the `C.29` mathematical-lens-use relation, preserved and lost structure when current, practical formulation payoff, problem-formulation follow-up reason, and stop condition. | Reopen when candidate structure, preserved or lost structure, problem-formulation follow-up reason, stop condition, or `C.29` result changes. |
-| Early class or kind taxonomy looks available. | A class list or ontology-first taxonomy is treated as the problem formulation. | Keep the formulation question current; record candidate structure, preserved and lost structure when current, and representation or retargeting relations before freezing kind structure. | Reopen when formulation question, kind structure, relation, representation-transition relation, or retargeting relation changes. |
-| Object model looks clarifying. | Object-model clarity freezes the wrong EntityOfConcern or relation. | Keep EntityOfConcern and relation reviewable; name representation-transition, retargeting, or bridge relation references before reusing a local cue or readiness disposition. | Reopen when EntityOfConcern, relation, view, bridge relation, or representation-transition relation changes. |
+| What changed? | What must be reconsidered? |
+|---|---|
+| Framing, scheme, scope, viewpoint, evidence need or acceptance probe | What the symptom, ticket or proposed cause tells you about the concern. Compare rival formulations where they imply different improvements. |
+| P2W inputs or intended use | Check the named follow-up, validation boundary, readiness and blocked uses against the current signal, subject and probe. Carry an outside question to its own pattern (§2.3). |
+| Source set, selection, parity, archive, pool, front, budget, window or freshness | Check the exact `sourceSetRef`, set kind, retention or selection criterion and next use under the applicable set, comparison and refresh rules. A winner or score cannot supply them. |
+| A generated proposal, evaluator feedback, supporting result or condition of use | Identify the contribution to the claim or continuation. Check support, currentness and entry conditions (§11), including for a variant retained for later development. |
+| A mathematical result or proposed structure | What formulation does it improve? Check its relation to the subject (C.29 for a mathematical lens), what it preserves or loses, the reason for follow-up and where to stop. |
+| A taxonomy or object model | Check the kinds, subject and relations against the work before fixing them. Which distinctions survived? Establish any representation change, Bridge or retargeting needed for reuse (§13). |
 

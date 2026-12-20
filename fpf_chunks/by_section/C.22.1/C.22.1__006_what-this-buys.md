@@ -6,12 +6,12 @@ section_id: "C.22.1:5"
 section_title: "What this buys"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__006_what-this-buys.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:5 — What this buys"
-line_start: 67570
-line_end: 67575
+line_start: 67509
+line_end: 67512
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,7 +39,5 @@ keywords:
 
 ### C.22.1:5 - What this buys
 
-- adaptation speed becomes reviewable by value on the same declared `TaskFamily` and work target
-- later `G.5 / G.9` portfolio and parity work can compare specialization claims on the same declared basis
-- stepping-stone or solution-corridor movement becomes visible as one typed part of the adaptation claim
+Compare speed and cost on one task family. G.5 and G.9 can use that comparison and the evidence for a new line of solutions or a stepping stone.
 

@@ -6,12 +6,12 @@ section_id: "E.18:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__001_intro.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:intro — Intro"
-line_start: 122955
-line_end: 122962
+line_start: 122512
+line_end: 122519
 dependencies:
   - "A.15.1"
   - "A.15.PROD"

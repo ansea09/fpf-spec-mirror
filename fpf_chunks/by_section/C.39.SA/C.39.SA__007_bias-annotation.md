@@ -6,12 +6,12 @@ section_id: "C.39.SA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__007_bias-annotation.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:6 — Bias-Annotation"
-line_start: 91960
-line_end: 91967
+line_start: 91490
+line_end: 91497
 dependencies:
   - "B.1"
   - "B.5.MR"

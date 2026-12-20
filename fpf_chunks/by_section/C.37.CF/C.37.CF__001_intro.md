@@ -6,12 +6,12 @@ section_id: "C.37.CF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__001_intro.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:intro — Intro"
-line_start: 89269
-line_end: 89274
+line_start: 88797
+line_end: 88802
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

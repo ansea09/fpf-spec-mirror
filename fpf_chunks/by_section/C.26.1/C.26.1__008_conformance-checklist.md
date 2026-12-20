@@ -6,12 +6,12 @@ section_id: "C.26.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__008_conformance-checklist.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:7 — Conformance Checklist"
-line_start: 70908
-line_end: 70927
+line_start: 70604
+line_end: 70624
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -50,6 +50,7 @@ keywords:
 | CC-C26.1.6 | The relevant output-producing sequence is recovered; pre-probe, read-time and post-probe states are distinguished where needed, with missing information preserved. |
 | CC-C26.1.7 | A claimed probe effect has support, and material uncertainty is retained. |
 | CC-C26.1.8 | State history, memory, path dependence or order/frame sensitivity is stated when load-bearing. |
+| CC-C26.1.Order | An explanation by order accounts for selection into the later check, starting conditions and what linking or summarizing the records preserved. |
 | CC-C26.1.9 | The result distinguishes a supported passive reading, a supported probe effect and an unresolved interpretation; only the positive effect claim asserts a change caused by the interaction. |
 | CC-C26.1.10 | The output is one of the pattern finish conditions. |
 | CC-C26.1.11 | The decoupling, probe-redesign, order-redesign, frame-redesign, bridge-redesign, or boundary-redesign option is stated when it could reduce the problem. |

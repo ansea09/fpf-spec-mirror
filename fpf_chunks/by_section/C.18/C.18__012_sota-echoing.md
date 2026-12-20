@@ -6,12 +6,12 @@ section_id: "C.18:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__012_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:10 — SoTA-Echoing"
-line_start: 65335
-line_end: 65353
+line_start: 65269
+line_end: 65288
 dependencies:
   - "A.15"
   - "A.19"
@@ -53,6 +53,7 @@ The cited editions contribute different parts of archive and front practice. Ret
 | [Hendriks et al., *Interface Modeling for Quality and Resource Management*, Corollary 3.10](https://lmcs.episciences.org/7513/pdf#page=8) and [Ji et al., *Automating Thinning Theorem*, Theorem 3.7](https://arxiv.org/pdf/2202.12208#page=15) | Dominance preservation and thinning in dynamic programming. | Section 4.4.3 derives a bound for constructions sharing one input pool. The target is every output front member. |
 | [Buneman, Khanna and Tan, *Why and Where*, §5.2](https://homepages.inf.ed.ac.uk/opb/papers/ICDT2001.pdf#page=10) and [Wei, *Tutorials on Advanced Optimization Methods*, Definition C.7](https://optimization-online.org/wp-content/uploads/2020/07/7907.pdf#page=108) | Minimal witnesses and two-stage minimax regret. | In §4.4.3 recover sufficient inputs for construction, then choose what to retain before learning the request. |
 | [Nemesch et al., *A survey of exact and approximation algorithms for linear-parametric optimization problems*, §3.1](https://doi.org/10.1007/s10898-025-01512-6) and [Roijers, *Efficient Methods for Multi-Objective Decision-Theoretic Planning*, §2](https://roijers.info/pub/dcijcai15DMR.pdf#page=1) | The Eisner–Severance construction and coverage of linear preferences by a set of solutions. | Section 4.4.4 uses the remaining methods to measure loss and the original methods to design a package. Preserving every tied method needs an additional check. |
+| [Yi et al., *Efficient Maintenance of Materialized Top-k Views*](https://cse.hkust.edu.hk/~yike/topk/icde03.pdf) and [Marek, *Satisfiability*, p. 85](https://www.cs.uky.edu/~marek/satslides.pdf#page=85) | Keep extra ranked entries for deletions. In dual Horn reasoning one can find the largest set satisfying the implications. | In §4.4.5 rank whole sources and remove one only when no solution can keep it. The loss bound here is deterministic. |
 | Lin et al., *Quality-Diversity Optimization as Multi-Objective Optimization*, arXiv:2602.00478v1 (2026-01-31) | Treats QD/Q-front comparison through declared objective components and dominance. | Cell filling or popularity does not supply the comparator. Keep the front, archive, selected-set declaration and publication uses separate. |
 | Qin et al., *A survey on Quality-Diversity optimization: Approaches, applications, and challenges*, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI `10.1016/j.swevo.2025.102240`, `https://www.sciencedirect.com/science/article/pii/S2210650225003979` | Surveys approaches, applications, archive/diversity use and open challenges. | Its taxonomy does not replace the retention, comparison or generation relations. G.5 governs a selected-set declaration; E.17/E.24.PUB govern its publication when needed. |
 | Batra et al., *Quality Diversity for Robot Learning: Limitations and Future Directions*, arXiv:2407.17515v1 (2024-07-09) | Makes retained exploration value, generalization pressure and archive limitations relevant beyond current dominance. | Bounded archive occupancy alone does not establish usefulness or open-ended evolution. State the retention basis and cite telemetry only when the claim relies on it. |

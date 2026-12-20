@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SMS.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
-line_start: 90850
-line_end: 91147
+line_start: 90378
+line_end: 90677
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -89,7 +89,9 @@ For a claim that an agent can carry out that method, establish what the agent ca
 
 **Example of using two ontics to decide what carries over.** A control engineer wants to reuse a tracking guarantee. Recover the claim using the episteme ontic. Fix the reference trajectory, error measure, units and interval. A low time average of absolute error permits brief large excursions. A limit on the peak over the run bounds every excursion. What if we have only samples? For `n` exact readings of absolute error, the mean `m` and peak `M` satisfy `m ≤ M ≤ n m`. One reading could account for the whole sum `n m`. Even zero at every sample leaves the peak between samples open.
 
-**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. If the nearest sample is always within `δ` seconds, the error never exceeds `M + Lδ`. Sample both ends of the interval. Inside each gap the nearest sample is at most half that gap away. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice. To plan ahead, substitute a justified upper bound on the sampled peak. A jump in the reference can invalidate the rate bound. Apply it separately where it holds, checking both sides of the jump.
+**What sampling interval suffices?** Suppose absolute error changes by at most `Lt` units in any `t` seconds. A sample at most `δ` seconds away gives a bound of `M + Lδ`. Sample both ends. For a limit `B > M` and `L > 0`, gaps of at most `2(B − M)/L` suffice because the nearest sample is at most half a gap away. To plan ahead justify the bound on the sampled peak. Check both sides of any jump in the reference that breaks the rate bound.
+
+**Change the use.** [How far does each reading reach](https://fpf.tools/C.27:3.5)? Keep the individual margins to recover a guarantee lost by substituting the single peak. Now require the operator to act *during* the run. The right-hand sample may still be in the future. Recover the interval for a choice from the same margin, the report's availability and the time to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Which part would have to change to let the operator wait longer?
 
 **Which controllers inherit the guarantee?** Suppose it holds for every controller of the original kind under the stated conditions. For the proposed subkind, show that its membership criterion entails the original one under the same interpretation (E.24.UK:4.2.3, C.3.1:4.1). On a closed finite domain you can instead check every member. Reopen that argument before adding a controller outside it. Check the load, sensing and rate assumptions separately. A faster controller of the original kind may violate the rate bound. A change of error measure calls for a fresh look at the claim.
 

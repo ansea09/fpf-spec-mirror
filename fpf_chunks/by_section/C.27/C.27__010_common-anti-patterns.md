@@ -6,12 +6,12 @@ section_id: "C.27:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__010_common-anti-patterns.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:8 — Common Anti-Patterns"
-line_start: 72097
-line_end: 72115
+line_start: 71688
+line_end: 71706
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:

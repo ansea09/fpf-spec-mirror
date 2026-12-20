@@ -6,12 +6,12 @@ section_id: "C.40.OD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__002_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:1 — Problem frame"
-line_start: 97743
-line_end: 97758
+line_start: 97290
+line_end: 97305
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

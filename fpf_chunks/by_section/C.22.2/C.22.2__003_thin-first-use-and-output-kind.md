@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 68140
-line_end: 68326
+line_start: 68094
+line_end: 68250
 dependencies:
   - "A.10"
   - "A.15"
@@ -100,26 +100,23 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 #### C.22.2:2.2 - Required Solution Use
 
-The Solution turns observed signal material into one C.2.1 episteme and one governed next use, not a completed form.
+Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. If the concern is unclear, compare the events or meanings in the source entries, as in [the support example](#c222201a---compact-p2w-ready-disposition-slice).
 
-1. Capture the symptom, anomaly, risk, stakeholder cue, drift, hypothesis, or other observed signal before naming an actual Problem. If the concern is not yet clear, put available source entries side by side and compare the events or meanings they record. Use what this comparison reveals to develop the question, as in [the support example](#c222201a---compact-p2w-ready-disposition-slice).
-2. Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
-3. Separate the signal detector, actual-PFR assertion if independently grounded, anticipated-condition claim, improvement check, candidate acceptance criterion, method-availability claim, monitored risk signal, and proxy-distortion risk. These are not one card status or one PFR participant set.
-4. Pay only for current complexity. Add conditional content only when it changes the current next use; otherwise stop at the lighter card or name the direct pattern for the claim now current.
-5. If a reformulation changes the represented concern, meaning, scope or intended use, establish the actual relation on which reuse of an earlier disposition depends. Use the applicable representation-transition, retargeting or structural-reinterpretation rule; F.9 is needed only when a relied-on semantic correspondence meets its Bridge conditions. Ordinary wording cleanup can preserve the disposition without a new relation.
-6. Close by the next use. A filled card without a truthful next use is not a successful result.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern, effective ReferenceScheme, ClaimScope and claim family. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
-**Cheap stop.** The smallest card that gives a truthful next use is sufficient. A conforming use does not require heavier fields merely because the full inventory exists.
+Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-Open the relation-boundary aid only when another claim or relation changes the next use.
+**The order was filled. Who still has a problem?** Work back from what had to be possible. Find the first choice the performer could not make with the information and means available then. Who actually chose, including during preparation? Who can change that step in time and with what authority? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
+
+For example, in [C.22.1:9](https://fpf.tools/C.22.1:9) the supplier knew the order and fitted the test fixtures. The technician supplied good material. Now the workshop must guarantee a good member of any requested pair. Exactly one material in stock is bad. The fixtures must be in place **before** anyone in the workshop learns anything about the order. An early message depends only on which pair the customer wants. Before the customer reveals the pair, the technician can test just one material. It must belong to the pair, or a good test result could leave either member bad. Each material needs its own fixture. No material belongs to all three pairs AB, AC and BC, so they need at least two fixtures. DE requires a third. Training cannot make two fixed fixtures suffice. Could the manager extend the bench, or the customer allow a change of fixture after the message?
+
+To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](https://fpf.tools/C.22.1:7.1)).
+
+**Return to the next use.** If the reports you see are selected by the method in question, which signal would still reach someone able to revise it? An empty queue could mean that nothing went wrong or that the filter stopped sending cases. Try to find a case **before** selection, or work out what the filter would exclude. If permission to try depends on the missing evidence, [check how a review could start](https://fpf.tools/C.23:4.2.1).
 
 #### C.22.2:2.3 - Relation Boundary Aid
 
-Once the Thin card is legible, use this aid for an unresolved claim or relation that changes its next use:
-
-> Which claim being made, relation, or boundary changes the problem-card use, and which FPF pattern defines or constrains that claim, relation, or boundary?
-
-If the claim, relation, or boundary does not change the current problem-card use, leave it out of the card. If it does change the move, keep only the local cue or reference that makes the card reviewable, then apply the subject pattern for that claim, relation, or boundary.
+What must the reader establish elsewhere before using this card? Keep the reference or cue that explains why that question matters. Leave out the rest.
 
 | Current claim, relation, or boundary that changes the card use | Local `ProblemCard` content | Subject pattern |
 |---|---|---|
@@ -130,32 +127,17 @@ If the claim, relation, or boundary does not change the current problem-card use
 | First-principles or mathematical structure cue | Candidate structure, preserved and lost structure when current, practical payoff for problem formulation, problem-formulation follow-up reason, and stop condition. | `C.29` for mathematical-lens use; `A.6.0` for a `FormalSubstrate` `U.Signature` declaration when that signature declaration is current. |
 | Agentic safe probe or world-affecting next action | Probe need, risk condition, bounded next action, and the safety, autonomy, gate, work, evidence, or assurance claim kind that blocks local action. | `C.24`, `E.16`, `A.21`, `A.15`, `A.10`, `G.6`, or `B.3` according to the relation named by value. |
 
-Over-capture symptom: the practitioner spends the pattern use classifying FPF patterns while one or more core Thin items in `C.22.2:2.1` remain unstable.
-
-Repair: return to the Thin form in `C.22.2:2.1` and complete only its core items. Reopen this aid only for the claim, relation, or boundary that changes the next use.
+If you find yourself classifying patterns before you can describe the concern, return to §2.1. Reopen this aid only for the question that changes the next use.
 
 #### C.22.2:2.4 - Use Boundaries and Record Budgets
 
-Use `C.22.2` when a signal is not yet a problem-side record and downstream task typing, P2W, method-family selection, work planning, evidence use, gate passage, autonomy control, or selected-set use depends on such a record. A known method does not close this pattern when the problem signal, scope, acceptance probe, or EntityOfConcern remains unstable.
+When the problem is still taking shape, start with the **Thin** record in §2.1. Knowing a method leaves the concern open if its subject, scope or acceptance probe is still unclear. Stop as soon as the record gives the next user what they need. For a question already posed use §§2.3, 22–23 directly. For archive, pool or set governance see C.18, C.19 and G.5. For work planned or performed see A.15.
 
-Use another pattern directly when the question under repair is already that pattern's `EntityOfConcern` or governed relation:
-
-- `A.15` for work planning or performed work;
-- `A.2.4` for an episteme's evidence-use or status-use relation, `A.10` for a needed replayable evidence/provenance/reliance account, `G.6` for a needed evidence-graph representation, or `B.3` for a named assurance claim;
-- `A.21` for gate decision;
-- `E.16` for autonomy;
-- `C.11` for a local choice among explicit options;
-- `C.18`, `C.19`, or `G.5` for archive, pool, front, or selected-set governance.
-
-`C.22.2` may still preserve the problem-side cue or reference that explains why that pattern is now current.
-
-Use record budgets:
-
-- Thin record budget: signal, joint EntityOfConcern, effective ReferenceScheme, ClaimScope, claim family, not-wish, not-slogan, not-ticket, or not-preselected-work reason, provisional improvement check or acceptance probe when needed, and one next use.
+- Thin record budget — the six items in §2.1.
 - Standard record budget: Thin fields plus the current comparison, acceptance, risk, validation, freshness, unknown-handling, or P2W-readiness fields needed for downstream use.
 - High-relation record budget: Standard fields plus only the relation references needed when public, disputed, high-risk, set-derived, cross-scheme, cross-use-boundary, evidence-adjacent, autonomy-adjacent, gate-adjacent, agentic, temporal, causal, representation, or Part-G relations are current.
 
-Stop at Thin when it gives a truthful next use. Stop at Standard when it supplies enough problem-side input for a minimal `TaskSignature`, `TaskKind`, or `ProblemProfile` under C.22. Apply the governing FPF pattern for the claim being made, relation, or boundary instead of enlarging the card when the issue under repair is no longer the problem-side record itself.
+Stop at Standard when it supplies enough input for a minimal `TaskSignature`, `TaskKind` or `ProblemProfile` under C.22. Use the appropriate subject pattern for the downstream claim itself.
 
 #### C.22.2:2.5 - Field Labels and Current-Use Conditions
 
@@ -177,12 +159,7 @@ Use these readable labels only when current for the case:
 - `firstPrinciplesCue` when a mathematical structure changes the formulation; and
 - subject-pattern cue naming the direct pattern, claim kind, exact receiving-use reference, and stop condition when an outside claim changes the card use.
 
-| Field current-use class | Required treatment |
-|---|---|
-| C.2.1 constitution | State the ClaimGraph, one joint EntityOfConcern, and effective ReferenceScheme. These constitute the card episteme; ClaimScope, viewpoint, assumptions, windows, and receiving use qualify the relevant claims and relations, while id, carrier, and publication remain outside constitution. |
-| Core problem-side claims | State the signal, ClaimScope, claim family, not-wish reason, improvement check or acceptance probe when needed, and next use. |
-| Conditional claims and references | Add only the characterization, comparison, risk, validation, freshness, set-source, representation, forecast, solvability, PFR, or other direct relation content that changes the move. |
-| Subject-pattern cue | Keep only the local cue or reference needed by the card, then name the direct pattern and claim kind that govern the outside use. |
+Use §2.1 for the core claims and §2.3 for an outside question. Only the ClaimGraph, joint EntityOfConcern and effective ReferenceScheme constitute the card. Scope, viewpoint, assumptions, windows and use qualify claims or relations. The identifier, carrier and publication are outside the constitution.
 
 If a conditional value is not current, omit it rather than writing `unknown`. Use `unknown` only where the current value rule permits that result.
 
@@ -205,22 +182,15 @@ problemCardWitnessRefs:
   representationOrWordingUseRelationRef?
 ```
 
-Evaluate generated problem descriptions and evaluator feedback by their content and the support required for the receiving use. They may supply problem-side claims or supporting grounds; a generated description may itself serve as the card when it satisfies the C.2.1 constitution and current card use. Apply the relevant validation, currentness and action-entry conditions to the claims and proposed action.
+A generated description can itself serve as the card when it satisfies the same conditions (§21). Judge evaluator feedback on its grounds and check the conditions for acting separately (§11).
 
 #### C.22.2:2.6 - Anti-Pattern Checks and Worked Slices
 
-Anti-pattern checks start from the local card use:
+Try the Thin form (§2.1) against the worked cases in §20. Use only the relevant case.
 
-- card-as-executable-work request: the card is treated as executable work while method, plan, and work occurrence remain undecided;
-- form-completion: every field is filled because the template exists, even though the Thin next use would be truthful;
-- readiness shortcut: `P2W-ready` is declared from signal and scope alone, without improvement check or acceptance probe;
-- source-claim shortcut: a preselected solution, work request, proof-looking reference, gate-looking cue, or authority-looking cue replaces one or more core Thin items in `C.22.2:2.1`;
-- scalar shortcut: archive, set-return, Goldilocks, NQD, OEE, partial-order, stepping-stone, or indicator material collapses into one readiness score;
-- prestige shortcut: first-principles or mathematical wording is kept without practical payoff, preserved and lost structure when current, problem-formulation follow-up reason, and stop condition.
-
-Local stop rule: if the encountered material tries to carry a claim outside `C.22.2`, the card keeps only the cue or reference that changes problem formulation or the next use, then names the governing FPF pattern and claim kind named by value to use before that claim is relied on.
-
-The worked cases in §20 show both a Thin card and set-derived recognition. Use the applicable case to recover a needed distinction; an ordinary card need not reproduce both examples or acquire their conditional fields.
+* Can the reader find the concern without accepting the proposed solution? A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
+* Drop fields that serve no next use. To claim `P2W-ready`, keep an improvement check or acceptance probe. For a claim outside the card, identify its kind and pattern (§2.3).
+* If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, show the practical gain, relevant structure preserved and lost, reason for follow-up and stopping point.
 
 #### C.22.2:2.7 - Conformance Checklist Requirements
 

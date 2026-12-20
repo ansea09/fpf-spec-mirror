@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 94541
-line_end: 94865
+line_start: 94079
+line_end: 94411
 dependencies:
   - "C.11"
   - "C.18"
@@ -266,6 +266,14 @@ From 1101, flipping its last cell gives 1100: two black cells and one transition
 Suppose only retained parents can be changed, one flip per attempt. Keep only strict improvements in the child's group. A new tile must beat three transitions for white-first or two for black-first. Only 1010 can enter. It differs from 1101 in three cells and from 0101 in four. No first replacement is possible. Repeating the search with those parents cannot help.
 
 Suppose the supplier had also offered the tied dense tile 1011. Keeping that one instead would now let us flip its last cell to get 1010. With 1101, let the generator change three cells at once, or keep intermediate parents. For example, `1101 → 1001 → 1011 → 1010` uses single flips. The two intermediates each tie the black-first incumbent. The ability to use them changes the answer. Retain a dense winner separately if the old use continues.
+
+**What should we ask the supplier before taking over?** Change the terms of access. A service holds just one of the two tied dense designs, 1101 or 1011. The successor must obtain 1010 from it. The service accepts one command specifying any fixed set of cells to flip together. Without a special request all we get beforehand is the old score.
+
+Work backwards. Number cells from the left. For 1101 we must name cells 2, 3 and 4. For 1011 we must name cell 4 alone. The two lists are forced by the positions that differ. The old score cannot tell us which to send. A report of the second bit suffices.
+
+Suppose a formal inspection supplies that bit but freezes the design against editing. A read from a saved copy supplies the same bit and leaves the edit available. Have the supplier save the copy while it still can. Check that it matches the version to be edited and use the read instead. If inspection is compulsory, can we secure an editable copy accepted for the job before the freeze?
+
+**What if the service still allows just one flip?** Even a perfect report cannot supply the missing edit for 1101. Negotiate the wider command or a way to generate the design directly. Conversely, if we can set the four cells ourselves and only the design matters, skip the optional inspection. Which obstacle remains if you give the successor the full description? Which remains if you restore all the edits?
 
 #### C.40:5.16 - Two good encoders need one real output history
 

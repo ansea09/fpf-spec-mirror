@@ -6,12 +6,12 @@ section_id: "C.27:2"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__004_forces.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:2 — Forces"
-line_start: 71791
-line_end: 71800
+line_start: 71435
+line_end: 71441
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -50,11 +52,8 @@ keywords:
 
 ### C.27:2 - Forces
 
-1. **Cheap recognition versus costly overformalization.** Keep the state, rate and intervention-sensitive distinction easy to recover. Use C.27 when a temporal distinction can change what the recipient may conclude, explain or do.
-2. **Effort profiles versus derivative words.** Interventions can be impulses, scheduled pushes, feedback policies, adaptive regimes, brakes, pauses, coasting periods, or redirections. The useful question is what input occurs over which window.
-3. **Domain-specific resistance.** Lag, queue pressure, habit, coordination cost, technical debt, service demand, physical inertia, or another domain-local resistance can matter. None becomes a new mass or force kind.
-4. **Temporal meaning and coupling.** Preserve the temporal claim's bearer, predicate and timing under C.27.TA; add an exact separate reference when needed. Cross-bearer phase, synchronization, coupling or entrainment appears only when the receiving use relies on that relation.
-5. **Readable practice versus hidden claim inflation.** Ordinary actor and practice wording should stay readable. Exact System, assignment, authority, Work, causal, benchmark, promise, and assurance details appear only when the current claim relies on them.
-6. **Preservation versus copied neighboring schemas.** Rare uses need trigger questions, but C.27 should cite the result of C.16, C.28, G.9, C.26.3, or another direct pattern instead of reproducing its schema.
-7. **Value neutrality versus acceleration bias.** C.27 must allow acceleration, deceleration, braking, redirecting, coasting, pausing, stabilizing, recovering, sustaining, widening, and narrowing without deciding which is valuable.
+- A snapshot can be cheap to interpret. Establishing a property over time can require a model of what the instrument missed.
+- An impulse, a schedule, a feedback rule and a pause change the work differently. Lag, coordination cost, queue pressure, habit, service demand, technical debt or physical inertia can matter. Use the resistance that operates in the subject.
+- Use ordinary actor and practice wording while the reference is clear. Recover exact identities, coupled rhythms and other results where the inference needs them. Cite the contributions once (§5).
+- Judge how the course can change separately from which direction or speed is desirable.
 

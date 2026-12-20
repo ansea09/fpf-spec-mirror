@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__012_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:11 — SoTA-Echoing"
-line_start: 132110
-line_end: 132119
+line_start: 131667
+line_end: 131676
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

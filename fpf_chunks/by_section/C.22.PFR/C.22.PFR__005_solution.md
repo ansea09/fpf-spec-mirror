@@ -6,12 +6,12 @@ section_id: "C.22.PFR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__005_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:4 — Solution"
-line_start: 67751
-line_end: 67957
+line_start: 67712
+line_end: 67931
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -189,13 +189,26 @@ A current assertion or description distinguishes three cases in ordinary words:
 
 Later evidence may revise the assertion, including its claimed start, end, or continuity, without creating or changing the world-side episode. If it supports an earlier actual cessation, complete the extent of the earlier occurrence at that boundary. If it also supports later renewed adverse truth, identify the later occurrence from its own actual inception. Until that distinction is supported, do not attach the later adverse segment to either the old or a new occurrence by default.
 
-Consider three successive condition intervals A, B and C while holding one continuously obtaining applicability occurrence fixed. The criterion remains governing for the same entity, scope, and declared window through A, B, and C; only world-side adverse truth changes:
+With the same two occurrences throughout, an adverse interval A, an intervening non-adverse interval B and a further adverse interval C give two Problems. The first starts at `A.start` and ends at `A.end`. The second starts at `C.start` with its own reference. Establish B or rule it out. A missing or stale assessment, or adjacent or overlapping assessment windows, settle neither alternative by themselves. Return `continuity unresolved` if both remain possible.
 
-- During A, the condition is actually adverse, so the first PFR obtains from `A.start` until its actual cessation at `A.end`.
-- During B, the condition is actually non-adverse, so the first PFR does not obtain.
-- During C, the condition is actually adverse again, so a later PFR begins at `C.start` with the same two participant references and a different stable occurrence reference.
+##### C.22.PFR:4.5.1 - Could the problem have ended between checks?
 
-Evidence that supports A, B, and C warrants the corresponding two-occurrence assertion. Return `continuity unresolved` when the available evidence cannot decide whether cessation or restart occurred. A missing assessment, unavailable measurement or stale item alone settles neither continuity nor recovery; other adequate evidence may settle the claim. Adjacent or overlapping assessment windows likewise do not split or join world-side episodes by themselves.
+What would have to change for the difficulty to disappear and then return? Test that whole history against what could have happened between the observations. Also try to keep the difficulty present throughout. First check whether the same condition and applicability occurrences continued (§4.4). A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings.
+
+**A calculation for access.** A team must always be able to repeat a check independently. Did the inability to do so persist? Identifying a particular Problem also requires the two occurrences in §4.2. Which [kits of items](https://fpf.tools/B.1.1:4.4) would enable the check? Access suffices exactly when all items of at least one accepted kit are accessible. Account for substitutes. Use the rule defining the kits directly when listing them would be too costly. For an exact count threshold use the shortcut below. With no acceptable kit, access cannot suffice. Otherwise take two inspections with exact sets of accessible items. Neither set sufficed. Could access have sufficed in between?
+
+Count a grant or loss of access to one item as one change. Suppose each item can change independently in either direction, one at a time. Every intermediate state counts. The only restriction on those sequences is an upper limit on the number of changes. Idle time is allowed.
+
+* Count the items that differ between the two sets. Call that number `d`. Fewer than `d` changes cannot even connect the observations.
+* Starting with the union of the two sets, how many items must we add at minimum to complete one kit? Call this minimum `q`. Given a complete, usable list of kits, count how many items each lacks in the union and take the smallest count. Reaching a complete kit on the way to the observed final set takes at least **`d + 2q`** changes.
+
+Each difference costs one change or more. Each required item absent at both ends must appear and disappear. Add everything due to appear in the final set, then the `q` extras for a kit attaining the minimum. That kit is complete. Remove the extras and everything due to disappear. This attains the bound. Given explicit lists and direct membership tests, the calculation takes one comparison of the sets and one scan of the lists.
+
+**Shortcut without listing kits.** Use it when access suffices **if and only if** at least `k` of the `n` items are accessible (`1 ≤ k ≤ n`). Take `q` to be the shortfall from `k` in the union of the sets, or zero if there is none. Conversely, suppose access sufficed at both checks. Could it have lapsed? Count **unavailable** items instead with threshold `n − k + 1`. For example, suppose A alone or B and C together suffice. Any two suffice, yet A also suffices alone. Use the two alternative kits here.
+
+**For example,** repeating a test requires the input A, program B and reference result C together. Only A was accessible at first, only B at the end. If at most three changes could occur, access stayed insufficient. Allow up to four and both histories fit. Add B and C, then lose A and C. Or lose A first, add and lose C, then add B. The same four changes can leave different histories of access. If those four changes are known, compare the later grant with the earlier loss. Access was complete only if both grants came first. Whether anyone ran the test is a separate question.
+
+**Back to the episode.** If the limit is at least `d` but below `d + 2q`, access stayed insufficient throughout **every** compatible history. With a limit of `d + 2q` or more, recovery is possible. Continued insufficiency is possible too. Remove the departing items before adding the arriving ones. Every intermediate set is then a subset of an insufficient endpoint. If the order is constrained, one change can enable several items, or some items cannot coexist, check the joint history again. One log entry can cover several changes. Count individual effects and check that the intermediate states can occur. For a finite model small enough to use, [carry the possibilities forward](https://fpf.tools/C.39:4.3.5) with the information needed for the next change and whether there has been a break. Test what can happen **within** each gap. If finding `q` is too costly, even a lower bound on it can rule out recovery. For example, if every kit needs at least six distinct items and the union contains four, at least two more must come and go. To show ambiguity, exhibit two permitted histories that disagree. Keep both answers if both survive. When no history fits, recheck the model and observations.
 
 #### C.22.PFR:4.6 - Keep assertions, reliance, anticipated conditions, solvability, and cards separate
 

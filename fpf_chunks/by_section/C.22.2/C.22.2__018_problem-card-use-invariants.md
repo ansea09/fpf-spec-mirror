@@ -6,12 +6,12 @@ section_id: "C.22.2:17"
 section_title: "Problem-Card Use Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__018_problem-card-use-invariants.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:17 — Problem-Card Use Invariants"
-line_start: 68613
-line_end: 68624
+line_start: 68532
+line_end: 68540
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,13 +58,10 @@ keywords:
 
 ### C.22.2:17 - Problem-Card Use Invariants
 
-| Invariant | Requirement |
-|---|---|
-| One card, one joint EntityOfConcern | One ProblemCard has one ClaimGraph, one independently identified EntityOfConcern, and one effective ReferenceScheme. Several PFR references may share the card only when one direct pattern identifies their joint concern; otherwise split the claims and card. C.22.2:20.1b illustrates three cases: one card for a joint concern, a forced split, and several cards for one PFR. |
-| ProblemCard is not PFR | The card may assert, deny, forecast, describe, or discuss solvability, but only C.22.PFR establishes actual Problem obtaining and identity. |
-| Claim families remain distinct | Actual-PFR assertion polarity, support and bounded reliance, G.11 currentness, anticipated-condition claims, and method-availability or solvability claims do not collapse. |
-| `P2W-ready` is problem-side readiness | The card can be ready as input to P2W or C.22 without being ready for Work execution, gate passage, method selection, evidence reliance, or autonomy. |
-| Constitution and qualification stay separate | ClaimGraph, one joint EntityOfConcern, and effective ReferenceScheme constitute the card. ClaimScope, assumptions, window, viewpoint, receiving use, and any A.15.6 Work reference stay in their claims and direct relations; no carrier, organization, or setting constitutes the card or PFR. |
-| Claims outside C.22.2 stay outside | Evidence, assurance, gate, autonomy, Work, archive, selected-set, comparison, acceptance, representation, temporal, causal, and mathematical-lens claims remain with their governors. |
-| Stale or blocked cards state a disposition | A stale, unknown-blocked, changed-representation, or missing-governor card states refresh, retirement, bounded use, `abstainOrNoChange`, or the exact relation reopened. |
+Apply the checks in §2.7 to every form of the card. In particular, preserve these distinctions through a handover.
+
+* Several PFRs can share one card only if a direct pattern identifies a joint concern. One PFR may also need several cards (§20.1b).
+* A claim can be denied, lose support or expire under G.11 while the actual Problem continues (C.22.PFR). Keep the claim, its support and reliance, forecasts and claims about available methods separate.
+* `P2W-ready` qualifies the input to P2W. The card cannot authorize action or decide an outside claim (§2.3). Its scope and any A.15.6 Work references qualify claims or relations. A carrier, organization or setting by itself constitutes neither the card nor a PFR.
+* If a claim is stale, an unknown blocks use, the representation changes or the governing pattern is missing, state what follows. Refresh, retire, limit the use, return `abstainOrNoChange` or identify the exact relation to reconsider.
 

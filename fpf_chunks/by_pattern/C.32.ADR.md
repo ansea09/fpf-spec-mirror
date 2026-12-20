@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ADR.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
-line_start: 86923
-line_end: 87146
+line_start: 86451
+line_end: 86674
 dependencies:
   - "A.10"
   - "A.15"

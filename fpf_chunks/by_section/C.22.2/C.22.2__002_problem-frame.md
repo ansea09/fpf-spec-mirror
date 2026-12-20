@@ -6,12 +6,12 @@ section_id: "C.22.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__002_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:1 — Problem Frame"
-line_start: 68124
-line_end: 68139
+line_start: 68088
+line_end: 68093
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,17 +58,7 @@ keywords:
 
 ### C.22.2:1 - Problem Frame
 
-A working team can begin with symptoms, anomalies, stakeholder signals, constraints, risks, old solution evidence, comparison ideas, solution temptations, underused capabilities, new environments, opportunity-like cues, or members of a retained set. Opportunity-like signals still need an exact EntityOfConcern, effective ReferenceScheme, ClaimScope, claim family, not-wish reason, improvement or acceptance probe when the next use needs one, and next use.
+A team may ask for a rewrite because a hand-off keeps failing. Or a customer may ask how to keep a service that has always worked. Start with what prompted the question. What has to happen, for whom, under which conditions? Which conclusion does the next user need and what would settle it? An agreed rewrite still has to be delivered (§20.1a).
 
-Problematization becomes useful here when it produces claim content a practitioner can inspect. The card distinguishes:
-
-- the observed signal from the claim family being considered;
-- the one joint EntityOfConcern from nearby affected entities;
-- the effective scheme and scope from generic setting words;
-- actual-PFR assertions from forecasts and solvability claims; and
-- problem-side readiness from method, Work, gate, or evidence conclusions.
-
-The first-minute question is:
-
-> Can I state one concern, claim family, scheme, scope, improvement or acceptance probe when the next use needs one, and next use without turning a signal, card field, setting label, evidence result, or proposed method into the actual Problem?
+Separate the signal, who detected it, what it may indicate, the affected entity and the subject you need to examine. Make an opportunity concrete in the same way. Which use would it open up, what observation or need warrants pursuing it, and how could a practitioner tell whether it helped?
 

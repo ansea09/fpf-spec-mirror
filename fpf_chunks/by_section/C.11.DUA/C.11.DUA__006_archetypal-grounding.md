@@ -6,12 +6,12 @@ section_id: "C.11.DUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:5 — Archetypal Grounding"
-line_start: 61728
-line_end: 61796
+line_start: 61680
+line_end: 61739
 dependencies:
   - "A.10"
   - "C.11"
@@ -44,29 +44,20 @@ The distinction between the two quantities answers the colleague’s question. T
 
 #### C.11.DUA:5.2 - A completed choice with conditional inquiry content
 
-**Example of deciding whether more information could improve a choice.** A research team chooses among feasible plans A, B and C. Two calibration states, s1 and s2, have equal weight. The team prefers the plan with the lowest expected residual loss. It prefers the shorter plan in a tie. The loss figures below are on a common cardinal scale.
+**Should we ask the research team for a calibration budget?** Suppose the team can choose any of three plans. It minimizes expected residual loss, preferring the shorter plan in a tie. Compare two models on a common cardinal loss scale. In each, the two states are equally likely. Calibration reveals the state and leaves both plan availability and losses unchanged.
 
-| Present model T0 | A | B | C |
-| --- | --- | --- | --- |
-| Residual loss in s1 | 6 | 2 | 4 |
-| Residual loss in s2 | 8 | 3 | 5 |
-| Expected residual loss | 7 | 2.5 | 4.5 |
+| Model and state | A | B | C |
+| --- | ---: | ---: | ---: |
+| T0, s1 | 6 | 2 | 4 |
+| T0, s2 | 8 | 3 | 5 |
+| T0, expected | 7 | 2.5 | 4.5 |
+| T1, s1 | 0 | 3 | 5 |
+| T1, s2 | 8 | 3 | 5 |
+| T1, expected | 4 | 3 | 5 |
 
-**Decision under T0.** “We choose B for this experiment. With equal weights, expected losses for A, B and C are 7, 2.5 and 4.5. We minimize expected residual loss and use duration to break ties.” Keep T0 with the decision. B has the lowest loss in either state, so learning which of the two states holds would leave the choice unchanged.
+**With T0.** “We choose B. It has the lowest loss in both states.” Keep the rule and T0 with this decision. By [C.11 §4.2.2](https://fpf.tools/C.11:4.2.2), merging the rows costs nothing for this choice. Spare the team a budget calculation. If a colleague proposes B in another calibration range, check the possible states and losses there. “Use B” alone leaves out why the decision held here.
 
-The team can record the decision and the table together. Asking it to fill in a budget and estimate information or computation costs for a calibration it has ruled out would add work without improving this choice.
-
-**When the state would change the choice.** Change the loss model to T1 below. A specified one-day calibration can distinguish the states perfectly, an available technician can perform it, and two days remain. The team accepts that delay for a reduction in expected loss.
-
-| Changed model T1 | A | B | C |
-| --- | --- | --- | --- |
-| Residual loss in s1 | 0 | 3 | 5 |
-| Residual loss in s2 | 8 | 3 | 5 |
-| Expected residual loss | 4 | 3 | 5 |
-
-**First decision under T1.** “Use the one-day calibration. Choosing B now gives expected loss 3. After calibration we could choose A in s1 and B in s2. Their losses, 0 and 3, give an expected loss of 1.5. We have the day and the technician available and accept the delay for that gain.” Keep T1 with this decision to investigate (`C.11` probe-again). The team still has to perform the calibration and use the result to choose the plan.
-
-**Example of preserving the reason for a choice.** Return to T0. A colleague wants to use B in another calibration range. Pass on T0 with the explanation that B wins in both states it covers. For the new range, check which states can occur and what losses each plan would incur there. This is why the reason for the choice belongs with it even when no further investigation was needed for the first experiment.
+**Change to T1.** “Use the one-day calibration. Choosing B now gives expected loss 3. With the state known, A in s1 and B in s2 give `(0 + 3)/2 = 1.5` on average. The run distinguishes the two states exactly. The technician is available, two days remain and we accept the delay for that gain.” Keep T1 with this `probe again` decision. The technician still has to determine the state and get it to the team before the team chooses.
 
 #### C.11.DUA:5.3 - Repair a study demand in an external report
 

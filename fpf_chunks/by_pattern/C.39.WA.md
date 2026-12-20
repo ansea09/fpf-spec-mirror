@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WA.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
-line_start: 91444
-line_end: 91739
+line_start: 90974
+line_end: 91269
 dependencies:
   - "C.20"
   - "C.39.QR"

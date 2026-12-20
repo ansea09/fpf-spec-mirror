@@ -6,12 +6,12 @@ section_id: "C.27:5"
 section_title: "Optional Boundary-Trigger Reference"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__007_optional-boundary-trigger-reference.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:5 — Optional Boundary-Trigger Reference"
-line_start: 72014
-line_end: 72065
+line_start: 71617
+line_end: 71660
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -90,13 +92,5 @@ Skip this section for ordinary local diagnosis and planning. It is a trigger-and
 
 #### C.27:5.1 - Pattern-Use Notes
 
-- A local resistance value of unknown is allowed. It blocks stronger use without the direct evidence or assumption boundary required for that use.
-- A historical trend does not supply a control horizon, update rule, constraints, or stability.
-- Evidence from policy A does not carry policy B merely because both policies concern the same rate.
-- Equal final scores do not erase unequal adaptation windows, effort, rework, validity, or recovery.
-- Scalar throughput does not describe a whole multi-object work cycle when interactions and aggregation change the result.
-- Metric improvement does not establish System improvement.
-- A temporal metric does not become value merely by publication or target use.
-- Measurement as action does not make QL relevant by itself.
-- A causal, benchmark, promise, gate or assurance conclusion retains the direct grounds required for that use. Cite the neighboring result only when the temporal assessment relies on it.
+Unknown resistance can support a diagnosis. Before relying on a trend to intervene, supply the horizon, update rule, constraints and any required stability argument. A comparison may still need equal effort and follow-up. If the measure has become a target, check what changed in the work and what changed only in the measure. Use the destination above for any stronger conclusion.
 

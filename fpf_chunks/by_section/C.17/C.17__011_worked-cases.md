@@ -6,12 +6,12 @@ section_id: "C.17:9"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__011_worked-cases.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:9 — Worked cases"
-line_start: 64755
-line_end: 64796
+line_start: 64657
+line_end: 64698
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -71,7 +71,7 @@ A fixed-workload benchmark reports an 18% lower p95 latency than the serial base
 
 The result therefore supports a latency gain but leaves the design ineligible for the stated use; if the candidate is revised for that use, repair the isolation boundary and repeat the affected tests before claiming that the revised design meets this constraint.
 
-**Algorithmic search Work.** `SpikeSet-7` contains nine dated attempts in three declared approach classes over six hours. Tagged Work records support `DiversityOfSearch = 3 classes`; the first runnable output appeared after 2 h 10 m. The held-out viability test was never run, so `Time-to-First-Viable` is not established. Run the test when the receiving work needs the viability result. The supported search-diversity reading remains available; time-to-first-runnable cannot substitute for time-to-first-viable.
+**Algorithmic search Work.** In six hours the team tagged nine dated attempts in `SpikeSet-7` by approach. The three declared classes represented in the Work records give `DiversityOfSearch = 3 classes`. The first runnable output appeared after 2 h 10 m. No one ran the held-out viability test during the search. Running it now can date a successful check. To date the first viable output, establish which dated version would have passed under the original conditions and rule out every earlier attempt. Testing just the survivor can leave that time unknown.
 
 #### C.17:9.3 - Health analytics
 

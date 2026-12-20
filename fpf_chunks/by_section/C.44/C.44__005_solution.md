@@ -6,12 +6,12 @@ section_id: "C.44:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__005_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:4 — Solution"
-line_start: 100514
-line_end: 100685
+line_start: 100063
+line_end: 100242
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -101,9 +101,15 @@ Distinguish the change, the check, arrival of evidence, recognition, effect of t
 
 - **At regular intervals**, keep the frequency and shift the checks within the cycle. Could a change appear and disappear between them? Could the chance to act expire first? Trace which messages are combined, delayed, dropped or repeated. A terminal might show one notice on reopening whether one or five checks found the change. Faster checks can then cost more without advancing contact. Equal counts can also reach different decisions. If announcing the schedule affects preparation, vary the announcement separately.
 - **On an event**, identify who detects it and the capacity to handle several arrivals. A change in another job can prompt contact without telling you how the current job is going.
-- **When choosing the next check**, ask how long you can safely proceed on present evidence and which unexpected change would justify interrupting sooner. Establish how that change could be noticed between checks.
+- **When choosing the next check**, how long can you proceed on present evidence? Which unexpected changes would call for earlier contact? Who could detect them between checks, and how?
 
-**Can a retry make you miss the next occasion?** Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
+**Must you act before a limit could be crossed?** In [C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1) each report supports decisions in one interval. Say the observation covers the next `R` seconds. It takes `d` seconds to make it usable and `a` more for an action to take effect. The interval starts `d` seconds after the observation and ends `a` seconds before the cover expires. With the same reach and fixed delays, suppose both endpoints permit action. Successive intervals touch or overlap exactly when the time `h` between observations satisfies
+
+`h + d + a ≤ R.`
+
+This tests continuous availability of that justification between reports. At equality, could the new report change a command due on that very tick? Check the first and last opportunities separately. With varying reach, follow the furthest expiry among usable reports. Allow for the attention the checks themselves take. If a new report can give less cover or never arrive, arrange to recover the intention and act under the old bound while you still can. Faster checks alone cannot close a gap when `d + a ≥ R` and `h > 0`.
+
+**Can a retry make you miss the next occasion?** Now the change has to occur before you can detect it. Measure times afresh. Take consecutive actual reads of one source at times a and b. One change can start at any instant t in `(a, b]` and stays visible for P time units, including the endpoint. Only a read can reveal it. Each read detects the change if then visible, including one starting at that instant. Until detection the change cannot affect the schedule. The first detection starts the response. For detection at b the effect always occurs at f, allowing for delivery and execution. The work requires that effect within W of onset.
 
 The read at b detects a change exactly when `b − t ≤ P`. As t approaches a from above, `b − t` approaches `b − a`. Thus detection is guaranteed for every onset exactly when `b − a ≤ P`. With that guarantee the wait for the effect is `f − t`, which can likewise approach `f − a`. Every onset therefore gets a timely response if and only if `f − a ≤ W`. Apply both bounds to every possible gap, including a check postponed or lost to a retry. If checks stop while a change can still occur, this route loses the guarantee. Who else could detect it?
 
@@ -164,9 +170,11 @@ For a person, examine perception, recall, learning and action with the support a
 
 Who set up the prompt? A designer may have supplied it. Or the agent may have noticed that revision overwrites the date and asked for a reminder and a link to the original before each revision. The same prompt, request and repair fit both accounts. Recover who decided what to keep, when to show it and why ([A.15.11:4.1](https://fpf.tools/A.15.11:4.1)).
 
-Test the combination with the service present. For a fresh choice on a comparable occasion, withhold the suggestion but keep access to the order. Removing a prompt that doubles as the only link could take away both. To observe design, start earlier. Require justification of the revised date. In one system the original remains accessible. In another, revision erases the only copy unless the agent saves it first. Provide the means. Which loss does the agent anticipate and prevent? A reminder after revision can come too late.
+Test the combination with the service present. For a fresh choice, withhold the suggestion but keep access to the order. Removing a prompt that doubles as the only link could take away both. To observe design, start earlier. Require justification of the revised date. In one system the original remains accessible. In another, revision erases the only copy unless the agent saves it first. Provide the means. Which loss does the agent anticipate and prevent?
 
-**Return to the claim.** Before crediting a new skill, establish what changed in the performer, working material or support.
+**Before offering the first hint**, record the original request, means available and any independent attempt if the question concerns that occasion. Giving a reason to look at the dates can teach the very distinction we want to observe. If the hint came first, which earlier record could still show who noticed the problem? If help was essential, give it and leave the unobserved choice open.
+
+**To assess later independent performance**, try a new comparable case with the usual means and no suggestion. Vary the decisive feature so that a memorized answer or delay can fail. Did the agent learn, keep a note, consult another service or change its method? For an AI agent check what reached its context, including retrieved material. A fresh session can test dependence on that context. It cannot recreate a lost first choice. [What if only rates of success survive](https://fpf.tools/C.16:8.3.2)?
 
 **What can the performer tell without doing the work you want to observe?** Try skipping it. Given the rule for offering help, what do its selection, content and timing reveal in combination with prior knowledge? Include silence when the performer knows a signal would have reached their attention by now. What could they settle already? A correct answer leaves open how they settled it.
 
@@ -190,5 +198,5 @@ Suppose the sender can distinguish a finite set of circumstances, send any one a
 
 To credit a choice, find who selected the rule, who chose an inspection and who used the evidence. When several sources supply the same fact, look for evidence both of consulting a particular source and of using what it supplied. What would the competing ways of reasoning construct or rule out differently along the way (C.39:4.3.4)?
 
-**Keep, change or withdraw the aid.** Compare gains with displaced work, including maintenance. Account for which cases received help. Preferential use in difficult cases can make useful help look harmful. When unsupported performance matters, test again with the usual means and vary the decisive feature so a memorized answer or delay can fail. On replacement, transfer outstanding matters and retire obsolete triggers. Stop redesigning when the needed combination works and remaining uncertainty cannot change the use. Reopen when a loss, new capability or changed task affects the choice.
+**Keep, change or withdraw the aid.** Compare gains with displaced work and maintenance. Preferential help on difficult cases can make useful help look harmful. On replacement, transfer outstanding matters and retire obsolete triggers. Stop redesigning when the required combination works and remaining uncertainty cannot affect use. Reopen when a loss, new capability or changed task affects the choice.
 

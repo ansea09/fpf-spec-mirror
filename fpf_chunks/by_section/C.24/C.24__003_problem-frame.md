@@ -6,12 +6,12 @@ section_id: "C.24:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__003_problem-frame.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:1 — Problem frame"
-line_start: 69233
-line_end: 69242
+line_start: 69114
+line_end: 69121
 dependencies:
   - "A.10"
   - "A.15"
@@ -23,7 +23,10 @@ dependencies:
   - "C.16"
   - "C.18"
   - "C.19"
+  - "C.25"
   - "C.28"
+  - "C.40.JF"
+  - "C.44"
   - "C.5"
   - "E.17"
   - "E.23"
@@ -41,9 +44,7 @@ keywords:
 
 ### C.24:1 - Problem frame
 
-Tool-using Systems may plan across web services, local programs, instruments, robots, or human-operated routes. The implementation may be an LLM agent, a search system, a conventional planner, or a fixed program. The planning problem is the same: turn a fixed action or option into an ordered and bounded route without hiding route grounding, budget, or stop logic.
-
-A local system-role kind or assignment is recorded only when that separate fact matters.
+A program, an AI agent or a human planner may arrange calls to instruments, robots, people or services. A planner can choose a route without controlling its adoption or running a single step. Recover a role or assignment when the question depends on it.
 
 When planning, revision, or a call is claimed as precise performed Work, recover each performer's identity through A.13 and let A.15.1 independently admit the dated Work from its performer, Method, interval, and containment facts.
 

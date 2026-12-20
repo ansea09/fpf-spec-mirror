@@ -6,12 +6,12 @@ section_id: "C.22.1:4"
 section_title: "What goes wrong if missed"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__005_what-goes-wrong-if-missed.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:4 — What goes wrong if missed"
-line_start: 67564
-line_end: 67569
+line_start: 67505
+line_end: 67508
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,7 +39,5 @@ keywords:
 
 ### C.22.1:4 - What goes wrong if missed
 
-- adaptation claims collapse into vague `got better` language with no declared work-measure threshold target or budget-to-threshold account
-- parity later compares outcomes that were reached under different prior exposure, different work-measure threshold targets, or different reuse windows
-- nonhuman or unfamiliar solution corridors are either treated as novelty or dismissed as noise because the corridor entry was never typed
+Without a common threshold and cost history, prior exposure or a change of tools can look like faster learning. An unfamiliar solution, human or otherwise, may be novel or simply absent from the comparison.
 

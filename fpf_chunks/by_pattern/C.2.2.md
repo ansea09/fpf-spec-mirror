@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
 line_start: 56196
-line_end: 56519
+line_end: 56538
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -136,6 +136,24 @@ For example, in a lot of 100, suppose 90 units passed A and 90 passed B. Between
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
 Without a common numerical model, keep the separate support and limitations. A reasoned conclusion within those limits may suffice. Whether further inquiry is feasible and worthwhile is a separate question (C.11, C.19.2).
+
+##### C.2.2:4.3.1 - Who passed enough tests?
+
+You know the number of passes on each test. How many units qualified? Can you name one? For instance, a team might qualify by reproducing at least two of three findings. If there are three teams and each reproduces just one finding, a different one for each team, every finding has a replication and no team qualifies.
+
+For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. Qualification requires at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
+
+**Could at least `t` units qualify?** For `1 ≤ t ≤ n`, add the passes, counting at most `t` from each test. The answer is yes exactly when
+
+`Σᵢ min(t, sᵢ) ≥ k × t`.
+
+The proposed units need that many passes between them. To see why this suffices, line up the `t` units in a circle. Give out the counted passes one test at a time, one per unit in turn. Resume each time at the next unit. No test visits a unit twice. Every complete turn gives each unit one pass, and there are at least `k` turns. Place any excess for each test on distinct units outside the circle.
+
+**Must at least `t` qualify?** Try to disprove it. Could `n − t + 1` units each have at least `m − k + 1` failures? Apply the same calculation to the failure totals `n − sᵢ`. If that many units could fail, the answer to **must** is no. Each question takes one pass over the totals. To find the least and greatest possible counts, find the largest `t` with a yes to **must** and the largest with a yes to **could**, respectively. Start with zero assured and `n + 1` impossible. Test the integer halfway between, rounding down. Move the yes or no limit to that value until the limits are adjacent. Further constraints can rule out the arrangements that attain these limits. The bounds still hold.
+
+**Which one?** Return to totals alone. If the least count is zero, even complete records might reveal no qualifying unit. For a positive minimum `L`, suppose you know all the names and each lookup opens one named unit’s complete results. You may nominate a unit by deduction. Allow `d = n − L` lookups to name one qualifying unit. Stop at the first one. After `d` misses any remaining name works. Why might even a reader who chooses as they go need all `d`? Take an arrangement with just `L` qualifying units. Reveal a different failing record for each new name requested, up to the last failure. Every assignment of these records to the names preserves the totals. Until the last miss, any unexamined name you propose could still get a failing row.
+
+**Before losing access**, agree on `d + 1` names. Someone who can see all the results can tell you which one to use by sending its position on this list. Agree on a reliable message. With no further lookups or clues, fewer than `d + 1` possible messages could direct you to at most `d` names. All of them could fail together. If you must also show the results, arrange to keep the evidence.
 
 #### C.2.2:4.4 - Relation-specific congruence penalties route to R only
 
@@ -340,6 +358,7 @@ Normative.
 | Artifact availability, artifact functionality and independent reproduction of computational results are distinct findings. | [ACM SIGSIM PADS 2022 artifact evaluation](https://sigsim.acm.org/conf/pads/2022/blog/artifact-evaluation/); [The Turing Way, Definitions](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/). | Keep the artifacts, methods and conditions needed for the claimed inspection recoverable. Reconsider warrant when changed access, repeatability or currentness can alter the receiving use; numerical decay needs its applicable model. | **Adapt** independent checking and reuse conditions while keeping availability, repeatability and currentness distinct. |
 | Strong inference needs evidence that discriminates against live rival explanations. | Mayo (2018) on severity in statistical inference (historical anchor). | Keep the limitation or rival explanation that a test addresses visible. | **Adapt** the methodological concern, not an asserted derivation of minimum or any universal R formula. |
 | What survives loss of pairing? | [Dobra et al., Eq. 2.1](https://www.stat.cmu.edu/~arinaldo/papers/IMA_final.pdf#page=8), [Tabri (2026), §1](https://arxiv.org/pdf/2611.03075v2#page=1). | §4.3 gives the range for a lot. Check for restrictions in partial records before claiming sharpness. | **Adopt** the fixed-margin bounds. §5.2 applies them to [binary F1](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html). |
+| How many units met a threshold across several tests? | [Rüger’s bound in Ramachandra (2021), Theorem 9](https://www.arjunramachandra.com/_files/ugd/fca0b4_83f077f73bcb4773a187b76459bc4cac.pdf#page=82). | The bound concerns event probabilities given their marginals. | **Adapt** to integer counts. §4.3.1 constructs the arrangements and separately derives the cost of naming a qualifying unit. |
 
 The current methodological comparison is [Gutierrez, Glymour and Davey Smith, *Evidence triangulation in health research* (2025)](https://link.springer.com/article/10.1007/s10654-024-01194-6): compare target questions, design assumptions and possible shared biases; use qualitative synthesis where quantitative combination is unwarranted. **Adapt** those distinctions for heterogeneous support. The paper supplies neither a universal R scale nor a requirement to commission another study for every useful conclusion.
 

@@ -6,12 +6,12 @@ section_id: "C.22.2:23"
 section_title: "Downstream Cue Export"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__024_downstream-cue-export.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:23 — Downstream Cue Export"
-line_start: 68752
-line_end: 68775
+line_start: 68652
+line_end: 68666
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,18 +58,9 @@ keywords:
 
 ### C.22.2:23 - Downstream Cue Export
 
-`ProblemCard` exports problem-side claim content, not authority over downstream use.
+Pass on the Thin content (§2.1) with the exact signal reference, claim polarity where applicable, and the disposition of the next use (§12). Include any gap that prevents `P2W-ready` use. Supply source content the recipient cannot otherwise recover (§7).
 
-The compact export contains:
-
-- problem signal and exact signal reference;
-- one joint EntityOfConcern, effective ReferenceScheme, and ClaimScope;
-- claim family and polarity: actual-PFR assertion, anticipated-condition claim, method-availability or solvability claim, or another named direct claim;
-- the observation, need or constraint that warrants addressing the concern independently of a proposed solution;
-- improvement check or acceptance probe when needed, or the gap that prevents P2W-ready use;
-- one next use and its disposition: reviewable-only, `P2W-ready`, `abstainOrNoChange`, refresh, retire, archive, or subject-pattern cue;
-- current qualification window, exact PFR, source-set, A.15.6 composite or component Work, or representation reference only when independently governed and relied on; and
-- problem-formulation follow-up reason, validation boundary, freshness condition, and stop only when the receiving use relies on them.
+Add the qualification window, freshness condition, reason for follow-up, validation boundary and stopping condition when needed. Pass on exact PFR, source-set, A.15.6 Work or representation references only where established and relied on. The recipient still needs independent grounds and authority for the downstream action.
 
 Choose the next pattern by the receiving question:
 

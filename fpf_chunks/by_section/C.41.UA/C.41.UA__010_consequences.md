@@ -6,12 +6,12 @@ section_id: "C.41.UA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__010_consequences.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:9 — Consequences"
-line_start: 99119
-line_end: 99122
+line_start: 98666
+line_end: 98669
 dependencies:
   - "A.10"
   - "A.15.1"

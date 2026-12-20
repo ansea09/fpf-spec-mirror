@@ -6,12 +6,12 @@ section_id: "C.22.PFR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__006_archetypal-grounding.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:5 — Archetypal Grounding"
-line_start: 67958
-line_end: 68004
+line_start: 67932
+line_end: 67971
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,21 +50,14 @@ If evaluation never occurs, the PFR still obtains. If the assertion is stale, th
 
 **Actuality and recurrence.** Selecting another staffing Method and writing a Work order do not end the PFR. Only actual cessation of the A.2.1 assignment predicate at the stated 17:00 boundary ends it. When the same direct species predicate resumes on the next day as `InspectionAssignment-18` while the applicability occurrence still obtains, A.2.1 identifies that later system-role-assignment occurrence and its later adverse inception grounds `PFR-InspectionAssignment-18`. An evidence gap alone establishes neither continuous assignment nor withdrawal and reassignment.
 
-**Unestablished condition — installed component.** `Fuse-R17 : U.System` and `Panel-7 : U.System` may be named in a parts claim, but current A.14 supplies no installed-part relation kind, installed-part participant meanings, obtaining predicate, temporal extent, recurrence, or same-versus-new-occurrence rule. Under A.6.REL:5.2, `ComponentOf-FuseR17-Panel7` is therefore not introduced as an individuated installed-part occurrence here. A parts list, inspection note, removal report, or reinstallation wording cannot fill `ActualConditionRelationSlot`; the fuse case remains non-conforming until an accepted direct installed-part pattern supplies the required relation definition.
+**Where identification stops.** In each case below, a decision may be possible while identifying an actual Problem remains unsupported. For the condition, require a direct pattern defining the participants, when the relation obtains, its extent, recurrence and same-versus-new occurrence rule (A.6.REL:5.2). Check criterion applicability to the affected entity separately. None of the records below can fill `ActualConditionRelationSlot`.
 
-**Unestablished condition — battery voltage.** Current A.18 and C.16 can govern the voltage characteristic, scale, measurement work, result, uncertainty, and assertion. They do not supply a direct voltage-state relation with participant meanings, obtaining, temporal extent, recurrence, and occurrence identity. Therefore `TerminalVoltageState-12` is not introduced as a relation occurrence here, and the low-voltage case remains non-conforming until an A.6.RCD decision selects or assigns that direct governor. `MeterReport-88`, an alarm, or a maintenance card may support a claim but cannot fill `ActualConditionRelationSlot` or backdate PFR.
-
-**Unestablished condition and use — proof gap.** Current proof and assurance patterns define or constrain proof epistemes, obligations, evidence, and relying decisions, but this case lacks direct patterns supplying both (a) an individuable unresolved-consequence relation with its obtaining and episode law and (b) the exact proof-use or acceptance object and applicability relation needed by the case.
-
-Keep the condition gate and problem-for/applicability gate separate. `UnresolvedConsequence-17`, `ProofUseEntity`, and an omnibus proof-gap object are not admitted by this wording; the case remains non-conforming until both direct governors close.
-
-**Unestablished condition — clinical condition.** A diagnosis, assessment, measurement report, and patient label are epistemes or context-dependent cues, not the clinical-condition occurrence or patient identity. This case lacks a clinical-condition pattern supplying the needed participants, obtaining, recurrence, identity, and temporal extent. Until one does, keep the case non-conforming.
-
-If *patient* also names a work-facing classification, recover the classified System and local system-role kind. If an assignment is claimed, recover its holder System, assigned kind, occurrence, and declared `U.SystemRoleAssignment` species; none supplies the missing clinical-condition relation.
-
-**Unestablished condition and use — missed transfer.** First distinguish transfer Work, a world-side transfer or delivery relation, a commitment or acceptance relation, and a package or record episteme. An E.18 connection position resolves to a selected relation; neither that position nor the phrase *hand-off failure* establishes a missed-transfer condition. This case lacks a direct pattern supplying the exact missed-transfer condition relation, and the phrase *receiving work* does not decide whether the problem-for entity is intended `U.WorkPlan`, dated `U.Work`, or another governed entity. The case therefore remains non-conforming until separate direct governors settle both questions.
-
-**Unestablished condition with two proposed uses — hot surface.** This case lacks a direct pattern supplying an individuated hot-surface condition relation; a temperature reading cannot substitute for it. If such a governor later exists, hold its one occurrence fixed and use two distinct applicability occurrences when an exact receiving `U.Work` and an exact `U.System` have different problem-for fillers, scopes, declared windows, or applicability continuity. Adverse truth would then yield two PFR occurrences sharing only the condition reference. Until the condition gate closes, this remains a multiplicity test, not an asserted example.
+* **Installed component.** A parts list may name `Fuse-R17` and `Panel-7` as Systems. A.14, inspection notes and removal or reinstallation reports do not define the installed-part relation here. Do not assert `ComponentOf-FuseR17-Panel7` as an occurrence.
+* **Battery voltage.** A.18 and C.16 cover the characteristic, scale, measurement work, result, uncertainty and assertion. The release decision in §1 can stand. Neither `MeterReport-88`, an alarm nor a maintenance card establishes the identity or inception of `TerminalVoltageState-12`. A.6.RCD must settle which pattern governs that state.
+* **Proof gap.** Distinguish proof epistemes, obligations, evidence and relying decisions. Both the relation for an unresolved consequence and the exact proof use or acceptance object with its applicability rule remain to be settled. Neither `UnresolvedConsequence-17` nor `ProofUseEntity` follows from the label.
+* **Clinical condition.** A diagnosis, assessment, measurement report or patient label supplies neither occurrence nor patient identity by itself. For a work classification recover the System and local system-role kind. For an assignment recover its holder, assigned kind, occurrence and `U.SystemRoleAssignment` species. The clinical condition still needs its own rule.
+* **Missed transfer.** Separate transfer Work, delivery, commitment or acceptance and the package or record episteme. An E.18 connection position refers to a selected relation. What constitutes a missed transfer? Does “receiving work” mean an intended `U.WorkPlan`, dated `U.Work` or another entity? Both questions remain open.
+* **Hot surface.** A temperature reading leaves the condition relation unidentified. Suppose one such occurrence were established. Different affected entities (for example a `U.Work` and a `U.System`), scopes, declared windows or breaks in applicability require distinct applicability occurrences. If adverse in both uses, the two PFRs would share only the condition reference.
 
 **Repair outcomes.** Keep four outcomes distinct:
 

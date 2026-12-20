@@ -6,12 +6,12 @@ section_id: "C.25:17"
 section_title: "Repair and Boundary Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__018_repair-and-boundary-notes.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:17 — Repair and Boundary Notes"
-line_start: 69915
-line_end: 69953
+line_start: 69741
+line_end: 69772
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,18 +20,19 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:17 - Repair and Boundary Notes
@@ -55,14 +56,7 @@ A report, summary publication, or executive summary may express only one slice o
 
 #### C.25:17.4 - Serviceability and supportability
 
-Serviceability, supportability, and adjacent family labels often look simple in prose but become composite as soon as operational use is declared. An admissible bundle for this family may need:
-
-- support-scope slices,
-- measured restoration or service intervals,
-- mechanism slots for support mechanisms, access discipline, or replacement procedures,
-- and evidence from service traces or support records.
-
-The lesson is the same as elsewhere in `C.25`: once the truth of the family claim depends on several typed contributors, the bundle should stay explicit.
+For serviceability and supportability check which support scope, service or restoration interval, access arrangement, replacement procedure or trace could change the conclusion.
 
 #### C.25:17.5 - Boundary to description-side and selector-side evaluation
 

@@ -6,12 +6,12 @@ section_id: "C.25:14"
 section_title: "Slot Interaction Law"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__015_slot-interaction-law.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:14 — Slot Interaction Law"
-line_start: 69815
-line_end: 69836
+line_start: 69658
+line_end: 69677
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,23 +20,24 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:14 - Slot Interaction Law
 
-`C.25` names the slots and defines how they interact.
+Ask which contributors can vary independently and what relates them in this use.
 
 #### C.25:14.1 - Scope and measure remain orthogonal
 
@@ -44,13 +45,11 @@ keywords:
 
 #### C.25:14.2 - Mechanism and status are gating slots
 
-Mechanisms and statuses may be load-bearing for admissibility, but they do not become measurements merely because they matter. A redundancy mechanism may be required for claiming a resilience bundle, and a certification status may be required for external publication, yet neither slot is itself the `Measures[CHR]` head.
-
-This matters because many quality arguments fail by turning mechanism presence into an implicit score.
+Redundancy may be required for resilience and certification for publication. Check those prerequisites separately from measured performance.
 
 #### C.25:14.3 - Declare windows that affect the claim
 
-A quality claim that depends on rolling windows, observation periods, maintenance intervals, or disruption horizons must publish that temporal qualifier explicitly. If the truth of the quality claim changes when the window changes, then the window is part of the declared bundle record rather than optional commentary.
+Include the rolling window, observation period, maintenance interval or disruption horizon when changing it could change the truth of the claim.
 
 #### C.25:14.4 - Report-only summary proxies
 

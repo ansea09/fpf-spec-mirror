@@ -6,12 +6,12 @@ section_id: "C.27.TA:10"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.TA/C.27.TA__012_consequences.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
   - "C.27.TA:10 — Consequences"
-line_start: 72473
-line_end: 72480
+line_start: 71971
+line_end: 71974
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,9 +45,5 @@ keywords:
 
 ### C.27.TA:10 - Consequences
 
-- C.27 addresses adequacy and supported use of authored temporal claims.
-- A.3.4 identifies the transformation; C.27.TA states its temporal aspect.
-- A.3.3 stays the dynamics episteme pattern.
-- Use the direct patterns for work planning, actual work, source currentness, benchmark parity, and evidence use.
-- Users gain one positive temporal-aspect claim before adequacy, dynamics, causal, benchmark, or assurance patterns are needed.
+Once the interval is clear, the parties can agree on the timing and still disagree on whether it was met or can be repeated. §4.3 locates the further results they may need.
 

@@ -6,12 +6,12 @@ section_id: "C.41.QC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__004_forces.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:3 — Forces"
-line_start: 99347
-line_end: 99356
+line_start: 98894
+line_end: 98903
 dependencies:
   - "A.10"
   - "C.41"

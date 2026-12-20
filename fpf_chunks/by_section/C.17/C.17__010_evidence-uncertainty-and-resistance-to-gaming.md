@@ -6,12 +6,12 @@ section_id: "C.17:8"
 section_title: "Evidence, uncertainty, and resistance to gaming"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__010_evidence-uncertainty-and-resistance-to-gaming.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:8 — Evidence, uncertainty, and resistance to gaming"
-line_start: 64726
-line_end: 64754
+line_start: 64628
+line_end: 64656
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -62,7 +62,7 @@ Apply these anti-Goodhart guards:
 - connect `DiversityOfSearch` to the declared experimentation allowance and report overspend;
 - retain primitive coordinates and sensitivity when a composite index is used.
 
-When a corpus, inclusion rule, model, encoder, Scale, criterion, window, or cross-source premise changes, leave a compact change account: the previous and new editions, what changed in the basis, which coordinates and aggregate conclusions reopen, whether eligibility or frontier membership changed, and any further calculation or observation needed to settle an unresolved difference. *Latest* is not a reproducible selector. Use `B.4` and `G.11` for the refresh; the change account explains the comparison and does not replace the new result.
+After a change to a corpus, inclusion rule, model, encoder, Scale, criterion, window or cross-source premise, identify both editions. Which coordinates and aggregate conclusions reopen? Does eligibility or front membership change? What calculation or observation would settle the difference? Use `B.4` and `G.11` to refresh the result. Keep this account of the change alongside it.
 
 Goodhart's law is a useful historical warning, not evidence for any result.
 

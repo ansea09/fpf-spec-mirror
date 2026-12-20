@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 99931
-line_end: 100285
+line_start: 99478
+line_end: 99832
 dependencies:
   - "A.12"
   - "C.11"
@@ -188,7 +188,7 @@ $$
 -\max_{a\in A}\mathbb E[u(a,\theta)\mid I].
 $$
 
-The expression compares choosing after the signal with choosing without it. It assumes the signal can be ignored and the former actions retained. Acquisition, interpretation, delay and displaced opportunities enter the net comparison. If the experiment changes the system or available actions, compare those changed continuations rather than subtracting a price from an otherwise unchanged formula.
+The signal can be ignored and the former actions retained here. Include acquisition, interpretation, delay and displaced work in the net comparison. When testing changes the system or the available actions, [rebuild the comparison for what each test leaves possible](https://fpf.tools/C.11:4.2.2). Then try withholding a distinction from the report alone. The two changes can have different remedies.
 
 The existing information matters. Two signals that are useful separately can repeat one another; a weaker isolated signal can be more useful alongside what is already known. Brooks, Frankel and Kamenica's comparison of signals provides the source basis for this dependence. Entropy reduction is not by itself a substitute for the receiving decision's gain.
 

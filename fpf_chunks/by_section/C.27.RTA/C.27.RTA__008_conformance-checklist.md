@@ -6,20 +6,23 @@ section_id: "C.27.RTA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__008_conformance-checklist.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:7 — Conformance Checklist"
-line_start: 72633
-line_end: 72641
+line_start: 72153
+line_end: 72161
 dependencies:
   - "A.1.STM"
   - "A.15.8"
   - "A.22.CGUS"
   - "A.6.P.RI"
+  - "C.27"
   - "C.27.TA"
+  - "C.29.1"
   - "C.39"
   - "C.43"
+  - "C.44"
   - "E.18.NET"
 keywords:
   - "anticipation"
@@ -36,7 +39,7 @@ keywords:
 ### C.27.RTA:7 - Conformance Checklist
 
 1. Which work and which participant does each time concern? Where does the point of reference change?
-2. What had happened, what was accessible, what was understood and what was learned later?
+2. What had happened, what was accessible, what was understood and what was learned later? If a reading supported waiting, how far did it reach after allowing for the time to act?
 3. For each relevant opportunity, what choice was feasible on the evidence then available? What supports its reach across the possible cases? If the participants decide separately, can their rules work together in every case?
 4. What will bring the participant back in time, what should be recovered and what would end or revise that intention?
 5. If a prediction matters, how could you distinguish its contribution from a fixed response to the command? What changes in preparation or in the response to the same feedback? What changes after a surprise?

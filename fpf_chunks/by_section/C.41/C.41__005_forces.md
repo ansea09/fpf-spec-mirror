@@ -6,12 +6,12 @@ section_id: "C.41:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__005_forces.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:3 — Forces"
-line_start: 98544
-line_end: 98553
+line_start: 98091
+line_end: 98100
 dependencies:
   - "A.3.1"
   - "A.3.2"

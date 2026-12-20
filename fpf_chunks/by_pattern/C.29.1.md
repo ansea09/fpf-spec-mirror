@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.1.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
-line_start: 74959
-line_end: 75748
+line_start: 74479
+line_end: 75276
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -177,7 +177,7 @@ If g exists, both source answers equal g of the same receiving value. Conversely
 
 First try to express q in terms of the retained variables. If the unwanted variables disappear, the expression gives you g. Otherwise try to find two allowed cases with the same summary and different answers. One such pair rules out g. Ruling out all such pairs proves that g exists. A partial search that finds none leaves the question open.
 
-**What extra information would suffice?** Within each summary value, separate the cases by their answers to q. Cases with different answers must be distinguishable. Those with the same answer may stay together. A yes or no question needs at most two groups. What fact would separate them?
+**What extra information would suffice?** For each summary value, separate cases with different answers to q. Those with the same answer may stay together. If the writer knows the answer, a yes or no question needs at most two marks. What could the writer actually learn before making the mark?
 
 If the inputs are still available, try keeping the answer itself. With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding, require at least one compatible history and agreement among all that fit. For a guarantee, check every possible finding, including silence if a reading can be missing.
 
@@ -225,6 +225,14 @@ Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for th
 3. Give the observations marks that separate every such pair. To read back, use any row matching the mark and report. Steps 1 and 2 exclude disagreement. If no row fits, check the record and assumptions.
 
 Join observations that step 2 separates by an edge. Valid marks are exactly **proper colourings** of this graph. With freely assignable marks the minimum number is the chromatic number. A colouring establishes an upper bound. A lower bound must exclude every smaller colouring. For example, five pairwise adjacent observations need five different marks.
+
+**Can we skip the graph?** Suppose the only later reports are integers from 0 to n, all possible after each earlier observation. For one fixed yes-or-no question, suppose a yes stays yes as the report increases. Record the smallest report giving yes. Write 0 for always yes and n + 1 for never. If two minima differ, the smaller is a possible report requiring opposite answers. So exactly as many marks as distinct minima suffice and are necessary.
+
+For example, suppose at least k items must pass. Of the h items inspected before we lose access, exactly `a` passed. Later we will learn how many of the n others passed. Write
+
+    min(n + 1, max(0, k − a)).
+
+For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. [A test that changes the items](https://fpf.tools/C.16.RM:4.3) can require more than two marks even for one fixed question. If some combinations are impossible, check the separating reports again.
 
 For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 

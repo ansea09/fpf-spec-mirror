@@ -6,12 +6,12 @@ section_id: "C.40.OCN:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__013_relations.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:12 — Relations"
-line_start: 95781
-line_end: 95784
+line_start: 95328
+line_end: 95331
 dependencies:
   - "A.15.9"
   - "C.11"

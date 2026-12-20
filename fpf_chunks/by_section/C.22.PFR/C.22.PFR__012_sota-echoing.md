@@ -6,12 +6,12 @@ section_id: "C.22.PFR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__012_sota-echoing.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:11 — SoTA-Echoing"
-line_start: 68059
-line_end: 68079
+line_start: 68026
+line_end: 68047
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -38,8 +38,9 @@ keywords:
 | Operator seminar practice on development work, selected slides (2026) | Practical explanation separates problematization, characteristics and criteria, method search, performed work, working results, and repeated improvement while keeping them in one understandable progression. | **Adapt the practical distinctions.** Keep actual PFR identity with the adverse condition and criterion applicability; keep method search, Work, results, and repetition as separate assertions under their own predicates, using `E.18.1`/`E.23` only for the applicable carry-through or improvement questions instead of making them PFR participants. |
 | Almeida, Guizzardi, Sales, and Fonseca, [gUFO](https://arxiv.org/abs/2603.20948), 2026 preprint | The cited relation and situation comparison addresses dependent relations, reification and occurrence identity. | **Use as a comparator.** Retain a dependent relation with explicit participants and identity while avoiding a universal situation object or imported category hierarchy. |
 | [TypeDB relation instances](https://typedb.com/docs/core-concepts/typeql/entities-relations-attributes/) | Relation instances can participate in other relation instances in an implementable model. | **Adapt as implementation evidence.** Permit actual-condition and applicability occurrences as PFR participants without treating the database model as the source of PFR truth. |
+| [A language-based diagnosis framework for permanent and intermittent faults](https://www.sciencedirect.com/science/article/abs/pii/S0005109823002364) | Recognizing a fault before it clears and discovering a past fault are different demands. | **Adapt.** Test the intervening changes that an observer could miss. The access calculation in §4.5.1 uses its own assumptions about those changes. |
 
-**External-source qualification and reopen.** The three non-FPF rows are qualified to the cited 2026 material and the current FPF direct relation and temporal interfaces used here.
+**External-source qualification and reopen.** The seminar, gUFO and TypeDB comparisons are qualified to the cited 2026 material and the current FPF direct relation and temporal interfaces used here.
 
 The selected seminar material is only a practice-pressure comparator for separating problematization, criteria, method search, performed work, and results; it supplies no ontology or occurrence law.
 
@@ -47,5 +48,5 @@ The cited 2026 gUFO preprint is only a research comparator for dependent relatio
 
 The TypeDB Core Concepts documentation is only implementation evidence that relation instances can participate in relations; database semantics do not establish FPF truth or identity.
 
-Reopen only the affected row if later seminar material changes the separation being tested, a later gUFO edition changes the relevant relation or occurrence treatment, TypeDB changes the cited relation-participation semantics, or a current FPF subject pattern changes so that the comparison no longer tests this Solution. A carrier, hyperlink, or layout change with unchanged source content does not reopen the decision.
+Reopen only the affected row if later seminar material changes the separation being tested, a later gUFO edition changes the relevant relation or occurrence treatment, TypeDB changes the cited relation-participation semantics, the diagnosis comparison changes the test for a missed recovery, or a current FPF subject pattern changes so that the comparison no longer tests this Solution. A carrier, hyperlink, or layout change with unchanged source content does not reopen the decision.
 

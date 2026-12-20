@@ -6,12 +6,12 @@ section_id: "C.22.2:16"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__017_rationale.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:16 — Rationale"
-line_start: 68605
-line_end: 68612
+line_start: 68528
+line_end: 68531
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,9 +58,5 @@ keywords:
 
 ### C.22.2:16 - Rationale
 
-`ProblemCard` gives the practitioner one compact problem-side record between vague problem talk and downstream P2W. The card is useful because it is light enough for ordinary use and specific enough to show when comparison, characterization, evidence, selection, mathematical-lens use, method, work, gate, autonomy, bridge, representation transition, or refresh requires another FPF pattern.
-
-The card gives the practitioner one thing to write, inspect, and challenge. A practitioner can see whether a problem is ready without first assembling the problem-side record from `TaskSignature`, Q-bundle, parity report, evidence note, selected-set output, and refresh record. Claims beyond the problem-side record stay with their subject patterns.
-
-The archive and portfolio distinctions remain current when they matter because the card preserves `sourceSetRef` and names the subject pattern for any current set, archive, or portfolio claim. Changed problem formulations, diagrams, functional descriptions, or transformation-flow path interpretations require the accepted representation or retargeting relations before a local cue or readiness disposition is reused. Current SoTA and first-principles cues matter only when they change fields, relation references, boundaries, or the problem formulation itself.
+One card gives the practitioner one formulation to inspect and challenge without first having to assemble it from a task signature, quality measures, evidence, selection and refresh decisions. The distinction that saves work on first use also helps on revision. For instance, a changed diagram can demand a new account of what it represents (§13) while leaving the choice of archive intact. If it omits rejected cases needed for review, return to the source set (§15).
 

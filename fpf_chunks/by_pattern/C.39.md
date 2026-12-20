@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
-line_start: 89834
-line_end: 90849
+line_start: 89362
+line_end: 90377
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -570,7 +570,7 @@ Suppose instead that the last report lists A, B and C. Now A and B could have be
 * **Will I still be able to do every task I could guarantee before?** Keep the outcomes and both ways of observing them fixed. Let the actions and where they work vary from task to task. Compare the two ways of observing on the same task each time. Can I fit each new group inside some old group? If so, whenever I could guarantee success before, I can use the action for the containing group. I need never find out which old signal I would actually have seen.
 * **Why is containment necessary for that stronger claim?** Suppose one new group fits inside no old group. Construct a test task with one action per old group, successful exactly on that group. Before the change I could always succeed. Now no action works throughout that new group. My own task may still have one.
 
-Test the reverse direction too. Treat two ways of observing as equivalent here if each preserves all the guarantees of the other. This gives a partial order on the resulting classes. Two ways of observing can be incomparable even with the same number of signals. Reconstructing an earlier event, minimizing expected loss or meeting a tighter deadline can call for a different comparison.
+Test both directions on the pair in question (C.29.PO). Treat ways of observing as equivalent here if each preserves all the guarantees of the other. This gives a partial order on the classes. Even with equal numbers of signals the two ways can be incomparable. For a particular choice, [which readings could share a report without increasing expected loss](https://fpf.tools/C.11:4.2.2)? Reconstructing an earlier event or meeting a tighter deadline can require still other distinctions.
 
 **Who can make each choice?** When an account says “we can tell”, identify the participant who has to act. It could be a person, a team or a technical system. Hold fixed everything that participant can tell in time. Vary what the others observe. If the rule now calls for a different action, how could the participant know to change it?
 

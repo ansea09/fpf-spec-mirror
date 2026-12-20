@@ -6,12 +6,12 @@ section_id: "C.40:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__008_conformance-checklist.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:7 — Conformance Checklist"
-line_start: 94870
-line_end: 94894
+line_start: 94416
+line_end: 94440
 dependencies:
   - "C.11"
   - "C.18"
@@ -26,7 +26,7 @@ keywords:
 - The material, operations and grounds support the kind of work commissioned. Performing a search requires usable material and means of varying it. Describing a design or recovering past work requires grounds for that claim.
 - The result distinguishes a proposed variation, an available or derived consequence, and a change actually made and examined, as the receiving use requires.
 - Fixed-contribution and unsettled-contribution uses do not require one another.
-- Retained material and conditions make the stated continuation possible at a warranted burden. When retention depends on arrival order, check the promised result across the orders the process permits.
+- Retained material and conditions make the stated continuation possible at a warranted burden. When retention depends on arrival order, check the promised result across the orders the process permits. When a test changes, distinguish a count of past admissions, a new selection from the same attempts and a search that generates its own attempts. At the first difference, what can the successor still obtain?
 - Coupled use constructs meaningful problems and judges transfer on the target's own conditions.
 - A mixed or failed transfer changes the next problem or way question as its evidence permits.
 - The return supports the commissioned use. A known option can finish an order for one way. An order for a search design, a performed search or an account of what was tried is complete when its own result is supported.

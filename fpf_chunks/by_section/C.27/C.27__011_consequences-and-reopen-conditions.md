@@ -6,12 +6,12 @@ section_id: "C.27:9"
 section_title: "Consequences and Reopen Conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__011_consequences-and-reopen-conditions.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:9 — Consequences and Reopen Conditions"
-line_start: 72116
-line_end: 72138
+line_start: 71707
+line_end: 71714
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -50,24 +52,9 @@ keywords:
 
 ### C.27:9 - Consequences and Reopen Conditions
 
-C.27 makes intervention-sensitive temporal claims inspectable. An adequate state or rate reading can remain sufficient; a stronger forecast needs its temporal and effect grounds.
+A snapshot or trend can support its original use even after the case for changing the work fails. Keep the assumptions that would change that judgement.
 
-Refresh follows the receiving use:
+Reconsider when the bearer, rhythm, coupling, clock, proxy or a window for sampling, comparison, effort, follow-up or validity changes. Check changed staffing, tools, assignments, authority, capacity, queues and demand against the claimed resistance. Overshoot, oscillation, stalling, hidden queues, rework, burnout, quality loss and new service or safety demands can expose a missed constraint. Check the evidence again before extending claims about coasting, braking, recovery or stabilization.
 
-- include a reopening condition when later reliance depends on it;
-- a transferred claim may need a validity interval, current evidence or another stated condition;
-- G.11 carries refresh orchestration, and B.3.4 carries evidence decay and epistemic debt.
-
-Reopen when, for example:
-
-- a claim, sampling, intervention, baseline, follow-up, or validity window changes;
-- a rhythm bearer, temporal reference, rhythm window, proxy, or coupling changes;
-- effort, resource, actual System actor, assignment, authority, or availability changes;
-- resistance changes because tooling, work mix, queue topology, constraints, or service demand changed;
-- a measure becomes a target, gate, dashboard, incentive, or public comparison;
-- cross-scale transfer is attempted;
-- results reverse, overshoot, oscillate, stall, or become unstable;
-- hidden queues, rework, burnout, quality loss, service demand, safety demand, or coordination debt appear;
-- the use changes from local diagnosis or planning to benchmark, causal, assurance, promise-like, publication, gate, or formal-model use;
-- a coasting, braking, recovery, or stabilization claim outlives its evidence or assumption.
+Reopen the relevant question in §5 on a change of scale, target, audience, model or use. A transferred claim may need a new validity interval or fresh evidence (B.3.4 on decay and epistemic debt, G.11 on refresh).
 

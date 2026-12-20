@@ -6,12 +6,12 @@ section_id: "C.27:1"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__003_problem.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:1 — Problem"
-line_start: 71769
-line_end: 71790
+line_start: 71427
+line_end: 71434
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -50,23 +52,9 @@ keywords:
 
 ### C.27:1 - Problem
 
-The recurring failure is:
+> We measured the rate. Do we know how to change it?
 
-> An author measures or names a rate and then assumes that this is enough to know how to change that rate.
+The count of cases awaiting review can fall when someone removes duplicates. More reviews can mean more rework. Adding reviewers, data, tokens, calls or model capacity may have little effect on a shared bottleneck. A local gain can vanish across the whole service.
 
-Typical consequences include:
-
-- a past slope is used as a future control law;
-- visible throughput rises while hidden queues, rework, quality loss, service demand, or burnout worsen;
-- a local rate change is projected across scale without an aggregation relation or bearer continuity;
-- rhythm is used without an identified bearer, temporal reference, window, or supported use;
-- a planning assumption substitutes for the grounds needed for causal proof, benchmark superiority, a release gate, a public promise, or an assurance claim;
-- more reviewers, data, tokens, tool calls, model capacity, or parallelism is assumed to produce linear improvement;
-- slowing, braking, pausing, or recovery is treated as failure merely because speed is the implicit value;
-- probe, frame, token, dashboard, or active-sensing language activates QL before ordinary patterns have carried their questions.
-
-C.27 repairs one authored-claim failure. It is not a dynamics model, a measurement calculus, or a physics analogy promoted into FPF ontology.
-
-
-Faster is not automatically better. A temporally adequate claim is not automatically valuable, safe, legal, ethical, feasible, promised, or assured. Direct value, quality, harm, promise, legal, safety, and assurance patterns carry those claims.
+Even a genuine trend leaves open the effect of a change, how long it will last and whether we want it. A forecast used to explore a plan needs more support before it can carry a promise. Sometimes slowing down protects the work.
 

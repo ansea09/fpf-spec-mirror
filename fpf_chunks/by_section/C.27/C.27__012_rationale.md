@@ -6,12 +6,12 @@ section_id: "C.27:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__012_rationale.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:10 — Rationale"
-line_start: 72139
-line_end: 72151
+line_start: 71715
+line_end: 71718
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -20,6 +20,7 @@ dependencies:
   - "B.1.6"
   - "B.3"
   - "C.16"
+  - "C.16.IR"
   - "C.18.1"
   - "C.19"
   - "C.22.1"
@@ -27,6 +28,7 @@ dependencies:
   - "C.25"
   - "C.26"
   - "C.26.3"
+  - "C.27.RTA"
   - "C.27.TA"
   - "G.9"
 keywords:
@@ -50,14 +52,5 @@ keywords:
 
 ### C.27:10 - Rationale
 
-The source contribution is the shift from “what is the speed?” to “what effort or input, over which windows, changes rate, rhythm, direction, or stability against what resistance and cost?”
-
-C.27 adopts:
-
-- the state, rate, and intervention-sensitive rate-change distinction;
-- effort profiles over time rather than one acceleration word;
-- braking, redirection, coasting, recovery, stabilization, and rhythm as legitimate working questions;
-- interval-sensitive practice transfer, including the error introduced by copying static poses or rate words without the timing and effort pattern.
-
-C.27 uses physical vocabulary only for the temporal property or dependency claimed. Choose calculus, control modeling or another subject method when its operation is needed to answer that question.
+To transfer a practice, can you recover its timing and effort from a sequence of poses? To reproduce a recovery, can you infer the input from the slope? Both questions require the dependency between what someone does and the course of change. That is the step from Dyn1 to Dyn2. Keep the physical interpretation where it applies. Use calculus, control modelling or another subject method when its operations are needed.
 

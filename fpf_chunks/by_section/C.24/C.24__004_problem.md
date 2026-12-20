@@ -6,12 +6,12 @@ section_id: "C.24:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__004_problem.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:2 — Problem"
-line_start: 69243
-line_end: 69246
+line_start: 69122
+line_end: 69125
 dependencies:
   - "A.10"
   - "A.15"
@@ -23,7 +23,10 @@ dependencies:
   - "C.16"
   - "C.18"
   - "C.19"
+  - "C.25"
   - "C.28"
+  - "C.40.JF"
+  - "C.44"
   - "C.5"
   - "E.17"
   - "E.23"

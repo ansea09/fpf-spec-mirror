@@ -6,12 +6,12 @@ section_id: "C.39.GA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__010_consequences.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:9 — Consequences"
-line_start: 91789
-line_end: 91792
+line_start: 91319
+line_end: 91322
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

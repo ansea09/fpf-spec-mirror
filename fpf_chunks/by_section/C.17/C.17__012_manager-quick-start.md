@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 64797
-line_end: 64819
+line_start: 64699
+line_end: 64721
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -70,5 +70,5 @@ When the same comparison must be reused, publish one short view containing the f
 - the applicable C.19 policy, G.5 declaration, or C.11 choice reference when later work relies on one; and
 - the basis-change and reopen condition when editions or evidence change.
 
-This brief is a representation of the selected configuration and results. It does not create a result, policy, choice, WorkPlan, prior, or domain default. Put a reusable transform or objective form in the pattern that defines it and cite that definition here; do not make the brief a second source of the rule.
+The brief presents the configuration and results. Define a reusable transform or objective in its governing pattern and cite it here. Its appearance here creates no result, policy, choice, WorkPlan, prior or default.
 

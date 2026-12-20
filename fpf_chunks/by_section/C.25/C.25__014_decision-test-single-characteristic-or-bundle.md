@@ -6,12 +6,12 @@ section_id: "C.25:13"
 section_title: "Decision Test: Single Characteristic or Bundle?"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__014_decision-test-single-characteristic-or-bundle.md"
-commit_sha: "166b04736f760725f4d95c82e80434f0702da4b2"
+commit_sha: "2786c31a715796ffa75f147e62516624684f0c21"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:13 — Decision Test: Single Characteristic or Bundle?"
-line_start: 69778
-line_end: 69814
+line_start: 69642
+line_end: 69657
 dependencies:
   - "A.15"
   - "A.18"
@@ -20,54 +20,34 @@ dependencies:
   - "B.3"
   - "C.16"
   - "C.16.Q"
+  - "C.24"
   - "C.26.3"
 keywords:
-  - "admissible quality-family use"
-  - "characteristic plus scope"
-  - "endpoint classification"
   - "failure mode"
   - "ility"
-  - "mechanism/status slots"
-  - "proxy metric"
+  - "mechanisms"
+  - "proxy"
   - "quality bundle"
   - "quality family"
+  - "scope"
+  - "status"
   - "viability envelope"
+  - "window"
 ---
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-The most common authoring failure is not in the bundle syntax itself; it is in choosing the wrong endpoint shape. The quickest useful test is to ask what would make the quality claim false.
+Try changing the proposed use while holding the reported value fixed.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 
-A quality claim should terminate in one admissible CHR characteristic only when all of the following hold together:
-
-- one measurable aspect is doing the evaluative work,
-- one declared scale is enough to compare relevant cases,
-- the bearer and scope are already clear without introducing extra quality slots,
-- mechanism or status presence is not itself part of the core quality head,
-- and downstream gates can read the claim without needing a bundle decomposition.
-
-Examples include a narrowly declared `AvailabilityRatio[%]`, a specific latency percentile, or one response-time threshold under one fixed window.
+One measurable aspect on one scale carries the conclusion for the fixed bearer, scope and conditions. No separate certification, mechanism or other check enters that conclusion. For example, a latency percentile can settle the specified response-time question for a fixed window.
 
 #### C.25:13.2 - Use a `Q-Bundle` when
 
-A quality claim belongs in `C.25` when one family label is standing over several distinct typed concerns, for example:
-
-- several measures are needed together,
-- scenario or claim scope is load-bearing,
-- mechanism presence or certification state constrains admissibility,
-- qualification windows alter the reading materially,
-- or one scalar head would hide which part of the family is failing.
-
-The bundle is the explicit authoring form for claims whose truth conditions are already composite.
+A second measure, a scope to verify, a required mechanism, a status or a qualification window can independently change the conclusion. State how. A score that hides which component failed may be inadequate for deciding a repair.
 
 #### C.25:13.3 - Borderline cases
 
-Some quality families contain both a bundle-shaped form and a narrow single-characteristic form. For example, a service team may use:
-
-- one CHR characteristic for a narrow uptime commitment, and
-- one Q-Bundle for the broader service-availability family that includes scope, windows, failover mechanisms, and evidence.
-
-This is legitimate as long as the text states clearly which head is currently in play. The single-characteristic form does not replace the broader family; it selects one evaluative slice of it.
+A narrow uptime commitment and a broader claim including failover can concern the same service. The uptime figure settles only the first. Conversely, a proved relation can make one measure sufficient for a particular decision. Recheck that reduction when the use changes (§18.2).
 
