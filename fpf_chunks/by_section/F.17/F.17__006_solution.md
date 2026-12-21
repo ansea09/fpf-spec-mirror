@@ -6,12 +6,12 @@ section_id: "F.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__006_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:4 — Solution"
-line_start: 138106
-line_end: 138122
+line_start: 138288
+line_end: 138304
 dependencies:
   - "A.1.1"
   - "A.10"

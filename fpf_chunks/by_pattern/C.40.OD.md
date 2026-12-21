@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OD.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
-line_start: 97522
-line_end: 97851
+line_start: 97693
+line_end: 98024
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -235,6 +235,8 @@ Show what the changed position makes newly attainable. Formulate a worthwhile ne
 Compare the proposed continuation with what was attainable before the change. State the new problem, the capability or understanding it calls for, and which retained method, representation, evidence or provision now makes an attempt feasible. When two ways yield the same present result, the useful difference may be the next change one can make while retaining a required capability. C.40:4.7 and :4.11 help locate the constraint. A novel proposal can justify an inquiry into feasibility. An attainable problem requires a warranted path to an attempt. An initiated investigation additionally requires a performer, means and work actually begun.
 
 **What can a successor now learn?** Look separately at the earlier tasks, an unfamiliar source for a changed task, and the work that actually arrives next. Keep an earlier comparison available when the mix of incoming work changes. A better match to that mix can improve results even if nobody gained an operation. Conversely the new operation may let a successor use a source that was previously beyond reach (E.23.CDI:4.2.2). Which of those changes justifies continuing the development?
+
+**When does improvement become recursive?** Trace how a changed means of improvement contributes to a subsequent improvement (C.40.NP §4.4). For example, a learner can use a better way of analysing errors to devise the next learning task. A community can improve how it recognizes promising contributions and use that judgement to develop a new practice. The means of improvement can itself become the subject of the next revision. Identify where the changed operation actually entered the work. To judge the gain, compare what further changes the earlier and revised arrangements could bring about with comparable means, including the effort of evaluation. Distinguish an individual gain from a change in who contributes to the next generation (C.40 §4.2.5).
 
 **Which earlier refusal could we now reconsider?** Take the new capability back to the reason an attempt stopped. If we could not generate the candidate, can we now produce it? If it was screened out, can it now reach examination? If we could produce it but could not tell whether it worked, what can the new test distinguish? Follow that change forward again. Can the next developer recover the attempt, get it examined and use the result in time to change what they try next? Recover an excluded alternative through C.40 §4.2. Use B.5.2.1 §10 when the old decision ruled out a test of an explanation.
 

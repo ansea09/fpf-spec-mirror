@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
 line_start: 67510
-line_end: 67700
+line_end: 67702
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -128,37 +128,39 @@ With separate pass totals for the same holders, [C.2.2:4.3.1](https://fpf.tools/
 
 ### C.22.1:9 - Worked moment
 
-**Changing the search itself.** Suppose a customer chooses a pair of materials. Exactly one material in stock is bad. Any material could be bad on any order. The customer sends one reliable message determined solely by the pair. Before choosing the test the technician knows only the agreed procedure, the list of possible orders and that message. The technician can then reliably test a separate sample of one material. The customer discloses the pair after the test. Knowing the pair, test and result, the technician must supply a good member of the pair.
+**Example of changing the search itself.** A customer requests a pair of materials. Exactly one material in stock is bad, possibly any one on each occasion. Before choosing a test the technician knows only the procedure, possible pairs and one reliable message determined by the pair. They can test a separate sample of one material reliably. The customer then names the pair. Supply a good member.
 
-To guarantee this, the test must concern a member of the pair. If a material outside the pair tests good, either member could be bad. With a member of the pair, supply it if good and the other if bad. All pairs sharing a message must therefore have a material in common.
+Test a member. Supply it if good, the other otherwise. Testing outside could return “good” with either member bad. So every pair sharing a message must contain the test material.
 
-For orders AB, AC and BC the early reply can be yes or no. Ask whether the pair contains A. Test A if it does and B otherwise. A service that generates only yes-or-no questions can find this solution.
+**For AB, AC and BC**, ask whether A occurs. Test A if yes, B otherwise. A generator limited to yes-or-no questions suffices.
 
-**Now allow three replies.** The old question still works. Suppose the technician wants to test A for AB, C for AC and B for BC. Can the successor design the question? Before the pair is disclosed, each reply must lead to one test. Two replies cannot select three different tests.
+**Now allow three replies.** The old solution still works. Can the successor now build every assignment of tests? In pair order three successful designs use
 
-Work backwards. Choose a member to test for each pair. Group the pairs by the test chosen and send its name. This generates every deterministic test assignment possible here, up to how the replies are worded. The minimum number of replies for an assignment equals the number of distinct tests it uses. If the generator can propose only yes-or-no questions, change how it forms questions or use another generator. An evaluator that still rejects three replies must change too.
+`B C B`, `A A B` and `A C C`.
 
-**When must even the old solution change?** Return to supplying any good member of the pair. The technician is free to choose the tests again. Add DE. Keeping the three assignments just requested would require a fourth reply. The three original pairs share no material, so they need at least two tests to choose from. DE needs a third. The customer can send the first member of the list A, B, D that belongs to the pair. The technician still makes one test. Can they receive all three replies and perform the indicated test?
+Try keeping each repeated choice (C.39.SMS §4.3.4). **A C B** needs three replies because each reply selects one test. To generate any deterministic assignment, choose a member per pair, group pairs by that test and send its name. This attains the minimum reply count, the number of distinct tests. Change a generator limited to two replies and any evaluator still rejecting three.
 
-**Could the same technician cover all four orders?** Suppose each material requires its own test fixture. In earlier trials the supplier knew the order and fitted two fixtures, including the one needed for that order. The technician succeeded every time. Now suppose the fixtures must be fixed in place before anyone knows the order. Two cannot suffice, even with the right question. Fit A, B and D if the bench permits it. Otherwise try changing the terms. Could the technician obtain and fit the indicated fixture after the message in time for the test?
+**What if this still fails?** Suppose the generator always chooses the higher member in one strict ranking. All three designs are possible with `B>C>A`, `A>B>C` or `C>A>B`. Any two comparison results fit some ranking. A C B would require `A>B>C>A`. Inspect proposals before filtering. If the ranking binds, try letting specialists name tests independently. If the generator already emits it, find who stops it (§7.1, C.40 §4.2.1).
 
-**Which restriction matters?** Change what the customer can report in the four-order problem. Suppose the customer knows which material is bad and can say whether the first member of the pair in alphabetical order is good. One bit now suffices. Once the pair is disclosed, supply the first member if the answer was yes and the other otherwise. This works even without the test result.
+**When must even the old solution change?** Add DE. Keeping A C B takes four replies now. Free to choose again, we need two test options for AB, AC, BC since no material is common to all three, and another for DE. Send the first applicable name from A, B, D. Can the technician receive it and perform that test?
 
-**Whose choices must the code allow?** Return to messages determined by the pair alone. One specialist per pair chooses either test independently. Agree on the code **after** seeing their choices, before the order. Count distinct tests for that design. How many replies suffice for **every** design? Mark both materials in each pair’s row ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). For AB, AC, BC and DE four replies naming the tests suffice. A, C, B, D require four.
+Suppose each test needs its own fixture. Knowing the pair, a supplier always managed with two fixtures by fitting the right one. Fixing them before anyone knows the pair takes at least three. Fit A, B, D if possible or check whether the message leaves time to fit the indicated fixture.
 
-**Keep every mark.** Now a lead sets one strict ranking. Everyone picks the higher member. A, C, B would put A above B above C above A.
+**Change what the customer can report.** If they know the bad material, one bit suffices even without testing. Is the alphabetically first member good? On disclosure supply it if yes, the other otherwise.
 
-How many replies cover **all rankings** if we can adapt the code to each? In any finite list join materials paired together. In each connected component the lowest never wins. Rank any one lowest there, then repeatedly add a neighbour of those ranked, above them. Every addition wins a pair. Subtract the number of components from the number of materials. Here ABC and DE give three replies. Under either rule, fixing **fixtures** before anyone chooses still takes all five. Each could win.
+**Back to messages determined by the pair.** One specialist per pair chooses either test. Agree on the code after their choices but before the request. How many replies suffice for **every** design? Mark both tests in each pair’s row, one column per test. Independent choices need four. A C B D uses four and naming the tests suffices (C.39.SMS §4.6.1).
 
-**Back to the acquisition claim.** Supplying the assignment of a test to each pair would test use of instructions. If the successor must invent it, preserve the first attempt before suggesting how to group the orders. Did they change the proposals, the evaluation or both? What could they do before preparation with comparable help?
+Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-**Comparing costs of adaptation.** In a different example, two research setups, A and B, adapt to the same catalyst-search family. The declared threshold is at least 80 accepted predictions out of the same 100 held-out cases under a fixed validation rule. Both start with the same training corpus and no prior exposure to those held-out cases. Time starts when adaptation begins; the budget counts all adaptation and evaluation calls. The rule checks threshold attainment at the end of each round.
+**Back to acquisition.** Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
-A first passes a scheduled check after 2 hours and 120 calls, B after 6 hours and 480 calls. Both finish at 85/100. The histories show what each setup spent by its first observed pass. The records alone give neither the least cost nor a budget that guarantees another pass. Suppose the supplier chose the starting configuration for A to suit this task. Could A reach the threshold in 120 calls without that help? Start before that choice and count the calls needed to make it as well. Apply the same budget boundary to B before comparing them. To conclude that either acquired the capability during adaptation, establish how it performed beforehand under comparable conditions. A failed check followed by a pass brackets the observed change at the declared checkpoints.
+**Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 
-Now test both setups on an adjacent family, using the same 100 cases from that family before and after adaptation. A goes from 60 passes to 70. Between 10 and 40 cases now pass that previously failed. At least ten are needed for the gain, and only forty previously failed. Both limits are possible from these totals alone. Keep all sixty previous passes or only thirty. B stays at 60, consistent with gaining and losing as many as forty. To find which cases changed, match the individual results ([C.2.2:4.3](https://fpf.tools/C.2.2:4.3)). To assess what caused the change, account for repeat testing, other training and assistance (§8). Retention beyond the run and a repeatable new solution class remain untested.
+A first passes after 2 hours and 120 calls, B after 6 hours and 480 calls. Both finish at 85/100. These are observed costs to first pass. Neither minimum cost nor a budget guaranteeing another pass follows. Could A do it in 120 calls without a supplier choosing its configuration for this task? Start before that choice and count its calls too, for both setups. To infer acquisition, establish prior performance under comparable conditions. A failure followed by a pass brackets the observed change between checks.
 
-If A’s prior exposure proves different, reopen the equal-exposure comparison. Keep the observed histories. Choosing a setup requires the selector’s rule.
+**Transfer?** Use the same 100 cases of an adjacent family before and after. A rises from 60 to 70 passes. At least ten former failures now pass and at most all forty. Either fits. Retain sixty or thirty earlier successes respectively. B stays at 60 yet might have gained and lost forty. Match individual results (C.2.2:4.3). For causes account for repeated testing, other training and help (§8). Retention beyond the run and a repeatable new solution class remain untested.
+
+If A had different prior exposure, reopen that comparison. Keep the observed histories. Choosing a setup requires the selector’s rule.
 
 ### C.22.1:10 - Consequences
 

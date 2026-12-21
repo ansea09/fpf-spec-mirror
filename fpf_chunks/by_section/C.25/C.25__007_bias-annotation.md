@@ -6,12 +6,12 @@ section_id: "C.25:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__007_bias-annotation.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:6 — Bias-Annotation"
-line_start: 69598
-line_end: 69601
+line_start: 69600
+line_end: 69603
 dependencies:
   - "A.15"
   - "A.18"

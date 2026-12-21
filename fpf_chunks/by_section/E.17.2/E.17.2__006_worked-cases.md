@@ -6,12 +6,12 @@ section_id: "E.17.2:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__006_worked-cases.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:5 — Worked cases"
-line_start: 119651
-line_end: 119711
+line_start: 119824
+line_end: 119884
 dependencies:
   - "A.22"
   - "A.6.3"

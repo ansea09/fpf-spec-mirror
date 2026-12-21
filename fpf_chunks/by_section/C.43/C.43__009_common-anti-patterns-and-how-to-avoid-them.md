@@ -6,12 +6,12 @@ section_id: "C.43:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 100213
-line_end: 100222
+line_start: 100386
+line_end: 100395
 dependencies:
   - "A.12"
   - "C.11"

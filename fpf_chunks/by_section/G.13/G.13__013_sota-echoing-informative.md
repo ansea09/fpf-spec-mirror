@@ -6,12 +6,12 @@ section_id: "G.13:12"
 section_title: "SoTA-Echoing (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__013_sota-echoing-informative.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:12 — SoTA-Echoing (informative)"
-line_start: 147698
-line_end: 147709
+line_start: 147880
+line_end: 147891
 dependencies:
   - "A.18"
   - "A.19"

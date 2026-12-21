@@ -6,12 +6,12 @@ section_id: "E.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__007_archetypal-grounding.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:6 — Archetypal Grounding"
-line_start: 123236
-line_end: 123313
+line_start: 123409
+line_end: 123486
 dependencies:
   - "A.15.1"
   - "A.15.PROD"

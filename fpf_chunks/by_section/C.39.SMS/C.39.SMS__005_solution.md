@@ -6,12 +6,12 @@ section_id: "C.39.SMS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:4 — Solution"
-line_start: 90457
-line_end: 90729
+line_start: 90488
+line_end: 90806
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.39.SMS:4 - Solution
 
-**The author's long mantra.** What do we think the subject and the tasks are? → Who has achieved what, and how? → Whose achievement might this starting point exclude? → What does each choice depend on, and how can we recognize the same subjects and relations across accounts? → What will practitioners follow in these terms, and how will they reason about it? → What can we derive once, what must each field supply and what can we now work out when a premise changes? → Which long mantras let practitioners recover those lines of reasoning? → Where can they learn the shared argument and each specialist operation? → When the task changes, who can tell what to revise, and on what grounds?
+**The author's long mantra.** What subject and tasks do we think the schools share? → Who has achieved what, how and on what grounds? → Whose achievement could our starting point hide? → Which distinctions and operations recur under different names? → How can we express the shared knowledge once? → How would each school reason with it in its own terms? → What can we now derive together, what must each field supply and what changes with a premise? → Which questions will let practitioners recover that reasoning, use it and revise it?
 
 #### C.39.SMS:4.1 - Discover the work the synthesis has to explain
 
@@ -50,11 +50,20 @@ Now change who has to make the choice. Can that agent obtain the same grounds in
 
 #### C.39.SMS:4.2 - Build the common ontology around the choices
 
-Begin with a decision each school can justify in its own terms. Identify what practitioners act on, who acts and by what means, what can change and how practitioners judge the outcome. What does each method leave free? What does another method assume about that freedom? Pick a conclusion you want to carry from one account to the other. Which subject would have to be the same for that inference to work? Often the two subjects differ and the needed contribution is a way to establish what connects them. Preserve the original distinctions through F.0.2 and Part F.
+**Start with an achievement in each school's own language.** What can its practitioners explain, construct or change? Recover the distinctions that make their reasoning work. Which object or relation can they recognize again? Which operation can they perform on it, by what means and under what conditions? What can they conclude from the result? What can another school vary that they take for granted? Follow the same subject through those accounts, or establish what connects different subjects (F.0.2).
 
 **Build the shared argument from FPF ontics.** An ontic (E.24:4) ties a primary kind and its rule for identity, constitution or recognition to the smallest set of relations needed for the stated uses. For every concept you bring into the argument, find the rule that its users will rely on. How would a practitioner recognize the same instance in the other account? For a relation, identify the participants, what establishes the relation and what counts as one occurrence. Give each school’s terms for those participants and the facts that would warrant the inference there. A rule about what would suffice for a design and evidence of what actually happened answer different questions.
 
 Use an existing rule directly where it answers the question. When several are needed together, show which participant or result connects the claims and derive the conclusion for this use (E.24:4.5). If a connection is missing, try to derive it from established relations (A.6.RCD). Where several uses depend on keeping the same rules together, consider extending an ontic or introducing one under E.24. A new public kind is a further decision under E.24.UK. State what you can still conclude while a proposed connection remains open.
+
+**Give the shared knowledge a language.** Pair each noun with the verbs and inferences it supports. A *distinction* tells practitioners which cases to keep apart. An *operation* tells them what to do with which objects, in thought or in the world. Its *grounds* explain why that move warrants the result under the stated conditions. The same word can hide two operations. Two different terms can let practitioners perform the same operation and justify it the same way.
+
+* **Generalize.** Which relation makes both operations work? Which variations would break the argument?
+* **Specialize.** Substitute a school's own objects, conditions and means. Derive its move and limits. Could practitioners make the substitution without already knowing the conclusion?
+* **Combine.** Use one result as a premise or material for another operation. Establish identity, meaning and fitness for that use. If the second operation changes a premise of the first, follow the consequences through both.
+* **Revise** where the shared account loses a distinction needed for a warranted achievement. Recover it in the common explanation if several derivations depend on it. Keep a field's special premise with that field.
+
+Say briefly what practitioners now understand in common. Can speakers of either vocabulary use those words to recover one another's reasoning? Try a sentence that turns on the meaning of a shared term (F.18:4.3.1). Preserve a needed naming decision through F.17. A paradigm also supplies ways to generate and justify a move. Teach the change in reasoning even where the words stay the same.
 
 **Find the basis another synthesis can use.** For a transdisciplinary principle (L3), identify the foundational construction (L4) in FPF and show how its objects and operations acquire the meanings the principle needs. State what makes the construction applicable. For a disciplinary synthesis (L2), identify the L3 principle and show which objects, relations and operations in the discipline let you use it. What extra law, evidence or technique supplies the field result? Follow the argument back to the point where another discipline would have to supply its own grounds. Where FPF lacks the needed basis, develop and test it there before relying on it across syntheses. Use B.5.MR:4.2–4.3 to distinguish these levels of model abstraction and to test a claim of refinement for a given question.
 
@@ -82,7 +91,7 @@ Try to express the strongest earlier recommendations and the reasons for them in
 
 **When the rules themselves disagree**, find a choice a practitioner would make differently under the two rules. Keep the available facts, means and aim the same. Work out what would happen under each recommendation. Which loss would one rule let the practitioner avoid? At what cost? Check the grounds against the subject, including when a familiar FPF rule is in question (E.24:4, B.5.TC). If each works for a different use, teach practitioners how to tell those uses apart. If the shared rule fails, correct it and revisit the choices it governed (§4.4).
 
-**Compare paradigms of thinking while developing the synthesis.** Take a question you are working on yourself. What do you take as given? Which objects can you follow, which operations can you perform, how do you generate alternatives and why would you trust one of them? Now try the other school's way of framing that same question. What can you construct or rule out with it that you had to guess before? A recurring way of framing problems, generating methods and justifying choices across tasks identifies a paradigm here (C.39:4.3.4). You can change how you reason while working alone and arrive at the same method. You can also change the notation while reasoning as before.
+**Compare paradigms of thinking while developing the synthesis.** Take a question you are working on yourself. What do you take as given? Which objects can you follow, which operations can you take as one move, how do you generate alternatives and why would you trust one of them? Now try the other school's way of framing that same question. What can you construct or rule out with it that you had to guess before? A recurring way of framing problems, generating methods and justifying choices across tasks identifies a paradigm here (C.39:4.3.4). You can change how you reason while working alone and arrive at the same method. You can also change the notation while reasoning as before.
 
 **Choose how practitioners will reason with the common ontology.** Compare the operations in the schools’ own terms before choosing common names. When a borrowed term suggests a familiar operation, look for a case in which that operation would give the wrong answer. Try a different name for the same relation, then a view in which practitioners can follow something else they know how to identify (F.18:4.3.2). Starting from either practice, reconstruct the joint decision. Where do you need the other practice’s contribution? How can you obtain it, and what has to be learned to make the switch?
 
@@ -92,7 +101,14 @@ Take the resulting questions back to the practitioners’ long mantras (§4.5). 
 
 #### C.39.SMS:4.3 - Derive a principle that changes a decision
 
-Look for a dependence one school leaves fixed and another can vary. Reconstruct the first method's argument with that condition open. Which changes can the second method actually bring about? Work out what the first method would then make possible. Reason back from the desired result to the conditions the second method would have to secure. This gives the designer two ways to look for a solution and a reason to reconsider either design when the other changes.
+**Where have we relied on something being the same?** An argument we can use again may concern entirely different objects each time. Within one use, its premises may have to concern the very same object. To discover what to generalize and what to connect, take one repeated name, symbol or role. Give its two occurrences separate names. What could each refer to while both local claims still hold?
+
+* **To recover a shared argument**, find what freedom we can allow and still derive the conclusion. Which restriction does the work? How does each school establish it? Keep it with the inference. Change the subject and supply fresh premises (§4.3.2).
+* **To obtain a joint result**, try varying the relation between the two referents (§4.3.1). If the conclusion changes, what about the relation would suffice to settle it? We might establish that fact, arrange for it to hold or change the operation to work without it. If the conclusion survives every permitted variation, we can leave that detail open.
+
+For instance, to compare two additive gains we can omit a common reference value. Write the starting values separately. Now their difference enters the comparison. Knowing how much they differ may suffice even if neither value is known. Compare what this tells us about choosing an intervention (C.43 §4.7) and commanding a displacement (B.5.MPC.R §5.4). The same algebra shows us **which question to ask**. Each field must tell us what the starting values mean and what could make them change together.
+
+**From explanation to design.** Open a condition one school takes for granted. Which changes can another school bring about? Work out what the first method would then make possible. Reason back from the desired result to the conditions the second method would have to secure. When either design changes, revisit the choices that depended on it.
 
 Look also for the return from an outcome to the conditions for the next action. What becomes possible or ceases to be available to the contributors after their first success? If a pattern of results changes what later practitioners can draw on, follow that change across the population that retains the variants. If the recommendations work in different regimes, derive what marks the transition and how a practitioner can recognize it.
 
@@ -106,25 +122,25 @@ These inquiries can lead into one another. To propose a principle, state how cha
 
 ##### C.39.SMS:4.3.1 - Which cases must the specialists distinguish together?
 
-**What does each specialist treat as given?** Find the first decision that needs both contributions. Fix one's proposal and derive what the other must achieve. Try the other's actual alternatives and derive what the first could now change. One arrangement that works throughout can settle feasibility. When proposals depend on each other, recover the rule connecting the choices.
+**What does each specialist treat as given?** Find the first decision that needs both contributions. Fix one specialist’s proposal. What must the other achieve? Try the other's alternatives. What could the first now change? One arrangement that works throughout can settle feasibility. What connects their choices?
 
-**Could the same two reports call for different decisions?** Match one specialist's results to the other's differently. Do the separate reports still hold? Does the subject allow both matches? If the joint conclusion changes, who can still tell them apart? Find a common way to identify cases (§4.2). Sometimes a single distinction when qualifying a method suffices. If an agent must choose differently, establish how it can tell in time.
+**Could the same reports call for different decisions?** Match their results differently. Do both reports hold? Does the subject allow both matches? If the conclusion changes, who can still tell them apart? Identify cases across practices (§4.2). A distinction at qualification may suffice. An agent who must choose differently needs to tell in time.
 
-**Which distinction matters?** Before asking for finer reports, combine the new information with earlier distinctions still valid for the same subjects and occasions. Derive what each specialist can promise for a group as a whole. If the promises fall short, try the cases separately. Where that works, separate just the cases whose combination defeated the argument. Test each new group **as a whole**. If even one case defeats the argument on its own, what could each change given the other's contribution? Would a tighter argument suffice, or must the work change too?
+**Which distinction matters?** Combine new information with earlier distinctions still valid for those cases. What can each specialist promise for a whole group? If too little, try cases separately. Where that works, separate just the cases whose combination defeated the argument. Test each new group **as a whole**. If even one case fails alone, what could each change given the other's contribution? Would a tighter argument suffice or must the work change?
 
-For example, two teams must finish successive operations by a deadline. How much time can the second take given the first team's method? What could the first do to accommodate the second's preferred method? Their longest times may occur on different occasions. C.29.1 §4.5.1 derives how few groups suffice. FPF.Reference §§16.5.4–16.5.5 take the argument from response times to measurement.
+For example, two teams must finish successive operations by a deadline. Their longest times may occur on different occasions. How much time can the second take given the first team's method? What could the first change to allow the second's preferred method? C.29.1 §4.5.1 derives how few groups suffice. FPF.Reference §§16.5.4–16.5.5 take this from response times to measurement.
 
-**Can I get the missing observation by changing how I use the other method?** Start with a case that would overturn my conclusion. What else could produce the same response? Use an operation the other specialist can already perform to exclude those alternatives. Check both ways. Could a different case still give that response? Could my intervention prevent the very case I want to detect?
+**Can another method yield the missing observation?** Start with a case that would overturn my conclusion. What else could give that response? Use an operation the other specialist can perform to exclude those alternatives. Could one still remain? Could my intervention prevent the very case I seek?
 
-For example, I need to know whether passing A implies passing B. I would look for an A without B. My colleague can select different examples for a list of requirements but can ask only for features present. What can I require elsewhere on the list to leave **no B** available for my A? C.29.PO §4.2.3 derives the test. C.29.1 §4.4.1.3 uses the same operation to discover what a description of the collection must preserve.
+For example, does passing A imply passing B? Seek an A without B. My colleague can select different examples for a list of requirements but can request only features present. What can I require elsewhere to leave **no B** available for A? C.29.PO §4.2.3 derives the test. C.29.1 §4.4.1.3 uses it to discover what a description must preserve.
 
-**What can the next developer now change?** Try a new requirement. Which pairings can still be justified? Which rejected combinations deserve another try? A classification can outlive its grounds. Recheck it when a contributor changes the method. To find out who proposed, established or used the distinction, compare the choices open before anyone supplied the classification or the revealing question with those left to the developer afterwards.
+**What can a successor change?** Try a new requirement. Even for the old one, recheck the classification if either method changes. Which pairings still hold? Which rejects deserve another try? To tell who proposed, established or used a distinction, compare choices before and after someone supplied the classification or the revealing question.
 
 ##### C.39.SMS:4.3.2 - Where are we doing the same reasoning twice?
 
-**Start where a change would break each argument.** Put the two inferences side by side. What did each take for granted? What could vary? When the operations differ, go back one step. Expand a term by its definition or use an equality the specialist can justify. Look for an operation you can keep while replacing its inputs.
+Put the two inferences side by side. Where would a change break each argument? If the operations differ, expand a term or use an equality the specialist can justify. Look for an operation you can keep while replacing its inputs.
 
-Keep matching steps. Where the arguments differ, try one parameter for the pair of expressions. Use it again wherever the same pair recurs. Could the two occurrences vary separately in either practice? If so, separate them. Substitute back. Can each practitioner obtain the inputs before knowing the answer? What can both now derive?
+Try one parameter for a pair of differing expressions. Reuse it wherever that pair recurs. Could the occurrences vary separately (§4.3)? What justifies tying them together? Try fitting different conclusions by changing only the rules for filling in the terms. If we can fit any advice by calling its recipients “suitable”, how could practitioners recognize them before choosing the advice? Which substitutions does the argument exclude on independent grounds? If all are allowed, why does the inference work throughout?
 
 **For example, how could we keep a mean up to date and decide whether every reading is at most 55?** For one answer we divide, for the other we compare a maximum with 55. Try withdrawing a reading. We can subtract its value from the sum. What can we subtract from a maximum? The collections (49, 54, 60) and (47, 56, 60) have identical counts, sums and maxima. Remove 60. Only the first passes. Go back to what disqualifies a collection. Count violations. This gives the verdict even without recovering the maximum.
 
@@ -154,6 +170,24 @@ Start with any matching. From **all unused rows**, follow unpicked marks to colu
 
 **Back to the synthesis.** What makes a mark possible in each practice? Which marks must be possible together? Which need only be possible separately? After a change try the old picks and look for a mark outside the cover. If both still work, both sizes stand. Can a change of rule leave every mark in place but invalidate one use of the answer?
 
+##### C.39.SMS:4.3.4 - Which choices can we put together?
+
+**What could I ask for that nobody has tried?** Take working designs for the same conditions. Where can I replace one choice by its counterpart in another design, keeping all others? If this always works, build any finite combination one change at a time.
+
+**Could every pair work and the combination fail?** Take three designs. Keep each choice made by at least two at the same position. Leave the rest open. Can we complete the design? Any two choices kept already worked together. Each occurred in at least two designs, so one had both. If completion is impossible, checking just the pairs among the requested choices misses the conflict.
+
+**Which three?** Find two that agree somewhere. Seek a third that breaks at least one agreement. Where the first two differ, it must match the first in one place and the second in another. Otherwise one of the three already meets the request. Skip combinations already achieved under these conditions.
+
+For example, start from three test designs (C.22.1 §9). See what the developer tries before suggesting a combination. Follow the proposal through generation and selection (C.40 §4.2.1). Who can change the rule before losing access? A failed search can leave feasibility open. To establish a loss, show the combination was possible before.
+
+**When do pairs suffice?** Fix finitely many positions and at least one feasible design. If **every** triple permits completion as above, any individually feasible choices at distinct positions can coexist whenever each pair occurs together in some design.
+
+Order the n requested choices. Get one witness design per pair. For each consecutive block of length three or more, shortest first, combine witnesses for the block without its first choice, the block without its last and the pair of ends. Each choice occurs at least twice. This takes at most `(n−1)(n−2)/2` completions for n ≥ 2.
+
+**How do we find a completion?** With at most two options per position the repeated choices fill the design. With more, suppose we have the exact finite lists of feasible options and pairs and have proved the triple property. Fill each open position with any option compatible with every choice so far. One exists by feasibility so far. The existence proof above guarantees an extension after each addition.
+
+**Back to the method.** Derive the triple property from how designs are made or find a triple that breaks it (C.40 §4.2.3). One direct construction may cost less. Can we still perform the changes?
+
 #### C.39.SMS:4.4 - Establish the gain and its reach
 
 Recover each earlier achievement on its own grounds. Vary a premise. What still works? Can you derive a way forward or establish a limit? Compare with the strongest available combinations of methods. Look for two gains.
@@ -164,7 +198,17 @@ Compare the explanations you can retire with one common argument, the concepts i
 
 **Which rules could practitioners derive for themselves?** With reusable premises and conclusions that survive additions, try each old rule on its own premises. Derive its conclusion using just the replacements and their established grounds. Substituting in order preserves whole chains (B.1.1 §4.4). If a step fails, could practitioners bypass it? Justify additions separately. For equivalence on the same terms, test both ways.
 
-For a finite set of positive rules over fixed finite facts, count each rule's premises. Mark the starting facts. Each first mark reduces the count for every rule needing the fact. Whenever a count is zero, even initially, mark the conclusion. Process each mark once. At closure no unmarked conclusion follows. Can you afford to generate the rule instances? Even one rule may keep generating new objects. Try a derivation for arbitrary inputs. An interrupted search leaves the question open.
+For a finite set of marks and rules “these marks together require this mark”, start with the given marks and count each rule’s premises. Each first mark reduces the count still needed by every rule using it. At zero, even initially, add the conclusion. Run to a standstill. This **closure** satisfies the rules. Every addition was forced, so it is the least such set containing the start. With lists by premise, allow a scan of the rules and one visit per premise occurrence. Can you afford to form the rules? Even one instruction may keep generating new objects. Try a derivation for arbitrary inputs. An interrupted search leaves the question open.
+
+**Which way does the test run for constructions?** Suppose marks specify the parts included in a design. We want every design satisfying the requirements to remain possible. Requirements and restrictions on generation and selection take the form above. Selection admits or rejects a design unchanged. How can we find a missing design or one that gets through by mistake?
+
+* Take each rule of **the generator**. Start with its premises and close under **the requirements**. If the conclusion is missing, the closure itself is a permitted design the generator excludes. Otherwise every permitted design respects that rule. If the final check enforces the requirements exactly and the only permitted edits are independent deletions of generator rules, delete just the ones that fail. Each excludes its own witness. Those left exclude nothing required.
+* Repeat for each rule of **selection**. A missing conclusion gives a permitted design the checker would reject. For example, suppose both the generator and the requirements say only that 1 requires 2. A checker requiring 3 with 1 rejects `{1,2}` even though no forbidden design gets through.
+* To find what could slip through, take each **requirement** and close its premises under the rules of generation and selection together. A missing conclusion now gives a forbidden design that could pass.
+
+Check that each account covers exactly its family, including what the checker would admit if presented separately. For instance, two acceptable designs with an unacceptable intersection rule out such a description. Any rule triggered in the intersection had to hold in both. To build a generator, accept any subset as a start and add just the marks forced by the requirements. This produces every permitted design. Each is its own closure. Who can supply those starts and realize the result (C.40 §4.11)?
+
+**What if a condition lapses?** Give each independently removable condition its own mark, used only as a premise. Include it in each rule that needs it. If you kept a conclusion in place of its proof, recover the dependence first. The same tests now cover every combination of conditions. Each starts with just those needed to trigger the rule under test. A proof there works with any additional conditions. A failed test gives both the conditions and the design. If conditions travel together, check that they can occur as proposed. Try [revising a rule for inheriting parts](https://fpf.tools/C.40:4.11.1).
 
 **What does the choice of language cost?** For example, give a reviewer `n` disjoint pairs of sources, one pair per point to check. Any selection of sources can arrive. A submission qualifies exactly when it contains at least one source from each pair. Suppose the reviewer accepts exactly when the submission includes every source on some list in a manual. The manual needs at least `2ⁿ` lists. Choose one source per point. Each such submission is minimal, so only its own list can qualify it.
 
@@ -204,11 +248,13 @@ Even if the synthesis fails, return useful connections, incompatibilities and op
 
 #### C.39.SMS:4.5 - Give practitioners their own long mantras
 
-**The author’s questions led to the synthesis. Start the mantra with the practitioner’s difficulty.** Trace decisions back to their grounds. Which fact or judgement is missing? Which method supplies it, on what assumptions and to what accuracy? Work forwards again. What can practitioners do with the result? Where can they return if a premise fails? A **long mantra** lets them recall the connected questions together and recover this whole line of reasoning. Give access to the argument and the specialist operations.
+**The practitioner's long mantra.** What can I already do in the terms of my own practice? → Which shared principle makes that work? → Who can establish or change what I take for granted? → What can I do with their result, and under which conditions? → If those conditions change, where do we each have to change how we work?
 
-**Which mantras belong together?** How can the best independent methods help one another recompute a contribution? Change what each takes for granted. If you can replace the supplier and still meet the need, the agreement may suffice. Who can derive new terms if it changes? Give both parties access to the reasoning. If one condition affects independent choices, share the inference for revising them together.
+Trace a practitioner's difficulty back to the missing fact or judgement. Who can supply it, on what assumptions and to what accuracy? Work forwards again. A **long mantra** lets practitioners enter at a question they recognize and recall the connected reasoning. Give access to the specialist operations.
 
-One method can serve several syntheses. If one principle connects the first two mantras and another connects the second and third, retain the overlap. What further choice could practitioners derive from the interaction of the principles?
+**Which mantras belong together?** Change a premise. Can both practitioners derive their revisions with one argument and different inputs? Teach that argument once. Does a joint result depend on a particular observation, interpretation or action? Trace how each practitioner can obtain what the other needs. Can they now derive how to revise their agreement together? Teach this connection even where the specialist explanations stay distinct. Let another supplier meet the same specification by a different method. Can that change what the recipient is entitled to infer? If every permitted method preserves the grounds for the inference, the specification can suffice.
+
+Keep the overlap when one principle connects the first two mantras and another connects the second and third. What further choice can practitioners derive from their interaction?
 
 **Is the practitioner missing a way in or a way to reason?** Can a specialist follow the best direct references from the difficulty, recognize the same subject across schools (§4.2), obtain the result and use it to reach and revise the next decision? If so, give the references there.
 
@@ -250,7 +296,7 @@ For example, suppose the remaining savings add. Let revision cost `c` and save `
 
 **Which contributions can the next practitioner use together?** Before a choice becomes irreversible, who can supply and obtain the operations, judgements and alternatives? Who has authority to act? Two methods can have the same prevalence whether the same groups know both or disjoint groups know one each. How will the contributions reach one decision? What justifies combining them?
 
-If a specialist’s choice suffices, keep access to it. For independent choice, supply the grounds. Even with both techniques in hand, can practitioners tell which to use in time? Teach what they must do unaided.
+If a specialist’s choice suffices, keep access to it. For independent choice, supply the grounds. Even with both techniques available, can the practitioner tell which to use in time? **What will the recipient take as one move?** Ask them to change something inside it. Can they recover the contributing operations and decide which to keep? Can colleagues do it together? If one choice has become so familiar that it goes unexamined, find a use where it ceases to work (E.23.CDI §4.2.2). Teach the missing operation or the occasion for using it.
 
 **Which operation is worth teaching?** Keep records, permissions and help fixed. Try a familiar way of expressing the problem. Can practitioners build an answer or only check one? In [B.5.QD §5.3](https://fpf.tools/B.5.QD:5.3), given a path, check its endpoints and links against the measured intervals and recompute the signed sum. To find a path, visit n+1 boundaries and follow at most m links each way. Listing every way to add, subtract or omit m intervals would take `3^m` choices. The same search on permitted edits finds how to make a change or why you cannot. Compare with the best familiar construction. For one use, direct subtraction or obtaining a path from a colleague may cost less.
 

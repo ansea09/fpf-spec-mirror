@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.33.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
-line_start: 87031
-line_end: 87250
+line_start: 87037
+line_end: 87256
 dependencies:
   - "A.22"
   - "A.6.3.NAR"

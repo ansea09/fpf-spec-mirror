@@ -6,12 +6,12 @@ section_id: "C.30:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__002_problem-frame.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:1 — Problem frame"
-line_start: 76541
-line_end: 76596
+line_start: 76547
+line_end: 76602
 dependencies:
   - "A.1"
   - "A.10"

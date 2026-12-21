@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 87894
-line_end: 88099
+line_start: 87900
+line_end: 88111
 dependencies:
   - "A.1"
   - "A.10"
@@ -86,7 +86,13 @@ To explain how a practice arose from contributions selected and transmitted by d
 * **What did recipients reproduce or change?** Compare what the recipient encountered with what they took from that source. What did they use or pass on? What did a colleague or a tool supply, omit or change (C.36.MC:4.5–4.6)? A recurring alteration during reconstruction can make one variant common even when its sources rarely supply it. Find where the alteration occurs. It may be an improvement worth keeping.
 * **Where was there a choice?** Compare uses on occasions that called for the same result. Which alternatives could each participant actually use then? Who assigned the work? Who supplied a default, and who could choose another method? If assignments change, ask how often the occasion for each variant arose. To investigate preference, look for decisions where the alternatives were genuinely available to the chooser.
 
-**Follow the result into the next round.** Which performances become demonstrations, who can learn from them and who can still introduce a different variant? A selection rule can change the material from which the next participants learn. Conversely, a practice that recipients routinely change can alter what the selectors will have to choose from. Where a tool, colleague or archive can restore an unused variant, check how a successor can obtain it in time (C.36.RP:4.3–4.6). Reopen the account when the participants or the means of access change. Use the comparisons that distinguish the explanations relevant to your decision. Several processes may be at work together.
+**Follow the result into the next round.** Which performances become demonstrations, who can learn from them and who can still introduce a different variant? Selection can change the material participants learn from. What learners change in reconstructing a practice can change what selectors will have to choose from. Where a tool, colleague or archive can restore an unused variant, check how a successor can obtain it in time (C.36.RP:4.3–4.6).
+
+**Who acquired the ability to change the practice?** Start with a modification the recipient can make with the stated help. What could that recipient do before? Trace what each contributor supplied, what the recipient reconstructed and where their work met. A recipient can derive a change from someone else's explanation, discover it independently or need collaborators to make it. A count of demonstrations leaves these routes open. Check the recipient's own explanation when the work calls for one. Reconsider the account when participants or access change.
+
+For a population comparison, weight each source by its share in the later practice when that share has grounds. Ask how much the population average would move by that reweighting alone. Compare this with what the recipients actually achieved on the same basis (C.40 §4.2.5). A group can supply most of the demonstrations and contribute little to the practices participants adopt. If one participant supplies a variation and another makes it recognizable, preserve both contributions and their connection. A division of credit may be unavailable even when the joint dependence is clear.
+
+**At which scale did the balance shift?** For a characteristic averaged over individuals, put each predecessor in one group. Give each group its share of contributions to the next generation, keeping the old proportions within that group. Then use the actual contribution shares of its members. The two changes of the mean add up to the reweighting in C.40 §4.2.5. A variant can gain weight within each contributing group and lose overall if the groups where it was common contribute less. Before intervening, investigate what changed at each scale. For an ability that belongs to a working combination, compare the combinations themselves.
 
 **How can a joint practice survive a change of participants?** *What do we want to keep doing together? What makes our actions fit? Which parts do people acquire together, which separately? Who can now work with whom? What could go wrong when they combine what they learned? How could they recognize and correct the mismatch in time? What will the next participants inherit from that change?*
 

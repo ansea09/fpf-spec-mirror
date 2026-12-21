@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 89417
-line_end: 89432
+line_start: 89430
+line_end: 89445
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -39,7 +39,7 @@ The working reader is anyone developing a way of acting for a practical use. No 
 
 Begin with the sought change and what would distinguish its attainment. Reuse an adequate Method or result where one is available. Otherwise recover operations from relevant practice or theory, follow them on target material, construct the missing connection, and explain enough for the intended use. When that use includes later application or adaptation, keep the reasons, conditions and conditional returns available as well as the actions.
 
-To develop a way of working, include the conceptual work its operations require. Use **methodological synthesis** (§4.3.3) when practitioners need common grounds for deriving, choosing or revising methods across tasks. Determine what each operation acts on, what its result means for the next operation and what counts as success. Use concepts that already settle those choices. If the sources attach different meanings to an input, result or condition, F.0.2 helps establish what their claims support. Use a common premise where the accounts agree. A supported difference can change which action applies. If a premise remains open, change how the evidence will be obtained or limit the conclusion that relies on it. A conceptual synthesis can also be the complete result of a separate inquiry into what the sources warrant.
+**When do we need a methodological synthesis?** Several schools may express the same knowledge differently. They may also know how to obtain results the others rely on. To derive, combine and revise their methods from one explanation, recover their shared distinctions, relations and operations and give practitioners a vocabulary for reasoning across the schools (§4.3.3). Use established concepts where they suffice. F.0.2 shows how to recover the conceptual grounds, including differences that change the method. An inquiry about those concepts can end there. Developing one method or arranging several in a working sequence can also be a sufficient achievement in its own right.
 
 If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5).
 

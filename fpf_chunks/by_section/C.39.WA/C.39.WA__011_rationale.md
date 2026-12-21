@@ -6,12 +6,12 @@ section_id: "C.39.WA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__011_rationale.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:10 — Rationale"
-line_start: 91391
-line_end: 91396
+line_start: 91495
+line_end: 91500
 dependencies:
   - "C.20"
   - "C.39.QR"

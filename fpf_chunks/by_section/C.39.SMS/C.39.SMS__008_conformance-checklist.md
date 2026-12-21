@@ -6,12 +6,12 @@ section_id: "C.39.SMS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__008_conformance-checklist.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:7 — Conformance Checklist"
-line_start: 90782
-line_end: 90791
+line_start: 90877
+line_end: 90887
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -27,7 +27,8 @@ keywords:
 ### C.39.SMS:7 - Conformance Checklist
 
 * Can a practitioner identify the task family and see how a rival account or an achievement in use could change its boundary?
-* Can the author recover each relied-on achievement, explain any exclusion and trace a change in the shared account to the choices it affects?
+* Can a practitioner state the shared knowledge briefly, name its subjects, relations and operations in the common vocabulary and recover the different schools’ ways of reasoning from it? Where can a reader see how the operations work together?
+* Which achievements can readers derive again in the schools’ own terms? What justifies a restriction on substitution? Which conclusion would we lose by allowing two occurrences of a term to vary independently? Can the author explain exclusions and trace revisions to the affected choices?
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse, what does each field supply and which decision would expose a mistake in the shared rule?
 * What can practitioners now derive from one argument, and what still needs separate justification? If a new capability is claimed, where did the strongest earlier methods leave the choice open? What warrants the proposed reach, including when several circumstances apply together?
 * Can practitioners follow the reasoning from their own difficulty to a decision, obtain the specialist results it uses and reopen the right choice when their task changes? Which choices can recipients make for themselves, which can they make together and what must they obtain from others?

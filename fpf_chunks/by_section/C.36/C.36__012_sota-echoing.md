@@ -6,12 +6,12 @@ section_id: "C.36:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__012_sota-echoing.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:11 — SoTA-Echoing"
-line_start: 88267
-line_end: 88285
+line_start: 88279
+line_end: 88298
 dependencies:
   - "A.1"
   - "A.10"
@@ -64,6 +64,7 @@ keywords:
 | Source or source family | Adopted FPF move | Rejected overread | Field or boundary used |
 |---|---|---|---|
 | Alex Mesoudi, [Cultural selection and biased transformation](https://doi.org/10.1098/rstb.2020.0053), 2021 | Compare which variants contribute to later work with how recipients transform what they obtain. Both processes can change the distribution. | Every increase in frequency identifies a preferred variant. | In §4 distinguish the sources that contributed, what recipients reconstructed and the opportunities for choice. |
+| [Group and individual selection, §2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7133510/) and [El Mouden et al. on cultural influence](https://doi.org/10.1111/jeb.12296) | Separate changes of weight between groups and within them when the group characteristic is a mean. | A statistical partition identifies the causes of change or measures a joint capability. | In §4 recover the links of influence in the practice and the basis for any division of contributions. |
 | Michael Chimento and Lucy M. Aplin, [Understanding the Role of Naive Learners in Cultural Change](https://doi.org/10.1086/730110), 2024 | Their model separates the composition of repertoires from how agents that know both behaviours value them. | A rate of participant replacement from a simulation prescribes how to staff a project. | In §4 compare the alternatives available to each chooser and the choices made when several were available. The model's results depend on its learning and network assumptions. |
 | Koçak and Warglien, [organizational codes in triads](https://doi.org/10.1186/s41469-020-00078-9), 2020, Tables 4 and 7. Mohan and Biro, [conventions in human pairs](https://doi.org/10.1371/journal.pone.0341532), 2026, Discussion. | Investigate whether a convention holds across partners and whether one participant follows a visible choice. In the latter experiment most pairs that had coordinated kept doing so when visibility changed. For three pairs that lost coordination when they could no longer see each other’s choices, the authors suggest that one partner had been copying the other. | The same explanation or frequency applies to a different community. | In §4 vary the partners and access to their actions separately where continuation depends on either. |
 | Hu et al., [Other-Play](https://proceedings.mlr.press/v119/hu20a.html), 2020. Wolski et al., [evaluation across implementations](https://arxiv.org/abs/2608.03644), 2026, preprint. | Test cooperation between independently trained agents. Identify which differences among partners the comparison covers. The later study found similar performance across training seeds and across the implementation variations it tested for Other-Play. | Every new partner or implementation will cause a loss, or agreement on these tests assures cooperation with any future partner. | In §4 and C.36.MC:4.6 select changes of partner that could affect the practice and keep the contribution of training separate from help during use. |

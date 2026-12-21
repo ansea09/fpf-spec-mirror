@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 99716
-line_end: 100070
+line_start: 99889
+line_end: 100243
 dependencies:
   - "A.12"
   - "C.11"
@@ -259,7 +259,7 @@ These returns can also change the means of further action. When the receiving wo
 
 #### C.43:4.7 - Recover specialized theories without flattening their differences
 
-The common account makes theories comparable through the questions they answer. To use a specialization, identify its representation of the system and information, available actions, outcome criterion, execution assumptions and warranted conclusion. Preserve what its additional assumptions make possible and what it leaves to another contribution.
+**Which consequences can we still change from here?** Compare continuations from the state we have reached, given what we can tell about it. What would we give up? What could we learn or revise by acting? To recover each theory, follow what it holds fixed in this comparison, what it lets vary and what warrants carrying the result into the next choice.
 
 **Compact improvement, decision and learning cycles.** First establish whether the source prescribes a way, offers an explanatory heuristic or reminds a prepared practitioner of a known way. Relate a prescription to its operations, actual or proposed performance, provision and authority. Use a heuristic to investigate the relationships it explains before selecting an intervention. One performer may supply several control contributions, and several performers may share one. For a functional layer in a control arrangement, identify what its members contribute. An observation layer can supply estimates without setting another controller’s rule. For a claim of supervisory control, identify the reference, limit or rule the supervisor sets and how this can affect the other controller’s action. For a feedback claim, also identify the returned observation and how it can change that setting. B.5.MR compares what models of those decisions specify or leave open.
 
@@ -273,31 +273,31 @@ If both joint and local decisions work, compare response times, the cost of keep
 
 [Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements) applies this comparison to current work, the rule for choosing an action and the evidence for changing that rule. One contribution can change while the others still serve their purpose.
 
-**Control engineering.** A state-space model specifies how state changes with input and disturbance and how observations depend on state. An estimator supplies a decision-relevant account from observations and applied inputs. A controller selects input; constraints and continuation conditions determine which choices remain permissible. Linear dynamics, bounded disturbances and a specified observation model can support set-based state reconstruction and robust feasibility calculations. These assumptions make a technical construction possible; they leave goal legitimacy, unknown mechanisms and unmodeled interference outside that construction.
+**Control engineering.** In a state-space model, state evolves with input and disturbance. Observations depend on state. A controller selects inputs subject to constraints and requirements on the continuation. When an estimator predicts the next state, what input should it use? If a drive limited the request, predicting from the request can make an external disturbance seem responsible for the discrepancy. Recover the applied input or allow for the remaining possibilities. Linear dynamics, bounded disturbances and a specified observation model can support set estimates and robust feasibility calculations. The model leaves goal legitimacy, unknown mechanisms and unmodelled interference open.
 
-Model predictive control repeatedly solves a finite-horizon problem and applies a current part of the result. Its future input representation, feedback design and terminal conditions determine what responsiveness and continued feasibility the calculation includes.
+Ask how observations could change the continuation. Several answers can apply at once.
 
-Adaptive control adjusts controller parameters from observed behavior, directly or through updated parameter estimates or a model.
+* If it changes where we can go from here, **replan**. In model predictive control we solve a finite-horizon problem, implement a current part of the solution and solve again. The representation of future inputs, feedback and terminal conditions determines what responsiveness and continued feasibility the calculation covers.
+* If it changes how we should respond, **adapt**. Adaptive control adjusts parameters directly from observed behaviour or through revised estimates or a model.
+* If what we learn depends on what we do, **compare the later choices too**. In dual control an informative intervention can be worth choosing for the improvement it makes possible later. Learning incidentally from an intervention leaves that comparison open.
 
-Dual control additionally selects action partly for how its informative consequences can improve later decisions. Updating a model after an incidental observation and choosing an informative action are therefore different constructive moves.
+**Economic reasoning.** The same initial situation can admit competing uses of limited means. Fix whose consequences matter, their preferences and opportunities for exchange. The current configuration determines where we start. The best available use displaced by a choice determines its opportunity cost. Continuing as before may itself be inferior or infeasible.
 
-Economic MPC can optimize an operating cost rather than only track a fixed setpoint. It needs a defensible objective and constraints. The adjective economic does not identify whose consequences are included or supply an economic interpretation of every cost coefficient.
+**Why does the distinction matter for marginal reasoning?** Suppose we can value the continuations on one additive scale. If A and B give gains `a − r` and `b − r` relative to one reference, the difference is `a − b`. If each comparison used its own reference, add `r_A − r_B` to the difference of reported gains. We may know enough to rank the options without knowing either reference value separately. If the starting situation itself changed, first establish which options and consequences are still possible. An arithmetic correction cannot restore a lost option.
 
-**Economic reasoning.** The common comparison becomes economic when it concerns competing uses of limited means and the consequences for participants with preferences and exchange opportunities. The current configuration is the starting condition. The opportunity cost concerns the best available use displaced by the choice; that use need not be the current practice.
+A nonrefundable payment already made cancels in this comparison while the acquired asset still changes our options. A future unavoidable payment can cancel and still matter for solvency. For an indivisible machine compare finite changes. A derivative helps when local change is a good approximation at the scale of interest. Where the optimal value is differentiable in a constraint bound, a shadow price can express its sensitivity to that bound. A purchase price gives terms of exchange.
 
-A finite change may be an indivisible contract or a whole machine. A derivative is useful when the model and scale of change justify a local approximation. A shadow price describes sensitivity of an optimized objective to a modeled constraint under the relevant mathematical conditions. A purchase price states an available exchange. These answer related but different questions.
+One participant's payment can be another's income. A firm's gain alone leaves aggregate welfare open. Ordinal preferences allow ranking without measurable or interpersonally comparable differences. Economic MPC can optimize an operating cost. It still needs defensible constraints, consequences and weights. Economic comparison alone supplies neither feedback nor authority nor the means to act.
 
-A payment already made is not recovered by rejecting the next action, while the acquired asset and surviving obligations remain part of the present situation. A future unavoidable payment can cancel from the difference between alternatives and matter to solvency.
+**Active inference.** A generative model relates hidden states, observations and actions or policies. Inference updates beliefs. In choosing a policy, distinguish the outcomes the model predicts from those the agent prefers. A probability representing preference has a different job from a probability predicting the actual process.
 
-Retain the participants when comparing consequences: one person's payment can be another's income, and a firm's gain is not an aggregate welfare conclusion. Ordinal preferences support ranking without making utility differences measurable or comparable between people. A scalar objective is a special representation, not a general consequence of using the word value.
+**When would we prefer a more informative policy despite a higher expected cost?** Take the extrinsic and epistemic value formulation (Friston and colleagues, 2017, equation 2.5, cited in §11). For one future observation on a finite domain let preferred probabilities be `P*(o) = exp(−αc(o))/Z`, with finite costs, common scale `α > 0` and common normalizer `Z`. Under each policy's own predictions take expected negative log preference less expected information gain `I` about the hidden state in nats. This gives `α E[c] + log Z − I`. Lower is better.
 
-Economic reasoning can expose a poor use of means; by itself it does not supply the feedback mechanism, authority or physical realization of control.
+Compare two admissible policies. The common term cancels. An increase `ΔE[c] > 0` improves this score exactly when `ΔI > α ΔE[c]`. Equality gives a tie. To claim a gain in control, show what the information lets the controller do.
 
-**Active inference.** In this formulation, a generative model relates hidden states, observations and actions or policies. Inference updates beliefs; prospective evaluation uses preferred outcomes and informational consequences to select action. The real process and its generative model remain different. A probability assigned to a preferred outcome is not the prediction that this outcome will occur.
+In equation 2.5 this score **approximates** a term of expected free energy. The error can vary by policy. A strict ordering carries over to that term if the absolute difference between errors is smaller than the score gap. Otherwise establish the ordering separately. For a longer horizon include the remaining terms.
 
-Expected free energy combines preference and uncertainty terms under a declared model. Its technical uses of risk and ambiguity should be recovered from that formulation. They are not automatically monetary risk or every kind of uncertainty. Sophisticated inference considers how future observations change future choices. This supplies one way to represent the conditional continuation in §4.3; it does not make every active-inference calculation closed-loop within its planning horizon.
-
-A preference distribution proportional to exp(−αc(o)) can connect a cost c to negative log preference when the normalization exists: −log P(o) = αc(o) + log Z. That authored correspondence requires a chosen scale α, outcome domain and normalization Z. It does not equate all of active inference with economic maximization: the informational terms, action representation and grounds for the cost matter.
+Interpret risk and ambiguity within the chosen decomposition. Monetary risk needs its own grounds. Sophisticated inference considers how future observations change future choices (§4.3). Other calculations can commit to a sequence in advance.
 
 **Organizations and biological inquiry.** Organizational control adds commitments, participation, authority and strategic responses. A promised resource can become unavailable to others before it is physically consumed. A production forecast, permission to make a promise and the promise itself support different conclusions. Connect them through the actions and obligations they establish.
 

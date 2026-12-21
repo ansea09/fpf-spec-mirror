@@ -6,12 +6,12 @@ section_id: "F.0.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__008_conformance-checklist.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:7 — Conformance Checklist"
-line_start: 131690
-line_end: 131702
+line_start: 131872
+line_end: 131884
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -39,7 +39,7 @@ keywords:
 - `CC-F0.2-3` The source cut covers the intended use, known rival explanations, action-changing counterexamples, transfer limits, and material non-fit by relevance rather than by a universal count or distance threshold.
 - `CC-F0.2-4` Similarity, correspondence, Bridge, framework fit, or `G.2` pack conformance is used as input and not as synthesis truth or permission to merge.
 - `CC-F0.2-5` The result is one provisional synthesis claim, contrast claim or unresolved-inquiry claim whose content, subject, interpretation basis and sources are recoverable. Add a stable local locator when later citation or replay needs it.
-- `CC-F0.2-6` The result identifies the inference, action or framework decision its grounds support and what remains open for that use. Keep any decision record required by the recipient.
+- `CC-F0.2-6` What can the recipient now infer or do? For a synthesis, which distinctions and operations can readers recover in each school's terms from the common vocabulary and its grounds? What remains open? Keep any decision record required for this use.
 - `CC-F0.2-7` The result identifies the source claims and editions it relies on, why each matters, retained differences and limits, and material reopen conditions.
 - `CC-F0.2-8` An unresolved-inquiry claim identifies the open premise, its consequence for the receiving question, what remains warranted and any attainable source or action that could settle it. A missing fact alone leaves the disputed claim open.
 - `CC-F0.2-9` Domain roles, methods, examples, evidence bases, and refresh lines stay in their subject DPF; the reusable synthesis move remains independent of those DPFs.

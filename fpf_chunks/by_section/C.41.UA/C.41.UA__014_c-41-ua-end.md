@@ -6,12 +6,12 @@ section_id: "C.41.UA:End"
 section_title: "C.41.UA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__014_c-41-ua-end.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:End — C.41.UA:End"
-line_start: 98930
-line_end: 98931
+line_start: 99103
+line_end: 99104
 dependencies:
   - "A.10"
   - "A.15.1"

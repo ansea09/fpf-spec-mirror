@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 90804
-line_end: 90825
+line_start: 90900
+line_end: 90929
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -26,7 +26,11 @@ keywords:
 
 ### C.39.SMS:11 - SoTA-Echoing
 
+[Kitcher, *Explanatory Unification*](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf#page=12), pp. 519–522 and 527–528, examines how the form of an argument and restrictions on substitution contribute to unification. Section 4.3 asks who can establish a restriction or arrange for it to hold. [Weiskopf, *Trading Evidence*](https://doi.org/10.1017/psa.2025.14), §§4–6, shows how models support the use of data from another field while the explanations can remain distinct.
+
 [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question.
+
+[Mingers and Brocklesby](https://kar.kent.ac.uk/3820/) discuss combining methodologies across paradigms. [Gottschalk and colleagues](https://doi.org/10.1007/s10270-022-01018-9) examine the construction of methods from parts. Section 5.1 uses the distinction between combining available techniques and having to develop a missing condition. A workable combination can still leave practitioners with separate explanations to learn.
 
 [Litvin, *Function-Oriented Search*](https://www.metodolog.ru/triz-journal/archives/2005/08/04.pdf#page=2), steps 4–6, looks for industries where the function sought is particularly important. Section 4.4 also uses a clue that becomes available once you have a design. The operation you devised may be familiar to people pursuing a different end.
 
@@ -38,11 +42,15 @@ Incer and colleagues, [*Hypercontracts*](https://doi.org/10.1007/s10703-025-0047
 
 [Liberatore, *Common equivalence and size after forgetting*, Lemma 8](https://arxiv.org/pdf/2006.11152#page=49) shows how eliminating intermediate names can force an exponential expansion in a restricted language. Section 4.4 uses the construction for a choice of presentation. The bound on lists does not apply to a language that lets the reader combine alternatives directly.
 
+For §4.4 see [Arias, Balcázar and Tîrnăucă, §§2.2 and 4](https://arxiv.org/pdf/1503.09025#page=7) on definite Horn rules. One answer about all the marks forced by a starting set may take exponentially many yes or no checks of complete proposals to reconstruct (Theorem 10). Establish who can answer that question under the revised conditions.
+
 [Cerna and Kutsia, §3.1](https://www.ijcai.org/proceedings/2023/0736.pdf#page=3), explain how to generalize expressions by substitution. [Babble](https://arxiv.org/abs/2212.04596) searches among equivalent expressions for useful abstractions. In §4.3.2 the specialists must justify the equivalences. For ways to update aggregates see [Budiu et al., §7.3](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=16). [Motik et al.](https://www.cs.ox.ac.uk/boris.motik/pubs/mnph19maintenance-revisited.pdf#page=13) examine what happens to counts when deductions depend on one another cyclically.
 
 In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
 
 For the equality between the largest matching and the smallest cover in §4.3.3 see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). The equality is for unit costs.
+
+For §4.3.4 compare [*Constraint Networks*, Example 2.3.16 and Definition 2.3.17](https://ics.uci.edu/~dechter/courses/ics-276/spring-19/reading/chapter2-constraints.pdf#page=21) on keeping the pair description valid when positions are hidden and [Puppe and Slinko, Proposition 2.2](https://arxiv.org/pdf/1507.08219#page=9) on combining orders by majority. We use the overlap to construct a new request even before we know the constraint.
 
 When assessing independent invention, leave the choice open. When teaching, a demonstration may help. In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), studying a worked solution before instruction gave better transfer scores than trying to invent a solution at that stage. Choose how to teach on evidence for the learner and the task.
 

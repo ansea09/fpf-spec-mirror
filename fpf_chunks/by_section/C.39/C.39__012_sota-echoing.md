@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 90357
-line_end: 90409
+line_start: 90384
+line_end: 90440
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -45,6 +45,10 @@ For construction and connection beyond retrieval, compare operations and assumpt
 For the choice of operations in §4.3.4, [Dijkstra, *Guarded commands*, §§3.3–4](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives commands from a relation to maintain and a way to establish progress. **Adapt** the direction of invention. Ask what the operation has to secure before choosing it. When an action changes a physical subject, the argument also needs grounds for expecting that effect in use. [Kim et al., *Semantics of Sets of Programs*](https://arxiv.org/abs/2410.16102) explain how a claim about a whole set can lose information about repeated executions. **Retain** the distinction between making a choice once for a method and allowing it to be made afresh during use.
 
 [Van Roy, §2.3](https://webperso.info.ucl.ac.be/~pvr/VanRoyChapter.pdf#page=8) uses changes spread throughout a program as a clue to a missing language concept. [Lubin et al., *Program Sketching with Live Bidirectional Evaluation*, §§2–4](https://arxiv.org/pdf/1911.00583#page=4) use a partly evaluated program and expected results on given inputs to derive constraints on the unfinished parts for the branch being explored. **Adapt** both inquiries in §4.3.4. What work do you repeat when you revise one choice? What can you derive while it is still open? The argument for an operation on the subject depends on how the subject behaves.
+
+For §4.3.4, [first-order syntactic anti-unification, §3.1](https://ijcai.org/proceedings/2023/0736.pdf#page=3) recovers a common term. [Antoy and Hanus on sharing](https://www.informatik.uni-kiel.de/~mh/publications/papers/CACM10.pdf#page=4) show why using a value twice can differ from repeating the expression. Adapt [Felleisen’s macro expressibility, §3](https://doi.org/10.1016/0167-6423%2891%2990036-W) to ask whether local expansion suffices. The receiving practice determines which effects must survive. [Quipper §4.3.1](https://arxiv.org/pdf/1304.3390#page=5) distinguishes circuit generation and execution.
+
+[Larkin and Simon](https://doi.org/10.1111/j.1551-6708.1987.tb00863.x) explain how layout changes search and recognition. [Hutchins](https://cse.buffalo.edu/~rapaport/575/F01/hutchins95.pdf) follows memory across participants and instruments. [DreamCoder](https://arxiv.org/pdf/2006.08381#page=5) develops both the repertoire of operations and the search for programs. In a [2026 preprint on visual construction](https://arxiv.org/pdf/2605.09985#page=9), choices of reusable parts were consistent with anticipating future use. Apply these distinctions when comparing ways of thinking. A shorter expression for past work alone cannot tell us what a practitioner will devise next.
 
 [P. Cousot, R. Cousot and L. Mauborgne, §§4–6](https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousotMauborgne-FoSSaCS11-LNCS6604.pdf#page=6) show how analyses can refine one another by exchanging consequences about observations they can both express. **Adapt** the exchange in §4.3.4. Establish which choices in the construction the inference concerns, then use what follows to revise the construction. The inference may leave impossible combinations in play. The exchange alone gives no guarantee of finding a method.
 

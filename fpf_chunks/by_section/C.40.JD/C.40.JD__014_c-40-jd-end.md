@@ -6,12 +6,12 @@ section_id: "C.40.JD:End"
 section_title: "C.40.JD:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__014_c-40-jd-end.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:End — C.40.JD:End"
-line_start: 98089
-line_end: 98090
+line_start: 98262
+line_end: 98263
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

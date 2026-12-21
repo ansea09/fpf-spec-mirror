@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
-line_start: 80640
-line_end: 81066
+line_start: 80646
+line_end: 81072
 dependencies:
   - "A.10"
   - "A.17"

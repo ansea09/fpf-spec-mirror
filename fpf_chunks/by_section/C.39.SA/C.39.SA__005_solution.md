@@ -6,12 +6,12 @@ section_id: "C.39.SA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:4 — Solution"
-line_start: 91509
-line_end: 91635
+line_start: 91613
+line_end: 91739
 dependencies:
   - "B.1"
   - "B.5.MR"

@@ -6,12 +6,12 @@ section_id: "B.5.MPC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:4 — Solution"
 line_start: 50283
-line_end: 50414
+line_end: 50418
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -79,11 +79,15 @@ Under a model `d = v*T` and `v = k*u`, where u is a motor command setting, posit
 
 For a conditional example, let u be dimensionless and let `k = 0.2 m/s`. A distance `d = 1 m` at `u = 0.5` takes `T = 10 s`. Changing the requested duration to `T = 5 s` requires `u = 1`. If the available range is `0 < u <= 0.8`, the shortest duration under this model is `1 / (0.2 * 0.8) = 6.25 s`. Returning that bound lets the requester change the deadline or seek a different realization.
 
-An equality constrains the quantities in this model. A program assignment changes a stored value according to its execution rules. Construct the needed assignments or solver from the relation after selecting the givens and unknowns; C.29.2 supplies that formulation Method.
+An equality constrains quantities. A program assignment changes a stored value. Choose the givens and unknowns before constructing assignments or selecting a solver (C.29.2).
 
-Make an expression that supports the next operation. Use A.6.3.RT:4.1 to express the givens and constraints under an available scheme and compare the result with its source. Put units and participant names where their absence permits the wrong operation. Keep a shared quantity recognizable across expressions, such as the wheel revolution in the transmission ratio and circumference relation.
+**Let the notation reveal a missing operation.** A table can expose mutually exclusive states and a graph a closed contact path. In an equation name the participants and units (A.6.3.RT §4.1). Keep one wheel revolution recognizable in both the transmission ratio and the circumference. Where a quantity recurs, try giving its occurrences separate indices. What makes them agree? What if they can change separately?
 
-Notation can contribute to obtaining the result. A table can expose mutually exclusive card states; a graph can make a closed contact path traceable; a labelled equation can reveal the missing subtraction of an initial position. The subject Method supplies the construction or inference performed with those expressions. If the available scheme cannot express the needed distinction, change the scheme or obtain notation-design work before treating its expressions as adequate.
+For instance, suppose a counter reports position in counts from its current zero, without wraparound. Write `rᵢ = nᵢ − bᵢ`, with positions `nᵢ` and zeros `bᵢ` on one fixed axis at the same scale. To infer motion,
+
+`n₁ − n₀ = r₁ − r₀ + (b₁ − b₀)`.
+
+Writing one `b` twice would have made the correction disappear. Did the instrument preserve its zero? If it could reset, how can we obtain the shift? Now reverse the question. To command a displacement in counts, solve for the target reading `r₁`. Who can bind the observation and the command to the right zeros (B.5.MPC.R §5.4)? Compare the expression with the physical relation throughout. If the notation hides a necessary distinction, change it or seek help designing one.
 
 #### B.5.MPC:4.4 - Obtain a sufficient consequence or construct its computation
 

@@ -6,12 +6,12 @@ section_id: "C.40:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__002_problem-frame.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:1 — Problem frame"
-line_start: 93299
-line_end: 93319
+line_start: 93403
+line_end: 93423
 dependencies:
   - "C.11"
   - "C.18"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.40:1 - Problem frame
 
-Use this when you need to develop alternatives from reusable material, to design how someone can find and examine them, or to establish what a search actually tried and found. A sound workshop can alter its own recording; an investigation team can change a view of permitted records; a coding team can develop a working program. The eventual contribution may already be selected or remain unsettled.
+Use this when you need to develop alternatives from reusable material, design how someone could find and examine them, or establish what a search actually tried and found. A sound workshop can alter its own recording, an investigation team its view of permitted records and a coding team a working program. The eventual use may be open. For **knowledge accumulation in search**, start at §4.2.
 
 An evolving construction, a working Method or a retained intermediate result can be material for search. The commission determines whether the recipient needs a new variation, a way of finding one, or knowledge of what earlier work produced.
 

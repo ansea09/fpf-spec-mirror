@@ -6,12 +6,12 @@ section_id: "C.39.WI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 92458
-line_end: 92469
+line_start: 92562
+line_end: 92573
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

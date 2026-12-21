@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.10.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
-line_start: 135659
-line_end: 135995
+line_start: 135841
+line_end: 136177
 dependencies:
   - "A.10"
   - "A.15.1"

@@ -6,12 +6,12 @@ section_id: "C.40.RQ:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__002_problem-frame.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:1 — Problem Frame"
-line_start: 97293
-line_end: 97302
+line_start: 97464
+line_end: 97473
 dependencies:
   - "A.10"
   - "A.10.1"

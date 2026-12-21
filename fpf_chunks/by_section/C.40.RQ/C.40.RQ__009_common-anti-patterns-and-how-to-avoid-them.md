@@ -6,12 +6,12 @@ section_id: "C.40.RQ:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 97472
-line_end: 97484
+line_start: 97643
+line_end: 97655
 dependencies:
   - "A.10"
   - "A.10.1"

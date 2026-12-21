@@ -6,12 +6,12 @@ section_id: "C.29.PO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:4 — Solution"
-line_start: 76323
-line_end: 76486
+line_start: 76325
+line_end: 76492
 dependencies:
   - "A.18"
   - "A.19"
@@ -101,6 +101,10 @@ For example, two grades of qualification may both require inspection skills. One
 **How do we use one scale?** Given the numbers passing the tests, consider the list from most demanding to least. At position i, at least i examples must pass its test since all earlier choices have to pass it too. This suffices. At most i − 1 have been used, leaving a suitable example free. To make the selection, get access to the examples and take any such one at each step. With incomparable tests this can take the only example needed later.
 
 **Can we keep a grade already issued?** Within each occupied level, try to find two cases with different answers to the new question (C.29.1 §4.4). Check also for a passing case below a failure. The first pair rules out any answer from that grade alone. The second rules out an “at least” threshold. On a finite scale, if both are impossible, take the lowest occupied passing level. Handle an answer that is always yes or always no directly.
+
+**Could we show the loss with an example?** Suppose a tutor wants to show two readings in one old grade split by a new threshold. Only readings from the same instrument may be shown together. The exercise generator used to skip pairs within a grade. Which implication must we [try to break](https://fpf.tools/C.39.SMS:4.4)? “If the higher reading passes, so does the lower.” We need actual readings to disprove it. Before discarding observations, group by **both** grade and instrument. In each finite nonempty group retain access to a lowest and a highest reading. Some pair straddles the threshold `t` exactly when `low < t ≤ high`. The extremes give the pair.
+
+Say all readings have one grade. Two instruments supplied (2, 6) and (3, 7). Either pair works for 5. With (2, 3) and (6, 7) the grade still splits, but neither pair works. A grade can hide a difference the tutor cannot show under this condition. In the first case let the generator choose the group, then its extremes (C.40 §4.11). Retaining extremes suffices for one example whenever possible. To offer a choice of all pairs, recover the other readings too.
 
 **How many scales if we can design them afresh?** Use one threshold on one scale per test. Group equivalent tests. A partition into chains gives one scale per chain. Conversely, in any solution take one test per group. Those on each scale form a chain. Often *k* chains and *k* mutually incomparable groups prove the minimum.
 

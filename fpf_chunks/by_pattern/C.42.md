@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.42.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
-line_start: 99317
-line_end: 99672
+line_start: 99490
+line_end: 99845
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

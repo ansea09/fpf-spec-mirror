@@ -6,11 +6,11 @@ section_id: "B.5.MPC.R:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__006_archetypal-grounding.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:5 — Archetypal Grounding"
-line_start: 50851
+line_start: 50855
 line_end: 50913
 dependencies:
   - "A.15.9"
@@ -75,17 +75,13 @@ In C.29.3's robot case, the effective wheel radius is 0.05 m, ten motor revoluti
 
 Now change the radius to 0.06 m and the interface to an absolute wheel-position target. It counts 1,000 units per wheel revolution, reads 3,000 and admits targets from 0 to 65,535. The requested forward displacement remains 2 m. Assume rolling without slip and completion at the commanded count.
 
-Recover the count's new meaning before reusing the calculation. If q is the target, the wheel travels (q−3,000)/1,000 revolutions, so the model gives:
+The target q and initial reading 3,000 count wheel position from one zero. With no reset or wrap, the displacement in metres is
 
-d=(q−3,000)/1,000 \* 2π \* 0.06 m.
+`d = (q − 3,000) × 2π × 0.06 / 1,000`.
 
-The new scale counts wheel revolutions; use that scale to obtain the needed increment:
+Invert for the increment. The required `2 × 1,000 / (2π × 0.06) ≈ 5,305.16477` counts round to 5,305. Add the initial reading. The target 8,305 fits and gives about 1.99993788 m. Compare the rounding bound of half a count, about 0.00018850 m, with the required accuracy. Reusing 63,662 as the absolute target would pass the range check and give about 22.8690 m. Repair the radius, the relation of wheel motion to counts and the use of initial state together.
 
-Δq=2/(2π\*0.06) \* 1,000 ≈ 5,305.16477.
+**Could the zero change before execution?** Suppose the zero moves `s` counts forward and then stays fixed. By B.5.MPC §4.3 the same rounded endpoint requires `q = 8,305 − s`. Check the range again. How could the device supply `s`? Hold the wheel still across the reset. Its physical position cancels, so subtract the reading just after the reset from the one just before it. With unknown motion during the reset that subtraction confounds the motion with the shift.
 
-Round to 5,305 and add the initial count, giving target q=8,305. This target is admitted. Its modeled displacement is approximately 1.99993788 m. Nearest-integer rounding contributes at most half a count, corresponding to π\*0.06/1,000 m ≈ 0.00018850 m; compare that contribution with the receiving accuracy requirement.
-
-Reusing the former total 63,662 as the absolute target would pass the new range check but give approximately 22.8690 m under this model. The value has changed from a relative motor increment to an absolute wheel position. The repair therefore changes the physical parameter, the count-to-motion correspondence and the computational use of initial state together.
-
-The return is the new command with its displacement and rounding consequence. A changed starting count requires recomputing the target; a changed radius or count scale reopens their correspondence. A slip or incomplete motion requires the relevant physical or execution repair. C.29.3's preparation and completion comparison can then use this revised command.
+Instead the device could hold the reference fixed from reading through execution or accept an increment from the required starting position. With a new starting count recompute the target. With a new radius or scale reopen the conversion. Check preparation and completion (C.29.3). Slip or incomplete motion still requires a physical or execution repair.
 

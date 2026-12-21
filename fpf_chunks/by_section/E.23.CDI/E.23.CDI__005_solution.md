@@ -6,12 +6,12 @@ section_id: "E.23.CDI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:4 — Solution"
-line_start: 128619
-line_end: 128715
+line_start: 128792
+line_end: 128896
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -90,6 +90,14 @@ When learning one contribution damages another required contribution, compare th
 ##### E.23.CDI:4.2.2 - Did practice help the holder learn from the next source?
 
 Use this comparison when the answer could change the choice between teaching an operation, rewriting the material and providing help. On unfamiliar material, separate recovering a new rule (C.2.8:4.4), recognizing when to use it without prompting and carrying it out. For an AI agent distinguish its own search, a supplied passage and a supplied choice. Keep available memory, tools and help comparable.
+
+**Can the new skill make a wrong rule easier to learn?** Ask which other rule would account for the demonstrations. What would the holder do differently by that rule? Find a feasible occasion where the difference matters. Teach the reason for the choice there. Leave the next choice to the holder.
+
+For example, two judges have always received the same answer to assess. The learner sees the question and the answer each judge received, but cannot see how many times the generator was called. In every demonstration, asking again would have given the same answer. The learner might repeat the question for each judge. When the generator can return different answers, repeating the question can change what is being compared. To study a change of judgement, retain one answer and the same relevant evidence for both judges. To study variation in generation, keep the question and obtain fresh answers (C.39:4.3.4).
+
+**When will examples suffice?** Suppose a learner chooses the first rule consistent with the examples from an ordered list containing the intended rule. Take the order as fixed during this choice. To recover that rule, the examples must agree with it and rule out every earlier rival. This suffices because the intended rule is then first. Compare two preparations for that choice. Prior learning can move an incorrect rival ahead. If it fits all the examples, making the intended rule shorter may still leave it out of reach by this route. Look for an example that rules out the rival or teach the missing distinction directly. If only performance matters, an alternative that works throughout the required range may suffice.
+
+**What did practice contribute?** Compare what the holder can now do with the source, including when the learner’s rule or order of preference is unknown.
 
 For one specified outcome let `g(a,+)` and `g(a,−)` be success rates with and without access to a new rule on otherwise equivalent facts. Use `a = 1` for prior practice of the operation on other material and `a = 0` for comparable alternative practice. When a causal comparison is needed, assign practice and access independently at random where appropriate and retain those who failed to master the operation. Prevent transfer of the answer across conditions. Use a separate exercise if withholding a rule would endanger actual work.
 

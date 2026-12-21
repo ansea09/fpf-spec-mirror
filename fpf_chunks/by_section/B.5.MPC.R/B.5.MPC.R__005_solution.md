@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:4 — Solution"
-line_start: 50775
-line_end: 50850
+line_start: 50779
+line_end: 50854
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -60,7 +60,7 @@ The following questions distinguish common repair locations. Use the ones that c
 
 Explain an unresolved connection in the notation. Use B.5.RA to recover a needed argument and B.5.RC to recover a construction. C.29.1 compares mathematical transfers; C.29.2 constructs a computation; C.29.3 compares a computation with its realization. Their results answer the corresponding rows, while the physical question determines which row matters.
 
-Keep a common premise visible across different contributions. An analytical calculation and a simulation that both assume no slip leave the same question open when slipping is suspected. A different algorithm is a sufficient alternative only if its premises and output interpretation fit the receiving use.
+Keep shared premises visible. An analysis and a simulation both assuming no slip leave the same question open. A different algorithm helps only if its premises and output interpretation fit the receiving use. Try the reverse check too. If the calculation used one value twice, what kept it the same in the device? Restore the two occurrences in the expression (B.5.MPC §4.3). Derive the observation, correction or change of procedure that would recover the required consequence (§5.4).
 
 #### B.5.MPC.R:4.3 - Locate the incompatibility without guessing its cause
 

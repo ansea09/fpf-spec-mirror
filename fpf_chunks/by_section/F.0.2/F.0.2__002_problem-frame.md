@@ -6,12 +6,12 @@ section_id: "F.0.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__002_problem-frame.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:1 — Problem frame"
-line_start: 131515
-line_end: 131528
+line_start: 131697
+line_end: 131710
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 Use this pattern when what someone can conclude or do depends on how different source accounts fit together or disagree. The sources can address the same question or supply different premises needed to answer it. The recipient may need the comparison itself, a way to act that depends on it, or a contribution to a framework pattern.
 
-In this pattern, **conceptual synthesis** and **semantic synthesis** name the same work. It means comparing and developing claims through the concepts, relations and boundaries used by their sources. It can concern a theory of action or any other subject. It contributes to methodological synthesis when practitioners use the comparison to derive shared grounds for choosing or developing methods (§4.6). Its conclusions can also answer an inquiry in their own right.
+Here **conceptual synthesis** and **semantic synthesis** name the same work. Recover what different schools distinguish, how they reason about it and which operations their concepts support. Build a shared account in a vocabulary that lets practitioners recover those distinctions and use the knowledge together. The comparison can also reveal why a proposed unification fails or what remains unknown (§4.3). Either finding can answer an inquiry about the sources. Section 4.6 explains how this work contributes to a methodological synthesis.
 
 Begin with the question the recipient actually asked. What would two different answers to it lead them to believe or do? Use that difference to choose the source claims worth comparing. A familiar word can lead you to a passage about only one part of the subject. Recover its local meaning through F.0.1 when it matters, and use F.1 when the choice of sources needs justification.
 

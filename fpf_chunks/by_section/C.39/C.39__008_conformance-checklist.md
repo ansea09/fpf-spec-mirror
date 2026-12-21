@@ -6,12 +6,12 @@ section_id: "C.39:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__008_conformance-checklist.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:7 — Conformance Checklist"
-line_start: 90316
-line_end: 90333
+line_start: 90343
+line_end: 90360
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -36,7 +36,7 @@ keywords:
 - The sought local result and a distinction between attainment and failure are recoverable.
 - An adequate existing Method or result can finish the use without invented alternatives.
 - Source operations and target differences are inspected before transfer is asserted.
-- When the way depends on a choice during use, the performer can obtain the grounds for choosing in time. A claim about a family of methods explains what can be built, how to obtain a method for each task the construction is meant to cover and where the argument stops.
+- When the way depends on a choice during use, the performer can obtain the grounds for choosing in time. A claim about a family of methods explains what can be built, how to obtain a method for each task the construction is meant to cover and where the argument stops. When taking a construction as one move, what makes its choices travel together, and which of them must a later user still be able to change?
 - Where an answer selects a later inquiry, can the practitioner obtain it before committing the time or means? If the choice has already been made in the explanation, can the practitioner recover how to make it on another occasion?
 - Can the practitioner use an unsuccessful attempt to construct another method or identify a distinction worth making? Before claiming that an observation is necessary, what rules out every way of acting that could do without it?
 - When two ways of thinking are used together, what does each let you work out while the design is still open? Which options does the result of one exclude or suggest in the other? Test the reason for sharing a choice. Could a change in what the performer can know or do at that point invalidate the exclusion? If several choices are to remain open, can the intended chooser still make them at the promised time?

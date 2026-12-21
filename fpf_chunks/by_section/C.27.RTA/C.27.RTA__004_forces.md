@@ -6,12 +6,12 @@ section_id: "C.27.RTA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__004_forces.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:3 — Forces"
-line_start: 72044
-line_end: 72050
+line_start: 72046
+line_end: 72052
 dependencies:
   - "A.1.STM"
   - "A.15.8"

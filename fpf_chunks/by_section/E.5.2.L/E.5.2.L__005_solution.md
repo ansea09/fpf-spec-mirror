@@ -6,12 +6,12 @@ section_id: "E.5.2.L:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__005_solution.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:4 — Solution"
-line_start: 107369
-line_end: 107416
+line_start: 107542
+line_end: 107589
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

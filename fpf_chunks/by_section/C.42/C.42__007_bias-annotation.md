@@ -6,12 +6,12 @@ section_id: "C.42:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__007_bias-annotation.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:6 — Bias-Annotation"
-line_start: 99592
-line_end: 99597
+line_start: 99765
+line_end: 99770
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

@@ -6,12 +6,12 @@ section_id: "C.32.LCA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__010_consequences.md"
-commit_sha: "ec1bd0cc4847a8e611ef8a69feb65b2bb674d0ec"
+commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:9 — Consequences"
-line_start: 82913
-line_end: 82920
+line_start: 82919
+line_end: 82926
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
