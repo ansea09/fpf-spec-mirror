@@ -6,12 +6,12 @@ section_id: "C.41.SR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__010_consequences.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:9 — Consequences"
-line_start: 99257
-line_end: 99260
+line_start: 99238
+line_end: 99241
 dependencies:
   - "A.10"
   - "B.1.5"

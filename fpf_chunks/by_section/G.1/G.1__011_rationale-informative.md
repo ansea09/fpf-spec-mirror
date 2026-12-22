@@ -6,12 +6,12 @@ section_id: "G.1:10"
 section_title: "Rationale (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__011_rationale-informative.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:10 — Rationale (informative)"
-line_start: 142224
-line_end: 142230
+line_start: 142245
+line_end: 142251
 dependencies:
   - "A.10"
   - "A.15.2"

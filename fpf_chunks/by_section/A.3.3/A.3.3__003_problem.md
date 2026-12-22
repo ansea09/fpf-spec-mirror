@@ -6,12 +6,12 @@ section_id: "A.3.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__003_problem.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:2 — Problem"
-line_start: 13274
-line_end: 13279
+line_start: 13272
+line_end: 13277
 dependencies:
   - "A.1.1"
   - "A.10"

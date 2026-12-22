@@ -6,12 +6,12 @@ section_id: "C.39.MC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__011_architectural-rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:10 — Architectural Rationale"
-line_start: 93365
-line_end: 93372
+line_start: 93279
+line_end: 93286
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.39.MC:10 - Architectural Rationale
 
-General pattern use and live Work steering already exist. The Method-development contribution is the connection between a current professional question, the distinct result that can answer it, and the smallest affected return when that result's basis changes. The table in §4.1 and the two-turn case make that connection usable without copying the full qualification, composition, representation, or steering Methods.
+When a result’s basis changes, use §4.1 to locate the method for the question that changed. In §5.1 readers can see why the engineer reopens composition while retaining the identity findings. Return only to the affected qualification, composition, representation or steering work.
 
 A MethodDescription is preferable when it already supplies the action and stop. A fixed route is useful when its dependencies remain sufficient. For a changing plurality of questions, reconstructing the returns from separate patterns can hide an unresolved whole or repeat unaffected qualification. This method keeps those returns visible at a cost proportionate to the present decision.
 

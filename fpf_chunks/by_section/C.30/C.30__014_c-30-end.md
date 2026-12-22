@@ -6,12 +6,12 @@ section_id: "C.30:End"
 section_title: "C.30:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__014_c-30-end.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:End — C.30:End"
-line_start: 77246
-line_end: 77247
+line_start: 77260
+line_end: 77261
 dependencies:
   - "A.1"
   - "A.10"

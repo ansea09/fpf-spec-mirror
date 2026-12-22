@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.4.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
-line_start: 102171
-line_end: 102396
+line_start: 102169
+line_end: 102394
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -182,7 +182,7 @@ For this constructed decision, the participants' stated orderings are:
 
 The voluntary option ranks first under both orderings. The team can recommend it on this basis without adding the ordinal ranks or deciding how much privacy one unit of access is worth. If even an availability window would expose sensitive information, ask whether the requester can send a question privately and let the specialist propose a time. Include the time spent handling those requests and any new disclosure in the comparison. The technical feature, the permitted voluntary arrangement and each participant's choice are separate contributions to its use.
 
-Now keep the same request to find a willing specialist, but suppose the team has also promised to cover every hour of a shift. Voluntary offers can help meet that promise. Match the hours specialists have agreed to cover to the shift. Which hours remain unfilled? What happens under the agreement if someone is absent? The team can recommend voluntary publication for finding a specialist and still need another arrangement to cover the shift. It can seek an additional assignment, arrange other support or ask the parties to revise the promise.
+If the team also promises help throughout a shift, two offers for the same hour may leave a gap. If the total hours offered earn credit for continuous cover, [which gaps would have to earn it too?](https://fpf.tools/E.13:4.5.1) Match agreed times to the shift, including substitutions after withdrawal. Ask whether handovers are acceptable. [Who can tell in time that the promise will hold?](https://fpf.tools/Library.Reference:1.1.10) Seek another assignment, arrange other support or ask the parties to revise the promise.
 
 If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
 

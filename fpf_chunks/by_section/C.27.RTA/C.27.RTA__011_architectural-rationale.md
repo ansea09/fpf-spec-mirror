@@ -6,12 +6,12 @@ section_id: "C.27.RTA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__011_architectural-rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:10 — Architectural Rationale"
-line_start: 72217
-line_end: 72220
+line_start: 72233
+line_end: 72236
 dependencies:
   - "A.1.STM"
   - "A.15.8"

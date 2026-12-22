@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
-line_start: 21208
-line_end: 21643
+line_start: 21206
+line_end: 21641
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -92,15 +92,15 @@ Try to make two readings disagree. What could be true on one and false on the ot
 
 ##### A.6.3.RT.OE:4.1.1 - Let a partial expression help obtain the question
 
-Sometimes the available material reveals a difficulty before it supplies a definite question. Start with an attainable operation on that material: place two reports together, arrange events by their stated times, separate an observation from its interpretation, or compare a proposed outcome with what is available. State what this attempt could distinguish. A provisional operation can be selected while the final inquiry remains open.
+With no definite question yet, what could you try? Put two reports side by side, order events by their stated times, separate observation from interpretation or compare an aim with the available means. What might the arrangement let you distinguish?
 
-Try the operation and inspect what its expression lets you see. An unanswered position can expose a missing observation. Two incompatible interpretations can reveal a conflated question. A row that cannot accommodate a second attempt can reveal that the chosen unit was too coarse. Change the arrangement when the available material warrants that change; obtain a missing contribution when rearrangement cannot supply it.
+**Try an exchange.** In two accounts find expressions that seem to play the same part. Exchange just those. Is the new statement meaningful? Could it be true? Mark it as a conjecture or question. In [the investigator’s notes](https://fpf.tools/Library.Reference:9.3.2.2) two such exchanges give two experiments. A table with the relevant columns already named would hide how the investigator found the question.
 
-Give the discovered distinction a meaning in the subject work. If "duration" covers receipt-to-result time in one report and equipment occupation in another, separate their endpoints before calculating a difference. The new labels become useful through those definitions and the observed events. A visually convincing pattern alone does not supply a causal explanation.
+A gap can reveal a missing observation. Two incompatible readings can expose two questions. If a row has nowhere for a second attempt, try a row per attempt. Preserve the link to what was tried. Change the arrangement when the material warrants it. Seek a missing premise when rearrangement cannot supply it.
 
-Use the result to continue, revise the question or stop at the missing basis. B.5.QD and C.40.CD develop the next question when the expression's result changes what must be obtained. Preserve the earlier material that still has a supported interpretation. Replacing the first question does not require rewriting observations to fit the new one.
+Give the distinction its subject meaning. If “duration” means receipt to result in one report and occupation of equipment in another, identify endpoints in the events before subtracting. A visible pattern still needs grounds for any causal explanation.
 
-The construction can stop with a useful distinction or an explicit question. Before a later operation consumes its unresolved part as a fact, supply the missing premise or withhold that dependent result.
+Preserve the earlier material that still has a supported interpretation. Stop with the useful distinction or question, or develop the new inquiry (B.5.QD, C.40.CD). Supply missing grounds before treating a conjecture as a fact.
 
 #### A.6.3.RT.OE:4.2 - Give recurring parts a stable interpretation
 

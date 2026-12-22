@@ -6,12 +6,12 @@ section_id: "C.39.QR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__003_problem.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:2 — Problem"
-line_start: 90949
-line_end: 90956
+line_start: 90863
+line_end: 90870
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.39.QR:2 - Problem
 
-A team can produce a correct result and still lose the work it was asked to do. An example answers a question about that example. A component test answers its stated test question. A model calculation answers a question within the model. The contribution to the originating question depends on further relations and grounds.
+A team can produce a correct result and still lose the work it was asked to do. A calculation can settle a particular problem. An illustration can help a reader follow the calculation. Neither success establishes that the reader can choose the method for a new problem. What grounds connect the result to the original question?
 
 Two judgements are involved. One concerns what a result obtained through a working construction warrants about the subject. The other concerns whether the work result answers the original question sufficiently for its intended use. A sound first judgement may leave the second unresolved: an accurate estimate can be useful while the requested explanation, decision or operational capability is still missing.
 

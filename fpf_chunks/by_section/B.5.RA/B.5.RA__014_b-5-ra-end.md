@@ -6,7 +6,7 @@ section_id: "B.5.RA:End"
 section_title: "B.5.RA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__014_b-5-ra-end.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:End — B.5.RA:End"

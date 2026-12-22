@@ -6,12 +6,12 @@ section_id: "F.0.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__008_conformance-checklist.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:7 — Conformance Checklist"
-line_start: 131872
-line_end: 131884
+line_start: 131891
+line_end: 131903
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -42,6 +42,6 @@ keywords:
 - `CC-F0.2-6` What can the recipient now infer or do? For a synthesis, which distinctions and operations can readers recover in each school's terms from the common vocabulary and its grounds? What remains open? Keep any decision record required for this use.
 - `CC-F0.2-7` The result identifies the source claims and editions it relies on, why each matters, retained differences and limits, and material reopen conditions.
 - `CC-F0.2-8` An unresolved-inquiry claim identifies the open premise, its consequence for the receiving question, what remains warranted and any attainable source or action that could settle it. A missing fact alone leaves the disputed claim open.
-- `CC-F0.2-9` Domain roles, methods, examples, evidence bases, and refresh lines stay in their subject DPF; the reusable synthesis move remains independent of those DPFs.
+- `CC-F0.2-9` Keep field methods, roles, grounds and conditions for revision in the DPF that teaches them. In Core, explain how to build the synthesis. Illustrate a step from a field where that helps readers understand it.
 - `CC-F0.2-10` The author stops after the smallest result that answers the receiving question and opens `G.2` or later Part F work only for a named additional use.
 

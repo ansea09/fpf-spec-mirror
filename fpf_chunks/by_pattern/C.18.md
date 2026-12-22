@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.18.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
-line_start: 64837
-line_end: 65342
+line_start: 64857
+line_end: 65362
 dependencies:
   - "A.15"
   - "A.19"
@@ -57,7 +57,7 @@ Use this pattern to identify the current front, decide which variants to keep fo
 
 If unsure why to keep a candidate, source or failed attempt, use B.5 §4.1.2. What could it let you investigate or do, and under what conditions? Weigh that attainable contribution against the commitment to retain it (C.11.DUA §§4.2–4.2.1, C.19 §4.0 for a live pool). Use sufficient grounds directly. Give the decision or say which prospective use remains to be established.
 
-A set and its explanation can suffice. Add reusable records when you need references, editions or history. You can generate variants without keeping an archive or identifying a front (§4.3). Use C.40 to develop the material itself.
+A set and its explanation can suffice. Keep records for later reference or revision. You can generate variants without an archive or front (§4.3). In evolutionary search, does population diversity preserve the ability to produce a new behaviour? [Trace what develops and passes on](https://fpf.tools/C.40:4.2.5) before retiring a line.
 
 #### C.18:0.1 - What Goes Wrong If Missed
 
@@ -197,7 +197,7 @@ For this example's current question, the field names `C.30` as the next applicab
 
 For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
 
-Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. The record below can preserve a generation account. To obtain variants, run the generator or perform the Method another way.
+Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. A generation record preserves what ran. If the gains of an evolutionary algorithm disappear between runs, [trace which parts of the winner the next run actually uses](https://fpf.tools/C.40:4.2.5). The answer can change what you retain. To obtain variants, run the generator or perform the Method another way.
 
 When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
 
@@ -365,7 +365,7 @@ Before giving up access, work out which **complete methods** the developer could
 
 Suppose each method has two comparable times `a, b` for two workloads. The customer will choose the weight `p` anywhere in `[0,1]` before the developer chooses a method. Minimize `(1 − p)a + p b`. Keep feasibility and both times fixed. One old score per method can hide which workload took longer. Given exact scores `u, v` for the same method at distinct weights `r, s`, recover the score at `p` as `u + (p − r)(v − u)/(s − r)`.
 
-**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** for every weight would omit Y.
+**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** by their time before verification for every weight would omit Y.
 
 **How much could the cut cost?** Use this test for two nonempty finite sets of complete methods, with the reduced set contained in the original. Each cost must follow a straight line (an affine function) on the same closed bounded interval.
 
@@ -449,7 +449,7 @@ For cultural variants, C.18 records the generated or retained variant set and it
 
 ### C.18:6 - Archetypal Grounding
 
-**System-facing case.** A robotics team uses gait variants to distinguish the speed–energy trade-off from the range of movement patterns retained for further search. Suppose two gaits run equally fast and use equal energy but coordinate their legs differently on the new terrain. Compare the leg movements under the archive’s descriptor rule. If they occupy different cells, retaining both represents both coordination patterns within that archive. The front records non-dominated speed and energy relations under declared measures. The archive retains diverse coordination patterns because some are stepping stones for new terrain. Telemetry reports coverage. A selected-set result may later be declared through `G.5`. If it must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. Performed test runs use A.15.
+**System-facing case.** A robotics team uses gait variants to distinguish the speed–energy trade-off from the range of movement patterns retained for further search. Suppose two gaits run equally fast and use equal energy but coordinate their legs differently on the new terrain. Compare the leg movements under the archive’s descriptor rule. If they occupy different cells, retaining both represents both coordination patterns within that archive. The front records non-dominated speed and energy relations under declared measures. To justify a gait as a stepping stone, identify a change for the new terrain that depends on its coordination. What else could supply that starting point? Telemetry reports coverage. A selected-set result may later be declared through `G.5`. If it must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. Performed test runs use A.15.
 
 **Architecture case.** A cooling-module project keeps an archive of modular layout variants and a front over maintainability and energy use. C.18 records descriptors, archive policy, front relation, and telemetry. Use C.30 to name the selected structure and affected architecture characteristic, then decide whether to make an architecture move with a retained variant.
 

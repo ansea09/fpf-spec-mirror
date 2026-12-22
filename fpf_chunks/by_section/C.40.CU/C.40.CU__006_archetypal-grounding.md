@@ -6,12 +6,12 @@ section_id: "C.40.CU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:5 — Archetypal Grounding"
-line_start: 95316
-line_end: 95363
+line_start: 95295
+line_end: 95342
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -66,9 +66,9 @@ A stipulated deterministic worker reads a payload through an environmental servi
 
 If the receiving use only needs the same 10 MB request within four seconds under these conditions, the stipulated three-second response supplies that bounded answer; identifying throughput adds no necessary result. Now consider the stronger question of whether b is at least 8 MB/s. One response, x=10 and t=3, fits both (a=1, b=5) and (a=2, b=10). The same successful response supports opposite answers. Repeating the identical request under unchanged conditions does not distinguish them.
 
-A 20 MB request predicts five seconds for the first account and four for the second. With shared a and b, subtraction gives b = 10/(t20 − t10). If t20=4, b=10 and a=2. If t20=5, b=5 and a=1. A result elsewhere must be interpreted through the relation rather than forced into these two example accounts. Timing uncertainty can yield an interval; changing setup, a nonpositive time difference or inferred negative setup defeats the stipulated inference.
+For a 20 MB request the first account predicts five seconds and the second predicts four. With shared a and b, subtraction gives b = 10/(t20 − t10). If t20=4, b=10 and a=2. If t20=5, b=5 and a=1. A result elsewhere must be interpreted through the relation rather than forced into these two example accounts. Timing uncertainty can yield an interval; changing setup, a nonpositive time difference or inferred negative setup defeats the stipulated inference.
 
-Suppose the first outcome obtains in the teaching case. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
+Suppose the 20 MB request takes four seconds. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
 
 Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A changed-condition attempt with caching exposes that gap more directly than another identical demonstration.
 

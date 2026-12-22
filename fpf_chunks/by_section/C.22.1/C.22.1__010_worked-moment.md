@@ -6,12 +6,12 @@ section_id: "C.22.1:9"
 section_title: "Worked moment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__010_worked-moment.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:9 — Worked moment"
-line_start: 67600
-line_end: 67635
+line_start: 67612
+line_end: 67651
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -63,7 +63,11 @@ Suppose each test needs its own fixture. Knowing the pair, a supplier always man
 
 Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-**Back to acquisition.** Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
+**What if a request allows more than two tests?** Keep one strict ranking. Each request takes its highest test. To maximise the number of distinct winners, build the ranking lowest first. Rank a starting set in any order, then repeatedly rank the sole unranked test of any request. It wins that request. If we finish, only starting tests can go unchosen. Conversely, start with all nonwinners of any ranking. Add the winners lowest first, each via a request it wins. The maximum is therefore the number of tests minus the smallest sufficient starting size.
+
+Try an empty start. When stuck, some remaining test must join the start. Try each in turn. Drop starts as large as the smallest success so far. On a finite table this can take exponential work. If interrupted, count winners in any completed ranking for a lower bound. For an upper bound cover all permitted choices with as few rows and columns as possible ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). Any cover gives an upper bound.
+
+**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than one ranking permits. First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
 **Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 

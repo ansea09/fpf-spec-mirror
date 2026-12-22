@@ -6,12 +6,12 @@ section_id: "C.39.MF:5"
 section_title: "Archetypal Grounding — EC-417 Release Focus"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-ec-417-release-focus.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:5 — Archetypal Grounding — EC-417 Release Focus"
-line_start: 92140
-line_end: 92170
+line_start: 92054
+line_end: 92084
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -50,5 +50,5 @@ The schedule puts the planned signature after integration. If integration requir
 
 The release team can now investigate the Method relation that affects integration. If a later commission asks whether these contributions could form one whole Method, that proposed whole can itself become the design subject. Its constitution and adequacy then have to be established.
 
-Reopen to a test-capability focus if two of the next three comparable delays occur while required evidence is complete and the rig is unavailable.
+The team agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable.
 

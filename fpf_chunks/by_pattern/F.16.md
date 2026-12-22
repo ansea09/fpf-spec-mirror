@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.16.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
-line_start: 137921
-line_end: 138226
+line_start: 137940
+line_end: 138245
 dependencies:
   - "A.10"
   - "A.15"
@@ -82,7 +82,7 @@ Cross-domain examples fail when:
 
 ### F.16:3 - Core idea (didactic)
 
-**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. A detail earns its place when it helps the reader make that judgement, test it or understand its limits.
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. [Whose understanding needs the example](https://fpf.tools/E.7:4.1)? Keep details that help that reader see how to make the judgement, test it or understand its limits.
 
 For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
 
@@ -236,7 +236,7 @@ Create a verdict episteme only if another use needs it. State whether the promis
 
 ### F.16:10 - Didactic distillation
 
-> “Name the difficulty the case will help resolve. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
+> “Name the step the reader needs help understanding. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
 
 ### F.16:11 - Anti-patterns & remedies
 
@@ -283,7 +283,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 ### F.16:13 - Safe reasoning moves
 
 1. **Recognize.** State the working situation, failure, and practical gain.
-2. **Bound.** State the receiving question and the claim the example will establish. If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
+2. **Bound.** State the reader’s question, the claim and its grounds. Which step will the example help this reader understand? If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
 3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, what makes an incident eligible, and how would the evaluator find an eligible incident that nobody handled?
 4. **Route relations.** Name the defining or testing pattern for each relation. For an alleged proxy, first test direct measurement; if a distinct indicator relation is needed and no rule supplies it, return A.6.RCD `missing-governor`.
 5. **Recover local wording.** Cite the source, edition, and scheme; add an F.17 cell only when the receiving use needs a stable local-meaning address.
@@ -349,7 +349,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 
 ### F.16:18 - Closing distillation
 
-> A useful worked example lets the reader follow an argument chosen for their question. Show what makes the case informative, how its premises warrant the result and what the reader must choose again when using the method elsewhere. Cells and tables are optional reading aids. They never replace the values, relations, evidence, or judgement that make the example true.
+> A useful worked example lets the reader follow an argument chosen for their question. Show what makes the case informative, how its premises warrant the result and what the reader must choose again when using the method elsewhere. Cells and tables are optional reading aids. Give the values, relations, evidence and judgement that warrant the conclusion.
 
 ### F.16:End
 

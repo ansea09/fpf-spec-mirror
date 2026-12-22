@@ -6,12 +6,12 @@ section_id: "F.11:12"
 section_title: "Reasoning with the four questions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__013_reasoning-with-the-four-questions.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:12 — Reasoning with the four questions"
-line_start: 136359
-line_end: 136371
+line_start: 136378
+line_end: 136390
 dependencies:
   - "A.13"
   - "A.15"

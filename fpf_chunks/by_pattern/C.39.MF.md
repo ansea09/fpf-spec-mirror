@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MF.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
-line_start: 92054
-line_end: 92231
+line_start: 91968
+line_end: 92145
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -135,7 +135,7 @@ The schedule puts the planned signature after integration. If integration requir
 
 The release team can now investigate the Method relation that affects integration. If a later commission asks whether these contributions could form one whole Method, that proposed whole can itself become the design subject. Its constitution and adequacy then have to be established.
 
-Reopen to a test-capability focus if two of the next three comparable delays occur while required evidence is complete and the rig is unavailable.
+The team agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable.
 
 ### C.39.MF:6 - Bias-Annotation
 

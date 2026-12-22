@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.1.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
-line_start: 74489
-line_end: 75322
+line_start: 74505
+line_end: 75336
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -112,7 +112,7 @@ G(U(x)) = V(F(x)).
 
 Compare the outcomes the question uses, whether numbers, states or paths. When the same representation serves before and after a state update, G is F. Inputs and outputs of different kinds can need different maps.
 
-Derive the equality from definitions or a preservation theorem over the claimed domain. Examples can expose an error. Exhaustion can prove the finite case if every permitted input is covered.
+Derive the equality from definitions or a preservation theorem over the claimed domain. One permitted input on which the results differ refutes exact transfer. Exhaustion can prove the finite case if every permitted input is covered.
 
 **Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
@@ -222,7 +222,7 @@ For example, suppose at least k items must pass. Of the h items inspected before
 
     min(n + 1, max(0, k − a)).
 
-For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. [A test that changes the items](https://fpf.tools/C.16.RM:4.3) can require more than two marks even for one fixed question. If some combinations are impossible, check the separating reports again.
+For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. Even one fixed question can require more than two marks when its answer depends on later successes. If the inspection itself [changes the items](https://fpf.tools/C.16.RM:4.3), derive the possible reports again. If some combinations are impossible, check the separating reports again.
 
 For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 
@@ -273,13 +273,11 @@ Distinguish defining a value on a merged class from changing the question. “Th
 
 ##### C.29.1:4.4.1 - Which groups should we count to test a later threshold?
 
-Which group totals let you judge later whether enough cases succeeded? List the cases covered by each question and the threshold it sets. Identifying a particular failure may require more.
+Which outcomes can share a counter? For release decisions start from the test programme. Which tests count towards each one, and how many passes will be enough? Identifying a particular failure may take more information.
 
-Fix a complete finite population and known group memberships. Each case succeeds or fails once in any combination. Before seeing outcomes, choose which groups to report. Each report counts successes. For every target group and its given threshold (one to the group size), we want the correct verdict from **every possible report**.
+Choose the counters before testing. The same method works for a fixed finite population with known memberships and one success or failure per case in any combination. Reports count passes and must support the promised verdicts whatever the results. Thresholds run from one up to the size of the target group.
 
-**If each case contributes to one group**, start with a single group. For each target, split each current group that straddles its boundary into members inside and outside. Each target is now a union of whole groups. Add their counts.
-
-Could you merge two groups separated this way? Pick two cases the merger would join across a target boundary. Set the other target cases one success short of the threshold. Let just one of the chosen pair succeed. Swap their outcomes. Every reported count stays fixed while the verdict changes. Every partition mixing such cases admits this swap. Cases left together face identical target questions.
+**Count each observation in just one pool.** Start with a single pool. Split it wherever a decision counts some tests but ignores others. Pool identical memberships and add the counts for the requested group. Why keep those boundaries? In [the exchange test](https://fpf.tools/C.16.IR:4.4.1), a pass inside contributes 1 and one outside contributes 0. With `k − 1` other passes inside, moving that pass across the boundary changes the verdict at `k`. For weighted thresholds a decisive sum can be unreachable.
 
 **When a case can contribute to several groups**, try counting successes directly for each target. This can save counters when many combinations of group memberships occur. Check again if someone later combines two targets.
 
@@ -666,7 +664,7 @@ The range of α makes each new temperature a convex combination of the old tempe
 
 The working question is whether the warmer body's modeled temperature is at most 60 °C after two intervals. Direct iteration is possible. A coordinate change can also expose which information the answer needs.
 
-Construct the coordinates:
+Add the two updates to cancel the heat exchange. Subtract them to isolate the temperature difference. Halve both combinations so their sum and difference recover the original temperatures.
 
 ~~~
 m = (T₁+T₂)/2
@@ -821,7 +819,7 @@ The working problem is reuse of mathematical consequences across accounts at a c
 |---|---|---|
 | Brendan Fong and David I. Spivak, *Seven Sketches in Compositionality* (consulted 2018 version), §3.3.2 and §2.5.3. Functors preserve identities and composition; the route constructions distinguish composition from choice among alternatives. [Primary text](https://arxiv.org/pdf/1803.05316). | Comparing corresponding operations is stronger than analogy by shared shape. A categorical formulation repays its setup when many objects and composable maps recur; a short elementary derivation can be cheaper for one reservation update. | **Adopt** preservation of the relevant operations. **Adapt** it as the two-order construction and route comparison in C.29.1:4.3 and C.29.1:5.2. Use categorical machinery when the objects and laws warrant it; this pattern does not require every working account to be presented as a category. |
 | Patrick Cousot, *Abstract Interpretation: From 0, 1, To ∞*, §2. Its abstract operations cover the possible concrete results represented by their inputs. [Author's text](https://pcousot.github.io/publications/CSV-2023-cousot.pdf). | Exact reconstruction retains more information; a sound abstraction can establish a property with less information but can leave a question undecided. Testing selected cases is cheaper in some settings but does not establish coverage of all permitted cases. | **Adopt** coverage as the reason a bounded abstract result supports a concrete conclusion. **Adapt** that reasoning to C.29.1:4.5's compatible cases and bounds. General abstract-domain construction and program-analysis algorithms remain in their mathematical and computational practice. |
-| A. Yu. Khrennikov, *Introduction to Quantum Information Theory* (in Russian) (2008), pp. 66–68. The passage constructs real numbers and a Hilbert space by completion. | Keeping only the starting domain avoids extra objects but can leave a needed limit unavailable. Completion retains an embedded copy of the starting domain and supplies those limits; returning a source result still requires its allowed form. | **Adapt** this explanatory contrast in C.29.1:5.4's rational-setting construction. The example and its parity argument are this pattern's worked synthesis. In physical modeling, relate the resulting mathematical quantities to the preparations and observations for which the model is used. |
+| A. Yu. Khrennikov, *Introduction to Quantum Information Theory* (in Russian) (2008), pp. 66–68. The passage constructs real numbers and a Hilbert space by completion. | Keeping only the starting domain avoids extra objects but can leave a needed limit unavailable. Completion retains an embedded copy of the starting domain and supplies those limits; returning a source result still requires its allowed form. | **Adapt** this explanatory contrast in C.29.1:5.4's rational-setting construction. The parity argument rules out an exact rational setting. In physical modeling, relate the resulting mathematical quantities to the preparations and observations for which the model is used. |
 | H. S. Witsenhausen, [*The zero-error side information problem and chromatic numbers*](https://ieeexplore.ieee.org/document/1055607/) (1976). N. Charpenay, M. Le Treust and A. Roumy, [*Side Information Design in Zero-Error Coding for Computing*](https://doi.org/10.3390/e26040338) (2024), Definition 4. | Reconstructing the entire source can take more distinctions than computing one answer. A report that distinguishes two inputs may remove the need to separate them in advance. | **Adapt** the graph construction in §4.4 to one finite observation and one report. Count distinct marks. Rates for blocks of observations and guarantees allowing error call for other bounds. |
 | H. Buhrman and R. de Wolf, [*Complexity Measures and Decision Tree Complexity*](https://homepages.cwi.nl/~rdewolf/publ/other/tcs.pdf), §1. R. Nowak, [*Generalized Binary Search*](https://nowak.ece.wisc.edu/gbs.pdf), §I. | Binary search can identify a threshold by halving. Other tests may isolate only one possibility per question. | **Adapt** deterministic tree depth in §4.4 to identifying the answer row. Count reliable tests in the worst case. The number of marks alone gives no matching time bound. |
 | J. Herzog and T. Hibi, [*Discrete Polymatroids*](https://arxiv.org/pdf/math/0307236#page=23), Theorem 8.3. D. Chakrabarty and Z. Huang, [*Recognizing Coverage Functions*](https://hub.hku.hk/bitstream/10722/217771/1/content.pdf#page=6), §3. | The rank counts examples hit by a set of features. Queries returning that count can recover the weights of occupied nonempty feature sets. | **Adapt** in §4.4.1.3. From yes or no answers about distinct choices, reserve the complement and split one occupied group at a time. Known n also gives the count with no features. Count binary answers separately from numerical queries. |
@@ -837,7 +835,7 @@ The working problem is reuse of mathematical consequences across accounts at a c
 | A. Constantinescu, D. Ghinea, R. Wattenhofer and F. Westermann, [*Convex Consensus with Asynchronous Fallback*](https://drops.dagstuhl.de/storage/00lipics/lipics-vol319-disc2024/LIPIcs.DISC.2024.15/LIPIcs.DISC.2024.15.pdf#page=6), §§2–3. S. Javdani et al., [*Near Optimal Bayesian Active Learning for Decision Making*](https://proceedings.mlr.press/v33/javdani14.html), pp. 431–434. | A minimal family with empty intersection gives a witness against one common choice. Overlapping decision regions explain why identifying the case can require more tests than deciding how to act. | **Adapt** these arguments in §4.4.3. One recipient acts on one batch. The counts for permitted recommendations and the effect of advance notice follow from the assumptions there. The distributed agreement protocol and the Bayesian cost comparison have different objectives. |
 | X. Rival and L. Mauborgne, [*The Trace Partitioning Abstract Domain*](https://www.di.ens.fr/~rival/papers/toplas07.pdf#page=16), §4. A. Gyárfás, [*Combinatorics of Intervals*](https://citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6), Theorem 2.1 (Gallai). | Keeping cases separate before computing bounds can preserve a conclusion lost by merging. A full account for every case may cost more than the decision needs. | **Adapt** the separation of traces to reports about the same cases. **Use** the interval transversal theorem for the minimum in §4.5.1. The derivation of the intervals relies on the additive limit and the specified report form. |
 
-The pattern's synthesis is the practitioner sequence connecting these obligations to the intended answer: construct the map, compare operations and availability, establish independence or coverage, and return the consequence. The reservation, route, thermal and rational-setting constructions derive their claims from their stated premises. The cited sources supply reusable mathematical lines, not evidence that a physical or organizational application satisfies those premises.
+Connect these obligations to the intended answer. Construct the map, compare operations and availability, establish independence or coverage, and return the consequence. The reservation, route, thermal and rational-setting constructions derive their claims from their stated premises. The cited sources supply reusable mathematical lines, not evidence that a physical or organizational application satisfies those premises.
 
 A direct proof in the original account remains an alternative. Prefer it when it is simpler than establishing and maintaining a transfer. Reconsider a chosen summary when a new query needs a distinction it omits, when composition introduces a new condition, or when a tighter justified bound changes the decision. Reopen the mathematical work affected by that change.
 

@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 125801
-line_end: 126354
+line_start: 125811
+line_end: 126364
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -181,7 +181,7 @@ Check these connected uses:
 * **Performable guidance:** use the supplied account to obtain the result the practitioner needs. Identify the choices and intermediate results on which it depends, how to continue, and how to judge use of the method. A direct construction can supply these grounds. Work through a case when its conditions make a material choice, consequence or failure visible. Examine other conditions when the claimed use reaches beyond what the evidence covers.
 * **Subject and reader:** a short account of the primary EntityOfConcern, relation or claim record and any minimal modeling lens needed by typed declaration content. Give early technical terms nearby plain glosses. When several reader situations are served, state the primary working reader, concern and viewpoint.
 * **Recognition and assurance:** put first-use guidance before the declaration, modeling and review/check material needed for assurance. Keep its scope consistent with the recognition claim.
-* **Grounding and breadth.** Connect explanatory SoTA rows to the working decisions they inform. Locate the grounds for the claimed range, including a general argument made within one example. Use materially different recognition situations when the intended readers must recognize a use under differences the available cases leave unresolved. F.16 supplies a compact worked-example format.
+* **Grounding and breadth.** Connect explanatory SoTA rows to the working decisions they inform. Under [E.7 §4.1](https://fpf.tools/E.7:4.1) distinguish the step an illustration helps a reader understand from the argument that warrants it. Recover the latter across the claimed range, even when developed inside one example. Use materially different recognition situations when the intended readers must recognize a use under differences the available cases leave unresolved. F.16 supplies a compact worked-example format.
 
 Use C.39.GA when an explanation gives a sound answer for a narrower case or class and promises a more general method. Locate the first inference the recipient would have to supply, restore its grounds and check the conclusions that use it at the promised reach. An argument developed within one example can suffice. E.21 supplies scope and case-coverage coordinates when the decision needs a quality value.
 When admission or refresh includes precise-language repair, apply `CC-E19-7a`. It preserves practical guidance and the Plain/Tech relation under `E.2` `P-2` and `E.12`, with formal identity and dated-Work checks only under the conditions stated there. `F.19` governs the whole-span repair; `E.10` supplies compact cues and FPF routing.
@@ -560,7 +560,7 @@ A missing candidate-only decision or basis is `absent or insufficient`; it never
 3. an executable proposed move;
 4. what that move establishes and how the developed Solution enables the reader to reach the result promised for the reviewed use.
 
-Read the connected treatment from the practitioner's original question. Where the intended use spans kinds of holon, composition scales or levels of model abstraction, follow the relations that the conclusion requires. Can the reader recognize which conditions matter from the situation and use the stated grounds when those conditions change? An opening, example or interim finding can settle all of a narrow use. For a broader use, identify the passage that develops the rest of the work or the contribution the author still owes.
+Read the connected treatment from the practitioner's original question. Where the intended use spans kinds of holon, composition scales or levels of model abstraction, follow the relations that the conclusion requires. Can the reader recognize which conditions matter from the situation and use the stated grounds when those conditions change? For a narrow question the reasons given at the outset or in a worked passage may already settle it. For a broader use, identify the passage that develops the rest of the work or the contribution the author still owes.
 
 **When the Solution uses a boundary or guard.** Judge each guard for which independent local evidence makes the exact rival reading plausible to the intended reader and whose presence changes action. Check whether any remaining guard merely supplies the outline that the positive Solution should state directly. Refine this question by boundary whenever boundaries can pass, fail, or route independently. This guard check leaves the rule-defined extension comparison above intact.
 

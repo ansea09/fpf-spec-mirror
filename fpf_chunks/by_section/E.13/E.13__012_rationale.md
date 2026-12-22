@@ -6,12 +6,12 @@ section_id: "E.13:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__012_rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:9 — Rationale"
-line_start: 117513
-line_end: 117518
+line_start: 117523
+line_end: 117528
 dependencies:
   - "A.10"
   - "A.21"
@@ -42,5 +42,5 @@ keywords:
 
 FPF needs measurement, evaluation, assurance, and release checks as instruments for pursuing practical value. `E.13` keeps the visible instrument attached to the intended value and asks whether the value survives optimization pressure.
 
-To repair a Goodhart-style failure, restore the relation among the intended value, the proxy, its use, the protected qualities, and a small case that shows the value. Adding another large audit cannot by itself restore that relation.
+To repair a Goodhart-style failure, restore the relation among the intended value, the proxy, its use, the protected qualities, and the grounds for the expected benefit or the evidence of improvement in use. Adding another large audit cannot by itself restore that relation.
 

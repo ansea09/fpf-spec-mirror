@@ -6,12 +6,12 @@ section_id: "F.2:14"
 section_title: "Migration notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__015_migration-notes.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:14 — Migration notes"
-line_start: 132949
-line_end: 132957
+line_start: 132968
+line_end: 132976
 dependencies:
   - "A.11"
   - "A.7"

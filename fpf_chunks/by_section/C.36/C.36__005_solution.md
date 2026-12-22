@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 87900
-line_end: 88111
+line_start: 87861
+line_end: 88070
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,34 +61,32 @@ keywords:
 
 ### C.36:4 - Solution
 
-**What will the next participants be able to do, change and pass on?** A practice can become more common because more participants encounter it, because they favour it over alternatives or because they repeatedly turn different examples into much the same way of working. Each explanation suggests a different intervention. To tell them apart, follow what the participants could draw on, what they made of it, what they used and what became available to others as a result.
+**What can successors do, change and pass on?** What must persist and what may vary? Who can renew the permissions, capabilities, material and help in time? Where the practice requires the same participants, follow them.
 
-State which variants and cultural relations the evidence supports, for which population and period. Give the decision or the explanation the project needs and identify any uncertainty that could change it. Use the more detailed tests below where the claim calls for them.
+**What had to vary?** Fix the step and help available. Would one answer always work? With a complete finite list take a remaining answer and seek an occasion that defeats it. Strike out every answer that fails there (C.39 §4.3.5). If none remain but each occasion admits an answer, success throughout requires variation. A fixed procedure can supply it. If one occasion defeats them all, information alone cannot help. An interrupted search can leave the question open.
 
-An admitted System may perform dated Work, and that Work may enact a Method. Work and Method families may organize comparison. Variants may be preserved, transmitted, selected, suppressed, or refreshed through canon or memory epistemes, recognition and selection relations, mediation systems or architectures, measurement or visibility relations, and publication forms.
+**Who chose?** *Who could vary the answer? → What did they know while the choice was open? → What had someone settled for them? → Who could change the choice next time?*
 
+Answers may follow changing recommendations. Keep help that belongs to the practice. To see who can choose, let participants decide before advice arrives. If it alone supplied their grounds, find another source. Even the exercise can suggest a method. For learning compare earlier and later capability under comparable conditions.
 
-These are separate facts. For a particular occurrence asserted as `U.Work`, recover each performer through A.13 and let A.15.1 independently admit the Work. Add assignment refs and F.6 when precise assignment-bound attribution is represented; this does not make the A.13 assignment basis optional for actual Work. Keep families, assignments, Methods, epistemes, and selected structures distinct from the performers and Work.
+**Where does a variant gain ground?** Specify population, occasions and period. What can vary within one Method (A.3.1:4.7)? Trace what recipients acquired, retained or used. Shared origins and independent invention can look alike. Identify the first inventor only when it matters.
 
-Cultural-evolution engineering proposes or performs a deliberate change to one or more of these relations. Proposal, performed Work, actual transformation, measured effect, responsibility, authority, selected structure, and publication are different claims. Assert each as obtaining only when its own predicate is satisfied.
+* **Exposure.** Who chose the examples and who saw them? One teacher reaching more learners can change the mix while each teacher keeps showing the same examples.
+* **Reconstruction.** What did the learner take from each source? What did a colleague or tool supply or change (C.36.MC:4.5–4.6)? Learners may repeatedly devise a variant seldom shown. How? Is it worth keeping?
+* **Selection.** For comparable tasks, which variants could participants use? Who assigned the work or supplied a default? To infer preference, find who could choose otherwise. Did the mix of tasks change?
+* **Transmission.** Which performances become examples? Selection changes what others can learn. Reconstruction changes what they can select. Could successors recover a missing variant (C.36.RP:4.3–4.6)?
 
-Ask what would count as the change for the decision at hand. A decision to adopt a method may already be enough to schedule its introduction. A first execution can settle whether someone used it on that occasion. To entrust another group with the work, establish what the recipients can do with the tools, instruction and help they will actually have. If the practice includes an adviser or a shared tool, successful use with that support can meet the commission. A claim about performing without that help calls for evidence under the changed condition.
+**What comparison does this practice exclude?** *What did we learn to reproduce? → Which earlier choice made it possible? → What else did that choice settle? → Where can we vary one feature alone? → How can we obtain that comparison? → What should we now produce, select and pass on?*
 
-For continuation through a change of participants, identify the operation or result that must persist and the variation the receiving use allows. Work through the occasions for which the practice is to remain possible. Check which permissions, capabilities and material the successors can use, which must be renewed, and whether earlier work leaves them available in time. The same participants need to remain involved only if that is part of the claim or a necessary condition. To report past continuation, establish the occurrences and links that the stated criterion requires.
+Borrow a way to vary one contribution. Compare accounts (A.6.3.RT.OE §4.1.1). If they presuppose different achievements, revisit the synthesis ([C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices)).
 
-To trace transmission, identify what was to pass from the source to the recipient and what would establish the outcome in question. A receiving archive can confirm delivery of an amended part before an ensemble plays it. For a claim about a practice, establish the distinction or operation acquired, retained or put to use as the claim requires. Decide what may vary while it remains that practice. Link the relevant outcome to the claimed source. One documented handoff can settle a question about receipt. Similar performances can also arise from separate invention or a common third source. The evidence may identify an immediate teacher, peer or publication while leaving the first inventor unknown. Seek that earlier history when the question depends on it.
+A class records pitch changes in semitones. Who supplied the starting pitch? Vary it within range while keeping the steps. Then vary the tune while keeping the start. What can singers now discern (variation theory, §11)? One version per sequence of steps precludes the first contrast in that collection (C.40 §4.2). A teacher can create it by transposing.
 
-To explain how a practice arose from contributions selected and transmitted by different groups, trace when and how those contributions reached the same work and what determined which were used. Who could choose among the variants? A specialist might have assigned work to others, or only one variant might have remained available. Where learning to choose is part of the explanation, establish who acquired that ability and how. That explanation may settle the inquiry. If the inquiry also reveals an achievement missing from the available methods, [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) uses it to reopen the subject of a synthesis. Ask what a practitioner can now derive and which variants an intervention would make available for later use.
+Who still needs to find the starting pitch? A teacher might sound it. Remove that cue and habit may supply the customary pitch. Remove the cue and change the intended start. What else would suffice (C.40.OD §4.9)?
 
-**Where does one variant gain ground over another?** Start with the population change you want to explain. Whose work is counted, on what occasions, over which period? Trace a difference between the ways of working that matters to the result. Decide which changes would still count as instances of the same Method (A.3.1:4.7). When a variant combines contributions, trace the source of each. A group can acquire the same operation through several routes.
+Who noticed the difference, who devised the comparison and who could produce it? Trace the choice while open (A.15.11 §4.3). Did learners invent the move, learn it or devise it together? Show how you noticed the choice of starting pitch. Let them find another dependence before you choose examples. Revisit when access or participants change.
 
-* **Which variants reached whom?** Compare what different contributors could supply with what participants actually encountered. Who decided what to show? A few contributors may supply most of the examples. When contributors who favour a variant gain a larger audience, its share of what participants see can rise even if each contributor keeps offering the same mix.
-* **What did recipients reproduce or change?** Compare what the recipient encountered with what they took from that source. What did they use or pass on? What did a colleague or a tool supply, omit or change (C.36.MC:4.5–4.6)? A recurring alteration during reconstruction can make one variant common even when its sources rarely supply it. Find where the alteration occurs. It may be an improvement worth keeping.
-* **Where was there a choice?** Compare uses on occasions that called for the same result. Which alternatives could each participant actually use then? Who assigned the work? Who supplied a default, and who could choose another method? If assignments change, ask how often the occasion for each variant arose. To investigate preference, look for decisions where the alternatives were genuinely available to the chooser.
-
-**Follow the result into the next round.** Which performances become demonstrations, who can learn from them and who can still introduce a different variant? Selection can change the material participants learn from. What learners change in reconstructing a practice can change what selectors will have to choose from. Where a tool, colleague or archive can restore an unused variant, check how a successor can obtain it in time (C.36.RP:4.3–4.6).
-
-**Who acquired the ability to change the practice?** Start with a modification the recipient can make with the stated help. What could that recipient do before? Trace what each contributor supplied, what the recipient reconstructed and where their work met. A recipient can derive a change from someone else's explanation, discover it independently or need collaborators to make it. A count of demonstrations leaves these routes open. Check the recipient's own explanation when the work calls for one. Reconsider the account when participants or access change.
+**Which comparison next?** Link versions shown equal on one feature. If disconnected groups can differ, compare across them directly or through a reference. A disagreement settles it. Each confirmation joins two groups. Connecting $k>0$ groups takes $k−1$ such links if available. Count singletons and any added reference. Can participants make them (C.36.RP §4.6)? Matching pitch then matching rhythm establishes neither throughout. Even on one feature, approximate agreement may fail to carry.
 
 For a population comparison, weight each source by its share in the later practice when that share has grounds. Ask how much the population average would move by that reweighting alone. Compare this with what the recipients actually achieved on the same basis (C.40 §4.2.5). A group can supply most of the demonstrations and contribute little to the practices participants adopt. If one participant supplies a variation and another makes it recognizable, preserve both contributions and their connection. A division of credit may be unavailable even when the joint dependence is clear.
 
@@ -104,31 +102,31 @@ Trace the same work twice. First follow what each participant picked up, from wh
 
 A participant may have learned to follow a partner’s lead. Someone who knows a convention may also have to remember to signal it. Reconstruct what they had agreed before judging their interpretation. To check whether they remember to signal during other work, observe the occasion before asking them to recall the agreement. The question itself could remind them ([A.15.8:4.2.1](https://fpf.tools/A.15.8:4.2.1)).
 
-To rely on a convention after a replacement, find out how a newcomer can acquire it, recognize the occasion and act in time. Who will still be able to demonstrate, correct and renew it? If only one team will continue doing the same work with the same support, its established performance may already settle that choice.
+Can newcomers learn, signal and renew the convention in time (C.36.RP §4.6)? For an unchanged team with continuing support, established performance may suffice.
 
-For a claim about a group, specify the unit, period and criterion for use. Count plays as play events. For a count of people or teams, establish how many distinct recipients or users meet the criterion. If estimating a proportion from a sample, explain how the observations represent the population and how much uncertainty matters to the decision. Date the work as well as the arrival of its evidence. A growing file of confirmations may document earlier uses. When a network expands, the number of users can rise while the proportion using the method stays the same. For a claim about continuing members, compare their opportunity and use across the periods. Linked records can establish individual histories. Counts and known entries or departures can also settle a question about the group. If seven ensembles in all were eligible across two seasons and five distinct ensembles performed in each, at least three performed in both. A claim about one named ensemble, or about who transmitted the practice to whom, needs evidence of that particular connection.
+**How did the combination arise?** Trace where contributions met and who learnt to choose among them. One tradition might preserve unexplained cases. Did they reach people who could invent rival explanations? Did an explanation change what others collected? An author can devise the connection or recognise and teach what collaborators already do. A wider audience alone leaves that history open.
 
-For a target stated as a minimum, count the confirmed qualifying cases. Reaching the minimum settles that criterion. To decide whether it has been missed, include unreported cases that could have qualified during the period. For a deadline still ahead, include uses that could still take place. If even an upper bound falls short, the target is out of reach. Where several groups need the same remaining teacher or session, check which uses can take place together before promising the target can still be met. If the evidence settles neither outcome, report the confirmed count and what could change the decision.
+**What did we select? What did we select for?** A feature can spread with another (§4.2). What else do all our examples have in common? A newcomer might learn to select for that very feature. Which change would first make the two rules disagree?
 
-A causal claim about an intervention needs grounds that distinguish its effect from other changes that would produce the same observations. Use C.28 for that inference. A project with the authority and a sufficient practical reason can decide its own next action while a claim about the wider population remains open.
+Suppose an ensemble admits only rotations of the rhythm in C.36.RP §5.2. Every rotation also fits “any three onsets in eight pulses”. No number of accepted rotations separates the rules. Allow one onset to move independently. In the rotation `0,2,5` move 5 to 4. Clap both. The cyclic gaps change from `2,3,3` to `2,2,4`. Rotation preserves the gaps up to cyclic shift.
 
-When the question is how the practice may develop, retain credible hypotheses whose differences could change the continuation, forecast, or warranted use. State the uncertainty that matters; a fixed number of hypotheses is not a completion condition. Use `B.5` and `B.5.2` for a needed hypothesis account and its consequences. A bounded forecast or continuation may be complete on the available basis while a stronger explanation remains unresolved.
+Which rule do players use? Give each the same changed phrase with its onsets marked. Ask whether to admit it and why. Only the broader rule admits it. To test whether players can hear the change, compare performances without the marks. To infer a change in criteria, establish the earlier choice on comparable grounds. To teach the distinction, keep the rejected phrase and let learners invent another test.
 
-Select a new observation or intervention when its attainable result can improve that use enough to warrant its whole cost, delay, participant burden, and displaced work. Include the effort of designing and describing a proposed study, before treating it as an available option.
+**How widespread is the practice?** Specify who counts as a user and when. Count plays as events. Count distinct recipients for reach and distinct users for uptake. Date both use and confirmation. For a sample justify representation and report uncertainty relevant to the decision. Growth alone may raise the count without raising the proportion. Compare opportunity and use among continuing members.
 
-Use `C.11.DUA` when that connection between a demanded inquiry and its receiving value needs recovery, and `C.11` when a named deciding System and an already formed bounded choice exist.
+Five ensembles each season from the same seven give at least three in common across two seasons. Counts with entries and departures may suffice. For a named ensemble or a path of transmission trace the links.
 
-Use the DPF or field Method that governs the selected inquiry to design and perform it; C.36 is not a general research-budget method. An unavailable or unhelpful probe withholds only the claim that needs it, not an independently supported current account.
+Confirmed uses can meet a minimum. To rule it out, show that even including unreported and still possible uses we must fall short. Can the uses we promise take place together with one shared teacher or session? Where undecided, report the confirmed count and what could change the answer.
 
-Use `A.3.3` when the claim states a state space and transition law, `C.28` when the current use relies on a causal claim, and `A.15.7` for the next action during ongoing Work. Use `A.10`, `C.16`, and `C.27` for the evidence, measurement, and time questions that arise.
+**Should we investigate further?** Those empowered to act locally may have enough grounds to do so. A forecast may suffice while the explanation remains open. Keep plausible alternatives that could change the action, forecast or use, with the uncertainty that matters (B.5, B.5.2). For a state space and transition law use A.3.3. For causal claims distinguish rival causes (C.28). Take evidence to A.10, measurement to C.16 and time to C.27.
 
-Use only the smallest form the task needs:
+What attainable finding could justify the cost of inquiry, including design, description, delay, burdens and displaced work (C.11.DUA)? For a deciding System with a bounded choice use C.11. For the next action during Work use A.15.7. Design and conduct the inquiry by the relevant field Method or DPF. An unavailable or unhelpful inquiry leaves independently supported claims intact.
 
-- `CulturalEvolutionCaseCard@Context` keeps a multi-relation case together;
-- `StyleTraditionTermBridgeTable@Context` keeps a familiar local label connected to the recovered FPF value or relation;
-- `CulturalEvolutionInterventionCard@Project` retains an intervention when proposal, Work, effect, or later comparison needs explicit identity.
+Use the smallest form needed to keep existing FPF meanings together.
 
-These forms assemble existing FPF values; cultural labels retain the object or relation meaning recovered for this use.
+- `CulturalEvolutionCaseCard@Context` connects several relations.
+- `StyleTraditionTermBridgeTable@Context` connects local labels to those meanings.
+- `CulturalEvolutionInterventionCard@Project` identifies a proposal, Work or effect for use or later comparison.
 
 #### C.36:4.1 - Style And Tradition Term Bridge
 
@@ -157,23 +155,27 @@ A stylistic similarity alone does not establish that an audience recognizes or l
 
 #### C.36:4.2 - Intervention Card
 
-Work back from the change sought in the practice. Who would have to do what differently? Trace what participants can select, teach, adapt, use or retain. If they already receive it, establish what could change its use. Choose a relation the project can influence and explain how the change could reach the intended work. When the change depends on several contributions, explain how their arrangement and conditions can produce the required result together. Where one participant receives another’s contribution, trace what was preserved, changed or combined. Independent choices can also produce a common pattern under shared conditions. Identity of a variant matters where the claim requires it. An existing arrangement can already support the intended use.
+Who would do what differently? Could access or presentation change what participants try? Which relation could you alter? Why might someone still decline?
 
-For a proposed change, follow its consequences in both directions. If the selection rule favours one method, what would still prevent another method from being tried if the rule changed? If you make a second method available, who can choose it, and how would the result of trying it affect what is offered next time? Compare the resulting work and the repertoire it leaves with those under the present arrangement. If preserving an alternative matters, identify who can sustain it and what doing so will cost. A useful repair can be as small as giving the next person who has to choose access to the contributor who knows when the alternative works.
+**Which examples should we pass on?** A review explains when to seek new sources (C.39.SMS §5.1). Will the next author explain that choice?
 
-If a change makes a new combination of participants possible, carry the proposed arrangement back to the joint practice in §4. Does the work still provide occasions to learn how the parts fit? A coordinator who always makes the match can secure today’s result while removing those occasions. This matters if others will later take over the choice.
+Each author gets one randomly assigned example and reviews new material. With probability `x` the example explains the choice. Authors explain it with probability `a` after such an example and `b` otherwise. The overall probability is `xa + (1−x)b`. At fixed rates, changing `x` to `x′` changes it by `(x′−x)(a−b)`. Increasing `x` raises that probability exactly when `a > b`.
 
-Use an intervention card when the project needs to identify a proposed or performed intervention later. State the action, the relation expected to change and what would warrant continuing, revising or stopping. For example, a festival might offer earlier jury feedback so instructors can use it in the next syllabus revision. An approved syllabus revision establishes which change the editor adopted. A draft produced from the feedback establishes what the proposed text says. To report adoption, identify the editorial action or the rule that put the revision into effect. To establish that classes used the selected variants, examine the teaching and work of those classes. To attribute a difference in use to earlier feedback, examine what else changed and what grounds the comparison. Use A.15.2 for the plan and A.3.4 for a claimed actual change.
+**Within a generation** take `x` as the share of one style and `a,b` as the fixed frequencies of a second feature within it and outside it. That feature can spread even if only style affects selection.
 
-Keep proposal and performance separate. The full card below is an assurance expansion, not a first-use form.
+**Across generations** keep the shares of explanations among examples and new reviews fixed. Vary the pairing. At `x = ½` both repetition (`a=1, b=0`) and reversal (`a=0, b=1`) give probability ½. Now increase `x` with each pair of rates fixed. The effects are opposite. Link each review to its assigned example. Where both kinds occur, estimate `a,b` separately by the proportions explaining the choice. Is the direction clear within the uncertainty? Self-selection leaves the effect open (C.28).
 
-Open its Work, assignment, transformation, effect, architecture, and publication fields only when those identities matter. `AffectedMediationSystemOrArchitectureRefs` names actual mediating Systems or architectures only. Publication refs name only the objects needed by the intervention; omit them otherwise. Actual access, reliance, use, and Work stay outside this field unless separately at issue.
+Authors may explain the choice while a specialist does the searching. To study independent action, vary whether new sources are needed. With comparable access, observe before prompting who decides to seek them and who does it. Estimate the two rates again for that outcome (E.23.CDI §4.2.2).
 
-When the account identifies a particular intervention as `U.Work`, establish the A.13 basis for each claimed performer and admit the occurrence under A.15.1. An assertion of precise assignment-bound attribution also requires the relevant assignment and F.6 grounds. For a report on how many classes received an intervention, delivery evidence covering the relevant classes may suffice while individual operators remain unidentified. To report use in those classes, establish use at the claimed scale.
+For explanations, draw each next example uniformly from the new reviews. While the original rates suffice (A.3.3), each step multiplies the difference between two expected shares by `a−b`. For `|a−b| < 1` the initial effect fades even if the practice stays common. Can examples change what authors learn to ask (C.40.OD §4.9)? Compare responses to one question and across the questions they choose.
 
-Add actual change and a Work-to-change relation only when each independently obtains. An effect can obtain without manufacturing a performer, assignment, or Work.
+No mix exceeds the better rate. In evolutionary search with one parent per offspring compare the frequencies of a trait among offspring of parents with and without it. Observe them before selection (C.40 §4.2.5). To exceed the bound change a rate, perhaps through the variation operator or how authors learn.
 
-Recover unresolved claim-bearing *role* wording through E.10.ROLE; a local system-role kind and classification judgment remain independently optional.
+Compare work and repertoires with and without the change. Who can sustain it, at what cost? Distinguish shared conditions from collaboration (§4). A coordinator choosing partners can deprive participants of chances to learn how. Let successors try with grounds and feedback.
+
+Use the card for later comparison. Record the action, the relation to change and grounds to continue, revise or stop. For a plan use A.15.2. For an intervention performed apply §1.4. To count classes using the method, check what they did. Reaching a class can leave individual users unidentified.
+
+Recover unresolved claim-bearing *role* wording through E.10.ROLE. A local system-role kind and classification judgment remain independently optional. `AffectedMediationSystemOrArchitectureRefs` names actual mediating Systems or architectures only. For publication apply the distinction following the first card (§1.3). Use only the fields needed.
 
 ```text
 CulturalEvolutionInterventionCard@Project:
@@ -212,21 +214,17 @@ CulturalEvolutionInterventionCard@Project:
 
 When the card is used in a project, `ProjectWorkOccurrenceRef` identifies the composite `U.Work`, and `InterventionCardProjectUseRelationRef` identifies the relation by which that Work uses the card. The suffix or either reference alone establishes no project locality. The proposed intervention, card, and project Work remain separate.
 
-Use the expanded identity fields only when a later claim or comparison needs them. For performed intervention Work, recover each performer through A.13 and let `PerformedInterventionWorkRef` name an independently admitted A.15.1 `U.Work`. `PerformedInterventionWorkAttributionRefs`, assignment-species refs and assignment-occurrence refs are optional fields used for precise assignment-bound attribution through the same obtaining A.13 assignment. The assignment basis remains required for actual Work when those fields are omitted.
+A proposal omits Work and attribution fields. `PerformedInterventionWorkRef` names admitted Work (§1.4). For precise attribution, `PerformedInterventionWorkAttributionRefs` and the assignment fields refer to the same obtaining A.13 assignment. A local system-role kind and a classification judgment remain separately optional. Assignment establishes no classification, Work, capability, functioning, authority or responsibility.
 
-A proposal omits Work and attribution fields. A local system-role kind and classification judgment remain optional and separate. Assignment establishes no classification, Work, capability, functioning, authority, or responsibility.
-
-**Responsibility and change.** A positive responsibility claim needs an admitted domain predicate through `TargetedRelation` or `EffectClaimOrRelationRefs`; otherwise return A.6.RCD's `missing-governor`. `ActualTransformationRefs` may cite only changes independently identified under A.3.4.
+**Responsibility and change.** A positive responsibility claim needs an admitted domain predicate through `TargetedRelation` or `EffectClaimOrRelationRefs`. Otherwise return A.6.RCD's `missing-governor`. `ActualTransformationRefs` may cite only changes independently identified under A.3.4.
 
 **Flow representation.** `TransformationFlowStructureRef` may cite an E.18 transformation-flow structure selected under A.22. Membership or adjacency in that structure proves neither actual change nor a Work-to-change link.
 
 **Work-to-change.** A positive link from intervention Work to an actual transformation or effect needs a direct predicate that obtains for those participants, an A.6.1 application binding when that declaration supplies the link, or an admitted A.6.RCD local claim. If none applies, return the reason-specific non-assertability result.
 
-**Effects and production.** A.15.PROD answers only its production-work, entity-inception, or completion question; it does not supply the Work-to-change link. An effect that does not require Work stays on its own relation. Observing a value alone does not prove the effect.
+**Effects and production.** A.15.PROD answers only its production-work, entity-inception, or completion question. It does not supply the Work-to-change link. An effect that does not require Work stays on its own relation. Observing a value alone does not prove the effect.
 
-The intervention card keeps the proposed intervention, targeted relation, and next applicable pattern together; it neither authorizes Work nor establishes that a targeted effect obtains.
-
-For planning and performance, use E.18.1 for P2W carry-through, A.15.2 for work planning, A.13 and A.15.1 for actual performers and independently admitted Work, and A.2.1/F.6 only when precise assignment-bound attribution is expressly consumed. Use A.3.4 for actual change. A.15.PROD may answer one production-work, entity-inception, or completion question; the Work-to-change link still uses the direct predicate, A.6.1 binding, A.6.RCD local claim, or non-assertability result above.
+Use E.18.1 for P2W carry-through. The card confers no authority and establishes no effect.
 
 For the next question, use:
 

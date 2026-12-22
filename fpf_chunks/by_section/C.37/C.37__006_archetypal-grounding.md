@@ -6,12 +6,12 @@ section_id: "C.37:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:5 — Archetypal Grounding"
-line_start: 88500
-line_end: 88530
+line_start: 88426
+line_end: 88456
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -65,5 +65,5 @@ If the direct release gate or permission pattern instead returns a negative resu
 
 The engineer can finish the current comparison by giving the planning rule, the estimates and the resulting choice. The source of the four-hour estimate matters even though the workflow diagram and the earlier work record have identifiable editions. Neither supplies that estimate.
 
-A later reviewer can use the estimates, their coverage, the budget rule then in force and the alternatives to reconstruct which proposals were eligible. To establish the decision that took effect, apply the operative rule if it settled the outcome, or recover the decision that its authorized holder made. To say the holder chose on the basis of these estimates, establish that they used them. They might have received an independent estimate with the same result. If the question concerns why MC7 was proposed, recover the earlier rework evidence used for that proposal and its comparability limit. One decision record can already contain the grounds needed for several of these questions.
+For the earlier **eligibility**, recover estimates and coverage, the rule then in force and the alternatives. For the **decision**, did the rule settle it? Otherwise recover the authorised choice. For its **grounds**, establish which estimates the holder used. An independent estimate could give the same answer. To explain the **proposal**, recover the earlier rework evidence and its comparability limit. One record can supply several of these answers.
 

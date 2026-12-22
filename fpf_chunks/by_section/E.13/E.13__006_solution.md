@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 117387
-line_end: 117463
+line_start: 117371
+line_end: 117473
 dependencies:
   - "A.10"
   - "A.21"
@@ -114,4 +114,30 @@ When the proxy has displaced the value, choose one or more of these repairs:
 - change the work or design where the proxy can improve while the intended value deteriorates, and assess what the change does to that value.
 - split the claim: one measure report, one value claim, one assurance or gate claim if needed;
 - suspend an unsupported claim, or state the consequence and conditions the available grounds already establish.
+
+##### E.13:4.5.1 - Can a rule based on these measures respect every required verdict?
+
+**Who can refuse a poor proposal?** Start from what approval promises and [whose interests set the limits](https://fpf.tools/D.4:2.1). Follow work that deserves approval to the point where an assessor can stop it. What is actually visible there? Which changes should preserve that approval? A higher reading can be worse above a limit. Try to find a proposal that breaks the promise yet looks as good to every assessor. Each may be comparing it with a different success.
+
+**Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
+
+Mark the lines that must pass. Follow what those approvals commit the assessors to ([closure under joint implications](https://fpf.tools/C.39.SMS:4.4)). Here a case is one line in the review.
+
+* A marked case requires approval of each of its local reports. The same report at the same check always gets the same verdict.
+* Mark every local improvement under which approval must persist. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.
+* When all its local reports have marks, mark the case. **Different passes can force those approvals together.**
+
+Repeat these steps until no new marks appear.
+
+Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. An obligation to pass *some* alternative requires choosing one and following the consequences. Other choices can branch again.
+
+**When only local improvements apply**, take fixed comparisons on each measure that include equality and are transitive. The following three results use this restriction.
+
+**One decision on ordered measures.** Even on continuous scales, pass exactly those reports at least as good on every measure as **one and the same** required pass report. Every rule must include them, and transitivity keeps them closed under improvement. This is the [dominance principle in decision analysis](https://www.cs.put.poznan.pl/jstefanowski/pub/dominance.pdf) applied to the required verdicts. If a required refusal looks that good, no weights respecting those directions will help. Even without a conflict, [a single weighted sum can fail](https://fpf.tools/Library.Reference:1.1.10).
+
+**Who needs which measures?** Compare each forbidden joint report with each compulsory one. List the measures where the former falls short or is incomparable. One check can separate the verdicts exactly when it retains a measure from each list. For separate checks on subsets of the same measures, each forbidden report needs **one check** seeing a measure from **every** list for that report. Only then is its local report unmarked there. Another check may stop another report. With equality alone this yields [selection by distinguishable inputs](https://fpf.tools/C.40:4.2.1). If choices affect which reports can occur, [derive the lists again](https://fpf.tools/B.5.RR:4.3.1).
+
+**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. To admit some case where none is prescribed, start from a clear pair that can occur. Without one no case can pass.
+
+**When improvement of the work also binds**, a new approval can force a different report through. Close again under **all** the implications after adding a proposed pass or changing what a check sees. Reject an extension that forces a forbidden case. Compare alternative extensions where the choice is open.
 

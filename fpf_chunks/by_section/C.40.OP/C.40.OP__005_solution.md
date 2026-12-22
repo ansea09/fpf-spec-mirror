@@ -6,12 +6,12 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 97207
-line_end: 97322
+line_start: 97184
+line_end: 97308
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -38,7 +38,7 @@ For each retained opportunity, keep its contribution and support configuration, 
 
 Distinguish preserving an account from preserving an obtainable option. Saving a direction in a note does not reserve a provider, renew data rights, maintain a skill, or keep equipment ready. If retention needs resources or continuing Work, identify that burden and the authority or arrangement. Without it, retain a conditional possibility or description, not a claim that the option remains available.
 
-An ordinary two-sentence account is enough:
+When the grounds, costs and authority are understood, a reminder may suffice.
 
 > Keep the permitted manual-review route as the current reference and the retrieval-assisted route as conditional on representative data use and evaluation. Revisit the second when those results arrive or at the end of the ninety-day inquiry; saving its description reserves no data, supplier time, or implementation budget.
 
@@ -84,37 +84,46 @@ Stop expanding the account when the next missing result belongs to a holder prac
 
 ##### C.40.OP:4.4.1 - Which alternatives will we need if a service becomes unavailable?
 
-Suppose you must decide now which ways of doing a job to keep available. You will choose one of them later. Can you drop some and still do as well in each case as you could with the full list?
+**Could we still choose the right substitute?** Start with a service you might lose. Trace how a request would reach an alternative and how the provider would know to switch. Suppose a failed booking service also takes its status display offline. Can one provider honour the booking whether or not it went through? If the answer depends on acceptance, arrange an independent receipt or give the substitute a way to check before committing.
 
-**Recover the choice the list must preserve.** What changes must you handle? Which ways could you actually use in each case? Apply the same requirements to all of them (C.38 §4.1). You may need any way that meets a deadline, a least-cost way in each case or every way tied for least cost. These promises can justify different lists. Include the unchanged case when it remains possible.
+**Build the service plan.** Rehearse the disruptions, including normal service where possible. Put them in rows. Mark the alternatives that [can complete the promised job](https://fpf.tools/Library.Reference:1.1.7) with the available authority, time and budget (C.38 §4.1). Include upkeep. For simultaneous requests mark plans that meet them together. Does the customer need service, the cheapest service or the names of all the cheapest providers?
 
-**Which ways must I keep?** In a finite table give each case a row. Mark every way that meets the promise there. An empty row defeats even the full list. To report all winners keep every winner’s identity (C.18 §4.4). To offer one way per distinguishable case, cover each row at least once. One way may cover many rows. Check the whole shortlist. Two tied ways may each be dispensable but losing both can empty a row.
+**Try the proposed withdrawal.** Cross out disabled plans. Place matching notices side by side, including silence. The dispatcher needs a plan for that notice that works on all those rows. It can include [a check on arrival](https://fpf.tools/C.39:4.3.4.1) if there is still time to act on it. To report all winners, the names must also agree (C.18 §4.4). Losing a notice can join rows just as losing a service erases their last shared plan.
 
-**What will I know when I choose?** Group cases still indistinguishable at decision time. Without further inquiry, assign each group one retained way marked in **all** its rows. To name all winners instead, their sets must agree throughout the group. If even the full list fails, seek a timely observation, a new way for the group or a later decision (C.39 §4.3.4). Can you serve overlapping jobs together? Check resources, upkeep and cost (§§4.1–4.3). If retaining one way changes another’s cost or availability, compare whole arrangements.
+**Calculating a guarantee against joint failures.** Use a finite table of disruptions with separate rows for alternative readings that can actually occur. Fix the services and possible readings. Losses are known, extra items can be ignored and plans for different reports can coexist. Take a selection of rows `G` containing at least one row. List two forms of protection.
 
-**Which disruptions could make this candidate cheapest?** All ways qualify now. Each stays usable exactly while all its required services remain available. Costs stay fixed. The chooser learns the losses in time. We want a cheapest way for each allowed disruption, including none.
+* **Tell the disruptions apart.** `D(G)` lists the items whose timely readings differ somewhere in G. Keep any one to split G. Include permanent distinctions among the readings. No allowed loss removes them.
+* **Handle them alike.** `S(G)` lists the alternative sets of items sufficient to execute a single plan across G. Keep one complete set. An empty set of prerequisites is immune to loss. An item can serve both purposes.
 
-Can one permitted disruption disable **every** cheaper rival while sparing the candidate? If so, it wins, possibly tied. Keep every sole winner. With distinct costs these suffice because each feasible case has its own sole winner. Check that every required case is feasible. If no such disruption exists, some cheaper rival always survives when the candidate does. It can be a different rival each time.
+Why consider all such selections? Once the reports agree across G, the dispatcher needs one plan for G. Conversely, the rows actually giving the same report cannot be split further. Protecting them this way supplies their plan. Apply the [fault tree calculation](https://fpf.tools/B.5.RR:4.3.1) to the single items in `D(G)` and the sets in `S(G)`. Lost items `L` defeat the guarantee exactly when some G has
 
-If there is no cheaper rival, the unchanged case settles it. Otherwise cross the candidate’s requirements off each cheaper rival’s list. An empty list means that rival survives whenever the candidate does. Can one permitted disruption spare the candidate and strike each remaining list? For a single service failure look for a service on every list. A single failure can count against several rivals. Check that the losses can occur together.
+`D(G) ⊆ L` and `L ∩ S ≠ ∅` for every `S` in `S(G)`.
 
-For up to `k` arbitrary service failures, take a shortest remaining list. Some service on it must fail. Try those services in turn, crossing out every list hit by a chosen failure and spending one unit. More pairwise disjoint lists than remaining units rule out that branch. A complete selection suffices. If the search stops before you find one or exclude them all, keep the candidate's status open.
+With distinct reports throughout, service in the individual rows suffices. For one exact answer per row with all answers available, separate the pairs needing different answers. When several repairs are acceptable, pairs can share a repair without the whole group sharing one.
 
-If any surviving way will do, ask what can disable them all. If you need several survivors and any such set suffices, C.29.1 §4.4.2 gives the shortest list when each needs one service and any set of up to `k` services can fail.
+**Can we check it without listing the groups?** For one proposed loss form only the groups the surviving reports leave. To test up to `k` arbitrary losses, start with none. Find a dispatch policy that works across **all** rows. Keep the items it uses for all its responses and for telling when to use each. Would those items alone suffice? If so, a further loss that defeats the guarantee must remove at least one of them. Branch on removing each vulnerable item in this support. Seek a fresh policy in each branch. One proven failure suffices. Otherwise finish each branch with a policy at the loss limit or one immune to further loss.
 
-**Which cases will the next developer have to test again?** You may be keeping a shorter list of ways to do the job. You can also shorten the list of cases you use to test them. These two choices have different consequences.
+If each policy you use relies on at most `b` vulnerable items, this bounds the number of policy searches by `1 + b + … + bᵏ`. A single search can itself be costly. An interrupted search can leave the guarantee open. For a large problem seek a specific failure or prove a bound directly. In particular, a permanent distinction or more than `k` distinguishing items always split G. Otherwise remove `D(G)` first and test survival of a sufficient set with the remaining loss allowance. Count an item used both ways only once.
 
-Return to the table of cases and usable ways. Suppose any subset of the ways can be kept, their suitability stays fixed and one usable way per row suffices. Where a single choice has to serve several indistinguishable cases, first put their common ways in one row. Check that the chooser can tell the resulting rows apart in time to act. If one row lists every way in a second row, passing the second test guarantees passing the first. Merge duplicate lists. Drop any list that contains a shorter one in the table. For instance, if one row allows only A and another allows A or B, any shortlist passing the first passes the second. An empty row rules out all shortlists.
+To reduce a failing loss, restore each omitted item in turn, keeping it restored if failure persists. A rescue survives further restorations because we can ignore extras. If all subsets are allowed this leaves an inclusion-minimal loss. Rebuild the table if withdrawal changes the cases or meanings.
 
-Try the reverse test. Take a row you omitted. Does it contain all the marked ways of at least one retained row? If so, that retained test still covers it. Otherwise try a shortlist of **all the ways missing from the omitted row**. It passes every retained test and fails the omitted one. If some shortlists are forbidden, look for a permitted one that passes the retained tests while missing that row.
+**If later choices share less information**, [a relief team](https://fpf.tools/Library.Reference:1.1.3) may get identical requests for different reasons. Fix [one later rule](https://fpf.tools/C.39:4.3.4.1) on what it can tell. Test the groups together under that rule. To exclude success, rule out every such rule.
 
-**Example of a test worth recovering.** In three cases the usable machines are A alone, A or B, and A or C. The first test suffices for every shortlist of these machines. Suppose A is no longer available. The shop builds D, which passes the first test and exactly one of the others. Can the shop manage with B and D? It depends on whether D passes the third test. If D passes the second instead, the shop needs C for the third and can use C and D. The total number of successes tells the shop neither which pair to keep nor which jobs to send to D.
+**Which disruptions could make a candidate cheapest?** All ways qualify initially. Costs are fixed. Each way works exactly when all its services do. Losses are known in time. Include no loss and check that each allowed disruption leaves a way. Keep every sole winner. With distinct costs that suffices. For ties, cover each winning set.
 
-Whenever you add a way, redo the inclusion test with its results. Can the new way pass a retained test and fail one it used to cover? If the new arrangement can affect the existing ways, check their entries too.
+Look for a loss that spares the candidate and disables every cheaper rival. In the loss test above, protect the candidate’s services. Cross the protected services off each cheaper rival’s list. An empty list protects that rival too. With no cheaper rivals the candidate wins already. Otherwise can one allowed loss hit all remaining lists? For one failure seek a service common to all that can fail alone. Where none can, some cheaper rival survives whenever the candidate does, possibly a different one each time.
 
-**Can I work from the grouped rows alone?** Suppose you know exactly how the new way's suitability in each case depends on the list of old ways that work there. Say it succeeds in a case exactly when two particular old ways both succeed. You can add its mark to each grouped row that has both marks. Each of the two old ways must serve the whole group, so this works even if you have lost the individual cases.
+For up to `k` arbitrary failures, try each service on a shortest list. Spend one failure and drop the lists it hits. More disjoint lists than remaining failures exclude that branch. Stop on a complete cover. An unfinished search can leave the answer open. For several survivors with any such set acceptable and one service per way, see [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2).
 
-Try the same reasoning with a new way that succeeds whenever *at least one* of the two succeeds and fails otherwise. For example, a new machine detects which tool fits and can switch tools automatically even where the operator has no way of telling which tool will work. The operator can always do the job by hand. The first group has two cases. Only the first tool works in one and only the second in the other. Neither tool serves the group on its own. In a second group neither ever works. Both old rows show manual work alone. The new machine serves only the first group. Dropping the second test could now let you approve the machine on its own.
+**Which cases must the next developer test again?** Suppose suitability stays fixed and any shortlist is allowed. For one usable way per report, intersect as above. Merge equal rows and drop each row that contains a smaller one. A shortlist covering A alone also covers A or B. Any row containing a retained row is covered with it.
+
+This also shows which tests you cannot drop. If an omitted row contains no retained row, the shortlist of **all ways missing from it** passes every retained test and fails that one. If some shortlists are forbidden, seek a permitted witness.
+
+**A test worth recovering.** Three cases allow machines A alone, A or B, and A or C. The first test suffices until A disappears and the shop builds D, which passes the first and just one other. Can the shop manage with B and D? Only if D passes the third test. Otherwise it needs C and can keep C and D. The pass count hides both the shortlist and the allocation. Retest inclusions after adding a way, including any effect on old ways.
+
+**Can I work from the grouped rows alone?** Suppose a new way works exactly where two old ones both work. Just look for both marks on the grouped row.
+
+What if either would suffice? A machine detects which of two tools fits and switches automatically. Manual work always succeeds. In one group only the first tool fits one case and only the second fits the other. In another group neither ever fits. Both old rows show manual work alone, yet the new machine serves only the first group. Omitting the second test could let you approve the machine alone.
 
 **Can I tell in advance which rules will work on grouped rows?** Take two lists of working alternatives. Apply the proposed rule for adding a mark to the ways the lists have in common. Do you get a yes exactly when you would get a yes on **both** lists separately? If this holds for every pair of lists, including intermediate lists, repeat the argument to combine any finite nonempty group. The rule also preserves earlier inclusions. When one list includes another, their common part is the smaller one. A yes there then gives a yes on both.
 

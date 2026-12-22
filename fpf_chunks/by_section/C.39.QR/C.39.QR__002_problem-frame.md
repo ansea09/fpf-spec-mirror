@@ -6,12 +6,12 @@ section_id: "C.39.QR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__002_problem-frame.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:1 — Problem frame"
-line_start: 90941
-line_end: 90948
+line_start: 90855
+line_end: 90862
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.39.QR:1 - Problem frame
 
-**Use this when** choosing what work would answer a question, or bringing a result back from a part, model, example, sample, summary or delegated contribution. A question can change in the first reply, before any partial result exists. A later handover can carry a sound piece of work into a conclusion about a different subject. In either situation, recover what the recipient needs to understand, obtain or do and how the proposed work can supply it.
+**Use this when** choosing what work would answer a question, or bringing a result back from a part, model, sample, summary, worked application or delegated contribution. A question can change in the first reply, before any partial result exists. A later handover can carry a sound piece of work into a conclusion about a different subject. In either situation, recover what the recipient needs to understand, obtain or do and how the proposed work can supply it.
 
 Recover the original subject and required result, explain what the intermediate work establishes, and supply the grounds for returning that result to the original use. Where the return exposes missing work, develop that contribution or obtain its supplier. The first useful result is a warranted answer to the original question, or an account of what has been obtained and what still has to be done.
 

@@ -6,12 +6,12 @@ section_id: "F.16:10"
 section_title: "Didactic distillation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__011_didactic-distillation.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:10 — Didactic distillation"
-line_start: 138108
-line_end: 138111
+line_start: 138127
+line_end: 138130
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,5 +50,5 @@ keywords:
 
 ### F.16:10 - Didactic distillation
 
-> “Name the difficulty the case will help resolve. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
+> “Name the step the reader needs help understanding. Start with what the practitioner knows. Explain what guides the first choice, how the practitioner recognizes the objects involved and how their relations warrant the result. Show which grounds a reader can use again and which facts to establish afresh. Cite the sources and patterns that supply those grounds. Use a cell for a local meaning, a table for a comparison or an F.9 relation when the argument calls for it.”
 

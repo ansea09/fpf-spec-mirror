@@ -6,12 +6,12 @@ section_id: "D.2:1.1"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__004_forces.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:1.1 — Forces"
-line_start: 101771
-line_end: 101780
+line_start: 101769
+line_end: 101778
 dependencies:
   - "A.1"
   - "A.15"

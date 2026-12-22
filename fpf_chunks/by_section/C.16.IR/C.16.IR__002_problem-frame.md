@@ -6,12 +6,12 @@ section_id: "C.16.IR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__002_problem-frame.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:1 — Problem frame"
-line_start: 62966
-line_end: 62977
+line_start: 62962
+line_end: 62973
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"

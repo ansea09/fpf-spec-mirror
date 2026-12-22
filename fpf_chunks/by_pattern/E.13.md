@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.13.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
-line_start: 117325
-line_end: 117538
+line_start: 117309
+line_end: 117548
 dependencies:
   - "A.10"
   - "A.21"
@@ -71,7 +71,7 @@ Look for situations such as these:
 
 ### E.13:1 - Problem Frame
 
-Practical work often needs visible measures. Teams use scores, dashboards, quality coordinates, tests, evidence counts, source freshness rows, release checks, and worked examples because practical value can be hard to observe and steer directly.
+Practical work often needs visible measures. Teams use scores, dashboards, quality coordinates, tests, evidence counts, source freshness rows, release checks, and counts of worked examples because practical value can be hard to observe and steer directly.
 
 The danger starts when the visible measure becomes the object being optimized. A proxy can be useful as a signal and harmful as a target.
 
@@ -176,6 +176,32 @@ When the proxy has displaced the value, choose one or more of these repairs:
 - split the claim: one measure report, one value claim, one assurance or gate claim if needed;
 - suspend an unsupported claim, or state the consequence and conditions the available grounds already establish.
 
+##### E.13:4.5.1 - Can a rule based on these measures respect every required verdict?
+
+**Who can refuse a poor proposal?** Start from what approval promises and [whose interests set the limits](https://fpf.tools/D.4:2.1). Follow work that deserves approval to the point where an assessor can stop it. What is actually visible there? Which changes should preserve that approval? A higher reading can be worse above a limit. Try to find a proposal that breaks the promise yet looks as good to every assessor. Each may be comparing it with a different success.
+
+**Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
+
+Mark the lines that must pass. Follow what those approvals commit the assessors to ([closure under joint implications](https://fpf.tools/C.39.SMS:4.4)). Here a case is one line in the review.
+
+* A marked case requires approval of each of its local reports. The same report at the same check always gets the same verdict.
+* Mark every local improvement under which approval must persist. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.
+* When all its local reports have marks, mark the case. **Different passes can force those approvals together.**
+
+Repeat these steps until no new marks appear.
+
+Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. An obligation to pass *some* alternative requires choosing one and following the consequences. Other choices can branch again.
+
+**When only local improvements apply**, take fixed comparisons on each measure that include equality and are transitive. The following three results use this restriction.
+
+**One decision on ordered measures.** Even on continuous scales, pass exactly those reports at least as good on every measure as **one and the same** required pass report. Every rule must include them, and transitivity keeps them closed under improvement. This is the [dominance principle in decision analysis](https://www.cs.put.poznan.pl/jstefanowski/pub/dominance.pdf) applied to the required verdicts. If a required refusal looks that good, no weights respecting those directions will help. Even without a conflict, [a single weighted sum can fail](https://fpf.tools/Library.Reference:1.1.10).
+
+**Who needs which measures?** Compare each forbidden joint report with each compulsory one. List the measures where the former falls short or is incomparable. One check can separate the verdicts exactly when it retains a measure from each list. For separate checks on subsets of the same measures, each forbidden report needs **one check** seeing a measure from **every** list for that report. Only then is its local report unmarked there. Another check may stop another report. With equality alone this yields [selection by distinguishable inputs](https://fpf.tools/C.40:4.2.1). If choices affect which reports can occur, [derive the lists again](https://fpf.tools/B.5.RR:4.3.1).
+
+**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. To admit some case where none is prescribed, start from a clear pair that can occur. Without one no case can pass.
+
+**When improvement of the work also binds**, a new approval can force a different report through. Close again under **all** the implications after adding a proposed pass or changing what a check sees. Reject an extension that forces a forbidden case. Compare alternative extensions where the choice is open.
+
 ### E.13:5 - Archetypal Grounding
 
 | Case | Proxy pressure | E.13 repair |
@@ -223,13 +249,13 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 - Improvement loops gain a simple value-proxy stop condition.
 - An expected consequence can follow from the structure of the work. A claim about achieved improvement needs evidence of the work and an appropriate comparison.
 - Some attractive proxy improvements are rejected, split, or lowered.
-- The cost is a small proxy-to-value check whenever a visible measure becomes a target, incentive, gate, release argument, or repair target.
+- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value, including the work of finding incompatible requirements (§4.5.1).
 
 ### E.13:9 - Rationale
 
 FPF needs measurement, evaluation, assurance, and release checks as instruments for pursuing practical value. `E.13` keeps the visible instrument attached to the intended value and asks whether the value survives optimization pressure.
 
-To repair a Goodhart-style failure, restore the relation among the intended value, the proxy, its use, the protected qualities, and a small case that shows the value. Adding another large audit cannot by itself restore that relation.
+To repair a Goodhart-style failure, restore the relation among the intended value, the proxy, its use, the protected qualities, and the grounds for the expected benefit or the evidence of improvement in use. Adding another large audit cannot by itself restore that relation.
 
 ### E.13:10 - SoTA-Echoing
 

@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:5 — Archetypal Grounding"
-line_start: 100244
-line_end: 100362
+line_start: 100225
+line_end: 100343
 dependencies:
   - "A.12"
   - "C.11"
@@ -102,7 +102,7 @@ The completed recommendation is: "Retain expert-supported delivery and undertake
 
 During practice, a new observation makes an exercise variation a plausible way to improve the next session. An AI recommender can compare it at low cost within its available means. Suppose the available comparison supports no improvement in attainable learning or later use over the selected exercise, while discussing the change would interrupt the team's work.
 
-Retain the selected programme: the attainable comparison was worth making, but its result gives no reason to present this variation or require the team to investigate it. Reuse that comparison while its basis holds. A newly feasible exercise that develops the missing judgement sooner could instead justify advice even while delivery remains successful.
+Retain the selected programme. The comparison was worth making if its expected benefit justified the effort before the result was known. Its result gives no reason to present this variation or require the team to investigate it. Reuse that comparison while its basis holds. A newly feasible exercise that develops the missing judgement sooner could instead justify advice even while delivery remains successful.
 
 During implementation, team members examine previously unseen cases, decide which assumption matters and explain the resulting change of diagnosis. The receiving work then checks those judgements with appropriate subject evidence.
 

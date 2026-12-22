@@ -6,12 +6,12 @@ section_id: "C.29.PO:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:11 — SoTA-Echoing"
-line_start: 76525
-line_end: 76534
+line_start: 76539
+line_end: 76548
 dependencies:
   - "A.18"
   - "A.19"

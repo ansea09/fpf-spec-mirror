@@ -6,12 +6,12 @@ section_id: "C.39.SMS:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__003_problem.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:2 — Problem"
-line_start: 90476
-line_end: 90481
+line_start: 90366
+line_end: 90369
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -26,7 +26,5 @@ keywords:
 
 ### C.39.SMS:2 - Problem
 
-The initial account of a subject guides the search for sources. That search can exclude the very achievement that would have led you to change the account. Even perfect recovery of everything you selected can leave practitioners unable to act where the schools disagree, rely on one another or take different things for granted.
-
-How do you discover what belongs in the synthesis and develop principles from which practitioners can derive their own choices?
+Our account of the subject guides our search. It can exclude the very achievement that would have changed the account. Even perfect recovery of everything we selected can leave us unable to choose where the schools disagree or to combine their contributions where each needs something the other knows how to supply.
 

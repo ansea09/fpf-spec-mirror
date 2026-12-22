@@ -6,12 +6,12 @@ section_id: "F.0.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2/F.0.2__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
   - "F.0.2:4 — Solution"
-line_start: 131734
-line_end: 131804
+line_start: 131753
+line_end: 131823
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -62,7 +62,7 @@ A rule applying separately to each part, a conclusion that carries from one scal
 | An admitted maintained synthesis already integrates a field | Recover every occurrence that can change the receiving question. Follow its cited sources where a load-bearing distinction or limit depends on them, and compare current alternatives that could change the answer. | The synthesis is a valuable conceptual map, not independent confirmation of its own integrated claims. |
 | Several independent sources answer the question | Give each source an explicit role: proposed contribution, rival explanation, counterexample, boundary, evidence limit, or current alternative. | A reading list or source count does not establish coverage or relevance. |
 | An identified `G.2` pack already exists | Reuse its identified source claims, editions, alignment records, and provenance when they answer the bounded question. | Pack conformance, a fusion record, or a coverage measure does not establish the receiving-framework claim. |
-| An earlier DPF supplies a lesson | Classify the lesson as direct FPF reuse, a bounded FPF improvement proposal, or a domain/local claim retained in the receiving DPF. | Precedent does not create ecosystem law or prescribe package shape. |
+| An earlier DPF supplies a lesson | Separate direct FPF reuse and a bounded proposal to improve FPF from the field knowledge, method or local decision that belongs in the receiving DPF. | Precedent does not create ecosystem law or prescribe package shape. |
 | A derived lookup proposes FPF or DPF contributions | Return each result to the authoritative pattern body and edition. Report a partial result when a source is unavailable, stale, or incompletely indexed, and widen the search when a known contribution is absent. | A lookup result aids discovery; non-return is not evidence that a contribution is absent. |
 
 #### F.0.2:4.3 - Three result branches

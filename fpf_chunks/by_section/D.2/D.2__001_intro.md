@@ -6,12 +6,12 @@ section_id: "D.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__001_intro.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:intro — Intro"
-line_start: 101747
-line_end: 101760
+line_start: 101745
+line_end: 101758
 dependencies:
   - "A.1"
   - "A.15"

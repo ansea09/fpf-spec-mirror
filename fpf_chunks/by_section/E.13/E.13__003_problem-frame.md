@@ -6,12 +6,12 @@ section_id: "E.13:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__003_problem-frame.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:1 — Problem Frame"
-line_start: 117357
-line_end: 117366
+line_start: 117341
+line_end: 117350
 dependencies:
   - "A.10"
   - "A.21"
@@ -40,7 +40,7 @@ keywords:
 
 ### E.13:1 - Problem Frame
 
-Practical work often needs visible measures. Teams use scores, dashboards, quality coordinates, tests, evidence counts, source freshness rows, release checks, and worked examples because practical value can be hard to observe and steer directly.
+Practical work often needs visible measures. Teams use scores, dashboards, quality coordinates, tests, evidence counts, source freshness rows, release checks, and counts of worked examples because practical value can be hard to observe and steer directly.
 
 The danger starts when the visible measure becomes the object being optimized. A proxy can be useful as a signal and harmful as a target.
 

@@ -6,12 +6,12 @@ section_id: "E.18.2:End"
 section_title: "E.18.2:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__014_e-18-2-end.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:End — E.18.2:End"
-line_start: 124660
-line_end: 124661
+line_start: 124670
+line_end: 124671
 dependencies:
   - "A.10"
   - "A.15"

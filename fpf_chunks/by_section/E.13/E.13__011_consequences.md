@@ -6,12 +6,12 @@ section_id: "E.13:12"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__011_consequences.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:12 — Consequences"
-line_start: 117505
-line_end: 117512
+line_start: 117515
+line_end: 117522
 dependencies:
   - "A.10"
   - "A.21"
@@ -44,5 +44,5 @@ keywords:
 - Improvement loops gain a simple value-proxy stop condition.
 - An expected consequence can follow from the structure of the work. A claim about achieved improvement needs evidence of the work and an appropriate comparison.
 - Some attractive proxy improvements are rejected, split, or lowered.
-- The cost is a small proxy-to-value check whenever a visible measure becomes a target, incentive, gate, release argument, or repair target.
+- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value, including the work of finding incompatible requirements (§4.5.1).
 

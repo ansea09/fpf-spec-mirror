@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 65490
-line_end: 65946
+line_start: 65510
+line_end: 65958
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -123,7 +123,7 @@ Judge readiness for exploitation separately. A line may warrant further research
 
 Use an adequate policy, analysis or professional subject Method directly. When the prospective contribution or feasible continuation is not yet clear, begin with the candidate artifact, source account, failed attempt or possible receiving use that is available. B.5:4.1.2 supplies the constructive examination; the connection below returns its result to the pool-treatment question.
 
-1. **Follow what the candidate could enable.** Inspect how an existing artifact or source example takes an input to a result, then how that result could be used. For a failed attempt, find where the observed trace first departs from the expected operation. Use the subject Method, a worked application or a competent contributor to explain what that difference could change. A research line may instead aim to explain an obstruction, develop a model or make a new question answerable; name that attainable kind of contribution at its research horizon.
+1. **Follow what the candidate could enable.** Trace how the artifact or the method described by the source turns an input into a result. What could someone do with the result? For a failed attempt, find where the observed trace first departs from the expected operation. Use the subject Method, the argument in a worked application or a competent contributor to explain what that difference could change. A research line may instead aim to explain an obstruction, develop a model or make a new question answerable; name that attainable kind of contribution at its research horizon.
 2. **Derive a condition or question from that relation.** Follow the proposed effect forward and work back to the inputs and contributions it requires. Inspect the corresponding interface, assumption, observation or arrangement in the available material. Where the relation suggests a revealing contrast, examine a case with and without that premise, or make a small trial that can distinguish them. Keep the established consequence separate from an untested interpretation. If the relation itself cannot yet be explained, use B.5:4.1.2 to construct a smaller case or obtain the specific subject assistance needed; the useful first result may be a better question.
 3. **Make the proposed continuation attainable.** Walk the remaining performance from available input to needed output. For an operation that can change feasibility, use its Method to determine the preparation, material, competence and duration it requires. Place those demands in the available time windows and compare overlapping demands on the same performers, setup or access with ongoing work and other live lines. Read the allocations or agreements supporting those commitments, or obtain the responsible participant's answer. This identifies displaced work and unresolved dependencies. An earlier account can supply these facts.
 4. **Compare the commitment with the contribution.** Apply C.11.DUA:4.2 and 4.2.1 to active inquiry, continuing on the present basis, lower-burden retention and other available continuations. Include the work of obtaining and adapting the Method, the execution and retention demands recovered above, and consequential waiting or checking. Use qualitative or ordinal comparison when it suffices. An exploratory attempt can earn a bounded allocation through the understanding or possibility it could develop, before a particular discovery is known.
@@ -273,15 +273,7 @@ The smallest useful `C.19` record usually states:
 - `assuranceResultRef? = ...` when graduation, scaling, or widening relies on one exact B.3 assurance result and its bounded supported scope
 - `whyNotLocalChoice = ...` when the result might otherwise be mistaken for `C.11`
 
-A record may therefore read:
-
-```text
-livePool = frontier_F
-governingLens = barbell_policy_v2
-currentTreatment = keep_frontier
-changeTrigger = graduation_condition_v3 is satisfied for one retained line
-whyNotLocalChoice = several family regions remain live
-```
+For `keep_frontier`, explain why several regions should remain live and what could change the decision (§4.3a).
 
 When `currentTreatment = narrow_to_subset`, `livePool` still names one internal retained subset or one live pool subset. Retaining the subset does not declare a public `Shortlist` or `RankedShortlist` or assign a `ShortlistId`. If selector-facing result declaration is now required, the `C.19` record leaves `currentTreatment` as the last pool treatment and fills `nextQuestionPatternLocator = G.5`, with the reason that the next question concerns result declaration rather than pool policy.
 
@@ -391,9 +383,9 @@ If the question becomes the cultural-evolution case, use C.36. Result declaratio
 
 #### C.19:4.4 - Exit from pool treatment
 
-**When the policy calls for fresh candidates or a change in emitter mix or temperature**, make the reason and requested settings available both to those who will run the generator and to those who will establish what it did (step 4, C.18 §4.3). To produce variants, identify the generation Method and make its required inputs available to the performer. Check which settings the performer can apply and which candidates the generator can produce. If a useful variation fails to appear, use C.40 §§4.2 and 4.11 to find out why and what would make that variation possible. If the way to produce it is missing, develop that operation with C.39.
+**For fresh candidates or a change of emitter mix or temperature**, give the reason and requested settings to those running and examining the generator, even before another run (step 4, [C.18 §4.3](https://fpf.tools/C.18:4.3)). Identify the generation method. Can its performer obtain the inputs, apply the settings and produce the required variation? For instance, a program that only resizes panels cannot generate assemblies with joints, however many trials you reserve. [Distinguish generating such assemblies from testing them](https://fpf.tools/C.40:4.2). [What would enable the missing variation?](https://fpf.tools/C.40:4.11) Develop a missing operation through C.39.
 
-For example, a policy reserves half the trials for assemblies with joints. The design program can specify only single panels in various sizes. Changing how often it samples each panel size still produces single panels. To use the allocation the team needs a way to construct joints and check the resulting assemblies. C.40 §4.2 shows how to test the two operations separately.
+**Before changing selection pressure in an evolutionary algorithm**, [trace what develops and passes on](https://fpf.tools/C.40:4.2.5). If learned weights reset, compare the starting behaviour of the retained lines, then what they learn with the same training. A line that starts no better may learn faster. If that matters at the available budget, reconsider which lines to keep.
 
 **After a generation request**, establish whether the generator ran, which settings it used and what it produced (C.18 §4.3). State which of these facts the evidence leaves open. Cite the applicable policy in the generation account. Use C.18 for archive insertion, front recomputation and claims about changes to the space of possibilities.
 
@@ -467,7 +459,7 @@ When an applicable policy independently admits coverage or heterogeneity pressur
 
 ### C.19:11 - SoTA-Echoing
 
-The cited editions inform different policy pressures; none supplies a default algorithm, quota or sampler. If a changed source premise affects a pool-policy claim, reopen that dependent use through G.11 while retaining unaffected results.
+Which policy would let this pool serve its purpose? For an evolutionary algorithm whose gains vanish between generations, [check what survives selection and development](https://fpf.tools/C.40:4.2.5) before changing the sampler. These sources give no default algorithm or quota. Revisit a dependent policy claim through G.11 when a source premise changes.
 
 | Source or source family | Adopted FPF move | Rejected overread | Practitioner implication |
 |---|---|---|---|

@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 105144
-line_end: 105733
+line_start: 105136
+line_end: 105725
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -61,7 +61,7 @@ keywords:
 
 Use the first-hour route to help a reader new to the framework decide whether authoring should begin. This route answers that question before asking for proposal, dependency, naming, quality or publication material.
 
-1. Name the intended reader, recurring working problem and useful result. Identify the user by the work they need the framework for. Follow E.8:4.2.3 when the distinction between doing the work and assisting with it changes whose decision or capability the result demonstrates. Ask what the performer agreed to deliver, who receives or accepts it, and what choices the practitioner must make. If an existing result meets that order, show how to obtain and use it. When the reader must devise the connection among methods, E.4.CM:4.1–4.3 starts with the decisions still open to them.
+1. Identify the reader by the recurring work, the difficulty and the result they need. Which distinctions in this practice change what to do (§4.0)? Who chooses how to do the work? What did they undertake to deliver and who will use or accept it? E.8:4.2.3 distinguishes doing the work from assisting with it. Show how to obtain and use a sufficient existing result. If the reader must devise the connection among methods, E.4.CM:4.1–4.3 starts with the decisions still open to them.
 2. Recover candidate contributions from that problem and its sources before fitting them to the current Library: recurring practitioner problems, reusable moves or Methods, first useful results, ordinary stops or wrong-turn returns, and source or refresh boundaries. When the use spans several problem families, recover their consequential connections and the practice field or fields they serve. A field can include known Methods as well as missing ones; novelty of elementary operations is not its identity test.
 3. Inspect what FPF Core, existing domain or local frameworks, and current sources provide.
    - Treat a role or competence account, several independently reusable contributions, a Card or mantra spanning material relations, a plausible field and refresh boundary, a representative use across contributions, or visible action or result loss under one broad owner as a cue to compare, not as proof of a DPF.
@@ -121,13 +121,13 @@ Run the same semantic test at every pattern count. A new edition needs a pattern
 
 Fail a candidate when those contributions are missing or do not work together for the named first use, not because its index has one row. Adding a second thin pattern does not cure that failure, while an unusually compact candidate still has to pass every part of the same test.
 
-Develop the account of the field that the selected pattern language must explain. From the intended work and the relevant subject treatments, recover the characteristic entities, relations and operations, the grounds on which claims about them hold, and how practitioners obtain or revise them. Where the declared practice includes constructing its descriptions, units or operations, explain that construction instead of assuming it has already been supplied in the task data. Explain how knowledge constrains the choice and construction of a way, and how its use can challenge that knowledge; use C.20 when the framework describes a discipline.
+**What does the field teach that a more general language leaves open?** From the work and its sources, identify the characteristic objects, relations and operations of the field. How do practitioners recognise, construct and revise them? Which claims can they justify about them? Follow a distinction that changes how they explain a phenomenon, choose or connect methods, or devise one. How could the outcome change their understanding of the field? Use C.20 for a discipline.
 
-Bring this account back to the proposed repertoire. Show why its grounds select, connect or change the contributions when a consequential condition changes. Use the result to retain or revise the problem families, pattern allocation and external reliance below. Publish the explanation through the account required by E.11.PFP:4.7 and its actual suppliers. It may be concise, distributed or interleaved with worked reasoning; it need not be one composite Method, a compulsory workflow or a separate ontology.
+For each promised family, begin at the practitioner’s first open question. Which units, model and methods are given? What still needs choosing? A transdisciplinary type or a mathematical relation can express a field distinction precisely ([E.8 §4.2.1.1](https://fpf.tools/E.8:4.2.1.1)). What establishes it here? A controller designer can work directly with an error bound. Can they obtain it from observations? If the guarantee covers motion **between** readings, combine the margin at the readings with a bound on how fast the error can change to choose the observation interval ([Library.Reference §1.1.6](https://fpf.tools/Library.Reference:1.1.6)). A correct calculation on the recorded errors alone can answer a different question.
 
-A successful application of the selected patterns supplies its bounded evidence, not the unexplained field account. Reuse an adequate current account and qualified source comparison rather than reconstructing them merely for a new edition.
+Where the reader must choose the whole to model, show when a change of use alters that choice and when the original distinctions still suffice. For a local framework, identify what the field rule already settles. What does this practice supply or change? A department can use one form to describe a recurring method and record one performance. To revise the method, find which instruction governs later performances. To explain a departure on one occasion, recover what the practitioner did then. Adopting a field rule locally leaves its alternatives open unless something here selects among them.
 
-For each promised family of work, follow the decision from the information available before the example chose its units, methods or model. A recurring method used by a department and the record of one performance can use the same form. If the reader must choose the relevant wholes and model distinctions, show how to tell whether a change in the receiver's work calls for a different selection. Explain why the original choice still serves when the same range and distinctions suffice. A field rule can already supply the needed choice in a local practice. Its local adoption alone leaves the alternatives admitted by that rule unchanged.
+Use the account to retain or revise the problem families, pattern allocation and external reliance below. Publish it through E.11.PFP:4.7 and the actual suppliers. It can be concise, distributed or woven into the work. It need not form a single method, workflow or separate ontology. A successful application establishes only the claims it supports. Reuse an adequate field account and source comparison.
 
 Before authoring a new edition, the `E.4.PFAD` architecture answer states:
 
@@ -446,7 +446,7 @@ Apply the `E.11` comparison to the same truthful content with and without a mant
 
 Keep one declaration for the product. It assigns every selectable example key exactly one ordinary-entry or card form. When the product selects cards, the declaration gives one measurable rule for compactness plus mantra and compact-card maxima. Authors, builders, and validators use that same declaration and the shared visible grammar from `E.11.PFP`. A product may select no cards when locators, ordinary entries, or direct guide answers already support reliable choice and return; it then carries no card-form burden.
 
-Choose examples for the product’s readers and their recurring questions. Apply E.11:4.1 and its practical-use check to the Readme as people will read it. Show how to take the question they bring into a direct method, how to recognize the part a displayed example can answer, and where to find the method for the remaining work. A reader with a sufficient answer can stop there. Use F.19:4.4 to decide whether the reader also needs an explicit correction of a catalogue or coverage-boundary reading. When both simple direct use and extended cross-pattern use matter to adoption, show representative examples of both without turning every useful topic or pattern set into an entry.
+Choose examples for the product’s readers and their recurring questions. Apply E.11:4.1 and its practical-use check to the Readme as people will read it. Show how to take the question they bring into a direct method, which part the reader can answer with the reasoning in the entry and where to find the method for the rest. A reader with a sufficient answer can stop there. Use F.19:4.4 to decide whether the reader also needs an explicit correction of a catalogue or coverage-boundary reading. When both simple direct use and extended cross-pattern use matter to adoption, show representative examples of both without turning every useful topic or pattern set into an entry.
 
 Do not copy the FPF key inventory, card count, whitespace-token limits, or optional `@FPFReadme` records, and do not create a rival local card grammar or second key registry.
 

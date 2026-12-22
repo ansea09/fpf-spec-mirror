@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
-line_start: 131691
-line_end: 131946
+line_start: 131710
+line_end: 131965
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -104,7 +104,7 @@ A rule applying separately to each part, a conclusion that carries from one scal
 | An admitted maintained synthesis already integrates a field | Recover every occurrence that can change the receiving question. Follow its cited sources where a load-bearing distinction or limit depends on them, and compare current alternatives that could change the answer. | The synthesis is a valuable conceptual map, not independent confirmation of its own integrated claims. |
 | Several independent sources answer the question | Give each source an explicit role: proposed contribution, rival explanation, counterexample, boundary, evidence limit, or current alternative. | A reading list or source count does not establish coverage or relevance. |
 | An identified `G.2` pack already exists | Reuse its identified source claims, editions, alignment records, and provenance when they answer the bounded question. | Pack conformance, a fusion record, or a coverage measure does not establish the receiving-framework claim. |
-| An earlier DPF supplies a lesson | Classify the lesson as direct FPF reuse, a bounded FPF improvement proposal, or a domain/local claim retained in the receiving DPF. | Precedent does not create ecosystem law or prescribe package shape. |
+| An earlier DPF supplies a lesson | Separate direct FPF reuse and a bounded proposal to improve FPF from the field knowledge, method or local decision that belongs in the receiving DPF. | Precedent does not create ecosystem law or prescribe package shape. |
 | A derived lookup proposes FPF or DPF contributions | Return each result to the authoritative pattern body and edition. Report a partial result when a source is unavailable, stale, or incompletely indexed, and widen the search when a known contribution is absent. | A lookup result aids discovery; non-return is not evidence that a contribution is absent. |
 
 #### F.0.2:4.3 - Three result branches
@@ -222,7 +222,7 @@ This pattern favors explicit source roles and positive integration over a single
 - `CC-F0.2-6` What can the recipient now infer or do? For a synthesis, which distinctions and operations can readers recover in each school's terms from the common vocabulary and its grounds? What remains open? Keep any decision record required for this use.
 - `CC-F0.2-7` The result identifies the source claims and editions it relies on, why each matters, retained differences and limits, and material reopen conditions.
 - `CC-F0.2-8` An unresolved-inquiry claim identifies the open premise, its consequence for the receiving question, what remains warranted and any attainable source or action that could settle it. A missing fact alone leaves the disputed claim open.
-- `CC-F0.2-9` Domain roles, methods, examples, evidence bases, and refresh lines stay in their subject DPF; the reusable synthesis move remains independent of those DPFs.
+- `CC-F0.2-9` Keep field methods, roles, grounds and conditions for revision in the DPF that teaches them. In Core, explain how to build the synthesis. Illustrate a step from a field where that helps readers understand it.
 - `CC-F0.2-10` The author stops after the smallest result that answers the receiving question and opens `G.2` or later Part F work only for a named additional use.
 
 ### F.0.2:8 - Common Anti-Patterns and How to Avoid Them
@@ -269,7 +269,7 @@ The three result branches keep the method constructive without forcing agreement
 
 For the authoring question in :5.1, a correspondence-only answer can identify similar terms but leaves the outside-before-inside contribution undecided. A full `G.2` pack adds a reusable corpus, claim sheets, inventories, alignments and downstream handoffs; these become worth their cost when later questions need that broader result. The bounded method instead retains source-local claims, compares the decision-changing difference and produces one result for the named decision.
 
-Jaakkola's question and source-role discipline, Okoli's extraction and iterative synthesis, and Carroll–Brunton's treatment of non-fit inform steps 1–5 of that bounded route. These contributions organize the comparison; the working case determines what can be integrated and what must remain different. The trade-off is limited coverage for a smaller first result. Reopen the source cut when a known rival or counterexample can change that result, and open `G.2` when the receiving work needs its broader reusable outputs.
+Jaakkola's question and source-role discipline, Okoli's extraction and iterative synthesis, and Carroll–Brunton's treatment of non-fit inform steps 1–5 of that bounded route. To decide what to combine and what to keep distinct, compare the source meanings and conditions where they affect the answer to the recipient’s question. The trade-off is limited coverage for a smaller first result. Reopen the source cut when a known rival or counterexample can change that result, and open `G.2` when the receiving work needs its broader reusable outputs.
 
 ### F.0.2:12 - Relations
 

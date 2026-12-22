@@ -6,12 +6,12 @@ section_id: "C.40.CD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:11 — SoTA-Echoing"
-line_start: 95146
-line_end: 95161
+line_start: 95125
+line_end: 95140
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -28,7 +28,7 @@ keywords:
 
 ### C.40.CD:11 - SoTA-Echoing
 
-The selected line combines constructive problem development, operation reuse and target examination. Compare it with keeping the target fixed and improving a sufficient existing way: that cheaper alternative is preferred when it supplies the wanted result without developing a new question.
+The selected approach connects developing the problem, reusing operations and examining the target. Keep the target fixed when improving the existing method already supplies the wanted result at acceptable cost.
 
 [POET v3](https://arxiv.org/html/1901.01753v3), §3, supplies a paired environment/agent construction with environment generation, optimization and cross-environment transfer. Adapt those connections in :4.2–4.5. Its fixed thresholds and copying of policy parameters belong to that computational implementation.
 

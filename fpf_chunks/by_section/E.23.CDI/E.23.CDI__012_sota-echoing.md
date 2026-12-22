@@ -6,12 +6,12 @@ section_id: "E.23.CDI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:11 — SoTA-Echoing"
-line_start: 128991
-line_end: 129008
+line_start: 129010
+line_end: 129027
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -38,7 +38,7 @@ The comparison below asks which current practice changes the capability-developm
 | Systems-engineering competency development | INCOSE, *Systems Engineering Competency Framework*, 2nd ed. (2025), supplies 37 tailorable competencies for individual or organizational assessment and development and explicitly expects domain tailoring: `https://www.incose.org/resources-publications/publish-with-incose/competency-framework/`. A competency catalogue can help a systems-engineering domain name candidate contributions and desired levels, but a catalogue level, role label, or assessment row is not the holder's bounded capability or representative Work result. Tailoring and assessment also take effort. | **Adapt as domain filling.** Step 1 may use the tailored framework to identify relevant SE Methods and contributions; steps 2–3 must establish the holder-specific envelope, measures, evidence, and target. **Reject** catalogue membership or proficiency labels as transfer proof. |
 | Engineered-system lifecycle practice | ISO/IEC/IEEE 15288:2023 supplies a current common framework for life-cycle process descriptions, iterative and concurrent use, stakeholder involvement, and organizational process improvement, while expressly not prescribing one life-cycle model, development methodology, Method, modeling approach, or technique: `https://www.iso.org/standard/81702.html`. This is a current-standard reference, not evidence that process completion changes one holder's capability. Applying its full process set would be disproportionate for a narrow CDI case. | **Adapt the non-prescription and system-boundary discipline** for technical and hybrid holders and the reopen rule in step 8. **Reject** lifecycle-process conformance, document completion, or a passed stage as capability or transfer evidence; the robotic-cell case uses its target measures in representative Work. |
 | Computational acquisition control | [Su et al. (2026), Tables 1 and 3](https://arxiv.org/pdf/2608.11746v2) use epiplexity proxies for data selection and generator training in EpiSelect and EpiGen. A larger proxy value need not imply greater epiplexity. Compare performance on the receiving task from the same starting model with comparable training resources. Other additional training can also improve on the initial model. | **Adapt the separation of adaptive action choice, its signal and receiving evidence** in :4.2.1. These algorithms remain computational alternatives, with a fixed sequence or direct provision as applicable comparators. Their results establish neither a human learning mechanism nor an acquired Method-relative profile. |
-| Learning from prior constructions | [García-Piqueras and Hernández-Orallo, §4.2](https://arxiv.org/pdf/2107.07038#page=11) show how prior knowledge can increase teaching size. [Wong et al., Table 1](https://arxiv.org/pdf/2106.11053#page=9) show how learning from language can improve program synthesis even without hints at use. | In §4.2.2, use rival rules to choose an informative contrast. The ordered list is a limited model. Check what an actual learner uses and can do with changed support. |
+| Learning from prior constructions | [García-Piqueras and Hernández-Orallo, §4.2](https://arxiv.org/pdf/2107.07038#page=11) show how prior knowledge can increase teaching size. [Wong et al., Table 1](https://arxiv.org/pdf/2106.11053#page=9) show how learning from language can improve program synthesis even without hints at use. | In §4.2.2, use rival rules to choose an informative contrast. [Gao et al., Definition 2](https://jmlr.org/papers/volume18/16-460/16-460.pdf#page=4) give the test for one target with a strict preference relation. For several acceptable ways, vary what demonstrations can occur together. [Ham et al.](https://doi.org/10.1111/cogs.70103) studied recovering motifs from a single necklace. Reducing ambiguity there leaves learning from combined lessons open. Check actual interpretation and subsequent use. |
 
 **Currentness and reopen.** Recheck only the affected row when an official edition changes, a newer systematic review overturns a used transfer or intervention conclusion, the receiving domain supplies a better method at comparable effort, or this pattern changes the baseline, target, transfer, or direct-relation rule carried by that row.
 

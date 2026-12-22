@@ -6,12 +6,12 @@ section_id: "C.39.RO:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__011_architectural-rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:10 — Architectural Rationale"
-line_start: 92013
-line_end: 92022
+line_start: 91927
+line_end: 91936
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -30,7 +30,7 @@ Case recovery and reusable-operation construction have different results. Recove
 
 Meaningful inputs and conditions hold the proposed scope together. Parameterization exposes variation, composition connects available contributions, and replacement repairs a constituent that no longer serves the use. Their subject arguments explain why the resulting operation works.
 
-The timing case derives a family of conditional results. The allocation case composes a representation change with an existing algorithm. The dispensing case shows where a mathematical rule depends on a physical account. Together they connect mathematical construction, computational performance and physical application while retaining the different work each requires.
+From the extreme offsets a developer can derive a bound for any recording’s markers. The workshop organiser can group compatible activities freely. The recording editor needs consecutive groups of markers. The dispenser operator needs grounds for assuming a steady flow. Each transfer depends on what the mathematical construction preserves for the receiving operation.
 
 An operation can be described in different forms. Its use depends on recoverable meaning and available performance, while formal Method and description classifications are governed by their own patterns.
 

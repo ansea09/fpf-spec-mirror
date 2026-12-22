@@ -6,12 +6,12 @@ section_id: "A.15.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:4 — Solution"
-line_start: 35301
-line_end: 35375
+line_start: 35299
+line_end: 35373
 dependencies:
   - "A.10"
   - "A.13"
@@ -81,25 +81,25 @@ For a delegated decision or action, specify its limits and completion condition.
 
 For continued reliance, audit or dispute, use ordinary `C.2.1` epistemes. Give each its EntityOfConcern and effective reference scheme. Preserve the request, Work, result, relation, evidence, disposition or grounds for reconsideration that later users need. Distinguish the supplier's Work, the subject of a conclusion and the file carrying it. Use A.10 for reliance on evidence and the subject practice for identity and validity.
 
-**How short a list will still let the customer choose?** Choose any subset of a finite catalogue. Only listed offers can be used. The customer may drop any set R of up to k requirements. The other verdicts stand. Whenever an original offer qualifies, the customer must be able to name one from the list in time. Assume the recipient can identify and present any qualifying listed offer in time once R is known.
+**Which results can stand in for others?** Another practice assesses a finite set of candidates against a finite set of tests. Later we must identify one that passes all the tests still required whenever any original candidate does. Only retained candidates will be available. What can we omit before we know which tests will matter?
 
-To calculate the minimum from known results, list the requirements each offer x fails. It qualifies exactly when `B(x) ⊆ R`, where B(x) is its failure set. Ignore sets larger than k. **Keep one offer for each distinct failure set that has no proper subset among the original failure sets.** Every R admitting an offer contains such a minimal set. Dropping exactly that set forces the use of one of its representatives, proving the minimum. One offer with no failures suffices if any exists.
+Let B(x) be the set of tests candidate x fails. We may drop any set R of at most k tests. All other verdicts stand. After learning R we can identify and present any qualifying retained candidate when needed. A candidate qualifies exactly when `B(x) ⊆ R`. With verdicts known, ignore failure sets larger than k.
 
-**Check omissions against the original catalogue.** Verify the retained failure sets. Stop testing an omitted x once it fails k + 1 distinct requirements or fails every requirement failed by a retained offer. That substitute qualifies whenever x does. If neither holds after full testing, drop exactly B(x) to show the supplier the gap while x can still be restored. Replacing a substitute by another with a subset of its failures preserves earlier substitutions.
+**Try the least relaxation that admits x.** Drop exactly B(x). To omit x we must keep a *substitute* y with `B(y) ⊆ B(x)`. This suffices too. Every R admitting x admits y. Among the remaining sets keep one representative per distinct minimal set under inclusion. Each failure set of size at most k contains a minimal one, and dropping just that minimal set forces its representation. Thus one per minimal set suffices and is necessary. One passing every test settles the choice even before R is known. For a contrast between answers, repeat within each value that must remain available (C.40 §4.2).
 
-**Can a partly tested offer replace another?** Let U include every requirement the new offer might fail, including known failures, and L list the old offer's known failures. If `U ⊆ L`, the supplier can replace the old offer since `B(new) ⊆ U ⊆ L ⊆ B(old)`. Can the recipient finish the tests needed to certify the new one in time?
+**Check omissions before losing access.** Verify retained failure sets. Stop testing an omitted x once it fails k + 1 distinct tests or fails every test failed by a retained candidate. Otherwise finish testing and show any gap by dropping just B(x). Replacing a substitute by another with a subset of its failures preserves earlier substitutions.
 
-**What if offers can disappear too?** Suppose any set of up to f original offers can be withdrawn independently of which requirements go. The surviving offers keep their verdicts. After learning the losses and R, name one qualifying survivor whenever the original catalogue still has one. Assume timely access to each listed survivor. One substitute no longer justifies stopping the tests if it could disappear. For each omitted x with at most k failures, retain **f + 1 distinct substitutes** with failure sets contained in B(x). At least one survives. With fewer, drop exactly B(x) and withdraw those substitutes. Then x survives and the list fails.
+**Can a partly tested y replace x?** Let U include all possible failures of y and L list known failures of x. If `U ⊆ L`, then `B(y) ⊆ U ⊆ L ⊆ B(x)`. Can the recipient finish the tests needed to certify y in time?
 
-For a shortest list, group the originals by failure set B of size at most k. Let n count that group and d count all original offers with failure sets strictly contained in B. Keep this many from the group:
+**Losing candidates differs from dropping tests.** Allow any loss of up to f original candidates independently of R. After learning both changes, identify one qualifying survivor whenever one survives in the full set. Assume unchanged verdicts and access to the retained survivors. Each omitted x with at most k failures now needs **f + 1 distinct retained substitutes**. At least one survives. With fewer, drop exactly the tests in B(x) and remove all its retained substitutes. Then x survives and the selection fails.
+
+For each failure set B of size at most k, let n count candidates with that set and d count all original candidates with failure sets strictly contained in B. Keep this many of the n:
 
 `min(n, max(0, f + 1 − d))`.
 
-Keeping fewer would leave an omitted member with too few substitutes even if all d were kept. To see why these counts suffice, process groups by increasing set size. If all d were kept, they and the new selection cover any omission here. Otherwise one of those d was omitted earlier and already has f + 1 retained substitutes. They work here too.
+Keeping fewer leaves an omission short of substitutes even if we keep all d. Process groups by increasing set size. If all d were kept, the count suffices. Otherwise a previous omission among them already has f + 1 substitutes. All work here too.
 
-For example, the supplier offers five designs. One fails only requirement 1. Four others each fail exactly 1 and 2. With k = 2 and at most one withdrawal, keep the first design and any one of the four. If both requirements go and the first offer is withdrawn, the second matters.
-
-Recheck the minimum if some requirements can only be dropped together. If one event can remove a supplier's entire stock, check which substitutes can disappear together (C.18 §4.4.1). Choosing the best, preserving all eligible options and constructing new designs can require more (C.18 §4.4.3).
+For example, a group leaving a joint submission drops a test on dates (§5.1). A date becoming unavailable removes a candidate. In an inquiry one run must contradict every selected hypothesis (A.16 §5.2). In both practices establish which changes can occur together. If dropping B(x) is impossible, the necessity argument can fail. For joint losses ask which substitutes can disappear together (C.18 §4.4.1). Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 
 #### A.15.9:4.4 - Separate recognition from assurance
 

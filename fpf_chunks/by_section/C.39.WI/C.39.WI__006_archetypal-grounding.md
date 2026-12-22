@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 92445
-line_end: 92542
+line_start: 92359
+line_end: 92456
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -85,7 +85,7 @@ An AI-assisted author repeatedly starts new source searches after it already has
 
 The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis.
 
-The next ordinary task is the relevant observation. It should complete its assigned substantive scope, use adequate existing evidence and stop optional inquiry whose possible answers do not change the decision. Merely obtaining the phrase “I applied DUA” proves none of those actions. A shorter turn that omits required content is not an improvement.
+On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when its answers would leave the decision unchanged? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 

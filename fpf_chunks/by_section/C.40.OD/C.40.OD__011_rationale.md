@@ -6,12 +6,12 @@ section_id: "C.40.OD:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__011_rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:10 — Rationale"
-line_start: 97991
-line_end: 97996
+line_start: 97970
+line_end: 97975
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -26,5 +26,5 @@ keywords:
 
 The recurring difficulty is a failure of the connected whole, not necessarily the absence of an elementary operation. Existing FPF and DPF Methods already provide problem formation, construction, realization, capability development, organization design and cultural continuation. This Method makes their receiving relations and returns explicit for continuing development.
 
-A connected description and a worked case can support understanding and prospective construction. Qualification of concrete outcomes remains with the subject, work and evidence. This distinction lets a typical network guide a future arrangement without asserting that its work has already occurred.
+Practitioners use the connected description to plan who supplies what to whom. The worked account helps readers follow a handover. For an actual handover, establish what the recipient obtained and could use.
 

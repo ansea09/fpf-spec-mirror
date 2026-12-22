@@ -6,12 +6,12 @@ section_id: "C.39.WI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:11 — SoTA-Echoing"
-line_start: 92586
-line_end: 92626
+line_start: 92500
+line_end: 92540
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -60,5 +60,5 @@ The [RCA² guidance, Appendix 6, p.39](https://www.ihi.org/sites/default/files/R
 
 These are established professional contributions. Their clinical investigation and reporting arrangements remain specific to that practice.
 
-This branch connects a supported cause repair with revision and delivery of results that relied on the defective basis. A sufficient specialist repair can finish. The wider connection is useful when changing a source leaves its working forms or earlier products unchanged. Its general explanation and constructed case support examination of that choice; effects in a practice require that practice's evidence.
+Trace the defect to what produced it. A specialist may be able to repair it there. When other results depend on the old version, follow those dependencies into use and revise the affected results. In §5.4 the reader can see why changing a review template still leaves earlier instructions in circulation. Establish effects in practice from evidence of that practice.
 

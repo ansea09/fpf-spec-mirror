@@ -6,12 +6,12 @@ section_id: "C.36.RP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:11 — SoTA-Echoing"
-line_start: 101114
-line_end: 101133
+line_start: 101110
+line_end: 101131
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -46,4 +46,6 @@ The accepted trade-off is the time and support needed to make a missing operatio
 Stanley and Lehman's [2015 stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) supplies this challenge to selecting solely by a known destination. [Enhanced POET (2020), §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf), supplies a computational construction in which difficulty relative to available agents, novelty and transfer work together. Its experimental environments support that combination under their conditions; they do not determine how a laboratory or ensemble should teach and retain its methods.
 
 With a fixed retention and practice budget, preserving the possibility of variation consumes resources that could support present work. Accept that trade-off where an attainable continuation is worth trying; §4.6 uses C.40 to develop it and C.18/C.19 for the relevant archive and live-pool choices. Retain an earlier variant when continued use, comparison or recovery needs it (§4.3). Reconsider retention when the variation becomes unattainable, its means become too costly, or another arrangement supports the useful continuation with less burden.
+
+[Morris, *Contagion*, §5](https://snap.stanford.edu/class/cs224w-readings/morris98contagion.pdf#page=13) explains how ties can sustain a choice. Section 4.6 asks who could move first and uses [Acharya et al., Theorem 14](https://arxiv.org/pdf/1001.4213#page=5) on reachability. A contact only counts if it supports the required transfer. DTM.4 §5.3 shows what an adoption claim would require beyond a reason to change.
 

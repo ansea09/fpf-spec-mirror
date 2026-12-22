@@ -6,12 +6,12 @@ section_id: "C.39.WA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:5 — Archetypal Grounding"
-line_start: 91410
-line_end: 91459
+line_start: 91324
+line_end: 91373
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -26,15 +26,15 @@ The following constructed cases expose different transitions in the Method. Thei
 
 #### C.39.WA:5.1 - Mathematics replaced by a multiplication
 
-“2 × 2 = 4” completes a request for that product. In an introduction to mathematics, it could serve as an illustration. If examples suggest a conjecture, the editor looks for the argument that settles it over its stated range. In a survey, the editor also asks how construction, proof and the chosen branches fit together. Checking the displayed multiplication establishes its numerical result.
+“2 × 2 = 4” answers a request for that product. An author can draw two rows of two dots and label the first factor ‘rows’ and the second ‘dots per row’. If one dot is added to each row, which factor changes? The editor of a survey of mathematics still needs to explain how construction, proof and the selected branches fit together.
 
 #### C.39.WA:5.2 - Rebuild an explanation around the conditions of recovery
 
 A technical author is asked to explain how a specified service design can resume within 60 seconds of a primary-server interruption while preserving acknowledged updates. The reader must be able to assess the proposed recovery and revise that assessment when the time requirement changes. The available draft describes the primary and backup servers and reports a successful backup start-up test.
 
-The author first tries to order the account by those components. Returning to the reader's question reveals what that order leaves unexplained: how the acknowledged state reaches the new writer, and when clients may safely use it. The design supplies three relevant facts: acknowledgement follows replication of the log entry; the old writer's authority is removed before the backup receives authority; the client route opens after restoration of the required state. The author connects these facts through the conditions that each transition needs and produces. This gives the account its organization: preservation of acknowledged state, transfer of authority, and restoration of usable service.
+The author first orders the account by server. That leaves two questions open. How do the acknowledged updates reach the new writer? When may clients resume? In this design the primary acknowledges an update only after the backup has stored its log entry. That log survives the specified interruption and remains accessible to the backup. The old writer loses authority before the backup receives it. The client route opens only after the new writer has restored all acknowledged updates. The author can now organize the account around state preservation, transfer of authority and usable service.
 
-That organization changes the text. The replication rule moves next to the claim about preserved updates, where it supplies the claim's premise. Authority transfer is explained between detection and recovery by the new writer. The start-up test stays with the narrower claim it supports. The new connecting explanation tells the reader why an available process, correct state and permission to write must coincide before the service can resume. A list of servers could not explain that coincidence.
+Explain why those conditions need to hold together. A running server could lack an update or lack authority to write. Keep the start-up test as evidence of start-up. Trace acknowledged updates through the surviving log to the restored state, and the right to write through the transfer of authority to the new writer.
 
 The author then develops the timing paragraph from the same dependencies. In this constructed design the bounds cover successive elapsed intervals: at most 8 seconds from interruption to detection, 12 more until authority has transferred, 15 more until restoration is complete, and 5 more until clients can use the route. These intervals include waits and handovers between the milestones. Adding their bounds covers the entire interruption and gives at most 40 seconds. The text attaches the conclusion to that order and to the replication, authority and timing premises. A reviewer can now follow both questions in the commission: what preserves the acknowledged updates, and what supports the recovery bound. These premises support the bounds for the specified design. An account of recovery at an actual installation would need evidence about that installation and the event in question.
 
@@ -60,7 +60,7 @@ The completed entry contains that field explanation and the connections at the f
 
 A mathematics author is commissioned to explain finite-dimensional linear maps to readers who can solve elementary linear equations. The account must connect maps, equations and matrix calculations so that readers can reason about existence and uniqueness of solutions. This scope is part of the commission. The available notes define a map, introduce a matrix, and then present successful calculations in that order.
 
-The author recovers what must be explained before choosing a more elaborate calculation. Two questions organize the subject: which outputs can a map attain, and which inputs it treats alike? In the standard theory, the image answers the first question. Linearity gives the second a common construction: $T(x)=T(y)$ exactly when $x-y$ lies in the kernel. Consequently, $T(x)=b$ is solvable when $b$ is in the image; after one solution $x_0$ is found, all solutions have the form $x_0+k$ with $k$ in the kernel. The [UCL account of linear maps](https://www.homepages.ucl.ac.uk/~ucahmto/0007_2021/3-3-linear-maps.html) supplies the definitions and structural grounds.
+The author recovers what must be explained before choosing a more elaborate calculation. Two questions organize the subject: which outputs can a map attain, and which inputs it treats alike? In the standard theory, the image answers the first question. Linearity gives the second a common construction: $T(x)=T(y)$ exactly when $x-y$ lies in the kernel. Consequently, $T(x)=b$ is solvable exactly when $b$ belongs to the image. Given a solution $x_0$, the solutions are precisely $x_0+k$ with $k$ in the kernel. Thus a solvable equation has a unique solution exactly when the kernel contains only zero. The [UCL account of linear maps](https://www.homepages.ucl.ac.uk/~ucahmto/0007_2021/3-3-linear-maps.html) supplies the definitions and structural grounds.
 
 These relations give the author a reason to change the exposition. The new opening states the two questions and derives their connection through linearity. The kernel and image definitions now help answer those questions. A solved equation is placed after the solution-set construction, so the reader can see which features of that calculation arise from the common relation. The matrix section explains how selected bases represent the map and make calculation possible. A change of basis can change the matrix while retaining the map and the two structural questions.
 

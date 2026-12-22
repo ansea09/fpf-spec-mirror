@@ -6,12 +6,12 @@ section_id: "E.4.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:4 — Solution"
-line_start: 103767
-line_end: 104066
+line_start: 103765
+line_end: 104058
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -63,11 +63,11 @@ This connected account is ordinary content about Methods and their uses. Call it
 
 Use C.39:4.3 to work backward from the reader's needed result and forward through a proposed connection. Its difficulty/remedy account in C.39:4.3.2 covers incompatible intermediate results, whole conditions, missing useful applications, hidden assistance, replacements, unavailable coordination, unclear returns, mistaken distinctions and unwarranted sequence. Work on the failure you found, using the contribution that supplies its remedy when you need it. The table need not be traversed for every framework contribution.
 
-For framework authoring, distinguish two gaps. An operation or relation may be missing from the proposed Method; construct it with the relevant professional Methods. Alternatively, the way may already be understood by its developers while the public explanation fails to teach it. Develop that explanation through C.39:4.5 and E.8:4.2.1.1. A reader's successful private invention exposes useful candidate content; it does not establish that the framework already supplies it.
+If an operation or relation is missing, construct it with the relevant professional methods. If its authors know how but readers have to invent it, recover the authors' contribution through C.39:4.5 and [E.8 §4.2.1.1](https://fpf.tools/E.8:4.2.1.1). A reader's invention suggests a repair. It gives no evidence that the existing explanation taught it.
 
-Follow the construction to its receiving use and include necessary preparation, performer capability, means and access. Unknown facts, wrong object distinctions, missing operations and incompatible demands call for different remedies. Two of them may arise at the same join. General authoring guidance can explain the needed contribution without possessing a professional means to supply it; name what is missing instead of promising that the action can be carried out.
+Follow the construction into use. Who can perform it, with what preparation, means and access? A missing observation or fact, a mistaken distinction, an unknown operation and incompatible demands call for different repairs. Several can occur at one connection. Name any contribution still missing.
 
-**What must a practitioner be able to reconstruct?** Show how the operations fit together in the source and why. A new method can come from changing how familiar operations are selected, joined or coordinated. Give the formula when available. Derive it in the terms of the practice. Where does each value come from? Under what conditions does the result change a choice? For example, C.39.SMS:4.2 connects a sampling interval to a bound on how fast tracking error can change. A sample mean alone leaves the interval open.
+**What does putting the methods together let the practitioner change?** Where one method uses another’s result, show how. Where both follow from one principle, derive each in its own terms. What does a different selection, order or coordination of familiar operations make possible? Where a formula gives or checks the choice, derive it in the practice’s terms. What in the work supplies each value? To [choose a sampling interval](https://fpf.tools/Library.Reference:1.1.6), a designer uses the dynamics to bound how fast tracking error can change. That bound turns the margin at a reading into the time it covers. The sample mean alone leaves the choice open.
 
 If an exact answer seems out of reach, derive what the premises do entail. Could identical readings call for different settings? Identify the missing observation or premise. Give a bound or conditional rule if it settles the choice. Explain what still needs observation before offering a heuristic. Show how to return to each contributing explanation and who can use the result when.
 
@@ -89,17 +89,11 @@ If a diagram uses “vertical” for Method composition and “horizontal” for
 
 #### E.4.CM:4.4 - Compare the proposed contribution with what readers already receive
 
-Use E.8:4.1.3 on the same working situation and comparable reader preparation. Follow the available public explanation to a result, then follow the candidate. Name the first changed action, result, condition, stop or amount of necessary reconstruction.
+Apply E.8:4.1.3 to the same difficulty with comparable preparation. Where does the proposed account first change what the user can do, obtain, detect, or stop having to reconstruct? If the existing source already explains the joining rule, fix access. If only an expert can supply it, develop the rule.
 
-A reference to a supplier is sufficient only for the operation that supplier explains. If the author had to invent a consequential joining rule, that rule is a candidate contribution, even when the supplier list is unchanged. Conversely, if an existing public treatment gives the joining rule and its use, prefer that owner or repair discovery.
+**What can the edition now omit?** [Try the omissions together](https://fpf.tools/C.39.SMS:4.4). Replace repeated proofs with the local premises and the application of the shared result. Repeat the comparison from those shortened passages, including the cost of reaching and using the result. Keep a local derivation where it does useful work the connection cannot supply economically. A newly explained interaction can earn its place even when it replaces nothing.
 
-Test the proposed savings against its maintenance cost and burden. A second full copy of every constituent is usually worse than a developed whole explanation with precise returns to reusable suppliers. A wrapper that adds formal records but no useful move should be reduced or omitted. An incorrect synthesis does not become valuable merely because it differs.
-
-Record the gap when neither treatment answers the question. Keep it open if an expert solves the problem with a contribution neither treatment gives its reader.
-
-When selecting the composite would settle a consequential audience, support or shared-change boundary, use E.4.PFAD:4.1.1. Compare the complete useful arrangement for the intended human, human-with-AI or AI use, including acquisition and recurring costs; do not count constituent availability as delivered whole capability.
-
-E.8:4.2.1.1 allows a competent-reader method account, fuller pedagogical companions and short reminders to serve different uses without multiplying authoritative Methods. A straightforward completion within an existing pattern can retain the local comparison above.
+If neither account suffices, identify the gap. For a consequential audience, support or shared-change boundary, apply E.4.PFAD:4.1.1 to the complete arrangement for human or AI use, including combinations, acquisition and recurring costs. E.8:4.2.1.1 allows different teaching depths with one authoritative Method.
 
 #### E.4.CM:4.5 - Choose the public owner by problem and scale
 
@@ -194,9 +188,9 @@ This account develops the connections among the existing recovery, allocation, d
 
 **Inputs and applicability.** Start with a named receiving practice and use, inspectable source contributions, their roles and limits, and the relevant current FPF/DPF supply. Recover the source's connected explanation before selecting its Method contributions.
 
-**When the source methods leave the subject open**, use [C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices) to develop the common grounds for choosing and revising methods across schools and practices. Give the reader the reasoning from a difficulty to a choice, with access to each specialist operation at the point of use. Explain a shared principle where a practitioner can use and revise it. Follow a change in the principle through each line of reasoning that relies on it. A change confined to a specialist technique can leave the other lines intact. For a synthesis in FPF, show how the ontics used in the shared argument let practitioners recognize what their own school deals with and decide which results transfer. State what the field has to supply before a practitioner can act on the conclusion.
+**When the source methods leave the subject open**, [recover the schools’ objects and operations](https://fpf.tools/C.39.SMS:4.2), then [derive the shared argument](https://fpf.tools/C.39.SMS:4.3). Show what each field supplies and how a change travels through the methods that depend on it. [Make the connection usable from the field question](https://fpf.tools/E.11:4.5.1), then test what the published account replaces (§4.4).
 
-**When the methods you draw on are themselves methods of synthesis, use [C.39:4.3.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39433---build-and-revise-a-methodological-synthesis) on their work as authors.** For instance, interfield theorizing helps an author propose a relation between two aspects of a phenomenon and derive a question about their connection. In *best fit* framework synthesis, findings that fall outside an initial model can change its categories and their relationships. Taken together, these moves give a framework author something to do when a sound recommendation disappears from a proposed general method. Treat the lost recommendation as a clue to a dependence that the shared explanation leaves out. If more than one revision could recover the recommendation, derive an action on which they disagree and compare their grounds. A direct explanation of the loss can already determine which revision is needed. Put the resulting rule in the pattern whose users need it across cases, and return the specialist technique and its conditions to the field method. Leave competing accounts available when the source material cannot distinguish them. The [account in FPF.Reference:16.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1682---production-and-situated-use-are-different-contributions) follows the change of method in a published study. [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) · [Carroll and colleagues, *“Best fit” framework synthesis: refining the method*](https://doi.org/10.1186/1471-2288-13-37)
+**To synthesise methods of synthesis, apply [C.39 §4.3.3](https://fpf.tools/C.39:4.3.3) to the work of synthesis authors.** For instance, interfield theorizing helps an author propose a relation between two aspects of a phenomenon and derive a question about their connection. In *best fit* framework synthesis, findings that fall outside an initial model can change its categories and their relationships. Taken together, these moves give a framework author something to do when a sound recommendation disappears from a proposed general method. Treat the lost recommendation as a clue to a dependence that the shared explanation leaves out. If more than one revision could recover the recommendation, derive an action on which they disagree and compare their grounds. A direct explanation of the loss can already determine which revision is needed. Put the resulting rule in the pattern whose users need it across cases, and return the specialist technique and its conditions to the field method. Leave competing accounts available when the source material cannot distinguish them. The [account in FPF.Reference:16.8.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1682---production-and-situated-use-are-different-contributions) follows the change of method in a published study. [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) · [Carroll and colleagues, *“Best fit” framework synthesis: refining the method*](https://doi.org/10.1186/1471-2288-13-37)
 
 When several actions rely on a principle or argument, use B.5.RA to recover its reasons and dependent conclusions; F.0.2 compares those explanations across source ontologies. Reuse an adequate recovered account. Definitions, explanatory principles and empirical claims retain their contribution and status rather than becoming steps merely to enter this Method-development branch.
 
@@ -243,11 +237,11 @@ The connection is reusable even when the work starts at a later missing result. 
 
 ###### E.4.CM:4.8.5.1 - Worked connected application — H, L and W
 
-This is a constructed application, not a report of completed empirical validation. A practitioner wants a small language for reviewing and adapting a Method description.
+Suppose a practitioner wants a small language for reviewing and adapting a Method description.
 
-Handbook H, edition 3, §4, supports reuse of an earlier review after a display-only change. Paper L, edition 1, §2, limits that reliance to matching reviewed claims, question and qualification window. A returned MR account W, version 2, reports that a team shortened a warning; it preserves two rival explanations, harmless redundancy and a missed condition. The new language must not turn that report into an admitted shortcut Method.
+Handbook H, edition 3, §4, supports reuse of an earlier review after a display-only change. Paper L, edition 1, §2, limits that reliance to matching reviewed claims, question and qualification window. A returned MR account W, version 2, reports that a team reused the review after shortening a warning. They may have removed a redundancy or missed a condition. The new language must not turn that report into an admitted shortcut Method.
 
-**First use.** A.3.1.DR preserves H and L source-locally; W remains a separately returned candidate account. F.0.2.MA reuses A.3.1.CC's existing coherence contribution and carries L's narrower condition into the description. Tool-specific layout instructions remain at H. The allocation produces a conditional reuse answer and an unresolved W remainder, not a new Method count.
+**First use.** Check that L addresses the same use of the earlier review as H. Keep both accounts in their own terms (A.3.1.DR). Reuse A.3.1.CC’s coherence rule and put L’s condition where a reviewer compares the claims, question and qualification window (F.0.2.MA). Leave tool-specific layout instructions in H. Did the earlier review still cover the revised description? Compare the warnings. Would either wording allow reliance where the other requires a new review? W alone leaves that open.
 
 If that one description settles the receiving use, A.3.2.DE is sufficient and the practitioner stops. For recurring allocation, review and source-return questions, E.8.ML connects independently useful entries: the review relies on the allocated condition, and a missing coverage relation returns to the affected source decision. This arrangement does not establish three parts of a review Method.
 
@@ -255,11 +249,11 @@ C.37.CF compares earlier prose A with revised prose B that adds the matching-con
 
 F.0.2.RC reconstructs the promised reliance answer. A topic entry and source citation are insufficient if the condition cannot be recovered. Its first result names the missing condition or confirms recoverability only for this bounded case.
 
-**Changed condition.** H becomes available only as excerpts. A new receiving use requires rechecking an argument outside them, and the retained allocation contains only its locator, not the argument. The recheck now has an unavailable basis. Return that dependent use to source recovery, use a separately justified sufficient basis, or narrow or stop it. Keep the earlier result with its historical basis, L's independently supported condition and W's unresolved status. Another pattern that copied the missing premise is affected even if its file did not change.
+**Changed condition.** H becomes available only as excerpts. A new receiving use requires rechecking an argument outside them, and the retained allocation contains only its locator, not the argument. Recover the argument to recheck H. If you cannot, leave that recheck open. An independent argument may still justify today's decision. Otherwise narrow or suspend the use. Keep the earlier result with its historical basis, L's independently supported condition and W's unresolved status. Another pattern that copied the missing premise is affected even if its file did not change.
 
 C.39.MC continues from this newly missing result. If only source availability changed, reconsider the current judgment. If the reader instead asks whether publication is authorized, identify that new use and its required result. A prior review is not publication authorization. In Work, identify the chooser and performer.
 
-A useful answer to this case preserves the first action, condition and stop, distinguishes the three source roles, makes no invented part Method, and localizes reconsideration without losing another dependent use. A rehearsal of these answers tests the explanation. It does not measure production cost, human performance, transfer or causal superiority.
+To find out whether readers can use the connection, give them the changed access to H before showing the response. Which decision must they revisit, what do they need from H and what can they still rely on? A reader who repeats the proposed answer after seeing it may still need help recognising the occasion.
 
 ###### E.4.CM:4.8.5.2 - One sufficient direct description
 

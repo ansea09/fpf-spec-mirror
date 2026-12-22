@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.14.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
-line_start: 117539
-line_end: 117994
+line_start: 117549
+line_end: 118004
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -171,7 +171,7 @@ An ordinary result may omit identifiers it does not consume while keeping all fa
 > Use A.10 when the source-to-use relationship must be made explicit or replayable, retaining already sufficient direct support; use F.6 for consumed assignment-bound attribution and B.3 for a current assurance claim. Each remains governed by its own conditions.
 
 > **E.14‑P.8 – Explain what the working model lets the reader decide.**
-> When a pattern claims a Working‑Model benefit, it **SHALL** state the problem and give the grounds the reader needs to recognize it, use the model’s distinctions and know when the decision also needs assurance. A direct account, a comparison or a worked case can supply those grounds under E.7. Preserve the part of the explanation on which the reader’s judgement depends.
+> When a pattern claims a Working‑Model benefit, it **SHALL** state the problem and give the grounds the reader needs to recognize it, use the model’s distinctions and know when the decision also needs assurance. What observations or premises warrant that judgement? Give the argument. Use E.7 when a reader needs help following its application.
 
 ### E.14:5 - Layer Standard & Downward Flow (Working‑Model → Assurance)
 
@@ -301,13 +301,13 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 **Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
 
-**Assurance text.** This worked slice elects empirical assurance for a current reliance question.
+**Assurance text.** Suppose we need empirical grounds for attributing the measurement to the station.
 
 `Pump37InspectionPlan-E3`, admitted as a `U.WorkPlan`, had designated the intended measurement and selected `PumpVibrationMeasurementMethod-E2`, admitted as a `U.Method`; it cited `PumpVibrationProcedure-E5`, admitted as a `U.MethodDescription`, only for the setup and calibration claims used by the plan.
 
 The measurement domain declares `PumpVibrationMeasurementAssignment` as the assignment species for this work. `RA-ConditionMonitoring-7-E4` is its occurrence, is held by `ConditionMonitoringSystem-7`, and covers the measurement interval.
 
-During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. A display that relayed the same value could answer the reader’s question about the reading while leaving the performer of the measurement unknown.
+During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. To see why those records matter, imagine a display relaying the same value. You could report the reading without knowing who measured the vibration.
 
 The applicable A.6.1 bindings identify `Pump-37`, the sensor indication, calibration coefficients, and returned measurement value. Classification of the System under `PumpVibrationMeasurementSystemRole` is a separate claim.
 
@@ -458,7 +458,7 @@ Reconsider it when a reader cannot recover a consumed condition or a competing p
 **Builds on:**
 
 * **E.8 Authoring Conventions & Style Guide** — section order, style principles, and mandatory safety subsections used here.
-* **E.7 Archetypal Grounding** — grounds a claim in the relation that warrants its use. In E.14:6.1 an installed configuration supports a claim about this skid. In E.14:6.2 the asserted knowledge relation determines which mapping, argument or observation the reader needs.
+* **E.7 Archetypal Grounding** — helps an author show readers how to apply a relation warranted in the practice. In E.14:6.1 an installed configuration supports a claim about this skid. In E.14:6.2 the asserted knowledge relation determines which mapping, argument or observation the reader needs.
 * **C.2.3 Formality of an Episteme (F)** — governs assessment of expression properties and any local ordered summary. The assessment establishes neither readability nor assurance; a notation change preserves it when the relied-on properties and interpretation remain unchanged.
 
 **Coordinates with.**

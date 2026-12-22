@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 99846
-line_end: 100446
+line_start: 99827
+line_end: 100427
 dependencies:
   - "A.12"
   - "C.11"
@@ -313,7 +313,7 @@ Test that division before relying on it. Suppose the same setting reaches the lo
 
 If both joint and local decisions work, compare response times, the cost of keeping local rules current and the scope they leave for action. Group functions into layers by what they contribute and identify what each layer supplies to the others (C.30.STRAT:4.2). To explain an existing system, trace which of those connections it actually uses (§4.1.1).
 
-[Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements) applies this comparison to current work, the rule for choosing an action and the evidence for changing that rule. One contribution can change while the others still serve their purpose.
+[What could the feedback revise?](https://fpf.tools/Library.Reference:6.5.3) In [Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3), orientation shapes what participants notice and how they can act without asking. Try removing a wait for approval in the proposed plan. What observation would go with it? Recover that observation locally or arrange earlier guidance if it matters. Can the resulting initiatives still work together? Keep a division that works. [Redesign the arrangement](https://fpf.tools/C.32.LCA:4.4) when the division of decisions prevents timely control. Check the changed continuation again.
 
 **Control engineering.** In a state-space model, state evolves with input and disturbance. Observations depend on state. A controller selects inputs subject to constraints and requirements on the continuation. When an estimator predicts the next state, what input should it use? If a drive limited the request, predicting from the request can make an external disturbance seem responsible for the discrepancy. Recover the applied input or allow for the remaining possibilities. Linear dynamics, bounded disturbances and a specified observation model can support set estimates and robust feasibility calculations. The model leaves goal legitimacy, unknown mechanisms and unmodelled interference open.
 
@@ -499,7 +499,7 @@ The completed recommendation is: "Retain expert-supported delivery and undertake
 
 During practice, a new observation makes an exercise variation a plausible way to improve the next session. An AI recommender can compare it at low cost within its available means. Suppose the available comparison supports no improvement in attainable learning or later use over the selected exercise, while discussing the change would interrupt the team's work.
 
-Retain the selected programme: the attainable comparison was worth making, but its result gives no reason to present this variation or require the team to investigate it. Reuse that comparison while its basis holds. A newly feasible exercise that develops the missing judgement sooner could instead justify advice even while delivery remains successful.
+Retain the selected programme. The comparison was worth making if its expected benefit justified the effort before the result was known. Its result gives no reason to present this variation or require the team to investigate it. Reuse that comparison while its basis holds. A newly feasible exercise that develops the missing judgement sooner could instead justify advice even while delivery remains successful.
 
 During implementation, team members examine previously unseen cases, decide which assumption matters and explain the resulting change of diagnosis. The receiving work then checks those judgements with appropriate subject evidence.
 

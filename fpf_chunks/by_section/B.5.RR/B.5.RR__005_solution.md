@@ -6,7 +6,7 @@ section_id: "B.5.RR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:4 — Solution"
@@ -73,9 +73,9 @@ Each new set comes from a grounded argument. A cycle alone contributes nothing. 
 
 **To reconsider the conclusion**, look for a set whose members all hold in the case at hand. To see what you still need, remove the premises you have from each alternative and again discard duplicates and strict supersets. Which remaining requirements can you meet together, in time and at acceptable cost? The shortest list need not be the cheapest to satisfy.
 
-**To anticipate loss**, take the sets that suffice now. Losing grounds for at least one member of each set leaves no intact argument among them. To find the minimal such losses, choose one member from each set, combine the choices and discard duplicates and strict supersets. An empty sufficient set survives any loss of variable premises. If you can gain new grounds at the same time, evaluate the resulting case against the full list.
+**Which losses defeat every argument?** Take the sufficient sets valid now. A loss defeats them exactly when it hits every set. For [minimal cuts in a fault tree](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf#page=174) use working paths as sufficient sets. Start with the empty loss. Take one set at a time. Keep losses that hit it. Extend each other loss by each possible single hit, discarding duplicates and strict supersets. A smaller loss can take the same later hits. An empty sufficient set survives every loss. The list can grow exponentially. For one proposed loss try finding a surviving path directly. If new premises can arrive, include the ways they enable.
 
-Use these sets to recover what follows from the premises. To find out which argument someone actually used, recover their reasoning at the time. To assess a possible change, check which combinations can really occur. Establish separately whether two contributions can share a performer or a resource. If adding a fact can defeat a conclusion, resolve the conflict under the governing rule in each case and reconsider the affected reasoning (§4.3).
+A fault tree can miss a failure of choice. If the fault indicator fails, [can the operator still select a working repair in time?](https://fpf.tools/C.40.OP:4.4.1) Decide [which tests can replace a record](https://fpf.tools/Library.Reference:1.1.7) from the use of the evidence. Check shared resources. For actual reliance trace the argument used at the time. If new facts can defeat an inference, resolve the conflict under the applicable rule (§4.3).
 
 Listing sets can cost more than repeating the inference. For example, if each of ten requirements has its own two independent alternatives, there are 1,024 minimal sets. Keeping the ten pairs and the rule that requires all ten lets you check a new case directly. Use the list when comparing the alternatives themselves earns that effort.
 

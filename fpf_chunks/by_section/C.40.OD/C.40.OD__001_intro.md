@@ -6,12 +6,12 @@ section_id: "C.40.OD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__001_intro.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:intro — Intro"
-line_start: 97693
-line_end: 97698
+line_start: 97668
+line_end: 97673
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

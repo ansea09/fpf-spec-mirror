@@ -6,12 +6,12 @@ section_id: "E.6:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__006_archetypal-grounding-system-episteme.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:5 — Archetypal Grounding (System / Episteme)"
-line_start: 107825
-line_end: 107837
+line_start: 107815
+line_end: 107827
 dependencies:
   - "E.2"
 keywords:
@@ -19,7 +19,7 @@ keywords:
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. Even another five hours for that same engineer would leave a missing checker if that person must be independent of the extractor. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 

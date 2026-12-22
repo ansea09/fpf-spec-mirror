@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.1.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
-line_start: 70404
-line_end: 70715
+line_start: 70420
+line_end: 70731
 dependencies:
   - "A.1.1"
   - "A.10"

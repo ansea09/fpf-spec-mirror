@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 64891
-line_end: 65224
+line_start: 64911
+line_end: 65244
 dependencies:
   - "A.15"
   - "A.19"
@@ -144,7 +144,7 @@ For this example's current question, the field names `C.30` as the next applicab
 
 For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
 
-Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. The record below can preserve a generation account. To obtain variants, run the generator or perform the Method another way.
+Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. A generation record preserves what ran. If the gains of an evolutionary algorithm disappear between runs, [trace which parts of the winner the next run actually uses](https://fpf.tools/C.40:4.2.5). The answer can change what you retain. To obtain variants, run the generator or perform the Method another way.
 
 When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
 
@@ -312,7 +312,7 @@ Before giving up access, work out which **complete methods** the developer could
 
 Suppose each method has two comparable times `a, b` for two workloads. The customer will choose the weight `p` anywhere in `[0,1]` before the developer chooses a method. Minimize `(1 − p)a + p b`. Keep feasibility and both times fixed. One old score per method can hide which workload took longer. Given exact scores `u, v` for the same method at distinct weights `r, s`, recover the score at `p` as `u + (p − r)(v − u)/(s − r)`.
 
-**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** for every weight would omit Y.
+**Example.** Choose a procedure, then verify its result. Procedures X and Z each take two minutes on either workload. Y takes three. Verification takes six minutes, including five for setup if it has not already been done. X leaves that setup ready only on the first workload, Z only on the second, Y on both. Each complete method requires its own procedure. The time pairs in minutes including verification are `(3, 8)` with X, `(8, 3)` with Z and `(4, 4)` with Y. Dropping Y loses nothing at either extreme. At equal weights it raises the best score from 4 to 5.5 minutes. Even the full list of best **procedures** by their time before verification for every weight would omit Y.
 
 **How much could the cut cost?** Use this test for two nonempty finite sets of complete methods, with the reduced set contained in the original. Each cost must follow a straight line (an affine function) on the same closed bounded interval.
 

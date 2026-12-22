@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 114463
-line_end: 115240
+line_start: 114443
+line_end: 115224
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -435,13 +435,19 @@ The FPF Readme carries a selected set of current public examples and their optio
 
 #### E.11:4.5.1 - Architectural Reference, local recognition, and first-entry terminology
 
-The First Principles Framework Architectural Reference explains the language as a whole, including the connections and grounds behind the README entries. Use E.11.DSG and E.11.PFP:4.7 for that complete account. It uses plain engineering language before FPF vocabulary and explains the cross-cutting ideas once rather than copying the scenario set.
+The First Principles Framework Architectural Reference explains the language and the connections behind the README entries (E.11.DSG, E.11.PFP:4.7). Start in plain engineering language. Gloss consequential FPF terms on arrival. Explain cross-cutting ideas once.
 
-Its coverage includes transdisciplinary use without collapsing local meaning; local closure in an open world; holons, systems, epistemes, and architecture as structure; `EntityOfConcern` and description/publication/view separation; thinking-through-writing; epiplexity; first-principles-to-work; mathematical lenses and FormalSubstrate distinctions; ontology-first wording repair; evidence/assurance/gate/decision/work separation; characteristic spaces, quality, NQD/OEE, and improvement; novelty, diversity, and SoTA; and didactic primacy.
+Cover transdisciplinary use with local meanings, local closure in an open world, holons, systems, epistemes, architecture as structure, the subject (`EntityOfConcern`) versus its description, publication and view, thinking through writing, epiplexity, first principles in work, mathematical lenses and FormalSubstrate, ontology in wording repair, evidence versus assurance, gates, decisions and work, characteristic spaces, quality, NQD/OEE, improvement, novelty, diversity, SoTA and didactic primacy.
 
-A strict FPF term that carries the explanation receives an immediate plain gloss. Pattern IDs are addresses for stricter treatment, not the main explanatory language.
+Use a pattern’s `Problem frame` for precise recognition of its subject (`EntityOfConcern`), problem, cost of missing it, first admissible action, result and ordinary non-use. Compare candidates there only for a real ambiguity. Otherwise use the README, ToC, `Relations` or a worked comparison.
 
-A pattern's own `Problem frame` is the local high-precision recognition section. It makes recoverable the primary `EntityOfConcern`, working problem, failure if missed, first admissible action, practical result, and ordinary non-use boundary. Add candidate-pattern comparison only when a real discoverability ambiguity exists; otherwise keep cross-pattern comparison in README, ToC, `Relations`, or an expanded case.
+**How will a local question lead to a synthesis?** Use the words and objects of the practice. Give practitioners two ways in, through a difficulty they can describe before choosing a method and through a method they already use. Put the connection in the passage the practitioner or agent actually retrieves.
+
+* What can the local method settle? Find a change it leaves open that could alter the answer. Name the sign of that difficulty while a choice is still possible.
+* Link that question directly to the shared reasoning in the pattern or the connected account. Identify which local objects, relations and operations play which roles there. Show how to obtain the inputs locally. A familiar word can refer to a different thing.
+* Bring the result back. What choice does it change here? What evidence or capability must this practice still supply? If the local result suffices, let the inquiry end there.
+
+A link can carry the whole connection when the correspondence is plain. When a field needs a special inference, teach it in its pattern or worked application (§5.10, [C.39.SMS §4.5](https://fpf.tools/C.39.SMS:4.5)). Keep the shared deduction in one place.
 
 Keep these terms stable:
 
@@ -521,7 +527,7 @@ Several plausible entries alone do not make this record current. The named relia
 
 ##### E.11:4.6.1 - Compare the information the reader actually receives
 
-For a title or cue revision, name the reading operation and compare the material that operation exposes. First discovery, browsing supported working questions, selecting among neighbors and re-finding a known method can need different cues. Understanding an opened body and composing its method with others require the content and relations inside the patterns.
+Compare the material each reading operation exposes. Discovery, browsing, distinguishing neighbours, re-finding a known method and using it with others can depend on different information.
 
 Keep these comparisons distinct:
 
@@ -532,19 +538,15 @@ Keep these comparisons distinct:
 | Full bodies or search windows | What the available passages let this reader recover; the result includes any body explanation actually supplied. |
 | Indexed or retrieved fragments | What the consuming system can find and show from the fields and context it actually receives. |
 
-For a title-only comparison, withhold the fuller cue and the author's intended answer. Keep the task and allowed preparation comparable, include tempting neighboring patterns and an ordinary non-use case, then open the selected body to inspect the promised result and boundary.
+Test discovery from the task and re-finding by a useful technical term. Include plausible neighbours and an ordinary case where the method is unnecessary. Keep the task and preparation comparable. Preserve the first response before offering help. Check the result and limits in the chosen body. Retain useful routes to an answer, a corrected choice or a justified stop.
 
-Preserve an actual first response before giving explanations that could teach the intended choice.
+For titles alone, withhold fuller cues and the intended answer. For AI retrieval, inspect indexed fields, headings, passage boundaries and the text actually returned. Compare scanning, search and contextual retrieval separately. Does a changed heading or parent context reach the index, the reader or both? Separate its effect from that of new body content.
 
-A desk comparison can justify a visible repair; use an actual reading when unresolved interpretations can change the selection or when claiming that a reader recovered the intended question.
+**What survives retrieval?** If the passage promises a method, start there with only the preparation and access the reader has. Follow its connections. Can the reader still establish and use the [distinction that changes the work](https://fpf.tools/E.8:4.2.1.1)? A search can return the right equation without the means to obtain its inputs. A pointer suffices for discovery if the reader can recognise where to go.
 
-For AI retrieval, inspect the real input: the file or index fields, included heading and parent context, chunk boundary and returned passage. A renamed heading can affect only a path that carries its text or resulting representation.
+For a synthesis (§4.5.1), withhold its name. Can a local difficulty or familiar method lead to the shared argument and back to a warranted choice? Try a second practice. Compare what each can now find with what was available before.
 
-Adding context to a fragment is another intervention. A heading scan, a full-text search and a contextual embedding query therefore need their own declared conditions; a result from one does not establish the others.
-
-Check both discovery from a working question and re-finding by a useful technical term. An attractive first click is insufficient if the body returns the reader from a wrong use or the familiar method becomes harder to find. Keep the useful shortlist, correction or no-use return; ordinary comparison needs no extra catalogue or score.
-
-A local AI reading supports that observed response, not a human-effect estimate. Keep any new body content separate from a title or presentation contribution, and use an appropriate description-comparison method when that attribution matters.
+A desk comparison can justify a visible repair. Use an actual reading when competing interpretations affect selection or when claiming discovery. One agent’s response establishes that result under the observed conditions.
 
 
 
@@ -644,15 +646,17 @@ An already accepted engineering account may instead need reader-facing publicati
 
 #### E.11:5.10 - A shortlist, a pool policy or one winner?
 
-A team says, “We need a shortlist, not one winner.” Ask which first result is missing: an admissible comparison, a pool of candidates, policy over that pool, a selected-set declaration, publication of the result, or one local decision. The fact that the current use concerns a governed set changes the choice; a one-winner doctrine is premature.
+What must the shortlist supply? A valid comparison, a set to explore, a policy, a declared selection and publication are different results.
 
 If comparison or aggregation is not yet admissible, inspect `G.0`, `A.19.CN` and the relevant `A.17–A.19` bodies; `A.19.CPM` or `A.19.SelectorMechanism` becomes current when the comparator or selector structure itself is unsettled.
 
-For generation and archive/front stewardship while forming the pool, open `C.18`. For policy over still-live candidates, open `C.19`.
+Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record what ran](https://fpf.tools/C.18:4.3) and [keep an archive or update a front](https://fpf.tools/C.18:4.4). To [continue, retain or drop a line](https://fpf.tools/C.19:4) use C.19. If the grounds for that choice are missing, [develop them](https://fpf.tools/C.19:4.0).
+
+**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. A gain in learning speed could change which parents to retain.
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
-If the actual question is one local choice, open `C.11`. If the action or option is already fixed and the missing result is a tool or service call plan or checkpoint return, use `C.24`, including for a call that performs an already chosen comparison. Stop at the correct direct body or a sufficiently discriminated candidate set; neither a shortlist nor the order of these examples prescribes a sequence. If several inspected pattern uses still need a recommendation or coordination, take that question to `E.11.PUR`.
+For one local choice use C.11. For a tool call, call plan or checkpoint return after the action is fixed use C.24. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
 
 
 

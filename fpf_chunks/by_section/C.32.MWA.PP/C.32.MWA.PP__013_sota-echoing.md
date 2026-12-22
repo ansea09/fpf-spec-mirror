@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__013_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:11 — SoTA-Echoing"
-line_start: 85828
-line_end: 85856
+line_start: 85827
+line_end: 85855
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

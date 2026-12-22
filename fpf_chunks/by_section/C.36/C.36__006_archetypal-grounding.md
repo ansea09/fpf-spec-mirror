@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 88112
-line_end: 88218
+line_start: 88071
+line_end: 88141
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ keywords:
 
 ### C.36:5 - Archetypal Grounding
 
-For example, consider a dance school deciding how a festival’s feedback could change what students practise. Earlier feedback gives the editor an opportunity to change the syllabus. Instructors must then have access to the adopted revision in time to use it. What students practise depends on the tasks the instructors actually set. Each link suggests a different intervention if the preceding link already works.
+For example, a dance school asks how earlier festival feedback might change what students practise. Follow the feedback into a draft syllabus, then find the editorial action or rule that put the revision into effect. Did instructors receive it in time? Which tasks did they set and what did students practise? Each link suggests a different intervention if the preceding link already works. To credit earlier feedback, establish what else changed and what grounds the comparison (§4).
 
 **Example of choosing where to intervene in transmission.** A music school wants new ensemble leaders to be able to bring players in silently at a concert. The method uses a preparatory gesture that lets the players anticipate the beat on which they enter. In rehearsal a spoken count also works. Six of twelve leaders use the gesture in their recorded rehearsals. Should the school change which rehearsals trainees observe, change the teaching or keep the present arrangement?
 
@@ -73,59 +73,23 @@ Now suppose all twelve leaders can already bring players in silently, and a rehe
 
 The count of six was consistent with all three accounts. To choose an intervention, establish which part of the practice the successors need, how it could reach them and what they would still have to supply. For a claim about the effect of a change, compare what the successors achieved with what they could have achieved under the earlier arrangement.
 
-The engineering-product-family and music-and-dance slices below show how unlike projects recover Methods, Work, variants, memory epistemes, recognition or selection relations, mediating Systems, and refresh without inventing one root culture kind.
-
-The AI-agent slice separates a project's benchmark choice from performed change and from later evidence that a wider practice generated, copied, recognized, selected, retained, or lost variants. The neighboring-boundary table then gives reduced non-use cases for claims that stay with their direct patterns.
+For a practice that changes as it spreads, trace a variant from what was available to what people actually took up and passed on. Which new work would change your account of transmission?
 
 #### C.36:5.1 - Engineering Product Family
 
-An engineering lead has an archive of candidate cooling-module designs, a Q-front over energy use and maintainability, competitor product families, and a roadmap pressure to keep more than one line current. The first C.36 question is not "which module is best?" but whether the project is shaping a product-family culture: shared methods, work products, review criteria, memory epistemes, local system-role kinds and any obtaining assignments needed for Work attribution, architecture-candidate generation, selection regimes, and refresh rhythm.
+An engineering lead must keep several lines of cooling modules current. The archive and the front for energy use and maintainability show candidates for reuse (C.18, C.19). What has the next design team inherited?
 
-If the question is only archive or front treatment, use `C.18` and `C.19`. If the team is changing how the engineering organization generates, recognizes, retains, compares, and learns from module variants, explain those relations in a sufficient account, using the optional case card if helpful. Use `E.18.1` when problem-to-work carry-through is needed.
+Pick a later design. Which earlier module, design rule or test did the team obtain? Follow the decision to find what they reused, changed and passed on. If two teams chose the same module, check for a common supplier before crediting transmission between them. If they chose different modules, did they pass on a rule for generating or comparing variants? Trace that rule into the next review. A change to that rule could affect several lines at once.
 
-When that work yields a generated or discovered result intended for architecture use, use `C.35`'s one-sentence first result to state its supported use and any remaining condition before `C.32` candidate synthesis; the cultural-evolution case remains in C.36.
+Use E.18.1 to follow the engineering problem into Work. For an architecture candidate, state the supported use of the result and any outstanding condition (C.35) before combining it with other contributions (C.32).
 
 #### C.36:5.2 - Music And Dance Style Engineering
 
-A dance community uses the same label for a battle practice, a theater style, a short-video platform format, a pedagogy, and a canon. C.36 first resolves the meaning needed for this case. A retained term row can state:
+A festival uses “contemporary” for performances, a way of teaching and a body of recognised work. A jury can recognise a movement variant, a platform can recommend its video and a class can take it up. Which of these changes would justify a shared rehearsal?
 
-```text
-StyleTraditionTermBridgeTable@Context:
-  SourceLabel: "contemporary"
-  SourceContext: festival choreography lab
-  RecoveredFPFValueOrRelation: method family plus work family plus canon episteme plus recognition regime
-  ApplicablePatternRef: C.36; A.3.1 and C.20 for the Method-family and discipline claims
-  AdmissibleUse: compare variants inside this festival context and state what is being changed
-  BlockedUse: treat the word as one root style kind across all dance contexts
-  CurrentnessCondition: refresh when the festival, judging, pedagogy, or platform mediation changes
-```
+Identify the variant in the festival archive. Agree with teachers which features students must practise for the class to count. If the point is to coordinate a duet lift, a class practising only the floorwork in the same clip does not qualify. Recover from lesson records which classes taught the lift. Check the correspondence again if the choreography or syllabus changes (§4.1).
 
-The term row identifies meaning. To consider a change to the style ecology, recover the relevant cultural relations. An expanded case card can show them:
-
-```text
-CulturalEvolutionCaseCard@Context:
-  CaseRef: festival-contemporary-2026
-  CaseScopeOrModelUseBoundary: festival choreography lab and its short-video circulation scope
-  ParticipantsAndCollectiveScope: choreographer collective, dancers, teachers, judges, platform-mediated audience
-  RoleWordRecoveryRefs: E.10.ROLE recovery for dancer, choreographer, teacher, judge, and viewer in this festival case
-  DirectParticipationOrPositionRelationRefs: festival-performance, choreography-contribution, teaching, judging, and mediated-viewing relations when their domain predicates obtain; when an occurrence cannot be asserted, use A.6.RCD's reason-specific boundary: missing-governor, missing-information, factually unsupported, or the governing rule's inapplicable result
-  WorkFamilyRefs: performance, rehearsal, teaching, judging, remixing, platform publication
-  MethodFamilyRefs: floorwork method family, improvisation method family, duet-lift method family
-  CanonOrMemoryEpistemeRefs: festival archive, teaching syllabus, exemplar video set
-  SelectionOrRecognitionRegimeRefs: jury recognition, peer copying, platform recommendation, class adoption
-  MediationSystemOrArchitectureRefs: short-video recommendation System
-  PublicationRefs: festival programme form and published-video form under E.24.PUB
-  MeasurementOrVisibilityRelationRefs: jury scores, replay counts, class adoption counts
-  VariantSetRefs: choreography variants and teaching variants from the lab archive
-  CharacteristicSpaceRefs: musical timing, body vocabulary, risk, teachability, audience recognizability
-  affectedScopeRefs: festival scene, teaching network, platform circulation scope
-  StyleOrTraditionTermRows: "contemporary" term row above
-  CurrentEvolutionaryQuestion: change recognition and teaching methods without collapsing the style label into one root kind
-  ApplicablePatternRefs: C.36; use C.18, C.19, G.5, A.3.1 and G.11 for the archive, pool, selected-set, Method and refresh claims made
-  RefreshRefs: refresh when platform mediation, judging, canon, or teaching adoption changes
-```
-
-Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six class records document it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with supplying a change, look for its use in teaching or rehearsal.
+Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six distinct partner classes document teaching it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with supplying a change, look for its use in teaching or rehearsal.
 
 The project's next move may concern the archive (`C.18`), the pool of variants (`C.19`), a declared selection (`G.5`), teaching, recognition or platform mediation. Use `E.24.PUB` for a publication occurrence or audience availability and `E.17` for a source-backed projection.
 

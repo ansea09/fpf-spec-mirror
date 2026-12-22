@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 74533
-line_end: 75057
+line_start: 74549
+line_end: 75071
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -69,7 +69,7 @@ G(U(x)) = V(F(x)).
 
 Compare the outcomes the question uses, whether numbers, states or paths. When the same representation serves before and after a state update, G is F. Inputs and outputs of different kinds can need different maps.
 
-Derive the equality from definitions or a preservation theorem over the claimed domain. Examples can expose an error. Exhaustion can prove the finite case if every permitted input is covered.
+Derive the equality from definitions or a preservation theorem over the claimed domain. One permitted input on which the results differ refutes exact transfer. Exhaustion can prove the finite case if every permitted input is covered.
 
 **Where is each operation available?** Even perfect agreement wherever both run can miss a forbidden reservation or route. For forward use, find a defined counterpart of each required source step. To decide permission, establish agreement on that condition too. To act, construct an allowed source action giving the result.
 
@@ -179,7 +179,7 @@ For example, suppose at least k items must pass. Of the h items inspected before
 
     min(n + 1, max(0, k − a)).
 
-For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. [A test that changes the items](https://fpf.tools/C.16.RM:4.3) can require more than two marks even for one fixed question. If some combinations are impossible, check the separating reports again.
+For integer k and all counts from 0 to h possible, subtract the mark at h from the mark at 0 and add one. This counts all the marks since they fall by at most one per step. Even one fixed question can require more than two marks when its answer depends on later successes. If the inspection itself [changes the items](https://fpf.tools/C.16.RM:4.3), derive the possible reports again. If some combinations are impossible, check the separating reports again.
 
 For a worked example with a later source note see [NOT.5:4.5](https://fpf.tools/NOT.5:4.5). If your next action affects which report you get, try the comparison under each available action ([C.39:4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If several answers are acceptable, take each possible combination of mark and report. Find an answer that works for all the rows that fit both. With the same mark, a different report can call for a different answer ([MATH.2:4.3.1](https://fpf.tools/MATH.2:4.3.1)).
 
@@ -230,13 +230,11 @@ Distinguish defining a value on a merged class from changing the question. “Th
 
 ##### C.29.1:4.4.1 - Which groups should we count to test a later threshold?
 
-Which group totals let you judge later whether enough cases succeeded? List the cases covered by each question and the threshold it sets. Identifying a particular failure may require more.
+Which outcomes can share a counter? For release decisions start from the test programme. Which tests count towards each one, and how many passes will be enough? Identifying a particular failure may take more information.
 
-Fix a complete finite population and known group memberships. Each case succeeds or fails once in any combination. Before seeing outcomes, choose which groups to report. Each report counts successes. For every target group and its given threshold (one to the group size), we want the correct verdict from **every possible report**.
+Choose the counters before testing. The same method works for a fixed finite population with known memberships and one success or failure per case in any combination. Reports count passes and must support the promised verdicts whatever the results. Thresholds run from one up to the size of the target group.
 
-**If each case contributes to one group**, start with a single group. For each target, split each current group that straddles its boundary into members inside and outside. Each target is now a union of whole groups. Add their counts.
-
-Could you merge two groups separated this way? Pick two cases the merger would join across a target boundary. Set the other target cases one success short of the threshold. Let just one of the chosen pair succeed. Swap their outcomes. Every reported count stays fixed while the verdict changes. Every partition mixing such cases admits this swap. Cases left together face identical target questions.
+**Count each observation in just one pool.** Start with a single pool. Split it wherever a decision counts some tests but ignores others. Pool identical memberships and add the counts for the requested group. Why keep those boundaries? In [the exchange test](https://fpf.tools/C.16.IR:4.4.1), a pass inside contributes 1 and one outside contributes 0. With `k − 1` other passes inside, moving that pass across the boundary changes the verdict at `k`. For weighted thresholds a decisive sum can be unreachable.
 
 **When a case can contribute to several groups**, try counting successes directly for each target. This can save counters when many combinations of group memberships occur. Check again if someone later combines two targets.
 

@@ -6,12 +6,12 @@ section_id: "C.18:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__002_use-this-when.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:0 — Use This When"
-line_start: 64846
-line_end: 64863
+line_start: 64866
+line_end: 64883
 dependencies:
   - "A.15"
   - "A.19"
@@ -49,7 +49,7 @@ Use this pattern to identify the current front, decide which variants to keep fo
 
 If unsure why to keep a candidate, source or failed attempt, use B.5 §4.1.2. What could it let you investigate or do, and under what conditions? Weigh that attainable contribution against the commitment to retain it (C.11.DUA §§4.2–4.2.1, C.19 §4.0 for a live pool). Use sufficient grounds directly. Give the decision or say which prospective use remains to be established.
 
-A set and its explanation can suffice. Add reusable records when you need references, editions or history. You can generate variants without keeping an archive or identifying a front (§4.3). Use C.40 to develop the material itself.
+A set and its explanation can suffice. Keep records for later reference or revision. You can generate variants without an archive or front (§4.3). In evolutionary search, does population diversity preserve the ability to produce a new behaviour? [Trace what develops and passes on](https://fpf.tools/C.40:4.2.5) before retiring a line.
 
 #### C.18:0.1 - What Goes Wrong If Missed
 

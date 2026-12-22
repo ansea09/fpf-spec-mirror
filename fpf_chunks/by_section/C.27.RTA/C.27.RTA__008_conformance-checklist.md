@@ -6,12 +6,12 @@ section_id: "C.27.RTA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__008_conformance-checklist.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:7 — Conformance Checklist"
-line_start: 72195
-line_end: 72203
+line_start: 72211
+line_end: 72219
 dependencies:
   - "A.1.STM"
   - "A.15.8"

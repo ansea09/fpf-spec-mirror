@@ -6,12 +6,12 @@ section_id: "F.16:3"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__004_core-idea-didactic.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:3 — Core idea (didactic)"
-line_start: 137954
-line_end: 137972
+line_start: 137973
+line_end: 137991
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ### F.16:3 - Core idea (didactic)
 
-**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. A detail earns its place when it helps the reader make that judgement, test it or understand its limits.
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. [Whose understanding needs the example](https://fpf.tools/E.7:4.1)? Keep details that help that reader see how to make the judgement, test it or understand its limits.
 
 For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
 

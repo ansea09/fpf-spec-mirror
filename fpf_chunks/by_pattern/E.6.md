@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.6.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
-line_start: 107778
-line_end: 107863
+line_start: 107768
+line_end: 107853
 dependencies:
   - "E.2"
 keywords:
@@ -65,7 +65,7 @@ This publication order does not require readers to traverse every Part. Practica
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. Even another five hours for that same engineer would leave a missing checker if that person must be independent of the extractor. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 
@@ -93,7 +93,7 @@ A direct entry suffices when the question ends with the distinction it gives. Fo
 | Grounding can be read beside the claims it explains. | When an introductory route changes, follow it to the indicated application and check what the reader can now conclude there. |
 
 ### E.6:8 - Rationale
-A reader needs grounds for using the rule in the work at hand. A direct demonstration can establish them. A contrasting application earns its place when it reveals a condition that the first leaves open. The document order and E.7 make those grounds accessible while practical entries can cross Parts. This serves **P‑2 Didactic Primacy** and **P‑1 Cognitive Elegance**.
+Give the reader grounds for applying the rule. Which condition makes the inference possible? Justify it in the practice. A contrasting application can help the reader see why that condition matters. Use E.7 to make the connection clear, even when a practical entry crosses Parts. This serves **P‑2 Didactic Primacy** and **P‑1 Cognitive Elegance**.
 
 ### E.6:9 - Relations
 * **Depends on:** `pat:constitution/guard‑rails` (GR-1 governs implementation detail and necessary subject syntax).

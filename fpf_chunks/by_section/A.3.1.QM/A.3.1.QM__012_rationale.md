@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__012_rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:10 — Rationale"
-line_start: 11488
-line_end: 11491
+line_start: 11486
+line_end: 11489
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

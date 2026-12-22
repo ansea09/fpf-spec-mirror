@@ -6,12 +6,12 @@ section_id: "E.14:6"
 section_title: "Archetypal Grounding (System and Episteme cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__009_archetypal-grounding-system-and-episteme-cases.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:6 — Archetypal Grounding (System and Episteme cases)"
-line_start: 117787
-line_end: 117840
+line_start: 117797
+line_end: 117850
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -54,13 +54,13 @@ keywords:
 
 **Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
 
-**Assurance text.** This worked slice elects empirical assurance for a current reliance question.
+**Assurance text.** Suppose we need empirical grounds for attributing the measurement to the station.
 
 `Pump37InspectionPlan-E3`, admitted as a `U.WorkPlan`, had designated the intended measurement and selected `PumpVibrationMeasurementMethod-E2`, admitted as a `U.Method`; it cited `PumpVibrationProcedure-E5`, admitted as a `U.MethodDescription`, only for the setup and calibration claims used by the plan.
 
 The measurement domain declares `PumpVibrationMeasurementAssignment` as the assignment species for this work. `RA-ConditionMonitoring-7-E4` is its occurrence, is held by `ConditionMonitoringSystem-7`, and covers the measurement interval.
 
-During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. A display that relayed the same value could answer the reader’s question about the reading while leaving the performer of the measurement unknown.
+During this run, the station checked its calibration, acquired the sensor indication and applied the specified coefficients. Its time-stamped acquisition and processing records connect those actions to `ConditionMonitoringSystem-7`, the pump and the interval. They support attributing `Pump37VibrationMeasurement-2026-07-31T0900` and its enactment of `PumpVibrationMeasurementMethod-E2` to the station under A.13 and A.15.1. For the claim that it performed this Work under the stated assignment, check F.6. To see why those records matter, imagine a display relaying the same value. You could report the reading without knowing who measured the vibration.
 
 The applicable A.6.1 bindings identify `Pump-37`, the sensor indication, calibration coefficients, and returned measurement value. Classification of the System under `PumpVibrationMeasurementSystemRole` is a separate claim.
 

@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 115002
-line_end: 115139
+line_start: 114984
+line_end: 115123
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -106,15 +106,17 @@ An already accepted engineering account may instead need reader-facing publicati
 
 #### E.11:5.10 - A shortlist, a pool policy or one winner?
 
-A team says, “We need a shortlist, not one winner.” Ask which first result is missing: an admissible comparison, a pool of candidates, policy over that pool, a selected-set declaration, publication of the result, or one local decision. The fact that the current use concerns a governed set changes the choice; a one-winner doctrine is premature.
+What must the shortlist supply? A valid comparison, a set to explore, a policy, a declared selection and publication are different results.
 
 If comparison or aggregation is not yet admissible, inspect `G.0`, `A.19.CN` and the relevant `A.17–A.19` bodies; `A.19.CPM` or `A.19.SelectorMechanism` becomes current when the comparator or selector structure itself is unsettled.
 
-For generation and archive/front stewardship while forming the pool, open `C.18`. For policy over still-live candidates, open `C.19`.
+Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record what ran](https://fpf.tools/C.18:4.3) and [keep an archive or update a front](https://fpf.tools/C.18:4.4). To [continue, retain or drop a line](https://fpf.tools/C.19:4) use C.19. If the grounds for that choice are missing, [develop them](https://fpf.tools/C.19:4.0).
+
+**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. A gain in learning speed could change which parents to retain.
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
-If the actual question is one local choice, open `C.11`. If the action or option is already fixed and the missing result is a tool or service call plan or checkpoint return, use `C.24`, including for a call that performs an already chosen comparison. Stop at the correct direct body or a sufficiently discriminated candidate set; neither a shortlist nor the order of these examples prescribes a sequence. If several inspected pattern uses still need a recommendation or coordination, take that question to `E.11.PUR`.
+For one local choice use C.11. For a tool call, call plan or checkpoint return after the action is fixed use C.24. If the first choice is still unclear, apply §4.6.2. Could another plausible entry still change the choice? A short list can leave that question open. For a recommendation or coordination across remaining methods use E.11.PUR.
 
 
 

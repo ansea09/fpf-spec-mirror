@@ -6,11 +6,11 @@ section_id: "A.15.9:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__006_worked-cases.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:5 — Worked cases"
-line_start: 35376
+line_start: 35374
 line_end: 35411
 dependencies:
   - "A.10"
@@ -43,7 +43,9 @@ The answer about Friday is still open. The employee calendar would read the same
 
 **Who devised the check?** A worksheet counting eligible groups by date already offers a method. A count of two identifies a common day. The specialist could verify the counts independently against the calendars. To observe which check the specialist devises, give the scheduling requirement and access to the calendars before offering the sheet.
 
-**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. By §4.3, retaining Tuesday alone suffices to name one day even if either group withdraws. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
+**Now let the groups change.** Suppose the first group can submit on Monday or Tuesday and the second on Tuesday or Wednesday. Each calendar supplies a test. Tuesday passes both. Keeping Tuesday suffices even if either group withdraws (§4.3). If Tuesday itself disappears and the second group withdraws, we need Monday. The symmetric case requires Wednesday. Keep all three dates. Swapping the calendars leaves every count unchanged. Can the first group submit on Monday? The two assignments of calendars give opposite answers. Retain access to that group's entry if this question will matter. A fresh calculation on the totals alone cannot recover it.
+
+Now let Tuesday be the only date for the second group and let the first also offer four other dates. Allow the loss of one date and the withdrawal of one group. Keep Tuesday and any one extra date. If Tuesday goes, the only remaining way to qualify is for the second group to withdraw. Each extra date has exactly one strictly better substitute, Tuesday.
 
 #### A.15.9:5.2 - A heat-pump choice needs one acoustic result
 

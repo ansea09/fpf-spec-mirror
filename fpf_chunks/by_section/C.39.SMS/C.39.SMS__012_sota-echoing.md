@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 90900
-line_end: 90929
+line_start: 90810
+line_end: 90843
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -46,11 +46,15 @@ For §4.4 see [Arias, Balcázar and Tîrnăucă, §§2.2 and 4](https://arxiv.or
 
 [Cerna and Kutsia, §3.1](https://www.ijcai.org/proceedings/2023/0736.pdf#page=3), explain how to generalize expressions by substitution. [Babble](https://arxiv.org/abs/2212.04596) searches among equivalent expressions for useful abstractions. In §4.3.2 the specialists must justify the equivalences. For ways to update aggregates see [Budiu et al., §7.3](https://mihaibudiu.github.io/work/budiu-vldb25.pdf#page=16). [Motik et al.](https://www.cs.ox.ac.uk/boris.motik/pubs/mnph19maintenance-revisited.pdf#page=13) examine what happens to counts when deductions depend on one another cyclically.
 
-In [Derex and Boyd's experiment on cultural accumulation](https://pubmed.ncbi.nlm.nih.gov/26929364/), patterns of contact affected the diversity of solutions and what participants could develop. For a proposed intervention under C.36, investigate both how different variants could persist and who could bring them together. The consequences of changing contact depend on the practice and on how the variants can contribute to one another.
+For §4.3.1 compare [Aumann on reachability](https://www.haverford.edu/sites/default/files/Aumann1976.pdf#page=3) and [distributed and common knowledge](https://plato.stanford.edu/entries/phil-multimodallogic/). Apply the constructions to descriptions. Establish separately what anyone knows.
 
-For the equality between the largest matching and the smallest cover in §4.3.3 see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). The equality is for unit costs.
+In [Derex and Boyd’s experiment](https://pubmed.ncbi.nlm.nih.gov/26929364/) contact patterns affected diversity and further development. Who could combine variants (C.36)? In [eco-evo-devo](https://pubmed.ncbi.nlm.nih.gov/26370902/), [developmental bias and selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC6063245/) can shape one another (§5.1). [Cultural selection and transformation](https://pubmed.ncbi.nlm.nih.gov/33993764/) need their own grounds.
 
-For §4.3.4 compare [*Constraint Networks*, Example 2.3.16 and Definition 2.3.17](https://ics.uci.edu/~dechter/courses/ics-276/spring-19/reading/chapter2-constraints.pdf#page=21) on keeping the pair description valid when positions are hidden and [Puppe and Slinko, Proposition 2.2](https://arxiv.org/pdf/1507.08219#page=9) on combining orders by majority. We use the overlap to construct a new request even before we know the constraint.
+For unit-cost matching and cover (§4.3.3) see [Zenklusen, Theorem 3.8 and its construction](https://ethz.ch/content/dam/ethz/special-interest/math/operations-research/ifor-dam/documents/Zenklusen/script_netIntOpt/script_netIntOpt.pdf#page=36). For §4.3.4 compare [*Constraint Networks*, Example 2.3.16 and Definition 2.3.17](https://ics.uci.edu/~dechter/courses/ics-276/spring-19/reading/chapter2-constraints.pdf#page=21) on projecting constraints and [Puppe and Slinko, Proposition 2.2](https://arxiv.org/pdf/1507.08219#page=9) on majority orders. Use overlap to ask about the missing constraint.
 
-When assessing independent invention, leave the choice open. When teaching, a demonstration may help. In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), studying a worked solution before instruction gave better transfer scores than trying to invent a solution at that stage. Choose how to teach on evidence for the learner and the task.
+In [Glogger-Frey, Treier and Renkl’s study with pre-service teachers](https://link.springer.com/article/10.1007/s11251-022-09577-6), see Figure 1 and the transfer tasks for what the researchers supplied (§5.1). Choose teaching methods on evidence for the learner and task.
+
+[Stitch](https://arxiv.org/pdf/2211.16605v2#page=3) searches for abstractions that compress a corpus of programs. [DreamCoder](https://arxiv.org/pdf/2006.08381#page=5) also learns how to search. In [preference-based teaching](https://proceedings.mlr.press/v49/gao16.pdf#page=2) the ordering determines which rivals a teacher must distinguish (E.23.CDI §4.2.2). In §4.4 compare savings on rival constructions. Establish any preference for brevity.
+
+Compare the return from a revised reading of the whole to the parts in the [hermeneutical circle](https://plato.stanford.edu/entries/hermeneutics/) and §5.1.
 

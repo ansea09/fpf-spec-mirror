@@ -6,12 +6,12 @@ section_id: "E.23.CDI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:4 — Solution"
-line_start: 128792
-line_end: 128896
+line_start: 128798
+line_end: 128915
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -59,59 +59,72 @@ Decide whose capability to develop from the work that will be entrusted. Follow 
 
 Use this branch when deciding how a holder will acquire or obtain a contribution of a Method, and a correct explanation or supported performance leaves that choice unresolved. Begin with the A.2.2 Method-relative profile and the actual receiving demand. For a sufficient ordinary intervention and transfer check, the preceding eight moves are enough.
 
-**Locate the missing connection.** Work backward from the required result and through an attempt. Establish what selects the right action, what the holder performs, and what a teacher, tool, provider or reference supplies. Separate a missing description from an unsettled way of doing. Obtain the missing explanation from the source or author; if the Method itself needs development, assign that problem before treating it as a learner deficit.
+**Locate the missing connection.** Work back from the result through an attempt. Who selected the action? Who performed it? The holder may discover an operation, learn by observation and practice, consult a record or ask for help, even in one attempt. A demonstration is the demonstrator’s Work. A recording makes some of it available for study. Which choices can the holder now make?
 
-The holder can discover an operation through its own inquiry and practice, recover it from a retained description, or learn from another agent's demonstration and feedback. These contributions can occur in the same attempt. A live demonstration is the demonstrator's Work. A recording or manual is a source the holder may use. Identify what the holder actually tried and what the source or helper supplied. A methodologist may reconstruct and critique the way from several performances, an author may describe it, and a performer may enact it. Identify the contribution at issue even when one agent does several of these jobs.
+A methodologist can reconstruct and criticise the way, an author describe it, a performer enact it. One agent may do all three. Obtain a missing explanation from its source or author. If the operation itself is missing, find or develop it before diagnosing a learner’s difficulty.
 
-**Which tasks will still be possible after the same preparation?** When must you start each alternative? Begin where the first option would be lost, even by waiting. For every situation you can distinguish then, try a move. What can the holder still do after each possible outcome, with the help that will remain? If you wait, what can you still start after each possible signal or delay? Continue from there (C.27.RTA:4.4). Include recognizing the task and switching to the right operation. If a teacher chose it in the demonstration, who will choose it next time?
+**Which tasks will still be possible after the same preparation?** Start where an option would first be lost, even by waiting. For each situation distinguishable then, try a move. After each possible outcome, what can the holder still do with the help that remains? If you wait, what can you start after each signal or delay? Continue from there (C.27.RTA:4.4). Include recognising the task and switching to the right operation. Who will choose it next time?
 
 For example, a technician must qualify by Thursday night for one of two Friday jobs. The only course covering both starts on Monday. Two specialist courses run on Thursday, one per job. Only one course fits. Assume it qualifies the technician as promised. If the job will be announced on Wednesday, we can wait and specialize. If both jobs may still be possible on Friday morning, waiting past Monday loses the guarantee.
 
-Return to the offer. One plan, allowed to branch on what becomes known, must cover the entire promised range. Two successful specializations do not establish this. If even a fully informed holder cannot carry out one alternative, change the means or the offer. If each is possible separately, compare earlier routing, learning a common operation, keeping a source available for later study and arranging a service. C.39:4.3.4 gives the cost of learning the task late. Check also how the holder will notice the need to reopen a source (A.6.3.CSC:4.5.1).
+One plan, branching on available information, must cover the promised range (C.39:4.3.4). If even an informed holder cannot do a job, change the means or the offer. Otherwise compare earlier notice, learning a common operation, keeping a source available for study and arranging a service. What would prompt the holder to reopen the source (A.6.3.CSC:4.5.1)?
 
-**Compare attainable arrangements.** Decide which choices belong to the holder before choosing among the alternatives below.
+**Compare attainable arrangements.** Which choices belong to the holder? Count the effort of preparation, practice and feedback and the work displaced.
 
-| Arrangement | When it can address the limitation | Cost and receiving condition |
+| Arrangement | When it can help | What to check |
 | --- | --- | --- |
-| Fixed learning sequence | The missing distinction or coordination and a useful sequence of examples or practice are already sufficiently understood. | Include preparation, practice, feedback and displaced work. Check the target in representative use with the support that will remain. |
-| Adaptive learning arrangement | The useful next example, practice task or intervention depends on what the learner does along the way. | Name what chooses the next action, the feedback it uses, what it can change, its resource limits and stopping conditions. Include observation and decision costs as well as learning work. A fixed sequence may obtain the same result with less effort. |
-| Provision or reconfiguration | A tool, implemented rule, specialist contribution, changed coordination or other supplied resource can give the required result. | Name the continuing dependency and its support or maintenance cost. Installing an operation can change the capability of an equipped holder. Work delivered by an external provider establishes its contribution. A claim that the receiving holder learned requires evidence of the holder's own work. Check the holder and conditions promised. |
+| Fixed sequence | We know which distinctions or coordination to develop and how to order examples or practice. | Can the holder use them with the help that will remain? |
+| Adaptive sequence | The next useful example or task depends on the learner’s attempt. | Who chooses what to change, from which feedback, at what cost and when to stop? Include observing and choosing. Could a fixed sequence do as well for less? |
+| Provision or reconfiguration | A tool, implemented rule, specialist or new division of work supplies the missing contribution. | Can we sustain that arrangement? An installation may change an equipped holder’s capability. A service can supply the result. For learning examine what the holder now does. |
 
-**Connect help to later work.** State what the next attempt receives and must produce, which help remains, and how its output reaches the receiving work. Keep legitimate tools or a useful division of work when independence is not part of the target. If removing help would disrupt a live service, use a protected rehearsal or retain qualified provision while developing the missing contribution.
+**Connect help to later work.** What must the next attempt receive and produce? Who uses its result? Retain the tools and cooperation the target allows. Where practice would jeopardise service, rehearse separately or retain qualified provision until the replacement works. Resolve conflicting demands on time, workload and acceptance with those who can change them.
 
-If a teacher's exercise conflicts with a manager's production demand, settle time, workload and acceptance with the role holders who can authorize the needed changes; more instruction alone will not obtain those conditions.
+**What does feedback warrant?** Progress on an exercise or data batch can guide what to offer next. If the subsequent work still fails, do the examples and feedback distinguish the missing relation? If practice harms another required contribution, revise the arrangement against the whole result and protected conditions. A control Method may give a sufficient approximation. Develop another estimator only if its answer matters.
 
-**Use feedback for the claim it can support.** An adaptive arrangement can use a progress signal to choose another exercise or data batch. The resulting capability claim needs evidence of the selected Method relation in receiving work. When the signal improves but that work fails, retain the narrower claim, inspect whether the examples and feedback distinguish the missing relation, and revise that basis or the intervention.
-
-When learning one contribution damages another required contribution, compare the whole receiving result and revise the arrangement against the protected conditions. A control Method may already supply its own approximation; develop a separate numerical estimator only when its answer changes the decision.
-
-**Return a bounded next action.** Preserve the supported contribution and state the selected learning, provision or arrangement change, its expected effect on the gap, and the receiving check. Immediate success with help, later independent use, retention and transfer require the observations appropriate to those claims. Compare before and after under :4.3 before claiming acquisition or attributing change. The domain supplies the mechanism: a human learning model, a computational training algorithm and organizational coordination do not become interchangeable because they share this construction.
+Return the supported contribution, proposed change, expected effect and next check. Distinguish immediate success with help, later independent use, retention and transfer. Compare before and after under :4.3 to study acquisition and attribution. Human learning, computational training and organisational coordination require their own explanations.
 
 ##### E.23.CDI:4.2.2 - Did practice help the holder learn from the next source?
 
-Use this comparison when the answer could change the choice between teaching an operation, rewriting the material and providing help. On unfamiliar material, separate recovering a new rule (C.2.8:4.4), recognizing when to use it without prompting and carrying it out. For an AI agent distinguish its own search, a supplied passage and a supplied choice. Keep available memory, tools and help comparable.
+Should we teach the operation, change the explanation or provide help? On unfamiliar material distinguish recovering the rule (C.2.8 §4.4), noticing when it applies unaided and carrying it out. For an AI agent distinguish its own search, a supplied passage and a supplied choice. Match access to memory, tools and help.
 
-**Can the new skill make a wrong rule easier to learn?** Ask which other rule would account for the demonstrations. What would the holder do differently by that rule? Find a feasible occasion where the difference matters. Teach the reason for the choice there. Leave the next choice to the holder.
+**What must I learn before I can ask?** Could the same notes support my choice yet leave a rival undecided (C.39.SMS §4.3.1)? What prompts me to check? Who can still tell? If details stay in a source, a reminder inside it cannot prompt me to open it unless I can see the reminder first. Can I spot the need, obtain help and detect a plausible error in the reply? A cue naming the missing fact lets me practise finding it. To see whether I notice the gap myself, leave that cue out on a fresh task. Silence leaves open what I noticed, remembered and could do (C.44 §4).
 
-For example, two judges have always received the same answer to assess. The learner sees the question and the answer each judge received, but cannot see how many times the generator was called. In every demonstration, asking again would have given the same answer. The learner might repeat the question for each judge. When the generator can return different answers, repeating the question can change what is being compared. To study a change of judgement, retain one answer and the same relevant evidence for both judges. To study variation in generation, keep the question and obtain fresh answers (C.39:4.3.4).
+**Can practice favour a wrong rule?** What else fits every demonstration? Find a feasible change on which the rules disagree. For example, two judges always receive identical answers. One generation or two? Either fits a generator that always repeats itself. Now let it vary. To compare judgements keep one answer and its evidence. To study variation, run the generator afresh on the same question. Teach why. Leave the next choice open (C.39 §4.3.4).
 
-**When will examples suffice?** Suppose a learner chooses the first rule consistent with the examples from an ordered list containing the intended rule. Take the order as fixed during this choice. To recover that rule, the examples must agree with it and rule out every earlier rival. This suffices because the intended rule is then first. Compare two preparations for that choice. Prior learning can move an incorrect rival ahead. If it fits all the examples, making the intended rule shorter may still leave it out of reach by this route. Look for an example that rules out the rival or teach the missing distinction directly. If only performance matters, an alternative that works throughout the required range may suffice.
+**When will examples suffice?** In [preference-based teaching](https://proceedings.mlr.press/v49/gao16.pdf#page=2) a learner prefers some rules to others. Suppose the learner has finitely many rules in a fixed strict partial order. A rule *fits* when it agrees with every demonstration as the learner interprets it. Any fitting rule with no preferred fitting rival can win. A fixed ranking gives the first rule that fits. Prior learning can put a wrong rule first even as both explanations get shorter (C.39.SMS §4.4).
 
-**What did practice contribute?** Compare what the holder can now do with the source, including when the learner’s rule or order of preference is unknown.
+To secure **one particular rule**, show what fits it and rules out each preferred or incomparable rival at least once. It then outranks every other survivor. Conversely, follow preferences upwards from any such surviving rival among the rules that fit. By transitivity you cannot reach the intended rule. Finiteness gives another possible winner.
 
-For one specified outcome let `g(a,+)` and `g(a,−)` be success rates with and without access to a new rule on otherwise equivalent facts. Use `a = 1` for prior practice of the operation on other material and `a = 0` for comparable alternative practice. When a causal comparison is needed, assign practice and access independently at random where appropriate and retain those who failed to master the operation. Prevent transfer of the answer across conditions. Use a separate exercise if withholding a rule would endanger actual work.
+**What if several rules work?** Judge each over the intended range. Decide whether teaching others is part of the work (C.36.RP §4.6). A demonstration of one sound choice can rule out another if the learner expects to copy the choice exactly. Two teachers can each displace a poor rule alone yet let it win together ([Library.Reference §9.3.2.2](https://fpf.tools/Library.Reference:9.3.2.2)).
+
+**Which demonstrations must we retain?** From a finite collection $E$ keep $K$ in every lesson. Any of the others may be added in any combination. Hold fixed what each demonstration means and which rules are sound. To secure a sound choice in **every** such lesson, first require at least one rule to fit all of $E$. Otherwise the full lesson leaves no choice. Then for each unsound rule $h$ take **all** the demonstrations it fits, $E_h$.
+
+* Does a rule preferred to $h$ fit all of $E_h$ too? It will still beat $h$ on any part of that collection.
+* Otherwise keep in $K$ at least one demonstration outside $E_h$. It defeats $h$ in every lesson. Without one, $E_h$ itself is an allowed lesson in which $h$ can win.
+
+These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check that participants can actually use the lesson with the time and means they have.
+
+**What if the lesson must leave the means to teach?** A choice can be sound only with support that passes to the next holder. Suppose a particular need of rule $h$ is met exactly when the selection contains at least one item from a set $G$. An item can include a demonstration, leave a usable record or do both. If only retained for later, it fits every rule now. Let $E_h$ include every item in the collection compatible with $h$. As before, require a rule that fits the full collection. Any selection containing $K$ is possible.
+
+Take the largest selection that fits $h$ **and lacks that support**, $M = E_h \setminus G$. If a preferred rule fits all of $M$, it beats $h$ whenever that need goes unmet. Otherwise $M$ itself permits failure unless $K$ contains an item outside $M$. Thus **either supply the means or prevent the dependent choice**. Do this for each need. An intrinsically unsound rule has an impossible need, $G$ empty. Use this test when these needs together settle suitability and each supply can actually be used alongside the others. For coupled choices or shared resources follow the whole arrangement (C.36.RP §4.6).
+
+**When can more examples only help?** Suppose every possible winner of the first lesson is sound. If further demonstrations fit every sound rule, those winners remain. Each other original survivor still loses to one of them by transitivity and finiteness. So a sound choice stays secure.
+
+If a combination cannot occur, a failure needs a feasible witness. If a needed contrast is missing, find or construct it. Or explain what makes **either** choice sound. Can the learner now reject the poor rule? If a demonstration changes the repertoire, interpretation or preference, follow that change. For an unknown learner, seek a plausible rival and a difference the learner could notice. Check the next use.
+
+**What did practice contribute?** Even without knowing how learners choose, compare one outcome with (+) and without (−) access to the rule on otherwise equivalent facts. Write `g(a,+)` and `g(a,−)` for the rates after practising the operation on other material (`a = 1`) or comparable alternative practice (`a = 0`). For a causal comparison randomise practice and access independently where appropriate. Include those who failed to learn and prevent answers spreading across conditions. If withholding the rule puts work at risk use a separate exercise.
 
 `J = [g(1,+) − g(1,−)] − [g(0,+) − g(0,−)]`
 
-The first difference measures the gain from access after practice. Subtracting the second gives the extra gain relative to the alternative. The mechanism remains open. `J` can be positive even if practice gives worse results both with and without access.
+The gain from access can increase even when practice lowers both rates. A positive interaction `J` leaves the mechanism open. To compare wordings vary only the expression.
 
-**Which practice should we offer?** If access is assured, compare the two rates **with** access. Suppose access occurs with probability `p` independently of the task, the holder and the choice of practice, and the rates carry over. Then the advantage of practice is
+**Which practice to offer?** With access assured compare rates with access. Suppose access has probability `p` independent of practice, holder and task, and the rates carry over. Weight the advantages with and without access by `p` and `1 − p`. This gives
 
 `g(1,−) − g(0,−) + pJ`.
 
-Weight the two differences between practices by `p` and `1 − p` to see why. A disadvantage `d = g(0,−) − g(1,−) > 0` without access is overcome exactly when `pJ > d`. If access depends on the task, compare within like tasks. If practice changes who seeks or receives help, compare the resulting arrangements. Include costs and uncertainty. For a promise to serve every task use §4.2.1.
+So a loss `d = g(0,−) − g(1,−) > 0` without access is overcome exactly when `pJ > d`. If access depends on the task compare within like tasks. If practice changes who seeks or gets help compare the resulting arrangements. Include cost and uncertainty. For a guarantee see §4.2.1.
 
-To study wording instead, supply the same rule in two expressions. To study responsible use of evidence, credit a warranted request for a missing rule separately from a completed job. Suppose exactly one of two mutually exclusive rules is drawn with equal probabilities independently of the guesser's practice and available information. For a forced guess of the rule, both expected success rates without access are one half. They cancel for that outcome. There is no need to collect guesses just to estimate their difference.
+Credit a warranted request separately from success in using the rule. Suppose a fair draw independent of all clues and training selects one of two rules. Any forced choice between them without access identifies the selected rule with probability ½. For this outcome the expected rates without access cancel. We need no guesses to estimate that difference.
 
 #### E.23.CDI:4.3 - Return the first useful result
 

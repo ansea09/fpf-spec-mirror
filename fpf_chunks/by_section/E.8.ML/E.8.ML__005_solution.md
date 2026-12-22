@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 109129
-line_end: 109207
+line_start: 109109
+line_end: 109187
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -83,9 +83,9 @@ A changed fact can change a continuation judgement under the same frame. A chang
 
 The user or capable system assesses the new situation. During ongoing Work, A.15.7 supplies the next-action decision.
 
-When the promised use includes performing or learning a Method, show its relevant constituent–whole connections as well as result dependencies. At a selected moment, which constituent action enacts which encompassing work? What changes in that action when a condition of the whole changes? B.1.5.EW supplies this recovery.
+When the promised use includes performing or learning a Method, show its relevant constituent–whole connections as well as result dependencies. At a selected moment, which constituent action enacts which encompassing work? What changes in that action when a condition of the whole changes? Use B.1.5.EW to trace the action to the work it serves.
 
-Show the capability, support and combined resource conditions that the language relies on another contribution to supply. When a missing intermediate performance can affect continuation, show how the larger work depends on it. A direct argument or a worked case can establish that dependence. Trace it as far as the receiving use requires.
+Which capabilities, support and resources must be available together? Suppose an intermediate action is omitted. What can no longer be done, and why? Could another action supply what the next practitioner needs? Trace the dependence as far as the receiving use requires. A worked application can help readers follow this argument.
 
 B.1.5.RS supplies the distinct comparison when a constituent is replaced across encompassing uses.
 

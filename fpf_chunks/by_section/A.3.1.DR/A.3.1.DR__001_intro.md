@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__001_intro.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:intro — Intro"
-line_start: 11085
-line_end: 11089
+line_start: 11083
+line_end: 11087
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.19.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
-line_start: 140431
-line_end: 140955
+line_start: 140450
+line_end: 140976
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -183,7 +183,9 @@ If the project supplies a fact, keep it as a fact about the project. If a premis
 
 For example, consider an extract from a guide to assessing evidence. Under **A mistake to avoid** the author writes “Count each retelling as an independent observation.” Copied to a page headed **Procedure**, the same line now instructs a reader to make the mistake. A repair for the separate page might read “Trace each account to the observation it reports. For example, if two speakers both rely solely on the same witness’s account, those retellings give you one source for the observation.” When checking any extract, ask what the reader would do with the wording under its new heading.
 
-The cue can be brief. A sentence that already states the point can make “for example” enough. If changing “for example” to “that is” or “therefore” changes what follows from the passage, choose the relation the author can support. If the passage defines a term, reports a project finding or refutes a claim with a counterexample, make that role clear. An ongoing example can continue across several paragraphs under one clear introduction.
+**“The example helps …” Who benefits?** Complete the sentence with a reader and a step of the explanation. “The two transcriptions help a reader see why to trace the spelling itself” ([E.7 §4.1](https://fpf.tools/E.7:4.1)). To say what supports the archivist’s conclusion, give the evidence of copying. To teach the method, explain how to trace a reading and why dependence matters. When the writer credits an illustration with improving a method, locate the change to the method and what warrants it. If only the exposition changed, say what became easier to follow or what the author intended to clarify.
+
+If changing “for example” to “that is” or “therefore” changes the inference, choose the relation the author can support. A passage can also define a term, report a finding or refute a claim. An ongoing example can continue under one clear introduction.
 
 If a second reading is plausible, try both on the work this reader has to do. For example, could a technician repair the wrong unit, a designer revise the product drawing when one unit needs repair, or a reviewer accept one successful check as grounds for every unit? Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If the evidence cannot decide between them, keep both readings open and obtain the particular fact the decision needs. Where the document already identifies the right unit or operation, use its ordinary name.
 
@@ -459,7 +461,7 @@ These questions guide one connected reading; they do not require separate record
 | `CC-F19-19` Semantic completeness | The predicate, required participants or operands, relational-noun complements, and local referents are recoverable without author memory or a reference puzzle. |
 | `CC-F19-20` Predicate and kind fit | Interpret the complete predicate with its negation and modality. Positive assignments are kind-compatible under the intended literal or metonymic reading; a denial of a type mistake passes the grounded-contribution test. Preserve object kind, claim or relation kind, slot, relation position, use, and publication boundary where they change meaning. |
 | `CC-F19-21` Meaning and loss preservation | The rewrite preserves every live term, polarity, quantity, threshold, temporal or ordering condition, criterion, tolerance, exception, applicability boundary, and other action-changing detail. Any accepted change of kind, relation, scope, currentness, or use has its own decision. |
-| `CC-F19-22` Grounded contribution | Every optional guard, contrast, modifier, example, and coordinated member changes recognition, understanding, evidence, decision, safety, stop, reliance, or action for a plausible intended reader. A negative alternative has an independent local ground and is the smallest clear correction. |
+| `CC-F19-22` Grounded contribution | Every optional guard, contrast, modifier and coordinated member changes recognition, understanding, evidence, decision, safety, stop, reliance, or action for a plausible intended reader. An illustration helps this reader understand an identifiable step. A negative alternative has an independent local ground and is the smallest clear correction. |
 | `CC-F19-23` Coordination and foregrounding | The span makes recoverable the proposition or action served by a series, its scope, membership semantics and needed closure. The relation between examples and the general claim is clear in the chosen order of explanation. Shortening or removing the series preserves that claim, its needed grounds and the distinctions required for use. Coordination and modifiers contribute without postponing the governing message. |
 | `CC-F19-24` Plain result | Using the material actually supplied, a cold intended reader can recover each explanation and action required by the commission, including their connection when both are needed. Apply F.19:4's selected evidence basis and coverage. Where the reader is to choose how to proceed, check what the wording and available assistance leave for that reader to choose. Keep an adequate passage. If it needs repair, return the repaired text or identify the unresolved meaning. No form or ledger is mandatory. |
 | `CC-F19-25` Local revalidation | Reread changed wording or syntax with the passages on which its meaning depends and check directly affected uses. Reuse an earlier semantic judgement only for unchanged text whose meaning and use remain unaffected. |

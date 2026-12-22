@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 82798
-line_end: 82883
+line_start: 82797
+line_end: 82882
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -36,7 +36,7 @@ The actuator condition is $|u_k|\leq0.06$, and the state must remain in $[-1,1]$
 
 For a fixed target, the error contracts by one half per update. Nevertheless, if $x_0=0.5$ and a planner immediately applies $r_0=0.7$, the commanded input is $0.1$, outside the actuator limit. The separate tracking result did not qualify that reference change.
 
-One alternative is to redesign the controller and planner together. Another candidate retains the controller and limits the applied target from the desired goal $g_k\in[-1,1]$:
+One alternative is to redesign the controller and planner together. To keep the controller, work back from the actuator limit $0.06$ through the gain of one half. The applied target must lie within $0.12$ of the measured position. Choose the admissible target closest to the desired goal $g_k\in[-1,1]$.
 
 $$
 r_k=x_k+\operatorname{clip}(g_k-x_k,-0.12,0.12).
@@ -60,7 +60,7 @@ The set of targets satisfying both conditions must be nonempty; it is nonempty h
 
 The error bound must describe the current state. A bound for a stale measurement cannot be reused without accounting for intervening motion. If the tracker also loses its state measurement, its response equation and the convexity argument need reconsideration. Replacing it with a learned policy likewise reopens the calculation: the old response equation no longer supplies its proof.
 
-This example derives the governor interface, proves the stated bound and identifies the conditions on which continued operation depends. A choice between the governor and joint redesign also needs the response, cost and changeover conditions of the redesigned arrangement.
+A choice between the governor and joint redesign also needs the response, cost and changeover conditions of the redesigned arrangement.
 
 #### C.32.LCA:5.2 - Obtain a timely organizational decision
 

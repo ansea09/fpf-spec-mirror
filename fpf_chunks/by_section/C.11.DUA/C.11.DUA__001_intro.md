@@ -6,12 +6,12 @@ section_id: "C.11.DUA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__001_intro.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:intro — Intro"
-line_start: 61579
-line_end: 61588
+line_start: 61575
+line_end: 61584
 dependencies:
   - "A.10"
   - "C.11"

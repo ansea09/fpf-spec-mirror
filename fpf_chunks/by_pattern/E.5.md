@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.5 — Four Guard‑Rails of FPF"
-line_start: 107220
-line_end: 107313
+line_start: 107210
+line_end: 107303
 dependencies:
   - "E.2"
   - "E.3"

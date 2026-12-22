@@ -6,12 +6,12 @@ section_id: "E.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__007_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:5 — Archetypal Grounding"
-line_start: 108883
-line_end: 108918
+line_start: 108863
+line_end: 108898
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -78,7 +78,7 @@ The Rationale compares dependence-based refresh with redoing every source-based 
 
 In the constructed case, a handbook's rule sets a maximum reporting interval of seven days, and a team has chosen weekly reporting on that basis.
 
-One new edition changes the chapter title while preserving the rule and its conditions; the common account leads the author to retain the decision and update its recovery route. Another edition shortens the applicable maximum to five days; the author shows the reviewer returning the weekly decision for revision. The difference supplies the reason for selective refresh and explains which earlier contributions remain useful.
+When a new edition changes the chapter title while preserving the rule and its conditions, the team retains weekly reporting and updates the reference. When the applicable maximum drops to five days, seven days would violate it. The team must revise its decision. By varying what changed in the handbook, the author helps readers distinguish revising a reference from revising a decision.
 
 Suppose the commission expands to recommendations whose suitability also depends on the recipient's preferences. The current source account leaves that additional ground implicit.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 95471
-line_end: 95636
+line_start: 95450
+line_end: 95615
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -67,7 +67,7 @@ Describe what the holder might contribute, for whom, in what situation and over 
 
 Keep alternative formulations when they materially change the opportunity. One inquiry may concern recovering an acceptance premise; another may concern supporting shift handoffs. Those are not merely two implementations of one already accepted result. Use C.40.PC to develop the worthwhile problem and proposed contribution; retain the material formulation difference and obtain any missing subject contribution before treating a premise as established.
 
-Start from a qualified demand or problem account when one exists. If the reason to explore is only a supplier's enthusiasm, preserve it as a search lead, not as an established need. If the receiver says the proposed result is unnecessary, revise the contribution or reject that lead.
+Start from a qualified demand or problem account when one exists. If the reason to explore is only a supplier's enthusiasm, preserve it as a search lead, not as an established need. If a receiver sees no need, check which uses their answer covers. Do other affected parties or protected conditions give reason to continue? Revise or drop the lead accordingly.
 
 
 
@@ -173,7 +173,7 @@ The account may return a qualified candidate, a conditional candidate with a mis
 
 Reconsider an opportunity when a relied-on problem, promise, source, holder configuration, dependency, protection, horizon or comparison policy changes. Map the change to the candidate claim and any retained stepping stone or downstream advice that used it. Preserve independent claims.
 
-For example, suppose the data owner in the constructed model case later qualifies only a narrower source set. Retain the receiving need and the manual-index direction. Narrow the model-assisted candidate to the permitted set; withdraw the claim that the broader use is within reach. If still considering that use, weigh the gain from additional evidence against its full cost. No earlier actual Work is erased by this change of knowledge.
+When the data owner narrows access (§5), check separately what analysts may inspect and what tools may process. Keep the manual route for the full set only if its own permission still covers it. If both lose access, restrict both. Reconsider what either can establish for the intended use. The change in permission leaves the history of earlier Work intact.
 
 If the new source set also excludes the region that a candidate stepping stone was meant to open, revise or remove that retention rationale. Another retained candidate does not become invalid by association. An unchanged decision can still need new grounds. Drop an optional question when its answer can no longer affect the decision, its justification or any other intended use. Carry out promised work unless the undertaking has been validly changed or discharged. Report any obstacle to the responsible party.
 

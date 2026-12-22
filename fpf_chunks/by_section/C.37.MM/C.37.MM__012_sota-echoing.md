@@ -6,12 +6,12 @@ section_id: "C.37.MM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__012_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:11 — SoTA-Echoing"
-line_start: 89193
-line_end: 89196
+line_start: 89127
+line_end: 89134
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -22,5 +22,9 @@ keywords:
 
 ### C.37.MM:11 - SoTA-Echoing
 
-Megamodeling in model-driven engineering makes models and typed relations, including conformance, available for navigation. Architecture-description practice uses stakeholder concerns to select views and viewpoints to interpret them. A model register can serve a successor who needs to retrieve the governing edition. For a decision that depends on several views, even a complete register leaves open which conclusions their commitments support together. Section 4.2 tests the joint inference. Section 4.3 distinguishes the inputs needed to repeat its derivation from the grounds for checking the conclusion independently. Revisit the selected views and links when a new decision needs a different premise or when a change of convention alters a premise already in use. [Bézivin, Jouault and Valduriez, *On the Need for Megamodels*](https://s23m.com/oopsla2004/bezivin-megamodel.pdf) · [ISO/IEC/IEEE 42010:2022](https://www.iso.org/standard/74393.html)
+Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks whether an update took effect. Partial requests leave some values free. Restoring one link can undo an earlier choice. Section 4.4 derives which changes are jointly possible and reopens that question when a convention or purpose changes.
+
+[Singer](https://web.math.princeton.edu/~amits/publications/angular_synchronization.pdf#page=1) gives a path argument for exact angular differences. There the values wrap around. In §4.4 differences add on a line.
+
+[Bézivin, Jouault and Valduriez, *On the Need for Megamodels*](https://s23m.com/oopsla2004/bezivin-megamodel.pdf) · [ISO/IEC/IEEE 42010:2022](https://www.iso.org/standard/74393.html) · [Stevens, *Maintaining consistency in networks of models*](https://link.springer.com/article/10.1007/s10270-019-00736-x) · [Bergmann, *Controllable and decomposable multidirectional synchronizations*](https://link.springer.com/article/10.1007/s10270-021-00879-w) · [Matsuda, Nguyen and Wang, *Lenses for Partially-Specified States*](https://link.springer.com/chapter/10.1007/978-3-032-22723-2_2)
 

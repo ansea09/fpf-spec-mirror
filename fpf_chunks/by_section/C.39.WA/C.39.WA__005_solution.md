@@ -6,12 +6,12 @@ section_id: "C.39.WA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:4 — Solution"
-line_start: 91264
-line_end: 91409
+line_start: 91178
+line_end: 91323
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -72,7 +72,7 @@ A useful general explanation supplies reasons for choices. It lets the reader sa
 
 For teaching, unfold these questions from the intended use. Supply the field's terms for the types and relations, and its operations for obtaining a result. Work through why the answers depend on one another. In practice, enter through what is available. A local record can lead back to the rule that gives it meaning. If that rule itself needs examination, make it the new subject and apply the questions to it. Later evidence about the same subject can reopen just the conclusions and actions that depended on the earlier evidence.
 
-When teaching someone to design this comparison, give the commission and the ordinary materials from which the planner works. Let the participant choose the whole, the composition scales, the dependency to follow and which model distinctions to retain or merge. Ask what makes those choices sufficient and what would reopen them. Credit a different justified arrangement or a suitable existing model that the participant selected. If the task supplies the time resolution that decides the deadline, the participant can still demonstrate a choice of route and use of the given model. A correct time can be copied from another planner or supplied by a helper. It may settle the scheduling question. To credit the participant with applying the model, establish which step they performed with the help available, such as combining travel and handling times or comparing the resulting time with the deadline. Credit selection of the model when the participant actually made and justified that choice.
+When teaching someone to model the delivery deadline (§4.2), give the commission and the ordinary materials from which the planner works. Let the participant choose the whole, the composition scales, the dependency to follow and which model distinctions to retain or merge. Ask what makes those choices sufficient and what would reopen them. Credit a different justified arrangement or a suitable existing model that the participant selected. If the task supplies the time resolution that decides the deadline, the participant can still demonstrate a choice of route and use of the given model. A correct time can be copied from another planner or supplied by a helper. It may settle the scheduling question. To credit the participant with applying the model, establish which step they performed with the help available, such as combining travel and handling times or comparing the resulting time with the deadline. Credit selection of the model when the participant actually made and justified that choice.
 
 Give each answer in the terms of the work. A field supplies criteria for recognizing instances of its kinds. To decide whether two records refer to the same instrument, use the instrument's identification conditions. Two instruments can satisfy the same kind criterion. A kind, a discipline and an individual instrument can each be what a claim is about. Name which one you mean. If a model loses a difference that the judgement depends on, amend the model or limit the judgement.
 
@@ -110,13 +110,13 @@ Locate the reasoning in terms the recipient uses. Identify the discipline that s
 
 When the subject is a way of working, follow the **result and the operation** as well as the types. Start from the promised result, on what object and under which conditions. An agreed field procedure may supply the general operation with a domain-specific test, instruments or admissible evidence. Establish whether you have selected a setting within the same Method or changed the way and its applicability. One operation can use another's result through an external service. To claim a constituent Method, establish which reusable operations and connections make up the whole, how they jointly obtain its result and which replacements preserve it. Two comparable Methods can also be alternatives, each sufficient for the same use. A performed check on Tuesday establishes an occurrence under its own conditions. A.3.1:4.8 and B.1.5 give the grounds for these comparisons.
 
-Grounding connects a case with an explained construction. Identify that construction and make its relevant objects, relations, operations and grounds available to the reader. Show which consequential moves in the case instantiate which operations, why the conditions select them, and what a change would reopen. In an account of a Method, distinguish the explained Method, its displayed performance and the subject worked on during that performance. For example, when explaining how to design an explanation, a calculation can be the material; selecting a contrast and revising the explanation are performances of the explained Method. E.8:4.2.1.1–1.3 and EXD.2 develop this correspondence for authoring explanations.
+Which step of the construction does the reader need help with? Give its objects, relations, operations and grounds. Show which consequential moves in the case instantiate which operations, why the conditions select them, and what a change would reopen. In an account of a Method, distinguish the explained Method, its displayed performance and the subject worked on during that performance. For example, when explaining how to design an explanation, a calculation can be the material; selecting a contrast and revising the explanation are performances of the explained Method. E.8:4.2.1.1–1.3 and EXD.2 develop this correspondence for authoring explanations.
 
-Choose meaningful variety from the account's declared subject and use. Differences in objects, relations, premises or available means can require different branches. Retain cases that make those differences understandable. A running case helps trace connected operations; add or change cases where it hides a consequential distinction, and return from each application to what it reveals about the general account. The choice of examples follows the work they must do, with no fixed number applying to every account.
+Choose illustrations for differences a reader might miss. A running case can help a reader trace connected operations. Change it where it hides a consequential choice. Show what the practitioner would now do differently and why.
 
-When generalizing, state what elements and relations are being generalized, the wider class, retained premises and grounds for the extension. Varied cases can support construction, expose limits and contribute evidence under the relevant inference method. A general proof, a qualified empirical inference and a demonstrated performance have different warrants. Explain the general contribution and the role of the cases in obtaining or understanding it.
+When generalizing, identify what carries over to which wider class and why. An observation may support an empirical inference. A counterexample may refute the claim. Give the argument for the range that survives. The same material may help readers understand one of its steps ([E.7 §4.1](https://fpf.tools/E.7:4.1)).
 
-**Questions:** What was the subject before this transition, and what is it now? Which relation connects them, and what inference does it support? What explained construction is grounded by the cases? Which material differences do their variations reveal? What is generalized, over which range and on what grounds?
+**Questions:** What was the subject before this transition, and what is it now? Which relation connects them, and what inference does it support? Which step should each illustration help a reader recognise? Which change of conditions affects the inference? What is generalized, over which range and on what grounds?
 
 #### C.39.WA:4.4 - Return the general grounds to the parts
 
@@ -126,7 +126,7 @@ This is the constructive role of the whole explanation. For a family of Methods,
 
 Then follow findings back into the common account. An unexpected case can reveal a missing premise, a new problem family or an incorrect connection. Revise the affected explanation and its uses. Keep the source's useful constructions while critically examining its claimed generality.
 
-Distinguish the operations needed for that return. Synthesis connects contributions into an organized account or way. Generalization extends the range for which a claim or operation is warranted. Model abstraction leaves some determinations open while retaining the conclusion the receiving work needs; apply B.5.MR to compare the resulting model with the starting model. Selecting what an account displays can preserve all model assertions and leave the abstraction level unchanged. One piece of work can need several of these operations, with each contribution explained.
+Distinguish the operations needed for that return. Organize the contributions by what they can explain together. For a methodological synthesis derive the methods of the schools from shared grounds (C.39.SMS). Generalization extends the range for which a claim or operation is warranted. Model abstraction leaves some determinations open while retaining the conclusion the receiving work needs; apply B.5.MR to compare the resulting model with the starting model. Selecting what an account displays can preserve all model assertions and leave the abstraction level unchanged. One piece of work can need several of these operations, with each contribution explained.
 
 **Questions:** Which choices about parts follow from the common grounds? What changes when a consequential condition changes? What do varied cases reveal about the common explanation? Which general contribution still has to be invented by the reader?
 
@@ -136,7 +136,7 @@ Describe what the candidate explains, temporarily setting aside its title, field
 
 When the account solves a narrower problem and leaves the more general inference unwritten, use C.39.GA to find that step, restore its grounds and recheck the dependent conclusions. Keep the parts of the case that show how the inference works.
 
-For an account of a principle, identify the relation the reader can recover and the decisions it supports when relevant conditions change. A single worked example can supply the whole explanation if it gives the argument for that range. If a completed case shows how someone used an already chosen rule, accept that demonstration. When the commission also asks how to construct the rule, return the account for the missing choices and their grounds. An explanation of why one particular event occurred can be complete once it establishes the requested connection for that event.
+For an account of a principle, identify the relation the reader can recover and the decisions it supports when relevant conditions change. The author can give the entire argument while working through one application. Where does the reasoning cover the promised range? If a completed case shows how someone used an already chosen rule, accept that demonstration. When the commission also asks how to construct the rule, return the account for the missing choices and their grounds. An explanation of why one particular event occurred can be complete once it establishes the requested connection for that event.
 
 For each consequential conclusion, retain its subject, property, scope and grounds. Truth of a claim, membership in a field, coherence of a construction, coverage of an assigned account, usability by a reader and effect in work answer different questions. Select the conclusion the assignment needs and obtain its basis.
 

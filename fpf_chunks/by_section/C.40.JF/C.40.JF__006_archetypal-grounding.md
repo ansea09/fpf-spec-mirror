@@ -6,12 +6,12 @@ section_id: "C.40.JF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:5 — Archetypal Grounding"
-line_start: 97064
-line_end: 97103
+line_start: 97043
+line_end: 97080
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -27,9 +27,7 @@ keywords:
 
 #### C.40.JF:5.1 - Two feasible support directions cannot share the same hours
 
-Consider a constructed engineering-organization case. Two departments want better acceptance preparation during an eight-week period. The current arrangement is manual review. Candidate A supports one department with a qualified reviewer; candidate B supports the other with the same specialist. The following are stipulated case premises, not reported field evidence.
-
-The relevant practice has qualified each direction separately for its own use. Each requires the same specialist to review its own confidential work for two hours every week for all eight weeks. Each review occupies the specialist for the full two hours, and the departments' access conditions require separate reviews. The organization has confirmed only two hours per week for this inquiry, after existing obligations. The protected condition is no overtime or loss of urgent operating cover. Setup and the remaining dependencies are covered in each separate qualification.
+Two departments want better acceptance preparation for eight weeks. Suppose the practice has qualified each proposal separately. In A a specialist reviews one department’s work. In B the same specialist reviews the other’s. Each review takes two full hours every week. Access to confidential work requires separate reviews. After existing commitments the specialist has two hours a week available. The organisation must preserve urgent cover and avoid overtime. Each proposal covers its own setup and other dependencies.
 
 | Claim | Joint test and result |
 | --- | --- |
@@ -57,9 +55,9 @@ In this constructed case, a team has a model benchmark result and permission to 
 
 The benchmark does not establish the receiving configuration's performance. To rely on the new arrangement, establish permission for operational processing, continuing access, evaluation coverage and the oversight required by its operating terms. Where those terms reserve disputed assessments to a person, establish that the cases can reach that person in time. Use the AI, data-governance, and operating practices' results through A.15.9. Until the required transfer and support results exist, retain the arrangement as conditional.
 
-If the qualified data result excludes that operational use, reject the access-dependent route for that use. Preserve a permitted manual route when its evidence is independent. A population or lineage can likewise be the subject of a scientist's reachability hypothesis, but it is not thereby an advice recipient or authorized chooser; a proposed intervention remains the scientist's or organization's separately governed case.
+If the qualified data result excludes that operational use, reject the access-dependent route for that use. Preserve a permitted manual route when its evidence is independent.
 
 #### C.40.JF:5.4 - All pairs fit but the whole combination does not
 
-All pairs can fit while the whole set does not. In a separate arithmetic illustration, three non-shareable seven-hour activities each draw on one eighteen-hour budget. Every pair needs fourteen hours; all three need twenty-one. The deficit rules out that combination under those premises. It does not choose an optimal subset. Two separate six-hour reviews likewise exceed eight available hours if each occupies the same reviewer throughout.
+All pairs can fit while the whole set does not. Three non-shareable seven-hour activities draw on one eighteen-hour budget. Every pair needs fourteen hours. All three need twenty-one. This rules out taking all three together and leaves the choice among smaller sets open.
 

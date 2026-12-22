@@ -6,12 +6,12 @@ section_id: "C.40.OCN:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:5 — Archetypal Grounding"
-line_start: 95637
-line_end: 95694
+line_start: 95616
+line_end: 95673
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -36,15 +36,15 @@ An engineering-services unit hears that a new model can process long technical r
 
 The inquiry searches in three directions. From the technology, it explores record retrieval and qualification support rather than assuming autonomous decision-making. From uses, it considers evidence acceptance and shift handoff. From characteristics, it considers traceability of limits and reduced recovery burden; a manual index and a clearer handoff structure remain non-model possibilities worth examining.
 
-The case's receiving-use statements identify two different worthwhile concerns. An acceptance engineer needs to recover which claims an evidence package supports. Shift staff need a usable account of unresolved exceptions and who can take the next authorized action. These statements establish why the possible contributions matter in the example; they do not establish that the model can supply them.
+Suppose an acceptance engineer needs to know which claims an evidence package supports. Shift staff need to recover unresolved exceptions and who can act next. These needs give the unit a reason to investigate two contributions. Can the proposed model supply either?
 
 | Account position | Opportunity A: recover the acceptance premise | Opportunity B: support shift Work |
 | --- | --- | --- |
 | Proposed contribution | Help the receiver identify supported claims, missing premises and qualification limits in a bounded incoming evidence package. | Help shift staff recover unresolved exceptions, relevant conditions and the next permitted handoff without losing continuing-service responsibilities. |
 | Niche and proposed promise | Qualification support for an acceptance engineer; a proposed inspectable claim-to-premise account, not automatic approval. | Handoff support for the named shift situation; a proposed recoverable exception account, not autonomous dispatch or a guarantee of recovery. |
-| Material direction/support | Compare an analyst using a manual index with an analyst using bounded model-assisted retrieval over the same permitted source set. Independent acceptance remains external. | Compare a clearer human handoff arrangement with bounded model-assisted summarization plus a capable receiving holder, review support and fallback. |
+| Material direction/support | Compare an analyst using a manual index with an analyst using bounded model-assisted retrieval on the same proposed records, subject to permission for each use. Independent acceptance remains external. | Compare a clearer human handoff arrangement with bounded model-assisted summarization plus a capable receiving holder, review support and fallback. |
 | Protected conditions | Confidentiality, source traceability, independent acceptance and tolerable checking burden. | Service continuity, understandable exceptions, sufficient holder support and a usable fallback within shift attention limits. |
-| Presently missing premise | The data owner has not qualified access to representative records for this purpose, including what may be processed by the proposed tool. | No adequate result establishes the receiving holder's capability and support under representative shift conditions. |
+| Presently missing premise | The data owner has yet to specify which representative records the analyst may inspect and which the tool may process for this purpose. | No adequate result establishes the receiving holder's capability and support under representative shift conditions. |
 | Reachability now | Conditional only. No representative model-assisted evaluation or provision claim follows until the permitted source/access basis and other necessary transitions are qualified. | Conditional only. A model demonstration or a classroom success cannot establish capability, support or transfer into this shift configuration. |
 | First useful question | Can the data owner supply a permitted, representative source set and a purpose/tool-specific access disposition for a bounded qualification inquiry? | What capability, workload and support result would establish whether the receiving holder can use this exception account during representative shift Work? |
 
@@ -52,9 +52,9 @@ The two directions address different result premises. They are not forced into o
 
 The return is **two conditional opportunities with different missing premises**. It is not “adopt the new model.” The original trend-only lead is not retained as a third opportunity because it identifies no useful receiving result.
 
-For the next inquiry, suppose the data owner can provide a purpose-specific access disposition before the next commitment using an existing permissions account. Its answer would determine whether to keep the manual route alone or open the representative evaluation route, and that gain warrants the formulation, owner attention, delivery, and interpretation without protected-record processing or disruption to shift Work. Asking for this bounded disposition is then a useful selected acquisition. A possible later access probe is identified as a **candidate stepping stone** toward representative qualification work, not as an authorized probe or a proven development step.
+Suppose the data owner can answer both access questions from existing permissions before the next commitment. The answers could rule out both routes, leave only one open or allow a representative comparison. If that difference warrants the time and effort of asking and interpreting the reply, ask now. No protected records need to be processed for that inquiry.
 
-An affirmative access disposition would open only the permitted evaluation possibility; it would not establish the model's usefulness, acceptance authority or the person's capability. A negative disposition would remove that processing route and reopen the manual or differently bounded contribution. An answer covering only public, non-representative samples would support only a narrow demonstration, not the original representative-use claim.
+Permission for public samples alone limits the demonstration to those samples. Even after permission for a representative evaluation, the team still has to establish the model’s usefulness, who may accept the result and who can perform the work. Consider any further access probe separately, including what would authorise it.
 
 Both opportunities might later compete for the same review capacity. Their individual plausibility does not establish that they can be pursued together. The joint time/support question remains with its qualified owner before any combined reachability or plan claim.
 

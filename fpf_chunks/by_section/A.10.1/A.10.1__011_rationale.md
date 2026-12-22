@@ -6,12 +6,12 @@ section_id: "A.10.1:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__011_rationale.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:10 — Rationale"
-line_start: 29957
-line_end: 29966
+line_start: 29955
+line_end: 29964
 dependencies:
   - "A.10"
   - "A.10.1"

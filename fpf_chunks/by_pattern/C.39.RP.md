@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 92639
-line_end: 92838
+line_start: 92553
+line_end: 92752
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -186,7 +186,7 @@ Those gaps do not prevent A.3.1.QM from qualifying individual subjects or C.32.M
 | “The repository contains 40 Methods.” | Reclassify entries; count only Methods already identified under `A.3.1`. |
 | “These practices share a history, so they form one family.” | Separate the supported lineage relation from the independently governed family question. |
 | “Version 3 supersedes version 2, so it is better.” | Record edition succession and compare the decision-bearing contribution under its evidence. |
-| “We observed the procedure, so the Method belongs in the repertoire.” | Keep the observation as occurrence evidence or a candidate account until Method identification. |
+| “We observed the procedure, so the Method belongs in the repertoire.” | Keep the observation as evidence of that occurrence. If you can reconstruct a way of working, retain it as a candidate account pending Method identification. |
 | “A blank row makes the repertoire incomplete and unusable.” | Name the missing position and whether it blocks, weakens, or does not affect the receiving use. |
 
 ### C.39.RP:9 - Consequences

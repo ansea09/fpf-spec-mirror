@@ -6,12 +6,12 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
-line_start: 92267
-line_end: 92444
+line_start: 92181
+line_end: 92358
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -31,7 +31,7 @@ Use an occasion already available: planning an undertaking, reviewing a service 
 
 Look beyond reported failures. Examine a successful result whose preparation or support remains expensive, a recurring difficulty treated as normal, and an important contribution nobody can yet obtain. The last case may have no hours recorded because the work was abandoned or never attempted. State that opportunity and its basis; do not assign it an invented cost.
 
-Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use existing traces, invoices, examples and competent accounts. A sample can reveal a mechanism or supply a rough bound without establishing its prevalence.
+Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. A sample can reveal a mechanism or supply a rough bound without establishing its prevalence.
 
 Collect only enough serious possibilities to make the present choice. Do not convert this into a taxonomy exercise or an exhaustive audit. A broader survey earns its cost when plausible unseen alternatives could change an important allocation and the narrower basis cannot answer it.
 
@@ -189,7 +189,7 @@ When a change is worthwhile, choose one whose required conditions can be met whe
 
 #### C.39.WI:4.6 - Follow the change into use and renew the search
 
-Develop, introduce and qualify the chosen contribution through the Methods governing its subject. Keep three conclusions separate: the recipient can recognize the applicable Method; the recipient or provider can perform it under the intended conditions; and the receiving work obtains a worthwhile effect. A readable publication or completed training can support the first two without establishing the third.
+Develop, introduce and qualify the chosen contribution through the Methods governing its subject. Readable guidance and training can help. To assess recognition, observe what the recipient notices before a prompt. To assess execution, examine the recipient’s or provider’s performance with the intended support. Check the effect and its worth in the receiving work.
 
 Observe the effect at the promised scope, including new burdens and displaced problems. Reuse existing service or work observations where adequate. Do not require another study merely to repeat a known result, and do not declare success from a proxy that improved while the receiving result deteriorated.
 

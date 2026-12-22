@@ -6,12 +6,12 @@ section_id: "C.39.SMS:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__004_forces.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:3 — Forces"
-line_start: 90482
-line_end: 90487
+line_start: 90370
+line_end: 90373
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -26,7 +26,5 @@ keywords:
 
 ### C.39.SMS:3 - Forces
 
-One school can explain why a method works under a condition that another knows how to change. Their advice may agree wherever both have tried it, yet diverge for the next task. A shared vocabulary helps compare the advice. To act on it, the practitioner needs to know which conditions can be secured together, by whom and at what cost.
-
-A community may preserve a way to choose among methods even as it replaces the individual techniques. It can also keep the techniques and lose the ability to choose. The author designing an improved method and the investigator reconstructing how it arose need different grounds.
+One school can change a condition another assumes. A community can keep both techniques and lose the ability to choose between them. Improving a method and explaining its origin require different grounds.
 

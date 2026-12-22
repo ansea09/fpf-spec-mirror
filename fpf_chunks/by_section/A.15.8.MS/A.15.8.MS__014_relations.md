@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__014_relations.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:12 — Relations"
-line_start: 35245
-line_end: 35256
+line_start: 35243
+line_end: 35254
 dependencies:
   - "A.15.8"
   - "A.19"

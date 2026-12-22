@@ -6,12 +6,12 @@ section_id: "C.39.QR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:4 — Solution"
-line_start: 90968
-line_end: 91118
+line_start: 90882
+line_end: 91032
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -79,7 +79,7 @@ Name the original subject and the working construction in ordinary subject langu
 | Measure and valued result | What the measure tracks, under which conditions, and which value judgement remains. E.13 supports the return from a proxy to the value it is meant to serve. |
 | Compressed and fuller account | The questions and meaning retained, consequential omissions and the return to the fuller basis. A.6.3.CSC supplies that scoped compression. |
 
-Several relations can occur in the same work. A model of a component is a representation of that component; the component's relation to a system is composition. Keep both when the conclusion traverses both. An example can be an instance of a kind and illustrate an operation, with different consequences for each use.
+Several relations can occur in the same work. A model of a component is a representation of that component; the component's relation to a system is composition. Keep both when the conclusion traverses both. What makes a case an instance of a kind? Which step might a reader understand better by seeing the operation on that instance? The first question concerns membership, the second the reader.
 
 Tracing a relation back identifies its other participant. Inferring a property of that participant requires an applicable rule. A correspondence can warrant selected inferences while leaving others open. For a many-to-one abstraction, recover the omitted distinctions when the returned question depends on them. The subject practice determines whether a deduction, empirical inference, construction or qualified analogy supplies the needed warrant.
 
@@ -113,7 +113,7 @@ Use C.39:4.2–4.5 to construct a missing obtaining way or join. When the reques
 
 For promised source recovery, apply F.0.2.RC to the promised contribution and scope. For a system or service, use its engineering and operating methods to establish the relevant whole conditions. Where the missing contribution is capability, equipment, access or authority, obtain or revise that support through its responsible practice.
 
-Synthesis connects contributions to obtain a result. Generalization widens the range for which a claim is warranted. Model abstraction constructs or selects a model that leaves some determinations open while retaining the conclusion the receiving work needs; apply B.5.MR to compare its assertions and admitted answers with the starting model. Changing what a description displays can leave the same model assertions recoverable and need not change its abstraction level. Choose the operation the gap requires, and explain its result. A wider field name cannot supply a missing connection.
+Combine contributions when the work needs them together. To derive the achievements of different schools from shared grounds, build a methodological synthesis (C.39.SMS). Generalization widens the range for which a claim is warranted. Model abstraction constructs or selects a model that leaves some determinations open while retaining the conclusion the receiving work needs; apply B.5.MR to compare its assertions and admitted answers with the starting model. Changing what a description displays can leave the same model assertions recoverable and need not change its abstraction level. Choose the operation the gap requires, and explain its result. A wider field name cannot supply a missing connection.
 
 Follow a changed encompassing condition to the contributions that relied on it. Follow a consequential finding in a contribution back to the encompassing account. Retain unaffected uses on the basis of their dependencies.
 
@@ -121,7 +121,7 @@ Follow a changed encompassing condition to the contributions that relied on it. 
 
 For example, two practices can derive their procedures from one rule. Should they share a course? Suppose both groups will encounter both tasks without warning. Each needs to learn when to switch or have that choice supplied in use. Now suppose each group trains for one of the tasks and a dispatcher reliably sends it only that task in service. The same rule can still be worth maintaining once, even when teaching both procedures to each group would displace practice they need. The evidence for maintaining the rule settles neither the assignment of the choice nor the value of joint training.
 
-Set the illustration aside. Can the recipient reconstruct the inference and apply it when that premise changes (C.39.GA:4)? Keep a case that supplies evidence, including a counterexample that defeats a general claim. To judge a revision, put the same change of circumstances to both versions. Which decision, grounds or limit can the recipient now recover?
+Set aside only the illustrative details. Can the recipient reconstruct the inference and apply it when that premise changes (C.39.GA:4)? Preserve evidence and any counterexample that defeats a general claim. To judge a revision, put the same change of circumstances to both versions. Which decision, grounds or limit can the recipient now recover?
 
 **Questions:** Which organization or connection does the requested result need? What governs the choice and change of the contributions? What missing content or support prevents the return?
 

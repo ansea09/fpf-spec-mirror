@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D1.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
-line_start: 113867
-line_end: 114043
+line_start: 113847
+line_end: 114023
 dependencies:
   - "A.1.1"
   - "A.2.6"

@@ -6,12 +6,12 @@ section_id: "C.39.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:5 — Archetypal Grounding"
-line_start: 93296
-line_end: 93331
+line_start: 93210
+line_end: 93245
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -48,7 +48,7 @@ The newly inspected rule decides the composition question and changes the uses t
 
 #### C.39.MC:5.2 - A Sufficient Description
 
-The current approved description already says: inspect the named evidence field; if the signed supplier result is absent, retain the release hold and return to the supplier. The field is absent and no competing action is admissible. Use that description and its stop. There is no extra continuation result, choice dossier, formal structure, or invented second alternative.
+The current approved description already says: inspect the named evidence field; if the signed supplier result is absent, retain the release hold and return to the supplier. The field contains no signed supplier result and no competing action is admissible. Use that description and its stop. There is no extra continuation result, choice dossier, formal structure, or invented second alternative.
 
 #### C.39.MC:5.3 - An Assistant Recommends from Stale Facts
 

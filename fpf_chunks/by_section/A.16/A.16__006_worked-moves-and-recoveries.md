@@ -6,7 +6,7 @@ section_id: "A.16:5"
 section_title: "Worked moves and recoveries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__006_worked-moves-and-recoveries.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:5 — Worked moves and recoveries"
@@ -67,7 +67,7 @@ Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaf
 
 Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. A further run at 40 revolutions per second with the same peak would do so. The summary “each failed somewhere” would still be true.
 
-Suppose readers may select any subset of the hypotheses. They need one surviving run contradicting them all whenever such a run remains in the original collection. To choose runs for publication, use A.15.9 §4.3. The runs play the part of offers. For each run list the hypotheses it **fails to rule out**. It qualifies if the reader leaves every hypothesis on that list out of the selection. For k use the number of hypotheses. If reports can be withdrawn, count how many runs could become unavailable together. The minimum in §4.3 assumes any losses up to that count are possible. For a new hypothesis even previously interchangeable runs may differ. Keep access to the original measurements if that question matters.
+For any subset of hypotheses, readers need one surviving run contradicting them all whenever one exists. In A.15.9 §4.3 a run’s failure set lists the hypotheses it **fails to rule out**. Set k to the total number of hypotheses. Without withdrawals the third run alone would suffice. Add the hypothesis that the peak occurs at 1.25 times shaft frequency. Only the third run fits this new hypothesis. Each run now uniquely rules out a different pair. Keep all three. For withdrawals, count how many runs could lose all their evidence together. The minimum in §4.3 assumes any losses up to that count are possible. Keep access to measurements needed for new hypotheses.
 
 #### A.16:5.3 - Three identity cases in one line
 

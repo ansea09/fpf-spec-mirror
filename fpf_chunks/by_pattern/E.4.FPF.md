@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.FPF.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
-line_start: 104238
-line_end: 104580
+line_start: 104230
+line_end: 104572
 dependencies:
   - "C.33"
   - "C.34"
@@ -58,7 +58,7 @@ Use it also when a skill-pack carrier or an MCP, retrieval, search, or assistant
 
 Use `E.4.DPF` when the framework is a domain or local framework grounded in FPF. Use `E.4` when the live question is only family placement and routing among framework members.
 
-If an edition needs new method content, use E.8:4.2.1.1 and :4.2.3 to write for the practitioner who must act. Use E.4.CM:4 when that practitioner needs a way to connect several contributions. An edition can faithfully reproduce a calculation whose author chose the model, while its intended reader still has to choose one for a new assignment. Follow that difference into the selected pattern before judging what its explanation supplies.
+For new method content, start with [the distinction that changes the practitioner’s work](https://fpf.tools/E.8:4.2.1.1) and who makes the choice (E.8:4.2.3). Use E.4.CM:4 to connect contributions. An edition can preserve a calculation and lose the way to choose its model. If the reader must choose, follow that operation into the pattern as published ([E.11 §4.6.1](https://fpf.tools/E.11:4.6.1)).
 
 A reader can identify the FPF edition, the reader-facing units and forms that expose it, and the exact presentation carriers that bear them. The account also tells the reader how to reach the edition and where to evaluate whole-FPF adequacy. A DPF or local framework may depend on FPF Core while remaining its own framework edition.
 

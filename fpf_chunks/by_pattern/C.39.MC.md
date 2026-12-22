@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 93111
-line_end: 93396
+line_start: 93025
+line_end: 93310
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -232,7 +232,7 @@ The newly inspected rule decides the composition question and changes the uses t
 
 #### C.39.MC:5.2 - A Sufficient Description
 
-The current approved description already says: inspect the named evidence field; if the signed supplier result is absent, retain the release hold and return to the supplier. The field is absent and no competing action is admissible. Use that description and its stop. There is no extra continuation result, choice dossier, formal structure, or invented second alternative.
+The current approved description already says: inspect the named evidence field; if the signed supplier result is absent, retain the release hold and return to the supplier. The field contains no signed supplier result and no competing action is admissible. Use that description and its stop. There is no extra continuation result, choice dossier, formal structure, or invented second alternative.
 
 #### C.39.MC:5.3 - An Assistant Recommends from Stale Facts
 
@@ -253,7 +253,7 @@ The cases emphasize documentary Method Engineering and review. They establish no
 - The current question is about a Method, its relations, or its description; a sufficient result is used without a profile wrapper.
 - The next needed result and its supplying pattern are explicit; established, proposed, contradicted, and unresolved claims retain their statuses.
 - Every exposed continuation has a relevant condition and current basis, or a missing fact.
-- During ongoing Work, A.15.7 supplies the action choice; the chooser, intended performer, and any material authority/access/capability relation remain distinguishable.
+- During ongoing Work, the deciding System uses A.15.7 to choose the next action. Distinguish the chooser from the intended performer and establish the authority, access and capability each needs.
 - A substantive change reopens its affected Method-development result and dependent uses; unaffectedness is checked against the retained basis.
 - When a later decision relies on today's findings, check that the recipient can reach it with those findings and the evidence available by then, or knows what remains unresolved.
 - Formal CGUS, persistent results, and Work claims are opened only for a use that needs them and satisfy their rules.
@@ -277,7 +277,7 @@ The cost is maintaining a few explicit result-to-use connections when they matte
 
 ### C.39.MC:10 - Architectural Rationale
 
-General pattern use and live Work steering already exist. The Method-development contribution is the connection between a current professional question, the distinct result that can answer it, and the smallest affected return when that result's basis changes. The table in §4.1 and the two-turn case make that connection usable without copying the full qualification, composition, representation, or steering Methods.
+When a result’s basis changes, use §4.1 to locate the method for the question that changed. In §5.1 readers can see why the engineer reopens composition while retaining the identity findings. Return only to the affected qualification, composition, representation or steering work.
 
 A MethodDescription is preferable when it already supplies the action and stop. A fixed route is useful when its dependencies remain sufficient. For a changing plurality of questions, reconstructing the returns from separate patterns can hide an unresolved whole or repeat unaffected qualification. This method keeps those returns visible at a cost proportionate to the present decision.
 

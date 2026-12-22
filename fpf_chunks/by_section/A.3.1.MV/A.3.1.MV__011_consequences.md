@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__011_consequences.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:9 — Consequences"
-line_start: 12415
-line_end: 12420
+line_start: 12413
+line_end: 12418
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

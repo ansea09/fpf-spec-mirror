@@ -6,12 +6,12 @@ section_id: "C.40.NU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:5 — Archetypal Grounding"
-line_start: 96403
-line_end: 96432
+line_start: 96382
+line_end: 96411
 dependencies:
   - "C.17"
   - "C.18"
@@ -33,9 +33,9 @@ keywords:
 
 This constructed case stipulates an engineering-services unit's ninety-day inquiry and a two-hour source-search allowance. Confidentiality, independent acceptance, and continuing service are protected. An announcement says a model can process long records; the unit has not established a worthwhile development problem.
 
-The first search finds three model products with similar advertised retrieval functions. This changes a possible supplier, not the receiving contribution. A use contrast then separates two possibilities: helping an acceptance engineer recover unsupported claims, and helping shift staff recover unresolved exceptions. A support contrast adds a manual index to the first and a clearer human handoff to the second.
+A first search finds three products with similar advertised functions. To look for a different use, trace an item in a long record to whoever might need it next. An acceptance engineer may need to find the test for a claim. The next shift may need to find an unresolved exception. Now vary the support. Could an index help the engineer? Could the outgoing shift change how it hands over unresolved work?
 
-The return is two leads, each with a non-model possibility and a distinct missing premise. The acceptance lead needs a receiver's account of the qualification gap and purpose-specific record access. The shift lead needs the relevant exception problem, receiving-holder support, and attention limits. Neither demonstration establishes those premises.
+The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. Ask shift staff which exceptions they miss and what support and attention they can count on.
 
 The team stops widening within its allowance because receiver inquiry can now distinguish the two leads more usefully than another product search. It records that non-office accessibility uses were not explored. The next question—whether either receiver identifies a consequential unmet contribution—is the `C.40.PC` problem/contribution inquiry, unless an adequate existing account already answers it. Its answer can qualify, narrow, or reject the hypothesis. A positive answer alone establishes neither a feasible direction nor a commitment; rejection concerns this use, not every possible use of the technology.
 

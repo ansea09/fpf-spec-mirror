@@ -6,12 +6,12 @@ section_id: "C.19:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__013_sota-echoing.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:11 — SoTA-Echoing"
-line_start: 65910
-line_end: 65919
+line_start: 65922
+line_end: 65931
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -48,7 +48,7 @@ keywords:
 
 ### C.19:11 - SoTA-Echoing
 
-The cited editions inform different policy pressures; none supplies a default algorithm, quota or sampler. If a changed source premise affects a pool-policy claim, reopen that dependent use through G.11 while retaining unaffected results.
+Which policy would let this pool serve its purpose? For an evolutionary algorithm whose gains vanish between generations, [check what survives selection and development](https://fpf.tools/C.40:4.2.5) before changing the sampler. These sources give no default algorithm or quota. Revisit a dependent policy claim through G.11 when a source premise changes.
 
 | Source or source family | Adopted FPF move | Rejected overread | Practitioner implication |
 |---|---|---|---|

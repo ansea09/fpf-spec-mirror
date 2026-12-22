@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 88307
-line_end: 88606
+line_start: 88235
+line_end: 88532
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -111,13 +111,13 @@ Write one sentence:
 <receiving System> must <take this action or make this decision>.
 ```
 
-Recover the judgement or construction the receiver owes. For a decision under a given rule, start with that rule. Where the commission is to develop the rule, identify the possible cases it must distinguish and why they matter to the receiver. State which alternatives it admits, rules out or leaves for comparison. Connect each fact you use to the part of the rule it satisfies. A source can reliably establish a fact that explains why someone proposed an option. The decision may still turn entirely on another fact. Apply the rule with the first fact unknown or changed, keeping other grounds fixed where possible and varying linked facts together where the conditions require it. If the answer could change, identify the check that would settle it. If the answer holds across the remaining possibilities, you can give it now.
+For a given rule, connect the available facts to what it admits, rules out or leaves for comparison. To develop a rule, find the cases it has to distinguish and why. If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
 
-A second source may independently support the same premise. Losing one source then leaves the other available. If the governing rule requires two independent observations or a particular authorization, that condition is itself a premise. Where it matters for action or review, say which sources supported the decision, which the rule required and which answer a different question.
+The fact explaining a proposal may play no part in choosing it. Could the answer change if that fact were unknown or different? Hold the rest fixed where possible and vary linked facts together where required. Seek the check that would settle a consequential difference. If the answer holds throughout, give it now.
 
-Every row in an account concerns the same receiver and action. A diagram used to select a proposed Method edition and the same diagram used later to tailor that Method have different use accounts. Reuse the supported facts that carry over and reconsider the ones on which the new action depends.
+A second independent source can replace the first for a shared premise. A requirement for two independent observations or specific authority is itself a premise. Where it matters, distinguish the sources actually used, the ones required and those answering another question.
 
-If one direct pattern already returns the complete representation–operation choice and limits for this use, take that direct exit. Do not add C.37 merely to rename its result.
+Keep each account to one receiver and action. Selecting a Method edition and later adapting it from the same diagram are different uses. Reuse facts that carry over. When a direct pattern already settles the choice and its limits, use it.
 
 #### C.37:4.2 - Recover each row through five separate layers
 
@@ -137,13 +137,11 @@ Use ready qualified inputs in the receiving comparison or construction; an unfin
 
 #### C.37:4.3 - State exposure, loss, and the row disposition
 
-For each candidate, record what the receiver can establish with it. Keep the facts that affect the choice, its grounds or the permission to act.
+For each candidate record what affects the choice, its grounds or permission to act.
 
-- what it exposes, foregrounds, or preserves;
-- what it withholds, omits, loses, transforms, or leaves uncertain;
-- the claim for which it is selected or declined;
-- the direct result and reliance basis that bound that claim, including an A.10 disposition when that account is needed;
-- the condition that sends the reader back to the source or reopens selection.
+* What does the representation reveal, emphasise or preserve? What does it withhold, transform or leave uncertain? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
+* For which claim? Identify the direct result and grounds for reliance, including the A.10 disposition where needed.
+* What would send you back to the source or reopen the choice?
 
 Use exactly these ordinary row dispositions:
 
@@ -257,7 +255,7 @@ If the direct release gate or permission pattern instead returns a negative resu
 
 The engineer can finish the current comparison by giving the planning rule, the estimates and the resulting choice. The source of the four-hour estimate matters even though the workflow diagram and the earlier work record have identifiable editions. Neither supplies that estimate.
 
-A later reviewer can use the estimates, their coverage, the budget rule then in force and the alternatives to reconstruct which proposals were eligible. To establish the decision that took effect, apply the operative rule if it settled the outcome, or recover the decision that its authorized holder made. To say the holder chose on the basis of these estimates, establish that they used them. They might have received an independent estimate with the same result. If the question concerns why MC7 was proposed, recover the earlier rework evidence used for that proposal and its comparability limit. One decision record can already contain the grounds needed for several of these questions.
+For the earlier **eligibility**, recover estimates and coverage, the rule then in force and the alternatives. For the **decision**, did the rule settle it? Otherwise recover the authorised choice. For its **grounds**, establish which estimates the holder used. An independent estimate could give the same answer. To explain the **proposal**, recover the earlier rework evidence and its comparability limit. One record can supply several of these answers.
 
 ### C.37:6 - Bias-Annotation  *(informative)*
 

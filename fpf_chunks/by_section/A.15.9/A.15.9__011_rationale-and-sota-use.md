@@ -6,7 +6,7 @@ section_id: "A.15.9:10"
 section_title: "Rationale and SoTA use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__011_rationale-and-sota-use.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:10 — Rationale and SoTA use"
@@ -37,5 +37,5 @@ SYSE.9 illustrates this division of judgement and authority in engineering. For 
 
 [Quigley-McBride et al. (2022)](https://www.sciencedirect.com/science/article/pii/S2589871X22000018) examine how to order information in forensic assessment. Apply the distinction between what must be available for a judgement and what can be introduced later. The grounds for attributing a Method choice depend on the actual assignment and attempt.
 
-[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For an infeasible request over a fixed catalogue, §4.3 uses that distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one offer, §4.3 can also use another with the same failures.
+[Liffiton et al., p. 4](https://markliffiton.com/publications/constraints_liffiton_marco.pdf#page=4) give the definition of a minimal correction set. A set can be minimal by inclusion without having the fewest members. For jointly infeasible tests on fixed candidates, §4.3 uses this distinction to choose representatives. For losses, C.18 §4.4.1 counts strictly dominating rivals ([Papadias et al., §4.6](https://cse.hkust.edu.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf#page=26)). For one witness, §4.3 also allows substitutes with the same failures.
 

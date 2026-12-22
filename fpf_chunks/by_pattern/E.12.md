@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.12.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
-line_start: 117158
-line_end: 117324
+line_start: 117142
+line_end: 117308
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -133,7 +133,7 @@ A second attempt after explaining the list can support only a qualified assisted
 
 | Anti-Pattern | What a Manager May Observe | How to Respond |
 | :--- | :--- | :--- |
-| **The "Ivory Tower" Framework** | The FPF specification becomes an elegant account of abstract logic that practicing engineers cannot use. | A practitioner can report a concrete obstacle and request inquiry into its cause. A supported proposal follows the applicable content-decision or editorial rule; reviewer competence and assignment do not themselves grant authority to amend the framework. |
+| **The "Ivory Tower" Framework** | The FPF specification becomes an elegant account of abstract logic that practicing engineers cannot use. | Ask where the engineer first needs an unfamiliar way of reasoning. Can you reach the same decision with an operation they know ([EXD.3 §4.1.1](https://fpf.tools/EXD.3:4.1.1))? Investigate a reported obstacle under §4.3. Authority to review leaves any amendment subject to the applicable editorial or content decision. |
 | **The "Meaningless Rationale"** | The `rationale` field is filled with boilerplate text like "To increase assurance," without a connection to the problem. | The "So What?" test asks the author to explain the cognitive or practical benefit claimed for the formal work. A perfunctory `rationale` fails this pattern's rationale requirement; assess any assurance-level claim separately against its applicable `B.3.3` profile. |
 | **Glorifying Complexity** | Teams prize the most complex, hard-to-understand models regardless of their usefulness. | The core principle of **Cognitive Elegance (P-1)** and the mechanisms in this pattern give teams a standing reason to favor simplicity and clarity. Inspect the specific obstruction and compare a meaning-preserving alternative; retain necessary subject complexity and independently justified controls. |
 

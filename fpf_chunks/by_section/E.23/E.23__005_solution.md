@@ -6,12 +6,12 @@ section_id: "E.23:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__005_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:4 — Solution"
-line_start: 128144
-line_end: 128563
+line_start: 128154
+line_end: 128569
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -350,17 +350,13 @@ Treat the five decision values as current continuation dispositions, not as Work
 | `SoTAReachAndMaintainFamily` | Reaching or maintaining an externally assigned front depends on composing several accepted source or practice anchors. |
 | `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and is BLP-compatible. |
 
-The selected family is justified by characteristic-space fit, the declared scale-qualified predicted evaluation-result changes, cost and risk, and protected trade-offs. Familiarity, automation, or current popularity is not enough.
+Justify the family by the characteristic space, predicted changes at the declared scales, cost, risk and protected trade-offs. If an existing cycle suffices, use it. **Which decision does the evidence need to change?** [Work back from the effect still attainable](https://fpf.tools/C.43:4.7).
 
-For `PDSAorPDCAFamily`, use the selected formulation. Deming's PDSA emphasizes study of a prediction; ASQ's PDCA also includes analysis and learning in Check. Distinguish maintaining work under an adequate standard, testing a change to it and organizing sustained use of the change. The relevant method supplies the operations needed by the improvement question.
+* [PDSA and PDCA](https://fpf.tools/Library.Reference:6.5.3.1). Deming stresses studying a prediction. ASQ includes analysis and learning in Check. Is the task to maintain a standard, test a change or provide for its sustained use?
+* [POOGI](https://fpf.tools/Library.Reference:6.5.3.2). Distinguish the system constraint, today’s buffer response, a change of settings and transformation. Cox III and Lynn H. Boyd connect Buffer Management, Five Focusing Steps and Change Question Sequence without fixing a number of levels. A response to one warning can suffice. If departures recur, investigate what sustains them. Where a better response would fall short and a change is warranted, alter that condition and check subsequent flow. Allow for delays, strategic assumptions and agreements across organizations where relevant.
+* [John R. Boyd’s OODA](https://fpf.tools/Library.Reference:6.5.3.3). Before removing a wait for orders, find out what the order told the recipient. What does shared orientation already let the participant recognise and do? [Find the last moment the observation could change the action](https://fpf.tools/C.43:4.7). Recover implicit guidance and explicit hypotheses tested in action. Keep Boyd’s distinction between command/control and appreciation/leadership.
 
-For `POOGIFamily`, distinguish selecting the system constraint, responding to a current buffer condition, changing buffer settings and organizing a transformation. The Cox–Boyd account connects Buffer Management, Five Focusing Steps and Change Question Sequence as distinct contributions. Their use does not impose a fixed number of control levels. Current buffer regulation remains a neighbouring operational method, not a compulsory step of every quality-improvement pass.
-
-Where recurring departures or changed conditions require more than current regulation, connect the selected inquiry to the change it can justify and to later performance that can test the change. A local improvement may require an agreement across organizations; tactical configuration may require reconsidering strategic assumptions; a proposed remedy may require inquiry into feedback and delayed effects. Library.Reference:6.5.3.2 explains these distinct extensions and their source conditions. Select the contribution needed by the improvement question, preserving the evaluation basis and the rights of affected participants.
-
-For `OODAFamily`, recover orientation, implicit guidance, explicit hypotheses and their tests through action. Common understanding and intent can support coordinated initiative under changing conditions. Preserve Boyd's own distinction between command/control and appreciation/leadership when relating these contributions to the general control account in C.43.
-
-If choosing the family requires clarification of the controlled subject, a changed goal, development of the performer or the organization needed for performance, use [Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements). It connects these family conditions to the subject methods and control arrangements that supply the missing contribution. An already adequate cycle can be used directly.
+Retain the evaluation basis and affected parties’ rights. For a changed purpose, subject, capability or organization, [follow the change into performance](https://fpf.tools/Library.Reference:6.5).
 
 ##### E.23:4.4.1 - Improve a work process through target conditions and experiments
 

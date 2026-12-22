@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.5.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
-line_start: 102397
-line_end: 102610
+line_start: 102395
+line_end: 102608
 dependencies:
   - "A.10"
   - "B.3"

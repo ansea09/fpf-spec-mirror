@@ -6,12 +6,12 @@ section_id: "C.36.MC:5"
 section_title: "Archetypal Grounding - MeCaMinD Transmission"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__007_archetypal-grounding-mecamind-transmission.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:5 — Archetypal Grounding - MeCaMinD Transmission"
-line_start: 101344
-line_end: 101421
+line_start: 101340
+line_end: 101419
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -46,13 +46,13 @@ A useful new adaptation need not contradict the earlier description. When a rece
 
 **Did the organization adopt the practice?** Consider the study of security risk assessment (SRA) at a telecommunications company by Ardi, Sandahl and Gustafsson (§11). Here the selecting participant is the company as an organizational System. Ask whether it adopted a rule that decisions in feature pre-studies during the reported period had to refer to the result of an assessment actually performed. Study this company’s decisions separately from the work of the facilitators in §5. Use the candidate or observed-practice branch unless there are independent grounds for FPF Method admission.
 
-For this inquiry, count a sampled decision as positive under `SRA-SelectionPredicate-1` only if the rule then in force called for an identifiable assessment result and the decision referred to such a result. A completed mandatory field with no recoverable assessment Work fails this test. Under A.6.RCD this local claim suffices. There is no need to introduce a relation kind or distinguish individual occurrences of the relation.
+To establish adoption, recover the rule in force, its scope and date. For `SRA-SelectionPredicate-1`, trace each decision subject to the rule to the assessment actually performed. A reference to that result supports compliance. A completed field alone leaves compliance open. Non-use of the practice alone cannot settle whether the company adopted the rule. Keep this claim local (A.6.RCD).
 
 To find out what supported the practice, distinguish the mandatory security-impact field, the recorded definition of done and the release checklist. Distinguish the SRA forum as a System from the Work done there. Look separately at training, expert help, outdated descriptions and templates, reorganizations, links between tools and the appointment of guardians. A source label alone cannot establish that material qualifies as a `U.MethodDescription`. Each observation still needs to be related to the organization’s choice or to actual performance.
 
-Two hypotheses remain live. `H-SRA-1` says mandatory fields, definition of done, and checklist are sufficient to select the practice for feature pre-studies. It predicts completed fields backed by assessment Work even without forum or expert intervention. `H-SRA-2` says forum review, training, expert help, current descriptions, tool linkage, and guardian assignments are needed to turn nominal compliance into performed assessment. It predicts empty, copied, or unsupported fields where those conditions are absent. Later use and non-use in a 45-feature release, 41 respondent reports, forum use across eight projects, identified risks, requests for help, stale material, and reorganization effects supply positive and negative observations but do not isolate either hypothesis.
+Two hypotheses remain live. `H-SRA-1` says mandatory fields, definition of done, and checklist suffice to secure performance of the practice for feature pre-studies. It predicts completed fields backed by assessment Work even without forum or expert intervention. `H-SRA-2` says forum review, training, expert help, current descriptions, tool linkage, and guardian assignments are needed to turn nominal compliance into performed assessment. It predicts empty, copied, or unsupported fields where those conditions are absent. Later use and non-use in a 45-feature release, 41 respondent reports, forum use across eight projects, identified risks, requests for help, stale material, and reorganization effects supply positive and negative observations but do not isolate either hypothesis.
 
-First state what the evidence supports about adoption, including cases of non-use. To investigate how the organization sustains the practice, use the observations about the forum, training, expert help, materials, tools and guardian assignments.
+Report the evidence for adoption and the findings about compliance separately. Which discrepancies could the organisation address by changing how it supports the practice?
 
 **Should the organization call for another assessment?** Adoption and performance leave that question open. Use §4.5 to find what another assessment could contribute, then appraise the proposed rule (C.11.DUA §4.3).
 
@@ -92,7 +92,9 @@ What could the instructor learn by offering more help? Given a list of operation
 
 Changing the heading of the café card to “home” leaves a step the user cannot perform. Simply deleting that step leaves the milk unprepared. A trainee proposing the frother explains what to put in it, how to obtain the intended result, when to combine the two preparations and what help the user will need. The instructor uses §4.5 to check how the trainee reached that choice, explains any missing reasoning (A.3.2.DE) and checks that the user can get the instructions and help when needed (A.15.8.MS). Where the trainee cannot yet make the substitution, the instructor demonstrates the decision and arranges further practice and feedback. Keep that demonstration distinct from the trainee’s next attempt.
 
-Suppose one trainee explains and carries out the home procedure with the equipment instructions. Another can only repeat the café sequence. The school has evidence of the first performance with that help and a reason to work on adaptation with the second trainee. These observations leave open what either trainee can do unaided and what the school’s other participants will retain. To see how the first trainee teaches adaptation, observe a lesson. What did the next learner have to work out, and what did the trainee supply?
+Suppose one trainee explains and performs the new procedure with the instructions. Another only repeats the café sequence. The school can credit the first performance with that help and work on adaptation with the second trainee. Unaided performance and retention elsewhere remain open.
+
+**Can the first trainee now teach adaptation?** Observe the lesson. If every item on the card is paired with its replacement, the next trainee can learn the pairs. Which change would require them to work out what an operation supplies? Ask the new teacher to construct that case. For instance, keep the capsule machine but ask for a different quantity. Who notices that portioning was done elsewhere? Who checks whether an available portion still fits? A teacher can supply that question deliberately. To see who can devise it, find the attempt before the suggestion. To sustain the practice, [follow what each lesson leaves with the next teacher](https://fpf.tools/C.36.RP:4.6).
 
 The school can keep the home procedure as a candidate variant, including its origin, changed operations and limits of the evidence (A.3.1.MV). If all that changed was how clearly the card showed an operation, keep the improved card. If borrowing a tool made the unchanged operation possible, maintain the support arrangement.
 

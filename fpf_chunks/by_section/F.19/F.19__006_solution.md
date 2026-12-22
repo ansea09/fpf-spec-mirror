@@ -6,12 +6,12 @@ section_id: "F.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__006_solution.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:4 — Solution"
-line_start: 140517
-line_end: 140776
+line_start: 140536
+line_end: 140797
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -98,7 +98,9 @@ If the project supplies a fact, keep it as a fact about the project. If a premis
 
 For example, consider an extract from a guide to assessing evidence. Under **A mistake to avoid** the author writes “Count each retelling as an independent observation.” Copied to a page headed **Procedure**, the same line now instructs a reader to make the mistake. A repair for the separate page might read “Trace each account to the observation it reports. For example, if two speakers both rely solely on the same witness’s account, those retellings give you one source for the observation.” When checking any extract, ask what the reader would do with the wording under its new heading.
 
-The cue can be brief. A sentence that already states the point can make “for example” enough. If changing “for example” to “that is” or “therefore” changes what follows from the passage, choose the relation the author can support. If the passage defines a term, reports a project finding or refutes a claim with a counterexample, make that role clear. An ongoing example can continue across several paragraphs under one clear introduction.
+**“The example helps …” Who benefits?** Complete the sentence with a reader and a step of the explanation. “The two transcriptions help a reader see why to trace the spelling itself” ([E.7 §4.1](https://fpf.tools/E.7:4.1)). To say what supports the archivist’s conclusion, give the evidence of copying. To teach the method, explain how to trace a reading and why dependence matters. When the writer credits an illustration with improving a method, locate the change to the method and what warrants it. If only the exposition changed, say what became easier to follow or what the author intended to clarify.
+
+If changing “for example” to “that is” or “therefore” changes the inference, choose the relation the author can support. A passage can also define a term, report a finding or refute a claim. An ongoing example can continue under one clear introduction.
 
 If a second reading is plausible, try both on the work this reader has to do. For example, could a technician repair the wrong unit, a designer revise the product drawing when one unit needs repair, or a reviewer accept one successful check as grounds for every unit? Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If the evidence cannot decide between them, keep both readings open and obtain the particular fact the decision needs. Where the document already identifies the right unit or operation, use its ordinary name.
 

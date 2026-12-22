@@ -6,12 +6,12 @@ section_id: "C.40.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:5 — Archetypal Grounding"
-line_start: 97323
-line_end: 97379
+line_start: 97309
+line_end: 97354
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -64,22 +64,11 @@ When direction advice is requested, the bounded engagement and decision-support 
 
 #### C.40.OP:5.4 - Two cheap tests can depend on the same service
 
-**Example of preparing a shortlist.** A laboratory can use any of four tests to answer the same question. All meet the deadline when their required services are available. The laboratory can keep all four ready. It wants the shortest list that still lets it run a cheapest available test on each job. Keeping tests ready has a separate cost. For this comparison take the following fees per run as fixed.
+**Example of the difference between having and choosing a substitute (§4.4.1).** A laboratory wants the shortest list preserving the cheapest available test in every case. Four tests answer the question equally well. In strictly increasing order of fee per run they are A and B, both requiring service X, then C requiring Y and D requiring neither. Each can finish in time if its service works. The lab can keep all four ready. Account for readiness costs separately.
 
-| Test | Required external service | Fee |
-| --- | --- | ---: |
-| A | X | 2 |
-| B | X | 3 |
-| C | Y | 4 |
-| D | Neither | 5 |
+Allow no failure or either single failure. The lab learns whether X works before choosing. Keep **A and C**. Each wins somewhere. If X works, A beats B and both alternatives. If X fails, Y must work and C wins. Neither A nor C alone replaces D, yet together they suffice. B and C attain the same worst fee but lose the cheapest option whenever X works.
 
-**Under the first agreement** at most one service can be down. The laboratory knows the status of both services before choosing. Keeping the two cheapest tests would leave it with no test when X fails. Work from the dependencies instead. With both services, A wins. B always needs X, so A beats it whenever B is available. Both cheaper rivals of C need X. When X fails, Y must still be available and C wins. No single failure disables both A and C. That rules out D for this purpose even though neither A nor C can always replace D. Keep A and C. Those two winning cases require both.
+Allow X and Y to fail together. Only D serves that case. Now keep A, C and D. A notice about X once sufficed. With X down, C and D win in different rows. **What splits them?** Learn the status of Y before committing, or reconsider the promise. Check that the program offers D and the approval service accepts it during joint failure. [Test each step](https://fpf.tools/C.40:4.2.1), repair each obstruction and retest the earlier cases.
 
-**Change the promise.** Suppose the laboratory only has to keep its worst fee as low as possible. It cannot guarantee less than 4 when X fails. Keeping B and C limits the fee to 4. Choosing B whenever X works costs an extra unit compared with A. Meeting a limit on the worst case can leave a saving unrealized on individual jobs.
-
-**Return to the original promise and change the possible losses.** Both services can now fail together. A and C still win their old cases. The reason for excluding D has gone. D alone can handle the joint failure. Keeping A, C and D suffices if the laboratory can still tell the cases apart.
-
-**Now check the information supplied with the tests.** Under the first agreement the laboratory could have chosen from a notice about X alone. Suppose that notice is all the selection program can use before it must decide. Under the new agreement a report that X is down leaves two cases. If Y works, choose C. If Y is down, choose D. Restoring D to the catalogue solves only part of the problem. Arrange to learn whether Y works before committing to a test when X is down. Verify that the laboratory can still run D. If a separate service approves requests, check that the program offers D and that the service accepts it when both X and Y fail. If one step blocks D, check the other separately, revise each step that blocks it and retest the original cases too (C.40 §4.2.1).
-
-**Back to retention.** Give the next developer the reason an alternative could be left out and the limits of that reason. When those limits change, recover the relevant alternative, the means of using it and the means of recognizing when to use it. Ask who will learn of the change while there is still time to restore the option. Reconsider the retained set under §4.6. To establish actual use, trace a particular proposal to the decision that relied on it (E.18.NET §4.7, FPF.Reference §6).
+**What changed?** The new failure alters both the list and the information needed to use it. Who can notice that the old assumption is about to lapse, restore the missing alternative and obtain the extra signal in time (§4.6)? For actual reliance trace the proposal into the decision (E.18.NET §4.7, FPF.Reference §6).
 

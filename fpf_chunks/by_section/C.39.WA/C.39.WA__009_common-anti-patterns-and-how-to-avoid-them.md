@@ -6,12 +6,12 @@ section_id: "C.39.WA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 91479
-line_end: 91488
+line_start: 91393
+line_end: 91402
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -24,7 +24,7 @@ keywords:
 
 | Observed form of failure | Constructive return |
 | --- | --- |
-| A correct example is accepted as the requested field account. | Restore the original subject, retain the example and develop the missing general construction. |
+| A correct example is accepted as the requested field account. | Restore the original subject, develop the missing general construction and keep the illustration where it helps the reader. |
 | Author, reviewer and coordinator use the same reduced question. | Independently recover the expected subject before relying on the candidate's outline or verdict. |
 | A relation is inferred from a shared word such as “level” or “part.” | Recover the participants, direction and governing relation. |
 | The checklist is complete but its detected repair remains only proposed. | Perform the content repair and reconsider the affected conclusion. |

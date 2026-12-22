@@ -6,12 +6,12 @@ section_id: "E.8:4"
 section_title: "Solution — One template, enriched by style principles"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__006_solution-one-template-enriched-by-style-principles.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:4 — Solution — One template, enriched by style principles"
-line_start: 108130
-line_end: 108882
+line_start: 108126
+line_end: 108862
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -336,9 +336,9 @@ Finish with the chosen title and its truthful discovery cue. Keep the PatternID 
 | S-3 | Embedded Mini-Definitions | Gloss a new term in parentheses on first appearance. |
 | S-4 | Contextualisation | Brief historical or disciplinary lineage references. |
 | S-5 | Grounded Clarification | State the pattern's positive object and move first. Apply the `F.19` plausible-reader guard test. Retain a local negative boundary only for a grounded misreading that changes understanding or action. |
-| S-6 | Earned closing line | End when the reader can recover the result or boundary for the question the passage answers. When returning from a worked case to the whole pattern, close on what its practitioner can now understand or do and why the case supports that conclusion. Omit a closing line that merely repeats it. |
+| S-6 | Earned closing line | End when the reader can recover the result or boundary for the question the passage answers. When returning from a worked case to the whole pattern, close on what the practitioner can now understand or do and what warrants it beyond the case. Omit a closing line that merely repeats it. |
 | S-7 | Generative over Prescriptive | Present rules as enabling constraints, not bureaucracy. |
-| S-8 | Grounded transfer examples | Use examples from other fields when the pattern claims transfer breadth and each example changes recognition, application, or a boundary. No fixed example count establishes breadth. |
+| S-8 | Grounded transfer examples | Justify the claimed reach of transfer. Use examples from other fields when they help readers recognise where the method applies, how to use it or where it stops. No fixed example count establishes breadth. |
 | S-9 | Physical Grounding Reference | Ground an abstraction about action in the system that acts or is to act and the subject it affects. For other change, identify the changing subject and the conditions or dynamics the claim uses. Mention a local transformer system-role classification or an obtaining assignment only when it changes the claim. Ordinary *transformer* may remain readable metonymy for the acting system. |
 | S-10 | Readable blocks | Keep the governing claim with the explanation needed to use it. Split prose or use a list only when that structure makes the reader's work easier. No sentence or item count is a verdict. |
 | S-11 | Narrative Flow | Foreground the governing practitioner claim or action and let the section read as a continuous explanation. Apply `F.19` when coordination, catalogues, or modifiers create bullet soup or delay that message. |
@@ -399,7 +399,7 @@ If the recognition text says “this pattern helps with a bounded working situat
 If a pattern claims **universal** or **transdisciplinary** status, that claim must already be visible in the recognition text.
 It is not enough for universality to appear only later in a guidance or check sheet, declaration block, or `SoTA-Echoing` rationale.
 Make the breadth of a claim recognizable through the conditions and relations that hold across its stated uses. Show different situations where they reveal a material difference. Vary the reader when the claim concerns who can use the explanation. For a claim across disciplines, explain what enables the same operation or inference in the receiving disciplines. One argument can cover all disciplines that meet its premises. Where that depends on a disciplinary premise, show what establishes it in the receiving practice. The separate three-domain minimum in `A.8` applies to universal-core U-kind admission.
-When a compact matrix helps readers recognise the method across disciplines, F.16 is the preferred template. Show what each situation illustrates and what warrants the method across the claimed range. The general argument can be given within a worked case. When examples share a constraint or supply different premises of one conclusion, show how those premises support it together.
+When a compact matrix helps readers recognise the method across disciplines, F.16 is the preferred template. Show what each situation illustrates and what warrants the method across the claimed range. The general argument can be given within a worked case. Show how the findings warrant the conclusion together. Where their premises must hold at once, check compatibility. Where they cover alternatives, explain why those alternatives exhaust the range claimed.
 If `SoTA-Echoing` carries an FPF-governed claim, the practical implication of those rows should be recoverable from the recognition text and case bank rather than remaining a late-only justification layer.
 
 **Additional didactic scaffolding** helps readers with a particular interpretation or learning difficulty after the necessary instruction is present. Useful additions can include:
@@ -424,14 +424,14 @@ Under `C.2.8`, identify the useful structure to recover and the preparation, ope
 
 A short problem–solution instruction can serve recall or a familiar application; its success does not establish that it supports learning, adaptation or combination. Canonical headings and additional words likewise do not establish sufficient content.
 
-Construct the reading from the work the reader needs to accomplish:
+**Preserve the subject when choosing how to explain it.** Find a distinction in the practitioner's work that changes an explanation or a method. How does the practitioner establish it? What can they now infer or do differently? Before choosing the expression, try the first step the reader will have to supply, using the material available to them. A formula may be the shortest way to teach it. Show what gives the terms their values and meaning, what the relation lets the practitioner work out and how to use the result. The same applies to a graph, a program or a verbal rule. If the expression gives the same answer where practice requires different ones, recover the lost distinction (§4.2.1.2, E.7:4.1). Where a common answer works, explain why.
 
-1. **Keep the receiving question fixed.** Determine what the reader must recognize, infer, perform or change here. Use available evidence or explicit assumptions about relevant preparation.
+**Does the author’s paradigm set a barrier for the reader?** After reading a proof, even an author asked to use plain words may leave the reader to reconstruct it before designing anything. Start from the design choice. Which familiar operation could produce the needed relation? If the new operation is worth learning, teach it at that choice. To test [the influence of recent reading on a human or AI agent](https://fpf.tools/Library.Reference:9.3.4), compare the operations their accounts require.
 
-   If a missing prerequisite changes the next explanation, expose it and provide the needed support or return. Do not silently raise the reader's preparation or narrow the requested work to make an inadequate explanation appear sufficient.
-2. **Carry the connected instruction.** Retain the operation with its necessary inputs, distinctions, conditions and use-changing reasons. Ordinary prior knowledge may supply a familiar notation or inference. Supply the relation or way of constructing it that the publication undertakes to teach. If the reader is to devise an arrangement, give access to the premises and means of making that choice while leaving its outcome to the reader.
+1. **Keep the receiving question fixed.** Identify the next judgement or action and the preparation it requires. State your grounds or assumptions about this audience. Support an unfamiliar step or give a usable return to it. Keep the original audience and scope when testing sufficiency.
+2. **Carry the connected instruction.** Retain the operation with its inputs, conditions and reasons. A reader can supply a familiar inference. Teach the relation or construction the pattern promises. If a designer must devise an arrangement, give them the premises and means of choosing it. Leave the choice to them.
 
-   When several Methods work together, retain what connects their results and how constituent actions enact the encompassing work; independent reminder phrases do not explain that connection.
+   When Methods work together, show how the actions contribute to the whole and what connects their results.
 3. **Choose what is needed now and what can be reached later.** Keep a meaningful inference together. An applicability condition that changes the current action belongs with that action even when its derivation is elsewhere.
 
    Give a direct return to the fuller explanation and state the situation that calls for it: an unfamiliar operation, changed premise, disputed ground, or proposed adaptation, for example. A reader who cannot recognize such a condition needs enough explanation or assistance to recognize it before relying on the compact instruction. One sufficient reading path needs no additional version.
@@ -442,27 +442,15 @@ Construct the reading from the work the reader needs to accomplish:
 
    If the required content cannot be used reliably within the present budget, change the support, work decomposition, reader allocation or budget. Leave the original unmet use explicit until it is supported. A lower-cost answer to a different question does not satisfy it.
 
-**Develop a missing instruction.** Start from the result the reader needs and the preparation the text assumes. For a decision about one job, use its actual or stipulated inputs. For a claim about every admissible input, a derivation with an arbitrary input may supply the whole argument. At each consequential inference, choice or action, ask what the reader has at that point and what grounds the next step.
+**Develop a missing instruction.** Follow an unexplained requirement back to what produces it. Now try to reach the result from what the reader has. For one job, use the actual or stipulated inputs. A derivation for an arbitrary input can cover a whole class. Include branches and changes of scale when the use depends on them. What warrants each step, especially from a part's success to that of the whole?
 
-Follow an unexplained requirement backward to its producer, then attempt the connection forward. Include a branch or a change of scale when the promised use depends on it. A jump from a source result to a conclusion, or from a constituent's success to the whole's success, is a candidate gap even when each sentence is clear.
-
-Determine what is missing before rewriting. If the author performed an unreported interpretation, selection, conversion or coordination, recover how it was done and why its result was acceptable. Write the determining distinction and operation, show the intermediate result, and explain how the next operation uses it.
-
-For a judgement, expose the evidence and criteria that distinguish materially different answers; do not invent a mechanical rule where professional judgement remains necessary. A worked example should reveal the reusable reason for the step, not merely the author's chosen answer.
-
-If the operation is available elsewhere, supply a usable return to the explanation and make the required input and resulting contribution clear. Ordinary knowledge reasonably presupposed for this reader need not be retaught.
+Recover any interpretation, selection, conversion or coordination that the author supplied privately. Show what determined it, the result and its next use. For a professional judgement, explain what evidence and criteria distinguish the alternatives. A worked case can teach how to judge without reducing the judgement to a mechanical rule. Where another publication supplies the operation, show when to consult it, what to bring and what to take back.
 
 If the operation itself is unknown or its necessary evidence, means or capability is unavailable, prose repair cannot provide it: develop the operation through the relevant subject Method, use C.39.RO for a missing reusable construction, or keep the exact use-changing gap explicit.
 
-The instruction “adapt the method” does not supply an adaptation being promised to the reader. If the complete explanation already exists but is lost in the reading arrangement, restore access and the conditions needed to choose it.
+“Adapt the method” leaves adaptation to the reader. Show what can vary, which choices must be reconsidered and why the rest still hold. Recover that reasoning if it lives only in a case. Work through a change when it reveals a distinction the reader would otherwise have to invent. For reproduction of a particular result, specify the intended comparison and agreement conditions. Reusing a method on different inputs can rightly give different results.
 
-If a case supplies the reasoning, recover from it the connection between the recurring problem, the conditions of use and the remedy. Identify which particulars can vary. Where adaptation or combination is promised, show what remains justified and how to reconsider a choice that depends on a changed condition. A general argument can cover that variation directly. Work through a different circumstance when it reveals a distinction the reader would otherwise have to invent.
-
-Repeatable use need not give an identical output: changing valid inputs can rightly change the result. Where the claim is reproduction of a particular research result, specify the intended comparison and agreement conditions rather than substituting successful use of the general Method.
-
-Continue through the promised result and its material returns, not just the first repaired sentence. Keep independent uses distinct when they need different contributions. Stop elaborating when the intended reader can obtain the necessary operations and connections under the stated preparation and access, or when an explicit unresolved contribution limits the claim. More elementary detail is unnecessary when it changes no declared use.
-
-Apply the connected F.19 reading to the resulting explanation and its actual public presentation; that wording judgement does not establish the Method's subject-matter effectiveness.
+Read on through the promised outcome and any necessary returns. Preserve independent uses. Repair access where the explanation exists but the reader cannot reach it. Stop when the reader can obtain the needed operations and connections within the stated means or an explicit gap limits the promise. Use F.19 on the resulting public explanation. Evidence that the method itself works comes from its subject.
 
 **Worked authoring repair.** The date-conversion case in §4.2.1.2 develops the missing source-to-order selection and then constructs the expression that makes it usable. The converter can perform its operation once the applicable source supplies the order; ambiguous characters alone supply no such interpretation. The case preserves both correct conversions and the changed-source stop while comparing the forms that carry this connection.
 
@@ -509,7 +497,7 @@ Use this move when the needed explanation is available but the author still has 
 
 A representation can help produce a distinction that was not available before it was used. Its usefulness is not limited to storing a finished answer.
 
-Begin with the reader's operation and actual material. Try it with a sufficient existing expression before designing another one. Retain the reader's preparation and available help from §4.2.1.1. If the operation itself is missing, develop or obtain it; rearranging its name cannot supply it.
+Try an existing expression on the reader's material (§4.2.1.1). What operation would the reader have to supply? Spelling out a logical condition can still leave them having to invent a way to satisfy it. If the reader needs another way to do the work, [devise one](https://fpf.tools/C.39:4.3.4). If they need the unfamiliar operation, show how to perform it.
 
 A.6.3.RT.OE explains how to make an expression operative. Developing formation, interpretation or transformation rules is a separate notation-engineering task. The external [Notational Engineering DPF (NOT)](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/NOTATIONAL-ENGINEERING-DPF.md) offers optional methods for that work.
 
@@ -588,7 +576,7 @@ Choose the check that fits the reader's promised use. To isolate an inference fr
 
 When a case opens a transdisciplinary explanation, introduce enough of the situation to make the difficulty recognizable. Turn explicitly from what happened here to the question a reader could encounter elsewhere. Give the general method the space its choices, grounds and conclusion require. A long case can be valuable as a worked application once the reader knows that question. A short generalization attached to the end cannot supply reasoning the reader never saw. Can the facts available to the practitioner, or the result they would observe, arise from different relations, decisions or methods within the commissioned range? Compare admissible accounts. If the practitioner needs different explanations or choices, show how to distinguish the cases on the available grounds. When those grounds leave several accounts possible, explain what can still be concluded. Where the available facts already settle the question, show why. Organize the Solution so that the grounds are available when the practitioner needs them. One case can carry the whole argument when its grounds cover that range.
 
-A case, sketch or attempted calculation can reveal a missing relation before the general account is finished. Carry that discovery back into the account and distinguish a reusable condition from an incidental feature of the case. Use C.39.GA to check and repair a missing general argument before relying on the example to teach it.
+A case can alert the author to a gap. Establish the missing relation in the subject and recover the general argument (C.39.GA). Then decide how to teach it.
 
 When the promised capability is to choose and connect ranges, recover the choice still open to the learner after they received the commission and any help available before they decided. The heading, diagram or table may already identify the holon kinds, the whole and constituents, the level of model abstraction or the link that settles the decision. Credit the reader for the choices their own work supports. Give them the commission and usable information with the promised choices open when testing independent construction. Explain positively how to make those choices and use their connections under C.37.MM:4.1.1. Vary the particular circumstances while keeping the author’s argument available, including a general derivation within a single illustration. Can the reader recover how to choose the ranges, connect them for the same decision and establish where that method works? Evidence of performance on that assignment can then be judged at the reach it actually covers.
 
@@ -610,13 +598,9 @@ Make the common claim, its scope and its grounds available in the explanation. I
 
 If the text calls the example a stricter model, compare the two models for the same inquiry under B.5.MR.
 
-When cases suggest a new general claim, develop and qualify that claim through the relevant subject Method. A constructed instance can demonstrate an operation, a counterexample can defeat a universal claim, and observed cases can contribute empirical evidence; the wider inference retains the grounds appropriate to that use.
+**What helps whom?** To develop a method, derive the choices, operations and limits from the subject. What makes each result usable at the next choice? To teach it, locate the step that readers may find hard to follow. Choose [an example to help those readers](https://fpf.tools/E.7:4.1) recognise a distinction, reconstruct an operation or see why a limit matters. Can they follow that step already? A direct explanation may suffice.
 
-**Separate the author’s reasoning from the demonstration.** To develop or assess a method, start from the task before a solution has been chosen. Derive the operations and their limits from what the result depends on. Account for any alternatives or combinations the task leaves open. Why does each proposed step supply what the next choice needs? Where the method separates cases, what permits the division, and can the cases overlap? Recover this argument without using a choice that only the illustration supplies. If it fails, repair the method or its explanation under C.39.GA:4. Then use E.7 to show how a practitioner finds and uses the relevant relations. A reader can need only the application even when the author needs the wider argument to justify teaching it.
-
-Select an example for the contribution it makes: making an unfamiliar relation inspectable, exposing an intermediate operation, distinguishing plausible rules, showing a boundary, or connecting several Methods in use. Work the correspondence between the account and the instance.
-
-A correct answer can fit more than one rule; choose values or a comparison that lets the reader distinguish the intended relation. Preserve adequate direct explanation when an additional example would contribute nothing to the declared use.
+When the same passage also supplies evidence or a proof, identify exactly what warrants the claim. A single counterexample within the domain can refute a universal claim. A single application can illustrate how to proceed. The rule for choosing how to proceed in other circumstances still needs grounds covering those circumstances.
 
 Archetypal Grounding remains a content function of a canonical pattern; it is not a requirement to insert an example into every paragraph, slide or section derived from that pattern.
 
@@ -624,7 +608,7 @@ Archetypal Grounding remains a content function of a canonical pattern; it is no
 
 A numerical derivation, a causal explanation with uncertain evidence and a recommendation under competing purposes can require different explanatory moves. Changing numbers within a derivation does not supply the other two.
 
-Several materially different examples may be necessary to ground a general account even when each example is locally simple. Explain what remains common across them and what changes for a subject-specific reason.
+Readers may need several cases to recognise the same operation in different settings. Explain what remains common and what changes for a subject-specific reason.
 
 For human learning, HCD.5:4.2.1 and HCD.6.1:4.2.2 connect explanations with a distribution of qualified encounters and focused contrasts. Use that contribution when a learner must recognize or use a family that one pair cannot expose. A demonstrated distinction can be available before a complete verbal rule; preserve its qualified examples and conditions instead of inventing a formula. The framework author's obligation is to make the claimed commonality and its basis usable, including the limits of what has been explained.
 

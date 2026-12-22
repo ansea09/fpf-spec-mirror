@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 82374
-line_end: 82981
+line_start: 82388
+line_end: 82980
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -74,7 +74,7 @@ The practical problem is to construct and compare those relations without losing
 
 Construct the arrangement from the result and its causal dependencies, then compare the complete alternatives. The following sections explain connected operations; they do not prescribe a stack of controllers. Begin at the first missing contribution; retain an adequate model, decision or component result.
 
-The architectural result changes the organization through which control occurs. **C.43** supplies the broader connection between the current situation, possible continuation, choice, realized influence and revision; use it directly when those answers can be joined within an adequate existing arrangement. The present Method constructs an arrangement when that joining requires different information, timing, allocation, means or interaction. Its result then returns to the ongoing control question.
+**What can we still change in time?** Use [C.43 §4.7](https://fpf.tools/C.43:4.7) for the control decision. If available rules and actions suffice, the arrangement can stand. If information, timing, allocation, means or interaction prevent that response, construct alternatives here. Bring the attainable effects and costs back to the choice of continuation.
 
 #### C.32.LCA:4.1 - Recover the controlled situation and the consequence that matters
 
@@ -120,60 +120,45 @@ Internal simulation and actual intervention supply different returns. A simulate
 
 #### C.32.LCA:4.4 - Derive a division of decisions from the whole dependence
 
-Start with a feasible incumbent or an account of the whole control problem. A division into layers drawn in a model can become a design alternative when the proposed participants can realize it. Ask which decisions need which observations, available actions, resources and time. Group decisions when their strong interaction makes separate choice costly or unreliable. Separate them when different information or response demands make one undivided computation or authorization path impractical.
+Start from a working arrangement or the whole control problem. Which observations, actions, resources and time does each decision require? Consider grouping decisions when strong interactions make separate choices costly or unreliable. Separate them when one computation or authorization cannot meet their different information or response needs. Can the proposed participants carry out the division?
 
-Identify the controlled systems and their part–whole relations before attributing control functions to different scales. For example, a brief can require control of discharge pressure at a pump and of the combined delivery of the station containing it. Identify which commands can affect each required quantity. If the available actions are to vary pump speed and start a standby pump, try one controller choosing both commands from the available measurements. Compare that with a station planner setting targets for local regulators if the division could improve performance. A separate brief for one pump can also warrant several layers, for example observation, target planning and tracking. In either case, compare the interfaces and the attainable response under the required operating conditions (C.43:4.1.1).
+**Distinguish the systems from the control layers** (C.43:4.1.1). To control pump discharge pressure and total delivery at the station containing it, which quantities can varying speed and starting a standby pump affect? Compare one controller issuing both commands with a station planner setting targets for local regulators. One pump alone can warrant layers of observation, target planning and tracking. Compare interfaces and attainable response under operating conditions.
 
-For every proposed separation, recover the dependence it removes from local consideration. For example, suppose two devices share a power supply limited to 10 kW. Each local plan can meet its device's 8 kW demand while their simultaneous demands total 16 kW. Giving both plans a copy of the resource limit does not preserve the joint constraint.
+**Which dependence would a local decision miss?** Two devices each demanding 8 kW can each fit a 10 kW supply. Giving both controllers the limit leaves 16 kW possible. If both demands must be met together, change the supply, demands or simultaneity requirement. Otherwise compare shared allocation, compatible reservations, requests and grants, or staggered use for waiting, utilization and cost of change.
 
-Where the work permits different allocations or times, possible constructions include a shared allocation decision, fixed compatible reservations, a request-and-grant interaction, or staggered work. They have different waiting, utilization and change costs.
+Work back from tracking error, actuator effort and delay to [what the planner can ask of the tracker](https://fpf.tools/Library.Reference:1.1.8). Follow the intended motion forward to the commands actually received. If infeasible, reconsider the command, tracking method or motion. Shortening the update interval can raise peak input at fixed change per command and lower it at fixed target velocity (Library.Reference:6.3, [CAD.4:5.1](https://fpf.tools/CAD.4:5.1)).
 
-If both devices must draw 8 kW simultaneously, no allocation fits the 10 kW supply; change the available supply, the demand or the simultaneity requirement.
+**Can the participants decide separately?** For each situation, find the actions that together secure the result, including actual delivery when promised. Can each participant choose their part from what they know in time? Include agreements, past actions and messages. Each local rule must give the same choice on the same evidence, even when a colleague could tell the situations apart.
 
-The same question applies to planning and tracking. A planner that ignores actuator effort or response delay can select references that its tracker cannot realize. Work back from the tracking error and actuator limits to the changes of reference the planner can request. Then work forward from the intended motion to the commands the tracker would actually receive. If they do not fit, compare changing the command, the tracking method or the requested motion. When changing the update interval, decide whether to keep the change per command or the rate of motion of the reference over time. Shortening the interval can raise the peak input the actuator must supply in the first comparison and lower it in the second (Library.Reference:6.3, [CAD.4:5.1](https://fpf.tools/CAD.4:5.1)).
+For a finite decision, try one workable combination for each situation and set of reports. Where identical information demands different actions, seek [one assignment resolving all conflicts](https://fpf.tools/MMP.8:4.4). A conflict defeats that assignment. Exclude all assignments before ruling out the division.
 
-**Can the participants make these decisions separately?** Identify the result the participants have to secure. If they promise delivery, follow the assignment through to who can actually deliver and by when. For each situation, find the combinations of actions that would secure that result. Can each participant select their part by a rule that uses only what they know at the time? Include prior agreements, past actions and messages received in time. A fixed rule gives that participant the same choice in situations they cannot tell apart, even when a colleague can.
+**Can I derive the rules together?** For two participants deciding once, make one point per distinguishable signal for each participant. Link signals that can occur together. Suppose the pairs working throughout each link give a bijection of actions. Choose at one point, follow the links and check the returns ([MATH.9:4.4](https://fpf.tools/MATH.9:4.4)). With two actions, a return through an odd number of reversals rules out both starts. With three, a return swapping two can still fix the third. Giving someone an earlier observation can split a point and break the loop. See what conflicts remain. Where links leave a choice, keep the compatible alternatives.
 
-For one decision with finitely many situations and actions, try one workable combination per situation. Include every possible set of reports in the situations you consider. Wherever a participant would have to act differently on identical information, try the other workable combinations. Look for one assignment that resolves these conflicts for everyone at once ([MMP.8:4.4](https://fpf.tools/MMP.8:4.4)). A conflict rules out the proposed combination of choices. To rule out the division itself, show why every permitted assignment would fail with that information. A single unavoidable conflict can settle this.
+**How much choice can remain local?** A planner might prescribe the tracker's response. What decisions could it leave to the tracker? Put the first participant's options in rows and the second's in columns. Mark pairs known to work. Every possible pairing between two independently offered lists must work. A blank can still mean untested. Rule out a required option only when its possible partners have been excluded.
 
-**How much choice can remain with each participant?** A rule prescribing one workable action may close a choice you meant to delegate. Ask *what must still be possible, for whom, after which earlier decisions?* For a single decision by each of two participants, put the first participant’s options in rows and the second’s in columns. Mark the pairs that work. Which choices do you intend to retain? If a first choice you have to support has no suitable response, even knowing that choice cannot help. Resolve that conflict before comparing arrangements for the remaining choices.
+**Where do the marks come from?** Follow a preparation forward. What state, time and means might it leave? Work back from successful completion. Where could the next participant start and finish the job using the observations available along the way? Mark the pair when the preparation meets its own commitments and the continuation can handle everything it can leave under the same circumstances. Use the same continuation rule wherever the next participant cannot distinguish the preparations. Let it adapt to timely observations. If the two parts interact, derive the states for the pair. An outer estimate of reachable states fitting inside proven capability suffices. A gap between estimates alone cannot establish failure ([from rhythmic preparation to tracking](https://fpf.tools/Library.Reference:1.1.8)).
 
-* **Agree in advance, then let both choose freely.** Under each agreement, give each participant a list. Every pair they can make from those lists must work. Every pair you want to retain must be available under at least one agreement. Use [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) to group the pairs and to test whether you could use fewer agreements. Establish who can arrange the agreement and how both will know which one applies.
-* **Let the first choose, then leave every compatible response to the second.** Suppose the first sends a single message determined by that choice. The second has only this message and an agreed rule for finding the full list of responses. Compare two rows. If a response works in just one of them, one message for both would either offer an unsuitable response or suppress a suitable one. Give each distinct list its own message. This suffices and gives the minimum number of messages to distinguish under these assumptions. If only one suitable response is needed, rows can share a message whenever the entire group has a response in common.
+* **Keep a late choice open.** Preparations with the same immediate effect may need separate rows. Before the cue find a row covering the required continuations still possible. If preparation is also left free, check all permitted rows.
+* **Agree, then choose independently.** Start with one or more choices the first participant insists on keeping. Take their rows. Take the columns marked across them all. If none remain, the marks cannot justify the offer. Otherwise restore all rows marked across those columns. Within the established marks neither side can now extend its list alone. A missing column lacks a mark on an original row, a missing row on a retained column. These nonempty lists form a [maximal rectangle](https://iccl.inf.tu-dresden.de/w/images/4/49/IntroFCA-RW2019.pdf#page=9) in formal concept analysis (Lemma 2). Starting with required columns can give a different agreement. To [cover the required marks](https://fpf.tools/C.39:4.3.4) in a finite table, start each new rectangle with the row of a mark still uncovered. That mark is now covered. How will both participants know which agreement applies?
+* **Report a row and let the other side choose.** If one message must preserve the full choice, identify the list for the actual row. If the recipient has only the message and the agreed rule, different lists cannot share a message. A response in just one would be lost or wrongly offered. One message per distinct list suffices if the sender can identify the list and the recipient can recover it. To offer just one workable response, all rows sharing a message need a single common marked column.
 
-**Example of the difference in a workshop.** A team can use the west, middle or east bay. Another team dispatches a cart before it can see the bay. All three carts are available and only reach matters. Cart 1 reaches the west and middle bays, cart 2 all three, and cart 3 the middle and east bays.
+**Different local signals?** Give each participant a list for the signal it actually gets. Reuse that list wherever the signal recurs. To build the lists, give a move a separate row or column for each signal at which it is available. Mark a pair when it works throughout the circumstances that can give those two signals. Signals that cannot coincide impose no restriction, so mark their pairs too. Apply the rectangle construction starting with at least one required row per possible first signal. If a possible second signal loses all its columns, the marks cannot justify that offer. Otherwise both sides can choose freely within their lists. A clue to one side can allow it to adapt and leave the other more freedom. This assumes fixed signals before choice with no further links between local decisions. For sequential decisions compare response rules or analyse the sequence.
 
-| Bay | Carts that can serve it |
-| --- | --- |
-| West | 1, 2 |
-| Middle | 1, 2, 3 |
-| East | 2, 3 |
+**Example of choosing the signal.** [At a change of target](https://fpf.tools/CAD.2:4.3) let a row be the possible error `e` immediately before the change and a column the target shift `d`. Both range over `[−E,E]` with `E > 0`. Hold the state fixed during the jump. For the reset alone, mark `|e − d| ≤ E` because the new error is `e − d`.
 
-If the first team chooses freely and one workable response suffices, always bring cart 2. No message about the bay is needed.
+* **One response.** Both extremes of error are possible. Only zero shift works for both. It works throughout.
+* **Prior agreement.** For nonnegative errors all nonnegative shifts work. Error `E` excludes negative shifts, and shift `E` excludes negative errors. Reverse signs for another maximal rectangle. If both quantities take only the two extremes and zero, these two agreements cover every mark. A single rectangle containing both extreme matches would allow opposite extremes too. For advance agreement the tracker must be able to keep the error on the agreed side of zero. Otherwise the planner must allow for either sign or get a timely signal.
+* **Full choice.** Reporting only whether `e ≥ 0` loses negative options at zero. The list for `e` is `[e − E,e + E]` clipped to the shift range. For the three discrete values the three lists differ, so we need three reports. For continuous errors and shifts consider the marked pairs `(e,e − E)` with `0 ≤ e ≤ E`. No two can share a rectangle. The larger error fails with the smaller shift. So no finite collection of agreements covers all marks and no finite set of reports recovers every list.
 
-To keep all seven pairs available across jobs, the teams could agree before each job to use either the west and middle bays with carts 1 and 2, or the middle and east bays with carts 2 and 3. Within the chosen arrangement either team can choose without consulting the other. One such arrangement cannot keep both the west bay with cart 1 and the east bay with cart 3. It would also allow cart 3 at the west bay. Two suffice. Both allow cart 2 at the middle bay.
+**Back to the design.** Count distinct lists using the available commands and what the planner already knows. For errors still indistinguishable keep their common commands. Check motion between updates too. [Can new partners use the agreement?](https://fpf.tools/C.36:4)
 
-Now let the first team choose any bay. Leave the second team free to choose **any cart that reaches that bay** after the bay is chosen. At the middle bay, either earlier agreement would have ruled out a cart that works. To offer the full choice, the second team needs to distinguish three lists. A timely message naming the bay suffices. If the message arrives after dispatch and no other information is available, only cart 2 is sure to reach the chosen bay. The job is still possible, but the second team has lost the promised choice.
+**What would restore a workable division?** Could whoever distinguishes the cases decide or send word in time? Compare the delay and cost with reallocating work so the local choice can stay the same. For a joint decision allow for both incoming information and outgoing instructions. Follow what each action changes in the system and what participants can learn (§§4.6–4.8).
 
-**Back to the design.** Check who can still make the promised choice at the last useful moment. When information can already be inferred from the assignment, a participant’s own observations or a remembered agreement, include it before counting messages. When participants change, establish how the next team can recognize and use the same agreement ([C.36:4](https://fpf.tools/C.36:4)).
+**Who can supply each contribution?** Estimating state, choosing goals, planning, correcting deviations and handling exceptions each need inputs and initial conditions, must achieve an effect and preserve certain conditions. One bearer can supply several contributions. Several bearers can cooperate in one. Distinguish existence, capability, access and proposed allocation. Where performance or support remains open, use **C.32.MWA.PP:4.3–4.7** for Method, Work, performer, means, allocation and their joint demands.
 
-**What would restore a workable division?** Who could distinguish the cases? Could that participant make the affected choice or supply the missing information before the choice falls due? Compare the delay and cost with changing the allocation so the local choice can stay the same. If a joint decision is proposed, establish how the necessary information reaches the joint decision maker and the resulting instructions reach the participants in time. For later choices, account for what each action changes in the system and what each participant can learn (§§4.6–4.8).
+An observation layer can group the functions that combine readings into estimates for two regulators. Which device or participant will provide them? For actual use trace who produced each estimate. A department can supply readings to an external estimator yet keep the decision. Which settings must each regulator respect? How do they arrive? A shared supervisor gives neither regulator precedence over the other. Where permitted, compare central settings with coordination by exchange.
 
-Recover functional contributions before assigning their bearers. Estimating state, choosing among goals, constructing a trajectory or work plan, correcting a deviation and handling an exception can each contribute without requiring a separate module, department or person. State the effect each must obtain, the inputs and initial conditions it needs, and the conditions it must preserve.
-
-Then associate each contribution with a possible System or participant and the means through which that effect could be obtained. One bearer can carry several contributions; several bearers can cooperate in one contribution. Keep existence, capability, access and proposed allocation as separate claims.
-
-A proposed observation layer can group the functions that combine readings into estimates for two regulators. This identifies the contribution both regulators need. To say **who supplies the estimates**, identify the proposed estimator in the design, or trace who actually produced the estimates in the installation. A department can commission an external estimating service, supply that service with readings, and retain the decision that uses the estimates. To place a supervisory decision in relation to both regulators, specify which setting each regulator must respect and how the setting reaches it. The two regulators can each regulate a separate load; a shared supervisor alone gives no precedence between them. Compare a central setting with local decisions coordinated by an exchange when the design brief leaves this choice open.
-
-Construct the cooperation in both directions. Work back from the required intervention to the decision, information and means that make it possible. Follow each missing intermediate result to a possible producer.
-
-Then follow a consequential demand forward from the available observations and initial conditions: what changes, what becomes usable next, and how those changes obtain the receiving effect. Explain where contributions must coincide, wait or retain a result between updates. A state estimate that expires before authorization, or a command whose execution has no available bearer, defeats that candidate even if every named function is sensible.
-
-**C.32.MWA.PP:4.3–4.7** supplies the general construction across Method, Work, performer, means and allocation structures, including their joint demands. Use that account where the proposed division leaves performance or support unresolved.
-
-For control, connect the source of the reference or input to the decision, the permitted influence and the means by which it reaches the subject. For a proposed feedback path, also trace how an observation returned from the subject can affect the next decision. Change the division or its realization where it leaves a needed connection open.
-
-For each candidate, explain how a local result becomes usable by the next participant and how a consequential limitation returns. The result is a candidate arrangement with an operating mechanism, not a collection of independently desirable boxes.
+**Follow the control both ways.** From each required intervention work back to the permission, decision, reference, evidence and means. Who could supply what is missing? Then follow a demand from initial conditions and observations to actions and their combined effect. Where must contributions coincide, wait or persist between updates? An estimate expiring before authorization or a command nobody can execute breaks the arrangement. Trace how a limiting condition returns to the previous participant and, for feedback, how observing the subject affects the next decision. Repair any missing link.
 
 ##### C.32.LCA:4.4.1 - Can the team still do every job it could guarantee before?
 
@@ -338,7 +323,7 @@ Use **C.32.MWA.PP:4.7–4.9** to construct and compare the joint workload, commi
 
 #### C.32.LCA:4.7 - Derive timing from the action window
 
-Start from the last time at which an action can still obtain the required consequence. Work backward through the necessary detection, communication, decision and execution. Include waiting for an available processor, person, authorization or resource, not only active processing time.
+**Will faster decisions help?** [Start with the last effective action](https://fpf.tools/C.43:4.7). Work back through execution, decision, communication and detection. Include waits for a processor, participant, permission or resource. If even an immediate decision would come too late, change another contribution.
 
 For a serial path with applicable upper duration bounds, a sufficient timing condition is
 
@@ -423,7 +408,7 @@ Include the transition. A new controller needs initialization and an admissible 
 
 **C.11** supplies a reasoned local choice among the explained alternatives. The right to commit resources or direct action remains separately established under the permission and agreement relations. Use **C.11.DUA** when the value of another observation, calculation or trial is itself unresolved.
 
-A constructed case can justify a conditional proposal. An effectiveness claim requires evidence from its intended use. Do not require a new trial when existing adequate evidence settles the decision, and do not count a simulated or taught example as operational evidence.
+Derive the conditions for a proposal from the model and justify its assumptions for the intended use. An effectiveness claim requires evidence from its intended use. Do not require a new trial when existing adequate evidence settles the decision, and do not count a simulated or taught example as operational evidence.
 
 Return the chosen alternative, accepted trade-off and conditions of use to the receiving engineering or organizational decision. If only a candidate comparison was requested, it can finish here without authorizing implementation.
 
@@ -459,7 +444,7 @@ The actuator condition is $|u_k|\leq0.06$, and the state must remain in $[-1,1]$
 
 For a fixed target, the error contracts by one half per update. Nevertheless, if $x_0=0.5$ and a planner immediately applies $r_0=0.7$, the commanded input is $0.1$, outside the actuator limit. The separate tracking result did not qualify that reference change.
 
-One alternative is to redesign the controller and planner together. Another candidate retains the controller and limits the applied target from the desired goal $g_k\in[-1,1]$:
+One alternative is to redesign the controller and planner together. To keep the controller, work back from the actuator limit $0.06$ through the gain of one half. The applied target must lie within $0.12$ of the measured position. Choose the admissible target closest to the desired goal $g_k\in[-1,1]$.
 
 $$
 r_k=x_k+\operatorname{clip}(g_k-x_k,-0.12,0.12).
@@ -483,7 +468,7 @@ The set of targets satisfying both conditions must be nonempty; it is nonempty h
 
 The error bound must describe the current state. A bound for a stale measurement cannot be reused without accounting for intervening motion. If the tracker also loses its state measurement, its response equation and the convexity argument need reconsideration. Replacing it with a learned policy likewise reopens the calculation: the old response equation no longer supplies its proof.
 
-This example derives the governor interface, proves the stated bound and identifies the conditions on which continued operation depends. A choice between the governor and joint redesign also needs the response, cost and changeover conditions of the redesigned arrangement.
+A choice between the governor and joint redesign also needs the response, cost and changeover conditions of the redesigned arrangement.
 
 #### C.32.LCA:5.2 - Obtain a timely organizational decision
 
@@ -577,7 +562,7 @@ Construction itself has a cost. Stop with sufficient grounds for the receiving d
 
 The arrangement is constructed from joint use because the consequence belongs to the connected system or work. Local correctness is useful only when the receiver can use the result under conditions the rest of the arrangement can supply.
 
-Different time demands justify considering a division, not prescribing one. Separation is advantageous when its saved computation, waiting or coordination exceeds the burden of preserving the lost dependence. The governor case shows that a smaller change can preserve a qualified component. The exhibition case shows that changing a decision right can matter more than increasing message speed.
+Different time demands justify considering a division, not prescribing one. Separation is advantageous when its saved computation, waiting or coordination exceeds the burden of preserving the lost dependence. Limiting the applied target lets a designer keep the qualified controller (§5.1). Faster messaging alone cannot give the editor authority to approve a change (§5.2).
 
 Goal revision belongs in the architecture because feedback can make the selected outcome unattainable or no longer useful. Its authority remains distinct from the ability to compute another plan. This prevents a fast local optimization from silently changing the promise made to another participant.
 

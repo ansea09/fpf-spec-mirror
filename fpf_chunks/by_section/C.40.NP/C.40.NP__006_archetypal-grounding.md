@@ -6,12 +6,12 @@ section_id: "C.40.NP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:5 — Archetypal Grounding"
-line_start: 98336
-line_end: 98367
+line_start: 98317
+line_end: 98348
 dependencies:
   - "C.18"
   - "C.19"
@@ -56,5 +56,5 @@ A later instruction says simply “approve the order”. The purchasing rule giv
 
 #### C.40.NP:5.3 - A proved bound makes a new mathematical problem attainable
 
-In C.40.CD:5.2, three sessions are necessary and sufficient for the conflict graph with edges A–B, B–C, C–D and A–C. The proof supplies an obstruction and a working schedule. Researchers can now ask which additional conflicts the three-session construction can absorb. Adding A–D invalidates the old schedule, but assigning A=1, B=2, C=3 and D=2 satisfies all five conflicts. Adding B–D as well makes all four events pairwise incompatible. Four sessions are then necessary and sufficient. The earlier claim still holds for its graph. What develops is the account of when the bound survives and why it fails. A decision to reserve a fourth session concerns a particular event and whoever has authority over it.
+Start with the conflicts that already require three sessions and a schedule that fits. As conflicts are added, three remains a lower bound. Which additions defeat this schedule? Which defeat every three-session schedule? In [C.40.CD §5.2](https://fpf.tools/C.40.CD:5.2) the first new conflict calls for a reassignment and the next makes all four events pairwise incompatible. Whether to reserve a fourth session depends on which conflicts the organiser must cover.
 

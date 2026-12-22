@@ -6,12 +6,12 @@ section_id: "C.40.PC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__006_archetypal-grounding.md"
-commit_sha: "d3212970e4c6348277db705d37a2d7ec3b9ef787"
+commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:5 — Archetypal Grounding"
-line_start: 96608
-line_end: 96631
+line_start: 96587
+line_end: 96610
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -28,9 +28,9 @@ keywords:
 
 #### C.40.PC:5.1 - Qualification support is not faster approval
 
-This constructed example stipulates an engineering-services unit's ninety-day inquiry. Its acceptance engineer reports repeated difficulty finding unsupported claims in incoming evidence packages; the example's review records corroborate that bounded concern. Confidentiality, traceability, independent acceptance, and tolerable review burden are protected.
+Suppose an engineering services unit has ninety days for its inquiry. The acceptance engineer reports repeated difficulty tracing claims to evidence. Review records confirm it. Without the link, the reviewer cannot tell which claims to return for more evidence. Protect confidentiality, traceability, independent acceptance and a tolerable review burden.
 
-The technology lead was “use a long-record model.” The problem/contribution account instead proposes a claim-to-evidence account for one class of package. The acceptance expectation is that the reviewer can recover the claims the order covers, their available support and any unresolved premises. A limited review can report its findings when it identifies the covered subset. A manual index and bounded retrieval assistance could both serve that proposal.
+The initial offer was to use a model for long records. For one class of package, can the reviewer identify the claims under review, their support and any missing grounds? A limited review can identify the subset it covers. An index compiled by hand and retrieval assistance could both help.
 
 No result yet establishes faster approval or representative model accuracy. The first useful return preserves the worthwhile qualification problem while marking the processing route as conditional on purpose-specific access and evaluation. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible; the original representative-use claim remains unsupported.
 
