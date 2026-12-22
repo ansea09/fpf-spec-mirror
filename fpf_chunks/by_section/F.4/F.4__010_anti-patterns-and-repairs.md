@@ -6,12 +6,12 @@ section_id: "F.4:8"
 section_title: "Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__010_anti-patterns-and-repairs.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:8 — Anti-Patterns and Repairs"
-line_start: 133227
-line_end: 133241
+line_start: 133297
+line_end: 133311
 dependencies:
   - "A.15"
   - "A.15.1"

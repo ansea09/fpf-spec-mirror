@@ -6,12 +6,12 @@ section_id: "C.2.4:16"
 section_title: "Articulation Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__017_articulation-publication-package-discipline.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:16 — Articulation Publication Package Discipline"
-line_start: 57464
-line_end: 57483
+line_start: 57478
+line_end: 57497
 dependencies:
   - "A.13"
   - "A.15"

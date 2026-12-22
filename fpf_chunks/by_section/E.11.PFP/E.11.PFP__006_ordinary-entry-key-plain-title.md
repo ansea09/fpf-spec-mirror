@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-005"
 section_title: "<ordinary-entry key> — <plain title>"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__006_ordinary-entry-key-plain-title.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-005 — <ordinary-entry key> — <plain title>"
-line_start: 116229
-line_end: 116240
+line_start: 116291
+line_end: 116302
 dependencies:
   - "A.3.2"
   - "C.29"

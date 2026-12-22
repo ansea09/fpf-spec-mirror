@@ -6,12 +6,12 @@ section_id: "C.29.BB:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__003_problem.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:2 — Problem"
-line_start: 75979
-line_end: 75984
+line_start: 75993
+line_end: 75998
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

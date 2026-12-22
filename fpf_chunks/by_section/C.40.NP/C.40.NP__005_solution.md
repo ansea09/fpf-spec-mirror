@@ -6,12 +6,12 @@ section_id: "C.40.NP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__005_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:4 — Solution"
-line_start: 98053
-line_end: 98098
+line_start: 98098
+line_end: 98139
 dependencies:
   - "C.18"
   - "C.19"
@@ -30,37 +30,33 @@ keywords:
 
 #### C.40.NP:4.1 - Recover the changed starting position
 
-Start from the result and the conditions under which it holds. Recover what a performer can now notice, attempt or combine, or what an improved account now enables someone to infer. A revised Method can open a new class of performances. A change in a discipline's repertoire or standard of evidence can make previously unsupported investigations possible. Use §4.2 to turn the change into a new problem. A completed project can satisfy all its acceptance conditions. Repeating it on schedule can also remain useful routine work.
+What can someone now notice, attempt or combine? Which inference does a better explanation support? A revised method can enable a family of performances. A discipline’s new standard of evidence can make another investigation possible. Recover the result and its conditions. The project may be complete and its routine worth repeating.
 
-For example, a lead who can now revise a planning assumption may become able to notice that the organization has no way for another lead to dispute an inherited assumption. The next problem concerns the conditions under which a judgement can be reconstructed, challenged and renewed across people. Repeating the planning course does not supply that result. The new direction can require a different way of discussing evidence, a different information-use rule and learning support for another carrier. It uses the first result without making the first project endless.
+A lead who can revise planning assumptions might now ask how another lead could question an inherited assumption. To let others reconstruct, dispute and renew the judgement, they may need new ways to debate evidence, rights to use it or practice with support. Repeating the planning course could leave all three unchanged.
 
-Cultural continuation is a connected but distinct strand. Use the operative explanation, decisive contrasts and conditions from the successful work to make the practice obtainable by another carrier. Through C.36.RP, arrange reconstruction, first consequential use and renewal in that carrier's conditions. A faithful copy can fail when those conditions differ. Return a useful new variant or a revealing failure to the common repertoire; preserve local differences that explain why the variants work. A shared employer or an organized community can support this work, but is not required for it.
+For cultural continuation (C.36.RP) give another practitioner access to the explanation, decisive contrasts and conditions. Arrange first use and renewal there. Return revealing failures and useful variants with the differences that explain them. Even a faithful copy can fail under changed conditions. The practitioners need no shared employer or formal community.
 
-When several occasions reveal the same costly limitation in noticing, framing, constructing or continuing, those responsible for that work can develop the **way they conduct development**. The returned result must make a subsequent worthwhile transition more attainable or less burdensome. Producing a new framework, helper or training programme does not establish that gain by itself. Reuse the same construction at that subject and purpose; do not create a new universal level of development merely because its object is another development Method.
+A recurring cost of noticing, framing or pursuing problems can justify developing the method of development itself (§4.4). What later transition does the change make easier or possible? Producing a framework, tool or course leaves that question open. Revising a method of development need not add another level of development.
 
 #### C.40.NP:4.2 - Construct the next worthwhile attainable problem
 
-Recover the starting position established by the qualified result: attainable work, support dependence, new constraints, retained possibilities and newly exposed limits. C.40.OP and C.40.RQ preserve opportunities and requalify changed premises. B.5.PI and C.40.CD support the next inquiry even if the completed project meets all its declared criteria.
+**What could I recognise now that I could only produce before?** Use an operation you have just acquired. [Ask what a familiar observation would show afterwards](https://fpf.tools/B.5.QD:4.2.2). Could you learn to anticipate it? Could you control it? Does the operation create a possibility or reveal one you already had? Keep what lets you try again (C.40.OP). Reconsider changed conditions, including support (C.40.RQ).
 
-What is newly worth attempting? Try varying a condition the first success left untested. Where would the old answer stay the same while a practitioner’s decision should change? What can we now notice, attempt or combine to resolve that difficulty? A Goldilocks problem stretches what can currently be achieved and is within reach of the agents undertaking it with the support, time and resources available for the attempt. Judge the value of the advance and the cost of an unsuccessful attempt. A reversible trial can make a demanding problem worth taking up. Record the fit for this use under C.22.2:9. A change in support can change the difficulty. Ending one undertaking can free the means for a more important one.
+Vary an untested condition of success. Where does the old answer stand while a different decision becomes necessary? What could you combine to address it? [B.5.PI](https://fpf.tools/B.5.PI:4.1) and C.40.CD can start an inquiry after full acceptance.
 
-Separate the end of a project, a provider's contract, one chosen direction and the subject's continuing development. A provider may complete a good bounded service while another provider or the subject takes the next work. If nobody can yet continue without the original helper choosing the problem, retain the supported-development result and identify what remains before claiming the intended self-development. For a claim that self-development has begun, identify the developing agent, the problem it chose, the first step it took and the support it used.
+**Why this problem now?** A Goldilocks problem stretches its solver while remaining within reach given actual skills, help, time and resources (C.22.2 §9). What makes the required result attainable? If you can justify only a first investigation, choose that as the challenge. Weigh the advance and the cost of failure. A reversible trial can justify a demanding attempt. Ending a project can free the means for something better. For several costly or newly attainable ways to work, use C.39.WI. Compare the full cost and value in use, including work displaced at a constraint. What becomes possible after the improvement?
 
-Improvement of development itself is another possible direction. Identify the limitation in noticing, framing, choosing, obtaining means, checking or continuing; construct a better way; use it in a subsequent development occasion; and compare the result and its total burden. Preparing a replacement helper sustains supply. Changing how future helpers are developed can improve the means of development. Neither recursion nor a new generation is valuable by label alone.
+**Who can continue?** A provider can finish a service and another take over. A project or direction can end while development continues. If a helper still chooses the problem, what could the developing agent choose with that support? To show self-development has begun, identify a problem the agent chose, its first move and the help it used.
 
-A finite observation can support a repeatable next transition, transfer to another carrier or reduced dependence. It cannot demonstrate that development will continue indefinitely.
-
-When the changed position exposes several costly or previously unattainable ways of working, C.39.WI develops their discovery and selection. Compare the receiving gain and complete improvement burden, including effects beyond throughput and work displaced at a constraint. The selected improvement returns to this Method through what its use makes newly attainable; neither the largest reported cost nor a fixed quota determines the next problem.
+To improve development, locate a limit in noticing, framing, choosing, obtaining means, checking or continuing. Try the improvement at the next opportunity and compare results and total burden. Training a replacement sustains supply. Changing how to train future helpers could improve development. One transition can support a claim of transfer, repeatability or reduced dependence. It cannot establish indefinite development.
 
 #### C.40.NP:4.3 - Enable further carriers without requiring compliance
 
-When development is intended to become ordinary practice, identify what must be reconstructed and used by further carriers. The object is not necessarily a fixed procedure. It can include ways of noticing difficulties, disputing formulations, obtaining professional help, constructing a transition and reopening the question after success.
+**Can someone else choose the next problem?** Trace an idea back to what prompted it. Who noticed a limitation, raised the question, chose what to vary and judged the result? A founder’s exercise can supply all four. [Change what the partner contributes](https://fpf.tools/Library.Reference:7.3.3.1). What can the successor still question or change?
 
-Use C.36/C.36.RP to distinguish generation, transmission, reconstruction, use, selection and retention. Use C.36.MC for the bounded cultural claim and its receiving construction. Where the continuation relies on distributed participation, establish what each carrier can contribute and return with the available occasions, access and support, accounting for shared demands. An applicable assignment can establish who is to perform assigned work. Independent carriers may use an openly available method on their own initiative under its terms. If a promised result depends on a voluntary contribution, establish that the participant is willing and able to make it on the agreed terms, or keep the plan conditional on that contribution. The applicable organizing and subject practices supply those mechanisms; a communication campaign does not establish their results.
+If the same help supplies both the warning and the remedy, separate them. Make the evidence available while leaving the remedy open. To examine whether successors can spot the need themselves, leave the choice of what to examine open too. Keep essential protection. If a warning cannot be withheld, seek evidence from before it. Without such evidence a warning that selects the comparison leaves credit for that choice open. [Reconsider the division of work](https://fpf.tools/C.36.RP:4.4) when the ability belongs to the partners together.
 
-A workplace, association, customer community and population of independent practitioners expose different constraints. Organizational membership may support some work assignments; participation in a community or receipt of a public text does not confer the same authority. Independent carriers can use and develop the practice without a shared meeting, employer or provider.
-
-Create conditions for another capable carrier to recognise and organize a materially different next development problem. Successful performance of the founder's prepared exercise demonstrates less. Examine what the next carrier can reconstruct from available material and help, what changes under local conditions, and which result is returned to the common repertoire. Qualified disagreement or an independently improved variant can sustain development better than uniform repetition.
+Trace what participants generate, pass on, reconstruct, use, select and retain (C.36). Who can renew each contribution with the occasions, access and shared resources available? A workplace can assign some duties. Independent practitioners can adopt an open method on its terms. Membership or access alone secures no voluntary help. Establish willingness and ability on the agreed terms or keep the plan conditional. Use C.36.MC for a claim about the practice in a community. What returns to the common repertoire? A reasoned disagreement or improved variant can sustain development.
 
 #### C.40.NP:4.4 - Distinguish reuse, recursion and growth
 

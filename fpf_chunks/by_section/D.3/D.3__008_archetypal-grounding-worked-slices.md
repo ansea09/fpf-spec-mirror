@@ -6,12 +6,12 @@ section_id: "D.3:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__008_archetypal-grounding-worked-slices.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5 — Archetypal Grounding (Worked Slices)"
-line_start: 101828
-line_end: 101858
+line_start: 101867
+line_end: 101897
 dependencies:
   - "A.1"
   - "A.10"

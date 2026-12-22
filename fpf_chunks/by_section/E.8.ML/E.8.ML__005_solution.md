@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 108861
-line_end: 108939
+line_start: 108911
+line_end: 108999
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -88,6 +88,16 @@ When the promised use includes performing or learning a Method, show its relevan
 Which capabilities, support and resources must be available together? Suppose an intermediate action is omitted. What can no longer be done, and why? Could another action supply what the next practitioner needs? Trace the dependence as far as the receiving use requires. A worked application can help readers follow this argument.
 
 B.1.5.RS supplies the distinct comparison when a constituent is replaced across encompassing uses.
+
+##### E.8.ML:4.3.1 - Can I move an explanation out of two patterns?
+
+**Keep the question within sight and the answer within reach.** Start where the reader has to choose. What would make them look for another pattern here? What must they get from it? A specialist may already know the operation but need the condition for using it. A new reader may also need to learn it. Someone revising the method may need to recover why the condition holds.
+
+Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
+
+Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. **Try removing both explanations together.** If the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+
+If separate groups must be free to [combine their options](https://fpf.tools/C.31:4.1.1) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer. For a [managed change](https://fpf.tools/C.32.MWA:4.3.1), make the shared answer reachable first, then shorten either instruction. If an assessor must act from one instruction alone, the other copy never supplied that use. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](https://fpf.tools/C.39.SMS:4.5.1)).
 
 #### E.8.ML:4.4 - Explain the profile at its own scope
 

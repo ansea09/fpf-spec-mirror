@@ -6,12 +6,12 @@ section_id: "C.36.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__005_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:4 — Solution"
-line_start: 100736
-line_end: 100821
+line_start: 100777
+line_end: 100860
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -72,17 +72,15 @@ When the method changes, make the new operations and conditions recoverable. Kee
 
 #### C.36.RP:4.4 - Arrange the selected acquisition or transfer
 
-**What must the receiver recover?** To run a procedure, recognise when to start and how to interpret the result. To adapt it, reconstruct the dependency (B.5.RC/RA). To develop it, try changing an assumption or inventing an operation.
+**What must the receiver recover?** To run a procedure, recognise when to start and how to interpret the result. To adapt it, recover the dependency (B.5.RC/RA). To develop it, change an assumption or invent an operation.
 
-A demonstration can expose a procedure, an explanation the grounds for choosing it (C.2.8). A person can observe, try with feedback and use the operation under the receiving conditions. If they must devise the comparison themselves, [which choice does the demonstration leave open](https://fpf.tools/Library.Reference:9.3.2.2)? For an AI agent distinguish training, configuration and help during use. Use the subject’s methods of explanation, acquisition and provision.
+**When a sign disappears with a partner**, ask what the partner noticed and what they did to make it visible. Could a record supply that difference? If the response depended on the learner’s next move, [vary the reply](https://fpf.tools/Library.Reference:7.3.3.1). Teach how to elicit and interpret it, arrange responsive help or change the joint method. A demonstration can teach a comparison while [choosing it for the learner](https://fpf.tools/Library.Reference:9.3.2.2).
 
-A tool or specialist may already supply the contribution. Arrange coordination, resources, consent and access with those who can provide them. Keep independently usable contributions available meanwhile.
+Use the field’s methods of explanation and acquisition (C.2.8). People can practise with feedback. For AI agents distinguish training, configuration and help during use. Secure consent, means and access for contributions supplied by tools or specialists. Keep independent contributions available.
 
 #### C.36.RP:4.5 - Apply the method and use the resulting difference
 
-Have the receiver interpret and use the contribution when implementation is part of the assignment. Change a device, goal or available resource to check the intended adaptation. Can the activity continue? Repair what failed in the operation, interpretation, access or capability. Reuse what still works.
-
-Delivery of a procedure and working access can complete a handover before the first shift. For transmission through use, trace what the receiver obtained and used. A specialist’s calculation and the receiver’s interpretation can settle a joint question. Before relying on the receiver to reconstruct it after the specialist leaves, examine their work under those conditions. For spread and persistence across a population use C.36.
+Delivery and access can complete a handover before first use. For implementation have the recipient interpret and apply the method. Trace which contributions they used. For spread and persistence in a population see C.36. Change a device, goal or resource when adaptation matters. If an expert supplied the missing step, can the recipient reconstruct it after departure? Restore access, interpretation, skill or the operation itself. Preserve what still works.
 
 #### C.36.RP:4.6 - Keep the means of renewal available
 
@@ -101,7 +99,7 @@ Two groups can sustain each other yet each need the other to start. Suppose more
 
 Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, test joint access for both initial learning and renewal (C.30.ILC §4) before relying on either calculation.
 
-**When today's learners must also teach.** A way of solving can persist even as the means to teach it disappear. What do learners inherit besides the solution? A teacher who learnt from rival explanations may pass on only the winner. A collection of recordings may preserve the contrast for newcomers even when the last teacher leaves.
+**When today's learners must also teach.** A skill can outlive the means to teach or revise it. A teacher who compared rivals may pass on only the winner. [What can successors learn from the teacher’s own successes](https://fpf.tools/E.23.CDI:4.2.2)? A recording can preserve the contrast for newcomers after the last teacher leaves.
 
 Suppose we need to keep the practice going through successive handovers. Can we keep the ability to pass it on as well as to use it? For a finite account, distinguish the situations that change how participants can work or pass on the practice. Include the available variants, people, records, time and means to replenish them. Where several people must contribute, follow the whole arrangement.
 

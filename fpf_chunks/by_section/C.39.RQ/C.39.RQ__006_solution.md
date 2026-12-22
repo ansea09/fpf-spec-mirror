@@ -6,12 +6,12 @@ section_id: "C.39.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__006_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:4 — Solution"
-line_start: 92591
-line_end: 92668
+line_start: 92674
+line_end: 92747
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,47 +23,43 @@ keywords:
 
 ### C.39.RQ:4 - Solution
 
-**Find out what the recipient will do with the result.** Start with the next use and follow the result to later decisions that depend on it. Watch where the work depends on a result, including places where nobody has requested a change. What would become impossible, late or unreliable if that result were missing? Check the explanation with the participants. If they can already proceed another way, find out when that alternative works. This gives you a hypothesis about the need and a way to revise it.
+**What will the recipient do with the result?** Follow it through the decisions that depend on it, even where nobody has asked for a change. What would become impossible, late or unreliable without it? Check this with the participants. Where other contributions suffice, work out when each does.
 
-**Derive the criterion from the use.** Trace the difficulty back to the contribution the work depends on. For example, suppose a decision maker needs to guarantee a result. Which situations could look the same to that person when the choice is due? For that whole group, is there one action the person could take that would guarantee the result? Repeat for each combination of evidence the person might have. Include what they can still recall or look up in time (C.39:4.3.4).
+**Derive the criterion from the use.** For a guarantee, group situations by what the person deciding can tell in time, including what they can recall or look up. Which actions work throughout a group (§4.1.1)? If none do, find a timely distinction, change the action or prevent the conflict earlier. Where even full knowledge leaves no way to act, change the means or prevent the situation. Regroup after the change and check every job promised (C.39:4.3.4).
 
-If each situation admits a successful action but the group has none in common, look for an observation that could distinguish the cases in time. Could you change the work so that one action would succeed throughout the group? Could an earlier choice prevent some of those situations from arising? If even a recognized situation defeats every available action, look for a new way to act or a way to prevent it.
+**Is a familiar step indispensable?** Hold the outcome and binding limits fixed. Do all known methods share a tool, starting state or agreement? Could someone supply the result earlier? Could a different design remove the need? To require the step itself, find the rule prescribing it or explain why the alternatives fail across the claimed range. If the reason applies only to methods already examined, leave other routes open. A project may choose a step for coordination. Who decided and where does that apply?
 
-After changing the work, check that you can still do every job you agreed to take on. At each choice, group the situations again by what the decision maker can tell at that time. Test the guarantee for each group that could still arise.
-
-Whatever the use, name the contribution that makes it possible. Where several contributions suffice, state when each works.
-
-**What if every method you know includes the same step?** Find out why. The methods may all rely on the same tool, start from the same state or implement the same agreement. Keep the intended outcome and the limits on the choice fixed. Try changing how the work is arranged (C.39:4.3.4). Can another participant supply the result earlier? Can a different design avoid the problem that the step solves? If so, state where the step is needed and keep the other route open.
-
-To exclude every method without that step, identify the rule that prescribes it or explain what prevents the intended use even when the means change. If you know only why the methods examined need it, give that narrower conclusion. A project can also choose a common procedure for coordination. State who made that choice and where it applies.
-
-**Locate the reason a choice is limited.** A physical limit rules out an arrangement for as long as the relevant conditions hold. A prediction about use can change with better evidence. An allocation limits the resources available to this project. An agreement can reserve a decision for a particular party. A proposed design may introduce dependencies that disappear when the design changes. This tells you where to look for an alternative and what would have to change to admit it. Apply C.11.DUA to a disputed condition (§4.4) and C.11 to a choice among available options.
-
-One plausible failure of capability, access, authority, evidence or capacity can reveal a missing criterion. Before relying on a candidate to meet it, establish the contribution for the relevant occasion or range of uses. A criterion for the result can stay fixed while the conditions on its provision change.
+**Locate the limit.** A physical limit holds under stated conditions. New evidence can change a prediction. An allocation bounds the project's means. An agreement can reserve a decision. A design can introduce a dependency. A plausible failure of capability, access, authority, evidence or capacity can expose a missing criterion even if the required result stays fixed. Use C.11.DUA to question a condition (§4.4) and C.11 to choose among options.
 
 #### C.39.RQ:4.1 - Pattern-Use Unfolding
 
-1. **Bound the use of the criteria.** For one occasion, identify the intended or actual Work, the result due, who is affected and when the choice must be made. For several uses, establish their range and which differences could change a criterion. A commission to plan a method for repeated use needs grounds for that wider applicability. Use `A.15.6` when a project, process or case claim leaves its subject unclear. Attach a criterion to the plan, Method, Work, result or other subject it constrains. Several accounts concern one Work only when their claims support that reading.
-2. **Identify the contribution before naming a candidate.** Start from the professional result, available plans or instructions, and a relevant performed or anticipated case. Work back from each use. What inputs or intermediate results does the recipient need, and when? What has to stay true until then?
+1. **Bound the use.** Identify the intended or actual Work, result, affected parties and decision time. For reuse, include the variations that could change a criterion. Resolve ambiguous accounts of a project, process or case with A.15.6. Check that different accounts really concern the same Work. Apply each criterion to its subject (§0.1).
+2. **Recover the contribution before naming a candidate.** From a plan, instructions or an observed or anticipated case, work back to the inputs and intermediate results needed, when and for how long. Follow a possible performance forward. Remove a step. What would first go wrong? Trace later effects. Can another step or a helper take its place? Will that help last? Remove substitutes together. Can we change the operation that needed them? Use C.39:4.2–4.3 to recover or construct the connection.
 
-   Follow one way of working forward. Where does it provide the contribution, rely on support or fail? Imagine omitting a step. Follow the change until the last use it could affect. What would someone miss, and when would that first matter? Try supplying the missing contribution another way or changing the operation that needs it. Keep alternatives that satisfy the agreed terms.
-
-   If the work still succeeds, ask how. Has another participant already supplied what the step would provide? Will that help still be available? When two steps can substitute for each other, try the proposed changes together. Either step alone may suffice. Dropping both could lose the contribution. Use C.39:4.2–4.3 to recover the reasoning behind an existing way of working or to construct a missing connection.
-
-   Find the commitment, applicable rule or authorized allocation that sets a binding limit. Compare the time and resources the work takes with what is available and with what the parties allow. When the deadline follows from a later use, work back from the latest time the recipient can use the result. Allow for the time to deliver it. The time the work usually takes helps you judge whether you can meet the deadline.
-
-   Check which result the limit governs. For example, a review board will close a case only after a supplier has signed the decision. The board asks an adviser to tell it today whether the case is ready to close and, if it is not, what is missing. If the signature is missing, the adviser can still finish today by reporting what prevents closure. A commission to secure the signature calls for further work or a decision by the parties about that commission. Changing the review tool leaves the board’s rule in force.
-
-   Return to the decision you are preparing. If a deadline, protection or allocation remains unsettled, identify the agreement, authority or professional judgement that could settle it. Reuse an adequate existing criterion. Seek further information when its expected contribution warrants the effort.
-3. **Use source prompts without importing kinds.** Ask what goal, procedure, rationale, framing, mindset, intended use, representation, tool, scope, and adaptation conditions a source makes visible. Place the answer with its subject. A stated mindset may be description content; an obtaining capability or cultural relation needs separate evidence.
-4. **Recover conditions around enactment.** State performer capabilities, technical and organizational conditions, inputs, support/provider access, responsibility, covering Work assignments, permission and decision-authority relations, evidence timing, reversibility, and other Work or result constraints. Before a decision, check who can decide what and when. To establish that the right was exercised, identify the actual decision, who made it and under which mandate. A right may cover the individual decision and leave the response to repeated failures to another body.
+   Check binding commitments, rules and allocations against actual means. For a deadline derived from use, work back through delivery from the last useful moment. Compare with usual durations. A board needs a supplier's signature to close a case. An adviser can report today that it is missing. Securing it is a different assignment. Identify what fact, agreement or judgement could settle any open condition. Reuse adequate criteria. Seek further evidence where the likely gain warrants it.
+3. **Use the prompts in §1.** What do they tell you about the method, its description, the tools or the culture? Describing a mindset leaves both capability and a shared cultural practice to be established.
+4. **Recover conditions of performance.** Include the capabilities, inputs, technical and organizational support, access, reversibility, responsibility, assignments, evidence timing, permission and decision rights required (§0.1). Who can decide and when? To show exercise of a right, identify who decided what and under which mandate. Repeated failures can call for a response reserved to someone else.
 5. **Separate fixed conditions from choices the work leaves open.** Retain the non-negotiable conditions needed for this result and the permitted branches, substitutions, timing ranges or adaptations that affect its use. One occasion can itself admit several ways to proceed. A fully specified case may require only its fixed conditions.
 
    If a criterion's justification is the question, use §4.4 to appraise it while retaining its current force. An already justified criterion needs no new appraisal.
 6. **Identify who bears each burden and when.** Attach time, attention, capacity, delay, meeting, or cost limits to a participant, Work scope, and window. Keep individual burden distinguishable from combined peak demand and burden transferred to another participant or period.
 7. **Name evidence and observations.** For every decision-changing criterion, state what record or observation a later evaluation needs, its edition or window when material, and what would count as satisfied, failed, or unknown. Distinguish missing evidence from evidence of failure. If a record is itself required, specify when its absence breaches that requirement.
 8. **State acceptance, stop, and reopen rules.** Say when the criteria set is adequate for its next use, which missing fact stops that route, and which situation or source change requires rebuilding it. A stop may route to capability, support, authority, product, or Work redesign rather than Method selection.
-9. **Return without selecting.** Could an arrangement satisfy every listed criterion and still fail the receiving use? Could the criteria exclude an arrangement that meets the terms? Add the missing relation or relax the unwarranted restriction. An inquiry about one disputed criterion can finish with its effect on the decision. An adequate existing account can carry the criteria. Use A.3.1.QM to qualify one identified Method, retain or exclude a candidate account, or examine a connection that can be assessed on its own. Use C.32.MWA.PP when combined work, provision or shared constraints can change the decision.
+9. **Try to defeat the criteria before selecting.** What could pass yet fail the use? Which good alternative could fail? Restore a missing relation or relax an unwarranted limit. Use §4.1.1 when tests define the choice. To assess a Method, candidate account or separately assessable connection use A.3.1.QM. For combined work and shared provision use C.32.MWA.PP.
+
+##### C.39.RQ:4.1.1 - What do the tests specify?
+
+**Specify by tests.** Before choosing a design, rehearse acceptance with the user. What will we present? What can the performer know and do, with what help? Which responses would serve the use? What would the examiner see? Agree on what passes, what fails and what remains undecided. Include any required process or provenance. A test can be the first expression of a requirement. Agreement on acceptance still needs a reason to expect the intended benefit.
+
+**Build from the tests.** Try to meet all required tests with one design. Take a rule that repeats its response to the same signal. Include in the signal everything the performer can use, even a cue that the work is under test. For each signal start with the available responses. Keep those that pass all tests presenting that signal. Separate responses that fail a test from those still awaiting a verdict. When evidence is lacking, what could settle acceptance? If a single test rules out every response, check its demands and the available means. If the demands conflict only because situations look alike, what observation, memory or message would let the performer tell them apart in time?
+
+**Read the lists both ways.** Suppose each test gives a definite verdict on one response and the design allows independent choices at distinct signals. Then any choice of one survivor per signal passes, since it meets every demand on it. Conversely a passing rule must choose from those lists. At an untested signal all available responses remain open. Check that the proposed rule can actually run ([A.3.1.QM §4.1.1](https://fpf.tools/A.3.1.QM:4.1.1)).
+
+**Which trial is missing?** Suppose use also constrains one response at a time. Start again from the available responses. Keep those that work wherever the signal occurs in use. Compare over the combined range of signals. Where use makes no demand, it leaves all responses open. If the tests allow a response the use forbids, substitute it into a passing rule. You have a design that exposes a gap. Find a trial that excludes that response on that signal. If a cue gives away the test, the signal has changed. Seek other evidence. In reverse, try a good rule the tests exclude. If a passing rule and a suitable rule both exist, the tests specify exactly the intended behaviour if and only if the lists match at every signal. Compare lists directly. For large or continuous ranges, justify the comparison for whole classes of signals. A partial search can expose a gap but cannot settle the rest.
+
+**A performer with more information can be harder to test.** Give the performer an extra input while leaving everything else fixed. Ignoring it preserves old solutions. Using it may let a new design respond differently in situations that used to force the same choice. For each newly distinct signal start again with all available responses. Apply only the tests reaching it. Rebuild the lists for use separately. Which previously excluded responses return? Where needed, test them or restrict the design. Leave harmless choices open ([B.5.RR §4.3](https://fpf.tools/B.5.RR:4.3)).
+
+**Can I combine the answers?** When whole suites are alternatives, collect the designs passing one complete suite or another. Mixing responses from different suites can fail them all. Could two participants pass separately and fail together? Try to break the joint requirement by combining individually good responses that each could choose on the information available. For linked choices, [work out the rules together](https://fpf.tools/C.32.LCA:4.4.2), including the effects of earlier actions on later signals. Try to extend the offending response or combination to a whole design that passes. Failure to find one leaves the question open unless you can rule it out. If the examiner sees only a summary or the performer can learn during testing, [compare possible records of the whole trial](https://fpf.tools/A.3.1.WT:4.1.1). If success and failure can leave the same record, the record cannot always settle acceptance. Estimating reliability from a sample requires its own grounds.
 
 #### C.39.RQ:4.2 - Record the Result
 
@@ -83,7 +79,7 @@ Use the rows that carry the present result. For a disputed criterion, retain the
 
 #### C.39.RQ:4.3 - What Changes in Practice
 
-Teams stop asking whether a methodology “fits the context” as one opaque question. They can see whether the issue is a Method contribution, a description gap, missing capability, covering assignment, permission, decision authority, provider access, Work timing, receiving-result condition, or combined burden. Later qualification and architecture comparison receive explicit conditions instead of a precomputed winner.
+The same requirement can lead you to prepare a performer, restore access or change an assignment. The tests may expose an overlooked alternative or show why changing an interface also changes what needs checking.
 
 #### C.39.RQ:4.4 - Appraise a Disputed Criterion
 

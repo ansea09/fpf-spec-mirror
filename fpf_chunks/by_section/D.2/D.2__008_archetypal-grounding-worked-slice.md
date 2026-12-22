@@ -6,12 +6,12 @@ section_id: "D.2:5"
 section_title: "Archetypal Grounding (Worked Slice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__008_archetypal-grounding-worked-slice.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5 — Archetypal Grounding (Worked Slice)"
-line_start: 101628
-line_end: 101635
+line_start: 101667
+line_end: 101674
 dependencies:
   - "A.1"
   - "A.15"

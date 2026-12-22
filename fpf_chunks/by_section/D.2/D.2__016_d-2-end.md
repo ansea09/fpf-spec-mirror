@@ -6,12 +6,12 @@ section_id: "D.2:End"
 section_title: "D.2:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__016_d-2-end.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:End — D.2:End"
-line_start: 101688
-line_end: 101689
+line_start: 101727
+line_end: 101728
 dependencies:
   - "A.1"
   - "A.15"

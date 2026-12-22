@@ -6,12 +6,12 @@ section_id: "C.41:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__006_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:4 — Solution"
-line_start: 98275
-line_end: 98321
+line_start: 98316
+line_end: 98362
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -54,15 +54,15 @@ For each candidate, establish:
 
 These can be spoken answers in a small case. A maintained list benefits from nearby explanations where readers would otherwise guess. A criterion author can consult a specialist; the eventual user need not reproduce the author's entire reasoning.
 
-A question can support prevention, preparation for a possible failure or recovery after it. For the workshop, confirming usable backup materials can improve the response to a display failure without making that failure less likely. Ask what makes the action suitable for these participants and circumstances: printed copies may be ordinary access for one participant and backup for another. Keep the intended contribution explicit. Available backup materials do not establish a successful response, and preparation does not remove the possible value of improving the underlying technical Method.
+A question can help prevent a failure, prepare for it or recover. Checking printed backups helps with a display failure without making it less likely. For some participants print is ordinary access. Could they actually use it? Is it worth improving the display too?
 
-A canvas can prompt inquiry as well as confirm conditions. “Who will use this result, and why?” may initiate a conversation that develops an account; “Have we identified the intended users?” asks about that account. Select the prompt that serves this occasion, and distinguish obtaining an answer from judging its adequacy. Filled sections can expose missing connections without establishing that the described proposal will work. For a seminar proposal, naming participants, activities and available support does not establish that those participants can attend or that the activities help them learn. Keep the substantive assumptions and grounds available for discussion; use the appropriate domain practice to test them.
+“Who will use this result, and why?” invites inquiry. “Have we identified the intended users?” checks its progress. Filling in a seminar canvas can expose a missing connection. Naming participants, activities and support leaves open whether people can attend and learn. Use the practice’s own grounds to judge that.
 
-When the questions also determine rejection, ask whether any allowed satisfactory result could be rejected. A derivation may settle this for the whole intended use. Examine a distinguishing case where the criterion’s effect remains uncertain. Recover allowed alternative ways of meeting the terms and the effect of a failed necessary condition. A known failure within the proposed use that would pass every question already refutes the claim that passing suffices for acceptance. If the question is which difference the set can detect, compare a satisfactory result with a plausible failure. Would their answers lead the user to act differently where the work calls for it? Distinguishing one pair shows which difference the questions can expose. For reliance beyond that pair, trace the consequential conditions of the work to the questions and their grounds, or limit the proposed use to the conditions supported so far. Reuse an adequate qualification. An existing observation can answer a question for this delivery. Before dropping that question from the maintained list, check how later users will obtain the answer or why they can make their decision without it. Use C.41.QC where the criterion or checking means still needs examination.
+**Can a checklist answer rule out a result?** Which necessary condition does that protect? Could it exclude another way of satisfying that condition? If passing is also meant to suffice, [work back to the designs the checks permit](https://fpf.tools/C.39.RQ:4.1.1). One failure that passes defeats that guarantee. A derivation can settle coverage. Otherwise compare a sound result and a plausible failure. Do the answers change the decision where needed? To go beyond that pair, trace the other consequential conditions to questions and grounds. Limit use to what these support. Reuse adequate qualification or examine the criterion and means with C.41.QC.
 
 #### C.41:4.3 - Select coverage and a useful stopping point
 
-Which answers will the user still have after the proposed cuts? Two checks may each replace the other. Removing both would leave the decision without grounds. Other answers become useful only together, as when two edition numbers reveal a mismatch. Judge the contribution of the questions in the proposed set against their cost in attention and interpretation. Drop an unanswerable item if even knowing what remains unresolved serves no purpose. Keep the wider Method or domain instruction within reach.
+Today's observation might settle a question. How will later users get that answer, or why can they do without it? Try all proposed cuts together. Two checks may replace each other. Two edition numbers may reveal a mismatch only together. Weigh the gain against attention and interpretation costs. Drop an unanswerable item if even knowing of the gap serves no purpose. Keep the method or domain instruction within reach.
 
 State the useful coverage in ordinary language: “These questions concern the physical set's contents, wording and assembly.” State an uncovered question when it changes use: “They do not establish that the exercise teaches the intended distinction.” [FPF B.1.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b15---gamma_method---order-sensitive-method-composition-and-work-enactment) helps distinguish the constituent result from the encompassing result; adding a whole-result question is worthwhile only when someone can supply its grounds.
 

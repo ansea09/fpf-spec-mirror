@@ -6,12 +6,12 @@ section_id: "C.32.MWA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__002_problem-frame.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:1 — Problem frame"
-line_start: 84687
-line_end: 84714
+line_start: 84703
+line_end: 84732
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -44,6 +44,8 @@ The subject is one or several related Methods considered together with their per
 Here **method** is the main name for a reusable way of doing. **Practice** can name the same way, often emphasizing its established use, as E.10:0.2c.21a explains. A claim about performed Work, a community or a description requires those separately identified objects; the wording itself introduces no broader Practice whole.
 
 The primary working reader is an architect, methodologist, practice designer, or domain-framework author who has already found useful source material but cannot safely copy its table, stack, lifecycle, or diagram as the architecture account.
+
+**What has to change together?** If you are deciding how to divide a method, which changes to introduce together or how large a release to make, start with [the choices to leave to practitioners](https://fpf.tools/C.32.MWA:4.3.1).
 
 **First useful move.** Decide what you need to establish about the arrangement. A service agreement in force can already reserve a reviewer, a tool or a time window for the first job. To describe how a job was actually done, recover that performance. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that can change the decision.
 

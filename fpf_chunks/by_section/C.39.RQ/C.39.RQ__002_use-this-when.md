@@ -6,12 +6,12 @@ section_id: "C.39.RQ:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__002_use-this-when.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:0 — Use This When"
-line_start: 92541
-line_end: 92567
+line_start: 92628
+line_end: 92652
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,13 +23,11 @@ keywords:
 
 ### C.39.RQ:0 - Use This When
 
-Use this pattern when you know what a recipient wants to achieve but still have to work out how to judge a way of achieving it. The choice may concern one Method, a family of Methods, or how several performers, Methods and supporting systems will work together.
+Use this pattern to derive requirements for a Method, a family of Methods or an arrangement of performers, Methods and supporting systems. You can [start with acceptance tests](https://fpf.tools/C.39.RQ:4.1.1) before you know what to build.
 
-Begin with the intended or actual Work and the result its recipient needs. The criteria may concern one occasion, several specified uses, or a family of recurring situations. Establish which of these the decision must cover. Identify the decision that the criteria will serve. Selecting one Method and arranging several Methods to run together can impose different conditions on the same work. State what must be achieved before selecting a candidate. Attach each criterion to what it constrains, such as the Method, a performer's capability, an assignment, permission to act, the authority to decide, the support available or the result delivered.
+Identify the decision and the Work it concerns. One occasion, several uses and a continuing service can call for different evidence. Derive what must hold and what can vary. Include the conditions of provision and the cost to those involved. You can finish with criteria no candidate yet meets or a recommendation on a disputed condition, its present force and who could amend it (§4.4).
 
-The first useful result is a bounded set of criteria with subjects, allowed variation, evidence needs, satisfaction observations, and stops. A criterion can be ready for later use even when no candidate currently meets it. Enter also when the present question concerns the justification of a criterion. That use can finish with a reasoned recommendation to keep or change a criterion and the criterion's current force or amendment limit, without selecting a Method.
-
-Use the applicable product pattern to decide what product to accept. Criteria do not identify, admit, select, qualify, or compose a Method or establish present or future fit. Product acceptance, Method identity, individual qualification, and architecture choice remain separate results.
+For Method identity use A.3.1, for qualification A.3.1.QM, for the combined architecture C.32.MWA.PP. The product practice decides what to accept. These criteria alone settle none of those choices.
 
 #### C.39.RQ:0.1 - Working Distinctions
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
-line_start: 80443
-line_end: 80869
+line_start: 80457
+line_end: 80885
 dependencies:
   - "A.10"
   - "A.17"
@@ -52,25 +52,7 @@ keywords:
 
 Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what repair follows, and whether any measurement or comparison is admissible.
 
-First identify the few characteristics that matter to the architecture question, the observed difficulty and any needed repair. An adequate ordinary account can finish; `ModularityVectorLite` offers a compact way to retain it:
-
-```text
-ModularityVectorLite:
-  describedHolonRef:
-  architectureQuestion:
-  intendedArchitectureUse:
-  claimScopeRef?: U.ClaimScope
-  qualificationWindowRef?:
-  architectureClaimRef?:
-  selectedStructureRefs:
-  structureKindRefs:
-  liveCharacteristics:
-  observedProblem:
-  repairDirection:
-  relatedClaimPatternLocatorsIfClaimed:
-  nonAdmissibleOverread?:
-  stopCondition:
-```
+**Which decisions can I leave to separate designers?** Start with the freedom each needs and the function they must preserve together. A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. For a diagnosis, retain the few characteristics that change the repair. Section 4.1 gives the optional `ModularityVectorLite` form.
 
 For the first diagnostic move, select the characteristics needed to explain the observed problem and choose the next warranted repair. Keep this first inquiry small while preserving every distinction that changes that move. A bounded report-only proxy can be a sufficient result.
 
@@ -148,13 +130,31 @@ ModularityVectorLite:
       claimUseClass:
       forbiddenOverread?:
   observedProblem:
+  repairDirection:
   relatedClaimPatternLocatorsIfClaimed:
+  nonAdmissibleOverread?:
   stopCondition:
 ```
 
 A diagnosis can finish a request to locate a modularity problem. If the commission asks which change would reduce service or qualification work, compare the work required with and without the change for the same required service under comparable external conditions. Keep a fixed installed fleet when the commission fixes it. Where an alternative changes the fleet or the number of service calls, include the work that actually follows from each arrangement. An identified repair supplies a candidate for that comparison.
 
 `relatedClaimPatternLocatorsIfClaimed` locates a governing pattern; it supplies neither the claim nor its grounds. Further use needs the subject, assertion and applicable rule. Rule identity is required only under section 4.3. Architecture scale-preference claims use `C.31.ASAP`.
+
+##### C.31:4.1.1 - Which choices can remain independent?
+
+**Choose a boundary by what can change on either side.** Name the function, who relies on it, the conditions of use and what each designer may vary. Take a change on one side. What must the other still receive? Try stating that promise without disclosing how the first side meets it. If a recipient must revise a choice, find out why. Can a stable interface carry the missing distinction? Can an alternative supply the need? Compare those repairs with making the choice together.
+
+**Cohesion and coupling.** For functional cohesion, name the capability a module supplies. Which parts must cooperate to provide it? If a part serves only a different purpose, try separating it. If several purposes share one changeable decision, try keeping that decision in one place. For coupling, identify whose change takes away which options from whom, through which dependence and under what conditions. A shared premise can force two teams to recheck their decisions even when both may retain their designs. For the same proposed changes compare the options lost, decisions to reopen and work to redo, including work transferred outside the boundary ([C.32.ACS §4.2](https://fpf.tools/C.32.ACS:4.2)). Keep the sets when their members matter. For counts, fix the units, changes and exposure. Density by relation type (§4.5) can locate an inquiry. Merging everything eliminates external edges even if every substitution now requires qualifying the whole.
+
+**If every supported choice is to remain available**, can the designers freely combine their choices? Keep the common conditions fixed. Take a complete design known to work for each choice and try combining the chosen parts. One incompatible mix defeats independence. To find the finest disjoint grouping that preserves all choices, take a finite set of decisions. You need a way to find an unsupported mix or establish that none exists and to decide whether a partial choice has any acceptable completion.
+
+1. Begin with a separate group for each decision. A group's options are exactly the combinations within it that occur in acceptable whole designs.
+2. Find a mix with no acceptable completion. Drop one group's choice whenever the rest still have no completion, allowing the dropped choice to vary freely. Stop when dropping any remaining choice permits a completion.
+3. Join the remaining groups. Any split would let each side take its part of this conflict from an acceptable design. Independent selection would recreate the conflict. Repeat with the joined options until all mixes work. Each join was necessary and each reduces the number of groups.
+
+**From a complete finite list.** Use one row per distinct combination of the selected decisions in acceptable designs. Count it once however many implementations realize it. If the implementation itself changes what the others may do, include that difference among the decisions or fix it in the conditions. With at least one row, multiply the counts of distinct options per group, stopping once the product exceeds the row count. Equality proves free combination because each row contributes a different mix. To find a missing mix without listing them, add one group at a time. Among rows matching the choices so far, select a missing option if there is one. Otherwise take an option with fewer matching rows than the product of the remaining counts. Such a shortage must persist in at least one branch. Use the same list to check completions.
+
+A log of successful trials rarely gives that complete list. Use the conditions for acceptable changes to prove compatibility or exhibit a conflict. Keep uncertain combinations open. For one workable arrangement, a restricted menu or an [order of adoption](https://fpf.tools/C.32.MWA:4.3.1), the designers may need much less freedom.
 
 #### C.31:4.1a - Filled `ModularityVectorLite`
 
@@ -433,6 +433,8 @@ The pattern rejects a single complexity or modularity score because selected hea
 
 | Source or practice | Currentness or lineage use | Adopt and adapt for C.31 | Rejected overread | Practitioner implication |
 | --- | --- | --- | --- | --- |
+| [Parnas on decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html) | Information hiding, historical design principle. | Locate the decision others need freedom from. | A named interface can still leak the decision. | Try changing it while the recipient keeps its choices. |
+| [Olteanu, Koch and Antova, §6.1](https://www.cs.cornell.edu/~lantova/papers/icdt2007_long.pdf#page=26) | Prime factorization of finite relations. | §4.1.1 applies lossless product decomposition to supported designs and derives the groups from minimal conflicts. | Observed designs alone need not delimit support. | Establish the range before excluding a mix. |
 | DSM and dependency-structure practice (`https://dsmweb.org/design-structure-matrix-dsm/`; `https://dsmweb.org/introduction-to-dsm/`) | Architecture-analysis practice for dependency representation, clustering, and compact dependency communication. | Adopt typed dependency analysis as a possible declared measurement or comparison basis for C.31 heads such as `InternalCohesionDensity`, `ExternalCouplingDensity`, `InterfaceAlphabetSize`, and `HiddenCouplingDiscoveryRate`. | A dependency matrix is not architecture, proof, complete modularity, assurance, or decision by itself. | Use the dependency kind and subject to select the architecture question; add a scale or comparison basis when making that measurement or comparison. |
 | Cabigiosu and Camuffo, "Measuring Modularity" (`https://doi.org/10.1109/TEM.2016.2614881`) | Published modularity-measurement source used as measure-plurality lineage, not as a universal current scoring rule. | Adopt the result that modularity measures answer different engineering or management questions; adapt it into `Characteristic plurality vs scalar pressure`, `MeasurementHeadMapping`, and proxy-risk fields. | One measure family is not universal modularity adequacy and does not settle architecture quality. | The practitioner asks which characteristic changes action before choosing any measure family. |
 | Jung and Simpson modularity indices for DSM-based assessment (`https://pure.psu.edu/en/publications/new-modularity-indices-for-modularity-assessment-and-clustering-o/`) | Product-architecture and DSM-index lineage for index choice, clustering, and assessment variation. | Use as evidence that index choice depends on architecture type, dependency kind, and measure purpose; adapt by requiring the characteristic, scale, measurement and comparability basis, with relevant limits. | One modularity index is not FPF architecture quality, architecture adequacy, or decision authority. | An index used for comparison or decision needs its declared structure, dependency type, scale and relevant limits. A published account preserves that qualification. |

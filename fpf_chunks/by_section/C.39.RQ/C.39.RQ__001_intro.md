@@ -6,12 +6,12 @@ section_id: "C.39.RQ:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__001_intro.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:intro — Intro"
-line_start: 92534
-line_end: 92540
+line_start: 92621
+line_end: 92627
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -26,5 +26,5 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Working result:** Criteria for choosing a way of working in a particular situation. Each says what the recipient needs, what contribution would serve that use and where the condition comes from. Include the capacities, arrangements, acceptable costs and evidence that affect the choice. A disputed criterion may call only for a recommendation on whether to retain it and an account of who can change it.
+> **Working result:** Criteria for a way of working. What does the recipient need? Which contributions would suffice? What limits the choice, who can change it and what evidence will matter?
 

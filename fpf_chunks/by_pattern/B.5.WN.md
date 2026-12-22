@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
 line_start: 49920
-line_end: 50181
+line_end: 50183
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -98,15 +98,17 @@ Read the two thoughts with their grounds. Try the relevant operation:
 
 State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
 
-A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When the connection works and later use requires independence from the original help, **try making the first choice the help supplied**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
+A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. **Who put these notes together?** A colleague might have retrieved them, selected the pair or drawn the inference. To take over the first choice they supplied, try using their reason to find alternatives before you know which applies.
 
 Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
 
 #### B.5.WN:4.4 - Provide entries for future occasions
 
-Give a retained thought a route from a question in which it may help. A subject label can be useful, but an entry such as “apparent speed differences with different completion events” names a future reasoning use more directly than “bench notes”.
+**How do I find this thought again before I know I need it?** What question or difficulty would you recognise before you had the answer? If you have an earlier draft, look for words or marks you used then. Start an entry from there. Keep the later discovery at the other end of the link.
 
-A small overview can state how several notes connect. It can distinguish an established inference from a promising analogy and expose an open question. Revise that account when the relationships change. Its purpose is to make a line of reasoning findable and inspectable, not to establish a final taxonomy.
+For instance, “apparent speed differences with different completion events” records the diagnosis. At “which was faster?” put the accounts of finishing side by side. With comparable starts, would timing both to the same finish still give that order? The earlier question can bring you to the comparison even when the apparent advantage is real ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
+
+Keep a short overview where it helps to find the connections. Distinguish what they establish from analogies and open questions.
 
 A journal preserves sequence and contemporaneous context. A note network can expose relations across episodes. A project file holds what one undertaking uses. They may refer to the same observation. Keep one observation's identity and grounds recoverable across these uses; displaying it in several views creates no additional observation.
 

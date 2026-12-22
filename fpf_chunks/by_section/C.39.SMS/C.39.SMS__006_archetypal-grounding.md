@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 90494
-line_end: 90559
+line_start: 90579
+line_end: 90640
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -46,21 +46,17 @@ Both review traditions seek contrary evidence. Critical interpretive synthesis a
 
 **What must survive in the synthesis?** To attribute an achievement, try changing who did the work while keeping the report true. If the attribution changes, the report leaves it open (§4.3.1). An assignment can establish who *supplied* a criterion. To establish who *devised* it, trace its origin. Match the learner’s choice of material and use of criteria to the same task before crediting their combination. Joint performance alone leaves individual capability open.
 
-**Where should we look first?** The review records only the use of a criterion. If the study says who devised it, recode. If we excluded studies of independent invention, search again. If learners never had to devise a criterion, give them material to judge and ask them to formulate and justify one. That task tells us what else to look for in the search.
+**Where should we look first?** Our review records only the use of criteria. If a report identifies who devised one, recode. If our search excluded independent invention, reopen it. If learners never had to devise criteria, let them propose and justify their own. That task can guide a search for earlier evidence.
 
-**What if every selected method fits?** We want authors to decide for themselves when to recode and when to search again. The reports show which task each author completed by which technique. Several relations between assignment and choice still fit. An author might have selected a technique for a task. A specialist might have routed suitable tasks to users of each technique. The histories could agree on every reported execution, even failures.
+**Can the author choose the method?** Every technique may fit its task, even in a record including failures. Did authors choose well or did a specialist send them only suitable tasks?
 
-* When the missing fact concerns a **relation** between phenomena studied separately, propose rival connections (*interfield theory*). Derive where the accounts disagree. Compare tasks offered, accepted and referred while the alternatives were open (*process tracing*). If only suitable tasks arrived, investigate routing. If authors referred others elsewhere, what prompted that choice?
-* **Change the commission.** Authors will now receive tasks directly. Keep both ways of reasoning (*multimethodology*). A historical explanation of the fit can reveal what the specialist contributed. For design reason backwards from what authors must now do. Which observation would let them recognise when to switch? Which operation will let them act on it? Adapt the relevant parts of earlier methods to supply both under the same conditions (*situational method engineering*).
-* If no available combination suffices, develop the **concept** of a missing contribution (*C–K design theory*). Can we teach authors to find a revealing contrast without selecting it for them? Try teaching the change of roles on different material. What can authors now vary on their own? If they can switch roles only where the roles are already named, reopen the concept. How might they discover an unrecognised contribution in the first place?
+* Propose rival connections (*interfield theory*). Trace offers, referrals and acceptances before assignments were settled (*process tracing*). Where did the alternatives disappear? What prompted a referral?
+* Now authors receive tasks directly. Combine historical explanation and design (*multimethodology*). How did the specialist decide whether to recode or reopen the search? Work back from that choice. What must authors themselves notice and change? Inspect a study before coding and the grounds for excluding another. Did we lose the distinction in interpretation or in selection? Build access to both into the author’s method (*situational method engineering*).
+* If that combination still leaves the choice to the specialist, develop a missing capability (*C–K design theory*). Could authors learn to find a hidden contribution? Try exchanging roles on other material. If that works only for named roles, look for a change in who did the work that the description would conceal.
 
-**What must carry over to the next generation?** Suppose one member can change the categories and one can change the search. One author may be able to do both or two authors may each know one. To work alone, find someone in the intersection who can also recognise the occasion and combine the moves. For a collaboration, derive what must pass between them instead. A new source must reach someone who can reinterpret it. A changed interpretation must reach someone still able to change the search. If each group sees only the other’s final answer, restore access to the grounds while revision is still possible.
+**What must travel?** Working alone, an author needs both techniques and the judgement to switch. In a team a new source must reach someone who can reinterpret it and a new interpretation someone who can revise the search. Exchange a premise and a change that defeats each argument. Can each author now explain what changes for the other? Repair misleading terms. Try deriving both revisions from one restriction on substitution (§4.3.2). Exchange can pay even if unification fails.
 
-Apply this to authors working across schools. Exchange a premise and a change that breaks each argument. Can each author now predict and explain the effect in the other account? Where words refer to different operations, revise the interpretation. Where effects agree, try deriving both with the same restriction on substitution (§4.3.2). Exchanging evidence can help both schools even where that attempt fails.
-
-**How could a community have acquired this method?** One author might have designed the exchange. Or successive groups might have tried many ways of reporting results and retained the ones that enabled revision. Both can happen. Trace the variation of methods across groups and what each contributed to later practice (C.36 §4). A concise way to report a decision may spread because it saves the sender effort while depriving the community of what it needs to revise the decision. Compare what the recipients can develop when the grounds travel too. If we want explanations to spread, the same frequencies can fit opposite advice on which examples to transmit (C.36 §4.2).
-
-[Eco-evo-devo](https://fpf.tools/C.40:4.2.5) asks how an environment shapes both development and selection. For authors, vary the sources in reach. What can they develop, what spreads and how do successors acquire and revise it? Establish the means of transmission anew.
+**How did the community acquire that method?** Look for deliberate design and for selection among ways of reporting. A shorter report may spread by saving the sender effort while depriving readers of grounds for revision. Compare what recipients can develop when the grounds travel too. As in [eco-evo-devo](https://fpf.tools/C.40:4.2.5), vary the surroundings during acquisition and during use. Establish actual transmission between groups. Equal frequencies can conceal opposite effects of changing which examples we pass on (C.36 §4.2).
 
 *What does my argument take for granted? → Who can explain or change that? → What did we select together? → Which choice was still open? → How could we tell? → How does our revised selection change what later authors can invent?*
 

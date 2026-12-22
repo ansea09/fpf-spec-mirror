@@ -6,12 +6,12 @@ section_id: "C.39.RQ:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__003_problem-frame.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:1 — Problem Frame"
-line_start: 92568
-line_end: 92573
+line_start: 92653
+line_end: 92658
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.39.RQ:1 - Problem Frame
 
-Situational Method Engineering asks practitioners to fit a way of working to its context. Engineering-design research adds useful questions about a Method's goal, procedure, rationale, framing, mindset, intended use, representation, tool, and ecosystem. A project also faces domain constraints that do not belong inside the Method: protected information, performer capability, authority, shared capacity, evidence timing, reversibility, and the acceptance conditions of the receiving result.
+Situational Method Engineering starts from the context in which a method must work. Method Content Theory asks about its goal, procedure, rationale, framing and mindset. Design research also asks how people will represent, equip and use it (§11).
 
-When these unlike claims are placed in one “method requirements” list, description content becomes a Method part, culture becomes a performer property, authority becomes skill, and an agreed product specification is taken to establish that a particular Method will deliver it. A useful criteria result keeps the connected situation visible while returning each claim to its subject.
+Which of those conditions belongs to the method? Protected information can limit access to a tool. A release rule can require an independent decision. A provision in the design can make an observation unnecessary. Each calls for a different response when it changes.
 

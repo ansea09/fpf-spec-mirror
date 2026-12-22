@@ -6,12 +6,12 @@ section_id: "B.5.MR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 52102
-line_end: 52107
+line_start: 52104
+line_end: 52109
 dependencies:
   - "B.1"
   - "B.5.FM"

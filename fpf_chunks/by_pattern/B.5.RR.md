@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RR.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
-line_start: 51515
-line_end: 51720
+line_start: 51517
+line_end: 51722
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -85,9 +85,9 @@ Follow the change through each needed use of a shared prerequisite. Keep the pre
 
 Work backward from a changed result too. A quantity held fixed in the old derivation may be the new unknown. A fresh calculation can be cheaper than maintaining all the dependencies.
 
-**A check disappeared because the old method made failure impossible.** Does the requirement still apply? Which operation used to secure it? If you relax that operation, try constructing an output the revised method could produce that violates this requirement but passes every check still in force. Allow other unchecked requirements to fail too. If you find such an output, restore checks or change the generator to exclude the failure throughout its range. Otherwise seek a proof that the remaining conditions imply the requirement. An unsuccessful search leaves that question open.
+**Did the old method make failure impossible?** If the requirement still holds, find the operation that secured it. After relaxing it, [derive what the remaining tests specify](https://fpf.tools/C.39.RQ:4.1.1). Use the revised method to construct a failure of that requirement that still passes every test. Other unchecked requirements may fail too. If you find one, restore checks or restrict generation to exclude the failure throughout the range. Otherwise seek a proof that the remaining conditions suffice. An unsuccessful search leaves this open.
 
-Which checks must be made separately, and what must the next developer learn from them? To show that a particular observation is indispensable, start with a passing case. Construct a case that must fail but leaves all other evidence unchanged, including the answer to every other permitted query. If you can do this for several observations from the **same** passing case, even a procedure choosing what to inspect as it goes must obtain all of them on that case to guarantee the verdict. Reconsider this bound when the instrument can combine observations (§5.1).
+**Which observations are indispensable?** Start with one result the examiner must accept. Change one observation at a time to produce a result that requires rejection. Preserve all other evidence, including answers to all other permitted queries. To guarantee the verdict, obtain all such observations on the original result. Why would an adaptive examiner need them too? Skip one and the other answers lead through the same queries to acceptance of a result that requires rejection. Redo the argument if the instrument can combine observations (§5.1).
 
 ##### B.5.RR:4.3.1 - Which losses would remove every ground for a conclusion?
 

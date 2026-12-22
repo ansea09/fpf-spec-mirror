@@ -6,12 +6,12 @@ section_id: "C.41.OF:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__004_forces.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:3 — Forces"
-line_start: 98600
-line_end: 98609
+line_start: 98641
+line_end: 98650
 dependencies:
   - "A.15.8"
   - "C.41"

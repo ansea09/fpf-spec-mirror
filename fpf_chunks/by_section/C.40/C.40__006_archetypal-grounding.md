@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 94233
-line_end: 94565
+line_start: 94278
+line_end: 94610
 dependencies:
   - "C.11"
   - "C.18"
@@ -243,13 +243,13 @@ Change the circumstances once more: c may change only by one unit per step, and 
 
 #### C.40:5.14 - Preserve both a rendered notice and its next edit
 
-A service desk makes notices from one editable template and a table of place names and opening times. Staff need to correct the shared wording everywhere while keeping each place’s name and hours local. The current generator substitutes each table row into the shared template. Its useful changes are a shared wording edit and an edit to one place's data; rendering then shows the receiving notice.
+A service desk generates notices from shared wording and local names and hours. A branch needs an extra instruction. Give its row an optional field. Render with and without it. Check meaning and line breaks. An empty field must preserve the old notice.
 
-One place now needs an extra instruction. First construct a conditional slot in the template, supplied by an optional instruction in that place's row, and render both that row and an ordinary row. The empty slot preserves the earlier notices; the populated slot exposes the needed exception. Examine line wrapping and the instruction's meaning in the rendered notice. A correspondence between fields alone does not establish a usable result.
+Now the branch must keep today's closing phrase even through a general revision. Give it a local override equal to the shared phrase. Nothing visible changes. Revise the phrase in the template. Only the other notices should follow. To bring the branch back, remove the override and check the next shared change (§4.11).
 
-Exporting every notice as separately editable text can also supply the exception, but equal current renderings do not preserve the shared next edit. If a later general wording change remains required, retain the template and data or provide a working operation that updates the intended shared text without overwriting local exceptions. Compare that burden with the conditional slot before replacing the material. If the receiving editor supports only flattened text and no such update operation is available, report the lost shared continuation and retain the source separately; importing identical-looking notices does not restore it.
+With separate text files the exception is easy. Can the editor still revise the shared wording everywhere it applies? Identical words give no clue which use is local. Compare the work of preserving that operation with keeping the source and rendering again.
 
-Now staff ask for a notice that changes when a desk closes early, but no timely closure signal is available. The template can express both messages and the generator can select between them when given a signal. The missing contribution is the observation needed to choose the true message. Another parameter, more generated notices or a learned selector cannot establish that missing fact. Use a sufficient static notice for the supported conditions or obtain a timely input before claiming the dynamic behavior.
+To announce an early closure, the generator also needs a timely signal. If none is available, seek a sufficient static message. Learning to render both messages leaves open which is true.
 
 #### C.40:5.15 - Keep different tiles, then change what distinguishes them
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 90631
-line_end: 90926
+line_start: 90712
+line_end: 91013
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -98,6 +98,12 @@ Use the reading supported by the words, the agreed work and the situation. When 
 #### C.39.QR:4.2 - Identify the relation used by the partial work
 
 Name the original subject and the working construction in ordinary subject language. Establish how work on the latter can contribute to the former. Use the relation needed for the next judgement.
+
+**Before doing or repeating a calculation, what did the move to a concrete problem settle for us?** Keep all the parts and even all the answers in the proposed model. Could they stay the same if the very step we need to check were missing? If so, examine how that step led to the model before spending effort checking its answers.
+
+For a synthesis, separate accounts can give exactly the same answers as a shared explanation. Reconstruct the schools' methods from the proposed common concepts. Change a shared premise, then a premise local to one school. Which methods must be reconsidered and why? Repeating every calculation with the methods already supplied can leave their derivation entirely unexamined.
+
+Distinguish this change of question from checking too few cases. A single admissible failure can refute a guarantee. An exhaustive calculation can settle a claim when the reduction preserves what the claim depends on and the calculation is feasible. A small trial can reveal an execution failure. For an illustration, identify the step a reader could understand through it ([E.8 §4.2.1.3](https://fpf.tools/E.8:4.2.1.3)).
 
 | Relation used | Grounds needed for the return |
 | --- | --- |

@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 97493
-line_end: 97674
+line_start: 97540
+line_end: 97719
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -186,21 +186,19 @@ The typical network thus remains an aid to constructing and revising concrete pr
 
 #### C.40.OD:4.9 - Qualify continuation without promising infinity
 
-Distinguish a better explanation, a new Method, a prepared performer and an accessible offer. What does each now make possible? Compare with the earlier position. For a worthwhile new problem identify who can begin, with what retained means and support, and what would settle it. A proposal can justify asking about feasibility. To claim reachability, establish a path to a first attempt. Actual inquiry requires a performer, means and work begun. To show self-development identify how the agent chose the next problem, what work it began and what help it used. For growth beyond producing more of the same, find a new class of problems or a change in how further improvements arise.
+A better explanation, a new Method, a prepared performer and an accessible offer open different problems. Who could begin which worthwhile investigation now? Identify a feasible first attempt and what would settle the question. A proposal can raise a feasibility question. Starting inquiry takes a performer, means and action. For self-development establish who chose the problem, what they began and whose help they used (C.40.NP §4.2).
 
 **What choice did a good revision settle for us?** Compare the idea with a close rival. Keep what made it promising while changing that choice. Turn an instruction into a relation. What else could we take as given? If the conditions force the choice, whose purpose do they serve?
 
 For instance, “give the first pitch and add successive steps” settles where to begin. On a common semitone scale including the octave, write each step as the later pitch minus the earlier one. Subtract going back. Any one identified pitch works along a [connected passage](https://fpf.tools/C.37.MM:4.4). To change an interval, keep links for the intervals to preserve and link every fixed pitch to the same reference. If the ends are still connected, the interval is fixed. Otherwise try shifting one free group as a whole. A rule requiring the first pitch would discard recoverable music. A singer who cannot get the later information before starting may still need the cue.
 
-**Which rejected idea could we now use?** What did a failure let us discover? Keep a dominated variant in the diversity archive (C.18) when what we can build from it warrants the cost. Compare current contenders on the Pareto front. Decide separately which lines to develop and where to spend the next effort (C.19). Can we now generate what we could only describe, recover what was screened out or distinguish what the test missed (C.40 §4.2, §4.7, §4.11)? When the old choice ruled out testing an explanation, see B.5.2.1 §10.
+**How does a failed transfer open a new problem?** What did the departing partner supply? Vary just that contribution (C.40.NP §4.2). With two successes, [exchange contributions](https://fpf.tools/C.40:4.2). Did we need the original pairing? If holding the effect through a change matters, make that the new aim. Work back from the trials the replacement should pass. Where must it respond differently? If it would see the same thing yet need incompatible responses, no change to its decision rule alone can work. A single remedy must serve all the trials the performer cannot tell apart. What could the other partner notice in time? Have them signal it, elicit a revealing reply or redesign the joint action (C.32.LCA §4.4). Recheck the trials and ask which new failure could still pass.
 
-**Bring the new problem back to selection.** Suppose singers always start each sequence of steps on its customary pitch and we know the mapping. Either the sequence or a record of the start tells us where the singer began. Now keep one sequence and borrow a different start from another. Add the same shift to each pitch. Can the singer perform the transposition? With both versions possible, the same steps fit two starts ([C.16.IR §4](https://fpf.tools/C.16.IR:4)).
+**Bring the new problem back to selection.** Suppose singers always took the known customary start for each sequence of intervals. The steps then identify the actual start. Now let a singer borrow a different start while keeping the intervals. The same steps now fit two starts. To distinguish following a cue from recalling the customary pitch, vary the cue and listen for the entry. Could another voice supply it? To teach intervals the steps may suffice. To recover the pitches sung, keep the steps and one identified pitch (C.16.IR §4). Generating another version cannot tell us what was sung.
 
-**What sets the starting pitch?** Following a cue and recalling the customary start predict the same pitch when the two agree. Keep the means to play both versions. Now give the other cue and check what the singer actually sings (C.36 §4). Whose voice might also be guiding them? To teach intervals the steps may suffice. To recover what was sung, keep the steps of that performance and any one of its pitches with its position, even the last. Creating another version cannot tell us what was sung.
+Which rejected parent now lets us produce a missing combination? Which old test would discard it? Reconsider the diversity archive, what to try next and what to teach (C.40 §§4.2, 4.7, 4.11, B.5.2.1 §10).
 
-Can a successor devise a revealing comparison (C.39.SMS §5.1) and still try the alternative? Show how you reopened the choice to teach invention. Leave it open to find who can do it.
+**Who gained the ability to improve?** A text can expose a relation the reader could instead learn to compute from the same fields (C.2.8 §4.6). Compare on shared questions, then on a changed task from an unfamiliar source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §5.2). Measure shortening separately.
 
-**Did the successor gain a way to improve?** Compare earlier tasks, an unfamiliar source for a changed task and what actually arrives next (E.23.CDI §4.2.2). A new task mix may favour old skills. In C.2.8 §4.6 the writer can expose a new relation. With access to both fields the reader could instead learn to compute it. Both texts can look perfect if each invites only questions it answers directly. Compare on shared questions. What new ones can readers now ask? Did the explanation get shorter? Did successors retain a promising starting point and the means to vary it (E.10.INT §5.2)? Before teaching, ask how likely successors are to learn, recognise the occasion and succeed with the help available (E.23.CDI §4.2.2). Check whose contribution to the next generation changed (C.40 §4.2.5).
-
-Improvement becomes recursive when a better means of improving enters a subsequent improvement (C.40.NP §4.4). Did better error analysis lead the learner to devise a new task? Did a community’s better judgement help it develop a new practice? Compare attainable further changes with comparable means including evaluation. One continuation establishes no indefinite trend. Stop an exhausted or harmful branch and preserve useful knowledge. Recipients can continue after the provider’s part ends.
+Trace who contributed what to the next generation (C.40 §4.2.5). Improvement becomes recursive when an improved way of improving contributes to a later improvement (C.40.NP §4.4). Compare attainable changes with comparable means including evaluation. Look for a new class of problems or a change in how improvements arise. One continuation establishes no indefinite trend. A recipient can continue after a provider leaves. Stop an exhausted or harmful branch and preserve useful knowledge.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
-line_start: 127820
-line_end: 128471
+line_start: 127882
+line_end: 128533
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"

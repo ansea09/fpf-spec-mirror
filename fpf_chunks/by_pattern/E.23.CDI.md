@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CDI.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
-line_start: 128472
-line_end: 128768
+line_start: 128534
+line_end: 128838
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -106,29 +106,33 @@ Decide whose capability to develop from the work that will be entrusted. Follow 
 
 Use this branch when deciding how a holder will acquire or obtain a contribution of a Method, and a correct explanation or supported performance leaves that choice unresolved. Begin with the A.2.2 Method-relative profile and the actual receiving demand. For a sufficient ordinary intervention and transfer check, the preceding eight moves are enough.
 
-**Locate the missing connection.** Work back from the result through an attempt. Who selected the action? Who performed it? The holder may discover an operation, learn by observation and practice, consult a record or ask for help, even in one attempt. A demonstration is the demonstrator’s Work. A recording makes some of it available for study. Which choices can the holder now make?
+**Locate the missing connection.** In an attempt, who selected the action and who carried it out? A demonstration is the demonstrator’s Work. A recording gives access to some of it. A holder may discover an operation, observe, practise, consult a record and request help in one attempt. Which choices can they make now?
 
-A methodologist can reconstruct and criticise the way, an author describe it, a performer enact it. One agent may do all three. Obtain a missing explanation from its source or author. If the operation itself is missing, find or develop it before diagnosing a learner’s difficulty.
+A methodologist may reconstruct and criticise the method, an author describe it and a performer enact it. One agent may do all three. Seek a missing explanation from its source or author. Where the operation itself is missing, [find or develop it](https://fpf.tools/C.39:4.3.4) before diagnosing a learner’s difficulty.
 
-**Which tasks will still be possible after the same preparation?** Start where an option would first be lost, even by waiting. For each situation distinguishable then, try a move. After each possible outcome, what can the holder still do with the help that remains? If you wait, what can you start after each signal or delay? Continue from there (C.27.RTA:4.4). Include recognising the task and switching to the right operation. Who will choose it next time?
+**What part of the help can the holder learn to provide?** Work back through a useful reply. Did the helper select the relevant source, pose a question or notice an occasion to ask? Take a choice the holder needs. Let them practise making it. Keep the means of doing the work. To learn to select a source, they need access to the collection and a reason to prefer one source over another. Handing over just the right page settles the selection. Withdrawing access defeats it.
 
-For example, a technician must qualify by Thursday night for one of two Friday jobs. The only course covering both starts on Monday. Two specialist courses run on Thursday, one per job. Only one course fits. Assume it qualifies the technician as promised. If the job will be announced on Wednesday, we can wait and specialize. If both jobs may still be possible on Friday morning, waiting past Monday loses the guarantee.
+Ask the holder to predict where the old choice would mislead. Have them find or build that contrast and try their way on both sides. Compare with what actually happens and let them revise it. If they can compare but miss the need, draw attention just to the occasion. Then have them [devise their own cue](https://fpf.tools/C.39:4.3.4). If they can do both, let them try from the ordinary start. To establish earlier ability, seek an attempt before help. To see what they can do now, use fresh work.
 
-One plan, branching on available information, must cover the promised range (C.39:4.3.4). If even an informed holder cannot do a job, change the means or the offer. Otherwise compare earlier notice, learning a common operation, keeping a source available for study and arranging a service. What would prompt the holder to reopen the source (A.6.3.CSC:4.5.1)?
+**Which tasks will still be possible after the same preparation?** Where an option can first be lost, try one move across the situations the holder could still confuse. After each possible outcome, can the holder recognise the task, switch and finish with the remaining help? Try waiting too, including late signals (C.27.RTA:4.4).
 
-**Compare attainable arrangements.** Which choices belong to the holder? Count the effort of preparation, practice and feedback and the work displaced.
+For example, a technician can take just one course to qualify for Friday. Only Monday’s covers both possible jobs. Each Thursday course qualifies them for one. If the job is announced on Wednesday they can wait and choose the right course. If they may learn it only on Friday, waiting past Monday loses the guarantee.
+
+One plan must cover the promised range ([C.39 §4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). Compare earlier notice, learning a common operation, keeping a source available with a cue to reopen it (A.6.3.CSC:4.5.1) and arranging a service. If even an informed holder cannot do the work, change the means or the offer.
+
+**Compare attainable arrangements.** Count preparation, practice, feedback and displaced work. Who will choose the next move?
 
 | Arrangement | When it can help | What to check |
 | --- | --- | --- |
-| Fixed sequence | We know which distinctions or coordination to develop and how to order examples or practice. | Can the holder use them with the help that will remain? |
-| Adaptive sequence | The next useful example or task depends on the learner’s attempt. | Who chooses what to change, from which feedback, at what cost and when to stop? Include observing and choosing. Could a fixed sequence do as well for less? |
-| Provision or reconfiguration | A tool, implemented rule, specialist or new division of work supplies the missing contribution. | Can we sustain that arrangement? An installation may change an equipped holder’s capability. A service can supply the result. For learning examine what the holder now does. |
+| Fixed sequence | The distinctions, coordination and order of practice are known. | Can the holder use them with the remaining help? |
+| Adaptive sequence | The next example or task depends on the attempt. | Who chooses from which feedback and when do they stop? Include observing and choosing. Could a fixed sequence do as well for less? |
+| Provision or reconfiguration | A tool, rule, specialist or division of work fills the gap. | Can we sustain it? Installation can change an equipped holder’s capability. A service can supply the result. What has the holder learnt? |
 
-**Connect help to later work.** What must the next attempt receive and produce? Who uses its result? Retain the tools and cooperation the target allows. Where practice would jeopardise service, rehearse separately or retain qualified provision until the replacement works. Resolve conflicting demands on time, workload and acceptance with those who can change them.
+**Connect help to later work.** What must the next attempt receive and produce, and for whom? Keep permitted tools and cooperation. Protect service by rehearsing separately or retaining qualified provision until the replacement works. Resolve conflicts over time, workload or acceptance with those responsible.
 
-**What does feedback warrant?** Progress on an exercise or data batch can guide what to offer next. If the subsequent work still fails, do the examples and feedback distinguish the missing relation? If practice harms another required contribution, revise the arrangement against the whole result and protected conditions. A control Method may give a sufficient approximation. Develop another estimator only if its answer matters.
+**What does feedback warrant?** Progress on an exercise or batch can guide the next offer. If work still fails, do the material and feedback reveal the missing relation? If another contribution suffers, revise against the whole result and protected conditions. A control Method may approximate well enough. Develop a better estimator only where it matters.
 
-Return the supported contribution, proposed change, expected effect and next check. Distinguish immediate success with help, later independent use, retention and transfer. Compare before and after under :4.3 to study acquisition and attribution. Human learning, computational training and organisational coordination require their own explanations.
+Give the supported contribution, proposed change, expected effect and next check. Separate assisted success, independent use, retention and transfer. Compare before and after (§4.3) for acquisition and attribution. Explain human learning, computational training and organisational coordination in their own terms.
 
 ##### E.23.CDI:4.2.2 - Did practice help the holder learn from the next source?
 
@@ -143,6 +147,10 @@ Should we teach the operation, change the explanation or provide help? On unfami
 To secure **one particular rule**, show what fits it and rules out each preferred or incomparable rival at least once. It then outranks every other survivor. Conversely, follow preferences upwards from any such surviving rival among the rules that fit. By transitivity you cannot reach the intended rule. Finiteness gives another possible winner.
 
 **What if several rules work?** Judge each over the intended range. Decide whether teaching others is part of the work (C.36.RP §4.6). A demonstration of one sound choice can rule out another if the learner expects to copy the choice exactly. Two teachers can each displace a poor rule alone yet let it win together ([Library.Reference §9.3.2.2](https://fpf.tools/Library.Reference:9.3.2.2)).
+
+**Can a teacher’s successes teach a rule the learner ranks lower?** Suppose one rule produces all the choices shown. Can the learner reproduce them with it on the inputs as shown? If so, it fits any selection that keeps each demonstration’s meaning. A learner taking the first fit on a ranked list that includes it cannot reach a rule further down. Under these conditions with the same ranking at each handover, the rule can only stay put or rise, even towards worse performance.
+
+To teach a lower-ranked rule, find where the two would choose differently. Who else could show the intended choice? Keep the whole lesson consistent with the intended rule and exclude every rule ahead of it. Across languages, recheck the ranking and what counts as a match.
 
 **Which demonstrations must we retain?** From a finite collection $E$ keep $K$ in every lesson. Any of the others may be added in any combination. Hold fixed what each demonstration means and which rules are sound. To secure a sound choice in **every** such lesson, first require at least one rule to fit all of $E$. Otherwise the full lesson leaves no choice. Then for each unsound rule $h$ take **all** the demonstrations it fits, $E_h$.
 

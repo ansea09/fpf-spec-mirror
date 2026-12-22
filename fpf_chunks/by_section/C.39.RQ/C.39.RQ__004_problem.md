@@ -6,12 +6,12 @@ section_id: "C.39.RQ:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__004_problem.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:2 — Problem"
-line_start: 92574
-line_end: 92579
+line_start: 92659
+line_end: 92662
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -23,7 +23,5 @@ keywords:
 
 ### C.39.RQ:2 - Problem
 
-A universal checklist invites premature scoring. It may reward a well-written MethodDescription even when performers lack capability, declare a Method unsuitable because a provider arrangement fails, or hide an architecture-level peak-load conflict inside an individual candidate score.
-
-The project then appears to have objective fit criteria, but nobody can say what must change: the Method account, the description, the support System, the covering Work assignment, a permission or decision-authority relation, the Work arrangement, or the receiving result's acceptance rule.
+One score for “fit” can reward a clear description when nobody can do the work. A missing service can discredit a sound method. Even the best individual scores can hide a shared capacity limit. What must change for the result to serve its purpose?
 

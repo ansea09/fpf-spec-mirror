@@ -6,12 +6,12 @@ section_id: "B.5.QD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__006_archetypal-grounding.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:5 — Archetypal Grounding"
-line_start: 52713
-line_end: 52769
+line_start: 52725
+line_end: 52781
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -41,9 +41,9 @@ The new procedure also works on disconnected graphs by treating each component, 
 
 #### B.5.QD:5.2 - From a position to a sufficient state or useful bound
 
-A model describes a point moving along one line in an inertial frame. During the next two seconds there is no net force; use the classical relation q(t) = q(0) + v(0)t. The supplied position is q(0) = 0. Someone asks where the point will be two seconds later.
+**Form the question (§4.2.2).** I can locate a moving point on a line. Take two motions through the same position. I can wait and locate the point again. What could I tell now about where it will be two seconds later?
 
-Construct two cases allowed by this description. With v(0) = +1 metre per second, q(2) = +2 metres. With v(0) = -1 metre per second, q(2) = -2 metres. Position alone leaves the requested answer undetermined.
+Use an inertial frame with no net force during that interval and the classical relation q(t) = q(0) + v(0)t. At q(0) = 0 the two motions can have velocities +1 and −1 metre per second. They give q(2) = +2 and −2 metres respectively. Agreement in position now leaves the prediction open.
 
 One next question is **what information completes the state for this prediction?** Under this model, initial velocity together with position suffices. Obtaining velocity could use an available displacement over a known interval of constant velocity. A.3.3 and C.16 develop state and measurement when those contributions are needed.
 

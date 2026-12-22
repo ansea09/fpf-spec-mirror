@@ -6,12 +6,12 @@ section_id: "C.32.MWA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__005_solution.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:4 — Solution"
-line_start: 84739
-line_end: 84801
+line_start: 84757
+line_end: 84843
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -89,6 +89,30 @@ When deciding where practitioners should find and maintain domain guidance, comp
 4. a proposed common applied DPF.
 
 For each serious possibility, state the recurring problem, the first useful result, who could maintain it, and what would be hidden or duplicated. A binding access condition can rule out an arrangement before it is developed further. Other products can have different useful boundaries. Identify alternatives from the uses and maintenance work of those products.
+
+##### C.32.MWA:4.3.1 - What can practitioners adopt separately?
+
+**Change the method in thought before dividing the work.** Who will do what differently? What must the next practitioner still be able to do? Locate the decision they can make without knowing how the previous practitioner worked. If they need only a property of the result, let the producer choose how to obtain it within that promise. If both shape the same judgement, find the part they have to settle together.
+
+For two independent assessments, receiving two reports can be enough to compare conclusions. To count agreement as independent corroboration, find out how the assessments were formed. Letting the second assessor see the first verdict before judging may destroy that independence. Keep the judgements separate, agree on what to assess and arrange disclosure afterwards. A revised disclosure rule can change the work with exactly the same report forms. Conversely, moving the rule out of both instructions can take away a new assessor's means of learning it while experienced assessors continue as before.
+
+**Derive the boundaries separately.** Take a change to an operation, a shared premise or the means of learning the method. Follow it to the first affected choice in each use.
+
+* Which ways of working still fit together? If practitioners must remain free to mix them, [recover the groups that require joint choice](https://fpf.tools/C.31:4.1.1). To offer less freedom, derive [compatible menus](https://fpf.tools/C.32.LCA:4.4) and identify who may narrow them.
+* Which results still have grounds? Reopen the uses that relied on the changed premise. Preserve an independently supported conclusion. Include the work of establishing that support.
+* Who could still learn, carry out and revise the method? Check access to the [explanations and cues](https://fpf.tools/E.8.ML:4.3.1), capabilities, tools and authority when needed. An unchanged operation can require a new explanation.
+
+**Is a finer division worth building?** Ask which improvements could now be tried, kept or abandoned separately. Compare the value of those choices with the cost of maintaining the promise between the parts. If both trials consume the same irreplaceable evidence, the new boundary alone cannot buy both opportunities. You may need to [change how evidence is obtained or preserved](https://fpf.tools/C.39:4.3.4.3).
+
+**Does feedback force a joint release?** Distinguish a prerequisite, a method that calls for another to be performed within it, and a result that may prompt a return to earlier work. Two assessors can revise their judgements in response to objections after disclosure. That return creates no need to replace both assessment methods together if each can still interpret and answer the other's objections.
+
+**From replacement to adoption.** Start with what practitioners use now. Try the first proposed change while others retain their methods. If the new operation needs a change elsewhere, provide that first, keep both ways working through the transition or change them together. For dependencies between pairs of old and new choices, [trace prerequisites and cycles](https://fpf.tools/C.40:4.11.1). A combination of three can fail even if every pair occurs in a working arrangement. Check what can actually coexist at each transfer, including staggered uptake, unfinished work and the return path if promised. A joint announcement cannot ensure joint adoption. If no intermediate state works, establish how to make the switch together or redesign the transition.
+
+**How large a release?** The software [architectural quantum](https://fpf.tools/SYSE.6:4.4.1) ties functional cohesion to independent deployment. For a method, which changes suffice for one intended use while other work continues? Trace the contributions back to what is available now, allowing alternative suppliers. To find minimal sets, exclude from that comparison any set with a proper subset that works from the same starting point. Keep larger sets in the cost comparison. Several minimal sets can remain. Removing one change at a time can miss a smaller set when two changes are needed only for each other. If the comparison is too costly, prove necessity from the prerequisites or give a workable set and leave minimality open. A release can carry several such changes.
+
+Compare feasible sequences for the same required uses and horizon. What would anyone gain from the earlier result before the rest arrives? Set that against extra preparation, repeated assessment, support for intermediate versions, relearning and rework. Include failures and displaced work on both sides ([E.4.PFAD §4.1.1](https://fpf.tools/E.4.PFAD:4.1.1)). On a common value scale, split where the additional gain exceeds the additional burden of the split compared with waiting. A locally worthwhile split can still lose to another sequence.
+
+For changes in a fixed order with additive costs including lost use while waiting, find the least costly grouping by asking where the **last** release begins. Start with zero cost for no changes. For each successive endpoint, try each feasible last group that follows a reachable earlier endpoint. Add its cost to the least cost of getting there. Keep a cheapest feasible result and its boundary, or mark this endpoint unreachable. Trace back from the desired end if reachable. When all ways to an endpoint leave identical conditions for later choices, a cheaper way to get there can replace a dearer one in any plan. Hence one cost comparison per interval suffices once its feasibility and cost are known. If uptake, timing or temporary support alters later possibilities, retain those differences or limit the comparison to justified alternatives. With several incomparable concerns discard dominated proposals and show which preference or missing estimate would change the choice.
 
 #### C.32.MWA:4.4 - Stop, lower, and reopen
 

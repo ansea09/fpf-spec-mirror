@@ -6,12 +6,12 @@ section_id: "B.5.QD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__012_sota-echoing.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:11 — SoTA-Echoing"
-line_start: 52815
-line_end: 52834
+line_start: 52827
+line_end: 52848
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -24,6 +24,8 @@ keywords:
 ---
 
 ### B.5.QD:11 - SoTA-Echoing
+
+For §4.2.2 **adapt** [Angluin’s repair of an inconsistent observation table in L*, pp. 93–95](https://neurart.tmit.bme.hu/sites/default/files/learningRegSetsFromQueriesAndCounterExamples.pdf#page=8). When two histories give identical rows but appending the same symbol gives different rows, put that symbol before the test that distinguishes them. This constructs a question without naming a hidden state. [Littman, Sutton and Singh’s predictive representations of state](https://papers.neurips.cc/paper/1983-predictive-representations-of-state.pdf) use predictions of observations under actions. For uncertain responses the predicted probabilities can differ while individual observations agree. Neither a reliable answer to every query nor a complete model is generally available in field inquiry.
 
 For developing a question after a failed proof or conjecture, **adapt** Lakatos's proof-analysis method in *Proofs and Refutations (I)* (1963), §3 and the beginning of §4. Distinguishing a counterexample to a lemma from one to the main conjecture preserves recoverable reasoning; asking for the missing construction improves on protecting the claim by convenient restrictions alone. Sections :4.1–:4.3 and :5.1 use that contribution.
 

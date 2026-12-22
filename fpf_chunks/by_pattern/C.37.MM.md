@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 88796
-line_end: 88909
+line_start: 88841
+line_end: 88966
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -87,9 +87,21 @@ Trace a changed observation, edition or interpretation to the conclusions and ac
 
 **What can we change separately?** Work back from each requested result. Which other results must hold? Which merely display consequences we can recompute? Find one attainable revision satisfying all requirements or locate the conflict or open dependence. Reread the models. Can the successor make the changes together? Retain independent observations.
 
+**Can we try different settings in any order?** A setting is what we choose in one view. Which other choices in the source must survive? Separate the record of our trials from the model we intend to restore ([C.39 §4.3.4.3](https://fpf.tools/C.39:4.3.4.3)).
+
+Suppose an editor must produce one definite model for any setting from any admitted model. Reading back must give the chosen setting. Selecting the current setting must leave the model alone. Two successive selections must leave exactly what selecting the last one directly would have left. Then we can build the editor around **one reference setting**.
+
+Select the reference setting. Keep the model you obtain. Selecting your old setting now gives you back your model, since selecting it directly would have changed nothing. Conversely, starting at the reference, choosing your setting and returning leaves that reference model intact. So the two moves pair the models one to one.
+
+To build the editor, devise such pairings for each setting, pairing each reference model with itself. Switch via the same reference model each time. This gives all three properties. Preserve meanings and check that you can compute the matches. In [bidirectional programming](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8), the setting is the view and its partner at the reference represents the constant complement.
+
+So if one setting admits fewer models than another in a finite design, the promise fails. Can you retain a dormant choice, limit the changes or [start another branch](https://fpf.tools/C.40:4.7)? When revising the model should itself depend on what we learnt along the way, decide which history to keep.
+
 **Which differences are already settled?** On a common additive scale, link quantities by their known exact differences. Link a known value to zero. Add differences along a path, subtracting in reverse. The intermediate values cancel. If paths disagree, revisit the measurements and the identification of the quantities. With consistent differences and unrestricted shifts, a path settles the difference between its ends. Without a path, shift a whole connected group free of zero to change it while keeping the recorded differences. One known value per group suffices to recover all values.
 
 **Which differences can a successor change?** Draw only the links for differences or values to keep. Their connected groups must each shift as one. For a requested change `d` in `y − x`, require `shift(y) = shift(x) + d`, even within one group. Start with zero shift at the reference. Follow requests, subtracting when going back. In each part disconnected from zero choose one initial shift freely. Two shifts required for one group prove a conflict. Otherwise these shifts work, given unrestricted integer steps, integer requests and joint editing. With incident links at hand visit each group once and each link at most twice.
+
+For a freely adjustable `y − x`, take y’s group free of both x and the fixed zero. Shift that group alone to make the difference zero. This gives the reference model. Shift from there by the desired difference. Any intermediate settings drop out. This requires admissible, jointly feasible shifts throughout.
 
 ### C.37.MM:5 - Archetypal Grounding
 

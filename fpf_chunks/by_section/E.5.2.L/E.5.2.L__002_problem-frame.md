@@ -6,12 +6,12 @@ section_id: "E.5.2.L:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__002_problem-frame.md"
-commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
+commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:1 — Problem frame"
-line_start: 107302
-line_end: 107305
+line_start: 107352
+line_end: 107355
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"
