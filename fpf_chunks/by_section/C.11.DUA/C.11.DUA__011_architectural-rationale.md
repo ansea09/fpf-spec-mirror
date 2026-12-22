@@ -6,12 +6,12 @@ section_id: "C.11.DUA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__011_architectural-rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:10 — Architectural Rationale"
-line_start: 61803
-line_end: 61810
+line_start: 61699
+line_end: 61706
 dependencies:
   - "A.10"
   - "C.11"

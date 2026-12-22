@@ -6,12 +6,12 @@ section_id: "F.3:12"
 section_title: "Worked example and recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__013_worked-example-and-recognition-cues.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:12 — Worked example and recognition cues"
-line_start: 133154
-line_end: 133195
+line_start: 132880
+line_end: 132921
 dependencies:
   - "A.11"
   - "A.7"
@@ -48,7 +48,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 **Source basis.** [W3C PROV-O Recommendation, 30 April 2013](https://www.w3.org/TR/2013/REC-prov-o-20130430/), §1.3 fixes the `prov` namespace; §3.1 states the class meanings; §4.1 gives the class IRIs. The effective scheme is that edition's PROV-O vocabulary.
 
-**Activity.** Consolidate the prefixed name and its full IRI: both address the class whose Tech label is **activity (PROV-O)** and Plain label is **occurrence that acts on or with entities**. LocalSenseClaim: an occurrence over an interval that acts on or with entities. A sorting algorithm as a reusable way of doing is not thereby such an occurrence.
+**Activity.** Consolidate the prefixed name and its full IRI: both address the class whose Tech label is **activity (PROV-O)** and Plain label is **occurrence over time that acts on or with entities**. LocalSenseClaim: an occurrence over an interval that acts on or with entities. A sorting algorithm as a reusable way of doing is not thereby such an occurrence.
 
 **Agent.** Keep a separate local meaning. Tech **agent (PROV-O)**; Plain **responsible participant**. LocalSenseClaim: something responsible for an activity, an entity's existence or another agent's activity. An RBAC permission role is not thereby a PROV agent.
 

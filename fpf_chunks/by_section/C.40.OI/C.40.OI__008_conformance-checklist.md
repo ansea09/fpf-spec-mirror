@@ -6,12 +6,12 @@ section_id: "C.40.OI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:7 — Conformance Checklist"
-line_start: 95918
-line_end: 95934
+line_start: 95700
+line_end: 95716
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -37,6 +37,6 @@ A conforming use or companion account:
 8. **MUST NOT** present the inquiry as a recommendation, choice, programme, Guide, performed Work, observed effect, or intervention authority.
 9. **MUST** preserve independent Construction and Advising entry; no PatternID order may be presented as a mandatory lifecycle.
 10. **MUST** state a stop or local reopen condition.
-11. **SHOULD** use ordinary prose before any compact form.
+11. **SHOULD** express the question and the intended return in terms those investigating it can use.
 12. **MUST** return a specific gap or non-use case when the subject or a condition needed for the proposed inquiry cannot be established.
 

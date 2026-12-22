@@ -6,12 +6,12 @@ section_id: "C.2.4:16"
 section_title: "Articulation Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__017_articulation-publication-package-discipline.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:16 — Articulation Publication Package Discipline"
-line_start: 57526
-line_end: 57545
+line_start: 57464
+line_end: 57483
 dependencies:
   - "A.13"
   - "A.15"
@@ -51,8 +51,8 @@ keywords:
 An `AE` claim that changes routing or use should be published with more than a level token. State:
 
 - the episteme publication being judged;
-- the stable cue, question, or contrast;
-- the candidate anchors, participants, actions, fields, or meanings relevant to the current branch;
+- the cue or observation, including what cannot yet be named at `AE0`,
+- any anchors, participants, actions, fields or meanings already recoverable,
 - the branch-appropriate structure already recoverable and any decision-relevant gap;
 - the grounds for the level;
 - the named next use and its local threshold when the level is used to change route.

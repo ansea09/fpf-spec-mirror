@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 124715
-line_end: 124959
+line_start: 124423
+line_end: 124667
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,7 +53,7 @@ Its applicable E.18 substrate is independently identified as one TFS, one parent
 | Position mappings | Each transformation-flow position maps one established `CGUSLocusBinding` through an E.18 `FlowPositionRef` and beta resolution to the same selected constituent; the current use binding retains its independently established CtxState. | Keep the candidate places in an ordinary explanation and name the missing locus or flow binding. |
 | Relation occurrences | Every selected internal relation, dependency relation, cross-member relation, or independently defined guard-relation occurrence cites its already-obtaining occurrence, predicate-definition source, participant meanings, and current basis. A relation-reference episteme may classify that occurrence but creates neither kind nor occurrence. E.18.3 defines no generic guard relation. | Keep a proposed edge or question and use the A.6.RCD blocker selection stated in `4.1`; otherwise name the missing predicate definition, facts, occurrence, or binding. |
 | Applied constraint or condition claim | A continuation condition that is a claim stays in `appliedConstraintClaimRefs[]` with its predicate or test, applicability, case inputs, and current facts or evidence. Its label and current edition do not establish satisfaction. | Name the missing test, applicability result, input, fact, or evidence. Return `unknown` when that gap prevents determination under the applicable condition logic; retain an independently established `disabled` result and distinguish an evaluation `error`. |
-| Current continuation result | Each candidate resolves a `ContinuationJudgementResult`; the current set distinguishes enabled, disabled, unknown, and error outcomes for one case and window. Zero or one enabled candidate does not revoke CGUS or E.18.3 membership. | Return the incomplete judgement or current-set result; do not infer a continuation from an applied-claim ref, event label, or relation name. |
+| Current continuation result | Each candidate evaluated has a `ContinuationJudgementResult`; the current set distinguishes enabled, disabled, unknown, and error outcomes for one case and window. Zero or one enabled candidate does not revoke CGUS or E.18.3 membership. | Return the incomplete judgement or current-set result; do not infer a continuation from an applied-claim ref, event label, or relation name. |
 | E.18 guard event | A `GuardFail` emitted by `USM.CompareGuard` or `USM.LaunchGuard` stays an E.18 event; the guard's `GuardOwnerGateId` aggregation assignment and current gate-assignment facts remain under E.18/A.21. The event is not a GateCheck or `U.Relation` occurrence. | Recover the event and aggregation-assignment facts, or omit the event claim. |
 | Constraint and topology | Applied conditions, E.18 guard events, independently defined guard relations, branches, joins, cycles, partial orders, or many-to-many dependencies change admissible continuations for the named use without collapsing into one object kind. | Keep the linear display provisional or narrow the use. |
 | Description and use boundary | A description or slice states the structure it preserves and omits for its declared use; C.33 is added only when carrier loss affects a declared architecture use. Ordinary stop and reconsideration remain use boundaries. | Narrow or repair that description or use. Missing loss, publication, or assurance material does not deny an independently established E.18.3 structure. |
@@ -70,8 +70,8 @@ transformationPositionMappingRows[]:
   admittedCGUSLocusBindingRef
   flowPositionRef
   exactPositionBindingRef
-continuationJudgementResultRefs[]              # one result per candidate, case, and window
-currentContinuationSetResultRef                # enabled, disabled, unknown, and error sets
+continuationJudgementResultRefs[]              # one result per assessed candidate, case, and window
+currentContinuationSetResultRef?               # when the question calls for the current set
 appliedConstraintClaimRefs[]?                  # each condition basis retains its test, applicability, case inputs, and facts
 e18GuardEventRefs[]?                           # GuardFail events emitted by E.18 guards, never relation occurrences
 guardGateAssignmentFactRefs[]?                 # required with cited E.18 guard events under E.18/A.21
@@ -97,7 +97,7 @@ The four A.22 discriminators identify the selected CGUS. Filling in the display 
 
 No ambient context, transformed-subject label, path, valuation, tag, record edition, demonstration, or profile field becomes another identity discriminator.
 
-Distinguish three kinds of basis when evaluating a continuation. An applied condition claim keeps its predicate or test, applicability, case inputs, and facts. An E.18 guard-failure event keeps its gate-assignment facts. A relation reference resolves only an independently obtaining relation occurrence. Each candidate's `ContinuationJudgementResult` cites the branch used for that candidate and records `enabled`, `disabled`, `unknown`, or `error`; the current-set result aggregates those candidate results without changing structure membership.
+Use the two bases in `A.22.CGUS:4.2`. An applied condition claim keeps its test, applicability, inputs and facts. An E.18 `GuardFail` and its gate assignment can supply facts. Establish what the rule makes that event mean for this candidate. A relation reference requires an independently obtaining occurrence. The `ContinuationJudgementResult` cites the bases used and records `enabled`, `disabled`, `unknown` or `error`. Aggregating these results leaves structure membership unchanged.
 
 Distinguish a path in one TFS from a demonstration. `PathId`, `PathSliceId`, `FlowValuation`, and `FlowPositionRef` stay with one E.18 TFS. A post-qualification demonstrative slice is a separate C.2.1 episteme about the CGUS. Before qualification, a card or explanation remains about the actual subject, question, or proposed continuation set and need not be materialized as an episteme unless persistence or replay requires it.
 
@@ -128,7 +128,7 @@ Use the numbered recovery branch below only when a named use depends on the iden
 1. Recover one selected A.22.CGUS and its four identity discriminators; do not create a reciprocal E.18.3 structure.
 2. Name the current transformation subject or subjects, their kinds and the E.18 positions and bindings used by the question.
 3. Classify the independently identified E.18 substrate used by `selectedCGUSRef` as one TFS with its valuations, one parent-relative internal `SubflowRef`, or one E.18.NET network of independent members and exact crossings; do not resolve the substrate ref to the selected CGUS.
-4. Discriminate every continuation basis before judging a candidate. Keep an applied condition claim with its test, applicability, case inputs, and facts; keep a `GuardFail` as an E.18 event with its E.18/A.21 assignment facts; and use a relation-reference episteme only for an independently defined obtaining relation occurrence. For each candidate, record the dependent selected occurrences, window, outcome, and reason in a `ContinuationJudgementResult`, then derive the current continuation set. Carry a relation signature only when declaration-level replay needs it.
+4. Discriminate every continuation basis before judging a candidate. Keep an applied condition claim with its test, applicability, case inputs, and facts; keep a `GuardFail` as an E.18 event with its E.18/A.21 assignment facts; and use a relation-reference episteme only for an independently defined obtaining relation occurrence. For each candidate evaluated, record the dependent selected occurrences, window, outcome, and reason in a `ContinuationJudgementResult`, then derive the current set when requested and coverage established. Carry a relation signature only when declaration-level replay needs it.
 5. For each `neighboringValueUseRows[]` entry, recover the independently identified neighboring value through its exact kind and ref and one already-obtaining supporting relation. If the row makes a stronger claim, state in ordinary language what the neighboring content contributes; a bare label such as `test` or `method` is not enough. A definition, constraint, predicate, test, evidence rule, or assurance rule may supply the applicable criterion, with current facts or evidence showing that the claim obtains. A Method contributes a reusable way of doing and its applicability or bounds, and a MethodDescription may state that content; any claim that its use produces, supports, evaluates, evidences, or assures a result still needs a separate applicable rule and current basis. Require an exact claim-bearing episteme, ClaimGraph, edition, or other content identity only when that identity changes the selected stronger use. Reuse an existing exact ref when available. Cite a relevant pattern only when it locates that content. A result label, return arrow, or comparison layout is not the relation.
 6. Name the ordinary stop and reconsideration conditions. For a post-qualification description or demonstration, state preserved or omitted structure and add C.33 only when carrier loss affects a declared architecture use. Choose exactly one complete locator family for a one-TFS or network demonstration, or neither for a generic slice.
 7. If an A.22 discriminator, CGUS locus binding or potential-continuation row, E.18 flow binding, or direct relation is missing, do not claim E.18.3 membership.
@@ -170,7 +170,7 @@ An internal relation occurrence is cited through its E.18 connection q and rho(q
 
 An E.18 `GateCrossing` is a structure-local transition, not a `U.Relation` occurrence, and never enters this relation-reference field. A domain condition informally called a guard enters a relation reference only when an independently defined relation kind and an obtaining occurrence exist.
 
-An applied constraint or condition claim is not the EntityOfConcern of this relation-reference episteme; keep it in `appliedConstraintClaimRefs[]` with its test and current facts. A `GuardFail` emitted by `USM.CompareGuard` or `USM.LaunchGuard` is an E.18 event, not a relation occurrence; recover the event and `GuardOwnerGateId` aggregation-assignment facts under E.18/A.21 instead. The word guard alone admits neither branch.
+An applied constraint or condition claim is not the EntityOfConcern of this relation-reference episteme; keep it in `appliedConstraintClaimRefs[]` with its test and current facts. A `GuardFail` emitted by `USM.CompareGuard` or `USM.LaunchGuard` is an E.18 event, not a relation occurrence; recover the event and `GuardOwnerGateId` aggregation-assignment facts under E.18/A.21 instead. Use these facts with the applicable rule. The word guard alone admits neither branch.
 
 The optional supporting-use fields appear only when an independently current claim or relation says how the cited occurrence is used. That claim or relation keeps its own kind or predicate, current basis, and receiving use when the receiving use distinguishes it. No broad evidence, assurance, architecture, narrative, publication, gate, decision, comparison, currentness, or other use label makes the stronger use obtain.
 
@@ -254,7 +254,7 @@ Every selected cross-flow relation remains the occurrence whose predicate-defini
 
 A source phrase or graph enters only through an exact source-to-use claim or relation. A separately identified `BoundedModelUseStructure` participates only when the current assertion or use selects it and its organization changes interpretation of that claim; shared wording, adjacency, or a crossing display is evidence of neither model-use qualification nor crossing.
 
-**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. The demonstration takes an established position in that flow, maps it to the same included CGUS locus binding, cites an admitted cross-flow relation-reference episteme, and keeps path slice and tag in one leaf-local row.
+**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. Use the exposed `ExecutableCompilerResult` to locate a position in the leaf. Map it to the corresponding CGUS locus binding. Keep any slice and tag there. For an outer crossing use the row for `ReleasedApplicationUsedByDeployment-1` in `DeliveryOperationNetwork` and its matching relation reference. To establish the compiler’s use in the application build, resolve the row in `ApplicationCompilerUseNetwork` instead. Neither claim follows from locating the compiler.
 
 **Near miss.** A graph supplies raw positions or an edge label, mixes locator families, duplicates bindings, assigns one tag to the network, or cites a row without endpoint bindings; keep that demonstration provisional or return the missing member, relation, position, or binding.
 
@@ -278,7 +278,7 @@ Replay the current set from each candidate's basis rows, retaining the values re
 
 Localize changes by the value they affect. A changed A.22 discriminator can reidentify the structure. A changed CGUS locus binding or potential row reopens CGUS membership. A changed E.18 substrate, flow position, binding, or selected occurrence reopens E.18.3 membership.
 
-A changed test, fact, evidence item, guard event, assignment fact, or window reopens only dependent continuation judgements and the current set unless it also changes one of those membership bases.
+A changed test, fact, evidence item, guard event, assignment fact, or window reopens dependent continuation judgements, any affected set and its uses, including what a reader is shown. Revisit membership when one of its bases changes.
 
 A changed carrier omission reopens the affected description and, for a declared architecture use, its C.33 episteme; a changed neighboring use reopens its own claim.
 

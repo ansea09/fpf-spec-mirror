@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:4 — Solution"
-line_start: 132157
-line_end: 132217
+line_start: 131883
+line_end: 131943
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -46,7 +46,7 @@ One direction may settle the question. Use both when the language claims source 
 
 For a promise about performing a composite Method, also recover a constituent action within its ongoing whole and the conditions that make that combination possible. Change an encompassing requirement and ask what must change in the action. A reader who can repeat the steps but cannot recover that dependence has not yet recovered this promised use.
 
-Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must expose that gap or give a usable return to the contribution that closes it. Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
+Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must explain the coordination or give a usable return to it. If a gap remains, limit the promise (§4.3). Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
 
 If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, can the reader choose the parts and retain the distinctions their joint use requires? Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
 
@@ -59,7 +59,7 @@ Use the smallest accurate disposition:
 | The contribution is recovered within the named scope. | Retain that bounded coverage claim and its source conditions. |
 | A warranted specialization preserves the source contribution under narrower conditions. | State the narrower use and what broader use is not supplied. |
 | Instructional or source-local detail is deliberately omitted but recoverable. | Give the source return; do not promise a self-contained use that depends on the omitted detail. |
-| An action, condition, relation, source qualification or return is missing. | Name the failed promise and the smallest content or relation repair. |
+| An action, condition, relation, source qualification or return is missing or unavailable when needed. | Name the failed promise and the smallest repair to content, relations or access. |
 | The language contradicts the supported source or merges incompatible claims. | Return the contradicted claim or allocation to A.3.1.CC or F.0.2.MA. |
 | The basis is unavailable or too weak for the required reconstruction. | Keep the question unresolved, retain the usable remainder and name the missing source action. |
 

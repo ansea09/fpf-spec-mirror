@@ -6,12 +6,12 @@ section_id: "E.10:6"
 section_title: "Ontology Guards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__008_ontology-guards.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:6 — Ontology Guards"
-line_start: 111213
-line_end: 111395
+line_start: 110965
+line_end: 111149
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,7 +76,7 @@ keywords:
   In particular, a claim-bearing episteme is `U.MethodDescription` only when its EntityOfConcern is one admitted `U.Method` and it makes at least one substantive claim about that method as a way of doing. `Algorithm`, code, pseudo-code, recipe, procedure, diagram, or other expression form first remains source wording, a representation under its applicable pattern, or a publication expression; C.29 applies only when mathematical-lens use is current; none establishes that membership.
 
   A qualifying Description episteme appends **`...Spec`** only after a named specification-use gate grants that use. Thus `MethodSpec` is available only when the same episteme passes both A.3.2 membership and the E.10.D2 specification-use gate; formal language, pseudo-code, or bundled tests alone settle neither condition.
-* **Formal-description guard:** An episteme stating a formal mathematical or physical theorem, including a formal postulate theorem in physics, may also be admitted for a bounded specification use. Its formal language belongs to formality and publication-expression discipline; that use is admitted only under acceptance criteria, harness checks, normative invariants, measurable anchors, verification use, or another specification-granting condition named by value.
+* **Formal descriptions.** A mathematical or physical theorem can serve a bounded specification use. Identify its checkable claims and name the harness or validation relation (C.2.1 §6). Establish separately when those checks govern acceptance.
 * **Extension:** Apply the same morphology to non-method EntitiesOfConcern where appropriate: `TransformationFlowStructureDescription`, `TransformationFlowStructureSpec`, `SystemDescription`, and `SystemSpec`.
 * **Do:** `SamplingMethod` - `SamplingMethodDescription` - `SamplingMethodSpec`.
 * **Don’t:** `SamplingAlgorithm` (when it is just prose), `SamplingProcessSpec` (head not signalling kind).
@@ -171,11 +171,13 @@ Rename a `…Standard` designation only when its head obscures the recovered sub
 
 > **Rule R-0 (Registers).** Every Kernel and extension-pattern concept has a **Tech designation** used in testable semantic clauses and may have one **Plain designation** for a stated didactic use. The Plain designation is admitted only when it names the same value under the stated local meaning and effective scheme; it does not create another value, cell, kind, or relation.
 
-##### E.10:6.2.1 - Allowed pairs (normative table; examples)
+##### E.10:6.2.1 - Choosing a plain twin
+
+The rows offer candidates for distinct uses. Apply §6.2.2 before admitting a pair. Would the same things qualify in the reader’s inference? For `U.System`, *machine* or *team* can narrow the kind. Use those words to name the particular systems where appropriate. Give an admitted twin its required head and gloss on first use.
 
 | **Tech (authoritative)** | **Plain (didactic)**                        | **Notes and guards**                                                                           |
 | ------------------------ | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `U.System`               | system, machine, team                        | Bare “service” is **never** a safe Plain twin for `U.System`. Apply L-SERV only when a relied-on use hides the concrete subject or next route, then use `A.6.P:4.11a`; quoted, historical, illustrative, and harmless ordinary wording stays outside. Avoid “service-instance”; after recovery use “system instance”, “service access point”, “service offering”, or another head phrase supplied by the pattern for the recovered claim. |
+| `U.System`               | system (system kind)                        | Bare “service” is **never** a safe Plain twin for `U.System`. Apply L-SERV only when a relied-on use hides the concrete subject or next route, then use `A.6.P:4.11a`. A quotation or example needs recovery if the reader’s inference turns on that meaning. Avoid “service-instance”; after recovery use “system instance”, “service access point”, “service offering”, or another head phrase supplied by the pattern for the recovered claim. |
 | `U.Episteme`             | body of knowledge, document, dataset, model | Use these words when the claim concerns what is asserted about an identified subject. A bound paper volume may be called a document, but its mass belongs to the carrier. For the claim its pages express, identify the content and its interpretation (A.7).                                              |
 | `U.Method`               | how‑to, procedure (abstract)                | Do **not** call this “process” (L‑PROC).                                                     |
 | `U.MethodDescription`    | account of how one identified method is done | `recipe`, `SOP`, `playbook`, `code`, and `spec-text` are recognition cues, not automatic twins. Use this pair only after the claim-bearing episteme has one admitted `U.Method` as its EntityOfConcern and passes A.3.2's substantive-description threshold; call out **Spec** separately only after the E.10.D2 gate. |
@@ -185,7 +187,7 @@ Rename a `…Standard` designation only when its head obscures the recovered sub
 | Holder capability (A.2.2) | ability, capacity (within bounds) | The System's actual ability under stated work conditions and attained bounds. An account has that holder as its subject and states the ability proposition in its content. The assertion, its support and demand-fit remain separate; no additional capability kind is admitted. |
 | `U.Dynamics`             | law of change, model of evolution           | Not a capability or a method.                                                                |
 
-**R‑1 (Plain first-use).** At first use in a section, show the **Tech label** and, optionally, the Plain twin after its governing claim condition is established; for a kind label, establish membership first: *"…one `U.Method` (the **how-to**); and, when a separately identified claim-bearing episteme has that method as its EntityOfConcern and passes A.3.2, one `U.MethodDescription` (an **account of that how-to**, sometimes called a recipe)…"*
+**R‑1 (Plain first-use).** Give the Tech label at first use in a section. Establish membership before applying a kind label. Where a Plain twin helps, introduce it under CC‑TWIN‑7.
 
 **R-2 (No unpaired Plain in CC).** Conformance Checklists use **Tech labels** only.
 

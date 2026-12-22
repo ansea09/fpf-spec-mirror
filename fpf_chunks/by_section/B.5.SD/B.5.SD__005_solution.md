@@ -6,12 +6,12 @@ section_id: "B.5.SD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:4 — Solution"
-line_start: 54398
-line_end: 54470
+line_start: 54336
+line_end: 54408
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -49,7 +49,7 @@ In other practices, obtain the required participation and authority conditions f
 
 #### B.5.SD:4.3 - Make the proposed reasoning inspectable
 
-Begin with the objects, claims and conditions the answer concerns. Recover ambiguous terms only where they change the question. Establish which configuration, period, population or use a claim describes; retain the source and limitation where reliance depends on them.
+Begin with the objects, claims and conditions the answer concerns. Recover ambiguous terms where the reading can change the question, answer or its grounds. Establish which configuration, period, population or use a claim describes; retain the source and limitation where reliance depends on them.
 
 Then connect the claims. Use B.5.RA:4.4a to recover an argument implicit in prose or dialogue, or to examine an already clear argument and the support an objection challenges. For each important conclusion, ask what supplies its ground and what relation permits the next inference. For a proposed action, ask how its contributions produce the receiving result. Trace dependencies in both directions: from the result to what it needs, and from a supplied finding to what it warrants.
 

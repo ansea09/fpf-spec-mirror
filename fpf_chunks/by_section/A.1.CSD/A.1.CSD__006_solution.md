@@ -6,12 +6,12 @@ section_id: "A.1.CSD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:4 — Solution"
-line_start: 4396
-line_end: 4471
+line_start: 4381
+line_end: 4456
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -67,9 +67,9 @@ Discover outward from concrete possibilities, preserve the status of every relat
 
     When several participants choose separately, test each choice on what that participant can know in time. Check that their choices work together. A coordinator with all their reports might be able to choose a combination that the participants cannot arrange separately (C.27.RTA:4.4). When several participants rely on a service you plan to replace, which of them could keep working as before under the same repair (C.32.LCA:4.4.3)? Distinguish a system that may lose a capability from one you might modify to restore it.
 9. **Connect the result.** For each material claim, state whether the receiver needs a constraint, alternative, evidence-producing probe, specialist return, monitoring condition, reversible step, or explicit unresolved gap. Route a stronger claim to the pattern or practice that defines and tests it.
-10. **Select further inquiry by contribution and burden.** When a particular missing bearer or path could change the receiving use, apply `C.11.DUA` to what an attainable observation could establish and its full preparation, access, performer, interpretation, delay, displaced work, and downside. Compare further inquiry with using the present account, retaining a constraint or alternative, or stopping.
+10. **Select further inquiry by contribution and burden.** When a particular missing bearer or path could change the receiving use, apply `C.11.DUA` to what attainable observations could establish and its full preparation, access, performer, interpretation, delay, displaced work, and downside. Compare further inquiry with using the present account, retaining a constraint or alternative, or stopping.
 
-    Examine proposed observations separately and as a programme: individually useful requests can compete for the same capacity or jointly miss the window. Prioritize a selected inquiry by its consequences and reversibility, keeping poorly observed sides and their original coordinates visible.
+    Compare feasible programmes. What could these observations establish together? Removing one can destroy the value of another even when neither alone could change the decision. Conversely two useful inquiries can compete for the same capacity or jointly miss the window. Prioritize by consequences and reversibility, keeping poorly observed sides and their original coordinates visible.
 11. **Stop and reopen.** Return the answer the evidence warrants for the requested use. If live possibilities imply different decisions, identify the missing distinction or retain the uncertainty under an authorised decision rule. State any consequence for later use and what would reopen the question. Select a further inquiry under step 10 when its attainable result justifies the burden.
 
 This sequence of actions is a reasoning aid. Discovery, observation, design, comparison, and specialist inquiry may proceed concurrently and reopen one another.

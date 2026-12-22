@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 114984
-line_end: 115123
+line_start: 114739
+line_end: 114878
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -38,7 +38,7 @@ keywords:
 
 A team says, "Our diagram no longer explains the system." `ARCHITECTURE` and `WORKING-DOCUMENTS` both look plausible. The first card can return an architecture question, candidate set, or selected-structure result. The second can return the smallest description-use, representation, publication, or other working-document result for a named reader use.
 
-The team compares those first results and sees that the selected structure itself is unsettled. It starts with `ARCHITECTURE`. No comparison account is needed because the comparison is local and reversible.
+Would an accurate rendering of the agreed connections suffice? Here the team still has to establish which connections explain the behaviour. Start with `ARCHITECTURE`. The local, reversible comparison needs no separate account.
 
 #### E.11:5.2 - A later safety review needs comparison history
 
@@ -68,7 +68,7 @@ The visible navigation measure improved while the intended value worsened. Keep 
 
 #### E.11:5.6 - Discharge a duplicate first-entry row by function
 
-Suppose a compact row combines architecture and diagrams, evidence, dashboard use, and alternative comparison. Do not keep it as another public example merely to display topic coverage. Put architecture design or review in `ARCHITECTURE`; put description, view, dashboard, and rendering use in `WORKING-DOCUMENTS` and the direct E.17/C.30.AD patterns; put costly evidence or commitment questions in `OPTION-COMPARISON` and their direct A.10/B.3/A.21 patterns; put useful search phrases in the ToC or retrieval.
+If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
 Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate after every useful function has a matching home.
 
@@ -112,7 +112,7 @@ If comparison or aggregation is not yet admissible, inspect `G.0`, `A.19.CN` and
 
 Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record what ran](https://fpf.tools/C.18:4.3) and [keep an archive or update a front](https://fpf.tools/C.18:4.4). To [continue, retain or drop a line](https://fpf.tools/C.19:4) use C.19. If the grounds for that choice are missing, [develop them](https://fpf.tools/C.19:4.0).
 
-**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. A gain in learning speed could change which parents to retain.
+**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. To assess learning speed, compare progress from comparable starts. For the cost of reaching a target, keep the actual starting advantage and record the training used, including failures to reach the target within budget.
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
@@ -162,7 +162,7 @@ Ask whether publication, choice, deployment, assurance, audit, benchmarking or m
 
 Open `C.28` when the required support concerns an effect, intervention success, counterfactual comparison, causal fairness, policy optimality, causal evidence, off-policy/causal-RL evaluation or causal method superiority. Its `Solution` recovers the causal-use question, causality-ladder rung, claim kind, estimand, identification, counterfactual sampling realizability and support components, then distinguishes supported from unsupported use.
 
-A cheap downgrade sentence can be enough; a `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
+A narrower claim can suffice if the decision needs no stronger support. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
 
 If only a measured value is at issue, use `C.16`; if rate, trend or temporal adequacy is at issue, use `C.27`. If the question is method, work or work-plan structure, use `A.15` and `A.3.2`; a sampling procedure, intervention recipe or target-trial phrase does not supply causal support by itself. Split a boundary duty or agreement with `A.6`. Use `C.26` for residual QL modeling only when an exact contextual-model obstruction still changes inference or action after the ordinary subject assertion and predicate are in place.
 

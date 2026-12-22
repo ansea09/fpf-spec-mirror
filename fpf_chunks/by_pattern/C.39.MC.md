@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MC.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
-line_start: 93025
-line_end: 93310
+line_start: 92806
+line_end: 93092
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -75,6 +75,7 @@ Name the receiving problem and the result it needs. Distinguish an unavailable r
 
 | Current difficulty | Contribution to use | First result retained here |
 | --- | --- | --- |
+| The required result has changed. What should we work on, or how should we judge success? | [C.39.MF](https://fpf.tools/C.39.MF:4) for the focus, [C.39.RQ](https://fpf.tools/C.39.RQ:4) for the criteria. | Use the new focus or criteria to revisit the choices and qualifications that depend on them. |
 | The relevant alternatives or source editions are unknown. | C.39.RP; A.3.1.DR for documentary recovery, A.3.1.MR and, when needed, an applicable research Method for occurrence-evidence recovery. | A bounded repertoire, dossier, candidate account, or gap, with its source and status. |
 | One Method or individually scoped candidate needs qualification. | A.3.1.QM and the applicable A.3.1 identity question. | The individual qualification or unresolved identity condition; not a verdict on a whole. |
 | Several possible arrangements differ in relations, combined demand, or burden. | C.32.MWA.PP. | The compared arrangements and architecture decision, preserving proposed versus obtaining relations. |
@@ -176,7 +177,7 @@ The same design can fail if the developer can drop two checks together. For exam
 
 **What if there are several ways to qualify?** For a revision that only drops requirements from a list of mandatory checks, use C.29.1 §4.4.2. With alternative ways to qualify, a failure can eliminate one way and leave another open. For each permitted revision, including the unchanged rule, distinguish old checks whose results carry over from checks that will get fresh answers. Assume definite results and that an extra pass can never disqualify the candidate.
 
-**Can you stop testing today?** Fix a revision and the fresh answers. Keep the known results. In one copy of the rule count all outstanding old checks as failures, in another as passes. For a rule built from joint requirements and alternatives, every intermediate verdict lies between these two. Agreement settles this input in two evaluations, even if an extreme is impossible. Disagreement shows that old results matter if both extremes are possible. For disagreement at an impossible extreme, or a rule undefined there, use the joint check below. If the verdicts agree for every permitted fresh input, give the developer the simplified rule and the meaning of each check. Across inputs, simplify shared parts before searching. A timeout leaves the general question open.
+**Can you stop testing today?** Fix a revision and the fresh answers. Keep the known results. In one copy of the rule count all outstanding old checks as failures, in another as passes. For a rule built from joint requirements and alternatives, every intermediate verdict lies between these two. Agreement settles this input in two evaluations, even if an extreme is impossible. Disagreement shows that old results matter if both extremes are possible. For disagreement at an impossible extreme, or a rule undefined there, use the joint check below. If the verdicts agree for every permitted fresh input, give the developer the simplified rule and the meaning of each check. Across inputs, simplify shared parts before searching. For one fresh input, two feasible completions with different verdicts already defeat the general claim, even if the search later times out.
 
 For short lists of minimal sufficient sets (B.5.RR:4.3.1), you can also construct distinguishing answers. In each copy cross out sets containing a failure. Remove known or assumed passes from the rest, leaving fresh checks. Discard duplicates and strict supersets. One empty set guarantees qualification. An empty list rules it out.
 

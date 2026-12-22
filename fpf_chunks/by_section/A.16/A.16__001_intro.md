@@ -6,12 +6,12 @@ section_id: "A.16:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:intro — Intro"
-line_start: 36563
-line_end: 36584
+line_start: 36510
+line_end: 36531
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -68,7 +68,7 @@ keywords:
 **First useful move.** Identify the cue or claim-bearing episteme and the work for which someone may use it. When the next use is still to be chosen, ask which decision, explanation or further inquiry each available publication would support, and whether the recipient needs one use, several uses together or a choice among them. For each proposed move, establish which identity case applies.
 
 1. a precursor cue or witness is being preserved in its first typed publication;
-2. the same episteme edition is being issued in another publication form; or
+2. the same episteme edition is being reused as issued, reissued on another carrier or presented in another form, or
 3. changed C.2.1 identity content requires a separately identified successor episteme.
 
 Select the admissible move or combination of moves that serves the intended uses. Use §4.1 for the guard of each move and §4.4 for what the receiving publication must convey. Several recipients can need different forms of the same episteme. Where a later use depends on the outcome of an earlier move, establish that connection. Stop once the publication and its conditions support the commissioned use or identify the choice or condition that still prevents it.

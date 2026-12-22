@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:5 — Archetypal Grounding"
-line_start: 45903
-line_end: 45940
+line_start: 45857
+line_end: 45894
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -44,9 +44,9 @@ The change from “estimate the quantity” to “support this decision” makes
 
 #### B.1.5.RS:5.3 - A quicker observation during coordinated work
 
-A group performs a movement sequence in response to a leader. A proposed observation Method uses occasional snapshots rather than continuous observation. It can suffice for an exercise in holding a static pose, but miss the cue that starts a coordinated transition.
+Could snapshots replace continuous observation as a group responds to its leader? A snapshot can show the pose at the instant of capture. Establishing that the group held it throughout the interval requires further grounds.
 
-Recover the timing needed by the encompassing sequence. If an allowed cue can arrive and its response window can close between successive snapshots, the snapshots alone cannot guarantee a timely response. Known synchronization or another timely source may still guarantee it. Keep more frequent observation, redesign the cue so it remains available, or change the coordinated sequence. Each proposal has a different burden and requires its bounded comparison.
+Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. Compare each proposed replacement under the whole task’s requirements (§4).
 
 #### B.1.5.RS:5.4 - Can a faster report spoil a correct decision?
 

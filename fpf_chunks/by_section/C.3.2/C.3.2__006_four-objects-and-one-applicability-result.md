@@ -6,12 +6,12 @@ section_id: "C.3.2:4"
 section_title: "Four Objects and One Applicability Result"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__006_four-objects-and-one-applicability-result.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:4 — Four Objects and One Applicability Result"
-line_start: 59203
-line_end: 59215
+line_start: 59141
+line_end: 59153
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -36,7 +36,7 @@ keywords:
 | Judgment | Evaluation of one admissible candidate under one edition and slice | §6, separate from a relation occurrence and guard result |
 | `KindExtension(k, slice)` | Optional set of confirmed members | §7, with C.29 for a separate transfer problem |
 
-First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`.
+First evaluate `ClassificationAdmissibility(candidate, kind, signatureEdition, slice)`. Only `admissible` permits a judgment. A candidate outside the declared `ValueKind` or interpretation, or a slice outside applicability, gives `not-applicable`. If admissibility cannot yet be established or ruled out, leave this examination open. Neither a classification judgement nor exclusion follows.
 
 Claim scopes belong to declaration and assertion epistemes. The slice is an evaluation input.
 

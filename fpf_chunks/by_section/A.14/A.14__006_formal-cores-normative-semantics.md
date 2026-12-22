@@ -6,12 +6,12 @@ section_id: "A.14:5"
 section_title: "Formal cores (normative semantics)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__006_formal-cores-normative-semantics.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:5 — Formal cores (normative semantics)"
-line_start: 31050
-line_end: 31145
+line_start: 31024
+line_end: 31119
 dependencies:
   - "A.1"
   - "A.15"
@@ -69,7 +69,7 @@ Several expressions of one episteme can have different text lengths, pagination 
 
 * **POR‑1 (Partial order).** PortionOf is reflexive, antisymmetric, transitive on its domain.
 * **POR‑2 (Metrical dominance).** If `x ProperPortionOf y` then `0 < μ(x) < μ(y)` for the agreed μ.
-* **POR‑3 (Additivity on disjoint portions).** If `PortionOf(x,y)`, `PortionOf(z,y)`, and `x ⟂ z` (the two portions do not overlap), and their join is admitted under the same measure and boundary rule, then `μ(x ⊔ z) = μ(x)+μ(z)` and `PortionOf(x ⊔ z,y)`. `ProperPortionOf` additionally requires the joined measure to remain strictly below `μ(y)`; a join equal to the whole is `PortionOf` but not `ProperPortionOf`.
+* **POR‑3 (Additivity on disjoint portions).** Suppose `PortionOf(x,y)` and `PortionOf(z,y)` with `x ⟂ z` (no overlap). For a join admitted under the same additive measure and boundary rule, `μ(x ⊔ z) = μ(x)+μ(z)`. To admit that join as a portion, establish its holon identity and parthood. Either it is `y` itself or it must also satisfy POR‑2. Equal measures alone leave open a nonempty remainder of zero measure.
 * **POR‑4 (Kind integrity).** x and y must share the same **measure kind** and **unit** (or a declared conversion).
 * **POR‑5 (Boundary compatibility).** For physical wholes, the whole’s boundary encloses the union of its portions; cross‑boundary “leaks” are interactions, not portions.
 
@@ -79,8 +79,8 @@ If a proposed proper part has zero measure or the same measure as the whole, use
 
 **Didactic tests.**
 
-- ✔ “5 kg from a 20 kg billet” — PortionOf.
-- ✔ Two disjoint 5 kg cuts from the same 20 kg billet have a 10 kg join under the same mass unit and boundary rule; that join is still a ProperPortionOf the billet.
+- ✔ A 5 kg region of a 20 kg billet — PortionOf while the region and billet are admitted holons within that boundary.
+- ✔ Take two such disjoint regions of the same billet. If their union is also admitted as a holon and part of the billet, its mass is 10 kg. It meets POR‑2.
 - ✔ “The report text rendered on pages 1–10” — measure the span within the selected expression under fixed pagination or a separately established token count. Use PortionOf when the span and whole text are independently admitted holons and satisfy the same-content, measure and boundary rules.
 - ✘ “The pump module of the plant” as an integrated structural part — use **ComponentOf** for that claim, not PortionOf.
 - ✘ “The Methods section of the paper” as a conceptual part of its argument — use **ConstituentOf** for that claim, not PortionOf.
@@ -106,7 +106,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Didactic tests.**
 
-- ✔ “PumpUnit\#3 **before** calibration” — PhaseOf(Pump\#3\_pre, Pump\#3).
+- ✔ “PumpUnit\#3 restricted to a proper interval **before** calibration” — PhaseOf(Pump\#3\_pre, Pump\#3).
 - ✔ If `PhaseOf(Pump#3@week-32, Pump#3@2026)` and `PhaseOf(Pump#3@2026, Pump#3)`, transitivity also gives `PhaseOf(Pump#3@week-32, Pump#3)`. A high-vibration diagnostic window may overlap a calibration window for the same pump; neither is thereby a cell of one selected partition.
 - ✔ “Specification episteme E during τ₂” — PhaseOf(E@τ₂, E) when E@τ₂ is identified as a proper temporal restriction of E itself and the C.2.1 identity triple remains unchanged. ✘ “Spec v2” — if a C.2.1 discriminator changed, identify another episteme and test `EpistemeEditionRelation(E_v1,E_v2)` separately; the label proves neither identity nor continuity.
 - ✘ “Shift 1 of the same batch run” — use A.15.1 `TemporalPartOf_work`, `EpisodeOf_work`, `OperationalPartOf_work`, or another Work-part or occurrence relation whose predicate obtains.

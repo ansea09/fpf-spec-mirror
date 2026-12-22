@@ -6,12 +6,12 @@ section_id: "E.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.12/E.12__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
   - "E.12:4 — Solution"
-line_start: 117170
-line_end: 117237
+line_start: 116925
+line_end: 116992
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -35,7 +35,7 @@ FPF makes **Didactic Primacy (Pillar P-2)** an architectural principle. The Rati
 
 The primary purpose of the FPF is to enhance the cognitive capabilities (qualified holder ability under A.2.2) of a reasoning system, team, organization, or other acting holon in service of its objectives.
 
-Any architectural decision that increases formal rigour at the cost of clarity or usability must explicitly justify the gain in reasoning that warrants this cost. A checked bound can let an experienced engineer rule out an infeasible operating mode today. That decision with the proof available can be the entire benefit of the work. To claim that the engineer has acquired a lasting ability, compare relevant performances over time with the aids available on the intended job.
+**What should become easier?** Consulting a rule, learning to choose it and using it later without help can call for different explanations. Compare the assistance each requires (§4.3). Any architectural decision that increases formal rigour at the cost of clarity or usability must explicitly justify the gain in reasoning that warrants this cost. A checked bound can let an experienced engineer rule out an infeasible operating mode today. That decision with the proof available can be the entire benefit of the work. To claim that the engineer has acquired a lasting ability, compare relevant performances over time with the aids available on the intended job.
 
 #### E.12:4.2 - Mechanism 1: The Rationale Mandate
 
@@ -67,7 +67,7 @@ Use this inquiry when the working result gives reason to examine what a passage 
    Choose the inquirer for this question; profession, competence, assignment and amendment authority remain distinct.
 3. **Compare an alternative for the original use.** Make a condition explicit, remove an unnecessary demand or restore the decision the reader was commissioned to make. Distinguish a change to the wording or help from a change to the work assigned.
 
-   Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage.
+   Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage. When considering a shorter entry to a pattern or Reference, compare what the same kind of reader can find, justify and adapt by each route. Include the effort of retrieving a missing explanation. For independent use after instruction, observe a later attempt with the aids the work permits. Leave the choice of method open when selecting it is part of the claim.
 
    Evaluate the attainable inquiry's burden under C.11.DUA.
 4. **Qualify the evidence.** An expert walkthrough judges recovery from the public text; it is not an observed reader response.
@@ -83,9 +83,9 @@ Use this inquiry when the working result gives reason to examine what a passage 
 
 Here the commission is to answer the same question from the available grounds. E.11.PUR §4.2.1 asks whether the earlier result still answers it, using the direct result pattern to compare its EntityOfConcern/edition, question/use, source/dependency conditions and qualification/currentness boundary.
 
-The reuse instruction reads: “When those values still match, cite and use the earlier result.” Its following instructions retain any needed A.10 reliance and G.11 currentness account, and reopen the smallest affected result question when a value changes.
+E.11.PUR says “Where they still match, cite and use that contribution.” It preserves the required A.10 reliance and G.11 currentness checks, and reopens the affected question when a condition changes.
 
-For the same task and prerequisites, compare that connected passage with this alternative sentence: “Cite and reuse the earlier result only when its subject and edition, question and use, relied sources and dependencies, and qualification/currentness still answer the present concern.” Keep the surrounding reliance and reopen rules in both versions. This makes the antecedent explicit without relaxing any assurance condition.
+Compare that wording with “Where its subject and edition, question and use, source and dependency conditions, qualification and currentness still match, cite and use that contribution.” Keep the same preceding list and subsequent rules. Both instructions require reuse on the stated condition. Replacing *where* with *only where* would instead specify a prerequisite and leave open what to do when it holds.
 
 An expert can recover all four comparison duties from the preceding list. A separately commissioned independent performance would still be due even if the earlier answer sufficed for this question. No reader observation or workload measurement is asserted by this example.
 

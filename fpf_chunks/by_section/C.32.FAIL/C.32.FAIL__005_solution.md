@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:4 — Solution"
-line_start: 85990
-line_end: 86026
+line_start: 85757
+line_end: 85793
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,7 +70,7 @@ Develop the first repair action from the warning cue. The following six moves gu
 2. Identify the holon and affected architecture relation as far as the evidence warrants. If the required explanation or choice of repair depends on which account holds, seek an observation, requirement or comparison that distinguishes the accounts. An intervention that meets the recipient’s needs under every remaining account can proceed on those grounds. A separate request for the cause remains open. Carry forward the claim scope or qualification window when it affects the inference.
 3. If a mistaken inference explains the failure, state it and the distinction needed to correct it.
 4. Use the subject pattern for the architecture object or lens relation when its definition or test is needed; cite it when the next user needs that route.
-5. Propose the smallest action that can resolve the architecture difficulty. If a consequential premise is unknown, first recover the observation or subject result that can settle it.
+5. Propose a proportionate action that can resolve the architecture difficulty. If a consequential premise is unknown, first recover the observation or subject result that can settle it.
 6. State where to stop, or which neighboring pattern defines or constrains the next claim if another claim is already current.
 
 Core repair families for a first repair-cue draft:

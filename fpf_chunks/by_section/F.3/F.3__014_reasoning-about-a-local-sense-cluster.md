@@ -6,12 +6,12 @@ section_id: "F.3:13"
 section_title: "Reasoning about a local-sense cluster"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__014_reasoning-about-a-local-sense-cluster.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:13 — Reasoning about a local-sense cluster"
-line_start: 133196
-line_end: 133208
+line_start: 132922
+line_end: 132934
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,13 +35,13 @@ keywords:
 ### F.3:13 - Reasoning about a local-sense cluster
 
 1. **Alias consolidation.** Merge expressions only when the source uses them interchangeably for the current question.
-2. **Argument split.** Split uses whose required participants differ materially.
+2. **Argument split.** Split for material differences in required roles or participant kinds.
 3. **Entailment split.** Split when the meaning of an expression changes what the source claim entails. Two instances can yield different factual answers under the same meaning.
 4. **Parsimony merge.** Merge source-supported interchangeable uses when no relevant conclusion is lost; leave the comparison unresolved when the source basis cannot establish that result.
 5. **Counterexample trigger.** Tighten or split a claim that admits a concrete excluded use.
-6. **Label check, when labels are used.** Tech stays idiomatic; Plain explains without widening.
+6. **Label check, when labels are used.** Tech stays idiomatic; Plain preserves the relevant scope and conditions.
 7. **Address check.** Create an F.17 cell only when the receiving use needs a stable address.
 8. **Edition check.** Re-evaluate the interpretation basis before carrying a claim across an edition change.
-9. **Check coverage.** If a frequent source expression that matters to the receiving question has no local-sense claim, check whether one useful cluster is missing.
+9. **Check coverage.** If a source expression that matters to the receiving question has no local-sense claim, check whether a useful cluster is missing. A rare exception can change the answer.
 10. **Stop rule.** Do not infer a relation to another local meaning from clustering alone.
 

@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:5 — Archetypal Grounding"
-line_start: 100225
-line_end: 100343
+line_start: 100007
+line_end: 100125
 dependencies:
   - "A.12"
   - "C.11"
@@ -90,7 +90,7 @@ Consider a constructed case. A team produces sound diagnoses with one expert's h
 
 The recommender recovers the connection: the team can calculate and can obtain a judgement about a failed assumption from the expert today. To secure that judgement after the expert leaves, establish who must then make it and what help will still be available. It constructs three proposals to examine against the team’s aims and commitments. Continue buying qualified diagnosis as a service; practise contrasting cases and receive feedback on the missing judgement; or change the working Method so ordinary cases are handled locally and exceptional cases obtain a reserved expert contribution.
 
-Continuing the service can secure delivery if another qualified contributor will be available when needed. Under the practice proposal the team tries contrasting cases and receives feedback. For a claim about its resulting capability, examine a judgement it makes with the support permitted after the expert leaves. The third proposes a different Method for handling ordinary cases and securing help with exceptions. A combination can protect current delivery while development proceeds.
+Continuing the service can secure delivery if another qualified contributor will be available when needed. Under the practice proposal the team tries contrasting cases and receives feedback. For a claim about its resulting capability, examine a judgement it makes with the support permitted after the expert leaves. For an exception service to work, the team must recognise when to ask. If that takes the very diagnosis the expert supplies, arrange earlier review or develop a cue the team can use (§4.2). A combination can protect current delivery while development proceeds.
 
 For the practice proposal, begin with expert feedback on the distinction the team has missed. Later give the team a new request among ordinary cases at a time when help would usually be available, then on a later occasion under the support conditions expected after the expert leaves. Leave the need to examine an assumption for them to recognize. Observe which relation they expect to hold, which observations could distinguish its failure from an error in calculation, and which conclusion follows from the findings. A case announced as “find the failed assumption” can show how the team investigates a named difficulty.
 

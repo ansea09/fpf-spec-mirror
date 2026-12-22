@@ -6,12 +6,12 @@ section_id: "A.6.6:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__010_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:9 — Consequences"
-line_start: 26422
-line_end: 26437
+line_start: 26388
+line_end: 26403
 dependencies:
   - "A.10"
   - "A.14"
@@ -53,5 +53,5 @@ keywords:
 - The author must identify the direct relation instead of hiding it behind *support* or *anchor*. The mitigation is one ordinary sentence and the direct predicate, not a universal form.
 - A later replay or publication use may require more detail. Add only the missing declaration, qualifier, assertion, evidence, or occurrence identity at that point.
 
-**Adoption test (informative).** A team has adopted A.6.6 when it can answer three questions in order: What are the participants and direct relation? Does its predicate hold for this case? Does a named later use require a reusable declaration, occurrence identity, scope, time, evidence, or history? A negative answer to the third question is a valid stop.
+**Adoption test (informative).** Which participants and relation matter? Under which scope and time rule does the predicate hold or fail? What remains open? Add a reusable declaration, identity, evidence or history only when required for use.
 

@@ -6,12 +6,12 @@ section_id: "E.2.DA:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.2.DA/E.2.DA__006_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
   - "E.2.DA:5 — Worked slices"
-line_start: 103042
-line_end: 103055
+line_start: 102824
+line_end: 102837
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -28,9 +28,9 @@ keywords:
 
 ### E.2.DA:5 - Worked slices
 
-**Broad precision cleanup.** A wording pass makes many patterns more admissible but several `Problem frame`s now explain less about why the distinction matters, or a cleaned phrase changes the governed kind while the trigger word disappears. Reassess `P2`, `P6`, and `P7` against the work each measures. A reader may still make a warranted decision even when the words no longer identify which kind of thing the decision concerns. Lower each value for the loss its evidence establishes.
+**Broad precision cleanup.** A wording pass makes many patterns more admissible but several `Problem frame`s now explain less about why the distinction matters, or a cleaned phrase changes the governed kind while the trigger word disappears. Reassess `P2`, `P6`, and `P7` against the work each measures. A reader may still make a warranted decision even when the words no longer identify which kind of thing the decision concerns. Apply §4.5 to each affected value.
 
-Suppose a maintenance pattern used to say that today's repair record is evidence of the repair. The revision calls the record the repair. A planner who needs only the recorded end time can still find it, so this use can retain its former utility. For a question about the work, the new wording identifies the sheet as the occurrence. That change of kind is a reason to lower P6 even if the example still returns the right time.
+Suppose a maintenance pattern used to say that today's repair record is evidence of the repair. The revision calls the record the repair. A planner who needs only the recorded end time can still find it, so this use can retain its former utility. For a question about the work, the new wording identifies the sheet as the occurrence. Reassess P6 for this change of kind even if the example still returns the right time. Lower the rating if it crosses an anchor.
 
 **Ontic architecture repair.** A campaign adds `E.24.CD`, `E.24.PUB`, or a new ontic host. Follow what the change enables in each evaluated use. A new distinction can let readers settle a previously unresolved question even when no competing definition existed. Removing duplicate definitions can ease maintenance while leaving an already well-supported practitioner decision intact. Assess each Pillar on the effect that its coordinate measures. For extra terminology or publication apparatus, follow the resulting change to the affected uses before assigning values to `P1`, `P2`, `P5`, `P6`, and `P7`.
 

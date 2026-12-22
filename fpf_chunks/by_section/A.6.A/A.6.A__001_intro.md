@@ -6,12 +6,12 @@ section_id: "A.6.A:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:intro — Intro"
-line_start: 24254
-line_end: 24297
+line_start: 24220
+line_end: 24263
 dependencies:
   - "A.15"
   - "A.16"
@@ -88,6 +88,6 @@ The recovered meaning selects the next pattern:
 
 * where the repaired statement is primarily **evaluative**, use **C.16.Q**;
 * where it is primarily about **general capability**, capability wording, method wording, or method-description wording, use **A.6.F**, A.2.2 qualified holder capability, `U.Method`, or `MethodDescription` according to the claim being made;
-* where it is primarily **deontic**, apply **A.6.B**;
+* for duties apply **A.2.8**, for permissions **A.2.8.PER** and for admission the applicable entry rule. Use **A.6.B** to classify boundary claims, taking a generic prescription from its normative source.
 * where it concerns intended work, use A.15.2 for the WorkPlan; where it deliberately asserts a particular dated Work occurrence, use A.13 and independent A.15.1 admission. Keep the Method, its description, plan and Work distinct. Ordinary practitioner action does not require invented formal identities.
 

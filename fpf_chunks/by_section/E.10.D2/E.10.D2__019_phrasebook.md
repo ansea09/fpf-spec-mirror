@@ -6,12 +6,12 @@ section_id: "E.10.D2:18"
 section_title: "Phrasebook"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__019_phrasebook.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:18 — Phrasebook"
-line_start: 114416
-line_end: 114429
+line_start: 114171
+line_end: 114184
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -39,12 +39,12 @@ keywords:
 | Avoid | Use |
 |---|---|
 | “The role contains the state graph.” | “The system-role-kind description carries claims about one exact local kind and may cite a separately governed `SystemRoleAssignmentStateRelation`; the graph is a representation only when that use is current.” |
-| “The diagram is the architecture.” | “Recover the architecture-description episteme and its claims; then identify the diagram expression and its correspondence. Establish U.View membership, reusable form conformance or mathematical inference only when that use is current.” |
-| “MethodSpec draft.” | “MethodDescription draft; specification use is not admitted until checkable claims and the exact harness or validation relation are present. Name a viewpoint only when the relying describing use depends on it.” |
-| “The PDF is the method.” | “The method-description episteme concerns the identified Method; the PDF carrier provides an expression of that episteme, optionally following reusable publication-form rules.” |
+| “The diagram is the architecture.” | Identify what the diagram represents and how. If it conveys architecture claims, recover the description. Check view membership, form or mathematical inference where needed. |
+| “MethodSpec draft.” | Keep the proposed specification if its use satisfies §4.1.3. Otherwise identify the method description and what remains to make it checkable. |
+| “The PDF is the method.” | Find what the PDF conveys. It may carry a method description, plan or work record. Identify the method from the relevant claims. |
 | “Same label, same thing.” | “Identify each entity under its own identity rule. For epistemes compare ClaimGraph, EntityOfConcern and effective scheme. Use F.9 only when a receiving claim also needs a semantic relation between exact local senses with different interpretation bases; keep the bounded-use claim and reliance separate.” |
 | “Evidence status is a role state.” | “The status claim concerns its exact epistemic or deontic subject; use `SystemRoleAssignmentStateRelation` only for one exact assignment and predicate, or the direct system-state relation for another runtime fact.” |
-| “The source has the approval role.” | “State the exact source-use, evidence-use, assurance-use, gate-use, or publication-use relation. For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants. Return `missing-governor` if no direct rule supplies the predicate and participants needed for the claimed use. None is a work-facing role assignment by wording.” |
+| “The source has the approval role.” | “State the exact source-use, evidence-use, assurance-use, gate-use, or publication-use relation. For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants. Try an established combination before `missing-governor` (A.6.RCD §4.7). None is a work-facing role assignment by wording.” |
 | “Fill the description context tuple.” | “Name the receiving use and the exact viewpoint it selects only when that selection changes what the receiver reads or checks; do not create a context tuple.” |
-| “The dashboard approves deployment.” | “An exact publication occurrence may make the architecture-description edition available through a dashboard form borne by a carrier; an exact gate verdict or permission relation is separately required for approval.” |
+| “The dashboard approves deployment.” | Determine which expression the dashboard makes available to whom. Establish separately the verdict or permission governing deployment. |
 

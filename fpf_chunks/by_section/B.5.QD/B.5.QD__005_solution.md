@@ -6,12 +6,12 @@ section_id: "B.5.QD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:4 — Solution"
-line_start: 52638
-line_end: 52774
+line_start: 52576
+line_end: 52712
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -138,7 +138,7 @@ Choose an entry that exposes what must be done. A small case is useful when chan
 
 A success can reveal a reusable relation. A failure can expose a missing premise, a conflict or an operation to develop. If admissible cases sharing the description give different answers, what would distinguish them? What would still hold for both?
 
-A case establishes its result. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
+The premises and reasoning establish the particular result. A counterexample can settle a universal claim. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
 
 Begin with what you can already establish. A bound or conditional answer may suffice. Seek evidence only if the possible answers could change the inquiry enough to warrant the effort (C.11.DUA).
 

@@ -6,12 +6,12 @@ section_id: "C.3:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:7 — Archetypal Grounding"
-line_start: 58917
-line_end: 58927
+line_start: 58855
+line_end: 58865
 dependencies:
   - "A.1"
   - "A.11"
@@ -52,6 +52,6 @@ keywords:
 | A maintenance episteme is classified by its instruction content while PDF and HTML forms circulate. | Judge the exact episteme against the local kind criterion. | Changing only publication form or carrier leaves this content-based judgment unchanged. |
 | A temperature value is classified into an interval. | Keep the value under its unit and measurement interpretation and judge the value directly. | Do not fabricate a value-shaped entity merely to classify it. |
 | A schema labels a row `Customer`. | Treat the label as a cue to recover the candidate and criterion. | Schema spelling alone yields neither `true` nor a public U-kind. |
-| A flow reading is missing for a criterion that requires both operation and adequate flow. | If the pump was off, return `false`. If it was running and the available facts leave its flow undecided, return `unknown`. | A guard can decline either result. Record the classification separately. |
+| For an admissible pump a flow reading is missing for a criterion that requires both operation and adequate flow. | If the pump was off, return `false`. If it was running and the available facts leave its flow undecided, return `unknown`. | A guard can decline either result. Record the classification separately. |
 | A log row is labelled `inspection work`. | First identify any exact dated `W : U.Work` under `A.15.1`; only then can W be a candidate for a local kind. | The row, plan, or label is not W, and `U.Work` never occupies W's individual position. |
 

@@ -6,12 +6,12 @@ section_id: "E.18.NET:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:7 — Conformance Checklist"
-line_start: 125668
-line_end: 125684
+line_start: 125376
+line_end: 125392
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -42,7 +42,7 @@ keywords:
 | ID | Requirement | Failed-check repair |
 | --- | --- | --- |
 | **CC-E18-NET-01 Three-way discriminator** | The case is explicitly distinguished from several valuations of one TFS and from one E.18 `SubflowRef`. | Return to member identity and relation basis; do not decide from diagram shape, team labels, or stage names. |
-| **CC-E18-NET-02 A.22 identity** | The direct members, selected obtaining cross-flow occurrences, applied constraints, and one concrete selection-use frame are recoverable. | Recover the missing discriminator or stop at a proposed description. |
+| **CC-E18-NET-02 A.22 identity** | The direct members, selected obtaining cross-flow occurrences, applied constraints, and one concrete selection-use frame are recoverable. At least one occurrence spans different direct members. | Recover the missing discriminator or stop at a proposed description. |
 | **CC-E18-NET-03 Independent members** | Each member retains its independently identified TFS or network identity. Preserve each leaf TFS’s transformations, Work, valuations, boundaries, and local state through any nested member paths. | Split merged members and reidentify each under E.18 or E.18.NET. Restore each leaf TFS’s Work, valuations, boundaries, and local state at that leaf. |
 | **CC-E18-NET-04 Finite acyclic membership** | Every member path is finite and no member path returns to the same network. | Repair the selected member set or return the cyclic-membership blocker; use the same network kind for each nested network. |
 | **CC-E18-NET-05 Exposed position** | Every `ExposedFlowPositionRef` resolves hop by hop to an exposed leaf TFS position. | Recover the missing member hop or boundary exposure; do not flatten the nested network. |

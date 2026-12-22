@@ -6,12 +6,12 @@ section_id: "C.22:5"
 section_title: "Solution — Problem CHR, TaskSignature, and assignment relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__007_solution-problem-chr-tasksignature-and-assignment-relation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:5 — Solution — Problem CHR, TaskSignature, and assignment relation"
-line_start: 67151
-line_end: 67362
+line_start: 67041
+line_end: 67252
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -40,8 +40,8 @@ Apply that formula as follows:
 2. Name the work for which a method is needed and the decision that will use its description. Use the kind of that work as `TaskKind`. When the practitioner needs a method for making a comparison, the comparison itself is the work to type. Identify the particular target or task family when the receiving decision depends on it.
 3. Read the eligibility conditions, acceptance clauses or comparison criteria of the receiving use. For each condition, identify the task-side fact or characteristic whose value the condition consumes, and recover it from the problem-side account or its source. Include that trait and its interpretation; leave unrelated optional extensions absent. If two feasible tasks fit the same description but require different eligibility or acceptance decisions, identify the characteristic that accounts for the difference. When a method must be chosen before work starts, establish what the chooser can learn by then. A supported conditional choice or a declared rule for an unknown value can suffice. Keep an unresolved interpretation visible.
 4. Identify each live Characteristic and Scale, its Unit and polarity when applicable, and the admitted comparison relation. Declare ReferencePlane when interpretation or the receiving comparison contract requires it. Apply these conditions before aggregation or comparison.
-5. Preserve a live but unknown value as `unknown`; include or reference the exact scope, evidence relation, freshness or edition condition on which later use relies. When cross-semantic reuse is current, resolve the two local senses and test the F.9 Bridge separately; a shared label, scheme, or plane does not establish it.
-6. Close with one minimal `TaskSignature`. Pass later eligibility and acceptance claims to `C.23` and `G.4`, and method-family selection to `G.5`; do not put their outcomes back into the signature as if they were problem traits.
+5. Use `unknown` only when the value rule admits it and the receiving policy interprets it. Otherwise identify the missing value and leave dependent completion open. Include or reference the exact scope, evidence relation, freshness or edition condition on which later use relies. When cross-semantic reuse is current, resolve the two local senses and test the F.9 Bridge separately; a shared label, scheme, or plane does not establish it.
+6. Check that the remaining declaration is sufficient and remove dispensable positions (§5.2). Pass later eligibility and acceptance claims to `C.23` and `G.4`, and method-family selection to `G.5`; do not put their outcomes back into the signature as if they were problem traits.
 
 #### C.22:5.0a - Positive closure, bounded non-use, and local return
 
@@ -51,11 +51,11 @@ Each live characteristic has its Scale, applicable Unit and polarity, required R
 
 A downstream selector can now consume the assigned signature without guessing, but no eligibility verdict, acceptance result, method recommendation, selector outcome, WorkPlan, or dated Work is claimed.
 
-Close by bounded non-use when problem framing is not stable enough for a TaskSignature declaration, when no selector-facing receiving use is current, or when the current question has already become eligibility, acceptance, selection, planning, or performed work. A non-current optional extension remains absent. Report a particular assignment when the evidence establishes adoption of that adequate signature under §5.2. Keep unresolved alternatives as candidates.
+Stop here when the problem still needs framing (C.22.2), there is no current selector-facing use or the later task already has a sufficient assigned signature. If eligibility, acceptance or selection needs a missing signature, construct it first. Report an assignment only on evidence of adoption under §5.2. Keep unresolved alternatives as candidates.
 
 Return to the smallest affected TaskSignature position when its receiving question, exact target, effective ReferenceScheme, ClaimScope, `TaskKind`, task-family reference, characteristic meaning, scale, unit, polarity, reference plane, unknown status, evidence-use relation, freshness condition, or edition changes. Recheck the F.9 endpoint senses, Bridge predicate, bounded-use claim, or reliance result only when that exact dependency changed. Keep the upstream `ProblemCard` and downstream selection history unchanged unless that exact change invalidates them under their own subject patterns.
 
-**Worked local repair.** A machining TaskSignature originally records surface finish as an ordinal visual grade. The named use later adopts measured roughness `Ra` on a ratio scale in micrometres with a named measurement and evidence relation. Repair the affected characteristic head, scale, unit, admitted comparisons, and evidence relation. Keep the machining `TaskKind`, unaffected constraints, scope, and prior Work history. Reopen eligibility, acceptance, or Method-family selection only when its earlier result relied on the replaced finish head; state the new result under the exact downstream predicate with its subject-pattern locator.
+**Changing the finish criterion.** Machining eligibility now turns on the required roughness `Ra` on a ratio scale in micrometres. Replace the ordinal visual grade and revise the scale, unit, comparisons and required evidence. For achievable finish use measurements under relevant conditions or a conversion justified at the required accuracy. A grade alone can span both sides of a roughness limit. Keep the `TaskKind`, unaffected constraints and Work history. Reassess results for this use where the new criterion could matter, under the downstream predicate. Preserve the earlier judgements for their original use.
 
 #### C.22:5.0b - Apparatus proportionality
 
@@ -77,7 +77,7 @@ If no selector-facing receiving use needs a TaskSignature, finish without creati
 * **`ObjectiveProfile`** — objective heads (Scale, applicable Unit and polarity, and ReferencePlane when interpretation or the receiving contract requires it), **admissible order relations** (lexicographic, Pareto), and medoid or median operations where admissible. **Weighted sums across mixed scale types are inadmissible**; ordinal heads use order-only guards. For QD tasks, enumerate quality heads, diversity or descriptor-space heads, and any policy-authorized QD contribution heads; see **DominanceRegime** below. Do not introduce a default QD score. If a scalar or set-scalarization policy is live, cite the governing CAL policy and keep the uses of dominance and telemetry explicit.
 * `RegularityTraits` — method-relevant structure (**convexity, differentiability, separability, monotonicity**) as CHR-typed predicates with guard macros (for example, `ORD_COMPARE_ONLY`, `UNIT_CHECK`, `POLARITY_CHECK`). Include `ConditionClass` such as stiffness or kappa proxies where applicable.
 * **`Constraints`** — explicit hard and soft constraint classes (feasibility predicates; **ResourceEnvelope** and **RiskEnvelope**). **Declare acceptance-gate thresholds in G.4 AcceptanceClauses.** A signature or implementation may reference those clauses for its use; it does not redefine them as Characteristic properties or hidden constants.
-* `ShiftClass` and stationarity — CHR‑typed claims about regime stability (iid | covariate‑shift | concept‑drift | adversarial). When this field is live but unrecovered, its value is `unknown`. The cited acceptance or selector policy governs the consequence; omit the field when the receiving use does not need it.
+* `ShiftClass` and stationarity — CHR‑typed claims about regime stability (iid | covariate‑shift | concept‑drift | adversarial). When this field is live but unrecovered, apply §5.5. The cited acceptance or selector policy governs the consequence; omit the field when the receiving use does not need it.
 * **Evidence and assurance (conditional).** Cite the direct evidence-use, provenance or subject relation that supports the receiving claim. Use **A.2.4** when an episteme's evidence-use or status-use relation needs classification, and **A.10** when evidence, provenance or bounded reliance needs a replayable account. State source edition, currentness, or freshness only to the degree that reliance requires.
 
   Open **B.3** only for a named assurance claim about an exact target claim and receiving use, including when a material-reliance rule requires it, and use only the assurance lanes and fold that its declared policy requires. A TaskSignature by itself requires neither all TA/VA/LA lanes nor a Gamma-fold.
@@ -96,7 +96,7 @@ Select these fields from the receiving use. A QD search constructs and maintains
 * **`EmitterPolicyRef`** — reference to the emitter policy governed by C.19 and applicable to this TaskSignature; **edition id** recorded.
 * **`DominanceRegime`** — `{ParetoOnly | ParetoPlusIllumination}`. **Default = `ParetoOnly`** (illumination remains report‑only telemetry unless CAL explicitly authorises `ParetoPlusIllumination`, policy‑id cited).
 * **`IlluminationSummary`** — a **telemetry summary over `Diversity_P`**; reported by default; excluded from dominance unless a CAL enables `ParetoPlusIllumination` (policy‑id cited).
-* **`IlluminationMap`** *(parity-run)* — parity-run publication is complete when an **IlluminationMap publication** (grid, CVT, or graph per `ArchiveConfig`) records coverage per niche or cell with `DescriptorMapRef` and `DistanceDefRef.edition`. A single-score leaderboard does not satisfy this comparison use; compare under the declared CG-frame.
+* **`IlluminationMap`** *(parity-run)* — for the map part of parity-run publication, check that an **IlluminationMap publication** (grid, CVT, or graph per `ArchiveConfig`) records coverage per niche or cell with `DescriptorMapRef` and `DistanceDefRef.edition`. A single-score leaderboard does not satisfy this comparison use; compare under the declared CG-frame.
 * **`PortfolioMode`** — resolve its values and default under G.5 `CC-G5.23`. `Archive` preserves exploration evidence. It neither activates a QD search nor names the emitted selector result; G.5:4.4e distinguishes retention, source set and outcome.
 * **`Budgeting`** — evaluation, time, and batch **budgets**, including **E/E‑LOG exploration budget** id; units declared (CG‑Spec).
 * **`TelemetryHooks`** — `PathSliceId` only when an E.18 path-slice reference is current, plus **decay and refresh policy ids**, **edition counters**, descriptor-map updates, and **policy-id** updates upon illumination gains.
@@ -160,7 +160,7 @@ One occurrence is identified by the three participants plus its maximal continuo
 
 Two E.17 publications, database rows, cards, or files may present the same edition when they resolve to the same tuple and add no new claim. A `ProblemProfile` may cite the signature and assignment or include the declaration content. Test TaskSignature membership and C.2.1 identity from that content; the assignment relation remains separate.
 
-**Minimality rule.** Include only declaration positions needed to determine eligibility, acceptance, or admissible selection for the named use. Additional traits remain outside Vocabulary until a later use makes them current.
+**Minimality rule.** With the task vocabulary and use fixed, try omitting an optional position. Can you still determine what the receiving decision requires with the available information? If yes, remove that position and test the next on what remains. Recheck combined omissions. An indispensable distinction can be exposed by two possible tasks requiring different answers (§5). This gives no minimum across other vocabularies or encodings.
 
 Values are CHR-typed and tied to the exact measurement, evidence-use, source-use, representation, or scope relation that justifies their use when such a relation is current. Each reliance-bearing field basis names that relation and its subject pattern; generic provenance or support wording is not a replay basis. Unknowns preserve their direct missingness semantics.
 

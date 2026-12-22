@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:7 — Conformance Checklist"
-line_start: 35184
-line_end: 35201
+line_start: 35131
+line_end: 35148
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -30,7 +30,7 @@ keywords:
 - [ ] Neither C.37, an action row, nor the C.37.MP cross-use result is treated as selecting the support configuration, admitting a Method, publishing material, establishing access, capability, authority, Work, or task success.
 - [ ] Every configuration compared is assessed against the same task set and applicable stops, burdens, risks, cross-task effects and evidence qualifications.
 - [ ] Observed pass, observed failure, untested, feature-level insufficiency, missing information, and an unresolved use-bounded row are not substituted for one another.
-- [ ] A sufficient direct route has supported mandatory task coverage, acceptable burden and respected stops; it makes no smallest-or-best claim. A comparative singleton has its declared comparison and selection basis; unresolved comparison preserves candidates, abstention, a split boundary, or a missing priority or test.
+- [ ] A sufficient route covers the mandatory tasks at acceptable burden with the required stops. To prefer one route, justify the comparison and selection. To claim a smallest one, show it is no larger than any eligible sufficient alternative (§4 step 6). Retain unresolved alternatives and missing grounds.
 - [ ] A simple task uses the cheap branch; configuration or recovery testing reuses A.15.8, and non-trivial comparison or selection reuses A.19 rather than copying their kernels.
 - [ ] Project Work, intended-work content and the performing organization remain distinct under A.15.6. Participating Systems and their access, assignment, permission, authority, capability, publication, direct System-use, Work and task-result claims retain their own grounds.
 - [ ] A curated collection has a project or namespace, purpose, current rule, identified membership predicates, edition policy, and return conditions.

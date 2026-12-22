@@ -6,12 +6,12 @@ section_id: "F.15:9"
 section_title: "Static conformance rules for composed material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__011_static-conformance-rules-for-composed-material.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:9 — Static conformance rules for composed material"
-line_start: 137625
-line_end: 137665
+line_start: 137351
+line_end: 137391
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -77,7 +77,7 @@ When an existing NameCard or row supports the same governed value and admitted u
 **SCR-F15-S12 (Actual Bridge before Bridge use).**
 A cited F.9 Bridge has two exact endpoint cells, one exact relation-semantic profile, a currently true kind-defined predicate, and all required dependencies. Its assertion/description episteme and optional Card remain separate.
 
-A separate C.2.1 claim affirms or rejects the proposed use of that Bridge in the stated direction, under the stated correspondence rule and loss tolerance. Use A.10 for ordinary reliance on the claim. Use B.3 when the receiving use needs a named assurance claim.
+For a claimed use of the Bridge identify the direction, correspondence rule and loss tolerance. A C.2.1 suitability claim can be affirmed or denied. Where neither is warranted leave the question open. Use A.10 for ordinary reliance and B.3 for a named assurance claim.
 
 For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the receiver’s decision. Two signed shifts of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
 

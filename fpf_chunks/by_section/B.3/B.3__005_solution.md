@@ -6,12 +6,12 @@ section_id: "B.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:4 — Solution"
-line_start: 47990
-line_end: 48128
+line_start: 47928
+line_end: 48066
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -166,7 +166,7 @@ When Method composition, fallback, selection or family organization matters to t
 
 **Which descendants does a failure rule out?** Find a requirement each must meet and an input on which the parent violates it. Check the actual input and conditions, the observed answer and the source of the required answer. Who chose the test, who produced each answer, who compared them and who used the finding? For instance, a service that copies the running program’s answer into the test can make the comparison pass even at a wrong boundary. A reviewer with that input, the raw answer and the requirement can still detect the error. A list of discrepancies can hide it.
 
-For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, start with a set of parts whose retention from one parent proves failure. Can you change one of those parts without reintroducing an established failure? Add further grounds as you encounter them. With pairwise restrictions, C.40 §4.11.2 shows how to escape all these proofs with the available edits or establish that we cannot. The child still needs grounds for acceptance.
+For a revised method, derive the expected answer again wherever the requirement changed. Establish which parts suffice to preserve the observation (B.1.5.CM §4.1). Exclude a family if every member still violates a requirement, possibly for different reasons. A failed method may still serve as a parent. For two parents, which combinations of retained parts establish a failure? Find an allowed combination that avoids them all. Can permitted edits reach it under the rules for intermediate results? Several parts may need changing together. Include any further grounds as they emerge. For failures inherited from either parent, C.40 §4.11.2 tests escape under its pair restrictions and edit limits, allowing failed intermediates. The child still needs grounds for acceptance.
 
 Use A.22 only when a separately selected organization changes the assurance question; then recover its selection basis and all four identity discriminators. MethodRelationStructure is a local designator for that selected structure, not a universal kind or a required record for every composition claim.
 

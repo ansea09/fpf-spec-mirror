@@ -6,12 +6,12 @@ section_id: "B.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:4 — Solution"
-line_start: 49404
-line_end: 49592
+line_start: 49342
+line_end: 49530
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -162,7 +162,7 @@ If a peer needs to make the same kind of judgement in a different installation, 
 1. Read the claim with its domain and conditions. For a mathematical statement, recover the meanings of its objects and quantifiers.
 2. Work backward from that conclusion through the intermediate claims or constructions it uses. At each needed transition, identify the premises, the operation or inference, and what it establishes. Follow a shared premise wherever the conclusion depends on it; keep jointly needed premises together.
 3. Reconstruct a transition the receiver cannot follow from the source's definitions, rules or worked cases. Obtain the missing explanation or specialist contribution when those do not suffice. A conditional argument can be useful while one premise remains to be established; state that premise and the consequence its failure would have for this use.
-4. If a premise or requested result changes, use B.5.RR to follow the affected reasoning and derive what still follows. Preserve joint prerequisites and sufficient alternatives. Stop at a sufficient argument for the receiving use or a named unsupported transition. An unchanged, adequately supported part can be reused; a full reproof is needed only when the question calls for it.
+4. If a premise or requested result changes, use B.5.RR to follow the affected reasoning and derive what still follows. Preserve joint prerequisites and sufficient alternatives. Stop tracing when the argument suffices or the unsupported transition is located. Develop any missing part still entrusted to you (§4.1). An unchanged, adequately supported part can be reused; a full reproof is needed only when the question calls for it.
 
 For instance, a team expects to recover a drawing because a backup exists. Recovering that conclusion requires the needed data in a readable format and an available way to decode it. If the backup is encrypted and its key is unavailable, the next question concerns access to that key or another copy of the drawing. Repeating the fact that a backup exists leaves that prerequisite unresolved.
 
@@ -172,13 +172,13 @@ Use a source application when its operations and grounds answer the question. Ot
 
 Use the intended application to choose what to learn next. Study the construction deeply enough to perform or change the contribution the work requires. **B.5.TU** develops this application-construction method, including recovery of the needed operations and use of a correct result that answers only part of the receiving question.
 
-To compare theories or ways of using them, ask the same question of each account. Preserve each source's meanings while comparing what is given, what operations are allowed and what answer follows. If the results differ, identify whether the difference comes from the question, assumptions, mathematical structure, inference or proposed physical mechanism. If one account answers a different question, state that complementary use. Choose or change an account for the distinction the receiving work needs.
+For rival answers, ask the same question of each account. Preserve each source's meanings while comparing what is given, what operations are allowed and what answer follows. If the results differ, identify whether the difference comes from the question, assumptions, mathematical structure, inference or proposed physical mechanism. If the questions differ, establish what the answers contribute together or keep them separate. Choose or change an account for the distinction the receiving work needs.
 
-Use C.29 for a proposed mathematical-lens transfer or local candidate choice; domain prediction and intervention claims need their applicable Methods and evidence. **B.5.TC** develops the comparison. Relate both applications to the same claim or establish how their different contributions answer the question together. Distinguish theoretical differences from approximation or execution, and return the use or inquiry that follows.
+Use C.29 for a proposed mathematical-lens transfer or local candidate choice; domain prediction and intervention claims need their applicable Methods and evidence. **B.5.TC** develops the comparison. Where warranted, relate the applications to the same claim or show how their contributions answer the question together. Distinguish theoretical differences from approximation or execution, and return the use or inquiry that follows.
 
 When the correspondence between a formal account and its intended use is the difficulty, recover it through a suitable instance or directly for the required domain. Name the variables and their domains, the given inputs, the assumptions and permitted operations, and the statement the calculation or proof establishes. Relate the decisive quantities and conditions to the intended use. A source's worked case can supply this reconstruction; recover the omitted step if the receiver cannot yet carry it out.
 
-If it remains unclear whether the correspondence preserves the answer you need, try to expose a difference that matters to that use. Look for a formally admissible answer the use excludes, or two situations the representation treats alike that require different answers. If this exposes a mismatch, repair the domain, constraint, quantity or correspondence, or use the existing result for a weaker question that it does answer. A relaxation can remain useful as a bound even when its optimizer cannot be enacted. The worked case below shows both uses.
+If it remains unclear whether the correspondence preserves the answer you need, try to expose a difference that matters to that use. Look for a formally admissible answer the use excludes, or two situations the representation treats alike that require different answers. Could the model instead omit a feasible construction or a better attainable choice? If this exposes a mismatch, repair the domain, constraint, quantity or correspondence, or use the existing result for a weaker question that it does answer. A relaxation can remain useful as a bound even when its optimizer cannot be enacted. The worked case below shows both uses.
 
 For a physical application, connect the mathematical objects and quantities to the phenomenon, measurement and operating conditions. Ask which approximation, omitted interaction, scale or uncertainty could change the conclusion. A rigorous derivation from a model and evidence that the model applies answer different questions.
 
@@ -186,7 +186,7 @@ Use the explanation to test the formulation: does the result answer the intended
 
 #### B.5:4.4 - Settle the question or change the next inquiry
 
-Return the result at its supported scope. Stop when it answers the use. Continue only for a remaining question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
+Return the result at its supported scope. Carry out any commissioned work still due (§4.1). Choose further inquiry only for a question whose possible answers could change understanding or action and whose investigation is worthwhile under the available conditions. Account for the effort of learning, obtaining, explaining, checking and maintaining the result as well as calculation cost.
 
 When the result exposes a limitation, identify what must change:
 

@@ -6,12 +6,12 @@ section_id: "A.16.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:5 — Archetypal Grounding"
-line_start: 37190
-line_end: 37196
+line_start: 37137
+line_end: 37143
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,7 +39,7 @@ keywords:
 ### A.16.1:5 - Archetypal Grounding
 A cue pack says "there is a preserve-worthy cue nucleus here" without falsely claiming that a later route or endpoint form already exists.
 
-**System case.** A console alert with traces and tension indicators may be worth preserving as a cue pack before there are grounds to publish route selection, gate logic, or work execution.
+**System case.** After a restart, the same system first times out and then responds. Keep both observations and their times. A record of failures alone could hide the successful request. That success alone cannot establish service recovery (§13.1).
 
-**Episteme case.** A researcher's stabilized discrepancy cue from bodily observation or inspection of a trace with exemplars and contrasts can be published as a cue pack before it becomes a routed cue set, an abductive prompt, or an anomaly statement.
+**Episteme case.** A summary can lose both observations and explanations. Preserve the contrasting passages. Which observations limited the diagnosis and which rivals disappeared (A.16.0 §14)? Deciding who omitted them needs other evidence.
 

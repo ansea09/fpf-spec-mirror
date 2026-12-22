@@ -6,12 +6,12 @@ section_id: "D.3:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__008_archetypal-grounding-worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5 — Archetypal Grounding (Worked Slices)"
-line_start: 102046
-line_end: 102076
+line_start: 101828
+line_end: 101858
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,13 +45,13 @@ keywords:
 ```text
 Case: whether to accept the named consulting plan
 Scope: the proposed consulting work and the intended deployment it would enable
-Side A: the client receives more effective engineering advice; affected entity: client project;
+Side A: the design could help the client project locate more of the intended population
         value frame: client delivery edition 3;
-        consequence and horizon: near-term performance benefit during design.
-Side B: the proposed capability increases foreseeable harm to monitored people;
+        consequence and horizon: greater reach during operation under the proposed design.
+Side B: the same capability risks disclosing the whereabouts of people who need protection
         affected entity: the named affected population; value frame: project ethics edition 2;
-        consequence and horizon: rights and safety harm over service life.
-Tension: performing the plan would advance Side A by enabling the harm named in Side B.
+        consequence and horizon: risk to rights and safety over the service life.
+Tension: wider coverage helps the client find people and can expose them to others. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
 Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
 ```
 

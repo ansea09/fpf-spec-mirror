@@ -6,12 +6,12 @@ section_id: "E.9:4"
 section_title: "Solution — state the decision before distributing it"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__006_solution-state-the-decision-before-distributing-it.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:4 — Solution — state the decision before distributing it"
-line_start: 109608
-line_end: 109768
+line_start: 109360
+line_end: 109520
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -40,7 +40,7 @@ keywords:
 
 Recover what the receiving practice commissioned. Who will use the comparison, what differences matter to them, and who holds any choice still to be made? The governing terms may give that choice to a group acting together. Where the choice concerns several wholes, identify the relevant parts of each and the connections on which the result depends. Where it concerns alternative models, identify what their differences allow the practitioner to decide about the same subject. A decision about how to describe an architecture can contribute to a decision about that architecture. State that contribution and what the architect still needs to settle.
 
-Present the `Decision` first in plain language. Before introducing the DRR schema, a Method or Work account, or a catalogue of alternatives, let the reader recover the following:
+Lead with the `Decision` in terms the people who must use it understand. Include their notation when it makes the choice clear. Before introducing the DRR schema, a Method or Work account, or a catalogue of alternatives, let the reader recover the following:
 
 1. the working FPF problem and why it matters now;
 2. the selected answer stated positively;
@@ -86,7 +86,7 @@ A nontrivial DRR must also make the following parts of the decision available fo
 
 | Decision-inspection content block | What must be recoverable by value | Usual location in the DRR |
 |---|---|---|
-| **Exact decision grounds and governing inheritance** | The exact source documents, accepted architecture and audit records, and inherited decisions that govern this choice, plus any uncertainty those grounds leave open. | Header or `Decision grounds used`, with the Problem frame or Rationale carrying the decision-relevant source use. |
+| **Exact decision grounds and governing inheritance** | The exact source documents, accepted architecture and audit records, and inherited decisions that govern this choice, plus any uncertainty those grounds leave open. | Problem frame and Rationale. A header or `Decision grounds used` section can collect shared grounds. |
 | **Purpose, utility, and scenario grounding** | Intended FPF use-value, first-minute working situation, minimum scenario/anti-case grounding, and compact utility/fitness reading. | Problem frame. |
 | **Decision-relevant alternatives and current disposition** | The alternatives needed to explain the selected answer, a live boundary, or a reopen condition, with their current disposition. Discussion history and harmless options stay outside the current DRR; retain them in a separate historical source only when a named later use needs that history. | Decision and Rationale. |
 | **Content-distribution and outside-boundary map** | For each consequential part of the answer, state what each selected locus must say, which related loci stay unchanged and what must agree across them. For a selected pattern, name the first subject kind and the action to explain. Use a consistent, compact account of exclusions and non-obligations to guide distribution. Do not paste it into the pattern Solution as negative doctrine or leave its distinctions for a later wording repair. Ordinary `use/apply this pattern` remains valid shorthand. In the distribution map, state the concrete claim, relation, boundary, or practitioner action that would change. Repeated content-family and reference catalogues, README/ToC/E.11 navigation, current development's package-boundary, split/defer, and architecture-placement correspondence, and phrase-level boilerplate around simple claims stay in DRR, architecture documents, handoff, relation rows, README, ToC, `E.11`, or one compact local locus instead of the Solution. Publish use-changing architectural reasons under `E.8:4.2.3`. When proposed wording still needs precision restoration, name the pattern that supplies it: `E.10`, `E.10.ARCH`, `F.18`, `F.19`, or another governing pattern. Classify each named related locus now. Phrases such as `most likely` / `may need` / `if later touched` leave its disposition undecided. | Decision. |
@@ -106,7 +106,7 @@ These blocks supply the content of the decision. Four headings cannot tell a lat
 
 For a coordinated change, settle the common answer in the DRR before drafting. Each author can then express that answer at the selected locus without having to decide it again.
 
-When a decision connects several selected loci or mutually dependent edits to patterns and non-pattern FPF kind-reference pairs, its DRR **MAY** include more than the minimum kernel. It can state obligations at each locus, the choice between a new and an existing pattern, how impacts or non-goals map across the selected loci, coverage or agreement across them, and whether overlapping changes converge. A provisional account of the decision rule can hold the full bounded answer until its enduring content is distributed in Core.
+When a decision connects several selected loci or mutually dependent edits to patterns and non-pattern FPF kind-reference pairs, its DRR **MAY** include more than the minimum kernel. The extra sections are optional. The decision must still locate each required contribution (§4). It can bring together the choice between a new and an existing pattern, how impacts or non-goals map across the selected loci, coverage or agreement across them, and whether overlapping changes converge. A provisional account of the decision rule can hold the full bounded answer until its enduring content is distributed in Core.
 
 These additions leave the DRR's kind unchanged. It conforms only while it records what FPF should say and why, what is excluded, how the selected loci are affected, and what improves in practice or authoring. A record with richer coordination content **MUST NOT** become a campaign plan, process script, baton carrier, packet checklist, staging log, or other development-process brief.
 
@@ -158,7 +158,7 @@ CampaignProblemSolutionUnfoldingCheck:
   refreshOrReopenTrigger:
 ```
 
-After host drafting, identify any enduring selected content that remains available only in the DRR. Move it into the selected pattern body, unfolding block, README seed, E.11 expansion or concrete relation locus so that the public reader can obtain and use the solution.
+After drafting, recover the grounds and operations a reader needs from the publication alone. Identify any that remain only in the DRR. Move it into the selected pattern body, unfolding block, README seed, E.11 expansion or concrete relation locus so that the public reader can obtain and use the solution.
 
 To preserve **P-2 Didactic Primacy** without duplicating meta-text, realization work using a separately accepted selected answer should distill stable Rationale, Consequences, SoTA-Echoing, Grounding, and other valid convergence content into the selected informative pattern loci under E.8. The DRR episteme remains external provenance; it is not itself landed or transformed into Core.
 
@@ -193,7 +193,7 @@ When the evidence reveals several questions inside the original commission, dist
 
 Before another author relies on the selected answer, resolve each premise that can change its selected obligation, or bound the result so that the remaining uncertainty does not defeat that obligation. If neither is possible, state where the decision must stop. Use the four kernel components and the applicable inspection content in §4.1 to inspect that closure. Material already recoverable in the account need not be copied into another answer column. A source pointer without the needed substantive contribution is not recoverable decision content.
 
-Keep this difference visible in the writing. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. Conversely, a settled decision to stop such rows and request their interpretation can be supported even while their dates remain unknown. What remains open must be compared with the decision being made.
+Keep this difference visible in the writing. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. Conversely, a settled decision to stop rows with unresolved interpretations that affect the required result and seek clarification can be supported even while their dates remain unknown. What remains open must be compared with the decision being made.
 
 The record carries the resulting problem, selection, reasons and consequences, not every discarded worksheet or the chronology of deciding. Retain a working expression when a later use needs its reasoning or recoverability; otherwise carry its useful result and source return into the decision.
 

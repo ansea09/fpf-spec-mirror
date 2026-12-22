@@ -6,12 +6,12 @@ section_id: "C.16.Q:7"
 section_title: "Conformance Checklist (CC-C16Q)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__009_conformance-checklist-cc-c16q.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:7 — Conformance Checklist (CC-C16Q)"
-line_start: 64283
-line_end: 64325
+line_start: 64180
+line_end: 64222
 dependencies:
   - "A.10"
   - "A.16"
@@ -41,7 +41,7 @@ keywords:
 
 ### C.16.Q:7 - Conformance Checklist (CC-C16Q)
 
-Apply the following conditions to the branch used. A known endpoint follows its own form. Requirements for ascription fields and records apply when the transitional form is used; the semantic distinctions remain relevant wherever they change the claim.
+Apply the conditions to the branch used. An ordinary explanation can finish the repair. A known endpoint follows its own form. Ascription fields apply only to the transitional form.
 
 1. **CC-C16Q-1 - Explicit endpoint classification and explicit sense.**
    Every repaired claim makes its subject, intended sense and governing conditions recoverable. Use a known endpoint directly. A transitional `qualityTermAscription(...)` has an explicit `QualitySense` and endpoint classification; an adequate ordinary explanation needs no additional record.
@@ -64,7 +64,7 @@ Apply the following conditions to the branch used. A known endpoint follows its 
 10. **CC-C16Q-10 - QD default.**
     When *quality* denotes the selector's Q head, use `QS.UseValue` unless an explicit interpretation applies. Identify the bearer of a claim about the quality of an input, a search procedure or its record.
 11. **CC-C16Q-11 - Engineering family discipline.**
-    Engineering `-ility` uses resolve to one explicit `U.Characteristic` or one explicit `Bundle`, preferably a `Q-Bundle` when composite; they do not remain free-floating adjectives.
+    Resolve engineering `-ility` terms to a `U.Characteristic` or `Bundle`. For composite engineering claims check the joint requirements (§4.5).
 12. **CC-C16Q-12 - Functional separation.**
     Function or capability claims remain distinct from quality-family claims.
 13. **CC-C16Q-13 - Bridge accountability.**

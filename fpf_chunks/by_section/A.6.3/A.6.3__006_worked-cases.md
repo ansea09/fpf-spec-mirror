@@ -6,12 +6,12 @@ section_id: "A.6.3:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__006_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:5 — Worked cases"
-line_start: 19855
-line_end: 19888
+line_start: 19821
+line_end: 19854
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -46,7 +46,7 @@ Query Q constructs Y from source X while preserving the same system and making o
 
 #### A.6.3:5.4 - Normalized publication card
 
-X and Y are separately identified epistemes about morphism f. Y reorders claims and normalizes names without changing their interpretation. `NormalizeTechCard : X -> Y` is a direct viewing. For a repeat claim under the same scheme and normalization rules, identify the next normalization arrow `n_Y : Y -> Z`; establish `Z = Y` under C.2.1 and `compose(n_Y, NormalizeTechCard) ≃ NormalizeTechCard` under the substrate's declared arrow equivalence, with a fixture or proof.
+X and Y are separately identified epistemes about morphism f. Y reorders claims and normalizes names without changing their interpretation. `NormalizeTechCard : X -> Y` is a direct viewing. For a repeat claim under the same scheme and normalization rules, identify the next normalization arrow `n_Y : Y -> Z`; establish `Z = Y` under C.2.1 and `compose(n_Y, NormalizeTechCard) ≃ NormalizeTechCard` under the substrate's declared arrow equivalence, for those arrows. Extending the conclusion to a family requires grounds covering it.
 
 A later publication occurrence makes Y available through a TechCard form. Y is called `U.View` only if it conforms to the publication viewpoint; the form and carrier remain separate.
 
@@ -56,7 +56,7 @@ Requirements episteme R and design episteme D concern system S. Realization rela
 
 Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
 
-**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair when we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
 
 Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
 

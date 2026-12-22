@@ -6,12 +6,12 @@ section_id: "B.1.6:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__011_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:7 — Conformance Checklist"
-line_start: 46377
-line_end: 46389
+line_start: 46315
+line_end: 46327
 dependencies:
   - "A.1"
   - "A.10"
@@ -35,6 +35,7 @@ dependencies:
   - "C.27"
   - "C.29"
   - "E.17"
+  - "E.24.PUB"
   - "G.11"
   - "G.6"
 keywords:
@@ -51,5 +52,5 @@ keywords:
 | CC-B1.6-5 | A design explains input selection and the warranted output for the requested class. A claimed application supplies its typed aggregation result and grounds. When a claim-bearing result episteme is needed, its claim content, EntityOfConcern and effective ReferenceScheme are identified through C.2.1. The resource value, claim content, episteme and expression remain distinct. |
 | CC-B1.6-6 | Sources and derivations needed for the result are recoverable. Any required A.10/G.6 provenance account or G.11 currentness result remains separate from the measurement and aggregation results. |
 | CC-B1.6-7 | Planned values and A.15.5 resource readiness are not presented as measured performed-work aggregation. |
-| CC-B1.6-9 | Any yield, efficiency, comparison, assurance, transformation, whole-reidentification or decision claim names its applicable subject pattern. |
+| CC-B1.6-9 | Any yield, efficiency, comparison, assurance, transformation, whole-reidentification or decision claim requires the applicable rule and grounds. Keep the further claim open where these are missing. |
 

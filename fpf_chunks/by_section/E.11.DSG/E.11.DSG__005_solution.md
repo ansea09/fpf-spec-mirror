@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 116847
-line_end: 117025
+line_start: 116602
+line_end: 116780
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -55,7 +55,7 @@ Establish publication, availability, currentness and maintenance only to the ext
 
 ##### E.11.DSG:4.1.1 - Explain the architecture and its reasons at this level
 
-Explain the working problems served by the whole, the contributions of its constituents and the connections that make their use coherent. State the shared assumptions, combination conditions and limitations that are not recoverable from one constituent alone. Include the alternatives and tradeoffs that help a reader choose or adapt the arrangement, the source synthesis and SoTA grounds behind it, and representative cases in which a whole condition changes the next action.
+Explain the working problems served by the whole, the contributions of its constituents and the connections that make their use coherent. State shared assumptions, combination conditions and limitations that are not recoverable from one constituent alone. Give the synthesis of sources and SoTA grounds for this arrangement, including alternatives and tradeoffs that help readers choose or adapt it. Where a condition on the whole changes the next action, show how. Use a case if it helps the reader make that judgement.
 
 Use the substantive questions in E.11.PFP:4.7 for a framework account; for a different whole retain the questions that its promised use needs. A short entry and exact constituent returns can spare a familiar reader repetition, but a locator does not supply an unwritten shared explanation.
 
@@ -73,7 +73,7 @@ Publish the architectural decisions realized by this language and the reasons ne
 
 Keep chronology, superseded decisions, review correspondence and release logs in the corresponding project's documentation. E.9 develops and records a substantive decision; a decision record is not historical by its kind. The public account retains the operative choice and its useful grounds.
 
-An explanation of an already described Method can remain in its pattern or the architectural reference of the whole it explains. A separate course or Guide serves a learning purpose; it is not a substitute for the language's own explanation.
+An existing Method may be explained in its pattern or in the Reference of the whole it serves. If readers need several Methods together, show what each contributes to the decision, how to choose a sufficient combination and where one needs another’s result. Keep that reasoning available when a course also teaches the choice.
 
 ##### E.11.DSG:4.1.2 - Make current decisions understandable and revisable
 
@@ -94,7 +94,7 @@ Section titles should name the architectural issue or choice; E.11.PFP:4.7 suppl
 
 A decision can define the architecture of this published language without imposing a universal rule on all disciplines or frameworks. State any normative requirement with its actual scope and return to its governing pattern. Conversely, an explanatory form does not make the language's declared composition an optional opinion. Claims about the discipline still need their C.20 grounds; publishing a decision does not create those subject-side relations.
 
-Architectural patterns can contribute to this account or organize its explanation when they belong to the explained language and supply a result its users need. Develop a missing reusable construction as a complete E.8 pattern in Core, the relevant DPF or the Suite according to its subject.
+An architectural pattern can supply a result the reader needs. Under E.4.CM §4.5, complete an existing account where it already explains the construction. Give a separately useful recurring Method its own E.8 pattern in Core, a DPF or the Suite according to its subject.
 
 An architectural-reference publication may carry that pattern if its full body, identity, reader use, entry and authoritative source remain explicit under E.11.PFP. Otherwise return to its existing full body.
 
@@ -138,7 +138,7 @@ Add a DPF product series' or edition's state, field promise, detailed locator, a
 
 State a boundary shared by the entries once at Reference or section level. Do not repeat empty fields or turn ordinary architectural decisions into pattern-index entries. Use section addresses for the account. If the publication also carries declared E.8 patterns, retain their distinct entries and full bodies under E.11.PFP.
 
-Frame each entry around a real working question and the decision or action the reader needs next. Let the answer branch, overlap, or offer several justified stopping points when the situation warrants them; do not force a false linear procedure. Keep the action-changing answer in the entry and return to detailed sources and explanations already provided in the account or its constituents instead of repeating them.
+**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. Which choice must they make first? Can they tell how and why from that entry? If the entry gives a decision without its grounds, restore the reasoning. A case can supply it. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
 
 At Reference level, state whose information need is served, how the publication is presented and made available, how readers return to its sources, and where later review or retirement is decided. Future revision or continued availability requires a separate commitment.
 
@@ -156,7 +156,7 @@ Keep an established SectionRef when only the heading title changes. When moving 
 
 Update maintained links to the current section. Preserve former returns in each access route that claims that continuity; do not reuse a former address for another answer or place a migration history in practitioner prose.
 
-A new answer receives an unused address. Preserve returns to saved heading fragments using facilities permitted by the selected publication form.
+Give a new answer an unused address even when inserting it before an established one. Where renumbering is unavoidable, qualify the paths by edition and distinguish returns to earlier answers. Preserve saved heading fragments through facilities of the chosen publication form.
 
 For Markdown, follow E.8:4.1.1 and update maintained links to the corresponding native heading. Resolution of a carrier fragment does not establish that another access route can resolve the former SectionRef. If a route cannot preserve a return, identify the replacement and the affected reliance before claiming continuity.
 
@@ -182,13 +182,13 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 
 #### E.11.DSG:4.4 - Test sufficiency and each item's necessity
 
-Start from the result and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
+What must the reader be able to decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
 
-To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination.
+To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. For a shorter entry, start again with the practitioner’s question, including a changed condition where adaptation matters. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 
-Call the combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim the **smallest** combination, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices.
+Call the combination **minimal under inclusion** if no proper subset suffices. Single deletions settle that question when sufficiency is monotone under adding eligible items. Then any sufficient proper subset would fit inside a sufficient set obtained by deleting just one item. Otherwise a smaller subset may work even though every single deletion fails. An engagement can accept either a trio or a solo and decline a duo. To claim the **smallest** combination, give the size criterion and establish that no smaller in-scope combination, including an alternative outside this set, suffices.
 
-Return the strongest supported conclusion. Established sufficiency remains usable when item necessity or minimal size is unestablished; when sufficiency itself remains open, name the missing premise and qualify the combination accordingly.
+Return the strongest supported conclusion. Keep a sufficient combination while its minimality is open. When sufficiency itself remains open, name the missing premise. For a Reference compare the effort of locating, understanding and applying the answer, including any extra retrieval caused by shortening it. A shorter entry can make consultation more costly.
 
 Distinguish resources included together from alternatives retained for later choice. When justified all-member inclusion needs a selector-facing `JointUseSet` declaration, use `G.5-6 DeclareSetResult` with the identified members, named use and current inclusion basis. The resources retain their own kinds; this declaration does not perform their selection.
 
@@ -196,7 +196,7 @@ Distinguish resources included together from alternatives retained for later cho
 
 The architectural reference supplies the current account of the explained whole, with exact returns to inherited explanations. For a Suite it distinguishes constituent DPFs from the external frameworks that a question happens to use. It also identifies the supplying edition, Method or result whenever that difference can change the answer. A reproducible comparison may pin an assembly and constituent-edition selection; ordinary current use needs a reliable current return, not a history of editorial decisions.
 
-When a supplying DPF changes, compare the contribution consumed by the answer. Refresh the answer if the Method, conditions, result, evidence, applicability or availability changed materially. A new layout need not change the answer; a stable URL does not prove stable content. Use E.4.PFIP for preservation across reconstructed publications and E.4.PFR for a genuine edition dependency or compatibility claim.
+When any supplying account, including Core, changes, compare the contribution used by the answer. Follow a correction in a worked application back to the advice in the entry. Under what other conditions could that advice fail? Refresh the answer if the Method, conditions, result, evidence, applicability or availability changed materially. A new layout need not change the answer; a stable URL does not prove stable content. Use E.4.PFIP for preservation across reconstructed publications and E.4.PFR for a genuine edition dependency or compatibility claim.
 
 When a DPF moves or a former pattern is divided, return to the full current Methods that supply the required results. Preserve a distinct result only where its explanation still exists. A list of successor titles, an empty redirect pattern or an old locator cannot stand in for lost content. Update maintained links and test their destinations and complete returned sections in the selected publication form.
 

@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:10 — Rationale"
-line_start: 122885
-line_end: 122895
+line_start: 122600
+line_end: 122610
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,7 +44,7 @@ keywords:
 This pattern leaves the architecture of views, faces, carriers, epistemes, and downstream decision texts to their respective methods.
 It addresses a smaller problem. A publication unit can mislead even when each sentence appears acceptable on its own.
 
-`A.6.P`, `A.7`, `E.10`, and `F.18` already keep kinds, distinctions, and naming precise. `C.2.1` already identifies the entity participant of one claim-bearing episteme. This pattern adds a discipline for the bounded publication unit: choose the least-cost suitable architecture for that unit, make its primary subject or section-level subjects and moves visible, and keep downstream use and outside work explicit. It borrows `EntityOfConcern` only through the conditional projection in 4.1.b and does not extend that ontology.
+`A.6.P`, `A.7`, `E.10`, and `F.18` already keep kinds, distinctions, and naming precise. `C.2.1` already identifies the entity participant of one claim-bearing episteme. This pattern adds a discipline for the bounded publication unit: choose a suitable architecture at justified cost for that unit, make its primary subject or section-level subjects and moves visible, and keep downstream use and outside work explicit. It borrows `EntityOfConcern` only through the conditional projection in 4.1.b and does not extend that ontology.
 
 The pattern also draws on `E.14` and `E.19`.
 Recognition comes first through a manager-usable entry block and one ordinary natural-language declaration; the six prompts remain an optional diagnostic.

@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 88815
-line_end: 88889
+line_start: 88584
+line_end: 88658
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -44,9 +44,9 @@ When both changed and the receiving decision needs their separate contributions,
 | A | Prior | Prior | The earlier usable answer and its limits. |
 | B | Added or revised | Prior | B against A: the content difference in the prior form. |
 | C | Same revised content as B | Proposed | C against B: the form difference at the revised content. |
-| D, conditional | Prior | Proposed | Complete the crossed comparison if content/form interaction or transfer of the form effect across contents matters. |
+| D, conditional | Prior | Proposed | D against A isolates form at the prior content. C against D isolates content in the proposed form. |
 
-The three-variant arrangement gives two local contrasts. It does not identify an interaction. Four cells make that question inspectable but supply neither replication nor causal identification by themselves.
+A, B and C give two local contrasts. If B is unavailable, try A, D and C. For interaction compare the two form differences, C against B and D against A, on the same scale. Four cells alone supply neither replication nor causal identification.
 
 If a cell cannot be constructed without changing another load-bearing feature, say so. A bundle comparison may still support a local choice. Do not describe it as an isolated content or form result.
 
@@ -62,13 +62,13 @@ Ask the reader to do the work on which the comparison turns, through the explana
 
 When the question is how much selected structure the reader can extract, use [`C.2.8 ExtractableStructuralInformation`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover). Identify the expressed account, the expression being tested and the reader, with selected relations, correctness criterion, prior knowledge, operations, help, access and budget qualified for this comparison. A qualitative account of recovered and missing relations often suffices. A number needs a declared structural scale and fixed units or denominator, not counts of words or arrows.
 
-Keep a design estimate separate from an actual recovery observation or a mapped formal estimate. A response establishes what was returned in that trial. Attribute recovery or application to the reader when their observed work and the help available support that inference. A correct answer of unknown origin can still serve its intended use while authorship stays open. One response cannot establish maximum performance or reliability across a population.
+Keep a design estimate separate from an actual recovery observation or a mapped formal estimate. A response establishes what was returned in that trial. Attribute recovery or application to the reader when their observed work and the help available support that inference. A correct answer of unknown origin can still serve its intended use while authorship stays open. One response reaching a proven upper bound establishes attainability of that maximum. To estimate reliability across a population, justify how the observations represent it.
 
 Before interpreting a correct answer, reconstruct what each reader received. The text, prompt, examples, available tools or another participant may already have chosen the unit of comparison, the rule for matching two entries, or the action to take. Credit the reader with the choice they made. Following a supplied rule can be exactly the intended use.
 
 A stronger claim may be that the reader can turn a general method into a rule for work in a discipline. Give the reader the general method and material from that discipline. Leave the consequential modeling choices open. Ask them to construct and justify a rule that another practitioner could apply. Where plausible rules remain and their difference matters, use a change that distinguishes them. A justified construction can already cover the variations in the commission. A request for an actual trial also requires its execution. An illustration of the principle or a fresh set of numbers for an already specified calculation provides different evidence. B.5.MR:4.3 explains how to test a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
 
-If the comparison also concerns selecting the general approach, begin a later trial with the recipient’s request in an unfamiliar field. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
+If the comparison also concerns selecting the general approach, start a later trial with a new request in the relevant practice. Use an unfamiliar field when the claim includes that transfer. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
 
 A missing basis leaves the affected conclusion open. A result under changed conditions can support that use within the conditions examined.
 

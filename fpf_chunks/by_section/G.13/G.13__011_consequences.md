@@ -6,12 +6,12 @@ section_id: "G.13:10"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__011_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:10 — Consequences"
-line_start: 147888
-line_end: 147894
+line_start: 147619
+line_end: 147625
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"
@@ -46,7 +47,7 @@ keywords:
 
 ### G.13:10 - Consequences
 
-* **Changes become locatable.** External source changes produce typed RSCR causes with scope and payload pins for reconsidering dependent uses.
+* **Changes become locatable.** Monitored or notifiable source and transformation changes produce typed RSCR causes with scope and payload pins for reconsidering dependent uses.
 * **External material supports construction.** External claims and features can support SoTA synthesis, candidate exploration and audit with their source basis recoverable.
 * **Recoverable source meaning.** Source and mapper cards, with their edition pins, help keep a provider, tool or format from changing how the result is interpreted.
 * **Cross‑tradition reuse becomes auditable.** The alignment exposes the relation used across planes or contexts and its receiving-use grounds. An independently applicable flow crossing or gate retains its required visibility anchors.

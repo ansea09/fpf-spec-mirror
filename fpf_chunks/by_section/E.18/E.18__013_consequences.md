@@ -6,12 +6,12 @@ section_id: "E.18:10"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__013_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:10 — Consequences"
-line_start: 123606
-line_end: 123620
+line_start: 123321
+line_end: 123335
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -43,7 +43,7 @@ keywords:
 
 1. **Universality with discipline:** resolved subject relations and explicit gates keep actual participation distinct from work and method order and make cross-domain flows (ML, supply-chain, TAMP and MPC, scientific work structures) analyzable and auditable under the same rules.
 2. **Comparability and replayability:** an adequate common basis, normalization when required, and edition-pinned comparison rules support declared return semantics and replay without covert scalarization.
-3. **Locality of change:** actual dependency closure identifies all affected PathSlices while leaving independent uses intact; large selected structures remain stable under frequent edition bumps.
+3. **Locality of change:** actual dependency closure identifies all affected PathSlices while leaving independent uses intact; a selected structure persists through edition changes only while its constituting participants, relations, resolutions and other identity conditions hold.
 4. **Clean work-entry boundary:** When a design-run-tag claim and applicable profile rule are current, a `LaunchGate` may consume the corresponding identified check result. The gate never establishes actual launch values. Those values obtain only through direct relations or A.6.1 application bindings involving one later Work occurrence; acceptance claims and telemetry records remain separate epistemes or relations that may designate that occurrence.
 5. **Assurance visibility:** When publication or reuse is current, MVPK can make the exact profile application, gate-decision result, optional audit record, and any sufficient reuse witness locally checkable without making them mandatory for an ordinary local structure use.
 

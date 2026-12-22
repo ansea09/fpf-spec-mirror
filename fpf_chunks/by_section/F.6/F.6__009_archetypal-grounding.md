@@ -6,12 +6,12 @@ section_id: "F.6:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:7 — Archetypal Grounding"
-line_start: 134144
-line_end: 134200
+line_start: 133870
+line_end: 133926
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -74,7 +74,7 @@ Separately, the inspection Work enacts `TurbineInspection@Maintenance-2026` as i
 
 Commission A’s request asks Alice to compare two pump alternatives; Commission B's request asks her to review a budget. The available correspondence identifies Alice's undertaking of A's request, and the execution and return facts show her comparison of those alternatives answering that same request. Following the required contribution through those facts establishes the link from `ReviewWork-A` to assignment A. The budget review has its own history and pairing; the shared holder and interval establish neither crossed pairing.
 
-If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. The same is true if both requests ask the same question and the history does not distinguish which appointment the action fulfilled. The readable projection “Alice is reviewer” selects neither assignment.
+If the available facts say only that Alice performed review Work while both appointments covered the interval, the attribution remains unresolved. This also holds when both requests ask the same question and the history does not distinguish which appointment or appointments the action fulfilled. Both links may hold if the work meets both commissions under the respective assignments. The readable projection “Alice is reviewer” selects neither assignment.
 
 #### F.6:7.3 - Reviewer and Review Report
 
@@ -92,11 +92,11 @@ A safety engineer or tool System can separately hold a covering safety-analysis 
 
 An access directory says Alice has `DB-Admin`. That entry describes an access or policy relation under its own scheme; the entry alone does not establish an `ApproverSystemRole` assignment.
 
-`ApprovalCommissionAssignment` is a declared species. It declares three participant positions: holder, local approver kind, and `ApprovalScopeSlot`. Its rule applies to admitted release scopes and says that the fixed holder is commissioned to supply approval within the identified scope; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ApprovalAssignment-481` is its occurrence for Alice and the current release scope. If it covers `ApprovalWork-481` and the case identifies it as the assignment under which Alice performed that Work, the attribution is grounded. The directory entry may support a separate authorization claim but cannot substitute for the assignment or its link to the Work.
+`ApprovalCommissionAssignment` is a declared species. It declares three participant positions: holder, local approver kind, and `ApprovalScopeSlot`. Its rule applies to admitted release scopes and says that the fixed holder is commissioned to supply approval within the identified scope; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ApprovalAssignment-481` is its occurrence for Alice and the current release scope. If A.15.1 admits `ApprovalWork-481`, Alice meets the A.13 conditions for this action through `ApprovalAssignment-481`, the assignment covers the Work and the case identifies it as the assignment under which Alice performed that Work, the attribution is grounded. The directory entry may support a separate authorization claim but cannot substitute for the assignment or its link to the Work.
 
 #### F.6:7.6 - Distributed Performers and Child Work
 
-A.13 first recovers `ReviewTeam-9` and `Alice` as the two exact actual performers through `TeamReviewAssignment-9` and `MemberReviewAssignment-A9`, and A.15.1 independently admits `JointReviewWork-9`. Because this example expressly represents assignment-bound attribution for each performer, F.6 afterward establishes one relation for each Work-assignment pair through those same assignments. Neither assignment identifies or stands for the other performer.
+For `JointReviewWork-9`, A.13 establishes the actual contributions of `ReviewTeam-9` and `Alice` through `TeamReviewAssignment-9` and `MemberReviewAssignment-A9` respectively. A.15.1 independently admits the joint Work. Both assignments here cover the entire joint review. The team undertook to form the joint judgement. Alice undertook to check findings in that review. The team's comparison uses her submitted check to reach its judgement. These facts link both contributions to the joint Work under their respective assignments. If her assignment covers only her check, test that child attribution separately. The team’s use of her result does not extend her appointment.
 
 If `AliceFindingCheckWork-9` is separately admitted as child Work after its own A.13/A.15.1 basis passes, the child attribution uses its own covering assignment and F.6 link. To explain how the joint review reached its judgement, follow the finding into the team’s comparison and decision. If Alice instead sent the same finding to a different commission, the attribution to her assignment could still be sound. Evidence of what the team used distinguishes those histories. A request only for the name of the reviewer on the finding can finish with Alice.
 

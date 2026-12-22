@@ -6,12 +6,12 @@ section_id: "E.24.PUB:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:5 — Archetypal Grounding"
-line_start: 130762
-line_end: 130807
+line_start: 130486
+line_end: 130531
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -46,7 +46,7 @@ One publication occurrence makes edition 4 of the card episteme available throug
 
 Changing the PDF filename changes neither E nor necessarily C. Correcting a measured clearance changes the claim content and therefore E; a later-edition claim also needs C.2.1:4.5 continuity.
 
-Replacing the layout changes F. If this changes X and the availability conditions hold for the new X, the resulting publication is a different occurrence. Broader availability of E can continue. Making the same E available to a supplier for quotation creates another exact publication because A or U changes.
+Rearranging the page within the same rules leaves F intact. Changing a layout rule changes F. If this changes X and the availability conditions hold for the new X, the resulting publication is a different occurrence. Broader availability of E can continue. Making the same E available to a supplier for quotation creates another exact publication because A or U changes.
 
 #### E.24.PUB:5.2 - Architecture diagram
 

@@ -6,12 +6,12 @@ section_id: "A.6.M:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 25628
-line_end: 25641
+line_start: 25594
+line_end: 25607
 dependencies:
   - "A.10"
   - "A.20"
@@ -49,8 +49,8 @@ keywords:
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | `BoxIsModule` | A diagram box, package, or file boundary is treated as a module or as proof that a module relation obtains. | Recover the two holons, claim content, boundary, and interface specification; interpret the box under the diagram’s conventions and assess any claim-bearing content. Use a direct relation occurrence only after its governing predicate obtains. |
-| `SignatureAsInterface` | A signature declaration is treated as implemented compatibility. | Keep signature under A.6.0 and add interface-specification fields only when interface compatibility is being claimed. |
-| `PortAsProof` | Matching port or endpoint names are treated as integration proof. | Recover slot specs, protocol or schema, semantic conditions, and evidence, conformance, source relation, or reliance relation named by value. |
+| `SignatureAsInterface` | A signature declaration is treated as implemented compatibility. | Apply A.6.0 to the signature. Check implementation against the applicable interface conditions (§4.2). |
+| `PortAsProof` | Matching port or endpoint names are treated as integration proof. | Recover the declared positions (§4.2), protocol or schema and semantic conditions. Establish the conformance, evidence, source or reliance claim in use. |
 | `FunctionalLinkAsInterface` | A functional relation is treated as module boundary. | Keep `VP.Functional` and add correspondence or allocation only when module allocation or correspondence is being claimed. |
 | `OpenByPublicationOnly` | Published interface text is treated as open architecture. | Add substitution policy, conformance expectations, change policy, source or evidence relation, and data or access constraints when those conditions are part of the open-architecture claim; non-module selection, procurement, work, evidence, assurance, gate, mechanism, and decision claims are governed by the patterns named in `A.6.M:12`. |
 | `TeamBoundaryAsModule` | A team boundary, responsibility label, communication boundary or delivery unit is treated as a module interface. | Recover the team, Work, system-role or responsibility claim and its basis, without requiring the neighboring claims. Then assess the module-interface relation or correspondence. Use C.29 only when a separate mathematical representation, transfer or inference question remains. |

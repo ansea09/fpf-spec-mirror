@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 102297
-line_end: 102333
+line_start: 102079
+line_end: 102115
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -57,7 +57,7 @@ The voluntary option ranks first under both orderings. The team can recommend it
 
 If the team also promises help throughout a shift, two offers for the same hour may leave a gap. If the total hours offered earn credit for continuous cover, [which gaps would have to earn it too?](https://fpf.tools/E.13:4.5.1) Match agreed times to the shift, including substitutions after withdrawal. Ask whether handovers are acceptable. [Who can tell in time that the promise will hold?](https://fpf.tools/Library.Reference:1.1.10) Seek another assignment, arrange other support or ask the parties to revise the promise.
 
-If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
+If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. To find someone this way, the team still needs a specialist willing to offer a suitable time. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
 
 To reuse a recommendation, check whether its grounds still hold. To act on an earlier decision, check whether it covers the new use and which choices remain with those affected.
 

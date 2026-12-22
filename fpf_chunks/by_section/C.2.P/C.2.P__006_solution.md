@@ -6,12 +6,12 @@ section_id: "C.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:4 — Solution"
-line_start: 55788
-line_end: 56034
+line_start: 55726
+line_end: 55972
 dependencies:
   - "A.10"
   - "A.15"
@@ -69,7 +69,7 @@ A successful rewrite satisfies these field-validity constraints:
 
    Ordinary Plain wording and intentional didactic metaphor stay light when they carry no FPF-governed use, but ontological, evidence, causal, assurance, bridge, gate, work, decision, or use-boundary claim in a more expressive Plain line must be recoverable through the repaired Tech fields.
 
-   FPF-governed Problem frames, Problem sections, recognition texts, examples, and worked slices must still show the broad working situation and first useful move, or the rewrite is incomplete.
+   Across the accessible explanation keep the situation and first useful move recognizable (`E.2`, `P-2`, `E.12`). A worked passage can focus on a single difficulty.
 7. the final phrase preserves the distinction without adding another claim;
 8. unrecoverable meaning, kind, register mapping, or remaining reader use fails closed.
 
@@ -100,13 +100,13 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 
 #### C.2.P:4.1 - General Recovery Check
 
-Run this check only while one C.2.P distinction remains unresolved.
+Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
 2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. A missing convention matters if two readings would classify the item differently or change the action. Obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
-3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P.
+3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
-Fail closed when the kind, relation, use, or remaining reader action cannot be recovered. A type-correct sentence that no longer shows the working situation or useful action is an incomplete rewrite.
+Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
 
 ##### C.2.P:4.1.1 - Slash Discipline
 In conventional abbreviations, source titles, mathematical notations, standards, URLs, file paths, and ordinary notations, a slash can be part of an accepted designation rather than a hidden FPF kind. In FPF-facing episteme and publication ontology, a slash is still a recovery trigger before it is a synonym marker unless the mark is part of such accepted notation, carrier syntax, or conventional designation.
@@ -162,7 +162,7 @@ Once the remaining question is clear, stop C.2.P and choose the direct branch:
 
 These branches are alternatives. C.2.P may expose a naming or authority question, but it neither renames an accepted FPF pattern nor admits a reusable head; use `F.18` and the applicable accepted decision source for that change.
 
-Carrier-like words are only recognition cues. Once the category is clear, use one row below and stop C.2.P as soon as that contribution closes the question.
+Once a category is clear, use its row. Stop under §4.6.
 
 | Recovered category | Use the contribution that answers the remaining question |
 | --- | --- |
@@ -225,7 +225,7 @@ The same local-aid rule applies to neighboring field names such as `sourceRelati
 
 For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading and for selection of an already known applicable pattern.
 
-This pattern is applicable only when one C.2.P-specific source-expression, episteme, publication, carrier, source-to-use, or use-disposition distinction is still needed to select or safely use the direct receiving pattern. When the pattern and field at issue are already recoverable, apply it directly.
+Apply the direct pattern as soon as its contribution is clear. Resolve any remaining ambiguity affecting use under §0.
 
 When this pattern is applicable, do not restart from word taste. Keep any `E.10` cue or routing result as input and recover source-expression clarification, FPF-governed use, current episteme-publication relation set, use disposition, and remaining reader use.
 

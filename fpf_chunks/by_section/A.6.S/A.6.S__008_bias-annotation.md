@@ -6,12 +6,12 @@ section_id: "A.6.S:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__008_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:6 — Bias-Annotation"
-line_start: 27516
-line_end: 27527
+line_start: 27486
+line_end: 27497
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -40,7 +40,7 @@ keywords:
 
 ### A.6.S:6 - Bias-Annotation
 
-Scope: signature-engineering uses that meet the entry condition; ordinary one-off revisions remain outside the two-signature branch.
+Scope: signature engineering under the entry condition. The two-signature branch requires an identified reuse.
 
 * **Architecture bias (Arch):** a reusable ConstructorSignature can improve repeated work but can also turn one edit into a framework.
   *Mitigation:* require a named receiver for the reusable vocabulary and laws; otherwise use the direct move and stop.

@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 18664
-line_end: 18969
+line_start: 18630
+line_end: 18935
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -56,7 +56,7 @@ Use `U.Mechanism` as the dependent durable U-kind for a reusable law-governed op
 
 Keep each actual application and binding, realizing entity and realization occurrence, method, Work, evaluation, evidence, description, representation, and publication as its own object or relation. Section 4.7 handles each question under the pattern that can identify it.
 
-**Local mechanism mantra.** *Name the operation family and subject. Declare arguments, results, application rules, laws, admission conditions, and applicability. Bind actual values only in one independently identified application. State a realization relation only when a named realizer satisfies its predicate. Keep method, work, evidence, description, and publication separate.*
+**Local mechanism mantra.** *Name the operation family and subject. Declare arguments, results, application rules, laws, admission conditions, and applicability. Bind actual values only in one independently identified application. State a realization relation only when a named realizer provides the operations, enforces admission and preserves the laws in scope. Keep method, work, evidence, description, and publication separate.*
 
 This mantra is Plain recall wording. Its imperatives summarize the distinctions; any prescribed order of performed work belongs to the direct method-description or work-plan pattern.
 
@@ -264,7 +264,7 @@ The relation has these positions when typed reuse needs them:
 | realization scope | `U.ClaimScope` | Set of context slices for which the claim that this entity realizes this mechanism is made. |
 | derived realization extent | temporal interval | The maximal continuous interval over which the realization predicate obtains; this is an identity contribution, not a writable participant. |
 
-The realization predicate obtains when the realizing entity provides the declared operations and preserves the declared laws for admitted uses in the stated scope and interval.
+Within the stated scope and interval the realizing entity must provide the declared operations, enforce the admission rule on proposed uses and preserve the laws on admitted uses. Together these conditions establish realization. Check also the proposals the rule excludes. A correct result on every admissible input can conceal an invalid admission.
 
 A refined mechanism declaration may narrow Applicability or strengthen laws or admission conditions only with the preserved and changed semantic content stated explicitly. The realizing entity realizes the mechanism episteme named in the relation. Any refinement or edition relation is a separate claim under its direct predicate.
 
@@ -318,7 +318,7 @@ In every branch, identify the endpoint mechanism epistemes, their effective `Ref
 
 **Continuing revision and replacement contrast.** `FixtureSelectionMechanism-R2` has changed claim content relative to `FixtureSelectionMechanism-R1`, so it is another episteme whose declaration content qualifies it as a mechanism. In the continuing branch, the source use and continuity rule identify which claim, EntityOfConcern and scheme features must be preserved or may change; the case facts satisfy that rule. Revision Work, Method, provenance and change facts can support this test. The obtaining `EpistemeEditionRelation(FixtureSelectionMechanism-R1, FixtureSelectionMechanism-R2)` lets G.11 follow the lineage.
 
-A proposed application or realization of R2 must satisfy R2's own laws and applicability; an R1 realization supplies no automatic R2 result. Existing claims pinned to R1 keep their referent, and only uses affected by the proposed change require reconsideration.
+A proposed application or realization of R2 must satisfy R2's own laws, admission conditions and applicability; an R1 realization supplies no automatic R2 result. Existing claims pinned to R1 keep their referent, and only uses affected by the proposed change require reconsideration.
 
 In the replacement branch, `FixtureSelectionMechanism-Alt1` has another C.2.1 identity and no obtaining edition relation to R1. Assess Alt1 under its own applicability and comparison predicate; neither R1 currentness nor realization transfers merely from the replacement.
 

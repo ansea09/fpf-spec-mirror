@@ -6,12 +6,12 @@ section_id: "B.5.WN:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:6 — Bias-Annotation"
-line_start: 50171
-line_end: 50176
+line_start: 50109
+line_end: 50114
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -28,5 +28,5 @@ keywords:
 
 The method favors work in which thoughts can be expressed, compared and revisited. Tacit performance can supply observations, but written description does not by itself teach the performance. Source familiarity affects how much context a useful note needs.
 
-The examples are constructed reasoning cases. They establish their calculations and inferences. Assistance may produce a useful formulation while leaving the user's own ability to formulate and connect unchanged.
+The stated premises and reasoning warrant the conclusions. In these constructed cases the reader can follow how a practitioner chooses which question to carry over. Assistance can supply a formulation while leaving the user’s own ability to make the connection open.
 

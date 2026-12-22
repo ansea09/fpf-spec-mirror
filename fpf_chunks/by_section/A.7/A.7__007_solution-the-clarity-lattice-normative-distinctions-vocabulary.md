@@ -6,12 +6,12 @@ section_id: "A.7:5"
 section_title: "Solution — The Clarity Lattice (normative distinctions & vocabulary)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__007_solution-the-clarity-lattice-normative-distinctions-vocabulary.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:5 — Solution — The Clarity Lattice (normative distinctions & vocabulary)"
-line_start: 27984
-line_end: 28128
+line_start: 27954
+line_end: 28098
 dependencies:
   - "A.1"
   - "A.10"
@@ -112,7 +112,7 @@ When “we updated the spec” matters to the receiving use, state whether its C
   - **ComponentOf** — mechanical or structural part in systems.
   - **ConstituentOf** — logical or content part in epistemes.
   - **PortionOf** — quantitative portion with conserved extensives.
-  - **PhaseOf** — a proper temporal restriction of the same unchanged enduring individual, admitted under A.14 and its direct identity rule; Work parts use A.15.1.
+  - **PhaseOf** — a proper temporal restriction of the same continuing individual, admitted under A.14 and its direct identity rule; Work parts use A.15.1.
   - **System-role assignment** — a System is the `HolderSystemSlot` value in one obtaining occurrence of a directly admitted `U.SystemRoleAssignment` species.
 
 Formal inclusion establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
@@ -153,7 +153,7 @@ When a sameness, difference, or reuse claim needs mathematical justification, us
 
 #### A.7:5.8b - Compact relation-position recovery aid
 
-When a visible representation could be read as several FPF objects, recover the position used by the claim: the EntityOfConcern, description or view, publication object, or a separate evidence, gate, Work, authority, source or mathematical-use relation. Apply the pattern for that position; §§5.5–5.9 distinguish the relevant objects and relations.
+When a visible representation could be read as several FPF objects, recover the position used by the claim: the EntityOfConcern, description or view, publication object, or a separate evidence, gate, Work, authority, source or mathematical-use relation. Identify the participants and relation under its own rule (§§5.5–5.9). Use what the supported readings agree on. Leave a difference open if you cannot establish which reading applies.
 
 If the object and direct claim are already clear, apply the subject rule immediately. A separate recovery note is unnecessary.
 

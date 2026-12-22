@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__008_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4 — Solution"
-line_start: 39260
-line_end: 39418
+line_start: 39207
+line_end: 39365
 dependencies:
   - "A.0"
   - "A.19"
@@ -153,8 +153,8 @@ Qualifiers of the source-to-outcome relation are declared with the substrate and
 Use them when the current interpretive view genuinely needs them:
 
 - `OutcomeMapRef` when the current reading must show how one declared source or set result bears on one outcome-side declared space/ref;
-- `SpaceMetricRef` when neighborhood, spread, reachability, or crowding claims are load-bearing in the current reading;
-- `TransitionRelationRef` when the current reading depends on explicit transition or cross-scale state-change qualifier;
+- `SpaceMetricRef` for neighbourhood, spread, crowding or transition claims that depend on a metric,
+- `TransitionRelationRef` for reachability through permitted transitions or an explicit cross-scale state-change qualifier,
 - `BridgeDistortionNote` when the reader must keep one declared loss or distortion visible near the current reading.
 
 When a different mapping is useful, qualify the alternative substrate and its intended use. When evidence changes the applicability of the current mapping, reassess the conclusions that depend on it. Apply A.19.SOURCE-SET-SPACE-SUBSTRATE:4.8 for changes to the shared declaration. A loss introduced only by the displayed view can be stated there.

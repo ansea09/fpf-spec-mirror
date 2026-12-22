@@ -6,12 +6,12 @@ section_id: "E.23.CAE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:4 — Solution"
-line_start: 129109
-line_end: 129213
+line_start: 128831
+line_end: 128935
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -84,14 +84,14 @@ These steps organize observations, not a universal cognitive pipeline. A holder 
 | Differential disposition | Minimum useful observation | Candidate route | What the observation does not establish |
 | --- | --- | --- | --- |
 | `outsideClaimedEnvelope` | The current demand differs on an envelope coordinate excluded from or unsupported by the current capability claim. | Reframe the claim through `A.2.2`. For development outside the old envelope, apply a governing instruction that covers the new demand or obtain a decision on the proposed change. | Loss or forgetting inside the old envelope. |
-| `configurationOrSupportUnavailable` | Performance changes with a controlled performer, role, record, tool, interface, authority, state, or environment contrast. | `A.15.8` and the direct owner of the failed relation. | Changed holder capability or a human-like memory in a collective. |
+| `configurationOrSupportUnavailable` | A required support was missing or failed when needed. A controlled contrast alone shows sensitivity. | `A.15.8` and the direct owner of the failed relation. | Changed holder capability or a human-like memory in a collective. |
 | `responseAvailableUnderReferenceCondition` | The prior response or result reappears in a qualified reference condition without new development or update. | Investigate the applicability, transfer, adaptation or enactment that the receiving question depends on. Follow the applicable instruction when it settles the next action. Use steering or choice for a decision still open. | Whole-envelope capability, a particular retrieval mechanism, or sufficient transfer. |
 | `applicabilitySelectionFailureSupported` | The target demand fell within the envelope. Evidence distinguishes a response already available for that demand from an operation first supplied by a prompt, and shows that applicability was missed in the original condition. | Holder-specific HCD, organization, AI/robotics, or domain inquiry; `A.15.7` or `C.11` only under their own entry conditions. | A shared recognition mechanism, unassisted use after a cue that supplied the answer, or the intervention to choose. |
-| `accessOrActivationFailureSupported` | Applicability is established, yet access or activation changes under a controlled cue, task/context, or routing contrast before adaptation and enactment. | Holder-specific access, retrieval, activation, or routing inquiry. | Erased content, a universal latent context, or a sufficient repair. |
+| `accessOrActivationFailureSupported` | The response was available and its applicability recognised. Establish that access or activation then failed and was restored without supplying the response or selecting it for the holder. | Holder-specific access, retrieval, activation, or routing inquiry. | Erased content, a universal latent context, or a sufficient repair. |
 | `contextDependentExpressionOrInterferenceSupported` | Expression changes systematically with a qualified context, cue-reliability, or transition-statistics contrast and can reappear without development. | Holder-specific explanation and development Method when separately selected. | The hidden context representation or memory architecture that caused the observation. |
 | `adaptationFailureSupported` | The response is selected and available, but cannot be transformed to the changed demand while enactment supports are adequate. | Direct adaptation or domain Method inquiry. | Loss of the original response or the correct adaptation Method. |
 | `enactmentFailureSupported` | The response or adapted Method is selected and available, but performer assignment, coordination, authority, body, actuator, interface, tool, or another condition prevents actual Work or its result. | `A.15.8`, performer/authority owners, and the direct domain Method. | Capability change when the necessary performer arrangement did not obtain. |
-| `capabilityClaimRevisionWarranted` | Qualified reference and target probes fail across relevant conditions, envelope and configuration rivals have been addressed, and holder-specific evidence supports changed ability in the stated window. | Reassess the `A.2.2` capability claim. For development, apply a governing instruction that covers this finding or obtain a decision where the choice remains open. | A specific human, organizational, model, or controller memory mechanism. |
+| `capabilityClaimRevisionWarranted` | Comparable evidence supports changed ability within a previously qualified part of the envelope. Address configuration and support rivals. Other parts can retain their qualification. | Reassess the `A.2.2` capability claim. For development, apply a governing instruction that covers this finding or obtain a decision where the choice remains open. | A specific human, organizational, model, or controller memory mechanism. |
 | `unresolvedDifferential` | Safety, missing reference evidence, concurrent updating, coupled changes, insufficient measures, or surviving rivals prevent a safe, adequately supported distinction among the remaining explanations. | Obtain the missing evidence, use a protected test, narrow the claim, or stop. | Permission to choose the most familiar explanation. |
 
 One case may support several dispositions, ordered where the observations support that order. Keep each observation and its limits visible. No disposition is a `ChoiceResult`, authorization, selected next Work, or performed Work.

@@ -6,12 +6,12 @@ section_id: "A.16.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:4 — Solution"
-line_start: 37133
-line_end: 37189
+line_start: 37080
+line_end: 37136
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,14 +39,14 @@ keywords:
 ### A.16.1:4 - Solution
 `PreArticulationCuePack` is a publication form for preserving a cue while its interpretation and next use remain open. A filled account can state what was observed and why it merits preservation. That content does not by itself establish a causal explanation, evaluative result, selected route, Method or Work occurrence. When rendered, the form appears on an ordinary MVPK face; it defines no face kind.
 
-A cue pack may exist before any route is selected and even before route-candidate hints can yet be named clearly. When route plurality or selection becomes explicit enough to publish, use `B.4.1` to state it and publish the next form as a `RoutedCueSet`.
+A cue pack may exist before any route is selected and even before route-candidate hints can yet be named clearly. When the work calls for publishing live routes or a selection and the entry conditions hold, use `B.4.1` to state it and publish the next form as a `RoutedCueSet`.
 
 #### A.16.1:4.0a - Publication form and filled account
 
 PreArticulationCuePack names the publication form defined here; it is not an admitted U-kind. A filled claim-bearing preservation account is an episteme only when its claim content, EntityOfConcern and effective ReferenceScheme satisfy C.2.1. The form, that episteme, its cue and witnesses, its carrier and any E.24.PUB publication occurrence remain distinct.
 
 #### A.16.1:4.1 - Core shape
-`cueNucleus` is required. Fields marked `?` are optional and selected for the receiving use:
+Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationRationale` when no route hints can yet be named. Otherwise choose the fields marked `?` as the use requires.
 
 - `cueNucleus`
 - `preservationRationale?`
@@ -70,7 +70,7 @@ PreArticulationCuePack names the publication form defined here; it is not an adm
 
 `cueNucleus` names what is being kept visible. When several sources contribute, state what unifies their traces, tensions or contrasts into this cue; a collection of unrelated fragments supplies no common nucleus. Distinguish supplying the observation, recognizing its significance and passing on the cue. Identify the contributions that the requested attribution depends on. A participant’s own response can establish recognition even when the later intermediary is unknown. To credit independent recognition, use grounds from an occasion when the choice of distinction was left to the participant.
 
-When the nucleus is still unclear, try arranging the available material as in [the operator example](#a161131---operator-cue-pack).
+To find a contrast, group observations of the same subject by a condition that might matter. What difference should the recipient still be able to see? Keep the relevant scope and witnesses with that contrast, as in [the operator example](#a161131---operator-cue-pack).
 
 Use `primaryWitnessRef` or `primaryAnchor` when one witness or anchor carries the preservation need. If several grounds are jointly essential, preserve that joint basis instead of inventing a single primary one. Add secondary material only for the contribution it makes to understanding or using the cue.
 

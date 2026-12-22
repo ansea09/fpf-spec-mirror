@@ -6,12 +6,12 @@ section_id: "E.2.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.2.DA/E.2.DA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
   - "E.2.DA:4 — Solution"
-line_start: 102904
-line_end: 103041
+line_start: 102686
+line_end: 102823
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -110,7 +110,7 @@ Follow the practitioner’s work from its ordinary entry to the decision or expl
 | `P8` vs `P9` | cross-scale invariant vs state, transition, edition, and currentness. |
 | `P10` vs `E.23` | evolvability of the FPF object vs repeated improvement method. |
 
-If a distinction cannot be recovered from the FPF object, lower the affected coordinate and state the first repair. Do not add a new local doctrine table to explain around the missing content.
+When a distinction is missing, identify what readers lose and the first repair. Reassess the affected coordinates against their anchors. Record the loss even if it falls within one band.
 
 `E.21` and `E.9.DA` results are evidence loci for `E.2.DA`, not inputs to be averaged. A pattern-quality value can support a Pillar only by pointing to the evaluated pattern's beneficial or harmful FPF-level effect.
 
@@ -124,7 +124,7 @@ An `E.2.DA` result uses this table shape:
 
 For values `1..4`, explain why the lower adjacent value would understate the evidence and the higher adjacent value would overstate it. For `0`, explain why `1` would overstate the evidence and what would raise the value or reopen it. For `5`, explain why `4` would understate the evidence and what would lower the value or reopen it.
 
-A Pillar essay, local-quality average, two-column table, or result whose value depends on unchecked corpus, projection or source evidence is draft evaluation material. Check the needed evidence before assigning the affected value. An observed defect lowers a value according to its coordinate meaning; absence of a check does not by itself establish that defect. A completed E.2.DA result evaluates all eleven coordinates.
+A Pillar essay, local-quality average, two-column table, or result whose value depends on unchecked corpus, projection or source evidence is draft evaluation material. Check the needed evidence before assigning the affected value. Lower a value when an observed defect warrants a different band on that coordinate. An omitted check leaves the question open. A completed E.2.DA result evaluates all eleven coordinates.
 
 Common calibration points:
 
@@ -138,11 +138,11 @@ Common calibration points:
 
 | Status | Meaning |
 |---|---|
-| `admissibleForDeclaredFPFUse` | All eleven coordinates meet the declared floor for the scoped use. |
-| `repairBeforeFPFUse` | One or more coordinate floors fail for the declared use. |
+| `admissibleForDeclaredFPFUse` | All eleven coordinates meet the declared floor for the scoped use, with no blocking semantic change or outstanding decision affecting it. |
+| `repairBeforeFPFUse` | The use requires repair of a blocking defect or a failed floor. |
 | `holdForPillarDecision` | The defect requires an `E.2` Pillar amendment or precedence decision. |
 | `holdForArchitectureDecision` | The defect requires pattern split, object-under-improvement, source-use, projection-use, or naming architecture decision. |
-| `refreshNeeded` | A source, pattern, entry use, projection, relation, or vocabulary change invalidates a previous evaluation. |
+| `refreshNeeded` | Changed grounds invalidate an earlier evaluation. Mark it for refresh. A new result still needs eleven justified values. |
 
 The stop condition states the declared floor, values, smallest reopen locus, and first repair when the declared use is not yet admissible. Add a non-use boundary only when an independently grounded reading by a plausible intended reader changes a named use.
 

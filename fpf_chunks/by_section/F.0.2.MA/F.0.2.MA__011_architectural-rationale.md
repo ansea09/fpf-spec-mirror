@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__011_architectural-rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:10 — Architectural Rationale"
-line_start: 132100
-line_end: 132105
+line_start: 131826
+line_end: 131831
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -25,7 +25,7 @@ keywords:
 
 ### F.0.2.MA:10 - Architectural Rationale
 
-Source recovery answers what the material says. Conceptual synthesis answers what a cross-source comparison warrants. F.0.2.MA uses those results to settle a Method-specific distribution: what reusable action and condition belong in which description or pattern, and what must stay outside.
+Source recovery establishes what the material says. A conceptual synthesis derives the schools’ distinctions from a shared account. F.0.2.MA settles which reusable action and conditions to explain together, where to put them and what to leave at source.
 
 Keeping this result separate from A.3.1.DR lets documentary recovery remain faithful even when a later allocation rejects a source proposal. Keeping it separate from Method admission prevents a placement decision from creating a Method. Retaining one small allocation before a corpus-wide map keeps the first useful result affordable.
 

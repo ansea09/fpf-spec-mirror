@@ -6,12 +6,12 @@ section_id: "E.18.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:0 — Use This When"
-line_start: 124678
-line_end: 124693
+line_start: 124386
+line_end: 124401
 dependencies:
   - "A.10"
   - "A.15"
@@ -51,7 +51,7 @@ Do not use this pattern merely because a visible record or description is a rout
 
 Start with the question about what can follow. Identify the subject or subjects whose conditions determine the answer. For one transition, two places on a flow card may show where the connection matters. For a join, find which contributions must be available together and what relates them. An ordinary explanation can supply the answer or name the missing fact. A separate C.2.1 episteme, E.18 position mapping or selected A.22 structure is needed only for a use that relies on it.
 
-Recover the following values only when a named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure: the A.22 identity, CGUS locus bindings and potential continuation rows, the E.18 or E.18.NET positions and bindings, obtaining relations, and applied constraints. For a decision about what can follow now, also evaluate the current continuation candidates. Add replay fields, C.33 loss notes for a declared architecture use, publication material, or downstream assurance only when that named use needs them.
+Recover the following values only when a named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure: the A.22 identity, CGUS locus bindings and potential continuation rows, the E.18 or E.18.NET positions and bindings, obtaining relations, and applied constraints. To decide one continuation, test its conditions. One enabled candidate establishes that some continuation is possible. To exclude all candidates, cover the alternatives and rule out each, possibly by one shared restriction. For the full current set account for every candidate including unresolved outcomes. Add replay fields, C.33 loss notes for a declared architecture use, publication material, or downstream assurance only when that named use needs them.
 
 Here `move` is Plain wording for the current action, not a universal kind or relation; a proposal, selection result, or formalized description does not establish that the proposed action was performed.
 

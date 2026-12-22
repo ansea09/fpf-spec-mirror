@@ -6,12 +6,12 @@ section_id: "G.13:7"
 section_title: "Bias‑Annotation (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__008_bias-annotation-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:7 — Bias‑Annotation (informative)"
-line_start: 147827
-line_end: 147833
+line_start: 147558
+line_end: 147564
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"

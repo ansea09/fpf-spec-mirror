@@ -6,12 +6,12 @@ section_id: "C.26:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 70276
-line_end: 70342
+line_start: 70168
+line_end: 70234
 dependencies:
   - "A.10"
   - "A.15"
@@ -102,7 +102,7 @@ The ordinary accounts and any supported QL finding can inform design options to 
 | --- | --- |
 | Dashboard changes behavior destructively. | Delay publication, split private and public metrics, add independent sampling, or publish confidence and loss boundaries. |
 | Workshop creates alignment but is reported as discovery. | Record pre-workshop hypotheses, post-workshop commitments, and created boundary meaning separately. |
-| API read disturbs state. | Add non-mutating read, shadow read, sampling window, idempotence declaration, or separate observation channel. |
+| API read disturbs state. | Try a non-mutating or separate channel, a shadow read or another sampling time. Idempotence under repetition still allows the first read to change the state. |
 | Metrics in two contexts are not comparable. | Build a bridge or coupling record or stop comparison. |
 | Summary is overused as source. | Recover the omitted distinction needed by the receiving use, or retain the summary when its contents suffice. |
 | Viability scalar hides damage. | Build envelope variables and actuators; add a failure-mode sensor. |

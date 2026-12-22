@@ -6,12 +6,12 @@ section_id: "B.3.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:4 — Solution"
-line_start: 48563
-line_end: 48638
+line_start: 48501
+line_end: 48576
 dependencies:
   - "B.3"
   - "C.13"
@@ -40,7 +40,7 @@ CT2R-LOG distinguishes an optional link between relation designations from the g
    * **Other epistemic or constitutive edges** use the support appropriate to their claim: an admissible evidence object for `postulate`, a followable argument for `inferential`, or a qualifying C.13 construction account for `axiomatic`. Constructive grounding is optional in this branch; select the mode from the basis used for this assertion.
 
 3. **Validation flag (author intent).**
-   Every relation or aggregation rule covered by this profile carries `tv:validationMode` with one of:
+   For a covered aggregation rule, establish the model and dependencies (B.3 §§4.4, 5.2). Link the applicability claim to its evidence or derivation (S‑3.a–b). A separate construction claim keeps its own branch. For each covered relation or rule declare `tv:validationMode` as one of:
    * **`postulate`** — pragmatic working claim backed by observations;
    * **`inferential`** — reasoned consequence with a followable argument; or
    * **`axiomatic`** — one inspectable construction account is the declared assurance basis.

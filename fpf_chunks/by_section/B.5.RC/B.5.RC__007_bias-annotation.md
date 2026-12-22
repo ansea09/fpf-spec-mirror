@@ -6,12 +6,12 @@ section_id: "B.5.RC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:6 — Bias-Annotation"
-line_start: 51121
-line_end: 51126
+line_start: 51059
+line_end: 51064
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -26,5 +26,5 @@ keywords:
 
 A fluent description can hide an unfamiliar operation behind a familiar verb. Keep attention on what the operation takes, permits and produces. Conversely, a formal description can make an existence claim look like an executable recipe; use the next task to decide whether a witness or construction procedure is needed.
 
-Examples can also narrow the apparent method. The circles in :5.1 and fittings in :5.2 supply different subject operations. The common move is recovering and using their prerequisites, including the property needed for continuation.
+A diagram can hide a prerequisite for the next operation. In §5.1 the reader can trace which property of the circles makes the next construction possible. In §5.2 the reader can check which fittings must work together.
 

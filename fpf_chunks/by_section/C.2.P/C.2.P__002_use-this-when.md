@@ -6,12 +6,12 @@ section_id: "C.2.P:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:0 — Use this when"
-line_start: 55705
-line_end: 55748
+line_start: 55643
+line_end: 55686
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,13 +56,13 @@ keywords:
 
 A colleague writes “Checked against the original.” Was it the number copied into the table, the meaning of the reading or the inference drawn from it? Which check would let the next team use the result?
 
-Use C.2.P when one unresolved distinction keeps the reader from selecting or safely using the direct pattern. It may concern a source expression, claim-bearing episteme, publication or bounded unit, view, carrier or display, the relation from a source to its use, or which uses remain open.
+Use C.2.P when an unresolved distinction keeps the reader from selecting or safely using the direct pattern. It may concern a source expression, claim-bearing episteme, publication or bounded unit, view, carrier or display, the relation from a source to its use, or which uses remain open.
 
 **First useful move.**
 
 1. Say what the sentence is doing: defining, claiming, instructing, comparing, locating a source, describing a publication, or supporting a project use.
-2. Recover the one unresolved episteme, publication, source-to-use, carrier, or use-disposition distinction.
-3. Rewrite the sentence, or hand the remaining claim to the pattern that defines, constrains, or tests it. Then stop.
+2. Recover whichever distinctions still affect that use. Resolve dependent ambiguities together.
+3. Rewrite directly or take the remaining claim to the pattern that governs it. Check completion under §4.6.
 
 **Not this pattern when.** If the receiving pattern and its field at issue are already recoverable, apply that pattern directly. A clear ordinary phrase needs no C.2.P record. Use A.6.P for a relation problem whose publication or source-expression side is already clear, F.18 for a stable reusable name, A.7 for EntityOfConcern-description-carrier separation, E.17 for reader-facing publication of an accepted account, and E.24.PUB for publication-occurrence, form, or carrier distinctions.
 
@@ -90,7 +90,7 @@ The immediate cost is that engineers and FPF authors start making action, eviden
 
 An author, reviewer or engineer-manager can repair one expression in a pattern or project text while keeping its meaning and the work the reader needs to do. Recover the kind and relations before choosing the words. A statement about applying an FPF pattern may leave the project's facts to be established.
 
-**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Keep any further guidance the reader needs to act, judge or explain. Name a pattern where it supplies that contribution. This applies to problem frames, recognition text and worked cases too (`E.2`, especially `P-2 Didactic Primacy`, and `E.12`).
+**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Judge an example by the step it helps the reader follow (`E.7 §4.1`).
 
 Where both registers apply, recover the Tech interpretation of each claim in the Plain account (`E.10:6.2`). Ordinary metaphors can stay light. Recover every consequential claim through the named kind, relation, pattern, project reference or use decision (§4).
 

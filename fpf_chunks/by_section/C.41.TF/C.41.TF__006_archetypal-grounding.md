@@ -6,12 +6,12 @@ section_id: "C.41.TF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:5 — Archetypal Grounding"
-line_start: 98717
-line_end: 98745
+line_start: 98499
+line_end: 98527
 dependencies:
   - "C.37"
   - "C.41"
@@ -32,13 +32,13 @@ A constructed instance supplies the references and grounds:
 
 | Set and comparison description | All described cards present and readable? | Wording matches the described edition? | Set assembled for delivery? |
 | --- | --- | --- | --- |
-| S; twenty cards, wording v2 | Yes: twenty present and readable, observed 10:00 | Yes: all cards compared with v2, observed 10:05 | Yes: assembled, observed 10:10 |
+| S; twenty cards, wording v2 | Yes: all twenty entries matched one to one to readable cards, observed 10:00 | Yes: all cards compared with v2, observed 10:05 | Yes: assembled, observed 10:10 |
 
 Suppose the wide table on a small screen separates the answer from its S/v2 reference. Transpose the same information so the recipient can recover both together:
 
 | Question for S against the description of twenty cards with wording v2 | Answer and basis |
 | --- | --- |
-| All described cards present and readable? | Yes: twenty present and readable, observed 10:00 |
+| All described cards present and readable? | Yes: all twenty entries matched one to one to readable cards, observed 10:00 |
 | Wording matches v2? | Yes: all cards compared with v2, observed 10:05 |
 | Set assembled for delivery? | Yes: assembled, observed 10:10 |
 

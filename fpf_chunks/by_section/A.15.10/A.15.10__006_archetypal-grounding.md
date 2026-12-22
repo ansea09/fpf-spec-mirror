@@ -6,12 +6,12 @@ section_id: "A.15.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:5 — Archetypal Grounding"
-line_start: 35574
-line_end: 35601
+line_start: 35521
+line_end: 35548
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -33,7 +33,7 @@ keywords:
 
 An AI assistant resumes a wording review at paragraph six. Its summary says “five paragraphs done; next, six”, but the operative instruction was to determine what each optional expression contributes, not just to replace conspicuous jargon.
 
-It opens the method's operative section and the last substantive result. The fifth paragraph was completed; the sixth was only located. It reads the sixth paragraph as a connected argument and tries removing “approved” from a procedure name. The word identifies which procedure may be used, so deletion would change the instruction. It retains the word and explains that contribution through the review's existing result.
+It opens the method's operative section and the last substantive result. The records cover paragraphs one through five under that rule. The sixth was only located. It reads the sixth paragraph as a connected argument and tries removing “approved” from a procedure name. The word identifies which procedure may be used, so deletion would change the instruction. It retains the word and explains that contribution through the review's existing result.
 
 The return recovered both the position and the method. It did not require reviewing the first five paragraphs again.
 

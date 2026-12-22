@@ -6,12 +6,12 @@ section_id: "B.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:5 — Archetypal Grounding"
-line_start: 49021
-line_end: 49060
+line_start: 48959
+line_end: 48998
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -60,7 +60,7 @@ The phase names can be shared, but each subject branch keeps its identity and re
 
   **Changing the maintenance question.** The service manager now asks whether to keep a promise of restoration within 30 minutes of each call. A record of one timely restoration settles that incident if the recording and restoration conditions are met. For the promise, consider who may call, when, and which demands can coincide. Suppose two simultaneous calls are permitted, each requires 20 minutes of exclusive work by the same sole qualified person, and the 30-minute clocks start together. Both responses would need at least 40 minutes of that person’s work in the same 30 minutes. More precise readings on either repair cannot rescue the promise. This conclusion concerns the arrangement even if that pair of calls has never occurred.
 
-  Under different terms, at most one call can be outstanding. If the person is available and able to start at once on every such call and can complete all required work within 20 minutes, the standing rule meets the 30-minute limit. It can be retained. If the manager commissions a new dispatch rule, determine what a dispatcher could know before committing a response, which resources they could assign and how the assignment would meet the existing promises in each permitted situation. Whether a new dispatcher actually used the resulting rule, and whether the service improved as a result, are questions for evidence of use and effect.
+  Under different terms, at most one call can be outstanding. The standing rule immediately dispatches the qualified person on every call. If they are always available, start at once and complete the work within 20 minutes, that rule meets the 30-minute limit. If the manager commissions a new dispatch rule, determine what a dispatcher could know before committing a response, which resources they could assign and how the assignment would meet the existing promises in each permitted situation. Whether a new dispatcher actually used the resulting rule, and whether the service improved as a result, are questions for evidence of use and effect.
 
   **Adaptive-specialization note.** When the method-instantiation slice carries a bounded task-family specialization claim, identify the selected specialist Method or portfolio and the grounds for its claimed fit. When the Method update is used as evidence of specialization acquisition, name the holder, dyad, team or scoped portfolio that carries that claim and explain what the Method change contributes. Use the `C.22.1` branch above for the acquisition or reuse question. Retain any budget, escalation or commit checkpoint, and fallback required by the selected plan or use.
 

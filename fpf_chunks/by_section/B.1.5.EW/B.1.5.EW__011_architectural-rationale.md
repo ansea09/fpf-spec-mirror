@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__011_architectural-rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:10 — Architectural Rationale"
-line_start: 45752
-line_end: 45757
+line_start: 45706
+line_end: 45711
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -26,5 +26,5 @@ keywords:
 
 Work can be described at several grains without becoming several successive activities. Constitution explains why doing a part is already participating in doing the whole. Temporal order explains a different dependence, including order among those parts.
 
-One can explain an occurrence before qualifying a reusable composite Method. Synthesize several practice structures when their different organizations affect the decision.
+For work already performed, explain the action’s contribution to it before deciding whether you also need to identify a reusable composite Method. For several interacting ways of working see C.32.MWA.
 

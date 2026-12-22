@@ -6,12 +6,12 @@ section_id: "A.16.2:18"
 section_title: "Worked Recovery Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__017_worked-recovery-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:18 — Worked Recovery Cases"
-line_start: 37455
-line_end: 37468
+line_start: 37402
+line_end: 37415
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,11 +39,11 @@ keywords:
 For §13.1 keep the witnesses that still support the question. For example, return to the [restart incident](https://fpf.tools/A.16.0:14). The next shift can now consider both explanations again. Suppose a buyer ordered extra capacity on the strength of the original briefing. The correction shows why the incident did not justify the order. Even if the buyer received it, can anyone still change the order? Check the terms and what the authorized party actually did.
 
 #### A.16.2:18.2 - Sketch-backoff from prompt to cue pack
-An abductive prompt may later prove over-committed because its open question was formulated before the cue anchors had stabilized. The admissible recovery is to sketch-backoff to `PreArticulationCuePack`, preserving the cue carriers while withdrawing the prompt-readiness and current-use claims.
+If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
 For a change of governing pattern within the same inquiry, use A.16.2:13.3.
 
 #### A.16.2:18.4 - Retiring a route branch
-For the last use of a superseded branch and the grounds for its retirement, see A.16.2:13.4.
+For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.
 

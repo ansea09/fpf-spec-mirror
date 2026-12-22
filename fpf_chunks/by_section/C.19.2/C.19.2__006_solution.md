@@ -6,12 +6,12 @@ section_id: "C.19.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:4 — Solution"
-line_start: 66208
-line_end: 66269
+line_start: 66096
+line_end: 66157
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -74,7 +74,7 @@ Apply `C.11` to the current comparison. If the evidence or the holder’s priori
 
 - `choose now` names the selected option or a set the task accepts, distinguishing ties from incomparability;
 - `reject current set` returns to a named candidate-generation pattern or closes with no current application;
-- `probe again` retains one probe and its epistemic budget because it can still change the choice;
+- `probe again` identifies a feasible probe, its budget and the expected improvement that warrants its cost, risk and delay (C.11 §4.2.2),
 - `reroute` names the neighboring question and its subject pattern.
 
 These four dispositions cover the current `C.11` results. “Configure the rich basis”, “adapt again” and “use a lighter method” describe options or plans. When several ways remain, establish which one to use before relying on a particular application.

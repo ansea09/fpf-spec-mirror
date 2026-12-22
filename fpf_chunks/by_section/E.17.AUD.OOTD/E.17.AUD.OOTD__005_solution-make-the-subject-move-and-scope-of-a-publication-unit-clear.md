@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:4"
 section_title: "Solution - make the subject, move and scope of a publication unit clear"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__005_solution-make-the-subject-move-and-scope-of-a-publication-unit-clear.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:4 — Solution - make the subject, move and scope of a publication unit clear"
-line_start: 122626
-line_end: 122766
+line_start: 122341
+line_end: 122481
 dependencies:
   - "A.10"
   - "A.15"
@@ -102,20 +102,20 @@ Once the carried episteme `E` is identified, the author may add the conditional 
 
 **Ordinary stop rule.** If the commission is to clarify what a unit covers, a clear declaration can finish it. When the reader needs a judgment about the subject, state the judgment and the grounds it needs. A transition is required only when one occurred, and a neighboring-pattern reference only when a concrete unresolved question remains. A unit that has established one primary subject, one carried move, and one outside-work boundary needs no further assurance solely to establish them again. Ordinary use requires no diagnostic card, `ClaimGraph`, evidence dossier, assurance result, work record, or `C.2.1` projection unless a separate receiving use independently needs one.
 
-#### E.17.AUD.OOTD:4.2.a - Choose the least-cost suitable unit architecture
+#### E.17.AUD.OOTD:4.2.a - Choose a suitable unit architecture
 
 “One primary subject” is a local default for a short unit meant to carry one readily recognizable move. It is not an ontological law and does not forbid a deliberately structured document that readers need as one unit.
 
-Compare four repairs before deciding to split:
+Consider how the reader could consult this material:
 
 | Repair | Retain it when | Reject it when |
 | --- | --- | --- |
-| **Retain one unit with one declared primary subject** | one reader goal, one bounded downstream use, and one umbrella subject organize all included material; subordinate paragraphs do not introduce an independent move | the umbrella is a vague label hiding unrelated subjects or uses |
-| **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | later readers are likely to extract either part independently, or the second part licenses a different use |
+| **Retain one unit with one declared primary subject** | one question explains why the reader needs the connected subjects and moves together | the umbrella is a vague label hiding unrelated subjects or uses |
+| **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | the transition leaves a change of use unclear, especially in an extract |
 | **Retain one multi-subject unit with marked sections** | the sections have clear local headings and moves, their dependency or shared decision question makes joint reading useful, and one scope/non-scope declaration prevents overread | section boundaries still leave audience, claim, or permitted-use changes hidden |
-| **Split into separate units** | subjects serve different readers or actions, need independent reuse or approval, or one part falls outside the declared scope of the other | the split creates navigation, duplication, synchronization, or decision-assembly cost without reducing ambiguity |
+| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit meets all requirements and the split adds cost without sufficient benefit |
 
-Choose the least-cost option that preserves the meaning of the claims and the reader’s intended use. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
+Compare the work and risk of feasible arrangements serving the intended uses. Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
 
 #### E.17.AUD.OOTD:4.3 - Ordinary declaration and optional diagnostic
 
@@ -129,7 +129,7 @@ One or two sentences can state that scope.
 
 > This review note compares the interface-boundary options under the current incident evidence. Rollout responsibility and approval remain outside this note.
 
-Do not require a separate card, record, identifier, table, or field set when that declaration is already clear. Add an explicit transition only when the unit changes subject, concern, carried move, or downstream use. Name a neighboring pattern only when one concrete unresolved question remains and that pattern supplies the needed instruction. Leave out an empty transition row or a search for a merely possible neighboring pattern.
+Do not require a separate card, record, identifier, table, or field set when that declaration is already clear. Add an explicit transition only when the unit changes subject, concern, carried move, or downstream use. Name a neighboring pattern for a specific remaining question it can answer. Leave out an empty transition row or a search for a merely possible neighboring pattern.
 
 When the sentence is hard to write or a reviewer suspects a hidden shift, use these six prompts privately as an optional diagnostic:
 
@@ -146,7 +146,7 @@ Use the six prompts to guide diagnosis. Once they yield a clear ordinary declara
 
 - If local repair is still enough, use `E.17.AUD.LHR` (`Local Head Restoration`) without adding more structure to the unit.
 - If the unit remains one publication unit but a claim or downstream use depends on the neighboring-boundary claim kind, misuse risk, or cross-interpretation ambiguity, use the heavier extension as the assurance section.
-- If the same unit is already stable as one primary subject, one carried move, and one outside-work boundary, and the remaining question is one bounded comparative review move over already available source epistemes or publications, apply `E.17.ID.CR` without expanding the declaration.
+- If the same unit is already stable as a connected account with clear subjects, moves and limits of use, and the remaining question is one bounded comparative review move over already available source epistemes or publications, apply `E.17.ID.CR` without expanding the declaration.
 - If the unit cannot stay stable even after local repair, reopen the unit or apply the neighboring pattern that answers the remaining question. Adding fields to the declaration will not stabilize the unit.
 
 #### E.17.AUD.OOTD:4.4 - Claim-bearing extension and quick boundary summary
@@ -166,14 +166,14 @@ These fields supplement the ordinary declaration without establishing a separate
 
 **Quick boundary to neighboring patterns and project records**
 - use `E.17.AUD.LHR` (`Local Head Restoration`) when the instability is still local to one lexical head, qualifier, or interpretation word;
-- use `E.17.ID.CR` when the same publication unit already holds one stable primary subject, one carried move, and one outside-work boundary, and the question under repair is one bounded comparative review move over already available source epistemes or publications;
+- use `E.17.ID.CR` when the same publication unit already holds the relevant subjects, connected moves and limits of use stable, and the question under repair is one bounded comparative review move over already available source epistemes or publications;
 - use this pattern when the unit's unstable subject, concern, carried move, downstream use, or outside-work interpretation extends beyond local lexical repair;
 - use the neighboring pattern that addresses the view, face, carrier, entityOfConcernRef-preserving transform, explanation, bridge, ontology, gate, approval, or execution question; keep any required project record with that question.
 
 #### E.17.AUD.OOTD:4.5 - Boundary-rule summary
 
 Use this summary to decide whether to stay with this pattern or move to a neighboring one.
-1. choose the least-cost suitable unit architecture under 4.2.a: retain one primary subject, declare a transition, keep an explicitly sectioned unit, or split;
+1. choose a suitable unit architecture under 4.2.a: retain one primary subject, declare a transition, keep an explicitly sectioned unit, or split;
 2. do not collapse primary subject, concern, `EntityOfConcern`, description, carrier, publication unit, carried move, process, and downstream use into one unchanged interpretation;
 3. keep the carried move and permitted downstream use distinct from the wider work around them;
 4. use `E.17.AUD.LHR` when one local head or qualifier is the defect; use this pattern when that repair cannot settle the unit's subject, move, use, or outside boundary;

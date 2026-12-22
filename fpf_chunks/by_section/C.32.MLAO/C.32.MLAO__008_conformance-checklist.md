@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:7 — Conformance Checklist"
-line_start: 84850
-line_end: 84862
+line_start: 84619
+line_end: 84631
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -58,7 +58,7 @@ keywords:
 |---|---|---|
 | `CC-C32.MLAO-1` | The use starts from a recoverable residual triage. | Prevents premature optimization. |
 | `CC-C32.MLAO-2` | Affected scopes and selected structures are named, with declared refs where the receiving claim requires them. | Keeps multilevel wording reviewable. |
-| `CC-C32.MLAO-3` | Each candidate states expected residual reduction, affected architecture characteristics and possible new burden, preserving unresolved questions. | Prevents one-sided optimization. |
+| `CC-C32.MLAO-3` | Each candidate states expected reduction and why it should occur, affected architecture characteristics and possible new burden, preserving unresolved questions. | Prevents one-sided optimization. |
 | `CC-C32.MLAO-4` | Comparison inputs, comparison results, selection results, and choice results name their pattern for the next question. | Keeps C.32.MLAO from performing comparison, selection, or choice locally. |
 | `CC-C32.MLAO-5` | Use C.29 when mathematical-representation choice, transfer, or reliance remains unresolved; retain a sufficient subject-level result. | Keeps mathematical adequacy outside this pattern. |
 | `CC-C32.MLAO-6` | Source-return conditions are present when compression hides distinctions needed for a later use. | Keeps later source-use or decision-use claims tied to recoverable sources. |

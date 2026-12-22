@@ -6,12 +6,12 @@ section_id: "C.40.JD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:4 — Solution"
-line_start: 98032
-line_end: 98146
+line_start: 97814
+line_end: 97928
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -87,7 +87,7 @@ A different change gives a different answer. If the external service fails the l
 
 For ordinary leadership without a separate office, allocate these same contributions to managers, practitioners and obtainable specialists. For a dedicated development office, keep it responsible for the development help it can provide and make its technical suppliers explicit. For a common service covering several masteries, share only contributions that are reusable: for example, access, practice design or maintained infrastructure. Preserve specialized problem formulation and judgement where substituting one subject's standard would defeat another's use. Federation combines these where common provision and local judgement both matter.
 
-Use the same adaptation on connections omitted from the drawing: a provider's authority may not extend to a voluntary participant; a learning occasion may compete with a production deadline; two branches may require the same scarce expert simultaneously. Follow the changed condition through the receiving work and compare the moved burden. These changes can alter the direction, the Method, its allocation or the service remit; not every failure calls for another organization chart.
+Use the same adaptation on connections omitted from the drawing in C.40.OD §4.5. For instance, a provider's authority may not extend to a voluntary participant; a learning occasion may compete with a production deadline; two branches may require the same scarce expert simultaneously. Follow the changed condition through the receiving work and compare the moved burden. These changes can alter the direction, the Method, its allocation or the service remit; not every failure calls for another organization chart.
 
 When the resulting performance and provision arrangements still need comparison, use C.32.MWA.PP. Use it to obtain complete alternatives and their combined demands, then return that comparison to the choice in C.40.JD:4.5. It can use adequate existing Methods while changing their Work order, allocation, provision or provider relations. Constructing or changing an organization requires a Method for the organizational change being proposed; comparing arrangements does not enact that change. An existing arrangement that meets the present requirements needs no new architectural exercise.
 

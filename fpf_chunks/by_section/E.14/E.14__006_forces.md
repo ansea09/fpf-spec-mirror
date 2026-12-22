@@ -6,12 +6,12 @@ section_id: "E.14:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__006_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:3 — Forces"
-line_start: 117602
-line_end: 117621
+line_start: 117359
+line_end: 117378
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -37,7 +37,7 @@ keywords:
    Present the readable claim before its needed Mapping, Logical, Constructive, or Empirical support. Assurance notation and record structure do not dictate the Working-Model's wording or layout. If support defeats or narrows the claim, revise that claim under its direct governing rule and make the change visible.
 
 5. **Trans‑disciplinary unification vs. local dialects.**
-   The Working‑Model must reconcile different disciplines’ habits **without erasing them**; Mapping captures dialects, while the Working‑Model exposes a **single usable choice**.
+   When different disciplines share a meaning, give it one usable name. Keep distinctions that change what practitioners can infer or do.
 
 6. **Auditability vs. readability.**
    Any Working-Model statement can be **audited on request** under the pattern that defines or tests its direct claim and any assurance profile selected for the current use; day-to-day views **hide the scaffolding** unless summoned.

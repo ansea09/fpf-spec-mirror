@@ -6,12 +6,12 @@ section_id: "C.3.1:9"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__011_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:9 — Conformance Checklist"
-line_start: 59113
-line_end: 59127
+line_start: 59051
+line_end: 59065
 dependencies:
   - "A.1"
   - "A.11"
@@ -53,7 +53,7 @@ keywords:
 | `CC-C31-3` | Establish inclusion by entailment or exhaustive evaluation on a closed finite domain. A sample can refute it or support its assertion. |
 | `CC-C31-4` | Compare only jointly admissible cases. An unresolved possible counterexample leaves inclusion open (§4.1). |
 | `CC-C31-5` | Changes to the scheme or signature require renewed assessment. Neither identifies the relation occurrence. |
-| `CC-C31-6` | Test continuity on the domain, criterion, contrasting candidates and receiving use. Preserve old judgments under their own editions. |
+| `CC-C31-6` | Test continuity on the domain, criterion, any contrasting candidates and receiving use. Preserve old judgments under their own editions. |
 | `CC-C31-7` | On a locality change test identity before any proposed C.3.3 correspondence. |
 | `CC-C31-8` | Scope is absent from the kind, and `U.Work`, one `W : U.Work`, and any episteme about W remain distinct. |
 

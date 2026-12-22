@@ -6,12 +6,12 @@ section_id: "C.21:6"
 section_title: "Archetypal Grounding (five domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__008_archetypal-grounding-five-domains.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:6 — Archetypal Grounding (five domains)"
-line_start: 66923
-line_end: 66956
+line_start: 66811
+line_end: 66846
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -54,7 +54,7 @@ Two `ReproducibilityRate` results concern the same named set of tested benchmark
 
 **Which team reproduced enough findings?** The rate alone may leave open how many teams succeeded on each claim. Now follow each team across claims. Which did it attempt, after what preparation and with whose help? Running the supplier’s program can reproduce a score while leaving independent implementation untested.
 
-For example, count a claim as replicated if at least one independent team reproduces it. Ten such teams each try the same three claims. The numbers succeeding are 10, 7 and 1 respectively. The rate is 3/3. How many teams reproduced at least two? All ten reproduced the first claim. If the team that reproduced the third was among the seven that reproduced the second, seven qualify. Otherwise eight do. The general calculation gives the same upper bound. Nine teams would need 18 passes and could account for at most 9 + 7 + 1 = 17. With only the three totals and no further restrictions, at least seven qualify, but you cannot name one yet. To nominate one, inspect up to three team records or have the record holder pick from four agreed names ([C.2.2:4.3.1](https://fpf.tools/C.2.2:4.3.1)). Requiring **all three** changes the answer to zero or one.
+For example, count a claim as replicated if at least one independent team reproduces it. Ten such teams each try the same three claims. The numbers succeeding are 10, 7 and 1 respectively. The rate is 3/3. How many teams reproduced at least two? All ten reproduced the first claim. If the team that reproduced the third was among the seven that reproduced the second, seven qualify. Otherwise eight do. The general calculation gives the same upper bound. Nine teams would need 18 passes and could account for at most 9 + 7 + 1 = 17. With only the three totals and no further restrictions, at least seven qualify, but you cannot name one yet. To nominate one, inspect up to three team records (after three failures every remaining team qualifies) or have the record holder pick from four agreed names ([C.2.2:4.3.1](https://fpf.tools/C.2.2:4.3.1)). Requiring **all three** changes the answer to zero or one.
 
 **For a new assignment**, check whether the qualifying performances used the same preparation and help the team will have. To assess who can revise the supplier’s method, examine that work (C.22.1:7.1).
 
@@ -70,11 +70,13 @@ The compared cells are `OpenTelemetry:SLO/latency-objective@E4` and `VendorB:SLO
 
 A separate C.2.1 bounded-use claim states suitability for “compare service-latency objective coverage in the 2026 survey” in that direction, using only rows with the aligned 30-day window and tolerating no rolling-window mismatch. The evidence loss note records that the target cell permits a different rolling-window convention; the comparison still requires current A.10 reliance on the bounded-use claim.
 
-That directed relation is one counted member of the declared AlignmentDensity cell set; it does not make all tracing-ecosystem readings comparable.
+Count that directed relation once in the numerator of AlignmentDensity and the compared cells in the denominator (§4.1). The relation leaves other tracing-ecosystem comparisons open.
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-What aspect of a field's traditions matters to the decision maker? If two contributions are sampled independently from the declared population with its observed shares, the probability that they come from the same tradition is the sum of the squared shares, the HHI used by `TraditionShareConcentration`. `TraditionShareEntropy` uses normalized Shannon entropy with base and category set fixed. It describes the uncertainty about the tradition of one draw. A view may show both. `1-HHI` reverses the concentration orientation and gives the probability of different traditions in the two draws. Its meaning still differs from normalized entropy.
+Draw twice independently from the same distribution of traditions. The probability of a match is HHI, the sum of squared shares (`TraditionShareConcentration`). `1 − HHI` gives the probability of different traditions. For uncertainty about one draw use Shannon entropy `−Σ pᵢ log₂ pᵢ` over positive shares. Here `TraditionShareEntropy` divides this value by `log₂ K` for a fixed set of `K > 1` categories.
+
+**Both can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 

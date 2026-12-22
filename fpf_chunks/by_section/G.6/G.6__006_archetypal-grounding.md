@@ -6,12 +6,12 @@ section_id: "G.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:5 — Archetypal Grounding"
-line_start: 144731
-line_end: 144766
+line_start: 144466
+line_end: 144501
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -63,7 +63,7 @@ keywords:
 
 How could another reader trace a decision back through an evaluation to the observation it relied on? Identify the work that supplied each result, the claim stating it and the relation by which the next piece of work used it. In this pressure example, a measurement team performs dated C.16 measurement Work with bindings for the pressure measurand, detector, calibration, model, input quantities and uncertainty propagation. A distinct C.2.1 episteme states the pressure measurement result.
 
-An evaluation team later performs G.4 `EvaluationWork`, applying one declared acceptance clause through exact A.6.1 bindings and obtaining `unknown`; another C.2.1 episteme states that verdict.
+The evaluation team binds that result episteme to the pressure input of a G.4 acceptance clause. The uncertainty interval straddles its limit. Under the declared rule this `EvaluationWork` returns `unknown`. Another C.2.1 episteme states the verdict.
 
 A decision maker then performs C.11 decision Work, uses the verdict episteme through an exact premise relation and defers. For all three Work occurrences, the performer and Work references are independently established under §4.1.
 
@@ -73,11 +73,11 @@ G.6 may give this chain one `PathId` only after the measurement, work, binding, 
 
 To trace a total, find out which contributions the aggregation actually used and how its rule treated overlaps. For example, an engine programme has several C.16 resource measurements, dated test-run Work occurrences, exact phase and overlap relations, and a shared warm-up allocation rule. An aggregation team performs dated B.1.6 aggregation Work, applies `ProgrammeResourcePolicy-v3` and obtains a typed resource vector with propagated uncertainty; a distinct C.2.1 episteme states it. The path uses the independently established performer and Work refs.
 
-The G.6 path cites every measurement result and episteme, the work-set and overlap relations, the edition-pinned policy, aggregation work, aggregation result, sources, and representation refs. Epoch labels alone do not establish work-part relations. Warm-up energy allocation and uncertainty propagation are performed in the aggregation work; an emissions verdict remains a separate result.
+Here two run totals include the same warm-up. The policy assigns each run its own subsequent consumption and adds the measured warm-up once. The G.6 path cites the component measurement results and the epistemes stating them, the work-set and overlap relations, the edition-pinned policy, aggregation work, aggregation result, sources, and representation refs. Epoch labels alone do not establish work-part relations. An emissions verdict remains separate.
 
 #### G.6:5.3 - Produced model and benchmark use
 
-When a published benchmark cites a trained model, what establishes how the model was produced and what the later test measured? In this case a training team performs dated training Work with identified application bindings. When the account asserts inception or completion, it also cites one local A.15.PROD claim. An evaluation team separately performs benchmark-evaluation Work, applies its declared method and dataset edition and obtains a result under the benchmark's direct governor. A C.2.1 episteme states that result. The path cites independently established performer refs for both Work occurrences. E.17 governs the model card's source-backed face and return to the selected claims, E.24.PUB their actual audience availability, and C.29 any consumed representation correspondence. G.11 supplies currentness when later use depends on edition or freshness.
+When a published benchmark cites a trained model, what establishes how the model was produced and what the later test measured? In this case a training team performs dated training Work with identified application bindings. When the account asserts inception or completion, it also cites one local A.15.PROD claim. The test log identifies the model actually loaded. Match it to the training output or establish the transformation between them and which version the claim concerns. Recover the metric, test conditions and limitations. An evaluation team performs benchmark-evaluation Work using the declared method and dataset edition, with the result governed by the benchmark. A C.2.1 episteme states that result. The path cites independently established performer refs for both Work occurrences. E.17 governs the model card's source-backed face and return to the selected claims, E.24.PUB their actual audience availability, and C.29 any consumed representation correspondence. G.11 supplies currentness when later use depends on edition or freshness.
 
 A G.6 `PathSliceId` may cite that dependency chain for replication. The graph does not infer training from the model's presence, participation from a roster, evaluation from the protocol, superiority from the score, or deployment permission from the model card.
 

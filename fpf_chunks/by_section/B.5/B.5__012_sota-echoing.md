@@ -6,12 +6,12 @@ section_id: "B.5:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:11 — SoTA-Echoing"
-line_start: 49770
-line_end: 49787
+line_start: 49708
+line_end: 49725
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -34,9 +34,9 @@ keywords:
 
 **How do grounds and alternatives arise before a testable hypothesis?** Adapt [Ott and Hannah (2024), Emergent Findings and tables 3–4](https://doi.org/10.1287/stsc.2024.0178): open encounters, mental trials and interpretation can reveal participants and dependencies before a test is formulated. Their longitudinal study of nine ventures describes contingent combinations of practices, not a universally validated algorithm.
 
-Section 4.1.2 connects such constructive work to the existing first-model, reasoning and inquiry-appraisal Methods; that general connection is a methodological synthesis, with domain qualification required.
+Section 4.1.2 connects exploration, model building and appraisal of inquiry. Use an encounter to identify a distinction missing from a first account. Derive what would change if it mattered. Choose the next inquiry by what the practitioner could establish about that difference.
 
-**What does exploring an intended use contribute?** In NASA's engineering process, working through a concept of operations can expose interactions that the initial expectations missed. Agreement on the resulting expectations is a distinct step. The design study by Parsons and Shukla documents how visualization designers developed new questions while exploring possible solutions. In §4.1, use this freedom where framing the question belongs to the inquiry. For a specified result, take a proposed change to the party authorized under the commission to adopt it. The existing aim governs until the applicable terms change it. The distinction is a methodological synthesis. Its application depends on the work entrusted to the practitioner. [NASA Systems Engineering Handbook, §§4.1.1.2.4 and 4.1.1.2.8–9](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/). [Parsons and Shukla, §§4–6](https://arxiv.org/html/2508.07058v1).
+**What does exploring an intended use contribute?** In NASA's engineering process, working through a concept of operations can expose interactions that the initial expectations missed. Agreement on the resulting expectations is a distinct step. The design study by Parsons and Shukla documents how visualization designers developed new questions while exploring possible solutions. In §4.1, use this freedom where framing the question belongs to the inquiry. For a specified result, take a proposed change to the party authorized under the commission to adopt it. The existing aim governs until the applicable terms change it. Exploring a use can generate a new question. The commission determines who can adopt it. [NASA Systems Engineering Handbook, §§4.1.1.2.4 and 4.1.1.2.8–9](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/). [Parsons and Shukla, §§4–6](https://arxiv.org/html/2508.07058v1).
 
 Reopen these choices when a better method at comparable effort changes the attainable result, a receiving use needs a different explanation or criticism regime, or changed tools alter the useful division of contributions.
 

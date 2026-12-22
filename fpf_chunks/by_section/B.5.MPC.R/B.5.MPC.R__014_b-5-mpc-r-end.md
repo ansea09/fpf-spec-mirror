@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:End"
 section_title: "B.5.MPC.R:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__014_b-5-mpc-r-end.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:End — B.5.MPC.R:End"
-line_start: 50979
-line_end: 50980
+line_start: 50917
+line_end: 50918
 dependencies:
   - "A.15.9"
   - "A.3.3"

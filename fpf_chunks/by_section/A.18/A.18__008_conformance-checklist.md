@@ -6,12 +6,12 @@ section_id: "A.18:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.18/A.18__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
   - "A.18:7 — Conformance Checklist"
-line_start: 37743
-line_end: 37763
+line_start: 37690
+line_end: 37710
 dependencies:
   - "A.17"
   - "A.19"
@@ -52,7 +52,7 @@ When defining a new metric template or using measurements, practitioners **SHALL
 6. **Cross-template operations.** For a conversion, establish the relation between compatible Scales and units. For a quantity calculation, identify the model and its conditions under C.16. For a descriptive comparison, apply the rules of the Scales and establish comparability. For an evaluative comparison, state how the recipient prefers one outcome to another. Include preferences on individual Scales when the comparison uses them. A preference over combinations can depend on how their values fit together. If a combined Score is required, identify the ScoringMethod, its preference under A.17-R7, its Score Scale and output range, with bounds where required.
 
 7. **Level optionality:** Use named Levels when they help express the selected Scale's discrete values or non-overlapping categories. Define the categories and their boundaries; leave Level unused for an uncategorized continuous measurement.
-8. **Comparability test:** For a magnitude comparison, use the same Characteristic and Scale, with compatible measurement conditions under C.16. A declared conversion can establish that common basis. A preference judgement additionally uses its declared preference; changing that preference alone does not change the measurement Scale.
+8. **Comparability test:** For a magnitude comparison, use the same Characteristic and Scale, with compatible measurement conditions under C.16. A declared conversion can establish that common basis. Are the measurement conditions jointly possible? Which orders do they permit? A preference judgement additionally uses its declared preference; changing that preference alone does not change the measurement Scale.
 
 A.17 and E.10 supply the vocabulary. A template can expose missing fields; it does not establish that the declared meanings, measurement model or resulting inference are adequate.
 

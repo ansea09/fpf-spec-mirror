@@ -6,12 +6,12 @@ section_id: "C.35:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:5 — Archetypal Grounding"
-line_start: 87658
-line_end: 87691
+line_start: 87427
+line_end: 87460
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -77,7 +77,7 @@ The graph represents the proposal; C.29 applies when a separate mathematical-rep
 
 `C.32` may consume the proposal as candidate input; `C.32.ACE` handles evaluation results.
 
-**Graph grammar or model transformation.** A graph-grammar Method is applied in dated generation Work and returns a claim-bearing result plus a graph representation for a product-line model. This is the transformation branch: C.35 names the Method, Work when performed-work reliance is current, source and result objects, rules, preserved interfaces, lost manufacturing constraints, and transformation trace.
+**Graph grammar or model transformation.** A graph-grammar Method is applied in dated generation Work and returns a claim-bearing result plus a graph representation for a product-line model. This is the transformation branch: C.35 names the Method, Work when performed-work reliance is current, source and result objects, rules, preserved interfaces, lost manufacturing constraints, and transformation trace. Restore and check the manufacturing constraints before treating the output as a buildable design.
 
 If the resulting organization is only proposed, it remains modal content in an architecture claim and the graph remains a representation of that proposal, with C.29 used for an unresolved mathematical-representation choice, transfer, or reliance question. Source or result A.22 structures are cited only when their four discriminators independently resolve.
 

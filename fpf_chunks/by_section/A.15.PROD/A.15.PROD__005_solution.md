@@ -6,12 +6,12 @@ section_id: "A.15.PROD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:4 — Solution"
-line_start: 36032
-line_end: 36248
+line_start: 35979
+line_end: 36195
 dependencies:
   - "A.1"
   - "A.10"
@@ -37,7 +37,7 @@ keywords:
 
 ### A.15.PROD:4 - Solution
 
-The practitioner **MUST** choose one of the three production questions, identify the subject of the requested claim and gather the facts that decide it. Identify the Work when attributing a change or closing production. The practitioner **MUST** state each answer as a separate local compound relation-bearing claim and **MUST** stop or return a blocker when a required predicate, criterion, applicability rule, boundary fact, work granularity, or transformation-composition rule is missing.
+The practitioner **MUST** separate the production questions the recipient needs answered, identify the subject of the requested claim and gather the facts that decide it. Identify the Work when attributing a change or closing production. The practitioner **MUST** state each answer as a separate local compound relation-bearing claim and **MUST** stop or return a blocker when a required predicate, criterion, applicability rule, boundary fact, work granularity, or transformation-composition rule is missing.
 
 When the receiving use needs the separately referable claim, identify its C.2.1 episteme. When the receiving use also depends on availability to an audience through a form or carrier, establish the separate E.24.PUB publication occurrence.
 
@@ -61,7 +61,7 @@ The practitioner **MUST** use only objects needed by the selected branch:
 
 | Working name | Object and governor | Required contribution |
 | --- | --- | --- |
-| `productIdentitySpecification` | one C.2.1 predicate-definition episteme whose subject pattern states the identity rule; any continuing-edition relation to another specification episteme is stated separately | states the identity rule before inception without pretending that a future entity exists |
+| `productIdentitySpecification` | one C.2.1 predicate-definition episteme whose subject pattern states the identity rule; any continuing-edition relation to another specification episteme is stated separately | identifies the rule applicable at inception without presupposing a future entity |
 | identity-specification applicability basis | one named applicability predicate with its participants and boundary facts, or one filled local compound claim selected under A.6.RCD disposition 2 | applies the specification episteme to the candidate basis, subject context, and candidate `inceptionBoundary`; it introduces no universal applicability relation |
 | `producedEntity` | one `U.Entity`, designated only after inception | is the entity whose identity rule first became true |
 | `productionMethod` | one `U.Method` under A.3.1 | states the governed way of doing, intended production effect, applicability, and relevant identity or completion criterion meaning |
@@ -72,7 +72,7 @@ The practitioner **MUST** use only objects needed by the selected branch:
 | `completionSubject` | the state-bearing entity or continuing referent judged by the completion criterion | keeps the criterion's subject explicit instead of applying a product-state test to Work |
 | `productionCompletionCriterion` | one C.2.1 predicate-definition episteme whose subject pattern states the state-satisfaction rule; any continuing-edition relation to another criterion episteme is stated separately | states what state of `completionSubject` counts as satisfying the production requirement at the candidate boundary |
 | production-work closure governor | one declared subject predicate or one filled local A.6.RCD claim that connects criterion satisfaction for `completionSubject` to closure of `productionWork` at the boundary | states why the Work is complete; criterion satisfaction alone does not supply this link |
-| local assertion | one C.2.1 episteme | carries only the state-satisfaction claim or the production-work-completion claim needed by the selected question |
+| local assertion | one C.2.1 episteme | states one answer, including a separate claim for state satisfaction and another for Work completion when both matter |
 
 For `currentWork`, recover every performer through A.13, then let A.15.1 independently admit the Work from its history, at least one obtaining `enactsMethod` relation, extent, and at least one obtaining locally declared containing-system relation.
 
@@ -146,7 +146,7 @@ If applicability changes, qualify a new claim or identify its blocker. Preserve 
 
 In the bilingual example, establish what each publisher released. If the two releases jointly met the rule, you can credit both even when you lack grounds for treating their works as parts of a single Work. Keep incomparable minimal work composites separate unless a selection rule applies.
 
-**Regulated-identification boundary.** Identifier allocation and entity inception are separate claims. If the applicable subject-identity rule makes allocation constitutive, apply that rule. When a practice keeps allocation at build or registration separate from entity status, the identifier supplies designation and continuity only. First existence then requires a separate applicable identity rule; its absence yields the identity-governor blocker.
+**Regulated-identification boundary.** Identifier allocation and entity inception are separate claims. If the applicable subject-identity rule makes allocation constitutive, apply that rule. When a practice keeps allocation at build or registration separate from entity status, the identifier helps identify the candidate again. Establish continuity separately. First existence then requires a separate applicable identity rule; its absence yields the identity-governor blocker.
 
 #### A.15.PROD:4.6 - Recover state satisfaction and historically indexed production completion
 

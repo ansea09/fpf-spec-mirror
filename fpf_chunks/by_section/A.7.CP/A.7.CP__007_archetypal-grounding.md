@@ -6,12 +6,12 @@ section_id: "A.7.CP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.CP/A.7.CP__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
   - "A.7.CP:5 — Archetypal Grounding"
-line_start: 28857
-line_end: 28870
+line_start: 28827
+line_end: 28840
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -29,7 +29,7 @@ keywords:
 
 **Relation-occurrence inquiry.** Ontology-analysis work returns `SupportOccurrenceInquiryDecision-17`: the receiving claim requires an occurrence distinction, but the applicable subject rule does not yet establish whether removal and reinstallation identify one occurrence or two. The result relies on `A7CP-01` and `A7CP-10` to keep the represented relation, its obtaining, occurrence identity, and currentness separate; it returns the missing subject rule instead of inventing that rule. Two reasoning-basis occurrences name the same work and receiving result but different basis claims. The other ten claims stay latent.
 
-**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Four result-specific relation occurrences connect that decision to `A7CP-01`, `A7CP-03`, `A7CP-05`, and `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
+**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Three reliance occurrences connect that decision to `A7CP-01`, `A7CP-03` and `A7CP-05`. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
 
 **Same-work selective reopen.** `ReasoningWork-19` returns `WarrantyClaimAnalysis-19` and `AlternativeOntologyComparison-19`. Each has its own relation occurrence to `A7CP-10`.
 

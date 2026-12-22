@@ -6,12 +6,12 @@ section_id: "G.0:5"
 section_title: "Archetypal Grounding — Tell–Show–Show; System / Episteme"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.0/G.0__006_archetypal-grounding-tell-show-show-system-episteme.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)"
   - "G.0:5 — Archetypal Grounding — Tell–Show–Show; System / Episteme"
-line_start: 141689
-line_end: 141719
+line_start: 141418
+line_end: 141448
 dependencies:
   - "A.10"
   - "A.17"
@@ -60,7 +60,7 @@ Two laboratories each test a candidate electric drive on the same specified duty
 
 The team averages an ordinal safety rating, mixes units (“kWh” vs “MJ”), and silently treats missing lanes as zeros. Cross-lab reuse also leaves any differences in measurement meaning and their effects unexplained.
 
-Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
+Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. Pair work with input from the same drive and cycle or justify the substitution. With uncertain pairing use bounds covering all supported pairings. Leave a ranking open if it depends on the pairing. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
 
 A conformant `CG‑Spec`:
 

@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:10 — Rationale"
-line_start: 121881
-line_end: 121889
+line_start: 121608
+line_end: 121616
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -45,6 +45,6 @@ Teams already write small comparative review units, often as comparison notes or
 What they usually lack is a disciplined way to keep that unit useful without letting it imply equivalence, an unstated hypothesis, pressure to redesign, or a release decision.
 
 The pattern protects that everyday use of bounded comparisons.
-It keeps a comparative review unit usable by making five entries visible enough to inspect: the bounded comparative review unit, the source references, the bounded comparative lift, the blocked downstream claim or effect, and the boundary trigger that would end interpretation.
+For each comparison identify the unit, sources, criterion and contrast established. Include a blocked use or a reason to reopen the comparison where the distinction matters.
 A team can compare available source epistemes or source publications while keeping the authority of the comparison within its bounds.
 

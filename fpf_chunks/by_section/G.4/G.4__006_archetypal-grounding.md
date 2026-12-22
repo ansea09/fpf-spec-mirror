@@ -6,12 +6,12 @@ section_id: "G.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:5 — Archetypal Grounding"
-line_start: 143565
-line_end: 143607
+line_start: 143294
+line_end: 143338
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,18 +61,20 @@ keywords:
 A team working within a CG‑Frame must choose and justify a set of candidate methods (possibly a selected set or a set retained in an archive) under explicit legality, evidence, and scope constraints. CHR provides the typed measurement basis; CAL declares auditable predicates and flows that separately grounded runtime work may apply.
 
 **Declarations for choosing a set of research methods.**
-Use: R&D selected-set choice. The pack names the exact CG frame and EntityOfConcern, candidate-set `ClaimScope`, ReferencePlane, and evaluation window. CHR defines `SafetyClass(ord↑)`, `CostUSD_2026(ratio↓)`, `Readiness(nominal)`.
+Each chosen method must be safe. Together the methods must fit the research budget. The charter fixes the CG frame, EntityOfConcern and ReferencePlane. Use a separate `ClaimScope` for each test with its evaluation window. CHR defines `SafetyClass(ord↑)`, `CostUSD_2026(ratio↓)` and `Readiness(nominal)`.
 
 * `CAL.Operator: DominatesPareto`
-  Signature over CHR types, precondition references CHR guard macros.
+  Each feasible nonempty set here has a least safety class on the common scale. The team prefers lower total cost and a higher minimum class. Require a strict improvement on at least one and no loss on either. Check the CHR guards first. `Readiness` supplies no order here.
 * `CAL.AcceptanceClause: AC_SafetyGate`
-  Reusable typed predicate for `SafetyClass` (and its levels), citing `SafetyResultArgument-D1`, the A.6.1 argument declaration that admits a C.16 measurement-result episteme for that Characteristic. Thresholds are valid for the stated `ClaimScope` and evaluation window; unknown handling uses tri-state pins. The clause names no current measurement-result episteme.
+  Apply the safety threshold to each method. `SafetyResultArgument-D1` admits C.16 results for `SafetyClass` under A.6.1.
+* `CAL.AcceptanceClause: AC_Budget`
+  Compare `CostUSD_2026` for the proposed set (`SetCostArgument-D1`) with the budget. Include joint costs and count shared expenses once. Both clauses specify thresholds, scope, window and tri-state policy. Bind actual results on application.
 * `CAL.Flow: Flow_ParetoPortfolio`
-  Declares a selected-set result kind; gated by `AC_SafetyGate` and `AC_Budget`.
+  Among nonempty sets meeting the research requirements and passing both gates, return the non-dominated ones under the declared rule. An unaffordable set may consist entirely of safe, individually non-dominated methods.
 * `CAL.EvidenceProfile: EP_SafetyEvidence`
-  Declares anchor ids and freshness policy pins required for `SCR`.
+  This profile and `EP_SetCost` give the evidence anchors and currentness pins for the two tests.
 
-When this CAL pack supplies selector gates, it publishes `TaskMapRef=<SafetySelectionMap, E3>`. That map cites `CALCharterRef=<SafetyCALCharter, E2>`, C.22 `TaskSignatureRef=SafetyPortfolioTaskSignature-E4`, the exact task, and edition-bearing refs `AC_SafetyGate-E2`, `Flow_ParetoPortfolio-E1`, `DominatesPareto-E3`, and `EP_SafetyEvidence-E4`; it contains no threshold values. Downstream G.5 consumes the exact TaskSignatureRef and this TaskMapRef together, verifies that the map cites the same signature, and resolves the charter and declarations through their refs. If the charter or a cited clause changes, G.4 publishes another TaskMap edition; selectors that still cite `<SafetySelectionMap, E3>` continue to replay the old boundary.
+`TaskMapRef=<SafetySelectionMap, E4>` cites the task, `CALCharterRef=<SafetyCALCharter, E2>`, `TaskSignatureRef=SafetyPortfolioTaskSignature-E4`, `AC_SafetyGate-E2`, `AC_Budget-E1`, `Flow_ParetoPortfolio-E2`, `DominatesPareto-E3`, `EP_SafetyEvidence-E4` and `EP_SetCost-E1`. G.5 resolves the declarations and verifies the signature. Keep edition E3 available for replay. Its omission of the budget clause prevents using that map to establish affordability.
 
 **When a result uses a different meaning or reference plane.**
 A `SafetyClass` result uses an expression with a different F.17 source-local meaning or comes from another ReferencePlane. CAL may author a clause using it only after the exact F.17 cells and obtaining F.9 relation are cited when meanings differ, and the applicable plane or edition crossing records are cited when those values differ. The clause keeps its declared `ClaimScope` and window; the import does not silently widen either.
@@ -95,7 +97,7 @@ Because this worked case states that the Work was performed under an assignment,
 
 For the pump-triage use in G.5 §0.5, consider a separately declared gated variant. `AC_InputConditionGate-E1` accepts a declared probability of at least 0.85 that both the measurement series is valid (event A) and its time alignment is valid (event B) for the same 24-hour input. Its scope, evaluation window, result-input declaration, and `unknown` behavior belong to this G.4 clause, not to the default composition rule. `PumpInputEvidence-E1` supplies the receiving model and provenance for those event meanings and probabilities. An applicable `TaskMapRef` binds that clause, profile, and the matching C.22 task signature.
 
-Suppose the application inputs establish P(A)=0.9 and P(B)=0.9 and the profile's model establishes independence. The model gives P(A ∩ B)=0.81, so the clause returns `fail`. Minimum 0.9 would incorrectly pass. With only these two marginals the joint probability can range from 0.8 to 0.9. At the 0.85 threshold, both a pass and a fail are consistent with the marginals. The clause returns `unknown` and its declared downstream degrade/abstain behavior applies. A formal lane tag supplies no further information about the dependence. For a criterion of at least 0.8, the lower bound already suffices.
+Suppose the application inputs establish P(A)=0.9 and P(B)=0.9 and the profile's model establishes independence. The model gives P(A ∩ B)=0.81, so the clause returns `fail`. Minimum 0.9 would incorrectly pass. With only these marginals, the intersection is at most 0.9 (it lies in each event) and at least 0.8 (the union cannot exceed 1). Coincident failures give 0.9 and disjoint failures give 0.8. At the 0.85 threshold, both a pass and a fail are consistent with the marginals. The clause returns `unknown` and its declared downstream degrade/abstain behavior applies. A formal lane tag supplies no further information about the dependence. For a criterion of at least 0.8, the lower bound already suffices.
 
 For a different receiving question that asks only for a qualified comparison on existing heterogeneous support, the profile retains the proof, empirical contributions, shared-bias limitations, and contrary evidence under B.1.3/C.2.2. It does not invent a probability or apply `AC_InputConditionGate-E1` to that different question. The ordinary G.5 shortlist remains available without an additional assurance calculation.
 

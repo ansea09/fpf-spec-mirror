@@ -6,12 +6,12 @@ section_id: "C.40.DC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:5 — Archetypal Grounding"
-line_start: 96798
-line_end: 96857
+line_start: 96580
+line_end: 96639
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -71,7 +71,7 @@ This constructed example stipulates a service unit's manual qualification arrang
 
 The finite change is adding and maintaining the index, not merely subtracting twenty minutes. Discarding the index could reverse its future use but would not recover spent setup time. A later model-assisted retrieval candidate would start from whichever configuration is then assumed, including its index-maintenance burden; it cannot reuse today's `S0` silently.
 
-The return is a conditional configuration and two decisive questions: can the access owner qualify the proposed custody/use, and can the unit supply setup, verification, and maintenance without violating protected continuing Work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
+Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 
 #### C.40.DC:5.3 - The AI subject is the arrangement being changed
 

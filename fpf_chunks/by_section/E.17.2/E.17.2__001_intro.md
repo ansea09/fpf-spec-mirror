@@ -6,12 +6,12 @@ section_id: "E.17.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:intro — Intro"
-line_start: 119580
-line_end: 119616
+line_start: 119339
+line_end: 119375
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -39,7 +39,7 @@ keywords:
 
 **What this buys.** TEVB supplies a four-position authoring template. Once a project has constituted its own catalogue L and bound four local references to four viewpoint epistemes, that project can reuse the resulting local family while keeping candidate episteme, described holon, conformance, cross-view relations, and publication separate. One use may select just one bound member.
 
-**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If L or the declaration is new, missing, or disputed, use E.17.1:4.2 to constitute or verify `<G_L, K_L, R_L>` for that edition. If a needed P edition is missing, author and admit it under E.17.0 before binding its reference.
+**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, first obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
 
 Reuse those results while the catalogue edition, effective scheme, declaration, and relied-on premises remain unchanged.
 
@@ -51,7 +51,7 @@ Before the four bindings exist, the result is only an authoring template, not a 
 
 Add another member, structured viewpoint-authoring witness, C.13/A.22 organization, construction history, cross-view relation, evaluation, or publication object only when a named receiving use depends on it.
 
-**Not this pattern when.** Keep a one-off viewpoint local when no recurring four-position family is needed. Author another E.17.1 declaration for safety, assurance, information, mission, deployment, business, publication, or architecture-framework-specific concerns outside the four TEVB positions. TEVB is not a universal architecture framework.
+**Not this pattern when.** Keep a one-off viewpoint local when no recurring four-position family is needed. Consider another E.17.1 declaration for recurring safety, assurance, information, mission, deployment, business, publication, or architecture-framework-specific concerns outside the four TEVB positions. TEVB is not a universal architecture framework.
 
 > **Tech-name:** `TEVB` — the template name, not a family designator or catalogue value
 > **Plain-name:** project-local typical engineering viewpoint bundle template for holons

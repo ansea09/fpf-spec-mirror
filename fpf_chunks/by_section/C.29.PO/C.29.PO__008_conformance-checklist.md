@@ -6,12 +6,12 @@ section_id: "C.29.PO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:7 — Conformance Checklist"
-line_start: 76517
-line_end: 76520
+line_start: 76384
+line_end: 76387
 dependencies:
   - "A.18"
   - "A.19"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. In §4.2.4, show two possible cases that only a check within the required group can separate.
+Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. To claim a group must be checked, establish two possible cases that only a check in that group can separate (§4.2.4).
 

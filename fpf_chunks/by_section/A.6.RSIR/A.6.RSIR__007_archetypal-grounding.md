@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:5 — Archetypal Grounding"
-line_start: 24151
-line_end: 24176
+line_start: 24117
+line_end: 24142
 dependencies:
   - "A.10"
   - "A.15"
@@ -69,7 +69,7 @@ If the wording is in a proposed gate rule, first recover whose decision the rule
 
 A separate positive example illustrates an A.6.1 argument label. In the current `recognizeAdmittedHolonCandidate` declaration, `candidate` is an `ArgumentDeclaration` meaning one entity being evaluated, with `ValueKind = U.Entity`; `recognitionJudgment` is the declared result meaning. Under A.6.1, the project independently identifies the bounded recognition-evaluation invocation `P-37` by that declaration's application predicate, identity rule, and extent rule. During `P-37`, Pump #37 is bound under `candidate`, and the returned value `unknown` is bound under `recognitionJudgment`.
 
-In a call representation such as `recognizeAdmittedHolonCandidate(target = Pump-37, ...)`, the named-argument position `target` corresponds to the declared `candidate` meaning but is neither the declaration nor either binding. The practitioner writes: "`target` is the call label; A.6.1 declares `candidate : U.Entity`; during application `P-37`, Pump #37 is bound as candidate." Stop there unless the receiving claim needs the result binding or another subject pattern.
+Suppose the call convention in `recognizeAdmittedHolonCandidate(target = Pump-37, ...)` maps `target` to `candidate` and `Pump-37` denotes Pump #37. That explains the representation. The binding of Pump #37 in `P-37` was established separately. Recover the result binding if the use requires it.
 
 #### A.6.RSIR:5.1 - Near-Miss Checks
 

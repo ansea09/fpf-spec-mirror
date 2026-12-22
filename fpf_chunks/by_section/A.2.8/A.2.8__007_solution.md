@@ -6,12 +6,12 @@ section_id: "A.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__007_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:4 — Solution"
-line_start: 9038
-line_end: 9183
+line_start: 9017
+line_end: 9162
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -76,7 +76,7 @@ For proposed occurrence `C`, the direct predicate `C : U.Commitment` obtains onl
 
 For the A.2.9 path, establish the act or combination of acts that the current rule recognizes. One representative can act for several parties within a mandate. A joint declaration can have several performers. Separate approvals may together institute one bearer’s duty. For each act, establish the contributions, representation and any assignment-bound attribution on which institution depends. Another actual basis, including a condition under an applicable rule, is usable when the pattern for that subject gives its obtaining conditions.
 
-If the corpus lacks the constitutive rule or the required instituting-relation predicate, return `missing-governor[individual commitment institution]`. If available facts establish that a required obtaining condition is false, the proposed commitment does not obtain. If a required evidence dependency is unavailable, reliance on the assertion is `unknown`; do not invent the relation or infer its negation.
+A failed necessary condition rules out this occurrence. If deciding evidence is still missing, reliance on the unresolved assertion is `unknown`. If the corpus lacks the constitutive rule or the required instituting predicate, return `missing-governor[individual commitment institution]`. Neither gap rules out a duty under another prescription.
 
 #### A.2.8:4.3 - Occurrence Identity and Continuity
 

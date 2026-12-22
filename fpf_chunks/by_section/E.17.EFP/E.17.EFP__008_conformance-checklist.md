@@ -6,12 +6,12 @@ section_id: "E.17.EFP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:7 — Conformance Checklist"
-line_start: 121096
-line_end: 121135
+line_start: 120833
+line_end: 120872
 dependencies:
   - "A.10"
   - "A.15"
@@ -51,11 +51,11 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 0. **CC-EF-0 — Exact episteme and sufficient expression are recoverable.**
    Identify the source through ClaimGraph, exact EntityOfConcern and effective ReferenceScheme. Compare the declared use with the reader’s original question. For a promised explanation, the expression and its accessible source supply the relation and grounds the reader needs, or identify the part the expression supports and the question still open. Preserve answer-changing qualifications, source return and use-relevant omissions. Whole-source coverage is not required. Insufficiency returns the exact gap, not an invented target. A changed target needs its own identity and an independently obtaining source-to-target relation. A speculative causal or counterfactual claim belongs to a separate B.5.2 hypothesis episteme.
 1. **CC-EF-1 — Explanation class follows identity.**
-   The class is named for the publication expression after CC-EF-0. It is not used as episteme identity or source-to-target evidence.
+   The class is named for this use of the publication expression after CC-EF-0. It is not used as episteme identity or source-to-target evidence.
 2. **CC-EF-3 — Source reference and blocked downstream use are explicit.**
-   The compact note states source reference, bounded explanation-reader use, blocked downstream use, and reopen or boundary condition.
+   The compact note states the source and intended reading. Include limits and conditions for reconsideration that affect that use.
 4. **CC-EF-5 — No new A.6.B boundary claims on explanation faces.**
-   The no-new-boundary-claims rule is explicit on explanation faces. The blocked claims are law claims tested under A.6.B, use-boundary claims, deontic or commitment claims, and effect or evidence claims.
+   Report established rules with their sources and limits. Introduce no new A.6.B law, use boundary, duty, commitment, effect or evidence claim on this face.
 5. **CC-EF-7 — No second face family.**
    A publication-side reviewer can tell why the case remains explanation-facing rather than becoming a second semantic rule track.
 
@@ -74,9 +74,9 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 6. **CC-EF-10 — Reopen triggers match the class.**
    The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change.
 7. **CC-EF-11 — Every non-obvious source-linked connective has a basis in the source.**
-   The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Without the basis, the added claim becomes an exact target episteme under its direct pattern or exits EFP.
+   The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Withhold an unsupported connection. When the expression asserts new content, identify and justify the target separately.
 8. **CC-EF-12 — Derivative renderings keep source links operative.**
-   A fork, adaptation, translation, generated explanation, tutorial, access-format conversion, or other derivative rendering that will guide work or reliance maps each operative claim to the exact source passage, carrier path, or project record that evidences it and names that record's FPF kind when material. If these requirements are not met, restrict the rendering to reader help or apply `A.6.3.CSC` as appropriate.
+   A fork, adaptation, translation, generated explanation, tutorial, access-format conversion, or other derivative rendering that will guide work or reliance maps each operative claim to the exact source passage, carrier path, or project record that evidences it and names that record's FPF kind when material. If a required mapping is missing, withhold reliance on the claims that need it. Keep independently supported uses. Apply `A.6.3.CSC` where coarsening matters.
 9. **CC-EF-13 — Generated explanation reliance boundary is explicit.**
    For any relied-on explanation, establish the operative claim and the grounds required by the receiving use. A correctly transcribed archival entry can supply the requested date whether a person or a generator extracted it. Identify the generation, editing or verification work when the conclusion depends on that contribution. To credit an author with an entrusted judgement, establish what was supplied and what the author chose or justified. Evidence, assurance, approval, gate passage, release reliance and Work authority retain their direct grounds.
 

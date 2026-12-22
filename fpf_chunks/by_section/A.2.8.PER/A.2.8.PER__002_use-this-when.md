@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:0 — Use this when"
-line_start: 9330
-line_end: 9345
+line_start: 9309
+line_end: 9324
 dependencies:
   - "A.10"
   - "A.13"
@@ -35,7 +35,7 @@ keywords:
 
 ### A.2.8.PER:0 - Use this when
 
-Use this pattern when a policy, approval, permit, system-role rule, boundary claim, readiness check, or later work use needs to distinguish five questions:
+Use this pattern to establish a right under a standing rule or a grant, and to distinguish five claims about permission and conduct.
 
 - whether a sufficiently complete current frame supports a `NonProhibitionFinding@Context`;
 - whether a valid grant currently obtains as `GrantedPermissionRelation@Context`;
@@ -43,7 +43,7 @@ Use this pattern when a policy, approval, permit, system-role rule, boundary cla
 - whether checked actual work supports a `NonViolationFinding@Context`; and
 - whether an incompatible current grant and norm require `PermissionNormConflictFinding@Context`.
 
-First establish what makes the action permissible for this beneficiary, scope and time. A standing rule may permit the action directly when its conditions hold. Apply that rule to the case. For a grant already issued to a class of beneficiaries, identify that grant and establish that the present beneficiary qualifies. A positive answer by either route can settle the practical question without issuing a fresh permit. An instrument can also grant one right to several named parties together. Apply its terms to their joint action (§4.2). Use §§4.3–4.6 for a grant, exercise or finding that satisfies the corresponding declaration.
+**May this beneficiary act here and now?** Identify the rights needed together. A standing rule and the facts it requires can confer a right directly. An existing grant to a class can cover a qualifying member. For a joint right test the parties’ action together (§4.2). Check incompatible norms over the actual overlap, including narrower prohibitions. Use §§4.3–4.6 for findings, grants and their exercise.
 
 **Not this pattern when.** Use `A.2.8` for one actual bearer's obligation, recommendation-as-duty, or prohibition; `A.2.9` for the communicative work that institutes or revokes a grant; `A.6.B` for L/A/D/E classification; `A.15.5` for work-entry readiness; `A.21` for gate decisions; and `A.15.1` for the identity and result of performed work.
 

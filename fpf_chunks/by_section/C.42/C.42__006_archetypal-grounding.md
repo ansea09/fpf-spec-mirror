@@ -6,12 +6,12 @@ section_id: "C.42:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:5 — Archetypal Grounding"
-line_start: 99670
-line_end: 99745
+line_start: 99452
+line_end: 99527
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -32,7 +32,7 @@ The examples trace proposed savings through the work that depends on the result.
 
 The slides duplicate the table. The work owner checks who uses the slides and what the parties promised for the eight weeks ahead. Only the weekly recipient uses the slides or is entitled to them. That recipient and the work owner can change the agreement. Once their agreement to accept the table takes effect for those weeks, the group can stop preparing slides. Had the parties left the format to the group, the same evidence about use would have allowed the group to choose the table directly.
 
-The group traces recurring corrections to mismatched source editions. It can check row identities against the authoritative edition before preparing the comparison. This extra step prevents that mismatch. The group still checks the validity of the measurements themselves.
+The group traces recurring corrections to mismatched source editions. Before comparing values, the group matches the rows and their contents to the required edition. The same row numbers can recur across editions. A mismatch now sends the group back to the source. The group still checks the validity of the measurements themselves.
 
 All three alternatives below can supply the agreed comparison, including the treatment of unresolved rows. The estimates use staff minutes and include any change to the recipient’s effort at the stated weekly volume.
 
@@ -42,7 +42,7 @@ All three alternatives below can supply the agreed comparison, including the tre
 | Revised manual way | 40 | 75 | 640 |
 | Integrated tool | 300 | 45 | 660 |
 
-The present 100 minutes comprise 60 minutes of necessary preparation and verification, 20 of duplicate presentation work and 20 of correction of the specified mismatch. These categories do not overlap. The revised manual way keeps the 60, adds 10 for the identity check and 5 for support of the changed arrangement, and removes the duplicate and specified correction.
+The present 100 minutes comprise 60 minutes of necessary preparation and verification, 20 of duplicate presentation work and 20 of correction of the specified mismatch. These categories do not overlap. The revised manual way keeps the 60, adds 10 to check contents against the edition and retrieve the correct rows on mismatch and 5 for support of the changed arrangement, and removes the duplicate and specified correction.
 
 The tool uses the qualified source identifiers to prepare the comparison and hold unsupported rows. Its 45 minutes include 25 for preparation and verification, 10 for exceptions and 10 for maintenance.
 

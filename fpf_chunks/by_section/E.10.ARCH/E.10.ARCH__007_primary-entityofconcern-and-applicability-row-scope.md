@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:1"
 section_title: "Primary EntityOfConcern and applicability-row scope"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__007_primary-entityofconcern-and-applicability-row-scope.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:1 — Primary EntityOfConcern and applicability-row scope"
-line_start: 113217
-line_end: 113247
+line_start: 112971
+line_end: 113001
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,13 +67,13 @@ keywords:
 
 The primary `EntityOfConcern` for this pattern use is the pattern-local authoring and publication architecture of `WordingUseRestorationApplicabilityRow` rows. The project object exposed by the wording is recovered under its own defining or constraining rule.
 
-A row may use `semanticAreaBaseConcept`, `semanticArea`, `semanticAreaSenseFamily`, and `ontologicalNeighborhood` as author-facing routing coordinates. Its minimum semantic content is:
+A row may use `semanticAreaBaseConcept`, `semanticArea`, `semanticAreaSenseFamily`, and `ontologicalNeighborhood` as author-facing routing coordinates. A shared row gives the recurring question and how to resolve it. For a particular repair establish
 
-- the recurring wording use recognized by `E.10`;
-- the exact governed entity, value, episteme, obtaining direct relation, or representation exposed by that use;
-- the exact claim or use being made;
-- the rule that defines or constrains that object, relation, or representation, and the pattern ID that locates the rule;
-- the repaired wording; and
+- the wording and what the reader needs to do,
+- the entity, value, episteme, relation claim or representation involved,
+- the exact claim or use and its grounds,
+- the governing rule and its pattern ID,
+- the repaired wording and
 - the admissible reader use that survives.
 
 A negative boundary is not row-minimum content. Add one only when independent local evidence makes the exact rival reading plausible to the intended reader and deleting the boundary would change understanding, selection, safety, reliance, stop, or action. State it once and in the smallest useful form.

@@ -6,12 +6,12 @@ section_id: "E.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:4 — Solution"
-line_start: 127659
-line_end: 127943
+line_start: 127375
+line_end: 127663
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -47,7 +47,7 @@ Test the rubric against that use. Could a work which answers a different questio
 
 When several contributions are needed, retain what their available evaluations establish and ask about the necessary connection still unanswered. A good explanation, a supported source claim and a correct constituent operation can all remain valid while their combined use is unestablished. Evaluate that connection for its own object and use. Combining unlike scores cannot establish quality for the whole.
 
-Read the request in the words the evaluator will receive. If the requester supplies the criterion, a model or the relation between two contributions, what can the assigned work establish about using it? If the judgement concerns the practitioner's ability to choose or construct it, identify where the practitioner made that choice under the conditions being evaluated. An observation, the design itself or an earlier record can already establish it. Ask for the reasoning when the judgement requires it and the available work leaves it open. Where a narrower assessment supplies a premise, keep the wider evaluation question with whoever is responsible for its conclusion.
+Read the request in the words the evaluator will receive. If the requester supplies the criterion, a model or the relation between two contributions, what can the assigned work establish about using it? If the judgement concerns the practitioner's ability to choose or construct it, identify where the practitioner made that choice under the conditions being evaluated. Observations or a record can establish the choice. Use the design itself when its provenance and the help supplied distinguish the practitioner’s choices from those given. Ask for the reasoning when the judgement requires it and the available work leaves it open. Where a narrower assessment supplies a premise, keep the wider evaluation question with whoever is responsible for its conclusion.
 
 Write the request in ordinary language with these bindings recoverable, as in section 5. The local names and schemas below specify their exact meanings when the question is represented as a `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration`. Reuse the selected evaluation's adequate descriptions and defaults. Add an intended evaluator's identity or a dated-Work account only when the receiving question requires it.
 
@@ -73,7 +73,7 @@ The local support names ending in `@Context` serve only compatibility and retrie
 | `QualityEvaluationQuestionFrame` | `U.Episteme` whose EntityOfConcern is the exact object version under evaluation; its ClaimGraph carries the requested quality-evaluation question about that version and its exact use bindings. |
 | `QualityEvaluationUseDeclaration` | `U.Episteme` whose EntityOfConcern is the same object version. It describes how evaluation of that version is intended to be performed and interpreted, referring separately to the evaluation pattern, optional semantic Method, selected characteristic space, predicate and any comparator, ClaimScope, quality-model descriptions, expected evidence basis, result form, and qualification window. It may state an eligibility, independence, capability or planned condition for the evaluator when that condition changes the question or admissibility of the result. It may name a particular evaluator, or specify distinct contributors and their relationship, when the question depends on their identity or independence. It contains no actual performer, assignment, or Work occurrence. |
 | `ObjectVersionUnderQualityEvaluation` | Exact `U.Entity` version being evaluated, paired with its exact `U.Kind`. |
-| `EvaluationCharacteristicSpaceSelection` | One exact `U.CharacteristicSpace` selected for this evaluation use. The episteme that specifies the space has its own identity. |
+| `EvaluationCharacteristicSpaceSelection` | Select the exact space under A.19. Use `DeclaredCharacteristicSpace` where the criterion in A.19:5.1.1.1 applies. The episteme that specifies the space has its own identity. |
 | `EvaluationCriterionSelection` | The exact by-value `CharacteristicSpacePredicate`, exact admitted `ComparatorSpecRef`, or both, required by the governing evaluation pattern and, when declared, its separately identified semantic evaluation Method. At least one is present. |
 | `EvaluationClaimScope` | One exact set-valued `U.ClaimScope` governing the evaluation claim. It is not a context label, selected structure, window, or evidence set. |
 | `QualityEvaluationResultConsumingUse` | The specific intended-work, dated-work or decision object expected to use the result, under the rule that directly governs that object, paired with its exact kind and use description. Naming it neither authorizes nor performs that use. |
@@ -104,7 +104,7 @@ QualityEvaluationUseDeclaration <: U.Episteme:
   intendedEvaluatorSystemRef?: U.EntityRef, referencing one admitted U.System when that identity is part of the question. For several required evaluators use evaluatorConditionRef to specify them and their respective contributions. Neither reference asserts performance
   evaluationPatternLocator: U.EntityRef, locating the exact FPF pattern description that contains the defining or constraining ClaimGraph
   semanticEvaluationMethodRef?: U.MethodRef, referencing the separately identified U.Method used for the evaluation
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing one exact U.CharacteristicSpace
+  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing one exact characteristic space under A.19
   selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
   selectedComparatorSpecRef?: ComparatorSpecRef
   evaluationClaimScopeRef: U.EntityRef, referencing one exact U.ClaimScope
@@ -123,7 +123,7 @@ ExpectedEvaluationEvidenceBasis@Context <: U.Episteme:
   referenceScheme: EpistemeInterpretationScheme by value
   editionId
   evaluationPatternLocator: U.EntityRef, locating the same FPF evaluation pattern description
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same U.CharacteristicSpace
+  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same space under A.19
   selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
   selectedComparatorSpecRef?: ComparatorSpecRef
   evaluationClaimScopeRef: U.EntityRef, referencing the same U.ClaimScope
@@ -177,7 +177,7 @@ Use the construction in section 4.0 to settle the requested judgement before exp
 
 An improvement aim is not a command to make every coordinate exceptional. Only the named evaluation can assign a `5`, after the changed object earns it.
 
-The frame may ask for substantive non-dominated proposals that could move named coordinates toward exceptional expression, while admitting `no proposal` or `stay at current value` when every plausible change would add apparatus, proof prose, boundary catalogues, or process evidence while damaging protected qualities. Support that no-proposal result with the review locations checked and references to its evidence basis.
+For further improvement seek substantive proposals that protect the other required qualities. Keep `no proposal` or `stay at current value` available if no warranted improvement is found within the stated limits. Identify the alternatives considered, the limits and the evidence. Ruling out all improvements requires grounds covering the remaining possibilities.
 
 ```text
 QualityEvaluationQuestionFrame <: U.Episteme:
@@ -187,7 +187,7 @@ QualityEvaluationQuestionFrame <: U.Episteme:
   referenceScheme: EpistemeInterpretationScheme by value
   editionId
   qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration about the same object version
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same U.CharacteristicSpace
+  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same space under A.19
   selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
   selectedComparatorSpecRef?: ComparatorSpecRef
   evaluationClaimScopeRef: U.EntityRef, referencing the same U.ClaimScope
@@ -218,6 +218,8 @@ When receiving the result, read its rationale and observations for that connecti
 
 These instructions use the frame's existing `claimGraph`, the declaration's `expectedEvaluationEvidenceBasisRef` and the declared consuming use. The expected evidence basis describes what must be answered; the obtained grounds belong in the evaluation result.
 
+**Can an automated judge support this decision?** Specify the model, task, criterion and setting. Test its judgements against independently warranted answers, including mistakes that would change the recipient's decision. For a claim about performance beyond tuning, use evaluation material independent of that tuning and check coverage of the intended uses. Which errors does it miss? Where does it reject sound work? Use it only for conclusions its reliability supports. If it points to a passage, verify what that passage warrants. Reassess affected uses after a material change in the model, instructions, examples or work population.
+
 For landing-input, corpus-facing, `Stable`, release, external-review or another stated use, evaluate the object under the scope for which the floor was requested. If another use is to be evaluated, open a new `QualityEvaluationQuestionFrame`. An easier scope cannot make the current request pass.
 
 The frame and declaration state the evaluation's intended use. Naming an intended evaluator or planned condition establishes neither a current assignment nor Work. When dated evaluation Work is asserted, establish the A.13 basis of the evaluator or evaluators at the scale asserted and use A.15.1 to admit the Work independently. Keep evidence use, typed result binding or direct result relation, and optional result episteme separate. Add F.6 only when the evaluation account expressly consumes precise assignment-bound attribution. An expected result-form description is not the result, and the consuming work or decision does not become current merely because the frame names it.
@@ -235,7 +237,7 @@ CandidateImprovementProposalRow@Context <: U.Episteme:
   editionId
   qualityEvaluationQuestionFrameRef: U.EpistemeRef, referencing one QualityEvaluationQuestionFrame about the same object version
   evaluationClaimScopeRef: U.EntityRef, referencing that frame's U.ClaimScope
-  reviewLocationDescriptionRef: U.EpistemeRef, referencing one description of the observed location in the reviewed object
+  reviewLocationDescriptionRef: U.EpistemeRef, referencing one description of the observed location in the reviewed object or an identified report about it
   correctionTargetRef: U.EntityRef, referencing the exact entity proposed to change
   correctionTargetKindRef: U.KindRef, referencing the exact kind of the correction target
   affectedEvaluationCharacteristicOrCoordinateRef: U.EntityRef, referencing one governed characteristic or evaluation coordinate
@@ -291,7 +293,7 @@ Outside value ref and kind are paired. When the outside value is a relation, rec
 
 `CandidateImprovementOutsideClaimReference@Context` is a bounded local ClaimGraph node form, not a U-kind, episteme, relation, or relation-reference episteme. It is constructed inside one proposal row without a back-reference to that row. Its node identity is determined by the containing proposal edition and ClaimGraph position.
 
-`reviewLocationDescriptionRef` describes where the issue was observed in the reviewed object. `correctionTargetRef` identifies the exact entity that would change. Keep the observed location distinct from the correction target even when both concern the same object. The row is a faithful typed proposal form of `QualityReviewFindingRow` and one possible member of a `CandidateImprovementProposalPortfolio@Context` set. It describes a proposal. Selection, planning, performed Work, actual Transformation, result binding and proof of improvement each need their own grounds.
+`reviewLocationDescriptionRef` describes where the issue was observed in the reviewed object or a report linked to the exact object and conditions. `correctionTargetRef` identifies the exact entity that would change. Keep the observed location distinct from the correction target even when both concern the same object. The row is a faithful typed proposal form of `QualityReviewFindingRow` and one possible member of a `CandidateImprovementProposalPortfolio@Context` set. It describes a proposal. Selection, planning, performed Work, actual Transformation, result binding and proof of improvement each need their own grounds.
 
 For wording, naming, and precision-restoration proposals, `proposedCorrectionDescriptionRef` states the correction and its intended content effect. Apply `F.19` for the ordinary repair and local revalidation. When the changed FPF-governed expression can alter meaning, `KindRestorationCheck` states the live object, kind, relation, slot or use position, claim kind, admissible use, and scope before and after the change. If the proposed repair cannot preserve those values and no accepted decision justifies changing them, the proposal row remains blocking.
 
@@ -301,13 +303,15 @@ For wording, naming, and precision-restoration proposals, `proposedCorrectionDes
 |---|---|
 | `coordinateImproved` | A named coordinate or status has stronger content evidence after the change. |
 | `floorOnlyClosure` | A below-floor defect was repaired enough for the floor but not exceptional expression. |
+| `defectPersists` | The defect remains after the attempted correction. |
+| `effectUnestablished` | The evidence does not yet decide the effect on the named property. |
 | `unchangedBecauseAlreadySatisfied` | The suggestion was already satisfied. Name the review locations and the evaluation property they already satisfy. |
 | `tradeoffIntroduced` | A repair raised one property and damaged another. |
 | `qualityLossDetected` | The applied or proposed change lowers a value or protected quality. |
 | `outsideObjectUnderImprovementEvaluation` | The suggestion belongs under another exact evaluation or pattern. |
 | `notAdmissibleForDeclaredUse` | The suggestion is rejected for the declared purpose and boundary. |
 
-In the absorption result, state how the object’s quality changed or why it remained the same, using the evaluation of that object. Counting accepted rows does not establish that result.
+Compare the affected properties on the original and changed object. An applied correction can leave the defect intact. Where the effect remains unknown, state what is missing. Counting accepted suggestions settles neither question.
 
 #### E.22:4.6 - OEE and NQD proposal portfolios
 

@@ -6,12 +6,12 @@ section_id: "F.11:15"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__016_acceptance-tests.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:15 — Acceptance tests"
-line_start: 136416
-line_end: 136433
+line_start: 136142
+line_end: 136159
 dependencies:
   - "A.13"
   - "A.15"
@@ -52,12 +52,12 @@ keywords:
 * **SCR-F11-S03 (no universal actuation).** Outputs are typed and related by their direct patterns.
 * **SCR-F11-S04 (agency).** Every claimed actual performer has the A.13 core before independent A.15.1 Work admission; any precise assignment-bound attribution has its later F.6 basis through the same obtaining assignment.
 * **SCR-F11-S05 (separate claims).** MethodDescription membership, enactment, description use, output, observation, and evidence claims use their defining or testing patterns and are not replaced by a generic Bridge or invented description relation.
-* **SCR-F11-S06 (evidence).** The grounds concern the outcome actually at issue. A command or approval can establish a commissioned act of authorization. A claim about subsequent execution or effects has grounds reaching those events.
+* **SCR-F11-S06 (evidence).** The grounds concern the outcome actually at issue. Does this command or approval by this issuer constitute authorization under the applicable rule? A claim about subsequent execution or effects has grounds reaching those events.
 
 #### F.11:15.2 - Regression
 
 * **RSCR-F11-E01 (description update).** Earlier Work and its actual description-use claims remain unchanged.
-* **RSCR-F11-E02 (source drift).** Changed source-local wording reopens only the affected F.9 relation or citation.
+* **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.
 

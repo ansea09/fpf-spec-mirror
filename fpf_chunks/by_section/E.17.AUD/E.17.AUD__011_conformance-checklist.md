@@ -6,12 +6,12 @@ section_id: "E.17.AUD:10"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__011_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:10 — Conformance Checklist"
-line_start: 122171
-line_end: 122189
+line_start: 121898
+line_end: 121916
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -40,13 +40,13 @@ keywords:
 3. **CC-AUD-3 — Outside-work boundary is explicit.**
    The case states what downstream `U.Work`, work planning, decision, gate, or reliance claim remains outside the publication unit under review, including neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation when that distinction matters.
 4. **CC-AUD-4 — The active repair choice is named.**
-   The case returns `stable for current use` when the unit, primary subject, carried publication move, and outside boundary already suffice. Otherwise it names local lexical-head repair, whole-unit primary-subject stabilization, bounded comparison, or the applicable neighboring pattern rather than patching several problem situations at once.
+   Try the repaired reading in the reader’s work. Return `stable for current use` if it settles the intended interpretation. Check any further claim on its own grounds. Otherwise identify the remaining problem and the local repair, whole-unit treatment, comparison or other method it calls for.
 5. **CC-AUD-5 - The next pattern and project-reference boundary is explicit.**
    When the problem calls for `Local Head Restoration`, `PublicationUnit Primary-Subject Discipline`, `E.17.ID.CR ComparativeReviewUnit`, an explanation-faithfulness pattern, or a downstream decision, gate, work, or reliance pattern, name the pattern to apply and the exact project object or record when one is needed.
 6. **CC-AUD-6 — Presentation-form labels do not launder publication-unit kind or downstream claim or effect.**
    `note`, `memo`, `sheet`, `table`, `screen`, and similar labels are clues to presentation form. They do not silently change the unit under review, create proof or evidence, make a release admissible, or establish a downstream claim or effect.
 7. **CC-AUD-7 - A claim-bearing modeling substrate or rationale remains visible.**
-   If the primary subject or carried publication move depends on a modeling substrate or rationale, publish that substrate or rationale briefly enough for review or handle the case by a fuller publication form or neighboring pattern that can carry the needed basis.
+   If the reader needs an underlying model or rationale, make it available where the choice is made (§4).
 8. **CC-AUD-8 — Clearer prose does not silently widen downstream claim or effect.**
    Readability, formatting, and wider circulation may improve the unit, but they do not by themselves turn the unit into approval, policy, assignment, gate, work, or reliance text.
 

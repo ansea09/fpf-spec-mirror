@@ -6,12 +6,12 @@ section_id: "B.5.2.1:10"
 section_title: "Worked micro-example: explanatory rivals and a separate next action"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__011_worked-micro-example-explanatory-rivals-and-a-separate-next-action.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:10 — Worked micro-example: explanatory rivals and a separate next action"
-line_start: 53864
-line_end: 53902
+line_start: 53802
+line_end: 53840
 dependencies:
   - "A.17"
   - "A.18"
@@ -30,7 +30,7 @@ keywords:
 
 **Question and case facts.** In a constructed service case, O1 is a latency rise above eight concurrent requests, O2 an increase in blocked threads, O3 a higher cache-miss rate, and O4 normal latency in a serial replay. The question is what explains this contrast. These are stipulated teaching inputs, not empirical results about a real service.
 
-**Construction.** Declare hypothesis grammar v1 with three mechanism flags: lock contention, cache churn and scheduler stalls. The seeds are A, a lock-contention explanation, and B, a cache-churn explanation. NQD-Generate enumerates two declared variations: combine A with B to construct C, an interacting lock/cache explanation; replace A’s mechanism with scheduler stalls to construct D. The finite budget is four hypotheses including the seeds. Provenance records each seed, constructor and resulting claim. The comparison’s must-constraints are that a candidate addresses these service observations using the declared mechanism grammar and makes a discriminating prediction. All four pass after construction.
+**Construction.** Declare hypothesis grammar v1 with three mechanism flags: lock contention, cache churn and scheduler stalls. The seeds are A, a lock-contention explanation, and B, a cache-churn explanation. NQD-Generate enumerates two declared variations: combine A with B to construct C, an interacting lock/cache explanation; replace A’s mechanism with scheduler stalls to construct D. The finite budget is four hypotheses including the seeds. Provenance records each seed, constructor and resulting claim. The comparison’s must-constraints are that a candidate addresses these service observations using the declared mechanism grammar and predicts at least one of O1–O4. A rival’s silence on an observation leaves its prediction open. All four pass after construction.
 
 **Coordinates and comparison.** Q has two ordered count Scales: predicted observations among O1–O4, maximized, and auxiliary assumptions not established by the case facts, minimized. Prediction coverage is calculated under each candidate’s stated auxiliary assumptions; it is not independent confirmation.
 
@@ -55,7 +55,7 @@ A, B and C form the complete front. Each trades prediction coverage against auxi
 
 A leaves O3 open. Return to the full contrast. C predicts all four on two unverified assumptions. The limit for O2 does not exclude C here. Check the assumptions or find another ground for preference. Generation and counts supply no assurance level or empirical corroboration.
 
-**Next-use choice.** The existing lock traces take the available hour to read. Choose them to check A’s assumption about O2. C’s combined intervention takes three. This C.11 choice leaves C on the front and D in the archive. Permission to act is a separate question.
+**Next-use choice.** The immediate question is whether to pursue A for O2. The existing traces distinguish waits on this lock from other waits for the affected threads. Spend the available hour reading them if the choice warrants it. A record of blocked time alone would not identify the lock. C’s combined intervention takes three. This C.11 choice leaves C on the front and D in the archive. Permission to act is a separate question.
 
 **Reopening the choice in this example.** Suppose a new facility brings the combined intervention within the hour. This removes the time objection. An improvement after changing both the lock and the cache could still have two independent causes. What would single out coupling?
 

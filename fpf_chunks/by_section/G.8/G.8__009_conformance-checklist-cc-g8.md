@@ -6,12 +6,12 @@ section_id: "G.8:8"
 section_title: "Conformance Checklist (CC‑G8)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__009_conformance-checklist-cc-g8.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:8 — Conformance Checklist (CC‑G8)"
-line_start: 145670
-line_end: 145711
+line_start: 145402
+line_end: 145443
 dependencies:
   - "A.10"
   - "A.21"
@@ -48,7 +48,7 @@ keywords:
   A conforming `G.8` SHALL satisfy the **effective** set of `CC‑GCORE‑*` obligations implied by `G.8:4.1` (expanded per `G.Core:4.2`), including required pins, trigger sets, and Default Governing Definition Index citation.
 
 * **CC‑G8‑1 (No thresholds in LOG).**
-  The applicable G.4 AcceptanceClause SHALL state the admission threshold or the requirement to meet a specified class under a named external scheme. The scheme’s authority defines the class and any comparison the scheme permits. The LOG bundle cites the clause and the external source it relies on.
+  The applicable G.4 AcceptanceClause SHALL state the admission threshold or the requirement to meet a specified class under a named external scheme. For a measured value establish its C.16 basis. For an assigned class bind the scheme result under G.4 §4.2. The scheme’s authority defines the class and any comparison the scheme permits. The LOG bundle cites the clause and the external source it relies on.
 
 * **CC‑G8‑2 (Tri‑state discipline; delegated).**
   Guard outcomes SHALL obey the tri‑state domain and unknown handling defined in `G.Core` (delegation to `CC‑GCORE‑GUARD‑1`).
@@ -69,7 +69,7 @@ keywords:
   The exact `CharacteristicSpaceRef` and separate `characteristicSpaceDescriptionRef: U.EpistemeRef` are **required iff** cell boundaries / de‑dup rules / parity depend on the space definition. Resolve the pair under A.19:5.1.1.1; neither substitutes for `DescriptorMapRef.edition`.
 
 * **CC‑G8‑7 (Evidence for the admitted use).**
-  The package SHALL bind the findings it relies on to their sources and covered use, directly or by editioned `AdmissionEvidenceRef`. An external class used by an AcceptanceClause retains its own subject, scope, scheme edition, assessment basis and comparison rule.
+  The package SHALL bind the findings it relies on to their sources and covered use, directly or by editioned `AdmissionEvidenceRef`. An external class used by an AcceptanceClause retains its applicable input declaration, subject, scope, scheme edition, assessment basis and comparison rule.
   When a finding or its applicability changes, identify the dependent decisions and reopen their affected premises.
 
 * **CC‑G8‑8 (Spaces ≠ Maps).**

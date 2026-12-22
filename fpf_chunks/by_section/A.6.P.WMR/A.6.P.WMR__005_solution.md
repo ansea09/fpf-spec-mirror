@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:4 — Solution"
-line_start: 23177
-line_end: 23400
+line_start: 23143
+line_end: 23366
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -116,7 +116,7 @@ These are reasons for withholding the attempted claim, not five truth values or 
 
 For a positive direct claim, recover the kind, predicate, participant meanings, applicability and identity rule from the subject pattern or applicable relation declaration. If the pattern supplies them, no extra project declaration is needed. Check the actual participants and extent against that rule. A declaration alone supplies no case fact.
 
-A governed negative sentence needs the analogous negative or non-obtaining criterion and separate facts satisfying it. Failure to support a positive claim, an absent record, or an unobserved event is not a negative premise.
+A governed negative needs an applicable criterion and facts satisfying it. If the only evidence is an absent entry, show that the rule and coverage exclude an unrecorded occurrence.
 
 A method description, plan entry, compatible type or stored reference alone establishes no actual participation. Check any claim it carries under the direct rule. For example, if a service returned a verdict, what did the recipient do with it? If the issue is what the recipient could still decide, use §4.7. Use A.10 for an implicit or replayable source-to-use account.
 
@@ -169,7 +169,7 @@ Missing governor:
   name a future pattern or declaration need only when one is identifiable. No PatternID or case fact is required for a rule that does not exist.
 ```
 
-For example, `CF-17 was not consumed by W-204` does not follow merely because the positive consumption fact fails or is unavailable. It closes as a governed negative sentence only if the direct pattern or declaration for machining resource consumption supplies an applicable non-consumption criterion or complete closure basis for the quantity, work, and extent and separate case facts satisfy it. Otherwise the proposed positive claim remains `factually unsupported` or `missing-information`, or the relation question remains `missing-governor`, according to the independently recovered deficit.
+To assert `CF-17 was not consumed by W-204`, establish the criterion for non-consumption. Would the recording rule expose any consumption of that quantity in this Work and extent? Did recording cover them? Only then can the missing entry rule it out. Keep distinct a failed positive test, missing facts and a missing rule.
 
 A practitioner **MAY** retain the trigger word as optional Plain orientation after the direct sentence is recoverable. The direct sentence and its dimensions, not the familiar label or support state, carry the claim into planning, work, evaluation, delivery, acceptance, transfer, or receiving use.
 

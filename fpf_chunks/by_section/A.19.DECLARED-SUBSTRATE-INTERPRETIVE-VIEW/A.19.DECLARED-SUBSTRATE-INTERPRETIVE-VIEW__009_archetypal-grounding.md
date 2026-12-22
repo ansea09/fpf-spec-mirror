@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5 — Archetypal Grounding"
-line_start: 39419
-line_end: 39455
+line_start: 39366
+line_end: 39402
 dependencies:
   - "A.0"
   - "A.19"
@@ -46,7 +46,7 @@ One QD archive has a declared substrate. A reader asks which members of this arc
 
 In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable.
 
-This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). Try a permitted edit on p and follow its result into the candidate set. To exclude a target, find a condition the available edits preserve that the target violates. Absence from a sample of edits leaves the question open.
+This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). A permitted edit producing the target establishes one-step reachability. To exclude it in one step, bound or characterise all direct successors. To exclude a target even after several steps, find a condition that holds at p, survives every permitted edit and fails at the target. Absence from a sample of edits leaves the question open.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.2 - Episteme
 

@@ -6,12 +6,12 @@ section_id: "E.17.1:13"
 section_title: "Bundle Anatomy and Member Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__014_bundle-anatomy-and-member-discipline.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:13 — Bundle Anatomy and Member Discipline"
-line_start: 119370
-line_end: 119407
+line_start: 119127
+line_end: 119166
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -41,13 +41,15 @@ A viewpoint-bundle library becomes thin and reusable only when the bundle stays 
 
 #### E.17.1:13.1 - What a viewpoint member should make explicit
 
-Each `U.ViewpointRef` member inside a reusable bundle resolves to one viewpoint episteme edition whose claim content makes explicit at least:
+Resolve each `U.ViewpointRef` under the originating catalogue edition and scheme. Recover from the viewpoint episteme edition P:
 
 - the **concern family** it brings into focus,
 - **stakeholder or audience referents** only when they change the concerns,
-- the **target-kind criterion** it carries and the compatibility condition under which this family can reuse it,
-- the **independently admitted episteme kinds** whose membership rules allow candidates under that viewpoint,
-- any **bundle-specific conformance notes** later users must retain, plus a reference that resolves to the comparison claim or F.9 Bridge when either has independently been established; a note or reference creates no correspondence.
+- its **target-kind criterion**,
+- the **independently admitted episteme kinds** allowed under that viewpoint, and
+- its fixed conformance rules.
+
+Read this family’s compatibility conditions and reuse notes in its declaration. The same P can belong to families with different conditions. Cite any established comparison or F.9 Bridge separately.
 
 `E.17.1` does not redefine the internals of `U.Viewpoint`. It states what must remain visible if a viewpoint is to be reused as part of a bundle rather than as an undocumented local label.
 

@@ -6,12 +6,12 @@ section_id: "C.26.2:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 71018
-line_end: 71027
+line_start: 70910
+line_end: 70919
 dependencies:
   - "A.10"
   - "A.15"
@@ -30,7 +30,7 @@ keywords:
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| Group mind claim | The text says the team, market, service, or organization knows or wants something without evidence for that claim. | Rewrite as an evidence-bound state reading over a collective bearer during a window. |
+| Group mind claim | The text says the team, market, service, or organization knows or wants something without evidence for that claim. | Recover observable activities and when they occurred. Assert a collective state only as far as the evidence connects them. |
 | Survey-as-state | A survey answer is treated as the distributed state. | Treat the answer as a probe result or other emitted output that can serve as an evidence carrier, and ask what the probe changed or the output lost. |
 | Tacit skill overreach | A tacit skill or team vibe is called distributed state. | Recover the coordinated work, its evidence and window, and any serious alternative that changes the proposed claim. |
 | Routine overread | Enactment of a playbook is used to infer unspoken agreement or durable culture. | Keep the supported current-state and routine claims; the stronger interpretation needs its own grounds. |

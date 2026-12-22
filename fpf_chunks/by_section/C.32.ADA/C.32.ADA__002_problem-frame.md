@@ -6,12 +6,12 @@ section_id: "C.32.ADA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:1 — Problem frame"
-line_start: 86735
-line_end: 86810
+line_start: 86502
+line_end: 86577
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -70,7 +70,7 @@ Typical entry phrases:
 "Do not average the decision; tell us what must be repaired."
 ```
 
-**First-minute use slice.** An OrderFlow decision is to guide developer work, but its ADR says only “use events”. Read the decision and the available implementation instruction against the intended result: can developers recover the Method, inputs, readiness conditions and expected structural effect? If the instruction supplies part of that way but omits a needed readiness condition, assign the supported docking value and name the missing condition and its source. If the cited instruction is unavailable, leave that value unestablished and request the needed material; unavailable evidence is not established absence. Continue through the complete coordinate set, preserving supported results and the declared readiness floor. The evaluation yields bounded repairs or a use conclusion; approval and implementation commitment retain their own grounds.
+**First-minute use slice.** An OrderFlow decision is to guide developer work, but its ADR says only “use events”. Read the decision and the available implementation instruction against the intended result: which effects must developers preserve? Can they choose a way to achieve them or recover the required Method and its inputs? When can they start? If the instruction supplies part of that way but omits a needed readiness condition, assign the supported docking value and name the missing condition and its source. If a missing instruction could change the rating and no sufficient source remains, leave the rating open and request the missing grounds. Continue through the complete coordinate set, preserving supported results and the declared readiness floor. The evaluation yields bounded repairs or a use conclusion; approval and implementation commitment retain their own grounds.
 
 The primary governed object is `ArchitectureDecisionAdequacyEvaluation@Project`: a C.32.ADA-local evaluation record over one `ArchitectureDecisionRelation@Project`, optional `ArchitectureDecisionRecordProjection@Project`, and declared use. It is not the evaluated decision, evaluation Work, or result episteme.
 
@@ -80,7 +80,7 @@ A decision can appear complete because it has a record, rationale, or diagram, w
 
 The project can evaluate architecture decisions by complete coordinate set, keep kinds distinct, and repair the weakest live coordinates without turning adequacy into a single score.
 
-Ordinary working move: declare the evaluation use, assess every coordinate under :4.2, and give each supported value its rationale. Retain a grounded `notTriggered` disposition or an unestablished dependent value when appropriate. State the needed repair or missing basis at its smallest useful source locus.
+Ordinary working move: declare the evaluation use, assess every coordinate under :4.2, and give each supported value its rationale. Retain a grounded `notTriggered` disposition or an unestablished dependent value when appropriate. Identify where to recover the missing grounds or make the repair. For a new use apply §4.3. Reuse supported findings and check that versions, permissions and allowed choices can work together.
 
 Adoption test: after using C.32.ADA, another practitioner can recover the declared use, complete coordinate results with their rationales or missing bases, repair targets, and the supported use conclusion or reason it remains open.
 

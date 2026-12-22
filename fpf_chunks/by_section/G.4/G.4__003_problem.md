@@ -6,12 +6,12 @@ section_id: "G.4:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__003_problem.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:2 — Problem"
-line_start: 143288
-line_end: 143297
+line_start: 143017
+line_end: 143026
 dependencies:
   - "A.10"
   - "A.13"
@@ -58,7 +58,7 @@ keywords:
 
 ### G.4:2 - Problem
 
-A CAL Pack connects typed measurements to later selection and evaluation. Drift or ambiguity in that connection can produce:
+A CAL Pack connects typed results to selection and evaluation. Ambiguity can produce:
 
 * **Illicit operations** include treating an encoding as cardinal without grounds, using incompatible units as if they agreed, and applying arithmetic that assumes intervals to ordinal values.
 * **Acceptance is scattered** (thresholds embedded in code or in CHR prose; predicates not typed; unknown handling inconsistent).

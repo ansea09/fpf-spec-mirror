@@ -6,12 +6,12 @@ section_id: "A.2.8:8"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__011_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:8 — Conformance Checklist"
-line_start: 9258
-line_end: 9272
+line_start: 9237
+line_end: 9251
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -52,5 +52,5 @@ keywords:
 | `CC-A2.8-7` | System-role kind, classification, assignment, policy, publication, assertion, and evidence are not commitment participants or duty bearers by form. |
 | `CC-A2.8-8` | When the receiving use needs responsibility, permission, authority, access, Work, result or compliance, its claim is separately governed; the commitment alone supplies none of those results. |
 | `CC-A2.8-9` | An occurrence-description reliance or audit record names its exact `U.Commitment` EntityOfConcern and does not claim to create it. |
-| `CC-A2.8-10` | A missing constitutive rule or instituting-relation governor returns `missing-governor[individual commitment institution]`. Unavailable required evidence leaves reliance `unknown`; demonstrated failure of an obtaining condition yields non-obtaining. Do not complete a placeholder relation. |
+| `CC-A2.8-10` | Apply §4.2 to each material basis. Distinguish a refuted commitment, `unknown` reliance and `missing-governor[individual commitment institution]`. Do not invent a relation or extend one negative result to independent grounds. |
 

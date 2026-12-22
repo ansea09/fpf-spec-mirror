@@ -6,12 +6,12 @@ section_id: "C.41.TF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:intro — Intro"
-line_start: 98641
-line_end: 98646
+line_start: 98423
+line_end: 98428
 dependencies:
   - "C.37"
   - "C.41"

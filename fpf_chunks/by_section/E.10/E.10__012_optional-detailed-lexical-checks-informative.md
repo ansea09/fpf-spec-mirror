@@ -6,12 +6,12 @@ section_id: "E.10:10"
 section_title: "Optional detailed lexical checks (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__012_optional-detailed-lexical-checks-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:10 — Optional detailed lexical checks (informative)"
-line_start: 111945
-line_end: 111956
+line_start: 111699
+line_end: 111710
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,5 +68,5 @@ Use this section only after `F.19` and the compact cue surface have selected a l
 - Section 9 contains recovery rows for an already-selected overloaded FPF head.
 - `F.18` governs a durable reusable name after the value and use are settled.
 
-Open only the subsection that can change the sentence. Repaired text or a blocker, followed by the local `F.19` reread, is sufficient. Create a DRR or other preservation evidence only when a separate receiving decision requires it.
+Open only the subsection that can change the sentence. Repaired text or a blocker, followed by the `F.19` reread through any dependent conclusion or instruction (§0.4), is sufficient. Create a DRR or other preservation evidence only when a separate receiving decision requires it.
 

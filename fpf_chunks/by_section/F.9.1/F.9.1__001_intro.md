@@ -6,12 +6,12 @@ section_id: "F.9.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:intro — Intro"
-line_start: 135649
-line_end: 135670
+line_start: 135375
+line_end: 135396
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -48,7 +48,7 @@ keywords:
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 
-**First useful move.** Point to the exact bounded-use claim and write one ordinary sentence: “For this named use, read the relation as `___`.” Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
+**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and write “For this named use, read the relation as `___`.” Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
 
 **What goes wrong if missed.** An interpretive gloss is treated as proof of equivalence, permission to substitute, or evidence that a use happened. Authors can also build a second bridge taxonomy where one warranted use needs a gloss.
 

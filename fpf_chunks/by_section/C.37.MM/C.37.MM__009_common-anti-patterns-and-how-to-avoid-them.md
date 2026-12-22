@@ -6,12 +6,12 @@ section_id: "C.37.MM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 89115
-line_end: 89118
+line_start: 88884
+line_end: 88887
 dependencies:
   - "B.5.MR"
   - "C.2.1"

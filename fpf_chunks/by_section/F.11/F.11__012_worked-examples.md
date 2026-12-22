@@ -6,12 +6,12 @@ section_id: "F.11:11"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__012_worked-examples.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:11 — Worked examples"
-line_start: 136347
-line_end: 136377
+line_start: 136073
+line_end: 136103
 dependencies:
   - "A.13"
   - "A.15"
@@ -60,15 +60,15 @@ For Tuesday's release the engineer uses CanaryGuide-v3 as the description of the
 
 * **Method:** PID with feed-forward.
 * **MethodDescription:** controller tuning sheet and program description.
-* **Work:** the actual PLC task cycles in the stated interval.
-* **Outputs:** valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
+* **Work:** the PLC cycles from 18:00 to 18:30, using the recorded gains, setpoint and measured temperature.
+* **Outputs:** PWM valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
 * **Evidence:** temperature observations and their scale and unit basis.
 
 If the IEC task expression and a PROV Activity expression are related for reporting, state that exact F.9 relation and loss. It does not create the Work-to-output or evidence relations.
 
 #### F.11:11.3 - Clinical assay
 
-The Method is ELISA, its MethodDescription is kit IFU v7, and the Work is the assay run on batch B217. Robot commands are optional output detail. Absorbance observations support the quality verdict. Any deviation from the IFU is an explicit description-use or conformance claim, not a property inferred from the four-question layout.
+The Method is ELISA, its MethodDescription is kit IFU v7, and the Work is the assay run on batch B217. In this run the robot issued commands. They are outputs. Absorbance observations support the quality verdict. Any deviation from the IFU is an explicit description-use or conformance claim, not a property inferred from the four-question layout.
 
 #### F.11:11.4 - Incident response
 

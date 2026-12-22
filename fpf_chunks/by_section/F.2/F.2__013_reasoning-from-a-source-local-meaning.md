@@ -6,12 +6,12 @@ section_id: "F.2:12"
 section_title: "Reasoning from a source-local meaning"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__013_reasoning-from-a-source-local-meaning.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:12 — Reasoning from a source-local meaning"
-line_start: 132940
-line_end: 132950
+line_start: 132666
+line_end: 132676
 dependencies:
   - "A.11"
   - "A.7"
@@ -37,8 +37,8 @@ keywords:
 2. **Recover.** Identify the edition, passage, effective scheme, and source-local claim.
 3. **Normalise minimally.** Choose an LNF that preserves the source’s idiom.
 4. **Label when needed.** Keep the source-faithful designation; add a Plain label when the receiving reader needs it.
-5. **Check scope.** Tighten any sentence that says more than the passage supports.
-6. **Signal homonymy.** Note repeated spelling without claiming a relation.
+5. **Check scope.** Recover missing conditions or covered uses and remove any extensions the passage does not support.
+6. **Signal homonymy.** Flag the same spelling with distinct local meanings. Leave any proposed relation for F.9.
 7. **Stop.** When the local note is clear enough for the receiving question, stop without adding a cell or comparison for the sake of completeness.
 8. **Address only when needed.** Use F.17’s three-part cell when later reuse requires stable addressability.
 

@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:6 — Bias-Annotation"
-line_start: 23516
-line_end: 23526
+line_start: 23482
+line_end: 23492
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -39,7 +39,7 @@ keywords:
 | Bias | Countermeasure |
 | --- | --- |
 | Artifact bias | The countermeasure distinguishes a changed continuing referent, newly constituted entity, episteme, resource, or delivered item before any `result` reading. |
-| Workflow bias | Arrows, stages, WBS rows, and work-package names remain descriptions or plans until exact work and direct relations obtain. |
+| Workflow bias | A work-package entry remains part of the plan. Establish any corresponding Work separately under A.15.1. |
 | Production bias | Work-caused change, entity-identity inception, and production completion remain separate claims. |
 | Data bias | Epistemic source-to-use and premise or reference relations remain explicit; a datum does not become an operation argument or work input by default. |
 | Evidence bias | A record's presence or an application binding alone establishes no truth, warrant, acceptance or downstream use. Examine the recorded claim and grounds for the particular inference. |

@@ -6,12 +6,12 @@ section_id: "G.3:4"
 section_title: "Solution — CHR authoring kit and publication surface"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__005_solution-chr-authoring-kit-and-publication-surface.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:4 — Solution — CHR authoring kit and publication surface"
-line_start: 142834
-line_end: 143151
+line_start: 142563
+line_end: 142880
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -141,7 +141,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-Decide which entity has the property and what one observation of it represents. For example, to compare two ways of processing a library request, a reader may care about the elapsed time until the requested book is ready. The same time spent on each operation can give different completion times if the operations wait on one another. Measure the elapsed time for the request, or recover it from the actual sequence, including waits. A staffing decision may instead require hours of work across all requests. Counting seconds in place of minutes changes the unit of time. It leaves the request as the unit of observation and still gives no account of the staff hours spent on it. Retain the population, period and dependencies needed when combining observations for either decision.
+Name the entity and what one observation represents. A library reader may care how long one request takes. Measure time until the book is ready or recover it from the actual sequence, including waits. Concurrent and sequential work can take different elapsed times for the same operations. Switching from minutes to seconds leaves the request as the unit of observation. For staff hours instead sum each contributor’s time, counting shared work once across requests. Keep the population, period and dependencies for either decision.
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
 If evidence-lane tags are used, declare the lane regime and its meanings here so downstream evidence discipline can remain lane-pure. `B.3` and `B.3.3` govern the assurance claim, receiving use and selected contributions; `C.2.2:4.6` defines the KD-CAL `TA`/`VA`/`LA` lanes when that regime is selected. Evidence-path representation and audit remain governed by `G.6`; this pattern records wiring.
@@ -215,16 +215,16 @@ Rules (CHR‑governed intent, semantics governed by cited definitions where indi
 * If a characteristic is intended to be *promoted into* `CG‑Spec`, the linkage is explicit and edition‑pinned (wiring lives in an Extension; semantics governed by `G.0`).
 
 **S4 — Define `ScaleCard` and `LevelCard` (lawful measurement).**
-Publish the scale type and admissible transforms, plus levels or orders when applicable. Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
+Publish the scale type and admissible transforms, plus levels or orders when applicable. Could another allowed coding reverse the comparison? Convert each threshold on the scale of what it limits and check what survives. Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
 
 Represent the distinctions needed by the measurement. A scale type may be combined with counting, exposure or cyclic constraints:
 
 * **Nominal / categorical:** equality + counting; transforms are permutations.
 * **Ordinal:** order‑preserving transforms; no arithmetic that presupposes intervals.
-* **Interval:** positive affine transforms preserve order and ratios of differences. Differences are meaningful, and means may be lawful if justified.
-* **Ratio:** positive scalar transforms; ratios meaningful; products/sums subject to unit discipline.
-* **Count / rates:** explicit exposure/timebase requirements; rate conversions must be explicit.
-* **Cyclic:** wrap‑around discipline + principal interval declaration.
+* **Interval:** differences are meaningful. Under x′ = ax + b with a > 0 a difference and its limit scale by a alone. Ratios of differences with nonzero denominator persist. Justify a mean separately.
+* **Ratio:** changing the common unit by a positive factor preserves ratios with nonzero denominator. Check units for products and sums. For sums establish additivity and account for overlap.
+* **Counts and rates:** define what counts and the exposure or time base. Convert to comparable units. Divide only by positive exposure. Combine counts and exposure on the same basis before computing a pooled rate.
+* **Cyclic:** state the period and principal interval. Choose directed displacement or shortest separation and account for wraparound.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
 When a numeric coordinate/embedding is used for convenience or tooling, CHR MUST publish:
@@ -247,7 +247,7 @@ Authors may give a guard macro a convenient name. Its definition MUST cite the g
 * `METRIC_EDITION_REF(...)` (edition‑pin discipline governed by `G.Core`; metric semantics governed by `C.18`/`C.21` as applicable)
 
 **S7 — Publish `AggregationSpecs` (typed, admissible, reproducible).**
-CHR may publish typed aggregation/comparison specs whose admissibility follows from their declared scales, constraints and proof basis, for use by `G.4` and `G.5`. When deriving a characteristic of the whole from measurements of its parts, show that they concern compatible conditions and identify the joint dependency or bound supporting the aggregate (G.0:4.5.1). A direct measurement of the whole can supply the characteristic on its own measurement basis. For any published spec:
+CHR may publish typed aggregation/comparison specs whose admissibility follows from their declared scales, constraints and proof basis, for use by `G.4` and `G.5`. When deriving a characteristic of the whole from measurements of its parts, show that they concern compatible conditions and resolve overlap, justify any addition and identify the joint dependency or bound supporting the aggregate (G.0:4.5.1). A direct measurement of the whole can supply the characteristic on its own measurement basis. For any published spec:
 
 * The legality regime is explicit (scale/unit/polarity constraints + required proof hooks).
 * If a contributor folding policy (Γ‑fold) is used and not explicitly overridden, cite `DefaultId.GammaFoldForR_eff` through `G.Core.DefaultGoverningDefinitionIndex`; do not restate the default here.

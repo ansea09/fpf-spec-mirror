@@ -6,12 +6,12 @@ section_id: "E.17.1:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:10 — Rationale"
-line_start: 119341
-line_end: 119346
+line_start: 119098
+line_end: 119103
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -39,5 +39,5 @@ keywords:
 
 `MultiViewDescribing` supports viewpoint plurality. `E.17.1` supplies packaging and provenance discipline for that plurality, including cases where viewpoints are used to re-express positions in a language-state chart declared under C.2.2a or language-state history accounts through the `LanguageStateMoveTrajectory` form under `A.16.0`. It makes member provenance explicit across repeated uses.
 
-Semantic correspondence is a separate result: same-scheme comparison states its predicate and participants, while cross-context comparison uses F.9 and a bounded-use reliance path.
+To establish semantic correspondence, identify what you compare and the relation at issue. Use F.9 and the bounded reliance path where the comparison links local senses across contexts.
 

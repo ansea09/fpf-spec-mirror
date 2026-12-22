@@ -6,12 +6,12 @@ section_id: "A.15.8:6"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__007_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:6 — Worked cases"
-line_start: 34761
-line_end: 34800
+line_start: 34708
+line_end: 34747
 dependencies:
   - "A.1"
   - "A.10"
@@ -55,7 +55,7 @@ A search service, language-model service, repository, pinned papers, claim sheet
 
 #### A.15.8:6.2 - Non-human distributed computation after worker loss
 
-**Situation.** In this constructed case, `SettlementComputationWork-2026-08-27-Run42` runs from 08:00 to 12:00 UTC on 27 August 2026 within the admitted containing System `SettlementService-2`, enacting `SettlementMethod-5`. Its independently identified performer Systems `Worker-1` and `Worker-2` satisfy the local `SettlementExecutorRole` criterion through observed message processing and settlement-effect control. The declared `SettlementExecutionAssignment` species assigns that kind when registration for Run42 and connection to its queue obtain. Those stipulated facts establish `RA-Worker1-Run42` and `RA-Worker2-Run42` throughout the Work window.
+**Situation.** In this constructed case, `SettlementComputationWork-2026-08-27-Run42` runs from 08:00 to 12:00 UTC on 27 August 2026 within the admitted containing System `SettlementService-2`, enacting `SettlementMethod-5`. Its independently identified performer Systems `Worker-1` and `Worker-2` satisfy the local `SettlementExecutorRole` criterion through observed message processing and settlement-effect control. The declared `SettlementExecutionAssignment` species assigns that kind when registration for Run42 and connection to its queue obtain. Those stipulated facts establish `RA-Worker1-Run42` and `RA-Worker2-Run42` while each worker is registered and connected.
 
 The full A.15.1:4.1 admission basis is stipulated, including A.1:4.2 construction and a declared containing-System relation covering the complete occurrence. The performance history establishes the Method enactment. No assignment-bound attribution is required for these workers.
 
@@ -65,9 +65,9 @@ They exchange messages and use an object store, configuration values, intermedia
 
 The declared `RecoveryControllerAssignment` species assigns `RecoveryProbeControllerRole` when probe designation and connection to the control interface obtain. Those stipulated facts establish `RA-Controller42-P1` for that interval and complete the A.13 core. The comparison also uses which assignment covered the probe, so F.6 checks attribution through this same assignment.
 
-The probe removes one worker after a message has been emitted but before its local completion record is available, then attempts recovery from the selected state mechanism.
+After a message has been emitted but before its local completion record is available, the controller disconnects `Worker-1`. That assignment ends. `Worker-2` stays connected and attempts recovery from the selected state.
 
-**Observation and result.** The process can restart. The channel state conflicts with the record of which message produced which effect. Could one history have settled the transaction and another still require payment? Replaying risks a duplicate in one, skipping risks omission in the other. Establish that settlement is final or that the original attempt can no longer take effect. If neither is known, retry only with idempotent handling for this transaction. Check what a checkpoint, Chandy–Lamport snapshot, event history or transaction protocol actually establishes about the effect. For a distinct repair Work apply §4.2 step 6. An ordinary correction can remain within the current Work.
+**Observation and result.** The process can restart. The channel state conflicts with the record of which message produced which effect. Could one history have settled the transaction and another still require payment? Replaying risks a duplicate in one, skipping risks omission in the other. If settlement is final, keep it. Before retrying, rule out effects already produced or still possible from any earlier or concurrent attempt, or ensure at most one effect across all attempts. Verify completion separately. Check what a checkpoint, Chandy–Lamport snapshot, event history or transaction protocol actually establishes about the effect. For a distinct repair Work apply §4.2 step 6. An ordinary correction can remain within the current Work.
 
 #### A.15.8:6.3 - Equipped performer in a present WorkPlan
 

@@ -6,12 +6,12 @@ section_id: "C.3.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:0 — Use This When"
-line_start: 59167
-line_end: 59180
+line_start: 59105
+line_end: 59118
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -37,7 +37,7 @@ Use this pattern to declare a reusable kind criterion, judge one entity or value
 
 **Primary EntityOfConcern.** One classification use: candidate, kind, `KindSignature` edition, context slice, pre-judgment admissibility, and—only when admissible—the judgment value.
 
-**First useful move.** In the plant report of C.3 §0, the circuit connections and flow reading establish that Pump #14 circulated coolant during the reporting interval. Check that the pump and slice are admissible too. Add a reusable signature for repeated use or an extension for a query that needs one.
+**First useful move.** In C.3 §0 only the running pump could have supplied the verified flow. Is that pump an admissible candidate in this interval? Use §6 to establish a judgement. For a reusable criterion or a judgement someone must retrace, recover the declaration (§5). A query can also require the extension (§7).
 
 **Other questions.** Establish the candidate and criterion-bearing condition under their direct patterns. See §18 for collection membership, distinct-kind correspondence, mathematical transfer and public admission.
 

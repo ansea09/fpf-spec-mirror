@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 14076
-line_end: 14086
+line_start: 14053
+line_end: 14063
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -33,6 +33,6 @@ keywords:
 | Conjoin alternative actions | The model demands incompatible changes at once and can lose legitimate executions. | State the alternatives and the condition enabling each one. |
 | Leave a local action's other state values free | A model can introduce changes no participant performs. | State the unchanged values or the joint action that changes them. |
 | Filter away violations of the property being investigated | The model excludes the failure instead of explaining whether the implementation prevents it. | Model the behavior or derive the prevention rule, then test the property. |
-| Infer progress from preservation | An invariant can hold in a cycle with no useful completion. | Supply a decreasing measure, scheduling condition or other relevant progress argument. |
+| Infer progress from preservation | An invariant can hold in a cycle with no useful completion. | Show strict decrease in a well-founded order or justify progress under the scheduling or other conditions in force. For completion, also exclude stopping short of the goal (§4.4). |
 | Repair a missing interaction law by changing a numerical setting | The computation still lacks the relation needed to determine the modeled change. | Repair the subject account and then select a computation for it. |
 

@@ -6,12 +6,12 @@ section_id: "C.2.4:13"
 section_title: "Worked Examples and Edge Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__014_worked-examples-and-edge-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:13 — Worked Examples and Edge Cases"
-line_start: 57477
-line_end: 57498
+line_start: 57415
+line_end: 57436
 dependencies:
   - "A.13"
   - "A.15"
@@ -63,7 +63,7 @@ A cue that names a stable trigger and two candidate interpretations, but leaves 
 
 #### C.2.4:13.5 - Recovering what a clearer summary lost
 
-In the constructed case in A.16.0:14, an initial note preserves three timeouts just after a restart, a later successful request, and two rival explanations. A summary says that the system is permanently undersized and recommends adding replicas. That diagnosis and action are more explicit, but comparison with the original note reveals the lost observation window, success and rivals.
+Compare the expression of the proposed **response to the same incident** in [the incident notes](https://fpf.tools/A.16.0:14). The first note shortlists two causes from a wider field and leaves the next inquiry vague (`AE2`). The summary chooses a diagnosis (`CD3`) and specifies an intervention (`AE3`). It has lost the observation window, the later success and the rivals. What warrants the diagnosis?
 
-The revised account returns to the original observations, withdraws the permanent-capacity conclusion and formulates a question about an observation that could distinguish the rivals. Under the case's stated readings, the summary raised `AE` from `AE2` to `AE3` and `CD` from `CD2` to `CD3`; the revision keeps `AE3` while reopening to `CD2`. Comparing the written contents supplies the reason for revision. The levels report different aspects of that change; neither a clearer summary nor its higher closure establishes the capacity claim. The full case distinguishes the supported edition-continuation claim from the rejected one and identifies the permitted next use.
+In the revised note the investigator can identify the observations, the rivals and what needs distinguishing. The response is again explicit (`AE3`), now an inquiry. The first and revised notes support `CD2` for diagnosis because the field was narrowed. A list of two without grounds for that narrowing would leave the level open (C.2.5 §4.5).
 

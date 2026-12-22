@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:4 — Solution"
-line_start: 84424
-line_end: 84520
+line_start: 84191
+line_end: 84287
 dependencies:
   - "A.10"
   - "A.12"
@@ -65,7 +65,7 @@ Begin with the source-side pressure and candidate changes, using the local frame
 Use an already warranted explanation and candidate directly. Otherwise start with one needed product change or receiving result and the available instructions, change records, test material and participants. For work and provision dependencies, use C.32.MWA.PP:4.1 and :4.4–:4.7 to trace the result backward to its supplying operations and follow their outputs forward to the receiving use.
 
 - **Locate the dependency that limits the intended change.** Follow a representative actual change or explicit proposed change through production, integration, testing, evidence and approval as relevant. At a shared or unavailable contribution, inspect the rule and the input it needs. Ask its provider what would fail if this change proceeded separately. A wait may come from a shared resource, a required joint check, incompatible information or a decision right; those conditions lead to different candidates.
-- **Establish which condition must be preserved.** Compare that explanation with the requirement, interface contract, test procedure or actual failed change. Distinguish a necessary domain or contractual dependency from the present arrangement used to satisfy it. If the choice turns on the reason, use the applicable rule, an observation or the provider’s explanation to distinguish the possible dependencies. A bounded trial earns its cost when its possible outcomes change what can be done and the trial is permitted. A candidate that satisfies every dependency still in question can be carried forward while the reason for the old arrangement remains open.
+- **Establish which condition must be preserved.** Compare that explanation with the requirement, interface contract, test procedure or actual failed change. Distinguish a necessary domain or contractual dependency from the present arrangement used to satisfy it. If the choice turns on the reason, use the applicable rule, an observation or the provider’s explanation to distinguish the possible dependencies. For a permitted trial, weigh what its possible outcomes could change against its full cost and delay. A candidate that satisfies every dependency still in question can be carried forward while the reason for the old arrangement remains open.
 - **Construct a change at that relation.** A source-side candidate can provide independent access, qualified verification, information or decision authority where shared provision is the limitation. A transformed-side candidate can change a module boundary or interface so the required joint condition no longer crosses it. A joint candidate changes the interface and the way its production or verification is supplied. A bounded mismatch retains the dependency and states its actual cost and allowable limit; it is usable only if the receiving requirement permits that compromise. Develop the forms applicable to the recovered condition, including retaining an adequate arrangement.
 - **Follow each changed connection through to the result.** Check that its input is available, its provider can supply it under the relevant capacity, timing and authority conditions, and its output establishes what the receiver needs. Preserve required joint checks or supply justified replacements. Explain the expected gain and any identified new burden or loss. A changed diagram alone does not establish these performance or causal claims.
 
@@ -123,7 +123,7 @@ Acting-system identity, system-role assignment, F.6 attribution, Work, actual tr
 
 #### C.32.CONWAY:4.4 - Candidate moves and repair rows
 
-Plain text begins with the domain action—builds, assembles, repairs, configures, treats, teaches, compiles, or evaluates. It then names the acting system and Work only when those facts are current. In a separate sentence it says which architecture or other source influences which candidate through which exact relation. `Creator`, `creation`, `producer`, `transformer architecture`, and `uses` remain ordinary cues, not universal technical labels.
+Plain text begins with the domain action—builds, assembles, repairs, configures, treats, teaches, compiles, or evaluates. It then names the acting system and Work only when those facts are current. In a separate sentence identify the source of the proposed influence, the affected candidate and the relation. Keep a hypothesis distinct from an established influence. `Creator`, `creation`, `producer`, `transformer architecture`, and `uses` remain ordinary cues, not universal technical labels.
 
 Choose only pressures that change the candidate or protect against a concrete loss. Every `affectedArchitectureCharacteristicRefs[]` value in an exact pair row or comparison-ready candidate must resolve to a current `C.32.ACS` criteria row; when the pressure is one slot of a composite quality family, also resolve the declared `C.25` Q-Bundle and that exact slot. If those governed objects do not yet exist, put plain heads such as independent change, substitutability, evidence reuse, latency, coupling or cohesion, coordination load, and source-return cost only in the local frame's `provisionalArchitectureCharacteristicHeads[]`; never place them in `affectedArchitectureCharacteristicRefs[]`. These heads are discovery cues, not a universal catalogue and not criteria refs. Use `C.32.ACS` or `C.25` before making a stronger comparison, selection, or decision claim.
 

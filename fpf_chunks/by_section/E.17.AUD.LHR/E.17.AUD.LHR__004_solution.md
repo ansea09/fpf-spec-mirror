@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__004_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:3 — Solution"
-line_start: 122278
-line_end: 122360
+line_start: 122005
+line_end: 122087
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 - **Move or question under repair** = what the sentence is doing with the active primary entity, active relation, or local lexical-head repair object, if anything.
 - **Family, governing pattern, primary entity, and active relation set** = when a broader family or governing pattern is active, name the family, governing pattern, primary entity, active relation, carried action or question under repair, and outside work separately rather than letting one familiar local lexical head carry them by implication.
 
-**Local reading.** Ask what kind the word names, which work position is primary, which primary entity or relation is active, what action or question the sentence carries, and what remains outside. If these five answers no longer stabilize the same unit, apply its governing FPF pattern or use the project-side FPF kind and reference named by value.
+**Local reading.** Use the questions below to identify what the term contributes. Keep a conclusion warranted on all remaining readings. If another issue still matters, apply its governing pattern or check the relevant project source.
 
 #### E.17.AUD.LHR:3.2 - Ordinary working card
 
@@ -69,10 +69,10 @@ Use it while one overloaded local lexical head remains the main defect.
 
 When family or governing-pattern language is load-bearing, make the repair disposition, governing pattern, primary entity or relation, carried move and outside-work boundary recoverable in the repaired text or its immediate context. A separate compact line can record them when the receiving review needs it.
 
-Read the card as a three-way recovery aid:
-- if rows 1-5 stabilize around one repaired local lexical head, one restored local work position, one active primary entity or relation, and one local question that the unit supports, stay here;
+Typical continuations include:
+- if the repaired sentence resolves the interpretation needed here, stop the wording repair and follow any remaining question,
 - if rows 1-5 stabilize locally and the remaining question is one bounded comparative review move over already pinned source epistemes or publications, apply `E.17.ID.CR`;
-- if rows 2-5 still cannot stay stable because the same publication unit keeps borrowing a different object, move, or outside-work boundary from the same local lexical head, apply `E.17.AUD.OOTD`. An extra qualifier will not stabilize that unit.
+- if rows 2-5 still cannot stay stable because the same publication unit keeps borrowing a different object, move, or outside-work boundary from the same local lexical head, apply `E.17.AUD.OOTD`. First check whether naming the intended meaning in context removes the difficulty.
 
 The nearest worked slices for those three repair dispositions are:
 - ordinary stay-local: `E.17.AUD.LHR:5.2`;
@@ -108,9 +108,9 @@ Use this order when one local lexical head is carrying too much:
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore the carried action or question under repair, if any;
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
-7. choose the disposition the repaired unit supports: stay with local repair, apply bounded comparison, or apply publication-unit discipline.
+7. Read through the decision. Settle the interpretation separately from the claim it expresses.
 
-A narrowing qualifier alone does not count as restoration.
+A qualifier can suffice when it recovers the intended meaning from the evidence and context.
 Treat this order as one local repair aid, not as a canonical flow.
 Steps 1-6 restore the overloaded local lexical head; step 7 classifies what the repaired unit supports as the next move.
 

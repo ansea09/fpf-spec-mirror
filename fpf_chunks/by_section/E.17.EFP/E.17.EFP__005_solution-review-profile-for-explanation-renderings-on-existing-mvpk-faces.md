@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 120706
-line_end: 120967
+line_start: 120443
+line_end: 120704
 dependencies:
   - "A.10"
   - "A.15"
@@ -71,7 +71,7 @@ The following terms apply to this review.
 - **Source episteme and publication occurrence** = the exact source `U.Episteme` edition and, when material, the exact E.24.PUB `EpistemePublicationRelation` occurrence through which it is available. Neither is an expression, MVPK face, reusable form, carrier, or arbitrary physical item.
 - **Current claim-bearing episteme** = the exact source or target edition identified by ClaimGraph, EntityOfConcern and effective ReferenceScheme. The published expression may express a sufficient part of that edition for the declared use. A target's claimed source-to-target relation must obtain under its direct pattern.
 - **Published explanation expression** = one independently identified sign construction that expresses enough of the current claim-bearing episteme for the bounded explanation use. Identify its expression domain and equality rule under E.24.PUB when comparing what was supplied. It follows the reusable rules of the selected MVPK face. Those rules are not the filled text and do not acquire its explanation-use class.
-- **Class assignment** = the explanation-use class assigned to that published expression on that face.
+- **Class assignment** = the explanation-use class assigned to that published expression on that face for the use under review.
 - **Bundle-local class difference** = a case where two expressions in one bundle carry different bounded explanation uses.
 
 These are review aids, not new kinds or relation types. EFP neither creates the current episteme nor substitutes for C.2.1, E.24.PUB, A.6.3, B.5.2, or another direct source-to-target pattern.
@@ -82,7 +82,7 @@ Perform the ontic first screen once without copying its result into a metadata r
 
 | Core field | Question |
 | --- | --- |
-| `explanationClass` | Which local profile value is assigned to this one rendering? |
+| `explanationClass` | Which local profile value is assigned for this use of the rendering? |
 | source reference | Which exact source or related target edition, identified by claims, concern and effective scheme, does the text express sufficiently for this use? Which locator reopens that decision and any material omissions? Which E.24.PUB occurrence matters only when availability is load-bearing? |
 | bounded explanation-reader use | What can the explanation reader do with this explanation now: understand, navigate, inspect, teach, or prepare review? |
 | blocked downstream use | What wider claim or effect is not carried by the explanation? |
@@ -197,7 +197,7 @@ Class assignment follows, and never replaces, the ontic first screen.
 
 These values are not `U.Kind` values, MVPK faces, semantic merit grades, source-to-target relations, or episteme identities. They state how the published expression may be used after those objects and relations have been recovered.
 
-Assign the class to each published expression on its face. A multi-face bundle can therefore contain expressions of different classes. If a `PlainView` expression stays source-pinned while a `TechCard` expression expresses a separately related target episteme, the bundle names both exact epistemes and the class difference.
+Assign the class for the use under review. A teaching passage can quote the source or reconstruct a connection between its claims. Keep the quotation or derivation available when the reader needs to check it. If different expressions in a bundle convey different epistemes, identify each episteme and the use of its expression.
 
 #### E.17.EFP:4.3.a - Ordinary class-selection guidance
 
@@ -232,9 +232,9 @@ When that basis is material but not visible in the prose, a compact `addedLinkPo
 
 The policy is an index to the basis, not evidence that the basis exists. `boundednessReason`, a forbidden-link note, or author intent may help delimit use, but none substitutes for `derivationOrRelationRef`.
 
-If neither a derivation from the exact source claims nor an exact source-reported relation occurrence that independently obtains can be recovered, the connective is another claim.
+If neither a derivation nor the required source-reported relation can be recovered, the claimed connection remains unresolved. Withhold it pending support.
 
-Constitute its exact target episteme under C.2.1 and apply the direct relation, bridge, comparison, or B.5.2 hypothesis pattern that fits the new claim. If that result is unavailable, remove the connective or leave EFP. A downgrade label cannot make it source-linked.
+When a new claim is established as such, constitute its exact target episteme under C.2.1 and apply the direct relation, bridge, comparison, or B.5.2 hypothesis pattern that fits the new claim. If that result is unavailable, remove the connective or leave EFP. A downgrade label cannot make it source-linked.
 
 #### E.17.EFP:4.4 - Working bounded-use matrix
 
@@ -255,7 +255,7 @@ Source-pinned explanation on `AssuranceLane`-facing publication is exceptional. 
 
 When such analogy or scaffolding sits beside technical content, box or otherwise visibly separate it so readers do not merge it into the technical source. That cue limits likely use but does not establish episteme identity or a source relation.
 
-The compact ordinary result needs only a source locator sufficient to reopen the exact source or target decision. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
+To return to a source or decision, a locator resolving that exact source or decision suffices. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
 
 When a reader-fit difference changes the bounded or blocked use, state only the relevant audience, interaction, question, use, or overread distinction. Do not publish or inherit all five reader-model fields for ordinary reader help.
 
@@ -287,7 +287,7 @@ If a coarsened explanation-like rendering needs a narrower bounded claim or effe
 
 ##### E.17.EFP:4.5.d. - Composition and reopen rule
 
-Repeated `SourcePinnedExplanation` over expressions of the same exact source edition can be idempotent for the same bounded use. A changed selection of content reopens sufficiency for that use. Changed assertions, concern or effective scheme reopen C.2.1 identity and any source-to-target relation.
+Repeated `SourcePinnedExplanation` over expressions of the same exact source edition can be idempotent for the same bounded use. Recheck sufficiency if the selection changes. Check also whether a new order or grouping hides a step or changes an inference. Changed assertions, concern or effective scheme reopen C.2.1 identity and any source-to-target relation.
 
 Didactic target expressions reopen when their target edition, relation or use changes. Speculative expressions reopen when their B.5.2 hypothesis edition, prompt relation or exploratory use changes.
 

@@ -6,12 +6,12 @@ section_id: "C.20:4"
 section_title: "Solution - recover the whole from direct construction"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__006_solution-recover-the-whole-from-direct-construction.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:4 — Solution - recover the whole from direct construction"
-line_start: 66423
-line_end: 66593
+line_start: 66311
+line_end: 66481
 dependencies:
   - "A.1"
   - "A.14"
@@ -66,7 +66,7 @@ Eligibility, citation or participation alone does not establish the required con
 
 When the possible encompassing field is still unknown, follow a practice that uses the local field's work or a proposed practice that would need it. In an existing practice, ask what practitioners produce, investigate or sustain with the local field's contribution. How would changing that knowledge or Method affect their work or what they can establish? Who examines their results? For a proposed field, use the intended work to design these connections and state what would put them into practice. Follow that connection in each direction. A team may simply buy an analysis and act on it. To establish that the local discipline itself forms part of a larger one, identify the wider field's assembly and show that it incorporates the local coupling of knowledge and practice under the conditions above. Sometimes the available grounds establish only that such an assembly is possible. A practical need discovered in an external user can still warrant development of the local field.
 
-One occurrence is identified by `<exact part entity, exact candidate, maximal continuous obtaining interval>`. If the same part leaves the assembly and later returns, the two episodes are distinct occurrences. A changed observation or evidence window does not split an ongoing occurrence; actual cessation and resumption under the direct predicate do. Reidentifying either participant also identifies another occurrence.
+One occurrence is identified by `<exact part entity, exact candidate, maximal continuous obtaining interval>`. Establish the start of each part’s contribution separately. When all are first needed together, some may already belong to the field. If the same part leaves the assembly and later returns, the two episodes are distinct occurrences. A changed observation or evidence window does not split an ongoing occurrence; actual cessation and resumption under the direct predicate do. Reidentifying either participant also identifies another occurrence.
 
 Multiple contribution claims for the same part do not create several part occurrences during the same continuous interval. If typed declaration reuse is needed, the direct relation has only the two participant meanings above; other contribution claims and qualifications do not add participant slots. Qualifiers and whole-forming claims keep their subject patterns.
 

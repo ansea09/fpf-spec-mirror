@@ -6,12 +6,12 @@ section_id: "C.40.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:4 — Solution"
-line_start: 94969
-line_end: 95033
+line_start: 94751
+line_end: 94815
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -44,7 +44,7 @@ Locate a consequential change and carry it through the question:
 
 - **A premise or condition failed.** Ask which result remains obtainable under the supported conditions, or which missing condition would permit the wanted result.
 - **A construction succeeded.** Vary an input, condition or required output to find a useful broader operation or its limit.
-- **A new operation became available.** Find a problem whose needed intermediate result that operation can supply; work the connection through to a possible use.
+- **A new operation became available.** [Trace its effect into other work](https://fpf.tools/C.40.NU:4.2). What problem could someone now solve there?
 
 Use B.5.QD to form and examine the new question. Change a named condition, demanded result, available means or composition of operations. Explain how that change affects what an answer would need to establish.
 
@@ -72,7 +72,7 @@ Keep distinguishable the useful result, the part still unresolved and any attemp
 
 #### C.40.CD:4.5 - Use the result to choose the next problem
 
-Use a sufficient result and stop this development. Otherwise follow the part of the outcome that can change receiving work:
+A sufficient result can close the original problem. When choosing what to do next, [look for a worthwhile question](https://fpf.tools/C.40.NP:4.2). What can the result change in the work that follows?
 
 - A **partial result** can support a narrower use while another condition remains open.
 - A **failure witness** can support a revised problem, a necessary-condition question or a justified change of operation.
@@ -81,7 +81,7 @@ Use a sufficient result and stop this development. Otherwise follow the part of 
 
 For each continuation, state what it would permit and which earlier requirement it answers, changes or leaves open. A problem constructed for exploration can be retained for a later possible use without claiming present demand. Its interest lies in the further reasoning or action it may enable.
 
-Retain the material and explanation needed to continue. Compare the prospective gain with the cost of the attempt, adaptation and retention, including displaced work. C.11.DUA helps when the value of further information work is unsettled. Close an unwarranted branch without discarding an earlier qualified use of its source method.
+To keep a later choice open, [what must the next user retain or distinguish in time](https://fpf.tools/C.40.OP:4.4.1)? Preserve the material and explanation they need. Compare the prospective gain with the cost of the attempt, adaptation and retention, including displaced work. C.11.DUA helps when the value of further information work is unsettled. Close an unwarranted branch without discarding an earlier qualified use of its source method.
 
 #### C.40.CD:4.6 - Coordinate several attempts only when their results warrant it
 

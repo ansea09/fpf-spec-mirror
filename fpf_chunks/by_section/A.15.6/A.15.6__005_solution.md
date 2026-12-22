@@ -6,12 +6,12 @@ section_id: "A.15.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:4 — Solution"
-line_start: 33872
-line_end: 34113
+line_start: 33819
+line_end: 34060
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -127,7 +127,7 @@ When precise assignment-bound attribution is current, apply F.6 after admission 
 Apply these five project-specific qualification tests to the independently admitted Work:
 
 1. The composite work has a temporary or transient boundary with a start and a completion or termination condition.
-2. An accepted intention episteme states the intended objective and any intended product, service, result, or value. For this qualification, either an existing direct predicate connects its intended-performance designation to the admitted Work and obtains, or one local claim under A.15.2 or A.6.RCD names the plan or decision, designation, Work, applicable policy, and independently obtaining Work facts. An absent predicate, applicability condition or required occurrence rule returns `missing-governor`; unavailable constructor semantics for a proposed local derivation return `missing-substrate` under A.6.RCD. When the governor exists, preserve its inapplicable result or use test 5's reason-specific result for the applicable test and available facts. Do not imply a generic plan-or-decision relation.
+2. An accepted intention episteme states the intended objective and any intended product, service, result, or value. For this qualification, either an existing direct predicate connects its intended-performance designation to the admitted Work and obtains, or one local claim under A.15.2 or A.6.RCD names the plan or decision, designation, Work, applicable policy, and independently obtaining Work facts. Establish that this was the undertaking intended. Its success is a separate question. An absent predicate, applicability condition or required occurrence rule returns `missing-governor`; unavailable constructor semantics for a proposed local derivation return `missing-substrate` under A.6.RCD. When the governor exists, preserve its inapplicable result or use test 5's reason-specific result for the applicable test and available facts. Do not imply a generic plan-or-decision relation.
 3. Apply A.15.1's Work-part and identity rules. When interruption, resumption, split or merge leaves an identity question that the receiving use must resolve, use the applicable continuity policy to interpret the actual history.
 4. At least one independently admitted performed Work occurrence is connected to the composite Work by an obtaining work-part relation.
 5. For each claim used to qualify the project, name what the claim is about—the participating system, affected referent, transformation, result referent, or another subject actually asserted—and say how that subject matters to the Work. Choose a claim form whose rules fit that use: an obtaining direct relation; a typed `A.6.1` binding for a reusable-operation application; a local production, inception or completion claim under `A.15.PROD`; or another local claim under `A.6.RCD`. If the claim cannot be asserted, preserve independently established facts and return the reason-specific outcome from `A.6.P.WMR`. Distinguish a failed applicable test for the attempted polarity, missing deciding facts, an absent governing rule, known inapplicability and missing constructor semantics. If the facts contradict a necessary condition of the specified qualification, they rule it out within that scope. A search that merely failed to find the needed evidence can leave both answers possible. A missing rule calls for the lightest sufficient contribution under A.6.RCD, not automatically a new relation kind or pattern.
@@ -136,7 +136,7 @@ No performed work means no actual project occurrence yet. A proposal, charter, a
 
 The project occurrence uses the identity, temporal extent, parts, episodes, continuity, and relation-specific aggregation defined in `A.15.1`. Project wording adds no second identity rule. When a reader asks for the project result, ask first: **What is the result, and result of or for what?** Keep that referent in the kind or claim already established for it, then apply test 5 to the proposed relation or claim.
 
-State what failed. Confirmed absence of any performed work by the date in question rules out an actual project occurrence by that date. An incomplete search for such work leaves the answer open. To exclude every admissible way of obtaining the result, establish that a condition necessary for all of them failed, or cover all admissible ways and show why each was ruled out. Different ways may fail for different reasons. Preserve independently established facts about the subject and the target specified in the plan.
+State what failed. Confirmed absence of any performed work by the date in question rules out an actual project occurrence by that date. Finding no such work in a partial search does not establish absence. To exclude every admissible way of obtaining the result, establish that a condition necessary for all of them failed, or cover all admissible ways and show why each was ruled out. Different ways may fail for different reasons. Preserve independently established facts about the subject and the target specified in the plan.
 
 Whole-project roll-up requires obtaining work-parthood plus an aggregation policy defined for the one relation and measure being aggregated. Outputs, effects, verdicts, epistemes, deliveries, and uses do not become one result merely because they share the project label.
 
@@ -211,7 +211,7 @@ A case label is a cue to read the closure question. Recover:
 1. the named subject or claim and the rule that identifies or defines it;
 2. only the Work, changes, conditions, measurements, evidence, decisions, and references used by this closure question;
 3. the applicable rule and facts that define the closure basis;
-4. any later receiving use that matters to this closure or to the current receiving question, kept outside the closed case.
+4. any downstream use the question concerns. Distinguish that use from the evidence it supplies. Closure may depend on that evidence even when the use itself falls outside the case.
 
 The subject need not be one continuing changed entity. It may be any independently identified thing or claim needed by the closure question—for example, a maintained System, patient, material batch, episteme edition thread, characteristic bearer or assignment, measurement or result episteme, relation occurrence, decision, Work occurrence, or selected edition-lineage structure. Each keeps its own identity rule. Changed claim content identifies another episteme; a measurement claim identifies its own bearer and value.
 
@@ -233,7 +233,7 @@ Project, process, and case wording is only a cue to inspect the claim. Under `C.
 |---|---|
 | project cost, completion, or result | Select the composite project `U.Work` only when cost, completion, or another predicate is asserted of that Work. If the claim is about a measure, transformation, produced entity, value, condition, verdict, decision, relation occurrence, or result episteme, select that named subject instead. |
 | process repeatability, variation, throughput, or improvement | Select `U.Method` only when the claim concerns the reusable way; select an A.22 `U.Structure` or `TransformationFlowStructure` only when it concerns that admitted organization. Otherwise select the measure, evaluation result, obtaining relation, relation-bearing claim, or admitted collection-as-whole of occurrences asserted. |
-| case condition, trajectory, closure, or next downstream use | Select the subject or claim named by the closure question: a continuing referent and its conditions, an episteme edition thread, characteristic bearer or assignment, measurement or result episteme, relation occurrence, Work, decision, or another identified subject. Name a downstream receiving use when the current question needs it, and keep it outside the closed case. |
+| case condition, trajectory, closure, or next downstream use | Select the subject or claim named by the closure question: a continuing referent and its conditions, an episteme edition thread, characteristic bearer or assignment, measurement or result episteme, relation occurrence, Work, decision, or another identified subject. Name any relevant downstream use and any evidence from it required for closure (§4). |
 
 One description keeps one truthful `EntityOfConcern` for its claim-bearing whole, including any independently identified relational participants. Use separate epistemes when combining the claims would make that concern untruthful or defeat the needed identity or comparison. When accounts must be related, keep their C.2.1 identities and state the correspondence relations required by their use.
 

@@ -6,12 +6,12 @@ section_id: "F.11:6"
 section_title: "Solution — four questions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__007_solution-four-questions.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:6 — Solution — four questions"
-line_start: 136271
-line_end: 136298
+line_start: 135997
+line_end: 136024
 dependencies:
   - "A.13"
   - "A.15"
@@ -51,7 +51,7 @@ Work back from the result the way of doing is meant to obtain. If a submethod ca
 
 #### F.11:6.2 - Which description?
 
-Name the already identified episteme and the one admitted Method that is its exact `EntityOfConcern`. State edition or version when it matters.
+Name the episteme, the one admitted Method that is its exact `EntityOfConcern` and a substantive claim it makes about the way of doing. Give the edition when it matters.
 
 Several epistemes may each concern the same Method. One episteme may concern one admitted composite Method, while a document or publication may present several separately identified epistemes; one MethodDescription episteme never has several Methods as its `EntityOfConcern`.
 

@@ -6,12 +6,12 @@ section_id: "F.14:14"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__015_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:14 — Relations"
-line_start: 137405
-line_end: 137415
+line_start: 137131
+line_end: 137141
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -53,7 +53,7 @@ keywords:
 * **A.2, A.2.1, A.2.5, and A.2.7** define or constrain system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds.
 
   For a dated performance, **A.13** identifies the performer at the scale claimed and **A.15.1** admits the actual occurrence. **F.6** supplies the link to an assignment when that attribution matters. A fused name establishes none of these facts.
-* Use **F.8** to make one candidate's smallest mint-or-reuse disposition after the F.14 stop test.
+* Supply the sufficiency judgement to **F.8** for one expression.
 * **F.9** defines only an actual relation between exact local senses. Shared spelling and cell presence establish none.
 * **F.17** defines the public term-row form and its entry threshold; **F.18** defines the durable naming-settlement NameCard form; neither defines the governed value.
 * Use **C.2.1** to identify every persisted NameCard, row, or control-record episteme and its `EpistemeEditionRelation`; use **E.24.PUB** to state row publication occurrence, particular expression, any selected reusable form and its conformance, and actual carrier bearing.

@@ -6,12 +6,12 @@ section_id: "F.8:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__016_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:13 — Relations"
-line_start: 134982
-line_end: 134998
+line_start: 134708
+line_end: 134724
 dependencies:
   - "A.11"
   - "A.15"
@@ -72,7 +72,7 @@ keywords:
 - Use `F.4` only for a separately needed `SystemRoleKindDescription`; naming the local kind itself does not require that episteme.
 - `F.9` governs an obtaining Bridge between F.17 cells; `F.17` governs admitted public-row use before F.8 reuses it.
 - `F.18` supplies a durable naming settlement when the receiving use needs one.
-- `F.14` supplies the anti-explosion stop before every stronger F.8 disposition.
+- `F.14` tests the need for a stronger treatment. Its specific rules for system-role kinds and statuses apply to those subjects.
 - `F.15` may check the resulting distinctions; it neither chooses the disposition nor creates a naming object.
 
 **Does not replace.** The subject pattern for any governed value or relation. For example, it does not replace the rules for a system-role kind, assignment, performed Work, decision occurrence, status, evidence use, policy, relation slot, selected Structure, or description episteme.

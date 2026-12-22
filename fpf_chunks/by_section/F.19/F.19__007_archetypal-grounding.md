@@ -6,12 +6,12 @@ section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:5 — Archetypal Grounding"
-line_start: 140798
-line_end: 140840
+line_start: 140525
+line_end: 140567
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -39,15 +39,15 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Case | Before | Repair or disposition |
 |---|---|---|
 | Pattern use, ordinary | "`A.15` handles the work-planning claim." | Retain ordinary pattern-use wording when its meaning is clear. If the claim specifically concerns a WorkPlan, cite `A.15.2`; no dated Work trace is needed merely to state which pattern governs that claim. |
-| Pattern use, identity-bearing | "The pattern performed the planning." | If the passage prescribes how to plan, recover the instruction. For a report of actual planning, identify the System and Work the evidence supports at the claimed scale, using A.13 and A.15.1. The planner might be a service or team. Leave the performer open when only the plan is known. Use F.6 for precise attribution under an assignment and A.3.2 for a claimed description of the enacted Method. |
-| Pattern and relation, ordinary | "The governing relation is `C.29`." | "Use `C.29` to test whether the mathematical lens is admissible for this task." |
+| Pattern use, identity-bearing | "The pattern performed the planning." | If the passage prescribes how to plan, recover the instruction. For a report of actual planning, identify the System and Work the evidence supports at the claimed scale, using A.13 and A.15.1. For a planning service, identify the team or system that provides it. Leave the performer open when only the plan is known. Use F.6 for precise attribution under an assignment and A.3.2 for a claimed description of the enacted Method. |
+| Pattern and relation, ordinary | "The governing relation is `C.29`." | Recover what the reader has to establish. For a question about mathematical admissibility, “Use `C.29` to test whether the mathematical lens is admissible for this task.” |
 | Pattern and relation, identity-bearing | "`C.29` says so." | "If a comparison depends on the rule edition, cite the claim-bearing episteme and `ClaimGraph` that contain the admissibility rule." |
 | Pattern-text purpose | "Pattern text must not contain corpus projection evidence." | "Keep projection evidence about a pattern edition outside its practitioner explanation unless that projection is itself the subject of the pattern." |
-| Evaluation scope | "The evaluation has pre-landing host-set use." | "This is a host-only evaluation; corpus-entry values need corpus-projection evidence." |
+| Evaluation scope | "The evaluation has pre-landing host-set use." | “The evaluation informs the decision on these hosts before integration.” Check its actual scope before relying on it for the corpus as published. |
 | Unsupported negative classification | “This guide is not a seminar, not a transcript, but a learning route.” No seminar-or-transcript confusion has been established. | “This guide sets out a learning sequence.” If the commission or the guide establishes what readers will learn or do, name that result. |
 | Ambiguous scale claim | "The platform owns scale." | Recover what *scale* denotes and which ownership, responsibility or comparison claim is intended. If the source establishes a comparison measure, name that measure and its alternatives; otherwise keep the missing meaning explicit. Do not invent platform-versus-non-platform comparison from this sentence alone. |
 | Publication and evidence mix | “The dashboard is the evidence gate.” | Inspect what the display supplies. If it displays the decision alone, say “The dashboard reports the decision.” If the reader can inspect the supporting evidence there, say so and identify it. Use `A.10` for provenance and bounded reliance and `A.21` for a current gate decision when those claims matter. |
-| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | For an instruction, write “Compare the predecessor and candidate expressions for the declared use.” Identify a particular performer when the commission requires one. For a report, identify the participant or team whose comparison the evidence establishes, or report the supported comparison while leaving its author open. Use `E.10:0.2c.17` for the separate claims about expression, bearing by a carrier and publication. |
+| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | For an instruction, write “Compare the earlier and proposed expressions for the declared use. Where it matters, check which carrier bears each and what intended readers can access.” Identify a performer where required. For a report, establish the comparison and any claimed performer separately. See `E.10:0.2c.17` for unpacking the list and E.24.PUB for availability and the separate question of receipt.
 | A dispatch instruction travels separately | The print supervisor’s procedure says, “Release an edition once the proof approval and rights clearance both cover that edition.” Its detachable instruction says, “Confirm both approvals before release.” | Keep the procedure. With two editions awaiting dispatch, staff could follow the detachable instruction with a proof approved for one edition and rights cleared for another. Carry the edition condition onto that instruction. A separate clerk asked only to record each office’s reply can complete that task by recording the two replies. |
 | Operational-detail loss | "Rewrite 'Boil for five minutes after simmer begins' as 'Cook until ready'." | "Reject the rewrite. It keeps a broad cooking action but loses the five-minute duration, start condition, and usable stop criterion." |
 | Invented foil | “The concluding practical result is not a final scheme of the world, but the ability to problematize again.” | No live world-scheme reading is grounded. Write: “The concluding practical result is the ability to problematize again.” |
@@ -62,7 +62,7 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Material negation | “Do not energize the unit while the cover is open.” | Retain when the open-cover state creates the named risk and the stop changes action. The polarity is the instruction. |
 | Ordinary metonymy | “The diagram shows the dependency.” | Retain when the diagram depicts it and the reader can recover the represented relation; do not expand a clear sentence into a Method and Work trace. |
 | Recoverable ellipsis | “Take the solution, mix, and pour it into the flask.” | Retain when `it` has one local antecedent and the destination is stated. The reader need not solve a reference puzzle. |
-| Required long set | A legal set, interface signature, inventory, or safety checklist has many members. | Retain the full series when its kind, membership or governing rule, and closure are declared and each member changes use. |
+| Required long set | A legal set, interface signature, inventory, or safety checklist has many members. | Keep all required members. State what belongs, which rule requires them and how to tell the set is complete. |
 | Expressive parallelism | “By day they sailed, by night they sang” in a discussion of poetic form. The repeated construction carries the rhythm. | Retain only where evocation or rhythm is the declared work. In a technical message, rhythm does not earn repeated pairs or a delayed governing claim. |
 
 **Illustrative case — expert preparation and public wording.** A production-planning guide says, “Use their exact result for the plan; it is not a completion certificate.” A private briefing identifies the result as the forecasting team's demand estimate in Report R for 1–7 June under scenario S. The planner is to compare the estimate with production capacity for that period under the same scenario. For a different period or scenario, the planner needs figures that apply to that comparison.

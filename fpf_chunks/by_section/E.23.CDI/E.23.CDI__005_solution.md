@@ -6,12 +6,12 @@ section_id: "E.23.CDI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:4 — Solution"
-line_start: 128798
-line_end: 128915
+line_start: 128520
+line_end: 128637
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -102,7 +102,7 @@ To secure **one particular rule**, show what fits it and rules out each preferre
 * Does a rule preferred to $h$ fit all of $E_h$ too? It will still beat $h$ on any part of that collection.
 * Otherwise keep in $K$ at least one demonstration outside $E_h$. It defeats $h$ in every lesson. Without one, $E_h$ itself is an allowed lesson in which $h$ can win.
 
-These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check that participants can actually use the lesson with the time and means they have.
+These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check time and means for teaching and use. If this selection costs too much, others may still fit.
 
 **What if the lesson must leave the means to teach?** A choice can be sound only with support that passes to the next holder. Suppose a particular need of rule $h$ is met exactly when the selection contains at least one item from a set $G$. An item can include a demonstration, leave a usable record or do both. If only retained for later, it fits every rule now. Let $E_h$ include every item in the collection compatible with $h$. As before, require a rule that fits the full collection. Any selection containing $K$ is possible.
 

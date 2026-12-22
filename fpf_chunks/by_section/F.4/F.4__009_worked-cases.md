@@ -6,12 +6,12 @@ section_id: "F.4:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__009_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:7 — Worked Cases"
-line_start: 133459
-line_end: 133500
+line_start: 133185
+line_end: 133226
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -49,11 +49,11 @@ keywords:
 
 #### F.4:7.1 - Pump Inspector System Role
 
-`PumpInspectorSystemRoleKindDescription` is a C.2.1 episteme whose EntityOfConcern is the kind currently named `PumpInspectorSystemRole`. An admitted system counts when it obtains readings for the named pump and declared condition characteristics in the applicable inspection situation and returns the named pre-maintenance judgment from those readings. A maintenance technician, inspection robot or service team can be a member. Apply both conditions to the system the question names. The team can meet the criterion when a technician takes readings in the team’s inspection and another member uses those readings to return the team’s judgement on that pump. To classify the technician personally, establish what the technician does. A report, or a system missing either condition, falls outside this kind.
+`PumpInspectorSystemRoleKindDescription` is a C.2.1 episteme whose EntityOfConcern is the kind currently named `PumpInspectorSystemRole`. An admitted system counts when it obtains readings for the named pump and declared condition characteristics in the applicable inspection situation and returns the named pre-maintenance judgment from those readings. A maintenance technician, inspection robot or service team can be a member. Apply both conditions to the system the question names. The team can meet the criterion when a technician takes readings in the team’s inspection and another member uses those readings to return the team’s judgement on that pump. To classify the technician personally, establish what the technician does. A system that fails either condition is a non-member. A report is outside the domain.
 
 `PlantA-PumpInspector-KindSignature-v4` and `Plant-A-Maintenance-Scheme` state the current definition and interpretation. Plant A provenance locates that definition; it does not identify the kind. The same kind continues through an aligned edition while the candidate range and two-part distinction continue; a material change to either calls for another kind.
 
-For this inspection, each predicate declaration supplies participant meanings and applicability, and the current case supplies the satisfying facts. Use `A.6.F` only if source wording first hides those claims behind *function*; it establishes neither predicate. If either predicate or its case facts cannot be recovered, record the exact A.6.RCD `missing-governor` or missing-information result instead of classifying the candidate.
+To apply this definition establish what the system actually did. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. While they are unavailable, leave a judgement under a defined applicable rule `unknown`. Use A.6.F if the source hides the claims behind *function*.
 
 The description says the kind concerns pump-condition inspection and does not denote repair. It may cite pump-inspection capability conditions or an inspection Method when a receiving Work claim needs them. Its boundary says that an inspection report is an episteme used through evaluation, evidence, source, or publication relations, not a system-role holder.
 
@@ -61,11 +61,11 @@ The description makes `PumpInspectorSystemRole` recognizable. It does not say th
 
 #### F.4:7.2 - Reviewer System Role and Review Report
 
-`ReviewerSystemRoleKindDescription` may describe the kind currently named `ReviewerSystemRole`. An admitted system counts when it compares the named pattern claims with each selected scale in the applicable review situation and returns the named reasoned judgment with the assessed values or defects. A person, team, or review service satisfying both conditions can be a member; a review report, or a system that comments without applying the scales, is a relevant non-member.
+`ReviewerSystemRoleKindDescription` may describe the kind currently named `ReviewerSystemRole`. An admitted system counts when it compares the named pattern claims with each selected scale in the applicable review situation and returns the named reasoned judgment with the assessed values or defects. A person, team, or review service satisfying both conditions can be a member. A review report falls outside the candidate domain. A system that comments without applying the scales fails the test.
 
 `PatternReview-2026-Reviewer-KindSignature-v2` states the current condition. The PatternReview source locates that definition; it does not identify the kind. The same kind continues only while the candidate range and substantive-review distinction continue under aligned editions.
 
-In this review case, `A.6.F` is used only to unpack still-ambiguous function wording and establishes neither claim. If a predicate is missing, record the A.6.RCD `missing-governor`; if case facts are missing, record the corresponding unresolved result. This condition can be checked without asserting that any review appointment or dated review Work already exists.
+This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
 
 Alice's classification under that kind, any review appointment she holds, any dated review Work she performs, and any report used as evidence remain four separate claims. This compact description names none of their occurrence identities.
 

@@ -6,12 +6,12 @@ section_id: "B.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:4 — Solution"
-line_start: 46493
-line_end: 46655
+line_start: 46431
+line_end: 46593
 dependencies:
   - "A.1"
   - "A.10"
@@ -64,7 +64,7 @@ When the prior identity grounds are unavailable or disputed, use :4.0 to recover
 
 1. Name the receiving claim or use, the existing whole, its admitted kind, and its identity or reidentification rule.
 2. Establish the changed facts needed by this comparison under their subject patterns. A change of the bearer, its Method, an occurrence of Work or the episteme reporting it can have different consequences for continuity. Establish any connection used to carry a conclusion between them. A cue word, profile field, measurement or graph edge alone leaves that connection open.
-3. Test whether those facts can be explained as a change of the same whole using :4.2. A same-whole explanation can show that continuity was possible. To establish actual continuity, identify the relevant history or show that all histories compatible with the evidence preserve identity under the applicable rule. If the comparison is unresolved, identify the deciding fact or rule still needed instead of declaring a new whole necessary.
+3. Could the same whole have changed in this way (§4.2)? A possible history shows only possibility. For actual continuity, recover the actual history and test identity, or show that at least one history fits the evidence and all that fit preserve identity. If unresolved, name the deciding fact or rule.
 4. When the comparison establishes that the existing whole is insufficient, designate the proposed new whole as a `U.Entity` and execute the A.1 criterion. Recover its constituents, obtaining constructive relations, assembly, reidentification rule, and composition-grounded whole characteristic.
 
    Also show that the candidate's boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy the applicability and compatibility conditions of at least one governed larger-assembly construction method or rule under which it can remain a constituent. Then name its already admitted holon kind and satisfy the kind-specific criterion.
@@ -124,11 +124,11 @@ The profile's complete interpreted claim content and effective reference scheme,
 
 Compare the change with explanations that preserve the existing whole. Consider better parts, corrected relations, improved measurement, method or Work repair, richer phase coverage, capability change, and architecture-view repair only when their patterns make those explanations current.
 
-For each explanation check the governing facts and identity rule. For continued use also check what the arrangement must supply. The same replacement can preserve one whole and end another. Where observations admit several histories, use A.1.RI to connect them under the subject constraints. Act on what holds across the remaining alternatives.
+Check which histories fit the governing facts and identity rule (A.1.RI). If none fits, resolve the conflict before judging continuity. Different histories may settle the same question. Use what holds across the remaining alternatives. The same replacement can preserve one whole and end another. For continued use also check what the arrangement must supply.
 
 | Comparison result | Grounds and next move |
 | --- | --- |
-| `sufficient` | For actual continuity, the known history or every history still compatible with the evidence preserves identity. For a proposed use, an admissible arrangement meets the need while preserving identity. Retain the whole for the conclusion established. |
+| `sufficient` | For actual continuity, at least one history fits and all that fit preserve identity. For a proposed use, an admissible arrangement meets the need while preserving identity. Retain the whole for the conclusion established. |
 | `insufficient` | The actual change rules out continuity, or a necessary condition for the proposed use cannot be met while preserving identity. A closed comparison excluding every applicable alternative also suffices. Test any proposed successor under A.1 and its kind. |
 | `unknown` | A missing fact or rule could change the answer. Obtain that basis or leave this comparison open. |
 
@@ -193,7 +193,7 @@ When a system changes another holon, recover its participation (A.12), the trans
 
 #### B.2:4.7 - Mathematical-Lens Separation
 
-A mathematical or analytical result, such as an MSPD measure or graph analysis, can contribute to an MHT claim through a justified correspondence with the objects and relations concerned. Compare models on the question the recipient is asking. Suppose a summary retains total output but omits which installation produced it. It can still establish a production threshold. To identify the installation, see whether its construction and history can be recovered or whether every history compatible with the summary gives the same identity answer under the governing rule. A history admitted only by the summary is insufficient to identify an actual producer. Carry the conclusion back in the direction supported by the correspondence. Use B.5.MR when the relation between the models themselves is at issue.
+A mathematical or analytical result, such as an MSPD measure or graph analysis, can contribute to an MHT claim through a justified correspondence with the objects and relations concerned. Compare models on the question the recipient is asking. Suppose a summary retains total output but omits which installation produced it. It can still establish a production threshold. To identify the installation, see whether its construction and history can be recovered or whether at least one history fits and all that fit yield the same identity under the rule. A history admitted only by the summary is insufficient to identify an actual producer. Carry the conclusion back in the direction supported by the correspondence. Use B.5.MR when the relation between the models themselves is at issue.
 
 Use `C.29` when a separate representation-choice, transfer or reliance question remains unresolved. Use B.2 for the consequential whole-reidentification question, beginning with the ordinary existing-whole comparison.
 

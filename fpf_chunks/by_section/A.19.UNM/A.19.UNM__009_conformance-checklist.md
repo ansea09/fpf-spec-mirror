@@ -6,12 +6,12 @@ section_id: "A.19.UNM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:7 — Conformance Checklist"
-line_start: 40875
-line_end: 40889
+line_start: 40823
+line_end: 40837
 dependencies:
 keywords:
   - "CV→NCV"
@@ -36,7 +36,7 @@ keywords:
 - [ ] **Result branch:** the domain, directed output and preserved/lost distinctions are explicit. An inverse is claimed only on its stated image. A set quotient uses equality of function outputs on that domain; an inherited operation also passes compatibility and partial-availability checks, and a recovered query is constant on each class. A required representative has a declared fix and is not treated as the lost original input.
 - [ ] **Auditability:** the inputs, method and specification editions, evidence, conditions, result or reason for abstaining, and any relied-on relation are recoverable under Audit in §4.1. A separate record is retained when required by the receiving use.
 - [ ] **Source references:** downstream uses cite the method, basis and evidence editions they need, preserving the source definitions.
-- [ ] **Missing or stale inputs:** apply the declared abstain/degrade rule and name the gap. An undefined transformation input has no NCV. Reuse an adequate existing basis or plan a justified acquisition under its own method; normalization alone mandates no new Work.
-- [ ] **SlotKind discipline:** SlotKind tokens reuse the CHR SlotKind lexicon where applicable; UNM‑specific SlotKinds are docked into the suite lexicon before use (no ad‑hoc drift).
+- [ ] **Missing or stale inputs:** abstain for a missing operand or invalid window. Apply the evidence rule in §4.1. Normalization alone mandates no new Work.
+- [ ] **SlotKind discipline:** use the CHR lexicon for shared roles. Local designators in §4.1 do not extend it. Add a new suite SlotKind to the lexicon before using it as such.
 
 

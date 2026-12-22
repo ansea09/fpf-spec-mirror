@@ -6,12 +6,12 @@ section_id: "F.3:6"
 section_title: "Solution — how to think about clustering"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__007_solution-how-to-think-about-clustering.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:6 — Solution — how to think about clustering"
-line_start: 133059
-line_end: 133092
+line_start: 132785
+line_end: 132818
 dependencies:
   - "A.11"
   - "A.7"
@@ -42,9 +42,9 @@ If spelling variants, abbreviations, or explicit synonyms are interchangeable in
 
 #### F.3:6.2 - Split incompatible argument patterns
 
-Split when the same head takes materially different participants or occupies a different place in the source’s propositions.
+Which role does each argument play, and what kind of participant does the source require in that role? Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
 
-*Example:* in a BPMN diagram, *event* names a node. In a tutorial’s account of an outage, the same word can name an occurrence.
+In one manual, ‘event’ can denote a node in a process diagram and an occurrence in the account of an outage. The diagram editor moves the node. The outage can interrupt service.
 
 #### F.3:6.3 - Split divergent entailments
 

@@ -6,12 +6,12 @@ section_id: "E.8.ECSPF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ECSPF/E.8.ECSPF__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
   - "E.8.ECSPF:5 — Archetypal Grounding"
-line_start: 109402
-line_end: 109447
+line_start: 109154
+line_end: 109199
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -45,7 +45,7 @@ Guidance based on an evaluation `CharacteristicSpace` becomes reusable in FPF on
 
 **Corresponding recognition lines in the authored pattern.**
 
-> Use this pattern when you must decide whether a field-service handover instruction is ready for a supervised first use by a maintenance lead who did not write it. Use it only for the named equipment configuration and safety-procedure edition. Give that reader the current instruction. Ask them to identify the first move and the condition for stopping or escalation. In the supervised trial observe whether they can carry out the move when its conditions permit. Record where they obtained the stop condition. A spare-parts catalogue is outside this evaluation.
+> Use this pattern when you must decide whether a field-service handover instruction is ready for a supervised first use by a maintenance lead who did not write it. Use it only for the named equipment configuration and safety-procedure edition. Give that reader the current instruction. Ask them to identify the first move and the condition for stopping or escalation. In the supervised trial observe whether they can carry out the move when its conditions permit. Record whether they identified the condition and where they found it. A spare-parts catalogue is outside this evaluation.
 
 These lines carry the selected object kind, use, reader, qualification window, first move, and wrong-kind boundary. The citation “see `A.19.ECS`” alone would not convey them.
 
@@ -56,7 +56,7 @@ These lines carry the selected object kind, use, reader, qualification window, f
 | `FirstMoveRecoverability` | `2` | The lead both named and carried out the move from the instruction. | Opening instruction and both observations in the supervised trial. | checked |
 | `HazardBoundaryVisibility` | `1` | The lead had to consult a separate cited source for the condition. | The instruction points to the safety reference after the first action. Only that reference states the boundary. | checked |
 
-The result is `repair` because one coordinate is below the declared ready value. The revised instruction puts the stop condition before the first move and states when to stop or escalate. In a cold supervised trial, a lead who did not write the instruction states the first move from it, identifies why the condition permits proceeding, and carries out that move. These observations support both `2` values and `ready for supervised use` for this configuration and edition. A spare-parts catalogue returns to evaluation selection before these rows are opened.
+The result is `repair` because one coordinate is below the declared ready value. The revised instruction puts the stop condition before the first move and states when to stop or escalate. In a cold supervised trial, a lead who did not write the instruction states the first move from it, identifies why the condition permits proceeding, and carries out that move. The instruction establishes visibility at `2`. The lead’s performance establishes first-move recoverability at `2`. This meets the stated readiness rule. Record recognition of the stop separately. A lead can miss a visible warning. If recognising it is required for readiness, revise the specification under A.19.ECS before relying on that verdict.
 
 A simple `A.10` citation is enough to locate the evidence-use discipline for this ordinary case; identify the assertion or `ClaimGraph` only if later interpretation or reuse depends on its identity.
 
@@ -68,7 +68,7 @@ The author must not add or average those ordinal values and call the rewrite bet
 
 **Local rubric.** A project team defines a temporary rubric for choosing a meeting room. The `A.19.ECS` specification may be adequate locally, but no durable FPF pattern is needed because the evaluated object kind and use do not recur across FPF practice.
 
-**Object-kind boundary.** A nuclear-plant evaluation can judge nuclear plants and declared comparable power-generation alternatives. A plant inspection report can supply evidence about the plant but is outside that evaluated-object kind: before the evaluation is opened, select a suitable evaluation; after a forced invocation, record an object-kind-fit defect/value rather than treating it as a weak nuclear plant or skipping declared coordinates.
+**Object-kind boundary.** A nuclear-plant evaluation can judge nuclear plants and declared comparable power-generation alternatives. A plant inspection report can supply evidence about the plant but is outside that evaluated-object kind. Select an evaluation for reports. After a forced invocation record the kind mismatch and mark affected coordinates inapplicable under the specified rule.
 
 The pattern publication form must show that boundary before readers try to use the coordinate table.
 

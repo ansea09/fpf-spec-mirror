@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 92146
-line_end: 92552
+line_start: 91927
+line_end: 92333
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -195,7 +195,7 @@ Select verification that can expose the remaining failure: does the corrected cr
 
 Reuse checks whose grounds apply. Include diagnosis, transition, verification and continuing support in sections 4.2–4.5's comparison.
 
-**Restore dependent work and return what happened.** Establish the affected set from reliance on the changed basis: instructions derived from it, conclusions using it and results consumed later. Use existing source and use records, the work and relevant participants to establish this reach.
+**Restore dependent work and return what happened.** Start both from the commission and from what was produced. Which proposals, questions or operations could the old criterion have screened out before anyone recorded a decision? Compare what the work required with what reached consideration. Bring omissions back to the choice they could affect. Use the records and participants to follow the changed premise into instructions, judgements and later work. Keep any unresolved cause of an omission open.
 
 Shared wording can locate candidates; their dependence determines inclusion. A sampled failure can expose a cause while leaving the affected population unknown.
 
@@ -344,7 +344,7 @@ The examples simplify demand, cost and effects to expose consequential distincti
 - The comparison follows local change into encompassing work, including constraint, payment, capacity, human and future-use consequences that matter.
 - Overlapping effort and already counted foregone contributions are not added twice.
 - The remedy distinguishes a missing Method or connection, explanation, access, provision and execution as the evidence warrants.
-- When a failure survives correction, the repair addresses the supported conditions of production, checking and the earlier intervention, reaches the working forms, and restores the established dependent set while retaining independent grounds.
+- When a failure survives correction, the repair addresses the supported conditions of production, checking and the earlier intervention, reaches the working forms, and restores dependent results and reopens choices that may have lost an option before consideration. Preserve independent grounds.
 - A source-based adequacy conclusion covers the assigned source and practitioner scope; successful examples do not redefine it.
 - The decision follows from a comparison of feasible alternatives, including their implementation and continuing burdens. A selected undertaking has an attainable next action. A deferred decision identifies when to reconsider. A conclusive appraisal gives the recipient the grounds for closing the question.
 - Recognition, execution and useful effect receive their own supported conclusions.

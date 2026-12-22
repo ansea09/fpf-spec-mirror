@@ -6,12 +6,12 @@ section_id: "B.5.EA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:1 — Problem frame"
-line_start: 49812
-line_end: 49819
+line_start: 49750
+line_end: 49757
 dependencies:
   - "B.5"
   - "B.5.4"

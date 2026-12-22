@@ -6,12 +6,12 @@ section_id: "C.38:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__008_conformance-and-practical-checks.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:7 — Conformance and practical checks"
-line_start: 89295
-line_end: 89313
+line_start: 89064
+line_end: 89082
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -36,7 +36,7 @@ A use conforms only when the checks needed by its claimed comparison pass:
 1. The result, receiver, use, horizon and acceptance conditions are explicit. Existing provision is assessed when it bears on this question. The assessment identifies the committing party when authority affects feasibility or an actual commitment is due. If the commission includes the receiver’s later capability, the comparison identifies the work that would establish it and the assistance allowed.
 2. The alternatives address the same receiving result. Ground their material differences, what rules any out, and any claim that the permitted range is exhausted.
 3. Every decision-bearing premise is visibly supported now, proposed, or unknown; proposed or unknown premises establish no actual capability, authority, Work, provision, delivery, acceptance, availability, or use.
-4. The same decision-changing parity questions are applied to every way; an omitted group is justified by irrelevance to this choice.
+4. Apply the same consequential questions to every way. Check joint feasibility and retain common prerequisites. Drop only questions irrelevant to eligibility and the required comparison.
 5. A decision-reversing unknown remains a gap or probe. Protected conditions are not hidden inside one unexplained scalar.
 6. `A.19.CPM` or `A.19.SelectorMechanism` is used only when its evidence-gating, incomparability, abstention, or set-return contribution is needed.
 7. Include only complete-enough whole ways in a finite `OptionSet`. The commissioned appraisal can finish when it establishes what the proposed ways would deliver. When a decision is due, follow it to the holder or procedure empowered to make it. An adviser can already deliver the comparison and the disposition supported by `C.11` while adoption is pending.
@@ -44,7 +44,7 @@ A use conforms only when the checks needed by its claimed comparison pass:
 9. A retained way names any first unsupported realization branch or the direct Method that can proceed; the comparison itself claims no realization or later Work.
 10. The reopen condition names a changed premise or result that can alter the comparison or choice.
 
-**Recognition check.** The practitioner can recover one common result from a *build/buy/provider/AI* list and identify a decision-relevant hidden difference or duplicate. An arrangement taxonomy is unnecessary.
+**Recognition check.** The practitioner can recover the required result from the commission, compare the *build/buy/provider/AI* proposals against it and identify a material difference, gap or duplication where one exists. An arrangement taxonomy is unnecessary.
 
-**Assurance check.** For a consequential use, inspect each actual premise under its direct evidence and authority patterns, examine any plausible omitted burden that could reverse the choice, and verify that the selected domain assurance and acceptance Methods remain outside `C.38`.
+**Assurance check.** For a consequential use, inspect each actual premise under its direct evidence and authority patterns, check the joint demands and any omitted burden that could change eligibility or the comparison, and verify that the selected domain assurance and acceptance Methods remain outside `C.38`.
 

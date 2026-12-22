@@ -6,12 +6,12 @@ section_id: "B.5.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:4 — Solution"
-line_start: 51015
-line_end: 51088
+line_start: 50953
+line_end: 51026
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -52,7 +52,7 @@ Use the rules of the account being recovered. For a physical assembly, a joining
 
 Start with an operation that produces the required result. Ask what must be available just before it can be applied. Repeat for any prerequisite not supplied.
 
-Keep **joint prerequisites** together: drawing a segment between two points requires both points. Keep **alternative constructions** separate: either one complete construction or another may produce an acceptable result. Where several later steps use an intermediate object, retain that shared dependency instead of creating several unrelated objects.
+Keep **joint prerequisites** together: drawing a segment between two points requires both points. Keep **alternative constructions** separate: either one complete construction or another may produce an acceptable result. Where several later steps use an intermediate object, retain that shared dependency and check what remains after each use. If the object is consumed, can you supply enough for the steps together or change the construction?
 
 Stop tracing a branch when it reaches an available input or an understood subconstruction whose starting inputs are available. The resulting dependency structure may have shared parts and alternatives. Draw it when that helps retain them; the structure does not have to be expressed as a graph.
 

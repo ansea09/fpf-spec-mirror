@@ -6,12 +6,12 @@ section_id: "G.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:4 — Solution"
-line_start: 142318
-line_end: 142635
+line_start: 142047
+line_end: 142364
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -106,7 +106,7 @@ GCoreLinkageManifest := ⟨
 
 **Counted-family basis.** The HarvestPolicy defines which candidates enter the counted population and when two entries represent the same family for this receiving question. Count equivalence classes under that rule. Repeated cards, aliases and source references for one family add zero. A combined method/generator population needs one receiving purpose and an overlap rule: a generator that is also a method is not counted twice unless the policy deliberately defines separate role-qualified units and justifies that interpretation. Freeze this basis before inspecting the count; changing it to turn a failure into three is not a repair of coverage.
 
-The pack's coverage judgement carries the policy/edition, counted units, deduplication basis, count, k and pass/fail result, or the exact missing basis when unassessable. Give this existing pack component a local `CoverageJudgementRef` for citation. Evaluate lineage and materially distinct entry plurality separately. Cards and downstream consumers cite this same judgement instead of choosing their own unit. Compare counts across packs only when their bases match, or after an explicitly justified common-basis recount.
+The pack's coverage judgement carries the policy/edition, counted units, deduplication basis, count, k and pass/fail result, or the exact missing basis when unassessable. Give this existing pack component a local `CoverageJudgementRef` for citation. Meeting k settles the stated count. To conclude that nothing qualifies or that nothing better is available, show why omissions could not change the answer. Evaluate lineage and materially distinct entry plurality separately. Cards and downstream consumers cite this same judgement instead of choosing their own unit. Compare counts across packs only when their bases match, or after an explicitly justified common-basis recount.
 
 #### G.2:4.2 - Kit: `SoTA Synthesis Pack@CG‑Frame` (surface governed by this pattern)
 
@@ -202,14 +202,14 @@ Apply the following operations to the declared source population. A conforming p
    Where reuse across `Tradition` is desired, record the obtaining correspondence and its exact basis in `BridgeMatrix`: F.9 for sense correspondence, C.3.3 for kind correspondence, or the direct rule for a plane relation, as actually used. State preserved distinctions and losses for the receiving question. Consolidation requires explicit alignment proof. Add bundle or gate anchors only for an independently applicable E.18 flow crossing or A.21 gate, under `CC‑GCORE‑CROSS‑1`.
 
 6. **(Alias: G.2‑F) Construct a needed synthesis and record asserted fusion/substitution.**
-   Use B.1.3:4.4 to construct a joint conclusion from the source claims when the receiving question needs one. Recover their support and conflict relations, shared dependencies, subject and applicability before composing. A qualified synthesis with separately stated support can suffice when no common numerical model is justified. When the commission concerns authorship or independence, distinguish the source observations, the selection of the corpus and the inference that relates its claims. Establish the contribution of the participant credited with each. A bibliography can identify the source material even when the identity of its selector is unknown.
+   Use B.1.3:4.4 to construct a joint conclusion from the source claims when the receiving question needs one. Recover their support and conflict relations, shared dependencies, subject and applicability before composing. A joint conclusion with separately stated support can suffice when no common numerical model is justified. When the commission concerns authorship or independence, distinguish the source observations, the selection of the corpus and the inference that relates its claims. Establish the contribution of the participant credited with each. A bibliography can identify the source material even when the identity of its selector is unknown.
 
-   Try the proposed synthesis on a situation the source accounts can distinguish. Two practices can agree on what to do today for different reasons. If every permitted reading leads to the same action, that agreement can settle today's choice. A common rule for later uses must also cover the conditions under which their recommendations diverge. Where the premises cannot be made compatible, give each conclusion with its conditions and identify what the receiver can still decide.
+   **Is a common method needed?** One action can settle today’s choice if it works under every reading still supported. To build a synthesis of methods, identify what the schools distinguish and change. Find the relation that explains their achievements, name its participants and derive the operations of each school with its own premises (C.39.SMS:4). Try a change that would separate their recommendations. Preserve differences that change the result. Where premises conflict, state what the receiver can still decide.
 
    If a `G.2` pack publication asserts fusion or substitution across sources or across `Tradition` records (beyond mere “parallel divergent claims”), it **MUST** emit `GammaEpistSynthId` records per `G.2:Ext.GammaEpistSynthesis` (provenance union + explicit object alignment refs + assurance tuple refs), and it **MUST** apply `CC‑GCORE‑PEN‑1` to its loss assessment and any numerical assurance penalty.
 
-7. **Publish teachable micro‑groundings.**
-   Attach worked micro-examples that explain the load-bearing claim and a consequential variation in its conditions. Keep them within the claim’s supported scope. Each retains the source and edition, claim region, EntityOfConcern, comparison basis, intended use and evidence carrier or A.10 evidence-provenance path.
+7. **Ground the reasoning.**
+   Let readers follow a decisive inference for each load-bearing claim family. One passage may serve several. Show how to revise the answer under a consequential change or, for a singular claim, where its support ends. Each retains the source and edition, claim region, EntityOfConcern, comparison basis, intended use and evidence carrier or A.10 evidence-provenance path.
 
 8. **Apply gates and record repairs.**
    Apply the fixed HarvestPolicy basis and count its distinct units before comparing coverage with `FamilyCoverageFloorK` (and apply any optional diversity-by-distance gate under its own basis). Missing count semantics returns an unassessable result and the exact missing basis. If a defined gate fails:

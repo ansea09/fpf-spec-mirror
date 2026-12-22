@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.13.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
-line_start: 117309
-line_end: 117548
+line_start: 117064
+line_end: 117305
 dependencies:
   - "A.10"
   - "A.21"
@@ -171,10 +171,12 @@ Use partial evidence when it already settles the decision. For a course of twelv
 When the proxy has displaced the value, choose one or more of these repairs:
 
 - where the governing rule permits it, change the proxy use from target/gate/incentive to orientation or bounded measure. If a binding requirement must change, propose the amendment under its authority and keep the current requirement in force until that amendment takes effect;
-- add a protected quality or counter-metric that names the value at risk;
+- for each quality at risk, decide when deterioration warrants intervention, what to change and who can act on which evidence.
 - change the work or design where the proxy can improve while the intended value deteriorates, and assess what the change does to that value.
 - split the claim: one measure report, one value claim, one assurance or gate claim if needed;
-- suspend an unsupported claim, or state the consequence and conditions the available grounds already establish.
+- narrow the claim to the consequence supported.
+
+After any such repair, resume reliance when the repaired use is justified within the protected limits. Otherwise suspend that use and say what would reopen it.
 
 ##### E.13:4.5.1 - Can a rule based on these measures respect every required verdict?
 
@@ -190,7 +192,7 @@ Mark the lines that must pass. Follow what those approvals commit the assessors 
 
 Repeat these steps until no new marks appear.
 
-Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. An obligation to pass *some* alternative requires choosing one and following the consequences. Other choices can branch again.
+Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. If *some* proposal must be guaranteed to pass, choose one and mark all its possible lines before propagating. One complete consistent branch suffices for possibility. To prove impossibility exclude every allowed branch.
 
 **When only local improvements apply**, take fixed comparisons on each measure that include equality and are transitive. The following three results use this restriction.
 
@@ -198,7 +200,7 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 **Who needs which measures?** Compare each forbidden joint report with each compulsory one. List the measures where the former falls short or is incomparable. One check can separate the verdicts exactly when it retains a measure from each list. For separate checks on subsets of the same measures, each forbidden report needs **one check** seeing a measure from **every** list for that report. Only then is its local report unmarked there. Another check may stop another report. With equality alone this yields [selection by distinguishable inputs](https://fpf.tools/C.40:4.2.1). If choices affect which reports can occur, [derive the lists again](https://fpf.tools/B.5.RR:4.3.1).
 
-**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. To admit some case where none is prescribed, start from a clear pair that can occur. Without one no case can pass.
+**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. For a possible additional pass add one attainable pair to any required pairs. For a guaranteed pass add all rows and columns the chosen proposal can produce. Check every intersection in the resulting lists before extending them.
 
 **When improvement of the work also binds**, a new approval can force a different report through. Close again under **all** the implications after adding a proposed pass or changing what a check sees. Reject an extension that forces a forbidden case. Compare alternative extensions where the choice is open.
 
@@ -206,13 +208,13 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 | Case | Proxy pressure | E.13 repair |
 | --- | --- | --- |
-| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use `E.21` values as measurements. Revise the pattern only where its substantive content can improve. Record what worsened when apparatus was added. |
+| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use `E.21` values as measurements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
 | DRR review | Source rows and selected-locus tables grow while the decision remains vague. | Use `E.9.DA`; the DRR improves only when selected answer, source payload, or first drafting action improves. |
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
-| Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Keep throughput as a measure; add protected qualities and a value slice for delivered usable output. |
+| Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Check delivered usable output and apply agreed limits to rework, fatigue and detected defects. Assess the risk of undetected defects separately. |
 
-Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace what happened to the units.
+Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace the units affected and establish what would have happened under the alternative.
 
 ### E.13:6 - Bias-Annotation
 
@@ -230,7 +232,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 | `CC-E13-4` | The ground for the claimed value reaches the recipient, use and conditions named in the claim. Where it reaches only part, identify that part and what would support the wider claim. |
 | `CC-E13-5` | The repair does not treat evaluation values, source counts, review praise, all-`5` posture, assurance level, or release status as value by itself. |
 | `CC-E13-6` | Stronger claims are governed by their direct patterns: measurement by `C.16`; quality evaluation by `E.21`, `E.9.DA`, or `E.2.DA`; assurance by `B.3`; gate passage by `A.21`; choice among options by `C.11`; decision authority by the applicable domain rule; and value and proxy alignment here. |
-| `CC-E13-7` | The repair changes value movement, proxy use, protected qualities, claim split, or stop condition; it does not close by adding proof apparatus alone. |
+| `CC-E13-7` | Check the effect of the repair on the intended use and on protected qualities. State what permits continued reliance or requires a change or suspension. |
 
 ### E.13:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -239,7 +241,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 | Score as value | A higher score is reported as practical improvement. | Name intended value, proxy use, and value slice. |
 | All-`5` targeting | A pattern or DRR is rewritten to make every coordinate defensible as `5`. | Use the evaluation as measurement; improve the content and address the trade-offs for protected qualities. |
 | Source-count proof | More citations or source rows are treated as better decision quality. | Ask what changed in the substance of the decision. |
-| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Add protected qualities and split measure from value. |
+| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Identify the harm that calls for action, how to recognize it and who can act. |
 | Proxy as gate authority | A proxy is treated as authority for release or gate passage without satisfying the rule that governs that decision. | Apply the governing release rule for release, `A.21` for gate passage, and `B.3` for an assurance claim; keep proxy use bounded. |
 | Unsupported payoff | A passage promises a gain without showing why it follows for the recipient or what happened in use. | Supply the missing connection or observation. Limit the conclusion to what those grounds support. |
 
@@ -262,7 +264,7 @@ To repair a Goodhart-style failure, restore the relation among the intended valu
 | Claim | Source lineage | Local adoption |
 | --- | --- | --- |
 | A measure used for decision or control can corrupt the process it monitors. | [Campbell, *Assessing the Impact of Planned Social Change* (1976), pp. 49–52](https://www.humanlearning.systems/uploads/08%20Assessing%20the%20Impact%20of%20Planned%20Social%20Change.pdf), a historical account of indicator pressure and distortion. | `CurrentProxyUse` distinguishes measure, target, incentive, gate, and release argument. |
-| Proxy optimization has distinct failure modes. | [Manheim and Garrabrant, *Categorizing Variants of Goodhart's Law* (2018/2019)](https://arxiv.org/abs/1803.04585), distinguishing mechanisms of harmful proxy overoptimization. | `WhatGotWorse` and protected qualities prevent a single proxy from standing for value. |
+| Proxy optimization has distinct failure modes. | [Manheim and Garrabrant, *Categorizing Variants of Goodhart's Law* (2018/2019)](https://arxiv.org/abs/1803.04585), distinguishing mechanisms of harmful proxy overoptimization. | `WhatGotWorse` and protected qualities direct attention to harm. Protecting a quality also takes action. |
 | Measures can replace the strategic construct in decision makers' minds. | [Choi, Hecht and Tayler, *Lost in Translation* (2012)](https://scholarsarchive.byu.edu/facpub/8208/), on strategy surrogation and incentive compensation. | The proxy is never named as the value; the intended value is named first. |
 | Optimizing an imperfect reward or specification can satisfy the formal signal while missing the intended outcome. | [Skalse et al., *Defining and Characterizing Reward Hacking* (2022)](https://arxiv.org/abs/2209.13085), a formal treatment of proxy and true reward divergence under stated policy assumptions. | Evaluation values, judge scores, and all-`5` posture are treated as proxies that require value-slice and protected-quality checks. |
 | Useful measures should be derived from goals and questions. | [Basili, Caldiera and Rombach, *The Goal Question Metric Approach*](https://www.cs.umd.edu/~mvz/handouts/gqm.pdf), deriving measurement from goals, questions and interpretation context. | E.13 asks for intended value/objective before proxy and asks which decision or work the proxy affects. |

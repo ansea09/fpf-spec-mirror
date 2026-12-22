@@ -6,12 +6,12 @@ section_id: "E.17.AUD:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__006_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:5 — Worked slices"
-line_start: 122087
-line_end: 122120
+line_start: 121814
+line_end: 121847
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -63,5 +63,5 @@ Use this quick contrast set when the initial interpretation is unclear:
 | `whole-unit interpretation shift` | the publication unit under review changes its primary subject or carried publication move without marking the change | apply `PublicationUnit Primary-Subject Discipline` |
 | `stable comparison -> CR` | the unit is already stable and the live problem situation is bounded comparison over pinned source publications | apply `E.17.ID.CR ComparativeReviewUnit` |
 | `downstream claim or effect overread` | readers take the progress card as approval, assignment or a go/no-go decision | clarify a communication-only card, cite the applicable decision already made, or identify the outstanding choice and its authority. Refer it when that further work is due. Check the issuer, act and governing rule if this publication itself constitutes adoption or brings an earlier decision into effect |
-| `modeling-lens hidden` | the unit only makes sense because of one unpublished model, formal substrate, or rationale | publish that substrate or rationale briefly or use a heavier publication form or neighboring pattern |
+| `modeling-lens hidden` | the unit only makes sense because of one unpublished model, formal substrate, or rationale | supply the reasoning here or through a source the reader can use in time |
 

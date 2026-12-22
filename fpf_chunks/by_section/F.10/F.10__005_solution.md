@@ -6,12 +6,12 @@ section_id: "F.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:4 — Solution"
-line_start: 135909
-line_end: 136079
+line_start: 135635
+line_end: 135805
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -103,7 +103,7 @@ StatusUseRelation:
 
 For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support applying `V` to `T`; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
 
-When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
+Apply the rule that assigns the value. If it states only prerequisites, find what else settles the assignment. When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
 
 One F.10 occurrence is identified by the exact ordered tuple `<B,T,V,G,W,U>`. Repeated evaluations, assertions, displays, rows, records, or citations create no duplicates. A changed bearer, target, value cell, scope, window, or intended use identifies another candidate.
 
@@ -122,7 +122,7 @@ Use this order:
 5. resolve the local status expression to its exact F.17 cell and F.10 family;
 6. recover the source, edition, scheme, scope, conditions, window, provenance, and currentness required by this status use;
 7. recover the exact rule and any direct/A.6.1 application and evaluation-result claim needed by the use; identify dated evaluation Work and its enacted Method only when that history is current and independently admitted under A.13/A.15.1;
-8. test the status-use relation under §4.2 and state the corresponding C.2.1 status assertion; then separately recover publication/display and any actual later premise, decision-use, status-use, gate-use, or operation-argument relation.
+8. test the status-use relation under §4.2 and state the C.2.1 status assertion where warranted; then separately recover publication/display and any actual later premise, decision-use, status-use, gate-use, or operation-argument relation.
 
 Status never defines or constitutes the target. A changed status may change a receiving disposition without changing target identity or the earlier domain result. Conversely, a changed target or direct result requires the status application to be re-evaluated; copying the old value is not continuation proof.
 
@@ -196,7 +196,7 @@ StatusInterpretationRelation:
   IntendedUse:
 ```
 
-It obtains only when the named interpretation rule admits that source occurrence for the exact target question, direction, scope, window, and use. Its occurrence identity is the exact ordered `<SourceStatusUseOccurrenceRef, TargetStatusQuestionRef, Direction, InterpretationRuleRef, ClaimScopeAndWindow, IntendedUse>` tuple; a Bridge ref is a separate qualifying premise when the use needs an obtaining F.9 semantic relation between different local-sense projections.
+Apply the named rule of interpretation, including any other prerequisites. The relation requires that the named interpretation rule admits that source occurrence for the exact target question, direction, scope, window, and use. Its occurrence identity is the exact ordered `<SourceStatusUseOccurrenceRef, TargetStatusQuestionRef, Direction, InterpretationRuleRef, ClaimScopeAndWindow, IntendedUse>` tuple; a Bridge ref is a separate qualifying premise when the use needs an obtaining F.9 semantic relation between different local-sense projections.
 
 A family edge, shared word, Bridge, table row, or source order is not this relation. The rule application and its result claim remain separate. Identify dated evaluation Work only when its history is current and independently admitted under A.13/A.15.1. A positive interpretation relation alone does not produce `ClauseStatus=Satisfied`, `StandardStatus=Approved`, a gate result, permission, assurance, or actual later reliance.
 

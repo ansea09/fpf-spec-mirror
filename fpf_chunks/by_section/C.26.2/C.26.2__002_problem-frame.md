@@ -6,12 +6,12 @@ section_id: "C.26.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:1 — Problem frame"
-line_start: 70738
-line_end: 70758
+line_start: 70630
+line_end: 70650
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,5 +45,5 @@ Plain glosses:
 - `coordinated work or behavior`: role-work, service behavior, market participant traces, routine, commitment, artifact use, or coordinated action.
 - `distributed-state reading`: a minimal evidence-bound interpretation of coordinated work or behavior.
 - `carrier`: a log, trace record, dashboard, report, API response or other artifact that makes relevant work inspectable. A commitment, routine or change in work is distinguished from the record or observation used as evidence of it.
-- `faithful-enough export`: a representation good enough for the current decision; when it is not faithful enough, state what was lost and why.
+- `faithful-enough export`: a representation good enough for the current decision; when it is not faithful enough, state what was lost and any cause established.
 

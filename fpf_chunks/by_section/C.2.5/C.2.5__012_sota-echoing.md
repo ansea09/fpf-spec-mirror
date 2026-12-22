@@ -6,12 +6,12 @@ section_id: "C.2.5:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:11 — SoTA-Echoing"
-line_start: 57691
-line_end: 57693
+line_start: 57629
+line_end: 57631
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### C.2.5:11 - SoTA-Echoing
-The comparison in :13.1 distinguishes making a diagnostic question explicit from excluding an alternative with a reference-gauge reading. Only the latter narrows that candidate space. In :13.2 a policy instead fixes the route for a horizon; reopening then depends on that policy as well as changed observations. These cases support identifying the source of narrowing and retaining separate `AE` and `CD` judgements when both are used.
+Identify the source of narrowing (§4.5). Expressing a diagnostic question fully can leave every rival live. A new observation can exclude a rival (§13.1). A policy can close a choice without settling the cause (§13.2).
 

@@ -6,12 +6,12 @@ section_id: "F.16:3"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__004_core-idea-didactic.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:3 — Core idea (didactic)"
-line_start: 137973
-line_end: 137991
+line_start: 137700
+line_end: 137718
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,11 +59,11 @@ A compact worked example can make these nine contributions visible:
 * **Question and gain** — the difficulty the reader will learn to resolve and how the chosen field brings it out.
 * **Claim** — what follows in this case and how a reader can reach a conclusion in another case when transfer is the point.
 * **Actual subjects** — identify the particular objects by their kinds as you use them to make the inference.
-* **Direct patterns** — the patterns that define, constrain, or test each substantive value or relation.
+* **Direct grounds** — the rule or observation that establishes a relation. Cite a governing pattern where it supplies the rule.
 * **Source basis** — exact sources and editions and the passages or interpretation schemes that matter.
 * **Obtaining relations** — each named directly, with participants, direction, and limits.
 * **Evidence, result, and reliance** — what supports the claim, what the evaluation returned, if one occurred, and what remains uncertain.
-* **Optional aids** — F.17 cells when a local meaning needs a stable address and an F.7 table when comparison needs a display; their presence establishes no fact.
+* **Presentation** — use F.17 cells for precise local meanings, F.7 tables to help comparison.
 * **Boundary and checks** — where the example stops and the few checks a reader can replay.
 
 

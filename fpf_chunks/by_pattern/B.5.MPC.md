@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
-line_start: 50244
-line_end: 50744
+line_start: 50182
+line_end: 50682
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -46,7 +46,7 @@ Begin with the difference the answer should help you understand or make possible
 
 The result is a connected solution, a useful conditional consequence or bound, or a missing connection that directs the next inquiry. This pattern specializes B.5's choice and connection of inquiry contributions for this joint physical, mathematical and computational difficulty. It governs the reasoning that connects those contributions. Physical laws, mathematical constructions, algorithm design and the engineering of an executing arrangement supply their respective subject content.
 
-This is an epistemological and methodological synthesis. The epistemological question is what the connected contributions allow us to know: what follows from the constructions and premises, and how those consequences bear on the physical situation. The methodological question is how agents obtain and apply that knowledge, divide the work and change their methods. A result can support a physical change, expose a limitation or make a further question worth pursuing.
+**What can we know and what can we make happen?** For a prediction connect the derivation to the physical conditions and the way the outcome can be observed. For action, find what the arrangement can do to meet the requirement. If the choice depends on an observation, work back from where each action succeeds to what you still need to distinguish in time (§4.3). A limitation in one discipline can change the work in another.
 
 A practitioner needs enough preparation to recover the question, follow the meanings of the important quantities and operations, and recognize where specialist help is needed. The worked cases explain their elementary algebra, graph and counting constructions. A more demanding application can require additional physical theory, mathematics, computation or measurement expertise; obtain that contribution with its explanation when it is missing.
 
@@ -248,7 +248,7 @@ maximum error from rounding to the nearest increment
           = 0.0000157079632679 m
 ~~~
 
-This bounds rounding alone. Slip, radius error and incomplete execution can change actual travel. Motor counts alone cannot distinguish rolling from slip. Measuring travel needs a relation to position. The largest single positive command here represents about 1.0294056648 m. If even the smallest acceptable distance exceeds that, justify combining commands or change the realization.
+No whole count gives exactly 1 m in this model. Compare the nearest command’s overshoot of about 0.358 μm with the allowed error. The half-increment bound covers rounding alone. Slip, radius error and incomplete execution can change actual travel. Motor counts alone cannot distinguish rolling from slip. Measuring travel needs a relation to position. The largest single positive command here represents about 1.0294056648 m. If even the smallest acceptable distance exceeds that, justify combining commands or change the realization.
 
 **Change the motion task.** After replacing the wheel we need one move of 1,000 ± 20 μm. Travel per increment `h` stays fixed but can be anywhere from 30 to 32 μm. Keep the other assumptions. Exact calibration leaves at most 16 μm rounding error. How coarse a report can we use?
 
@@ -464,7 +464,7 @@ Naming the count N in several expressions is useful only while its participant a
 
 A second alternative is to make one formal language carry the whole inquiry. This can help when a language expresses the required physical, mathematical and execution distinctions and its users can work with it. If it cannot express a necessary distinction, use another representation or develop the language. Retaining interpretable correspondences allows several forms to contribute without assuming that one form covers the whole problem.
 
-Levenchuk's [2012 robotics account](https://ailev.livejournal.com/1034484.html) describes difficulty combining familiar speed calculations, several distance quantities, program expressions and physical timing. It motivates changing the question while retaining the interpreted relations in :4.3, and examining the timing of observation and execution in :4.5. The account is a historical report of a learning situation. The resulting Method here is a methodological synthesis.
+Levenchuk's [2012 robotics account](https://ailev.livejournal.com/1034484.html) describes difficulty combining familiar speed calculations, several distance quantities, program expressions and physical timing. It motivates changing the question while retaining the interpreted relations in :4.3, and examining the timing of observation and execution in :4.5. To design the measurement, recover what the controller must distinguish before it chooses a command (§4.3).
 
 AI can reduce the cost of obtaining a calculation, candidate proof or explanation while leaving the choice and interpretation of the receiving question open. Klowden and Tao discuss the difference between a formally checked statement, its intended meaning and the understanding that enables further use. Section :4.8 turns that distinction into a contribution question: who can recover the decisive connection and adapt it when the premise changes? This is a capability to arrange, not an assertion that every participant must reproduce every proof. See [*Mathematical Methods and Human Thought in the Age of AI*, 2026, §4](https://arxiv.org/html/2603.26524v1).
 
@@ -478,7 +478,7 @@ A sufficient answer remains a stopping point when the use is complete. When inqu
 
 ### B.5.MPC:11 - SoTA-Echoing
 
-For the declared coordination question, the selected answer is the combination of physical interpretation, operation-preserving mathematical use, computational formulation and realization comparison. The sources below supply advances and alternatives. The combined Method is a methodological synthesis. The three cases are constructed under their stated conditions.
+The synthesis connects physical interpretation, mathematical operations, computation and realization. From the physical account and available observations, derive what you can predict or do. From a required effect, work back to the computation and observations it takes to achieve it (§§4.3–4.5). The sources below supply advances and alternatives. The three cases are constructed under their stated conditions.
 
 **How should a discrepancy between a physical prediction and an indication be investigated?**
 

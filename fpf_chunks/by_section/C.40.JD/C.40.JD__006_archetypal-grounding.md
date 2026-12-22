@@ -6,12 +6,12 @@ section_id: "C.40.JD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:5 — Archetypal Grounding"
-line_start: 98147
-line_end: 98196
+line_start: 97929
+line_end: 97978
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

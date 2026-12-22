@@ -6,12 +6,12 @@ section_id: "C.41.TF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__013_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:12 — Relations"
-line_start: 98791
-line_end: 98796
+line_start: 98573
+line_end: 98578
 dependencies:
   - "C.37"
   - "C.41"

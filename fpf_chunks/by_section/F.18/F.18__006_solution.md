@@ -6,12 +6,12 @@ section_id: "F.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:4 — Solution"
-line_start: 139492
-line_end: 140043
+line_start: 139219
+line_end: 139770
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,13 +50,13 @@ Use a local-first naming protocol:
 1. Start from what the recipient will do with the designation. In the sentence or instruction where it will be used, what must it pick out? Which nearby value would require a different action or interpretation? Trace the intended value to its kind and subject pattern. For a name of a relation or an organized whole, establish which relation or organization the designation must preserve.
 2. Decide whether the expression should remain local or the current use needs a durable reusable name; apply `F.14` before adding a card, cell, or row.
 3. For a durable name, constitute one `NameCard` episteme under `C.2.1`; keep the value, its kind, the card, selected designations, exact local sense, and any basis or Bridge relation distinct.
-4. Choose the Tech label and any Plain designation needed for a stated didactic use from the smallest candidate set that covers the live head-term families and plausible neighbouring objects. When the name will carry an explanation from a principle to a case, use §4.3.1 before selecting it. Try the other terms that must work in the same sentence.
+4. Choose the Tech label and any Plain designation needed for a stated didactic use from a set covering the live head-term families and plausible neighbouring objects. When the name will carry an explanation from a principle to a case, use §4.3.1 before selecting it. Try the other terms that must work in the same sentence.
 5. Record the covered alternatives, rejected candidates, selection reason, lineage, and the condition that reopens the settlement.
 6. Only for public, Core-facing, durable-across-context, or cross-context reuse, try the citation under `F.17:6`. If it needs a term row, check that the current `F.17` entry can accept the exact governed value and kind, NameCard episteme, by-value scheme, local sense, and any actual Bridge. Public or durable reuse alone creates no Bridge.
 
    When the row use relates different `<ReferenceScheme, LocalSenseClaim>` projections, F.17 must also accept the separate affirmative C.2.1 claim and current A.10 or B.3 reliance through the row rationale or notes rather than treating either as NameCard content.
 
-   If the use requires a row and any required input or the row itself is missing, retain the durable name and NameCard locally, mark the public row pending, and stop.
+   If a required row or input is missing, retain the durable name and NameCard locally and mark the row pending. Suspend the use that needs it.
 7. Keep each cited subject, relation and later operation under its own rules. In particular, distinguish the Bridge, the separate claim about its named use, A.10 or B.3 reliance, and authorization. F.18 governs the naming settlement.
 
 #### F.18:4.1 - Naming Invariants
@@ -78,7 +78,7 @@ Every durable name must satisfy these invariants.
 
 A NameCard is complete when its full interpreted naming-settlement content (`ClaimGraph`) is recoverable under C.2.1. That value satisfies `NonemptyClaimContent`; membership alone does not supply the narrower naming-settlement claims required here.
 
-A compact card states the governed value and subject pattern, effective scheme and local-sense claim, the selected Tech designation and any Plain designation needed for a stated didactic use, candidate set, rejections, rationale, lineage, and reopen condition. The subject pattern can make the governed kind unambiguous. These claims together constitute the complete semantic content; an omitted expanded field contributes no hidden claim.
+A compact card states the intended naming use, governed value and subject pattern, effective scheme and local-sense claim, the selected Tech designation and any Plain designation needed for a stated didactic use, candidate set, rejections, rationale, lineage, and reopen condition. The subject pattern can make the governed kind unambiguous. These claims together constitute the complete semantic content; an omitted expanded field contributes no hidden claim.
 
 The compact cards `NC-U-RELATION`, `NC-PROBLEM-CRITERION-APPLICABILITY-RELATION`, and `NC-PROBLEMATIC-FOR-RELATION` use this form. Section 4.2a carries four expanded bounded-model-use cards.
 
@@ -91,7 +91,7 @@ NameCard:
   GovernedValueKindRef: [add when the kind is not unambiguous from the value and subject pattern, or a consumer needs the exact kind reference]
   SubjectPatternLocator:
   ReferenceScheme: EpistemeInterpretationScheme, byValue
-  ClaimContent: NonemptyClaimContent // complete naming-settlement content; a designated input resolves under C.2.1:4.2.6
+  ClaimContent: NonemptyClaimContent // complete naming settlement including what the reader will use the name for. a designated input resolves under C.2.1:4.2.6
   LocalSenseCellRef: [add when a separately recoverable F.17 scheme-based SenseCell is current; otherwise LocalSenseRef carries the direct local-sense claim]
   LocalSenseBasisRelationRef: [add only for an actual separately governed basis relation]
   TechLabel:
@@ -101,8 +101,8 @@ NameCard:
   RejectedCandidates:
   SelectionRationale:
   BridgeRefs: [add only for actual F.9 Bridge occurrences used to align exact local senses; no use direction, rule, tolerance, polarity, or reliance lives here]
-  PublicRowStatus: [add when public-row use is current]
-  UnifiedTermRowRef: [add only for a current row admitted under section 4.4]
+  PublicRowStatus: [report alongside the card when public-row use is current]
+  UnifiedTermRowRef: [return link for a current row admitted under section 4.4]
   LineageEntries:
   RefreshCondition:
 ```
@@ -110,7 +110,7 @@ NameCard:
 Field discipline:
 
 - The card is a `C.2.1` episteme. `GovernedValueRef` resolves to its exact `EntityOfConcern`; `ClaimContent` is the complete interpreted naming-settlement content in `NonemptyClaimContent`; and `ReferenceScheme` is the effective by-value `EpistemeInterpretationScheme` under which those claims are interpreted. Changing any of those three values identifies another card episteme. Changing only a content or card designator, carrier, field order, or layout does not.
-- The expanded form's `ClaimContent` names the complete semantic value expressed by its readable sibling fields. The examples' `.ClaimGraph` labels are local content designators; a label or graph encoding is not the value.
+- The expanded form's `ClaimContent` names the complete semantic value expressed by its readable naming fields. The examples' `.ClaimGraph` labels are local content designators; a label or graph encoding is not the value.
 
   When a representation instead supplies a stored constituent designation, declare a C.2.1:4.2.6 `ClaimContentDesignation` whose exact source edition and selection resolve to that complete naming-settlement content. The source may supply its whole content or an intrinsic semantic selection; resolve it before applying the content-range and naming-completeness tests.
 
@@ -122,7 +122,7 @@ Field discipline:
 - `CandidateSet` records the plausible labels considered by head-term family. When family coverage or an exception is not already recoverable from the set, rejections, and rationale, add `CandidateCoverage` to state which live families and neighbouring-object readings were tested and whether any plausible alternative remains open.
 - `RejectedCandidates` records why tempting names were not selected. A usable alias is recorded in lineage as an alias, not left as a second selected Plain label.
 - `BridgeRefs` contains only actual F.9 Bridge occurrences whose relation-semantic profiles obtain for the exact endpoint senses. It carries no naming-use direction, use-specific rule, tolerated loss, polarity, reliance, or permission. When naming across different semantic-context projections relies on a Bridge, recover the separate C.2.1 claim and its current A.10 or B.3 reliance outside the NameCard; omit `BridgeRefs` when the settlement makes no Bridge claim.
-- `PublicRowStatus` is exactly one of `localOnly`, `pending`, or `current` when public-row use is current. `UnifiedTermRowRef` separately resolves to the exact row and is present only when status is `current` after the section 4.4 `F.17` entry/result gate passes. Omission in a compact card claims no row. A pending public use does not imply that a row already exists.
+- Report `PublicRowStatus` as `localOnly`, `pending` or `current` when relevant. Only for `current` add `UnifiedTermRowRef`, resolving to the row admitted under §4.4. Keep both annotations outside the naming settlement. The row cites the card that warranted it. Adding the return link leaves that cited content intact. Omission makes no row claim.
 - `RefreshCondition` names a change to the value, kind, scheme, local sense, Bridge, subject pattern or receiving use, or a repeated reader error, that requires reconsidering this settlement.
 
 An eligible partial scheme can leave a naming claim or reference uninterpreted; resolve that gap before the exact settlement or public-row use. Known typography-only rules fail the scheme criterion. Content and scheme membership establish neither a supported local sense, an obtaining basis relation or Bridge, suitability for a named cross-local use, nor actual use.
@@ -429,9 +429,9 @@ Suppose the E.10 TokenClass, reserved-name and allowed-scope prerequisites have 
 
 | Candidate expression | Exact local sense and governed value | Covered head families and rejected overread | Illustrative uses of the proposed sense | Reopen/close condition |
 | --- | --- | --- | --- | --- |
-| `SelectedRuleContentSubgraphDesignation` | use-relative designation resolving the exact nonempty base subgraph selected in one identified derivation or criterion-selection claim; governed node `SelectedRuleContentSubgraphDesignation@RuleContentBasisFindingDefinition-R7` | selected subgraph/designation, selected basis/reference, and rule-bearing classifier families were compared; reject intrinsic `RuleBearing...`, generic `Base`, and reference-only heads because the value is selection-relative and by-value | manufacturing assembly-rule selection; healthcare protocol-premise selection; cloud deployment-policy criterion selection | close only when exact `LEX.TokenClass`, `LEX.Reserved-Names`, and `LEX.AllowedScopes` values and assertions pass under `FPFCoreReferenceScheme`; reopen on R7 semantic or scheme change |
-| `derivedUsingRuleContent` | predicate true only when an identified derivation claim used exact base content as a formal premise under a declared inference rule/application to produce exact dependent content; governed node `derivedUsingRuleContent@RuleContentBasisFindingDefinition-R7` | derived-using, derived-from, supported-by, and based-on families were compared; reject `derivedFrom` because source/provenance and semantic derivation are broader, and reject `supportedBy`/`basedOn` because they hide actual formal-premise use | manufacturing configuration derivation; healthcare dosage derivation with evidence kept separate; cloud configuration derivation | same lexical prerequisites as above, plus exact R7 predicate identity |
-| `evaluatedAgainstRuleContent` | predicate true only when an identified criterion-selection claim selected exact base content for one bounded evaluation claim concerning exact dependent content; governed node `evaluatedAgainstRuleContent@RuleContentBasisFindingDefinition-R7` | evaluated-against, assessed-under, governed-by, and checked-with families were compared; reject `governedBy` and generic `checkedWith` because they hide criterion selection and can imply authority, Work, or tool use | manufactured configuration evaluation; healthcare protocol-conformance evaluation; cloud release evaluation against deployment policy while operational Work stays separate | same lexical prerequisites as above, plus exact R7 predicate identity |
+| `SelectedRuleContentSubgraphDesignation` | use-relative designation resolving the exact nonempty base subgraph selected in one identified derivation or criterion-selection claim; governed node `SelectedRuleContentSubgraphDesignation@RuleContentBasisFindingDefinition-R7` | selected subgraph/designation, selected basis/reference, and rule-bearing classifier families were compared; reject intrinsic `RuleBearing...`, generic `Base`, and reference-only heads because the value is selection-relative and by-value | Point to the part of a deployment policy selected for the inference. | close only when exact `LEX.TokenClass`, `LEX.Reserved-Names`, and `LEX.AllowedScopes` values and assertions pass under `FPFCoreReferenceScheme`; reopen on R7 semantic or scheme change |
+| `derivedUsingRuleContent` | predicate true only when an identified derivation claim used exact base content as a formal premise under a declared inference rule/application to produce exact dependent content; governed node `derivedUsingRuleContent@RuleContentBasisFindingDefinition-R7` | derived-using, derived-from, supported-by, and based-on families were compared; reject `derivedFrom` because source/provenance and semantic derivation are broader, and reject `supportedBy`/`basedOn` because they hide actual formal-premise use | Derive a configuration using that part as a premise. | same lexical prerequisites as above, plus exact R7 predicate identity |
+| `evaluatedAgainstRuleContent` | predicate true only when an identified criterion-selection claim selected exact base content for one bounded evaluation claim concerning exact dependent content; governed node `evaluatedAgainstRuleContent@RuleContentBasisFindingDefinition-R7` | evaluated-against, assessed-under, governed-by, and checked-with families were compared; reject `governedBy` and generic `checkedWith` because they hide criterion selection and can imply authority, Work, or tool use | Test an independently supplied configuration against that same requirement. Only the preceding use attributes derivation. | same lexical prerequisites as above, plus exact R7 predicate identity |
 
 The examples show how to read each candidate expression under its stated rule. To justify an expression for a wider vocabulary, establish which defining relation its uses share and where that reading fails. For a proposed universal Kernel **kind**, use the independent projections required by A.8. For the name of an already qualified predicate or designation, justify that lexical choice for its intended uses. A current NameCard or public row also requires the lexical prerequisites and naming settlement.
 
@@ -479,9 +479,9 @@ Judge candidates on:
 - morphology fit: does the word shape fit the kind being named?
 - alias risk: will a careful reader import a wrong sense from nearby FPF patterns or external practice?
 
-Use these as ordinal comparisons. Do not average them into one score. If a Pareto-front or quality-diversity method is used, the dimensions and dominance rule must be visible on the card.
+Exclude names that misidentify the subject or violate an applicable rule. Compare the remainder on how readily readers can make the needed distinction at acceptable effort. Keep the ordinal comparisons separate. For Pareto or quality-diversity selection show the dimensions and dominance rule on the card.
 
-A candidate can be selected despite a remaining weakness. The `SelectionRationale` must say what it buys, what risk remains, and why the covered set is sufficient for this use.
+Explain the gain and any remaining risk in `SelectionRationale`. Why does the comparison suffice for this use? If time ran out before a live alternative could be tested, keep it open and qualify the choice accordingly.
 
 ##### F.18:4.3.1 - Try the names in the reasoning they must carry
 
@@ -493,7 +493,7 @@ Start with the question the recipient has to answer. Use the proposed name in a 
 
 Choose the noun and verb together so that the reader can tell whether a sentence describes a constituent of a whole, an operation a method includes, an action that occurred or a condition that now holds. For example, in a pump, **the bushing is part of the shaft support** identifies systems at different scales. **Reaming the bore is a submethod of making this bushing** identifies two scales within the chosen method. In the machining shop **the machine tool reams the bore in the blank** identifies a system doing work and the material it changes. In assembly **the fitter installed the bushing in the support** identifies an occurrence of work. **The bushing is now part of the support** gives a consequence of successful installation. A shop instruction that the bushing *goes into* the support could specify insertion, physical fit or membership in the finished assembly. Say *the fitter installed it*, *it fits the bore* or *it forms part of the support*, according to the claim. If only the drawing changed, its revision might correct an as-built view or propose a new arrangement. Its status matters for a claim about an approved design. Establishing installation takes evidence about the pump. E.18 follows the actual transformation and use. E.10.ARCH and A.22 distinguish the organization of the equipment, its planned arrangement and what a view depicts.
 
-When a term must carry reasoning across levels of model abstraction, identify the inference it should support. Calling one system a subsystem of another lets a reviewer ask whether evidence about the part also covers the condition required of the whole. For example, consider how a design engineer chooses a measurement. “This pump, as a subsystem of our station, met its pressure criterion on the bench. Can I accept the station’s specified outlet flow? I need to find where the specified flow must be delivered and trace the installed flow path to that point. Does all the pump discharge get there under the specified conditions? On our drawing I find a bypass that can return part of it upstream. I can measure the station outlet, or calculate its delivery from the flow balance under those conditions, including any return through the bypass.” The subsystem relation directs attention to the installation. The bypass supplies a local reason to change where the engineer measures. If an operator needs only a gauge reading, the engineer can ask for it in the usual shop language. When teaching how to assign the type, the same utterance makes both the general role and the particular pump audible. Use the number of levels the decision calls for (B.5.MR:4.3).
+When a term must carry reasoning across levels of model abstraction, identify the inference it should support. Calling one system a subsystem of another lets a reviewer ask whether evidence about the part also covers the condition required of the whole. For example, consider how a design engineer chooses a measurement. “This pump, as a subsystem of our station, met its pressure criterion on the bench. Can I accept the station’s specified outlet flow? Bench pressure alone gives no installed flow even with a direct path. Find the delivery point and trace the installed path. Does all the pump discharge get there under the specified conditions? On our drawing I find a bypass that can return part of it upstream. I can measure the station outlet, or calculate its delivery from the flow balance under those conditions, accounting for actual pump discharge, returns, other flows and changes in storage.” The subsystem relation directs attention to the installation. The bypass supplies a local reason to change where the engineer measures. If an operator needs only a gauge reading, the engineer can ask for it in the usual shop language. When teaching how to assign the type, the same utterance makes both the general role and the particular pump audible. Use the number of levels the decision calls for (B.5.MR:4.3).
 
 The test is economical. In a shop-floor instruction, “fit the bushing” may say everything the fitter needs. In a guide for peers, show how the general type applies to the actual bushing, method or work and what follows from that relation. Use ordinary terms at the disciplinary level where they work. In a general pattern, a reader in a different field should already know what to look for when they enter the example. Return to the relation they can use in their own situation and the local facts they would need to establish. MG-DA under E.10:7 determines how general the designation needs to be. C.39.SA:4.3 shows how to use it in a mixed explanation. If a live ambiguity survives the normal shortening, restore the smallest qualifier or choose a different word and try the passage again.
 
@@ -503,7 +503,7 @@ The test is economical. In a shop-floor instruction, “fit the bushing” may s
 
 1. **Try another expression for the same relation.** State what the familiar image helps someone notice. Find a case where following that image further would give a wrong answer. Hold the facts and the question fixed. Change the noun and verb, then try the short form colleagues will actually use. If they can now pick out the participants and use the right grounds for the judgement, keep the simpler expression.
 2. **Try following a different participant or relation through the same work.** Start with what practitioners can readily identify. Reconstruct the connection they need for the judgement, including anything the first view left implicit. Go back the other way. What would two different arrangements look like in each view? If one view collapses a difference the other needs, show how to recover it or give both views with a way to move between them.
-3. **Test the account of the subject.** Can you express both arrangements and explain why the choice differs, even with unlimited room to explain? If a kind or relation is missing, return to F.0.2. Compare how the source practices make the distinction and what follows from it. Revise the common ontology and revisit the choices it changes (C.39.SMS:4.2). If the distinction is available but the practitioner lacks the operation, demonstrate how to perform it and when to use it.
+3. **Test the account of the subject.** Can you express both arrangements and explain why the choice differs? Use F.0.2 to relate the source accounts. In a synthesis try deriving each school’s operation from the common account and its own premises. Restore a missing distinction in the common account where several derivations need it (C.39.SMS:4.2). If the distinction is clear but the operation missing, explain how and when to perform it.
 
 **Which choice did you make by giving things the same name?** Try a substitution you would accept on the strength of a name. Could two offers serve one request while only one serves another? Establish each answer from the work. If so, try giving each offer and each request one label. Suppose you accept an offer exactly when the two labels are identical (B.5.QD:4.2). The shared request forces both offers to have its label. For the second request you would then have to accept both or neither. Renaming alone cannot make this rule admit just one.
 
@@ -581,7 +581,7 @@ One method may be used around a table or across an enterprise. “Methods on dif
 
 In conversation, *reduce the scale of the work* can ask someone to reduce the assignment. *Layers of a method* can identify different contributions to the same activity, including ones performed together. Ask which supports which when the inference requires that relation. For a model of the same subject, keep *the model’s level of abstraction*. [Library.Reference:6.2.2](https://fpf.tools/Library.Reference:6.2.2) gives the terms and their stable citations.
 
-For models of the same pump, ask “At what *level of abstraction* does this model describe the design?” A design that requires one seal material can be more concrete about material than a design that permits either of two. Check that all the more concrete design’s permitted cases still satisfy the other design. *Level of model refinement* follows the same order towards more concrete models. *Degree of abstraction* is a familiar way to ask how much the model leaves open. To report a numerical degree or an ordinal grade, give the rule that assigns it. C.29.PO:4.3 distinguishes the uses of *level*, *degree*, *tier*, *rank* and *ladder*, including Pearl’s *ladder of causation*. C.30.STRAT:4.3 helps interpret a source using those words in another sense.
+For models of the same pump, ask “At what *level of abstraction* does this model describe the design?” A design that requires one seal material can be more concrete about material than a design that permits either of two. Check inclusion of permitted designs, the feasibility of a retained design and a previously feasible choice of seal material the restriction excludes. *Level of model refinement* follows the same order towards more concrete models. *Degree of abstraction* is a familiar way to ask how much the model leaves open. To report a numerical degree or an ordinal grade, give the rule that assigns it. C.29.PO:4.3 distinguishes the uses of *level*, *degree*, *tier*, *rank* and *ladder*, including Pearl’s *ladder of causation*. C.30.STRAT:4.3 helps interpret a source using those words in another sense.
 
 For the systems-thinking use of *scaleless*, the decisive question is what the author is naming. Is it the scope of a method, a method calling itself again, or a single inference in which one scale constrains a conclusion at another? Physics also distinguishes the flow of effective descriptions from scale invariance in a specified regime. The six NameCards and their F.17 citation rows are in Library.Reference:6.2.2. Use the explicit designation where the short adjective would change the reader's inference.
 

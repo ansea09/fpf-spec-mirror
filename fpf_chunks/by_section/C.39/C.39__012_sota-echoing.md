@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 90274
-line_end: 90330
+line_start: 90051
+line_end: 90109
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -47,6 +47,8 @@ For the choice of operations in §4.3.4, [Dijkstra, *Guarded commands*, §§3.3�
 [Van Roy, §2.3](https://webperso.info.ucl.ac.be/~pvr/VanRoyChapter.pdf#page=8) uses changes spread throughout a program as a clue to a missing language concept. [Lubin et al., *Program Sketching with Live Bidirectional Evaluation*, §§2–4](https://arxiv.org/pdf/1911.00583#page=4) use a partly evaluated program and expected results on given inputs to derive constraints on the unfinished parts for the branch being explored. **Adapt** both inquiries in §4.3.4. What work do you repeat when you revise one choice? What can you derive while it is still open? The argument for an operation on the subject depends on how the subject behaves.
 
 For §4.3.4, [first-order syntactic anti-unification, §3.1](https://ijcai.org/proceedings/2023/0736.pdf#page=3) recovers a common term. [Antoy and Hanus on sharing](https://www.informatik.uni-kiel.de/~mh/publications/papers/CACM10.pdf#page=4) show why using a value twice can differ from repeating the expression. Adapt [Felleisen’s macro expressibility, §3](https://doi.org/10.1016/0167-6423%2891%2990036-W) to ask whether local expansion suffices. The receiving practice determines which effects must survive. [Quipper §4.3.1](https://arxiv.org/pdf/1304.3390#page=5) distinguishes circuit generation and execution.
+
+[Ballantyne et al., *Multi-stage Relational Programming* (2025)](https://doi.org/10.1145/3729314) specialise interpreters while parts of the interpreted program are still unknown. [Kirsh](https://adrenaline.ucsd.edu/kirsh/Articles/Interaction/thinkingexternalrepresentations.pdf) examines how rearranging representations opens up inferences. **Adapt** the question of what can be done while a contribution is missing. In §4.3.4 the result can be a new operation. We need separate grounds for what someone discovers while acting or writing.
 
 [Larkin and Simon](https://doi.org/10.1111/j.1551-6708.1987.tb00863.x) explain how layout changes search and recognition. [Hutchins](https://cse.buffalo.edu/~rapaport/575/F01/hutchins95.pdf) follows memory across participants and instruments. [DreamCoder](https://arxiv.org/pdf/2006.08381#page=5) develops both the repertoire of operations and the search for programs. In a [2026 preprint on visual construction](https://arxiv.org/pdf/2605.09985#page=9), choices of reusable parts were consistent with anticipating future use. Apply these distinctions when comparing ways of thinking. A shorter expression for past work alone cannot tell us what a practitioner will devise next.
 

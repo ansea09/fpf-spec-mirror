@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:7 — Conformance Checklist"
-line_start: 11264
-line_end: 11277
+line_start: 11241
+line_end: 11254
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

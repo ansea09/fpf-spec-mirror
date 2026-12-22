@@ -6,12 +6,12 @@ section_id: "A.2.3:7"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__010_conformance-checklist-normative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:7 — Conformance Checklist (normative)"
-line_start: 6558
-line_end: 6638
+line_start: 6536
+line_end: 6616
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -96,13 +96,13 @@ Cross-scheme reuse first names the exact obtaining F.9 Bridge occurrence. A sepa
 To determine whether a `U.Work` occurrence participating in `PromiseContentUse` delivers the promised outcome, resolve `OS` as the A.2.3:4.1.1 `OutcomeSpec` from `SC.promisedOutcomeSpecRef` and test the following applicable conditions.
 
 * If `OS.workSpec` is present, the selected facts about the work occurrence satisfy `OS.workSpec.workPredicateRef`; when `methodConstraintRef` is present, the enacted method is compatible with that constraint.
-* If `OS.resultSpec` is present, the exact affected referent and selected post-work state satisfy `OS.resultSpec.postConditionRef` on its declared state plane. Any actual-change, production, delivery, acceptance, receiving-use, or optional mathematical Delta-lens claim remains separately governed.
+* If `OS.resultSpec` is present, the exact affected referent and state at the specified time, with any required link to the Work, satisfy `OS.resultSpec.postConditionRef` on its declared state plane. Any actual-change, production, delivery, acceptance, receiving-use, or optional mathematical Delta-lens claim remains separately governed.
 * A.10 evidence relations obtain between each relied-on satisfaction assertion and its supporting evidence epistemes.
 
 Assert delivery only after these mode-specific conditions are established. Explicitly individuate `PromisedOutcomeDeliveryRelation` only when a downstream relation or claim must refer to its occurrence identity; otherwise retain the readable `deliversPromisedOutcome(W, OS)` assertion.
 
 **CC-A2.3-18 (Acceptance evaluation supports rather than constitutes fulfilment).**
-For an acceptance judgement, select the evidence for the unit, interval and condition the promise covers (§§4.3, 8.2). An individual delivery requires its Work facts and required states or relations. A readiness or population judgement may be supported by service-state or coverage records. If the claim concerns a particular evaluation Work or the agreement requires one, use A.13 to identify its actual evaluator and A.15.1 to admit its occurrence before attributing the Method selected in `acceptanceSpec`. Add F.6 for an exact assignment-bound attribution. Cite a MethodDescription when the claim depends on that edition.
+For an acceptance judgement, select the evidence for the unit, interval and condition the promise covers (§§4.3, 8.2). A claim about which Work delivered the result requires its Work facts and the stipulated states or relations. Acceptance of a state alone can need only evidence for that state at the agreed time (§8.1). A readiness or population judgement may be supported by service-state or coverage records. If the claim concerns a particular evaluation Work or the agreement requires one, use A.13 to identify its actual evaluator and A.15.1 to admit its occurrence. Check which Method was used against `acceptanceSpec`. Add F.6 for an exact assignment-bound attribution. Cite a MethodDescription when the claim depends on that edition.
 
 The actual operation application carries its argument and result bindings. Any durable verdict episteme, any identity-inception claim, and evidence-use relations remain separate. Independently established A.10 evidence relations support reliance on the fulfilment assertion; they do not constitute fulfilment.
 

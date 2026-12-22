@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 99296
-line_end: 99359
+line_start: 99078
+line_end: 99141
 dependencies:
   - "A.10"
   - "C.41"
@@ -42,7 +42,7 @@ Name this intended inference and next move. Challenge both false reassurance and
 
 Choose a challenge whose answer could change the proposed reliance. Use cases with known or competently established differences relevant to the criterion. When qualification depends on detecting both a satisfactory result and a plausible failure, include both and vary the property of interest while keeping other differences small enough to interpret the verdict. One established false pass can already rule out a checker as a guarantee that every accepted item meets the criterion. For a subjective criterion, recover the judgement basis and a meaningful disagreement.
 
-Predict which answers those differences support before inspecting the checker output. Then compare the outputs with adequate grounds for those expected distinctions. A false pass and a false failure can have different costs; inspect both where they affect the work.
+Predict the warranted answer in each case before reading the checker’s output. Compare each verdict with that answer. A checker can distinguish two cases and get both wrong by reversing the verdicts. Inspect false passes and false failures where their consequences matter.
 
 Where a rubric may drive the verdict independently of the subject, also hold the subject facts fixed and change the question. Establish what answer the new predicate supports before asking the checker. A reversed condition can call for the opposite answer; if only wording changes and the question stays the same, the expected answer stays the same. This distinction tests responsiveness to meaning without requiring every wording change to reverse a result.
 
@@ -52,7 +52,7 @@ Try the repair using only the findings and the resources the recipient will have
 
 When a decision about the judging arrangement depends on whether an alternative would give adequate answers with less effort or interference, compare the alternatives on the grounded cases. A question about whether the existing arrangement can be relied on may already be settled by its observations or by a known failure.
 
-Grouping criteria can save calls; separating them can reveal interference. Repetition and a rule for combining verdicts may reduce sampling instability, but repeated agreement cannot correct a consistent error or supply independent truth.
+Grouping can save calls. Asking separately can reveal interference. Compare each answer with its grounds under both arrangements. A different verdict exposes a discrepancy. If the checker can vary between runs, estimate that variation within arrangements before attributing a difference to grouping or wording. Combining repeated answers can reduce sampling error and still reproduce a consistent mistake.
 
 Select the arrangement from consequential errors and total effort; repeat only when that comparison can change reliance.
 

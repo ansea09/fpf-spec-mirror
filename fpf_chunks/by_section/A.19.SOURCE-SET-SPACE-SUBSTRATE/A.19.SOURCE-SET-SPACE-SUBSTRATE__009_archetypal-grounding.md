@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:5 — Archetypal Grounding"
-line_start: 39014
-line_end: 39081
+line_start: 38961
+line_end: 39028
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -67,7 +67,7 @@ The archive identifies the candidate members, and both space references resolve 
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
-One synthesis line presents one derived tradition front and then starts speaking as if the visible front were the default meaning of the whole palette.
+In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
 
 
 ```text
@@ -85,7 +85,7 @@ DistortionPosture      = metric/model-dependent; the estimate is conditional on 
                          team and workload facts and omits unmodelled adoption effects
 ```
 
-The visible front stays a derived view over the recoverable palette. `AdoptionEstimate@ed=1` supplies the stated conditional source-to-outcome mapping. A later interpretive or atlas view may reorganize the presentation while preserving that mapping and its model limitations.
+Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. An atlas may rearrange the presentation while preserving the mapping and its limits.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.3 - Boundary anti-case
 

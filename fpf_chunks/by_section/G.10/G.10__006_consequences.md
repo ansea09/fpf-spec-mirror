@@ -6,12 +6,12 @@ section_id: "G.10:5"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__006_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:5 — Consequences"
-line_start: 146685
-line_end: 146697
+line_start: 146416
+line_end: 146428
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -57,7 +57,7 @@ keywords:
 
 **Benefits**
 
-* A shipped result becomes **selector‑ready** and **audit‑citable** without turning file formats into governing specifications.
+* The recipient can recover the result for the stated use, including an audit without a new selection.
 * Shipping preserves the semantics of the cited outputs and their governing definitions.
 * RSCR/refresh becomes operationally viable because pack‑level scope keys and payload pins are present.
 

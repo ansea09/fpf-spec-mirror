@@ -6,12 +6,12 @@ section_id: "C.2.LS:13"
 section_title: "Worked Examples and Composition Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__014_worked-examples-and-composition-notes.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:13 — Worked Examples and Composition Notes"
-line_start: 57229
-line_end: 57278
+line_start: 57167
+line_end: 57216
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -69,7 +69,7 @@ The profile states:
 - the C.2.6 account states that the console connects the alert to the operator's acknowledgement and diagnostic-check selection; this action condition is separate from the chart readings;
 - `RepresentationFactorBundle = {local, sparse, symbolic}` for the indicator-code component: one unit identifies the report, the active fraction `1/8` satisfies the stated local criterion, and the named units have an explicit decoding rule (C.2.7:4.1). These readings concern the code; assess the surrounding prose separately if its representation factors matter.
 
-**Changed condition.** Suppose an accepted reference-gauge reading for the same sample t21 becomes available: 72 kPa. Under the stated case implications it excludes sensor bias, while low supply and an open bypass remain live. The meaningful reduction from three candidates to two supports `CD2`; it selects neither remaining route. The updated diagnostic question still has its complete expression, and the pressure vocabulary, alarm predicate, indicator code, and operator-loop connection are unchanged. Apply the receiving pattern's own conditions when choosing the next question, check, or endpoint use.
+**Changed condition.** An accepted reference reading of 72 kPa for t21 excludes sensor bias by the table above. Low supply and an open bypass remain live. The revised diagnosis note narrows three alternatives to two (`CD2`) and still expresses the question fully (`AE4`). It preserves the pressure vocabulary, alarm rule, code and operator interaction. The original alert still presents three alternatives (`CD1`).
 
 **Now change the alerting method.** Suppose the alarm limit falls to 75 kPa. The original indication of 70 still triggers it. Compare another indication of 80. Both gave the old code. Only one triggers the revised alert. The reference reading of 72 helped narrow the explanations. The rule still consumes the original indication.
 
@@ -88,7 +88,7 @@ For the formality comparison, ask whether each note gives an explicit threshold 
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
-After the reference reading in §13.1 the facet selection and form still apply. Keep the alert edition and cite the new grounds for CD2 in the revised assessment.
+After the reference reading in §13.1 keep CD1 for the alert. Reuse the facet selection and form for the revised diagnosis note. For its CD2 cite the reading and the excluded alternative.
 
 A diagnostic meeting needs the explicit question and contrasts supplied at AE4. A dispatcher asks which check the operator chose. CD2 still allows low supply and an open bypass. A protocol prescribing an upstream measurement tells us what was required. Look for evidence of the choice. Without it the dispatcher's question remains open.
 

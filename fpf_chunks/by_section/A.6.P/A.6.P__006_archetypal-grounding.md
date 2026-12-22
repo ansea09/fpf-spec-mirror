@@ -6,12 +6,12 @@ section_id: "A.6.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:5 — Archetypal Grounding"
-line_start: 22733
-line_end: 22786
+line_start: 22699
+line_end: 22752
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -44,7 +44,7 @@ A maintenance note says `replacement bearing is linked to Pump_P`.
 
 Recover physical bearing `Bearing_B`, pump `Pump_P`, and interval `Interval_T` independently. The readable candidate claim is `Bearing_B is part of Pump_P during Interval_T`. Select the intended direct parthood reading under A.14 and its applicable subject rule. Where that predicate and the case facts already settle the receiving question, state the assertion and stop; an installation history or occurrence identifier is not required merely to report current parthood.
 
-**Count episodes when the maintenance question calls for them.** Bearing B was removed from pump P and installed again. The plant’s maintenance rule in A.6.REL:5.2 closes an installation episode on removal. Under that rule, an inspection showing B installed before removal and the record of its reinstallation establish two episodes for the same B and P. Where the plant supplies only the two operations and no rule for identifying an episode, report the removal and reinstallation and leave the episode count open. For repeated typed use, identify the actual plant rule and declare its participant meanings under A.6.5.
+**Count episodes when the maintenance question calls for them.** Bearing B was removed from pump P and installed again. Suppose removal closes an installation episode under the plant rule (A.6.REL §5.2). Under that rule, an inspection showing B installed before removal and the record of its reinstallation establish at least two episodes for the same B and P. For an exact count check for other removals and reinstallations over the interval. Where the plant supplies only the two operations and no rule for identifying an episode, report the removal and reinstallation and leave the episode count open. For repeated typed use, identify the actual plant rule and declare its participant meanings under A.6.5.
 
 If the adopted construction rule makes installation Work constitutive, identify that independently admitted Work and its declared identity contribution. Database rows, diagram edges, assertions, and declaration components retain their own identities and do not supply the obtaining or recurrence rule. When a mathematical representation is used, state its C.29 correspondence separately. A separate relator is needed only if the direct ontology identifies and justifies it.
 

@@ -6,12 +6,12 @@ section_id: "B.5.FM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 51979
-line_end: 51988
+line_start: 51917
+line_end: 51926
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -30,7 +30,7 @@ keywords:
 | --- | --- |
 | Fit a model whose variables cannot express the proposed intervention. | Recover the participants and relations through which the intervention could change the result. |
 | Copy a familiar analogy while its operation has a different meaning in the case. | Construct the needed correspondence and test the transferred consequence. |
-| Aggregate cases before performing an operation whose permissions differ between them. | Keep the permission-changing distinction until that operation is complete. |
+| Pool classes that contribute differently to the required update. | Preserve the distinctions needed for that update and its later uses (§4). |
 | Increase simulation detail while an omitted interaction determines the answer. | Obtain a limiting or contrasting case that exposes that interaction. |
 | Give a specialist a broad modeling request that leaves the needed result unclear. | Supply the provisional account and ask for the contribution that would change the next decision. |
 

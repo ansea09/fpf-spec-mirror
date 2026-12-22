@@ -6,12 +6,12 @@ section_id: "C.29.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:5 — Archetypal Grounding"
-line_start: 75871
-line_end: 75980
+line_start: 75738
+line_end: 75847
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -59,7 +59,7 @@ A range restriction is another useful repair. The largest positive relative comm
 
 The required totals are 63,662 and 64,961. Repeating a rounded one-metre count for the smaller wheel gives 32,481 twice, one increment too many. Keeping the earlier first command of 31,831 also fails. It leaves 33,130 for the smaller wheel, beyond the range of the second command.
 
-Instead, choose the first count by what must remain possible. For a total of 64,961 the first command must supply at least 64,961 − 32,767 = 32,194 increments. For 63,662 it must supply at least 30,895. Any first count from 32,194 through 32,767 leaves a positive remainder that fits in both cases. For example, send 32,194. When the report arrives, subtract that count from the required total. Send 31,468 for the larger wheel or 32,767 for the smaller one.
+In §4.3.1 both A and B are the integers from 1 through 32,767. The radius report identifies the required count in R. For a total of 64,961 the first command must supply at least 64,961 − 32,767 = 32,194 increments. For 63,662 it must supply at least 30,895. Any first count from 32,194 through 32,767 leaves a positive remainder that fits in both cases. For example, send 32,194. When the report arrives, subtract that count from the required total. Send 31,468 for the larger wheel or 32,767 for the smaller one.
 
 Now suppose that with either wheel the report might arrive only after the second command is due. In its absence, the same two commands would have to produce different totals. That guarantee is impossible under these assumptions. An earlier report, a local way to identify the wheel or a change to the permitted procedure would reopen the calculation.
 
@@ -74,7 +74,7 @@ Vx = x / 10 volts
 Vy = y / 10 volts
 ~~~
 
-Each source is connected through an equal resistor R to one common node. The supplied electrical model has ideal voltage sources, equal resistances, settled behavior and a readout drawing negligible current. The resistor-current relation and current balance at the node give:
+Each source is connected through an equal resistor R to one common node. The supplied electrical model has ideal voltage sources, equal resistances, settled behavior and zero readout current. The resistor-current relation and current balance at the node give:
 
 ~~~text
 (Vx − Vout) / R + (Vy − Vout) / R = 0

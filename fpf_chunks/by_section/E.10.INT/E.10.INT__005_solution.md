@@ -6,12 +6,12 @@ section_id: "E.10.INT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:4 — Solution"
-line_start: 112400
-line_end: 112451
+line_start: 112154
+line_end: 112205
 dependencies:
   - "C.11"
   - "C.16"
@@ -57,7 +57,7 @@ A prospective continuation can be supported by a hunch, a newly available operat
 
 #### E.10.INT:4.2 - Recover the model behind the comparison
 
-For **surprise**, identify the quantity first. The surprisal of an observation, `-log p(observation)`, concerns its probability under a selected model. Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. Before choosing a query, expected information gain averages what its possible outcomes would tell the agent about the variables of interest, using their probabilities under the model. A learning-progress signal compares successive predictive or constructive performance under a learning procedure. Those comparisons can disagree, as §5.1 shows.
+For **surprise**, identify the quantity first. The surprisal of an observation, `-log p(observation)`, concerns its probability under a selected model. Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. Before choosing a query, expected information gain averages what its possible outcomes would tell the agent about the variables of interest, using their probabilities under the model. For progress under given support, compare earlier and later performance on comparable tasks with that support and the same scoring rule. For growing independence, compare how much help is needed for the same result. Gains in prediction or compression can guide practice while leaving unaided performance open. Section 5.1 distinguishes surprisal from information about a relation.
 
 In **active inference**, distinguish updating beliefs from selecting actions. Predictive coding uses prediction errors to update beliefs about hidden states and, in learning formulations, model parameters. Policy selection also depends on the information and outcomes expected from action. Recover the prior preferences when a source explains avoiding an outcome through its expected surprise. The source's account may couple epistemic and pragmatic value. Preserve that coupling together with the quantities and assumptions that give it meaning.
 
@@ -71,7 +71,7 @@ A project can use information-seeking to distinguish alternatives, learning prog
 
 For example, a group can test the controller in §5.1 during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
 
-Recover their claims as three instructions: “Query input 1 to choose the command”; “Keep this construction available for exploration of other interfaces”; and “Schedule controller work within the available window.”
+Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit trial, response and return to service inside the window.
 
 If the relation is supplied, the query becomes unnecessary. The potential use of the construction remains, and the window still constrains any remaining controller work.
 

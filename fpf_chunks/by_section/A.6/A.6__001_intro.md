@@ -6,12 +6,12 @@ section_id: "A.6:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:intro — Intro"
-line_start: 15235
-line_end: 15294
+line_start: 15212
+line_end: 15260
 dependencies:
   - "A.10"
   - "A.15"
@@ -77,20 +77,9 @@ Use as much classification structure as the work or reliance claim needs. Split 
 
 **Common neighboring-pattern mistakes.** For cue preservation or an early unresolved cue, use `A.16` or `A.16.1`; if a qualified relation, quality term, or action invitation is itself being repaired, apply `A.6.P`, `C.16.Q`, or `A.6.A`; if duties, commitments, promise content, work effects, and evidence are being mixed into one contract sentence, split them through `A.6.B` and `A.6.C` rather than writing another undifferentiated contract paragraph.
 
-**Causal and authority claims.** In “deploy because it would reduce harm”, C.28 determines what the causal evidence supports; A.6.B separately classifies the boundary claims. Select an `A6-AW-*` row for each permission-looking claim. Causal support alone leaves permission, duty and gate claims to their own bases.
+**Causal and authority claims.** In “deploy because it would reduce harm”, C.28 determines what the causal evidence supports; A.6.B separately classifies the boundary claims. Select an `A6-AW-*` row from A.6.B §4.5 for each permission-looking claim. Causal support alone leaves permission, duty and gate claims to their own bases.
 
-**Authority-word branch (subordinate boundary-claim stress case).** When “approved”, “allowed”, “authorized”, “permitted”, or similar wording matters to action or reliance, choose one row by the claim being made—not by the visible word. These `A6-AW-*` labels are local claim-routing IDs, not new kinds.
-
-| Branch ID | Ask this plain question | Placement and subject pattern | Stop / near-miss |
-| --- | --- | --- | --- |
-| `A6-AW-NORM-GRANT` | Does a policy prescribe an action, does one actual bearer have that duty, or may a named beneficiary perform one under stated conditions? | **D**: `A.2.8` for a generic prescription or, when separately instituted, one `U.Commitment`; `A.2.8.PER` for one `GrantedPermissionRelation@Context`, including beneficiary, action, scope/window, and policy-valid A.2.9 instituting act. | A policy sentence may state a generic prescription but by itself establishes neither an individual commitment nor a grant. |
-| `A6-AW-GATE` | Does the sentence state the admission predicate for a named action or application, or claim one actual A.21 decision for a bounded action? | **A** for the entry predicate under its governing admission rule; **E** for an exact A.21 `GateDecisionResult` with its bounded action, profile application, complete required `GateCheckApplicationResult` set, decision value, consequence, scope/window, and recheck condition. | Split predicate and result into separate atomic claims. A checked grant or finding is an input; neither it nor a displayed carrier proves passage. |
-| `A6-AW-EXERCISE` | Did this dated Work match the beneficiary and action of a current grant? | **E**: A.15.1 for the Work and `A.2.8.PER PermissionExerciseRelation@Context` for exercise. | A grant, plan, or green gate does not show that Work occurred or exercised it. |
-| `A6-AW-WEAK` | Did a current, sufficiently complete frame find no prohibition before action or no violation in actual Work? | **E**: the A.2.8.PER `NonProhibitionFinding@Context` or `NonViolationFinding@Context`. | A stale or incomplete frame returns `unresolved`, not permission. |
-| `A6-AW-CONFLICT` | Do a current grant and norm cover the same case, and has a rule or authorized decision selected the outcome? | **E**: `A.2.8.PER PermissionNormConflictFinding@Context` and its applicable rule or current resolution result. | A system-role kind, assignment, office, permit, or gate label alone leaves the conflict `unresolved`. |
-| `A6-AW-SOURCE` | Does the sentence only say that a permit, badge, registry entry, message, or carrier exists, displays, or supports a claim? | **E** for an observed publication or carrier fact, or an evidence-support claim; **L** for a definition. For evidence support, follow A.6.B:5.4. Recover publication or carrier identity when it matters to the claim. | A visible source alone leaves the separate grant, gate, exercise, finding or resolution claim unestablished. |
-
-**Concrete API/credential case.** The observation that a dashboard badge displays “API-7 approved for production” is an `A6-AW-SOURCE` claim. A separate claim that a current grant permits a beneficiary to deploy the API belongs under `A6-AW-NORM-GRANT`; establishing it requires a current grant instituted by a named policy-valid act for that beneficiary and deployment action. Classify the entry predicate or actual admission decision separately under `A6-AW-GATE`. Claim `A6-AW-EXERCISE` only when a dated deployment Work occurrence matches that grant.
+**What does approval change?** The badge “API-7 approved for production” reports a display (`A6-AW-SOURCE`). To rely on a right to deploy, identify the rule and qualifying facts or the grant covering that deployment (`A6-AW-NORM-GRANT`). A gate can require more. Separate its predicate from the actual decision (`A6-AW-GATE`). Check dated Work to establish exercise (`A6-AW-EXERCISE`). A finding of no prohibition (`A6-AW-WEAK`) answers another question. If norms clash, recover the terms of resolution and what the outcome permits (`A6-AW-CONFLICT`). Use the [six choices and their grounds in A.6.B §4.5](https://fpf.tools/A.6.B:4.5).
 
 When agreement-like wording leaves an ambiguity that changes interpretation or use, use `A.6.C` to separate promise content, the instituting speech act, governance, Work, consequence, and evidence. For “recommended”, use A.16/A.6.A for a cue, `A6-AW-GATE` for an entry criterion, or A.2.8 only for recommendation-as-duty. Before action or reliance, return to the governing claim. Use A.15.4 while appearance hides the required prerequisite; use A.15 when the question is enactment alignment.
 

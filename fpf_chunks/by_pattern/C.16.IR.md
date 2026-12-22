@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.IR.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
-line_start: 62956
-line_end: 63186
+line_start: 62852
+line_end: 63082
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -137,7 +137,7 @@ What would the success rate be at a different mix? Each observation succeeds or 
 * For exact rates compare the [weights](https://fpf.tools/MATH.11:4.3) at every required mix. If all mixes matter, count each kind separately.
 * For a threshold verdict of at least `T`, separate weights `a < b` exactly when the other successes can contribute `T − b ≤ s < T − a`. Adding `b` reaches the threshold where `a` falls short.
 
-**Which pairs need testing?** For one threshold, sort contributions. Only test neighbours. With all other outcomes fixed, put one success among three ordered contributions. If exchanging the extremes never matters, the middle placement gives the same verdict. So too for one failure among the three. Thus interchangeable observations form consecutive groups. For several questions, split wherever any one requires a distinction.
+**Which pairs need testing?** For one threshold, sort contributions. Only test neighbours. With all other outcomes fixed, put one success among three ordered contributions. If exchanging the extremes never matters, the middle placement gives the same verdict. So too for one failure among the three. Thus interchangeable observations form consecutive groups. For several thresholds or mixes sort separately for each comparison. Keep observations together only if they are interchangeable in all of them.
 
 **Can we afford the calculation?** Constant verdicts require no count. For positive integer threshold `T` and nonnegative integer contributions in exact common units, keep a row of `T` bits, initially marking only zero. For each observation outside the pair, shift a copy by its contribution and merge the marks, discarding sums at least `T`. A mark means that some subset so far gives that sum. Is any mark in the interval above? The work per pair is at most the number of observations times `T` bit positions. Scaling fractions exactly can make `T` enormous. If so, use the grouping for exact rates. It can keep extra counters.
 
@@ -149,7 +149,7 @@ With [overlapping counters](https://fpf.tools/C.29.1:4.4.1), unchanged totals ca
 
 Return the value, range or comparison with the conditions that support it. Stop when it is sufficient for the intended use. A lower bound can be more useful than an unnecessarily precise estimate.
 
-[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? In §4.2 we might need to retain the water now. If a bound is inconclusive, try tightening it. If two answers fit, seek an observation that separates them. In §5.3 both counters had to cover the same events. Use C.11.DUA to weigh the gain against the work. Consider acting under uncertainty or leaving the question open. B.5.MPC.R connects physical, mathematical and computational revisions.
+[What could disappear while we calculate](https://fpf.tools/C.16.RM:4.3)? In §4.2 we might need to retain the water now. If a bound is inconclusive, try tightening it. If two answers fit, that may settle the question of identifiability. For a more definite answer, look for an observation that would separate them. In §5.3 both counters had to cover the same events. Use C.11.DUA to weigh the gain against the work. Consider acting under uncertainty or leaving the question open. B.5.MPC.R connects physical, mathematical and computational revisions.
 
 ### C.16.IR:5 - Archetypal Grounding
 
@@ -200,7 +200,7 @@ The set-based branch treats uncertainty as admitted possibilities. Statistical i
 - **CC-C16.IR-4 - Result strength.** Feasible cases, outer bounds, proved emptiness and incomplete computation have distinct interpretations.
 - **CC-C16.IR-5 - Supported answer.** Uniqueness or a threshold answer follows across the compatible cases; claimed ambiguity has feasible witnesses with different answers.
 - **CC-C16.IR-6 - Uncertainty meaning.** A range, confidence statement or probability distribution keeps the assumptions that justify that form.
-- **CC-C16.IR-7 - Useful return.** Work stops with a sufficient result or identifies a contribution capable of changing the unresolved answer.
+- **CC-C16.IR-7 - Useful return.** Give the supported result. If the reading leaves the requested answer open, identify the unresolved distinction, what could separate the alternatives if known and any limit on obtaining it.
 
 ### C.16.IR:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -239,7 +239,7 @@ Prefer an adequate calibration or estimate with uncertainty. Otherwise use compa
 
 **Adopt** the solution-preserving filters described in [IBEX 2.9, Contractors, Introduction and Forward-Backward](https://ibex-team.github.io/ibex-lib/contractor.html), for the bounded numerical branch. Surviving domains may include infeasible points. The examples need only elimination or finite enumeration.
 
-Connecting the common question, target projection and sufficient-result return is a methodological synthesis. The cases are constructed under their stated conditions. Specialized inverse, statistical and decision methods contribute where the question needs their further operations or guarantees. Reopen the comparison when a cheaper analysis settles the same use with equivalent uncertainty, when a proposed bound misses a compatible branch, or when a changed measurement relation invalidates the result.
+Recover states that jointly fit the indications and ask which give different answers. Keep shared influences together in the calculation. A bound may settle a threshold even where the calibration cannot be inverted uniquely. Use a simpler analysis where adequate. Reopen for missed branches or changed relations. The cases use stipulated conditions. Specialist methods supply any further statistical or decision guarantees.
 
 ### C.16.IR:12 - Relations
 

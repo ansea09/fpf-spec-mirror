@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:4 — Solution"
-line_start: 11370
-line_end: 11422
+line_start: 11347
+line_end: 11399
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -47,7 +47,7 @@ Several difficulties can occur together. Follow each finding to the decision it 
 2. **Bound the use.** Name the receiving Work or result, the situations and time window, the decision at issue, the applicable criteria, which ones are binding and what variation they allow. Identify what would count as success for this contribution and for the work that relies on it.
 3. **Recover the individual contribution.** Name the input, result or preserved condition, procedure or invariant as far as known, applicability, and important source meaning. Establish which choices come with the input and which the performer must make. Do not credit the subject with another Method's result.
 4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question. When a model supplies the answer, use §4.1.1.
-5. **Test local connections only.** Check an input/result handoff, schema correspondence, or adapter feasibility when it can be assessed independently of a whole synthesis. Record its scope and any known failure condition relevant to the receiving use.
+5. **Test local connections only.** Check an input/result handoff, schema correspondence, or adapter feasibility when it can be assessed independently of a whole synthesis. Check what survives the mapping, including the earlier basis if it must remain recoverable. Which editions and inputs does the evidence cover? Note any known failure conditions for this use.
 6. **Return the result.** An identified Method is qualified or not qualified for the bounded use. For a negative verdict, name the criterion that failed or the missing grounds for judging it. State which part of the Method or the proposed arrangement the finding concerns. A candidate account is retained or excluded *as an account*, with unresolved identification conditions unchanged. A local connection is supported, unsupported, or unresolved.
 7. **Choose the stop.** Stop when the individual qualification or local-connection result is sufficient for the receiving decision and no whole question remains. Enter C.32.MWA.PP only when a several-structure choice can change the decision.
 

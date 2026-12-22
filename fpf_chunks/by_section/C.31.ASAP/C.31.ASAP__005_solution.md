@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:4 — Solution"
-line_start: 81605
-line_end: 81781
+line_start: 81370
+line_end: 81546
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.31.ASAP:4 - Solution
 
-C.31.ASAP specializes scale-amenability preference for architecture alternatives. It applies when an architecture alternative set, scale variable with its window, and claimed preference under scale are named.
+Identify the architecture alternatives, scale variable and range, then determine how the comparison changes over that range. Leave the preference open where the grounds do not settle it.
 
 #### C.31.ASAP:4.1 - Applicability fields
 
@@ -59,7 +59,7 @@ C.31.ASAP applies only when all of the following are present:
 
 1. a declared architecture alternative set, described holon, `U.ClaimScope`, and relevant A.2.6 `U.ContextSlice` membership;
 2. a declared scale variable and its window;
-3. a claimed preference under scale;
+3. a comparison to make or a preference under examination,
 4. the observed scale behavior, a derivation from applicable conditions, evidence from a scale probe, or a reason why the claim remains hypothetical;
 5. the grounds relating the architecture alternatives to that comparison. These may include an applicable quotation for the required service, or differences in structure and local exceptions where those affect the claimed advantage.
 
@@ -79,7 +79,7 @@ ScaleClaimTriage:
   architectureClaimRef?:
   scaleVariableRef:
   scaleWindowRef:
-  claimedPreferenceUnderScale:
+  claimedPreferenceUnderScale: comparison to make or preference to examine
   slopeEvidenceRef?:
   scaleProbeEvidenceRef?:
   comparisonBasisRef?:
@@ -99,7 +99,7 @@ Include `nonAdmissibleUse?` only for an independently grounded alternative that 
 
 Retaining or publishing the bounded answer preserves its limits. A stronger comparison, assurance, selected-set or decision claim needs its own grounds.
 
-`claimScopeRef` designates one `U.ClaimScope`; `selectedContextSliceRefs` records the A.2.6 membership relevant to this use. A scale window is the range of the scale variable for which the preference is claimed, not a substitute for either scope object.
+`claimScopeRef` designates one `U.ClaimScope`; `selectedContextSliceRefs` records the A.2.6 membership relevant to this use. A scale window is the range of the scale variable under comparison. Keep both scope objects.
 
 `modelUseStructureRef` is optional and is filled only when an independently selected A.1.1 `BoundedModelUseStructure` changes the interpretation of this preference use.
 
@@ -184,10 +184,10 @@ An audit local to one project names both the composite `U.Work` in `projectWorkO
 | --- | --- |
 | `ArchitectureSlopeVector` | Slopes for the selected characteristics, such as reusable structure, interface variation, flow or control stability, work repeatability, residue, exception growth or learning transfer. Keep missing estimates, uncertainty and incomparable dimensions visible. |
 | `IsoScaleParityNote` | Comparison under equalized scale budgets where possible; if parity is not possible, the loss is named. |
-| `ASAPWaiverReason` | Declared reason for not choosing the scale-amenable alternative. |
-| `ArchitectureHeuristicDebt` | Report-only note for knowingly accepting a locally hand-engineered solution with less scale-amenable slope profile under the declared scale window. |
+| `ASAPWaiverReason` | Grounds for departing from a preference that still applies. |
+| `ArchitectureHeuristicDebt` | Report-only note for knowingly accepting a locally hand-engineered solution with less scale-amenable slope profile under the declared scale window. Exclude justified bounded exceptions. |
 | `BespokeResidueRegister@Project` | Pattern-local exception inventory with expiry or refactor triggers. |
-| `ScaleWindow` | Declared range where the preference claim holds. |
+| `ScaleWindow` | Declared range of the comparison. Identify any subrange where the preference holds. |
 | `SourceReturnCondition` | Condition for returning from a compressed, coarse, extracted, indexed, or accounting representation to source-side structural evidence, source records, or a related source or evidence record with higher declared validation boundary. |
 
 `ArchitectureScaleAuditRecord@Project` records the triage of an architecture scale-preference claim. An assurance proof, gate record, selected-set result declaration, publication occurrence, local decision, or work plan remains a separate result under its own pattern; use A.15.2 for the work plan.
@@ -198,12 +198,12 @@ An audit local to one project names both the composite `U.Work` in `projectWorkO
 ASAPWaiverReason:
   deontic constraint
   safety or law-domain boundary
-  scale-probe overturn
+  mission constraint
   assurance infeasibility
   context-specific bounded exception
 ```
 
-A deontic constraint, safety boundary, law-domain boundary, mission constraint, assurance infeasibility or scale-probe result can justify departing from the scale preference. If the baseline is a recommendation, a different choice may already be within the decision maker’s authority. For a binding condition, establish whether the operative rule permits a departure in this case and scope. Where it reserves a decision, identify who may grant it and whether the required decision took effect. An analyst can establish the case for requesting that decision. A binding constraint that admits no waiver continues to apply.
+If a probe overturns the grounds for a preference, revise it. A waiver concerns a rule that still applies. Explain which requirement or bounded exception justifies a different choice. If the baseline is a recommendation, a different choice may already be within the decision maker’s authority. For a binding condition, establish whether the operative rule permits a departure in this case and scope. Where it reserves a decision, identify who may grant it and whether the required decision took effect. An analyst can establish the case for requesting that decision. A binding constraint that admits no waiver continues to apply.
 
 `ArchitectureHeuristicDebt` remains report-only unless tied to a decision, risk, work, evidence, assurance, or selected-set record through its governing pattern.
 

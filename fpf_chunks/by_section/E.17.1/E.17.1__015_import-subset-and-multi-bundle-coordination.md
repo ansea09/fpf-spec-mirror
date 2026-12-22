@@ -6,12 +6,12 @@ section_id: "E.17.1:14"
 section_title: "Import, Subset, and Multi-Bundle Coordination"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__015_import-subset-and-multi-bundle-coordination.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:14 — Import, Subset, and Multi-Bundle Coordination"
-line_start: 119408
-line_end: 119452
+line_start: 119167
+line_end: 119211
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -66,7 +66,7 @@ Many description families need more than one bundle, for example:
 - one safety or assurance family,
 - and one governance or publication-oriented family.
 
-Preserve the provenance of every imported `U.ViewpointRef` and resolved P as `<editionDesignator(L), familyDesignator, member reference>`. That tuple identifies where each member came from. It establishes no semantic sameness, difference, correspondence, translation, substitution, or admissible comparison by itself.
+Preserve the provenance of every imported `U.ViewpointRef` and resolved P by identifying the catalogue edition L, family and member reference. Use L’s scheme even if another library uses the same labels. Provenance establishes no semantic sameness, difference, correspondence, translation, substitution, or admissible comparison by itself.
 
 Identify the P editions or claim subgraphs being compared, the comparison predicate, polarity, scope and participants. Recover how each source interprets the values used by that predicate, then apply its subject method. Different schemes may require a representation or quantity conversion without requiring a semantic Bridge. If the material supports only a lexical or structural contrast (such as members, omissions, order, target criteria or claim-shape differences), state that limited result.
 

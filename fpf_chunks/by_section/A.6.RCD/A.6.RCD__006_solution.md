@@ -6,12 +6,12 @@ section_id: "A.6.RCD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:4 — Solution"
-line_start: 23670
-line_end: 23849
+line_start: 23636
+line_end: 23815
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -38,12 +38,12 @@ Name the blocked receiving claim and participants. Reuse a current direct predic
 #### A.6.RCD:4.1 - Execute the demand-first method
 
 1. **Name the blocked use.** State the claim, check, decision, or continuation that cannot proceed, and what answer would close it.
-2. **Recover participants and direct relations.** Use `A.6.P` to name the participant referents under their relation-participant meanings and retrieve the smallest plausible base from the pattern content or declaration that defines each base predicate and its obtaining law. Similar tokens, shared field names, or adjacent graph edges are not a base.
-3. **Choose the least constructor admitted by the current substrate.** State the constructor semantics and the base claim content it consumes. Do not infer an operator from punctuation or notation.
+2. **Recover participants and direct relations.** Use `A.6.P` to name the participant referents under their relation-participant meanings and retrieve a sufficient base from the pattern content or declaration that defines each base predicate and its obtaining law. Similar tokens, shared field names, or adjacent graph edges are not a base.
+3. **Build the link needed for the conclusion.** Which participant must be the same in two relations? Which conditions must hold together? Which intermediate participants can remain unnamed? Choose a construction in §4.2 whose admitted semantics supply that connection. State the base claims it uses. Drop a step only if the conclusion still follows.
 4. **Check the derivation and its use.** Establish that the base claims and selected constructor support the required result and that it answers the named receiving use. Reuse an adequate existing proof or check; add positive or discriminating cases when needed to establish or explain applicability or failure. Keep hidden intermediates, polarity, scope, time, and base-definition editions visible when they change the result.
 5. **Select the lightest disposition.** Choose exactly one of the four dispositions in section 4.3 and stop at its stopping rule.
 6. **Open reusable semantics when the receiving use needs one stable definition.** This can support planned reuse or a reference to the rule; previously observed repetition is unnecessary. Decide whether the rule concerns one subject or is parameterized across subject instances. For one subject, identify a subject-bounded compound-law episteme whose EntityOfConcern is that subject and state the reuse limit. Across subjects, identify the reusable predicate definition itself as EntityOfConcern; that episteme may satisfy A.6.0 U.Signature membership before relation-kind admission, but it is not a RelationSignature.
-7. **Open kind admission only when occurrence semantics are consumed.** A derived kind needs a direct subject settlement with obtaining, applicability, base dependencies, and a non-optional occurrence-identity rule. A primitive candidate additionally carries the failed derivation, the action-facing distinction lost, its own obtaining and recurrence laws, independent receiving uses, and a standalone subject-pattern obligation.
+7. **Open kind admission only when occurrence semantics are consumed.** A derived kind needs a direct subject settlement with obtaining, applicability, base dependencies, and a non-optional occurrence-identity rule. For a primitive candidate show why the accepted constructions lose a distinction needed in practice. Seek two admissible situations agreeing on all inputs available to these constructions but requiring different conclusions. Every construction determined by these inputs gives the same answer to both. State which inputs and constructors this argument covers and apply §4.3.
 
 When a separate note helps the live decision, use the applicable prompts below:
 
@@ -96,7 +96,7 @@ A local compound claim needs recoverable constructor semantics, but it does not 
 | Disposition | Test | Result | Stop |
 | --- | --- | --- | --- |
 | **1. Existing predicate** | One current ClaimGraph supplies the participant meanings, obtaining predicate, applicability and claim family. | State the affirmative, negative or modal claim in a claim-bearing episteme. Give the facts or constituting history that support it. Use the source pattern as a locator. If the test fails or a deciding fact is missing, apply §0.1. | Stop. No synonym predicate or duplicate relation kind is needed. Satisfaction of the subject predicate makes the relation obtain. The assertion reports it. Use A.6.REL when the receiving use needs the occurrence’s identity. |
-| **2. Local compound relation-bearing claim** | A substrate-admitted composition of current base predicates closes this one receiving use, and no separately reusable definition or occurrence semantics is needed. | Put positive or negative compound claim content in one identified `C.2.1` episteme. An information-sufficiency or reliance assessment stays with the evaluation or evidence pattern and uses the blocker boundary in section 0.1; it is not a third predicate value. | Stop. Introduce no relation kind, `RelationSignature`, or `U.Relation` occurrence. |
+| **2. Local compound relation-bearing claim** | A substrate-admitted composition of current base predicates closes this one receiving use, and no separately reusable definition or occurrence semantics is needed. | Put affirmative, negative or rule-qualified modal compound claim content in one identified `C.2.1` episteme. An information-sufficiency or reliance assessment stays with the evaluation or evidence pattern and uses the blocker boundary in section 0.1; it is not a third predicate value. | Stop. Introduce no relation kind, `RelationSignature`, or `U.Relation` occurrence. |
 | **3. Reusable predicate semantics, with derived-kind continuation only when needed** | A receiving use needs a stable definition, for example for a rule reference or repeated application. A rule limited to one subject is subject-bounded; a rule parameterized across subject instances is reusable across those subjects. | Publish one C.2.1 episteme with the branch-specific `EntityOfConcern`: the subject for a subject-bounded compound law, or the reusable predicate definition for cross-subject reuse. The latter may independently satisfy A.6.0 `U.Signature` membership. If a receiving use also needs stable relation-occurrence semantics, return a derived-kind candidate plus its proposed direct subject settlement and handle that candidate under `E.24` and `E.24.UK`, and under `A.11` when parsimony is current. | Stop at the selected definition unless occurrence semantics are named and the proposed settlement is supplied. A definition is not a kind. A.6.0 membership does not make it a `RelationSignature`; only an admitted relation kind opens that specialization. |
 | **4. Primitive relation kind** | Every accepted derivation loses one action-facing distinction, and the candidate has independent receiving uses plus its own obtaining, recurrence, applicability, and occurrence-identity laws. | Carry the candidate to `A.11`, `E.24`, and `E.24.UK`, and author a standalone direct subject pattern. | Stop or block if the failed derivation, lost distinction, independent use, direct pattern, or identity law is absent. A convenient name never passes this test. |
 
@@ -112,7 +112,7 @@ The admitted relation kind classifies occurrences; its direct predicate states t
 | direct obtaining predicate | the declared test for named participant meanings under its applicability conditions | not proof that the test is satisfied in this case and not an occurrence |
 | direct relation-bearing assertion | one `C.2.1` episteme whose claim family states affirmative, negative, or rule-qualified modal content about the predicate for named participants | not the world-side obtaining result and not an information-sufficiency or reliance disposition |
 | obtaining direct relation occurrence | one world-side relation occurrence for which current case facts or constituting history satisfy the direct predicate; its direct identity rule exists even when no named use needs an explicit designator | not created by the assertion, evidence, a representation, or an identifier |
-| local compound relation-bearing claim | claim content in one `C.2.1` episteme, asserting or denying satisfaction of a substrate-admitted compound predicate | not a relation kind and not a relation occurrence |
+| local compound relation-bearing claim | claim content in one `C.2.1` episteme, stating an affirmative, negative or rule-qualified modal claim about a substrate-admitted compound predicate | not a relation kind and not a relation occurrence |
 | subject-bounded compound-law episteme | one `C.2.1` episteme whose `EntityOfConcern` is the promise-content edition, subject structure, decision occurrence, or other subject to which the rule is explicitly limited | not a predicate definition reusable across subject instances, not a `RelationSignature`, and not a classifier of relation occurrences |
 | reusable predicate-definition episteme | one `C.2.1` episteme whose `EntityOfConcern` is the reusable predicate definition itself and whose claims define its parameterized semantics across subject instances | may satisfy A.6.0 `U.Signature` membership, but is not a `RelationSignature` before relation-kind admission and does not classify relation occurrences |
 | admitted derived relation kind | a classificatory distinction over relation occurrences, with obtaining defined through admitted base relations | not the definition episteme; it needs its own direct subject settlement and identity rule |
@@ -177,7 +177,7 @@ Authors MAY publish under A.6.0 a `RelationSignature` whose `EntityOfConcern` is
 1. What receiving claim or action is blocked?
 2. Who or what are the participants, and under which meanings?
 3. Does one current direct predicate already state the needed affirmative, negative, or rule-qualified modal claim?
-4. If not, what smallest substrate-admitted compound claim answers it?
+4. Otherwise, which admitted combination answers the question? Could you remove a step and still get that answer?
 5. Which of the four dispositions lets the receiving use proceed now?
 
 The ordinary branch can stop at a readable direct claim or one readable compound claim. It does not require a named substrate document, predicate-definition publication, new relation kind, signature, explicit occurrence, or designator when the receiving use consumes none of them.

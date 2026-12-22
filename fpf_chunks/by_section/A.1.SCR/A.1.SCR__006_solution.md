@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 4098
-line_end: 4203
+line_start: 4083
+line_end: 4188
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -60,7 +60,7 @@ Once you know the participants, state the claim you need about them. Follow A.6.
 
 #### A.1.SCR:4.3 - Apply A.1 only when systemhood remains load-bearing
 
-When the decision still depends on systemhood, recover all six A.1 constructive components. A.1 supplies the criterion.
+When the decision still depends on systemhood, A.1 requires the following six components together with acting eligibility. Establish them all for recognition. Reject the proposed reading as soon as a necessary condition fails or the conditions cannot hold together. If the evidence permits both answers, identify what remains unresolved.
 
 | A.1 component | Practical recovery question |
 | --- | --- |
@@ -69,7 +69,7 @@ When the decision still depends on systemhood, recover all six A.1 constructive 
 | Constructive part relations and assembly | Which obtaining part relations and assembly make these constituents this whole? |
 | Reidentification rule | Which changes preserve it, and which replacement, disassembly, completion, or termination ends it? |
 | Composition-grounded characteristic of the whole | Which characteristic follows from the actual assembly rather than from a label, plan, measurement, or one constituent? |
-| Possible participation in a larger constructive assembly | Which boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy the applicable governed construction rule? |
+| Possible participation in a larger constructive assembly | Can the candidate meet at least one governed construction rule while retaining identity? Check the boundary, interfaces and relevant characteristics. One failed installation leaves other assemblies open (A.1 §5.1). |
 
 Then apply the already admitted `U.System` condition: the whole is physically embodied and has an organization of constituents and interactions through which it can causally participate in Work or transformation while preserving identity.
 
@@ -79,8 +79,8 @@ Then apply the already admitted `U.System` condition: the whole is physically em
 | --- | --- |
 | Subject-pattern result | Object or relation, the claim needed for the decision, the cited subject pattern's concrete contribution, and the action now possible; no A.1 test. |
 | System recognized | System, identity and boundary, decisive construction facts, acting-eligibility basis, and the system-dependent next use. |
-| Proposed system reading rejected | Non-system subject or relation, its subject pattern, and the action that remains possible. |
-| Evaluation unresolved | `U.Entity`, missing A.1 component or kind-specific condition, needed information, and the decision that stays blocked. |
+| Proposed system reading rejected | What defeats joint satisfaction for this entity, what subject the decision can still concern, and how to proceed under its subject pattern. |
+| Evaluation unresolved | `U.Entity`, unresolved condition or combination, information needed and the decision that stays blocked. |
 
 `SubjectPatternLocator` locates the cited pattern; in ordinary prose, cite its PatternID. Add exact predicate or defining-content references, including a defining episteme edition or `ClaimGraph`, only when the governing claim or a named receiving use requires them (C.2.1 §4.2.4).
 

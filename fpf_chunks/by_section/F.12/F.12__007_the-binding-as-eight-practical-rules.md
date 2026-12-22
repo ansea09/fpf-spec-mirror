@@ -6,12 +6,12 @@ section_id: "F.12:6"
 section_title: "The binding, as eight practical rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__007_the-binding-as-eight-practical-rules.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:6 — The binding, as eight practical rules"
-line_start: 136531
-line_end: 136622
+line_start: 136257
+line_end: 136348
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -104,7 +104,7 @@ Keep the result on its declared acceptance scale. When the evidence leaves more 
 **Back to the change you propose.** Keep three questions apart.
 
 * Did the provider meet the promise in each period? Apply that period’s terms to its cases, including those absent from the register. Use R4 when the record leaves the result uncertain.
-* How would a different rule score the **same past outcomes**? Keep the cases and their outcomes fixed. Apply each proposed eligibility rule to the full population it needs. If you will lose the detail, decide first which groups to count. For a minimum share of equally weighted cases, use each group’s size to find the smallest passing count. C.29.1 §4.4.1 shows how to preserve that decision for binary outcomes. If cases carry different weights, retain what you need to compare the weight of successes with the required weight (R4). Apply the agreed rule for an empty group. If the deadline itself changes, a count of replies that met the old deadline may be insufficient. Check whether the response times will still be available.
+* How would a different rule score the **same past outcomes**? Keep the cases and their outcomes fixed. Apply each proposed eligibility rule to the full population it needs. If you will lose the detail, decide first which groups to count. For each population subject to a minimum share of successes, multiply that share by its size and round up for equally weighted cases. Combine contributions from disjoint groups before applying a joint threshold. C.29.1 §4.4.1 shows how to preserve that decision for binary outcomes. If cases carry different weights, retain what you need to compare the weight of successes with the required weight (R4). Apply the agreed rule for an empty group. If the deadline itself changes, a count of replies that met the old deadline may be insufficient. Check whether the response times will still be available.
 * What would happen **if we changed how we work**? An earlier warning could change the responses. A repair could prevent the events themselves. Choose an outcome that makes the comparison meaningful to the recipient and establish what supports that comparison under C.28. Recounting the old responses cannot supply those new outcomes.
 
 **Who did the work?** Start with the event or period the promise covers. Trace who did what and what reached the recipient. Follow subsequent use when it matters. For example, in the alarm case the relay might have sent an automatic acknowledgement and an engineer might have diagnosed the fault later. Which action did the terms require? Check who performed it under A.2.3 §4.3. If the promise calls for a qualified responder, establish when the qualification had to hold and what happened at any handover (A.2.5 §4.5).

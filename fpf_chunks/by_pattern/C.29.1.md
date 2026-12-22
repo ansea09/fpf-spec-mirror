@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.1.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
-line_start: 74505
-line_end: 75336
+line_start: 74368
+line_end: 75203
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -118,7 +118,7 @@ Derive the equality from definitions or a preservation theorem over the claimed 
 
 For a sequence, compose the equalities. Check that each intermediate result is allowed at the next step. Look for the first step needing information discarded earlier.
 
-With an invertible coordinate change construct V = F ∘ U ∘ F⁻¹ on the represented domain. Check any independently proposed update against this expression. A bijection alone leaves that check open.
+If the input map F is invertible, take `V = G ∘ U ∘ F⁻¹` on the represented input domain. For a state update with `G = F` this is conjugation by F. Check any independently proposed update against it. A bijection alone leaves that check open.
 
 The same comparison can relate transformed inputs and outputs within one model. Set V = U, choose F for the input transformation and G for the output transformation: G(U(x)) = U(F(x)) means that transforming a result agrees with applying the operation to transformed inputs. This is equivariance. Invariance of a quantity q under F means q(F(x)) = q(x). To obtain another solution of the original fixed problem by such a transformation, establish that its defining data and conditions are preserved. When the data change, carry that change into the receiving problem.
 
@@ -164,6 +164,8 @@ F(x₁) = F(x₂)  implies  q(x₁) = q(x₂).
 Both answers must equal g of the same value. Conversely, define g(y) by taking the answer from any case represented by y. Agreement makes the choice immaterial.
 
 Express q in the retained variables. If the others drop out, you have g. Two allowed cases with the same summary and different answers rule it out. Proving no such pair exists establishes existence. An unsuccessful partial search leaves the question open.
+
+**Before keeping more, ask when the distinction matters.** If the question comes later, group by the answers the mark must support. If a message or test could settle a conflict, first check which one you can choose on the retained information, within the available means. The mark and that procedure must work together for all the questions promised. For a later report, compare cases that could yield the same report. When overwriting the mark, check that you can construct its successor. If any one action will do, look for an action that still works across the group (§4.4.3).
 
 **What extra information would suffice?** Within each summary value separate cases giving different answers. If you know which question to answer and still have the inputs, try keeping the answer itself. A yes or no needs at most two marks. What could you actually learn before recording it?
 
@@ -257,7 +259,7 @@ Impose both limits. Mode 0 and reading 0 force A apart from C. Mode 1 and readin
 
 **For a small full table** the following alternative decides whether any assignment fits.
 
-1. List the full input sequences. For each impossible sequence temporarily enter any answer from the finite answer set. Leave the required answers intact. Treat an unobserved combination as possible unless you have grounds for excluding it.
+1. List the full input sequences. For each impossible sequence temporarily enter any answer from the finite answer set. Leave the required answers intact. Including unresolved sequences with their demands can give a conservative design. To prove impossibility, establish that the conflicting sequences really are permitted.
 2. At every break form the rows described above from **that same completed table**. Include every beginning, even one that cannot occur. Count the distinct rows at each break.
 3. If all counts fit, use those rows to construct the updates. Otherwise try another filling. To rule out the proposed limits, exclude every filling.
 
@@ -364,23 +366,23 @@ A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take an
 
 An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).
 
-###### C.29.1:4.4.1.2 - What can I still decide from a total for whole lots?
+###### C.29.1:4.4.1.2 - Which contributions could have made up the reported total?
 
-*What passed or failed together? Which lots might the next question distinguish? What could each group contribute? Which contributions fit the same total? Can I identify what happened, choose a new allocation or only bound its effect?*
+*Which parts of the total might a later question distinguish? What can each contribute? Which combinations are possible? Can I recover the actual contribution or only bound it?*
 
-**Before handing over the records**, split groups wherever a later rule might treat lots differently (§4.4.1). Consider disjoint groups covering all the lots. Each lot passes or fails as a whole and has a known positive weight in a common unit. Report the weight that passed in each group if you know it. The recipient can add those figures for any union of groups. A rule cutting through a group may require finer records.
+**Before handing over the records**, partition the contributors according to distinctions a later question may require (§4.4.1). For a sum in a common unit, report each group’s subtotal if known. The recipient can add these for any union of groups. A rule cutting through a group may require finer records.
 
-**Suppose only the grand total R of passing weight is known.** Any choice of passing lots consistent with R is possible. Keep the attainable subtotals for each group, including zero, or a way to recover them ([C.29.2:4.3.1](https://fpf.tools/C.29.2:4.3.1)). Join groups by adding each possible contribution from one to each from the other. Each choice uses separate lots. Further links between outcomes need their own check.
+**Suppose only the grand total R is known.** Recover the possible contributions from each group before imposing R. Combine independent groups by adding each attainable subtotal from one to each from the other. This works when every combination is possible. If the choices depend on each other, retain only combinations that meet those dependencies.
 
-For a new selection of groups, find the attainable sums A inside and B outside. An empty collection contributes zero. Keep exactly
+For independent groups, find the attainable sums A inside the selection of interest and B outside. An empty collection contributes zero. For finite lists keep exactly
 
 `{x in A such that R − x is in B}`.
 
-Each retained weight has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular weight is possible. Only a singleton identifies the actual weight.
+Each retained value has a witness on both sides. Together they give a possible history. If none fit, check the report and assumptions. For a threshold h, pass if the least reaches h, fail if the greatest falls short. Otherwise both verdicts are possible. Membership settles whether a particular value is possible. Only a singleton identifies the actual contribution.
 
-For example, among n individual units, s passed. Of the m selected units, any number from zero to m could pass before we impose the total. The rest can supply between zero and n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots the same bounds may admit impossible answers.
+**What passed or failed together?** For disjoint lots tested as wholes, a lot contributes either zero or its full weight. With positive integer weights and no other restrictions, [compute the subtotals by including or skipping each lot](https://fpf.tools/C.29.2:4.3.1). For n single units of which s passed, any of 0 through m could pass among m selected units before imposing that total. The rest can supply 0 through n − m. Requiring both x and s − x to fit recovers the bounds in §4.4.1. With whole lots those bounds may admit impossible answers.
 
-**What can I discard?** With R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the lot weights and computing just the requested answer.
+**What can I discard?** For independent groups with R fixed, apply this test to each group against the rest. Keep just its surviving values. Any tuple of those values summing to R still works, since each group can supply its part independently. If later questions include “Could this group have supplied exactly this amount?” for every group and amount, every difference between these sets matters. For one threshold the two extremes may suffice. Reconsider pruning if the total can change. Compare the cost of combining these sets with keeping the original contributions and computing just the requested answer.
 
 **Example.** Three units came from two sites. Only one unit passed. Site X supplied two units and Y one. If X supplied a single lot, Y passed. If X supplied two singletons, either site could account for the pass. Both packings give the same site totals. Learning to read them cannot recover the lot boundary. Ask X which packing was used. If its units were tested separately, the old result for Y settles which site to credit.
 
@@ -607,7 +609,9 @@ The total still tells us how many items are on hand. To answer **only whether on
 
 **Can we use the mark again after a reservation?** Suppose we have to update the display ourselves. After the initial display, we receive only a notice for each reservation, with no new stock figures. With two items on hand and either zero or one reserved, the display reads “2, yes” in both cases. After one reservation we can reserve another item in the first case only. We need a distinction that the mark lost.
 
-**How many distinctions will we need?** Take any two accounts with different numbers of items available. Reserve one item at a time in both until the smaller supply runs out. Both accounts permit this sequence. Only the account with the larger supply permits another reservation. If the smaller supply is zero, the answers differ at the outset. So the display has to distinguish every possible amount still available.
+**How many distinctions will we need?** Take any two accounts with different numbers of items available. Suppose enough notices can arrive to exhaust the smaller supply. Reserve one item at a time in both until then. Both accounts permit this sequence. Only the account with the larger supply permits another reservation. If the smaller supply is zero, the answers differ at the outset. So the display has to distinguish every possible amount still available.
+
+For at most `k` further notices and **only** the yes or no now and after each, group all available amounts `a > k` together. Each stays positive throughout. Keep `min(a,k+1)` initially and subtract one per notice. Any two distinct initial marks can be distinguished by exhausting the smaller supply. A demand for the exact amount calls for the full count.
 
 **Can we now drop the on-hand total?** For the reservation task, try showing only the available stock F(n,r) = a = n − r. The update on this display is V(a) = a − 1 for integer a ≥ 1. Compare updating the account and then reading the display with updating the display directly.
 
@@ -685,7 +689,7 @@ The receiving operation preserves the mean and scales the contrast. It is a simp
 
 **Relabelling and evolution.** Let S(T₁,T₂) = (T₂,T₁) swap the bodies, and let U denote the update above. Equal heat capacities and the shared α give S(U(T₁,T₂)) = U(S(T₁,T₂)): both sides equal (αT₁+(1−α)T₂, (1−α)T₁+αT₂). The same update therefore applies after the swap. The warmer temperature M is invariant under S. It changes under U: for α = 1/4, (20,80) becomes (35,65), so M falls from 80 °C to 65 °C. Preservation of the mean during that update follows from the separately derived identity m′ = m.
 
-Now consider discarding d and retaining only m. The identity update m' = m is still exact, but the warmer temperature is no longer determined. The states (0,100) and (50,50) both have m = 50. For α = 1/4, the first becomes (25,75), then (37.5,62.5); the second stays at (50,50). They give opposite answers to the 60 °C threshold question after two intervals. Mean preservation alone is insufficient.
+Now consider discarding d and retaining only m. The identity update m' = m is still exact, but the current maximum is no longer determined. The states (0,100) and (50,50) both have m = 50. For α = 1/4, the first becomes (25,75), then (37.5,62.5); the second stays at (50,50). They give opposite answers to the 60 °C threshold question after two intervals. For α = 1/2, in contrast, one update sets both temperatures to m.
 
 For α = 1/4, the contrast halves each interval. Starting from (20,80) gives this trajectory:
 
@@ -728,7 +732,7 @@ The extension supports a useful approximation and an existence argument in the l
 
 ### C.29.1:6 - Bias-Annotation
 
-**Bias toward convenient summaries.** Aggregates are easy to display and compute. Test them against the receiving question by constructing cases with the same aggregate and different answers. In the thermal case, the mean is sufficient for mean evolution and insufficient for the maximum.
+**Bias toward convenient summaries.** Aggregates are easy to display and compute. Test them against the receiving question by constructing cases with the same aggregate and different answers. In the thermal case, the mean is sufficient for mean evolution and at α = 1/4 leaves the later maximum open. At α = 1/2 the mean determines both temperatures after one update.
 
 **Bias toward familiar structure.** A recognized matrix, graph or algebra can make a proposed correspondence feel established. Recover the represented participants and operation conditions before applying its theorem. The route graph needs permission state when permission changes continuation.
 

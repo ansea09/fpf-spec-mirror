@@ -6,12 +6,12 @@ section_id: "G.13:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__014_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:13 — Relations"
-line_start: 147913
-line_end: 147922
+line_start: 147644
+line_end: 147653
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"
@@ -48,7 +49,7 @@ keywords:
 
 **Builds on:** `G.Core`.
 
-**Imports:** `G.2`, `G.3`, `G.4`, `G.5`, `G.6`, `G.7`, `G.9`, `G.10`, `G.11`, `A.19`, `A.18`, `G.0`, `F.17`, `E.5.2`, `E.18`.
+**Imports:** `G.2`, `G.3`, `G.4`, `G.5`, `G.6`, `G.7`, `G.9`, `G.10`, `G.11`, `A.19`, `A.18`, `G.0`, `F.17`, `F.18`, `E.5.2`, `E.18`.
 
 **Publishes to:** UTS (twin labels where applicable); refresh inputs to `G.11`; shipping hook surfaces to `G.10` (as cited publications or records).
 

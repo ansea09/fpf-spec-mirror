@@ -6,12 +6,12 @@ section_id: "C.37.CF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:5 — Archetypal Grounding"
-line_start: 88890
-line_end: 88969
+line_start: 88659
+line_end: 88738
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -25,21 +25,21 @@ keywords:
 
 This constructed comparison uses the texts below; it reports no reader study.
 
-The receiving action is deciding whether an earlier review may support a current description revision.
+A reviewer must decide whether to reuse a previous review after a display-only change.
 
 **A, earlier prose:** “Reuse the previous review for a display-only change.”
 
-**B, revised prose:** “For a display-only change, reuse the previous review only while the reviewed claims, question and qualification window still match. If a required source argument cannot be recovered for a new recheck, stop that recheck and return to its source; preserve unrelated earlier results.”
+**B, revised prose:** “For a display-only change, you may reuse the previous review if and only if the reviewed claims, question and qualification window still match and the display preserves what the user needs to act. If a required source argument cannot be recovered for a new recheck, stop that recheck and return to its source; preserve unrelated earlier results.”
 
 **C, the same revised content in a table:**
 
 | Condition | Action |
 | --- | --- |
-| The change is display-only, and reviewed claims, question and qualification window still match | Reuse the previous review only under this full condition. |
+| The change is display-only, and reviewed claims, question and qualification window still match, and the display preserves what the user needs to act | This full condition is necessary and sufficient for permission to reuse the review. |
 | A required source argument cannot be recovered for a new recheck | Stop that recheck and return to its source. |
 | An earlier result is unrelated to the missing argument | Preserve that result. |
 
-Initially, the facts say that the change is display-only, the claims and question are unchanged, and the qualification window is current. All variants can support reuse. The later condition says that a new recheck needs an argument outside the available excerpts and that the retained dossier contains only its locator.
+Initially, only the display has changed. The claims and question still match, the qualification window is current and users can recover each instruction with the conditions for acting on it. All three versions permit reuse. A new recheck then calls for a source argument missing from the excerpts. The dossier gives a locator, but the reviewer cannot retrieve the argument for this check.
 
 B and C state the local stop and preservation instructions; A does not contain that distinction. This establishes a content-coverage difference in the constructed texts. It does not show that an actual reader preferred or used C more effectively than B. A reader comparison would still be needed for that form claim. The first task lets the reader use a stated review rule. To find out whether they can devise a review rule for their own discipline, give them records from that practice and leave the criteria for reusing work for them to choose and justify.
 
@@ -47,7 +47,7 @@ For the revision, retain the missing stop information and withhold the table-sup
 
 #### C.37.CF:5.2 - A graph that adds a claim
 
-A proposed graph draws an unconditional edge from “review complete” to “publish”. The prose requires a separate publication decision. The graph has added a consequential claim; it is not another form of the same content. Repair the edge and its condition before testing a pure form contrast, or compare the changed bundle with that difference explicit.
+A proposed graph draws an unconditional edge from “review complete” to “publish”. Its legend says an edge authorizes the next action. An edge showing sequence alone would leave authorization open. The prose requires a separate publication decision. The graph has added a consequential claim; it is not another form of the same content. Repair the edge and its condition before testing a pure form contrast, or compare the changed bundle with that difference explicit.
 
 #### C.37.CF:5.3 - Compare explanations of a pattern language
 

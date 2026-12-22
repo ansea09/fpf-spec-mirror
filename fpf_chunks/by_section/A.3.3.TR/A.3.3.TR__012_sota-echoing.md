@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:11 — SoTA-Echoing"
-line_start: 14101
-line_end: 14116
+line_start: 14078
+line_end: 14093
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"

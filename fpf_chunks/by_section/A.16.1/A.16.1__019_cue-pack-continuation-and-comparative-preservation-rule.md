@@ -6,12 +6,12 @@ section_id: "A.16.1:19"
 section_title: "Cue-Pack Continuation and Comparative Preservation Rule"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__019_cue-pack-continuation-and-comparative-preservation-rule.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:19 — Cue-Pack Continuation and Comparative Preservation Rule"
-line_start: 37293
-line_end: 37303
+line_start: 37240
+line_end: 37250
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,7 +42,7 @@ keywords:
 A cue pack should make visible which continuations apply: keeping the cue open, later route publication, a split or merge of cue packs, or retirement of the cue, publication, or branch.
 
 #### A.16.1:19.2 - Preservation worthiness test
-Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Keep the earlier pack only where dropping it risks losing or distorting something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
+Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Before dropping several records, check what would remain accessible without all of them together. Keep earlier material where its loss would remove or distort something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
 
 #### A.16.1:19.3 - Comparative preservation rule
 Compare cue packs for a named preservation use and criterion, recovering their nuclei and the grounds that criterion needs. Felt intensity or urgency may explain the need for attention; neither by itself establishes stronger warrant or endpoint admission.

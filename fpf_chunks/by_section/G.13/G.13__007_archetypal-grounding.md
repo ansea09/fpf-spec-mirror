@@ -6,12 +6,12 @@ section_id: "G.13:6"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:6 — Archetypal grounding"
-line_start: 147812
-line_end: 147826
+line_start: 147543
+line_end: 147557
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"
@@ -47,15 +48,15 @@ keywords:
 ### G.13:6 - Archetypal grounding
 
 **System.** *Software architecture portfolio design.*
-Use the index to find evidence for an architecture choice. Suppose a cache tactic is indexed under latency and its cited experiment reports lower latency for a read-only workload. The index locates that experiment; its actual workload bounds the performance claim. For a service required to update records, obtain a compatible result for the update workload or leave that coordinate open. Register the external scholarly index edition for the “software architecture” concept neighborhoods. Align extracted technique/tactic claims into ClaimSheets and derive a CHR‑typed feature set (for example, tested inputs and the observed performance on those inputs). Select a **set** of tactics under multi‑objective tradeoffs, use `G.5` to declare that result, and ship a SoTA pack that cites the interop surface.
+A cache study reports lower latency on a read-only workload. Keep the tactic for investigation. Can the service adopt it when records also change? Cite the index and study editions. In the ClaimSheet retain the workload and tested performance. Use G.3 to type those features. Establish performance under the intended mix of reads and updates or leave that claim open. Include the tactic for deployment with this gap only if the applicable rule permits it and the remaining requirements hold. For a G.5 selection or declaration, give the warranted outcome and its basis. A shipped pack cites the interop surface.
 
 **Episteme.** *Science‑of‑science discipline dashboard.*
 A research editor wants the number of completed replication attempts. Suppose an external index includes a project when its replication protocol is registered. The registration entries identify protocols and their declared targets. Suppose five registrations each concern one distinct attempt and the editor finds completion records for three different attempts. This establishes at least three completions. Exactly three follows if the other two are known to be incomplete at the counting date and those five are the whole target population.
 
-For a reusable dashboard, carry the distinction between a registered protocol and a completed attempt through the mapping from the external source. A reference to three completion records can support a lower bound in the series. Presenting it as an exact count requires the additional population and completion evidence above. Use the same discipline when mapping external claims about replication, standardisation or disruption-style proxies into CHR-typed features. For the selected DHC coordinates, establish or reuse C.16 measurement results and recover their active C.21 `DHCReplayBasis`. Use those result refs in the DHC series and its dashboard slice. Publish the selected series episteme through the dashboard form, citing `ExternalIndexRef.edition`, `ClaimMapperRef.edition`, and `MappingPolicyRef`; emit refresh triggers when the external edition updates.
+C.21 `ReproducibilityRate` (§6) requires the tested claims and their replication results. Link attempts to claims before deriving that rate. For DHC coordinates use C.16 results and the active C.21 `DHCReplayBasis`. For a series order comparable results by window. For audience publication use G.12 §4.2, Stage C. Cite the index and mapper editions, policy and any feature transformation used. For monitoring and notification apply §4.
 
 **OEE/QD.** *Open‑ended environment generation.*
-A teacher uses an external puzzle index to find tasks that require opening a door. The old edition has one category, ‘barrier’. The new edition splits every barrier task into ‘wall only’ and ‘includes a door’. A task formerly labelled ‘barrier’ can still be found for a general barrier exercise. For the door exercise, assign a task already classified as ‘includes a door’ or inspect one of the older tasks for a door the learner has to open.
+A teacher needs puzzles that require opening a door. An index splits its barrier tasks into ‘wall only’ and ‘includes a door’. Use the latter tag to find candidates. Can a learner bypass the door? Find an allowed solution and establish that every allowed solution requires opening a door, or rely on a provider rule that establishes both. Apply the same test to tasks from the older edition.
 
 Register the old and new editions of an external task taxonomy on their index cards. In a generator-family registry, cite the mapping that preserves the common barrier category and the source that justifies a door-specific assignment. Coverage and regret describe the search in this example. Neither establishes that a particular puzzle requires opening a door. When the taxonomy edition changes, use G.11 to assess the mappings and downstream uses that depend on it; realign those whose basis no longer suffices.
 

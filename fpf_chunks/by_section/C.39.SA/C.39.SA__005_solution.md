@@ -6,12 +6,12 @@ section_id: "C.39.SA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:4 — Solution"
-line_start: 91527
-line_end: 91653
+line_start: 91308
+line_end: 91434
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -79,7 +79,7 @@ One design lets either desk send a ticket to either printer. For two orders the 
 
 **Back to the design.** Ask what each part of the system can do on its own and which means the parts can share. Count the time and work of coordination. Which participants can obtain the information they need in time to act? C.32:4 develops alternative configurations. When the choice depends on how methods, their performance and their support fit together, C.32.MWA:4 connects those structures.
 
-Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. A comparison of two designs requires a criterion that can tell them apart and evidence about each. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4.
+Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. When comparing designs, use the required properties. They may offer the same service. Preferring one needs grounds for a difference that matters. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4.
 
 #### C.39.SA:4.3 - Write a claim that travels from a pattern to a case
 

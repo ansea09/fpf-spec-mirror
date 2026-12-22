@@ -6,12 +6,12 @@ section_id: "A.2.7:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:0 — Use This When"
-line_start: 8467
-line_end: 8498
+line_start: 8446
+line_end: 8477
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -50,7 +50,7 @@ Typical working moments include these:
 - a surgical procedure needs surgeon, anesthetist, and scrub-practitioner assignments together, with three distinct holders;
 - `RoboticsEngineerSystemRole` may be a subkind of `EngineerSystemRole`, but neither a nested label nor one assignment can establish that order.
 
-**First useful result.** Write the readable direct relation or `U.SubkindOf` claim needed by the receiving use. Recover its predicate. Stop there unless another claim needs one relation occurrence as an identifiable object or needs several obtaining relations selected into one structure.
+**First useful result.** Identify the participant kinds, recover the predicate and establish whether the relation holds. State the supported conclusion in readable form. Add occurrence identity or a structure only for a use that needs it.
 
 **Primary EntityOfConcern.** For a direct question, first identify the relation kind or `C.3.1 U.SubkindOf`, the participant kinds and its predicate. An assertion about a recovered obtaining occurrence uses that occurrence as its EntityOfConcern; claims without such an occurrence follow §4.7. When several such occurrences must be selected together, it is one `SystemRoleKindRelationStructure`: a dependent `U.Structure` selected from local system-role-kind constituents and obtaining relations under the applied constraints and one named selection-use frame.
 

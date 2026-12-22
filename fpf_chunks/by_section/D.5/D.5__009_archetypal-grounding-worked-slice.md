@@ -6,12 +6,12 @@ section_id: "D.5:6"
 section_title: "Archetypal Grounding (Worked Slice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__009_archetypal-grounding-worked-slice.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:6 — Archetypal Grounding (Worked Slice)"
-line_start: 102541
-line_end: 102552
+line_start: 102323
+line_end: 102334
 dependencies:
   - "A.10"
   - "B.3"
@@ -23,14 +23,13 @@ dependencies:
   - "D.3"
   - "D.4"
   - "E.13"
-  - "E.17"
   - "E.5.4"
 keywords:
 ---
 
 ### D.5:6 - Archetypal Grounding (Worked Slice)
 
-**What can a total for an entire sample establish about one group within it?** Count each case once as agreement or disagreement. To find the largest possible number of disagreements in the group, put as many of the sample’s disagreements there as the group has room for. To find the smallest, put as many as possible outside the group and count those left over.
+**What can a total for an entire sample establish about one group within it?** Count each decision once as agreement or disagreement (§2). To find the largest possible number of disagreements in the group, put as many of the sample’s disagreements there as the group has room for. To find the smallest, put as many as possible outside the group and count those left over. These bounds are sharp if the known totals and group sizes are the only restrictions on placement. Check any further constraints before claiming either extreme can occur.
 
 **Example of auditing a claim about a subgroup.** A model for screening job applications agreed with a reviewed reference decision on 90 of 100 applications. Each applicant in the comparison submitted one application, and ten of the applicants belong to the group under review. The ten discrepancies would fit among the ten applications in the group. They would also fit among the other ninety. Agreement in the group could range from zero to ten. A reliable subtotal of agreements for those ten applications, or a count from the corresponding decisions, can establish the observed group rate.
 

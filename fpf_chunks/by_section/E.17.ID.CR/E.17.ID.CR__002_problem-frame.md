@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:1 — Problem frame"
-line_start: 121232
-line_end: 121243
+line_start: 120969
+line_end: 120980
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -43,7 +43,7 @@ keywords:
 Engineer-managers, programme leads, and research or cultural reviewers often need to prepare or share a small unit that helps a team read two available source epistemes or source publications together. The aim is to compare them without overstating the downstream claim or effect the unit carries.
 Typical moments include:
 - a design-review note that says one already available option write-up foregrounds coupling risk more than another;
-- a release or compliance comparison that says an internal control sheet and a vendor bulletin are not yet equivalent even though they speak to the same review task;
+- a release or compliance comparison that leaves equivalence of an internal control sheet and a vendor bulletin open even though they speak to the same review task;
 - an operations comparison that says a dashboard view and a maintenance note foreground different operational pressures in the same service episode;
 - a research-review note that says one available synthesis foregrounds measurement uncertainty more than another without yet declaring a better method;
 - a program or cultural review note that says one available brief foregrounds participation continuity more than another without yet deciding funding, curation, or program direction.

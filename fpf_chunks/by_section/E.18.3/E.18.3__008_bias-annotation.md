@@ -6,12 +6,12 @@ section_id: "E.18.3:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__008_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:6 — Bias-Annotation"
-line_start: 125153
-line_end: 125163
+line_start: 124861
+line_end: 124871
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ keywords:
 
 | Bias risk | Mitigation |
 | --- | --- |
-| Path-as-workflow | Restore the selected structure, the E.18 positions and bindings it uses, already-obtaining relations, discriminated applied-claim or E.18-event condition branches, preserved/lost structure, concrete neighboring contributions and reconsideration conditions. |
+| Path-as-workflow | Restore the selected structure, the E.18 positions and bindings it uses, already-obtaining relations, applied claims or obtaining relations and relevant event facts, preserved/lost structure, concrete neighboring contributions and reconsideration conditions. |
 | Graph-as-structure-in-every-sense | Keep a pre-admission graph or flow card as an ordinary provisional explanation; constitute a C.2.1 episteme only when persistence or replay of its narrower claim is current. Keep a post-admission demonstrative episteme separate from the selected structure. |
 | Profile-as-second-structure | Keep the four A.22 discriminators as the one structure identity. E.18.3 qualification, records, descriptions, locators and reciprocal-looking references create no second structure. |
 | One TFS as universal parent | Before using a demonstration, distinguish a single TFS (which may have several valuations), a parent-relative internal `SubflowRef`, and a network of independently selected E.18.NET members. |

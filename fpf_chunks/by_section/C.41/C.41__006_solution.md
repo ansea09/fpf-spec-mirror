@@ -6,12 +6,12 @@ section_id: "C.41:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:4 — Solution"
-line_start: 98493
-line_end: 98539
+line_start: 98275
+line_end: 98321
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -62,7 +62,7 @@ When the questions also determine rejection, ask whether any allowed satisfactor
 
 #### C.41:4.3 - Select coverage and a useful stopping point
 
-Retain questions whose expected contribution warrants their interruption and interpretation cost. Remove decorative, redundant or routinely unanswerable items, unless naming the unresolved contribution is itself useful. Keep the wider Method description or domain instruction reachable rather than copying it into a long list.
+Which answers will the user still have after the proposed cuts? Two checks may each replace the other. Removing both would leave the decision without grounds. Other answers become useful only together, as when two edition numbers reveal a mismatch. Judge the contribution of the questions in the proposed set against their cost in attention and interpretation. Drop an unanswerable item if even knowing what remains unresolved serves no purpose. Keep the wider Method or domain instruction within reach.
 
 State the useful coverage in ordinary language: “These questions concern the physical set's contents, wording and assembly.” State an uncovered question when it changes use: “They do not establish that the exercise teaches the intended distinction.” [FPF B.1.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b15---gamma_method---order-sensitive-method-composition-and-work-enactment) helps distinguish the constituent result from the encompassing result; adding a whole-result question is worthwhile only when someone can supply its grounds.
 

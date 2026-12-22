@@ -6,12 +6,12 @@ section_id: "C.27.RTA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:4 — Solution"
-line_start: 72069
-line_end: 72186
+line_start: 71965
+line_end: 72082
 dependencies:
   - "A.1.STM"
   - "A.15.8"

@@ -6,12 +6,12 @@ section_id: "A.3.4.P:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:intro — Intro"
-line_start: 14795
-line_end: 14814
+line_start: 14772
+line_end: 14791
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -72,7 +72,7 @@ keywords:
 
 - If one bounded transformation is already identified and only its ordinary use continues, apply `A.3.4` directly.
 - If the current claim is already a selected transformation-flow structure, use `E.18`.
-- If the current claim is a mathematical description, use `E.18.2` and `C.29`.
+- Use `C.29` for mathematical representation and `E.18.2` when describing a selected transformation-flow structure or network of such structures mathematically.
 - If the current claim is only a semantic way of doing, method description, mechanism, work plan, dated work, evidence relation, publication relation, gate, decision, assurance, result, or temporal claim, use the subject pattern.
 - If the word is quoted source wording with no FPF-governed use, keep it quote-only.
 

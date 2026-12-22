@@ -6,12 +6,12 @@ section_id: "C.26.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:4 — Solution"
-line_start: 71132
-line_end: 71317
+line_start: 71024
+line_end: 71211
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ Use these terms when their distinction changes the interpretation of the viabili
 
 #### C.26.3:4.2 - Finish conditions
 
-Finish with one of these results:
+State what is known about each required bound. One established violation can settle failure while another limit is unknown. Identify any further work that depends on the missing limit.
 
 | Result | Meaning |
 | --- | --- |
@@ -130,7 +130,9 @@ For one limiting resource, use a finite table when available. For each distingui
 
 If a group has no response, this preparation fails. If the same reserve r remains after observation and other commitments in every case, it suffices exactly when r ≥ max over y of R(y). Less fails for at least one report. At that reserve, the retained response for each report works. This assumes attainable requirements, that extra capacity can be left unused and that the performer can identify the row and implement its response. Include the cost of doing so. Once the entries are known, one scan suffices.
 
-For example, each of two signals has a response costing one unit, but they require different programs. Only one program fits and loading ends before diagnosis. Suppose a fallback available with either program handles both signals for two units. A reserve of one fails with either preparation. Two suffice. With several resources keep the requirements of the same response together.
+**Does the remaining capacity vary?** Go back to all responses allowed on other grounds, before minimizing the largest requirement. Use the actual remainder `r(s)` in each possible situation. For report `y` retain a response only if `c(d,s) ≤ r(s)` throughout `G(y)`. One response must survive for each possible report. If the performer can observe the remainder reliably in time, include it in the report before grouping.
+
+For example, each of two signals has only one one-unit response and none cheaper. They need different programs. Only one program fits and loading ends before diagnosis. Suppose a fallback available with either program handles both signals for two units. A reserve of one fails with either preparation. Two suffice. With several resources keep the requirements of the same response together.
 
 For example, suppose three spare channels are available. Exactly one of two faults occurs. Each calls for a different rerouting action needing two channels. Both are ready to use. The only common fallback needs all three. A diagnostic occupies one channel until rerouting finishes. If it distinguishes the faults reliably, two channels remain and suffice. Now suppose **each** fault can leave it silent, and silence is recognizable in time to act. The silent group needs three. Use the fallback directly or arrange to release the diagnostic channel in time. Confirm release under both faults and check the other operating bounds.
 
@@ -204,7 +206,7 @@ Use allostasis only when stability through change is the useful architecture rea
 | Case | Supported C.26.3 reading | Near miss / reroute |
 | --- | --- | --- |
 | Checkout cache under spike | Cache aggressiveness preserves latency but increases stale payment-failure status and support load. | If only cache latency is at issue, use ordinary performance and quality-bundle patterns. |
-| Smart-building energy control | Energy, comfort, privacy, occupancy, and abrupt weather changes form one envelope with sensors and candidate interventions recovered under their subject patterns. | If the case only tunes one thermostat setting, use ordinary control/measurement language and state any actual setting change separately. |
+| Smart-building energy control | Energy, comfort, privacy, occupancy, and abrupt weather changes form one envelope with sensors and candidate interventions recovered under their subject patterns. | If the question concerns only measuring temperature, use ordinary control/measurement language and state any actual setting change separately. One setting can affect several bounds. |
 | Incident staffing | A proposed staffing intervention may preserve recovery time while increasing coordination overhead and error risk; recover whether the proposal concerns a Method or description, staffing or assignment-setting proposal, or WorkPlan. Separately identify any dated staffing Work, changed assignment relation, other actual change, or resulting state claimed to exist. | If staffing is merely a work-allocation issue, use `A.15` and planning patterns. |
 | Compliance exposure | A fast remediation path lowers outage time but increases evidence gaps and audit risk. | If audit evidence is primary, use `A.10` for evidence reliance and `B.3` only for a named assurance claim; keep C.26.3 only for envelope trade-off. |
 | Service boundary split | Splitting a service may reduce deployment coupling while changing endpoint senses and increasing operational support-transfer cost. | If only cross-local semantic correspondence is at issue, resolve the senses and test the resulting F.9 candidate; if the split changes the viability envelope, use C.26.3. |

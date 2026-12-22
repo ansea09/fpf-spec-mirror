@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:4 — Solution"
-line_start: 84764
-line_end: 84821
+line_start: 84531
+line_end: 84588
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -62,20 +62,20 @@ Work in eight steps:
 2. Name the affected composition scales or scopes and the selected structures that carry the residual. Supply declared refs when the receiving use requires them.
 3. Explain why reducing the residual matters. Reuse adequate architecture-characteristic criteria and Q-Bundle slots; develop missing criteria through `C.32.ACS` when needed for the proposed use.
 4. Develop or reuse a C.32 candidate palette. Investigation of a candidate may expose structure or criteria not yet understood.
-5. For each candidate, state the residual it is expected to reduce, the selected structure changed, and the characteristics or criteria affected.
+5. For each candidate, state the residual it is expected to reduce, why changing the selected structure would reduce it, and the characteristics or criteria affected.
 6. Assess the new burden, loss, exception, or source-return load that the candidate could create within the declared evolution window. State what is expected and unresolved; if none is identified, say which affected structures, scopes, and criteria were inspected.
 7. Record the evolution window and any support that only keeps candidate plurality or directionality alive, such as NQD, OEE, an archive or front, stepping-stone retention, ideality, or BLP.
 8. Stop at the frame, or name the pattern for the next question when a later claim is current: use `A.19.CPM` for explicit comparison, `A.19.SelectorMechanism` for set-returning selection, `G.5` for selected-set result declaration, `C.11` for local choice, `C.32.PAD` for an architecture decision, `C.30.AD` for architecture-description work, and `C.29` for a remaining question about choosing, transferring, or relying on a mathematical representation. For publication, use `E.24.PUB` for the occurrence, form, carrier, audience, bounded use and availability; add `E.17` when a source-backed face and return to source are needed.
 
-Before relying on a candidate for residual reduction, answer the working questions: which scope and selected structure change, which architecture characteristic or Q-Bundle slot is at stake, what residual is expected to decrease, what structure is preserved or lost, and what new burden is expected or why none is currently identified. A provisional candidate can retain unanswered questions; it cannot supply the conclusions those answers would support.
+**Which conflict or loss would ease, and how?** Follow the change through all the contributions that must coincide. A split can leave both units waiting for the same person. Use steps 2–6 for the affected scopes, structures, criteria and possible new burdens. What does the change preserve or lose? Leave any dependent conclusion open while a premise is missing.
 
 For a claim of improvement across scopes, identify what is being compared and for whom. Reviewer effort, author effort and elapsed time to acceptance can give different orderings even for one document. Use the work and availability in each candidate to determine the ordering the recipient needs (C.32:5.1). A count of recent exceptions can locate a burden. To attribute the change to a shared design, compare the product mixes and trace which checks each variant calls for under the applicable rules. If those rules also changed, distinguish their effect from the effect of the design. A new mandatory check on every product can raise the count under either design.
 
-| Candidate change family | Use when | Repair it provides |
+| Candidate change family | Consider when | Proposed repair and what to examine |
 |---|---|---|
-| `splitScope` | One scope carries incompatible tempo, functional demand, constraint, or admissibility condition. | Separates the conflict and names coordination cost. |
-| `mergeScope` | Mediation creates more burden than separation saves. | Removes unnecessary boundary and names coupling risk. |
-| `addMediator` | Direct cross-scope dependency is brittle. | Adds mediation and names mediator failure mode. |
+| `splitScope` | One scope carries incompatible tempo, functional demand, constraint, or admissibility condition. | Try separate units. Check what they still have to coordinate. |
+| `mergeScope` | Mediation creates more burden than separation saves. | Remove the boundary. Check for new coupling. |
+| `addMediator` | Direct cross-scope dependency is brittle. | Introduce an intermediary. How could it fail? |
 | `addControlStructure` | Rate, feedback, policy, or supervisor conflict persists. | Adds or changes control relations, states timing burden, and names any direct control-responsibility predicate with actual participants; if none is admitted, records the missing governor instead of inferring responsibility from the control structure. |
 | `addInterfaceGrammar` | Variation grows through unmanaged interface variants. | Names allowed variation, conformance expectation, and exception risk. |
 | `repairFunctionBearerGap` | A residual-reducing functional change has no feasible bearer at the affected composition scale or within the declared scope. | Proposes or changes a feasible bearer, splits the function, changes placement, resource access, or control relations, or rejects the candidate. Any responsibility change uses its direct domain predicate; if none is admitted, record the missing governor. |

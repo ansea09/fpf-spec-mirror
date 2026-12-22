@@ -6,12 +6,12 @@ section_id: "C.32.MWA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:10 — Rationale"
-line_start: 85098
-line_end: 85103
+line_start: 84867
+line_end: 84872
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -39,5 +39,5 @@ keywords:
 
 The eight actions follow the dependencies of a synthesis. The entry must distinguish obtaining from prospective before evidence is interpreted. Subjects and participant kinds must be known before a source layout is classified. Test the first layout against the receiving question and its required relations. Construct alternatives when that question needs them; the recovered relations and description correspondences then make those alternatives comparable. A whole-identity question is resolved on its own grounds. Conflict and moved-burden comparison expose the trade-off, and the final deliberate/distributed distinction prevents one project from being mistaken for cultural evolution.
 
-The Method does not require all structures to fit one master diagram. Its common result is coherence through stated relations and correspondences, not visual isomorphism. This is why a short prose account can be the first useful result and why a matrix, graph, or formal model remains optional.
+Different views can serve different decisions. Connect them through the relations and correspondences the work requires. One diagram may suffice when it already shows them.
 

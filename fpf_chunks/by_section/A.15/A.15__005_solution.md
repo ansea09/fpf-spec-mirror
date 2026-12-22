@@ -6,12 +6,12 @@ section_id: "A.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:4 — Solution"
-line_start: 31459
-line_end: 31584
+line_start: 31433
+line_end: 31558
 dependencies:
   - "A.10"
   - "A.13"
@@ -79,15 +79,15 @@ For example, a reviewer may stop a release on receiving a warning from a test of
 
 **What could a substitute have supplied?** Identify what it replaces in one operation. Suppose a service replaces an unreadable test request with the pair A and B. Read or reconstruct the complete list at the service output. If you find A and C there, you can rule out this replacement even for A. Further downstream someone could have changed B to C. The pair A and B alone need not identify the source. The caller might have sent a valid request for both tests or proposed both in a format the service rejected.
 
-For a total, count each credited action once, in the request that supplied it. Keep every request the service could have substituted in full, including those with no credit. Sort these counts from largest to smallest. For exactly `k` substituted requests, the number `h` of actions credited through substitution satisfies
+In a history consistent with the evidence, assign each credited action once to the request that supplied it. Count the credits per request eligible for full substitution, including zeroes. Sort the counts in decreasing order. If the service substituted exactly `k` requests, the number `h` of credits through substitution satisfies
 
 `sum of the last k counts ≤ h ≤ sum of the first k counts`.
 
-Exchanging a smaller count for a larger one increases the sum. If only an upper limit on `k` is known, sum the largest counts up to that limit or the end of the list. A bound is tight if one history consistent with the evidence realizes it. For a service that can replace individual entries, count replacements by entry. Trace the other routes before attributing a choice to a particular performer.
+Exchanging a smaller count for a larger one increases the sum. For an upper limit on `k`, sum the largest counts up to that limit or the end of the list. If the allocation is uncertain, use bounds covering every compatible allocation and value of `k`. A bound is tight only if some compatible history attains it. For partial substitution count replacements by entry. Trace other routes before attributing a choice to one performer.
 
 Trace use even when the outcome hides it. Keeping a spare shovel might let a contractor accept a job. To identify the shovel used for digging, follow the force applied to the soil. A controller may process a reading within its dead band and leave the command unchanged. Disconnecting the input could yield the same command. Did the reading enter the active control rule? In a network of transformations take the established contribution into both views in E.18.NET §4.7.
 
-**Can we leave the means out of the account?** For past work, establish that at least one history fits the evidence. Does any such history refute the statement? For a guaranteed result, can the performer choose and execute one action in time that works across all the cases still indistinguishable at this decision? Consider all possible outcomes of that action together. Group them by what the next decision maker can tell apart in time. Repeat the test within each group, with the time and means left, through to the promised result. A different successful plan for every hidden case may leave the performer unable to select one. Where the commitment allows risk, apply the agreed criterion for that risk (C.39.SA, C.43 §§4.2–4.4). Sometimes the recipient can act without knowing who did what. For example, the finished slope can meet a surveyor's acceptance criterion under both manual and automatic excavation. The same measurements cannot establish that the automatic controller passed its trial.
+**Can we leave the means out of the account?** For past work, establish that at least one history fits the evidence. Does any such history refute the statement? For a guaranteed result, can the performer choose and execute one action in time that works across all the cases still indistinguishable at this decision? For the next decision, regroup all possible histories by what that decision maker can tell apart in time. An earlier distinction may be lost on handover. The choices at earlier steps must work together so that each new group admits a common response with the remaining time and means. Carry this test through to the promised result. A different successful plan for every hidden case may leave the performer unable to select one. Where the commitment allows risk, apply the agreed criterion for that risk (C.39.SA, C.43 §§4.2–4.4). Sometimes the recipient can act without knowing who did what. For example, the finished slope can meet a surveyor's acceptance criterion under both manual and automatic excavation. The same measurements cannot establish that the automatic controller passed its trial.
 
 **When designing or replacing the means**, start with what the next performer must still be able to do. Which operations will the means perform, which choices will its maker have made already, and which remain for the user? Trace how the needed force, information or authority can reach the operation in time. If a choice depends on a distinction the means no longer supplies, can the performer obtain it elsewhere before committing? If the promised guarantee fails for lack of a common action, restore the distinction, put the choice where it can be made or change the arrangement (C.43 §4.2). If the replacement leaves enough information for someone to devise a successful rule, will the existing recipient still choose correctly? For a change in a constituent Method, test the rule in use under the proposed arrangement (B.1.5.RS §4.3). When support changes, test continuation under A.15.8.
 

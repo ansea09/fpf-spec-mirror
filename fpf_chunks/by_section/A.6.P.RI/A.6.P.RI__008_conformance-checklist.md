@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:7 — Conformance Checklist"
-line_start: 23064
-line_end: 23077
+line_start: 23030
+line_end: 23043
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

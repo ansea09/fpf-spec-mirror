@@ -6,12 +6,12 @@ section_id: "C.16.RM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:intro — Intro"
-line_start: 63187
-line_end: 63192
+line_start: 63083
+line_end: 63088
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"

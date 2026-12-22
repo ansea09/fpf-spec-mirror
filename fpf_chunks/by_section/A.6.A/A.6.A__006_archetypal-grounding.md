@@ -6,12 +6,12 @@ section_id: "A.6.A:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:5 — Archetypal Grounding"
-line_start: 24657
-line_end: 24708
+line_start: 24623
+line_end: 24674
 dependencies:
   - "A.15"
   - "A.16"
@@ -61,7 +61,7 @@ Read an affordance-like sentence as a question about its intended meaning. The r
 
 Recover the proposed use: OpsTeam_Phoenix is considering RollbackMethod_R41 on Release_R41 in ProdCluster_EU_1 during RunWindow_RW. RollbackRunbook_R41 describes that Method. AlarmBundle_AB9 exposes the cue about ServiceState_S7; AnomalyPolicy_AP7 specifies the detection criteria. AlertTrace_91 and ErrorBudgetSeries_4 are candidate evidence for applying IncidentPolicy_IP2 over Horizon_H15m.
 
-The first useful statement is: “Check whether the current incident-policy guard and authority permit this team to use RollbackMethod_R41 on Release_R41 in this window; the alarm alone does not settle that question.” If the rule and facts establish a rollback duty or an admission result for this use, state that independently grounded result. Otherwise retain the proposed action or the missing condition. Nothing in these supplied names asserts a performed rollback.
+Can this team use `RollbackMethod_R41` on `Release_R41` in this window? Check the incident policy and authority. Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
 
 If the receiving operational review uses `VP.OperationsControl`, resolve its `U.ViewpointRef` under `OperationsControlScheme_2026`. `OperationsRollbackView_9` remains an independently identified C.2.1 episteme and a `U.View` only if its E.17.0 conformance obtains. These are optional, separately established references, not additional requirements to understand the alarm sentence.
 
@@ -87,7 +87,7 @@ With the same robot, grip, clearance, reach and door facts, changing PS4 can cha
 
 `ProblemFramingEpisode_PF3` is the framing account, `ResearchTeam_A` the intended inquirer and `Reviewer_A1` the detector of the problem. Keep `ExemplarPack_EP3`, `OpenIssueSet_O2`, `EpisodeNotes_3` and `CounterexampleCard_2` as its named source context.
 
-For this worked case, take EP3 to compare detected and missed handle opportunities with the robot, grip and clearance facts fixed. O2 asks whether a changed physical opportunity or a changed detector explains the discrepancy. CounterexampleCard_2 records the same physical configuration with a different detection result. The recovered question is: “With the physical conditions held fixed, does changing PS4's detection configuration change which pulling opportunities are detected?” The counterexample motivates that inquiry; it does not already establish its answer or a general detector effect.
+In EP3 compare PS4’s reports for the same physical configuration. Before counting a miss, obtain the physical rule and readings left open in §5.2 and establish that R2 could pull. `CounterexampleCard_2` records different reports with physical conditions held fixed. O2 asks, “With the opportunity fixed, does changing PS4’s configuration change detection?” To attribute a difference, check what else could have varied and justify the comparison.
 
 This question is the first useful result. If further question construction is needed, the team can select the already admitted `ContrastiveQuestioningMethod_Q2`; `ContrastiveQuestioning_Q2` is a separate MethodDescription with `ContrastiveQuestioningMethod_Q2` as its exact EntityOfConcern and substantive claims about how to perform that Method. An explanatory prompt follows B.5.2.0 when its conditions hold. Choosing the inquiry, scheduling it and actually performing it remain separate claims. No invitation occurrence or compulsory `OptionSet` precedes the question.
 

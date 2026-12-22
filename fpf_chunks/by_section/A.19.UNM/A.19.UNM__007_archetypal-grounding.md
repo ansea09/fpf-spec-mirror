@@ -6,12 +6,12 @@ section_id: "A.19.UNM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:5 — Archetypal Grounding"
-line_start: 40831
-line_end: 40864
+line_start: 40779
+line_end: 40812
 dependencies:
 keywords:
   - "CV→NCV"
@@ -50,7 +50,7 @@ Now let a partial operation f be defined at 0 and 1 but not at 2, with `f(1)=0`.
 
 **A use in developing methods.** Let `x` count the remaining compulsory replacements in a feasible combination (C.40:4.11.1). Suppose at most two remain and the generator knows which parts they are. A report that records only `n(x)` from the table above tells the developer whether any replacement remains. It cannot tell whether one part or two remain to be replaced. Two parts might have to change in a single step. Even an exact count of one leaves open which part the developer must obtain if the generator is withdrawn.
 
-**Reversible conversion and partial normalization.** For exact temperature values in the declared physical domain, Celsius-to-kelvin conversion `n(c)=c+273.15` has inverse `c=k-273.15` on its image. For example, 20 °C maps to 293.15 K and back to 20 °C. Measurement uncertainty remains governed by its measurement result; the exact coordinate law does not remove it. More generally, a strictly monotone encoding has an inverse on its image, not automatically everywhere in the named target.
+**Reversible conversion and partial normalization.** For exact temperature values in the declared physical domain, Celsius-to-kelvin conversion `n(c)=c+273.15` has inverse `c=k-273.15` on its image. For example, 20 °C maps to 293.15 K and back to 20 °C. Measurement uncertainty remains governed by its measurement result; the exact coordinate law does not remove it. More generally, a strictly monotone encoding on a totally ordered domain has an inverse on its image, not automatically everywhere in the named target.
 
 Restrict the LUT above to D=`{0,1}`. Input 2 is then undefined, has no NCV and belongs to no kernel class of that partial normalizer. A policy's degraded-evidence allowance does not define n(2). Likewise, an idempotence claim needs composability and `n(n(x))=n(x)` on the named domain; a function's fibers do not prove it.
 

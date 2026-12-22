@@ -6,12 +6,12 @@ section_id: "E.9.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:4 — Solution"
-line_start: 109959
-line_end: 110258
+line_start: 109711
+line_end: 110010
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -39,7 +39,7 @@ A bounded review can conclude that a completed comparison supplies the alternati
 
 Plain prose can carry this result. Reserve an assessment-work record, application object, aggregate result episteme, precision-profile record, witness package, or evidence-use package for a use that needs it.
 
-Use the complete coordinate result when a complete reusable evaluation was explicitly requested or when a named later reliance needs stable coordinate values. Materialize the exact characteristic-space configuration, semantic evaluation Method, A.6.1 application, result episteme, witnesses, or evidence-use relations only when that receiving use depends on their identities.
+A positive readiness judgement needs grounds for every required floor and absence of blockers. One established failure can rule out readiness (§4.5). Report the complete coordinate result when a complete reusable evaluation was explicitly requested or when a named later reliance needs stable coordinate values. Materialize the exact characteristic-space configuration, semantic evaluation Method, A.6.1 application, result episteme, witnesses, or evidence-use relations only when that receiving use depends on their identities.
 
 A reusable coordinate result can exist without a semantic Method, A.6.1 application, or dated Work. Decide separately whether the receiving claim uses each identity. A claim may use a Method, or an exact application with its actual bindings, without asserting Work.
 
@@ -58,7 +58,7 @@ The names below are for a complete reusable result. Ordinary bounded review can 
 | Local name | Kind and function |
 |---|---|
 | `DRRDecisionAdequacyEvaluation` | Compatibility label for the full evaluation package. Resolve it to the values its receiving use needs: configuration, result episteme, and, where applicable, semantic Method, assessment application and bindings, Work admission, witnesses or evidence-use relations, and record. The label does not denote a single kind, Method, application, or Work occurrence. |
-| `DRRDecisionAdequacyCharacteristicSpaceRef` | Reference to the exact A.19 `U.CharacteristicSpace` whose slots are the required E.9.DA coordinates and whose scale bindings use `E.9.DA:4.3`; not an assessment, result, or record. |
+| `DRRDecisionAdequacyCharacteristicSpaceRef` | Reference to the exact space under A.19:5.1.1.1 whose slots are the required E.9.DA coordinates and whose scale bindings use `E.9.DA:4.3`; not an assessment, result, or record. |
 | `DRRDecisionAdequacyEvaluationSpecRef` | Reference to this object-specific A.19.ECS evaluation-specification episteme: applicability, coordinates, scale meanings, evidence/missingness rules, result shape, calibration, status meanings, and reopen conditions. |
 | `DRRVersionRef` | Exact C.2.1 `DRR` episteme version named by value as the checked object. |
 | `DRRDeclaredAuthoringUse` | Downstream FPF authoring use for which that exact DRR episteme is assessed. |
@@ -235,7 +235,7 @@ A complete reusable result must let the reader recover every coordinate, its val
 
 For values `1..4`, explain why the lower adjacent value would understate the evidence and the higher adjacent value would overstate it. For `0`, explain why `1` would overstate the evidence and what would raise the value or reopen it. For `5`, explain why `4` would understate the evidence and what would lower the value or reopen it.
 
-A reusable coordinate result is incomplete if any required coordinate, its value or unestablished state, the applicable rationale, or its evidence locus is missing. An ordinary bounded review is sufficient when it clearly identifies the checked DRR, the required use and its source, the effective floor, a substantive finding, repaired text or a clean unchanged result, the first action, and the stop or reopen condition.
+A reusable coordinate result is incomplete if any required coordinate, its value or unestablished state, the applicable rationale, or its evidence locus is missing. For a comparison reserved to a later decision maker, report what is settled and what choice remains (§4). An ordinary bounded readiness review is sufficient when it clearly identifies the checked DRR, the required use and its source, the effective floor, the grounds for the finding, repair or approval under §4.5, the first action, and the stop or reopen condition.
 
 When required evidence is missing or unchecked, identify the gap. Leave the affected value unestablished until the needed check is complete. Assign a lower value only if checked content establishes the inadequacy in that coordinate's rule. For example, the checked DRR may lack a required decision. If an omitted question changes the answer, reassess each dependent coordinate under its own rule. The question adds no coordinate, and strength on another coordinate cannot compensate.
 
@@ -243,10 +243,10 @@ Common calibration points:
 
 | Coordinate family | `3` | `4` | `5` |
 |---|---|---|---|
-| Decision question and selected answer | The decision can guide limited drafting, but unsettled or ambiguous material remains visible. | The selected answer and outside questions are directly recoverable for declared authoring use. | The grounds explain why the answer settles the commissioned choice across its admissible alternatives and show what could require a new decision. |
+| Decision question and selected answer | The author can recover the required decision from dispersed grounds. Having to supply a missing choice puts this below 3. | The selected answer and outside questions are directly recoverable for declared authoring use. | The grounds explain why the answer settles the commissioned choice across its admissible alternatives and show what could require a new decision. |
 | Source-use and inheritance | Sources or inherited decisions are relevant, but payload mutation or rejection is compact or incomplete. | Source-use relation, adopted payload, rejected payload, currentness, and selected-locus obligation are explicit. | An author can trace a consequential source distinction to the selected answer and tell when a change in the source would affect the resulting work. |
 | Selected-locus and architecture closure | Loci are named, but some obligation, non-obligation, split, architecture choice, ordinary reference relation, or phrase apparatus remains generic. | Loci are named by value and content obligations are closed for declared use without precision-restoration defects or architecture-memo prose in the future pattern body. | The architecture and assignments explain why the proposed change belongs where it does and what an affected practitioner will gain or lose. The reasoning covers the selected scope, including dependencies on other loci where those affect the answer. |
-| Drafting actionability | A skilled author can proceed, but must infer some governed `EntityOfConcern`, first move, selected-locus relation/decision, user-facing action, boundary disposition, or reference/architecture disposition from scattered material. | The DRR directly exposes the governed `EntityOfConcern`, first substantive drafting move, exact selected-locus relation or decision, user-facing action, and only necessary boundary/reference pointers as positive subject kind and action guidance; ordinary references remain references, apparatus stays out of pattern prose, and an evaluation row is neither future method nor work. | The author can act from the DRR at every locus the decision actually changes, with the required relations, limits and user consequences recoverable. A decision confined to one locus can meet this grade there. |
+| Drafting actionability | A skilled author can proceed, but must infer some governed `EntityOfConcern`, first move, selected-locus relation/decision, user-facing action, boundary disposition, or reference/architecture disposition from scattered material. The author can derive it without inventing a choice. | The DRR directly exposes the governed `EntityOfConcern`, first substantive drafting move, exact selected-locus relation or decision, user-facing action, and only necessary boundary/reference pointers as positive subject kind and action guidance; ordinary references remain references, apparatus stays out of pattern prose, and an evaluation row is neither future method nor work. | The author can act from the DRR at every locus the decision actually changes, with the required relations, limits and user consequences recoverable. A decision confined to one locus can meet this grade there. |
 
 #### E.9.DA:4.5 - Local result status and stop condition
 
@@ -274,10 +274,10 @@ Keep an ordinary bounded result short. One possible form follows.
 E.9.DA bounded review:
   Exact DRR:
   Required use and its source:
-  Effective floor and source, if a coordinate result is required:
+  Effective floor and source for an authoring readiness judgement:
   Actual-host evidence: <required only when a broad authoring rule is selected>
   Substantive result: <findings, including any answer-changing omitted question | repaired text | unchanged checked DRR when clean>
-  Authoring-readiness status, if sought:
+  Authoring readiness, if sought: <status and decisive grounds, including every floor and absence of blockers for approval>
   What the recipient can do on these grounds: <use the comparison or identify the remaining choice; for an authoring decision, give the first drafting action or repair; include the applicable stop or return condition>
   Most expansive non-admissible overread?: <only when one is locally warranted>
   Reopen if:
@@ -304,7 +304,7 @@ E.9.DA reliance-bearing result:
   Status, first action or repair, bounded overread, and reopen condition: <include stop or return; overread only when independently grounded>
 ```
 
-Only the reliance-bearing branch requires every coordinate and the exact identities its receiving use needs. Method, application, and Work remain independently conditional. A claim of dated `U.Work` requires the enacted Method, every precise performer's A.13 core, and independent A.15.1 admission. Include an A.6.1 application only if the receiving claim uses that separately established application. Add F.6 only for precise assignment-bound attribution. Downstream status use, assurance, E.19 admission, authority, and drafting permission require their own direct grounds.
+An admissibility judgement requires every applicable floor to be supported. Give all coordinate results when requested or needed for later reliance, together with the identities that use needs. Method, application, and Work remain independently conditional. A claim of dated `U.Work` requires the enacted Method, every precise performer's A.13 core, and independent A.15.1 admission. Include an A.6.1 application only if the receiving claim uses that separately established application. Add F.6 only for precise assignment-bound attribution. Downstream status use, assurance, E.19 admission, authority, and drafting permission require their own direct grounds.
 
 #### E.9.DA:4.7 - Structured finding row when reuse needs it
 

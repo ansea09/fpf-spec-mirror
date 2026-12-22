@@ -6,12 +6,12 @@ section_id: "A.15.10:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__013_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:12 — Relations"
-line_start: 35658
-line_end: 35669
+line_start: 35605
+line_end: 35616
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -30,7 +30,7 @@ keywords:
 ### A.15.10:12 - Relations
 
 - A.15.1 governs the identity and temporal extent of Work; a return does not settle occurrence identity by itself.
-- A.15.2 governs WorkPlan content. A return plan remains a plan until work is performed.
+- A.15.2 governs WorkPlan content. A return plan remains a plan after performance.
 - A.15.5 handles entry readiness; A.15.7 selects a next action once the working basis is available.
 - A.15.8 tests and repairs configuration and recovery dependencies when that question is current.
 - A.15.9 helps obtain a bounded missing contribution from another practice.

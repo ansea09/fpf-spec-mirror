@@ -6,12 +6,12 @@ section_id: "D.3:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:2 — Solution"
-line_start: 101945
-line_end: 102028
+line_start: 101727
+line_end: 101810
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,7 +46,7 @@ Identify the sides needed to explain the conflict. At least two claims are invol
 
 1. the ethical claim that states the concern in ordinary language;
 2. the affected entity;
-3. how the proposed action reaches that entity. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
+3. how the proposed action reaches that entity. Where one capability can produce both benefit and harm, ask what would preserve the benefit without that exposure. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
 4. the value premise under which the consequence matters, with a frame-edition reference when the reasoning uses one;
 5. the expected benefit, harm, or constraint and its consequence horizon; and
 6. the evidence use or uncertainty only when the side relies on it.
@@ -101,7 +101,7 @@ When a restriction on the whole description matters, `descriptionClaimScopeRef` 
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
-The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. In an ordinary case, it remains claim content in the description. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
+The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. Give positive grounds for parity if you claim it. An unsettled preference can leave the ordering unknown. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
 
 #### D.3:2.3 - Add detail only when it changes the conflict or its next use
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.SD.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
-line_start: 54368
-line_end: 54571
+line_start: 54306
+line_end: 54509
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -78,7 +78,7 @@ In other practices, obtain the required participation and authority conditions f
 
 #### B.5.SD:4.3 - Make the proposed reasoning inspectable
 
-Begin with the objects, claims and conditions the answer concerns. Recover ambiguous terms only where they change the question. Establish which configuration, period, population or use a claim describes; retain the source and limitation where reliance depends on them.
+Begin with the objects, claims and conditions the answer concerns. Recover ambiguous terms where the reading can change the question, answer or its grounds. Establish which configuration, period, population or use a claim describes; retain the source and limitation where reliance depends on them.
 
 Then connect the claims. Use B.5.RA:4.4a to recover an argument implicit in prose or dialogue, or to examine an already clear argument and the support an objection challenges. For each important conclusion, ask what supplies its ground and what relation permits the next inference. For a proposed action, ask how its contributions produce the receiving result. Trace dependencies in both directions: from the result to what it needs, and from a supplied finding to what it warrants.
 
@@ -132,13 +132,13 @@ The integrator asks the relevant specialist which parameter changed and whether 
 
 The participants construct three continuations. They could test the joint configuration, narrow the acceptance claim to the already supported use, or redesign the interface so the earlier evidence becomes applicable under justified conditions. A qualified engineer supplies the required model and test judgement. The lab can provide a window for the first option, and the decision maker accepts the inquiry cost.
 
-The reviewer can support the component claims under their test conditions. C7's joint behaviour remains open. The inquiry specifies what interaction to observe, under what load and how the result bears on acceptance.
+The reviewer can support the component claims under their test conditions. C7's joint behaviour remains open. Suppose C7 limits interface deflection under a 100 N load on the assembly. The proposed test applies that load, measures the deflection and compares it with the limit.
 
 Now another participant objects. “Our only gauge tops out at 80 N. How will you know you reached 100 N?” Assume the reading stays at 80 N for every higher load. The reviewer's conclusion stands. The proposed test changes. Running both modules together with a reading of 80 N would still leave loads of 80 and 100 N indistinguishable. Obtain a suitable gauge or an independent way to establish the load before using the window.
 
 Back in the original case, if the window disappears, revisit a narrower claim, another provider or a later release. The component results keep their original uses.
 
-Suppose instead a C6 test had established the required joint behaviour. To reuse it for C7, show that C7 preserves the configuration and load conditions on which the result depended. Checking just one module may suffice for a claim confined to it if the comparison establishes that its test conditions still hold. Joint evidence can also depend on its neighbour and their interface.
+Suppose instead a C6 test had established the required joint behaviour. To reuse it for C7, show that C7 preserves the relevant conditions or establish how the result transfers despite the changes. Checking just one module may suffice for a claim confined to it if the comparison establishes that its test conditions still hold. Joint evidence can also depend on its neighbour and their interface.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 

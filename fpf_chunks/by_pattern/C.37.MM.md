@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 89027
-line_end: 89140
+line_start: 88796
+line_end: 88909
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -69,7 +69,7 @@ Align units, conditions, time, configuration and the standing of each value as s
 
 For **possibility**, exhibit a joint case with the outcome or prove one exists. For a usable setting, obtain and check one. For a **guarantee**, establish that there are joint cases and all give the outcome. One admissible exception defeats it.
 
-Can we decide despite the uncertainty? A bound covering every permitted reading can settle a threshold even if we know only some readings in detail. Otherwise restrict the conclusion to those covered. If no fixed choice works throughout, can we wait for a distinguishing observation? It must be available before commitment and each resulting choice must work for all cases still compatible with that answer. Return any remaining limit or open choice.
+Can we decide despite the uncertainty? A bound covering every permitted reading can settle a threshold even if we know only some readings in detail. Otherwise restrict the conclusion to those covered. If no fixed choice works throughout, can we wait for a distinguishing observation? Allow time to obtain it and act. For a guarantee, consider every possible report, including no timely report if that can happen. Show that waiting preserves a response for each report that works throughout the cases still compatible with it. Return any remaining limit or open choice.
 
 For claims about actual performance, relate what was observed to the target claim and conditions. Better interpretation can leave the set of eligible candidates unchanged. Use B.5.MR for a claim of strict refinement.
 
@@ -104,7 +104,7 @@ Readers commonly give precedence to the most precise-looking model. A model prec
 ### C.37.MM:7 - Conformance Checklist
 
 - The intended result, the modeled entities, each model's contribution and the indispensable relations are recoverable.
-- The account tests whether the models admit a joint case. To establish possibility, exhibit a jointly admissible case with the outcome or prove that one exists. A guarantee covers every jointly admissible case and at least one such case exists. An unresolved value can still settle the receiving decision if every admissible value yields the same choice. An inconsistent set is reported as a conflict.
+- The account tests whether the models admit a joint case. To establish possibility, exhibit a jointly admissible case with the outcome or prove that one exists. A guarantee covers every jointly admissible case and at least one such case exists. When one solution suffices, an unresolved value can leave one permitted choice that works throughout. To recover all options, check which of them are available under each reading. An inconsistent set is reported as a conflict.
 - Successors can recover what their use requires, including the method and inputs for repeating, adapting or examining a derivation or grounds for an independent check. A revision satisfies changed and retained commitments together, or identifies the conflict or open question.
 
 ### C.37.MM:8 - Common Anti-Patterns and How to Avoid Them

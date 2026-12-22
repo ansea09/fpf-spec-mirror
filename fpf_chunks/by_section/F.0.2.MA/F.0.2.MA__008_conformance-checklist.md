@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:7 — Conformance Checklist"
-line_start: 132074
-line_end: 132083
+line_start: 131800
+line_end: 131809
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -27,7 +27,7 @@ keywords:
 
 - The receiving use and the contribution being allocated are recognizable.
 - Source assertions, recovered candidate accounts, current supply and occurrence evidence retain their different roles.
-- Current supply was compared at the action, result, condition and stop that matter.
+- Current supply was compared at the action, result, condition, accessibility and stop that matter.
 - Every merge or split preserves its semantic reason; unresolved differences remain visible.
 - The destination states the useful change and the direct-source or instructional remainder.
 - Method identity and composition claims have their own basis.

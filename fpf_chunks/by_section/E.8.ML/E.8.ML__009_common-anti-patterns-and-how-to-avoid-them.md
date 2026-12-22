@@ -6,12 +6,12 @@ section_id: "E.8.ML:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109232
-line_end: 109241
+line_start: 108984
+line_end: 108993
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"

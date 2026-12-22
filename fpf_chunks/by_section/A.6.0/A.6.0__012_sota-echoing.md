@@ -6,12 +6,12 @@ section_id: "A.6.0:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:11 — SoTA-Echoing"
-line_start: 18570
-line_end: 18589
+line_start: 18536
+line_end: 18555
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -46,7 +46,7 @@ keywords:
 | Source | What it contributes | Use and boundary in this pattern |
 |---|---|---|
 | JuliaHub Dyad 3.2 component and analysis documentation; Modelica 3.7 as acausal-modeling lineage | Reusable components and connections are separate from selected analyses, solution objects, generated artifacts and schematic presentation. Modelica supplies the older declarative-connection lineage. | Keep connector or relation declarations separate from concrete assertions, analyses, generated equations, solver Work and diagrams. FPF relation-kind admission, participant meanings, predicate, applicability and identity still require their direct governor. |
-| Lean Language Reference, edition covering Lean `4.33.0-rc1` | Named structure fields may have types depending on earlier fields; the indexed `Vector Real n` representation makes the result-length dependence inspectable. | A.6.1 supplies the argument and result meanings. The comparison with a proof-carrying record stays under A.6.3.RT unless a named mathematical-lens use changes the comparison question. |
+| Lean Language Reference, edition covering Lean `4.33.0-rc1` | Named structure fields may have types depending on earlier fields; the indexed `Vector Real n` representation makes the result-length dependence inspectable. The entry values still need the zero law. | A.6.1 supplies the argument and result meanings. The comparison with a proof-carrying record stays under A.6.3.RT unless a named mathematical-lens use changes the comparison question. |
 | TypeDB 3.x relation declarations | Explicit related role types supply schema-local names for participant positions. | This is a representation precedent. A.6.5 SlotSpecs require an independently governed FPF relation kind and direct rule. |
 | SHACL 1.2 Core, Working Draft, 30 June 2026 | Separates shapes graphs, evaluated data graphs, validation and validation reports. | This work-in-progress validation precedent helps distinguish a constraint declaration, evaluated data, evaluation and result episteme. The clinical and learning claims retain their direct FPF governors. |
 | gUFO, March 2026 preprint | Reification patterns for relational aspects expose questions about arity, participant dependence and occurrence identity. | Use those questions to examine representation choices; FPF relation-kind admission, predicate and identity remain governed by their direct patterns. Section 4.8 selects declaration or occurrence identity according to the receiving use. |

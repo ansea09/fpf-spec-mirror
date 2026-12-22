@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 99511
-line_end: 99669
+line_start: 99293
+line_end: 99451
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.42:4 - Solution
 
-Use a result-preserving comparison of whole obtaining ways. Recover what the work is for, locate a consequential avoidable demand, construct changes that address it, and compare those changes with continuing the present way. Return the supported comparison or recommendation when that is what the recipient commissioned. When entrusted with introducing the change, establish the conditions it needs, then use later work to judge its effects. Retain the present way or stop the improvement effort when a proposed reduction is not worthwhile.
+Work back from the result to the effort it requires. Locate an avoidable demand. Construct changes and compare complete ways of obtaining the result, including continuing as before where feasible. Reject a cut that is not worthwhile and compare remaining alternatives (§4.5). Return the commissioned comparison or recommendation. For introduction establish the conditions and judge the effects in subsequent work. End discretionary inquiry when further gains no longer warrant it.
 
 A recall cue is:
 
@@ -44,7 +44,7 @@ Follow a proposed deletion through its actual uses. Ask what would become unavai
 
 When a local action belongs to several larger undertakings, B.1.5.EW helps recover those encompassing uses; B.1.5.RS evaluates a replacement against what each affected whole relies on.
 
-Decide which work can cease. To omit an operation on one job, establish what each affected recipient can obtain on that job without it. To remove the operation from a recurring method, say which jobs would proceed without it. One eligible job in which a recipient would lose a required result rules out that proposal as written. A narrower change may still work if the performer can recognize the exceptions in time and keep an adequate way to serve them. Follow an indirect use when its loss could change this decision.
+Decide which work can cease. To omit an operation on one job, establish what each affected recipient can obtain on that job without it. To remove the operation from a recurring method, say which jobs would proceed without it. One eligible job in which a recipient would lose a required result rules out that proposal as written. A narrower change may still work if the performer can recognize the exceptions in time and keep an adequate way to serve them. Follow consequential indirect uses. If several steps can each replace another, check what recipients can obtain with all proposed cuts made together.
 
 Separate three conclusions:
 
@@ -61,7 +61,7 @@ Apply the obligation on its current terms, including any expiry, alternative or 
 
 Use a recent representative occurrence, an already available account, or another source sufficient for the decision. Follow the work from its initiating need to the recipient's usable result. Recover consequential actions, handoffs, corrections and support.
 
-Include unsuccessful or exceptional occurrences when excluding them would make the proposed change look better than its actual use.
+Include failures and exceptions whenever omitting them could change the comparison.
 
 Distinguish active work from elapsed time. A request can spend two hours in processing and three days awaiting an input or decision. Do not add those days to labour hours or treat elapsed-time reduction as a reduction in labour without a further argument. Also distinguish resource occupancy from attention: a device can remain occupied while its operator does other work.
 
@@ -127,7 +127,7 @@ Use compatible quantities where a calculation is useful. Compare the ways under 
 
 Do not add labour time, elapsed delay, money, failure severity and future capability into an unexplained total. C.11.CRC develops a comparison when several contributions and shared constraints make those interactions consequential.
 
-Compare the joint intervention, not the sum of imagined independent gains. If a common source both removes copying and prevents the resulting correction, distinguish the effort categories so the same minutes are not saved twice. Include remaining failures; complete elimination is a claim needing grounds, not a consequence of installing the change.
+Establish what the combined change preserves and what it saves. If a common source both removes copying and prevents the resulting correction, distinguish the effort categories so the same minutes are not saved twice. Include remaining failures; complete elimination is a claim needing grounds, not a consequence of installing the change.
 
 Check the horizon and the cost of reversal. An expensive preparation may be justified by many future uses and unjustified by a single remaining occurrence. A simpler manual way can win when volume is low, conditions change rapidly or exception handling dominates.
 
@@ -157,7 +157,7 @@ Use A.3.1.MI to distinguish the proposed way, introduction strategy, preparation
 
 Where an error recurs, change the conditions that allow it at the point of use: withdrawing an obsolete copy, supplying the correct source, making an exception route usable or providing the missing decision can matter more than another announcement.
 
-Select a trial when its attainable result can alter adoption or scope. Choose cases that expose the disputed condition, including consequential exceptions, and preserve the necessary result during the attempt. Establish when to continue, restrict, revise or stop. A known adequate correction may be introduced under the applicable rules.
+Choose a trial when the value of its attainable answer for adoption or scope warrants its full cost (C.11.DUA). Choose cases that expose the disputed condition, including consequential exceptions, and preserve the necessary result during the attempt. Establish when to continue, restrict, revise or stop. A known adequate correction may be introduced under the applicable rules.
 
 Plan recovery appropriate to the subject. A previous software configuration may be restorable; lost trust, interrupted service or a person's acquired experience cannot be undone by replacing a file.
 

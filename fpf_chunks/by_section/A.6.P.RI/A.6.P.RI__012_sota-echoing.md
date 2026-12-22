@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:11 — SoTA-Echoing"
-line_start: 23102
-line_end: 23113
+line_start: 23068
+line_end: 23079
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -27,7 +27,7 @@ The practice question is how an explicit shared account becomes usable by an age
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 
-The crate case shows why this pattern also states the preservation condition in §4.3. Even correct source interpretation and self-identification leave two different possible tasks: preserve the displacement or repeat the relative movement. This is the pattern's methodological synthesis, rather than a result attributed to that paper.
+Section 4.3 adds a choice that self-identification leaves open. Are we to preserve the displacement or repeat the movement relative to the new performer? The crate in §5 illustrates this distinction. The preservation test is developed here.
 
 **Reuse representation and retargeting methods under their own conditions.** A.6.3.RT is sufficient when the receiving use needs only a representation change under already available bindings. A.6.4 is needed when the independently identified EntitiesOfConcern differ.
 

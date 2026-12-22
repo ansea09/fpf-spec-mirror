@@ -6,12 +6,12 @@ section_id: "C.3.A:5"
 section_title: "Evaluation semantics and order (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__006_evaluation-semantics-and-order-normative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:5 — Evaluation semantics and order (normative)"
-line_start: 60150
-line_end: 60163
+line_start: 60088
+line_end: 60101
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -39,7 +39,7 @@ keywords:
 
 **E-03 (Admissibility and three values).** Retain the §3 result for every classification consumed. Keep `not-applicable` outside the three values. Missing support or an unavailable dependency does not itself mean `false`.
 
-**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
+**E-04 (Refusal).** Refuse if a required check returns `false`, `unknown` or `not-applicable`, if a required admissibility check remains open, or if any required declaration, obtaining relation, bridge assertion or Scope coverage is lacking. Refusal alone cannot establish how the candidate classifies or whether a relation obtains.
 
 **E-05 (Composition).** For a chain apply C.3.3 KB-10. Establish joint definedness and preservation of the needed distinctions across the intermediate interpretations. A minimum of comparable ranks summarizes only the links. On the receiving R path record each bridge and assertion used and apply §3 item 7.
 

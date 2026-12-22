@@ -6,12 +6,12 @@ section_id: "C.22:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__003_intent.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:1 — Intent"
-line_start: 67081
-line_end: 67116
+line_start: 66971
+line_end: 67006
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -32,7 +32,7 @@ keywords:
 
 ### C.22:1 - Intent
 
-Make the task distinctions relevant to a selector decision explicit in a typed `TaskSignature`. A problem reaches C.22 when its problem-side episteme is stable enough to constitute and assign that declaration without selecting a method in advance. The signature is the smallest CHR-typed A.6.0 declaration sufficient for eligibility, acceptance, and policy-governed selection without inadmissible arithmetic or silent coercions.
+Describe the task by the distinctions needed for the selector's decision. Once the problem is stable enough, construct and assign a CHR-typed A.6.0 `TaskSignature` for that use. A concise signature must still support the required decisions without illicit arithmetic or silent conversion.
 
 #### C.22:1.1 - Term split used in this pattern
 

@@ -6,12 +6,12 @@ section_id: "C.32.PAD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:5 — Archetypal Grounding"
-line_start: 86396
-line_end: 86412
+line_start: 86163
+line_end: 86179
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -73,7 +73,7 @@ keywords:
 
 **Method-family architecture.** In a review, what information has to survive a change of reviewer? A new reviewer needs to identify the edition examined and the evidence behind each unresolved finding. The team wants more peers to learn the method, so it chooses rotation with a shared record linking findings to passages and evidence. At handover, the incoming reviewer opens the cited edition and checks that the underlying evidence is still accessible. That extra work takes time but lets the reviewer pursue a disputed finding. It leaves local checklist design open while fixing what the next reviewer must be able to recover. For a disputed meaning of “reviewer”, use E.10.ROLE to distinguish a local kind, an assignment and who actually did the review.
 
-**Architecture influence and transformed-side fit.** An automation project changes both a toolchain and the product it is used to change. C.32.CONWAY supplies a synthesis frame or, only after direct settlement, an exact architecture-influence pair row over the obtaining source-side and transformed-side C.30 architecture relations. C.32.PAD records which toolchain structure is decision-relevant, which product-side structure is selected or intended, which Systems are intended, which assignments and Methods are planned, and which fit change reopens the decision. A current assignment or actual Work appears only when it independently obtains. Performance and actual transformation require their own obtaining relations.
+**Architecture influence and transformed-side fit.** An automation project changes both a toolchain and the product it is used to change. A tool that always bundles two modules into one indivisible update cannot deliver independent upgrades by that route. Consider changing the tool, providing another route or renegotiating the upgrade requirement (C.32.CONWAY). C.32.PAD records which toolchain structure is decision-relevant, which product-side structure is selected or intended, which Systems are intended, which assignments and Methods are planned, and which fit change reopens the decision. A current assignment or actual Work appears only when it independently obtains. Performance and actual transformation require their own obtaining relations.
 
 **Digital-twin structural information loss.** To decide which detail can be left out of a view, ask which decision could change if that detail changed. A built-asset team publishes a 6D-style digital-twin decision view for construction planning. The view omits supplier agreements and temporary works. A planner deciding when a bay can be occupied retrieves the dates for removing temporary supports and the agreements governing their removal. A view of the finished bay alone leaves that choice open. C.32.PAD records the selected building, placement, schedule, cost, operation, and evidence structures that the decision uses; `C.30.AD` keeps the view correspondence and recoverable source structures explicit, and PAD states which accepted loss reopens the decision. Use `C.29` additionally when mathematical representation choice, transfer or reliance remains unresolved. The view count, file, and model do not become the decision authority.
 

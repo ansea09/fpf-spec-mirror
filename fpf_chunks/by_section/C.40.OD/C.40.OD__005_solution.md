@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 97711
-line_end: 97892
+line_start: 97493
+line_end: 97674
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -147,7 +147,7 @@ Enter where a sufficient result is already available. An existing adequate Metho
 
 Construct alternatives far enough to compare their attainable effects, costs and receiving uses. C.40.DC constructs possible directions, C.40.JF tests their joint reachability, and C.40.CU develops a reproducible way. Take the characteristics that matter to the affected roles and specify the constraints for acceptance and the improvements sought. For alternatives compared under common conditions, one dominates another when it does at least as well on every selected criterion and better on at least one. The remaining trade-offs call for a choice. A change of criteria can reveal a different problem and calls for a fresh comparison.
 
-Retain an alternative in an accessible archive when its later use warrants the cost. The portfolio contains the undertakings actually selected within the available capacity, time, authority and resources. A trial can earn its place by opening a direction that current performance alone would miss. Strategizing supplies a justified choice and commitments when the direction or means are unsettled (STR.18). Work on the chosen way and evidence from its use establish what changed.
+Retain an alternative in an accessible archive when its later use warrants the cost. The implementation portfolio contains the undertakings actually selected within the available capacity, time, authority and resources. A trial can earn its place by opening a direction that current performance alone would miss. Strategizing supplies a justified choice and commitments when the direction or means are unsettled (STR.18). Work on the chosen way and evidence from its use establish what changed.
 
 Several routes can be live together:
 
@@ -186,7 +186,7 @@ The typical network thus remains an aid to constructing and revising concrete pr
 
 #### C.40.OD:4.9 - Qualify continuation without promising infinity
 
-Distinguish a better explanation, a new Method, a prepared performer and an accessible offer. What does each now make possible? Compare with the earlier position. For a worthwhile new problem identify who can begin, with what retained means and support, and what would settle it. A proposal can justify asking about feasibility. An opportunity needs a warranted path to a first attempt. Actual inquiry requires a performer, means and work begun. To show self-development identify how the agent chose the next problem, what work it began and what help it used. For growth beyond producing more of the same, find a new class of problems or a change in how further improvements arise.
+Distinguish a better explanation, a new Method, a prepared performer and an accessible offer. What does each now make possible? Compare with the earlier position. For a worthwhile new problem identify who can begin, with what retained means and support, and what would settle it. A proposal can justify asking about feasibility. To claim reachability, establish a path to a first attempt. Actual inquiry requires a performer, means and work begun. To show self-development identify how the agent chose the next problem, what work it began and what help it used. For growth beyond producing more of the same, find a new class of problems or a change in how further improvements arise.
 
 **What choice did a good revision settle for us?** Compare the idea with a close rival. Keep what made it promising while changing that choice. Turn an instruction into a relation. What else could we take as given? If the conditions force the choice, whose purpose do they serve?
 

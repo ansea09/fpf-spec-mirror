@@ -6,12 +6,12 @@ section_id: "C.29.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:5 — Archetypal Grounding"
-line_start: 75072
-line_end: 75210
+line_start: 74937
+line_end: 75077
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -41,7 +41,9 @@ The total still tells us how many items are on hand. To answer **only whether on
 
 **Can we use the mark again after a reservation?** Suppose we have to update the display ourselves. After the initial display, we receive only a notice for each reservation, with no new stock figures. With two items on hand and either zero or one reserved, the display reads “2, yes” in both cases. After one reservation we can reserve another item in the first case only. We need a distinction that the mark lost.
 
-**How many distinctions will we need?** Take any two accounts with different numbers of items available. Reserve one item at a time in both until the smaller supply runs out. Both accounts permit this sequence. Only the account with the larger supply permits another reservation. If the smaller supply is zero, the answers differ at the outset. So the display has to distinguish every possible amount still available.
+**How many distinctions will we need?** Take any two accounts with different numbers of items available. Suppose enough notices can arrive to exhaust the smaller supply. Reserve one item at a time in both until then. Both accounts permit this sequence. Only the account with the larger supply permits another reservation. If the smaller supply is zero, the answers differ at the outset. So the display has to distinguish every possible amount still available.
+
+For at most `k` further notices and **only** the yes or no now and after each, group all available amounts `a > k` together. Each stays positive throughout. Keep `min(a,k+1)` initially and subtract one per notice. Any two distinct initial marks can be distinguished by exhausting the smaller supply. A demand for the exact amount calls for the full count.
 
 **Can we now drop the on-hand total?** For the reservation task, try showing only the available stock F(n,r) = a = n − r. The update on this display is V(a) = a − 1 for integer a ≥ 1. Compare updating the account and then reading the display with updating the display directly.
 
@@ -119,7 +121,7 @@ The receiving operation preserves the mean and scales the contrast. It is a simp
 
 **Relabelling and evolution.** Let S(T₁,T₂) = (T₂,T₁) swap the bodies, and let U denote the update above. Equal heat capacities and the shared α give S(U(T₁,T₂)) = U(S(T₁,T₂)): both sides equal (αT₁+(1−α)T₂, (1−α)T₁+αT₂). The same update therefore applies after the swap. The warmer temperature M is invariant under S. It changes under U: for α = 1/4, (20,80) becomes (35,65), so M falls from 80 °C to 65 °C. Preservation of the mean during that update follows from the separately derived identity m′ = m.
 
-Now consider discarding d and retaining only m. The identity update m' = m is still exact, but the warmer temperature is no longer determined. The states (0,100) and (50,50) both have m = 50. For α = 1/4, the first becomes (25,75), then (37.5,62.5); the second stays at (50,50). They give opposite answers to the 60 °C threshold question after two intervals. Mean preservation alone is insufficient.
+Now consider discarding d and retaining only m. The identity update m' = m is still exact, but the current maximum is no longer determined. The states (0,100) and (50,50) both have m = 50. For α = 1/4, the first becomes (25,75), then (37.5,62.5); the second stays at (50,50). They give opposite answers to the 60 °C threshold question after two intervals. For α = 1/2, in contrast, one update sets both temperatures to m.
 
 For α = 1/4, the contrast halves each interval. Starting from (20,80) gives this trajectory:
 

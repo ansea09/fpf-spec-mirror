@@ -6,12 +6,12 @@ section_id: "E.23:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:7 — Conformance Checklist"
-line_start: 128637
-line_end: 128658
+line_start: 128359
+line_end: 128380
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -38,8 +38,8 @@ keywords:
 | `CC-E23-4` | For each evaluation or improvement pass asserted as `U.Work`, establish the A.13 basis of the performer at the scale claimed, including the grounds for each contribution attributed to a particular participant, then use A.15.1 to identify the occurrence, time, Method, and containing System independently. The obtaining A.13 assignment remains part of actual-performer admission. Add separate A.2.1 assignment-occurrence and F.6 references when the account expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work intact, subject to the premise-recheck rule in section 4. Then name the evaluation application and result binding or direct result or change relation, plus any separate result episteme. Re-evaluate the changed object before claiming coordinate, status, `Q`, or front-relation change. |
 | `CC-E23-5` | Record what became worse and protected trade-offs. |
 | `CC-E23-6` | Continue only when a scale-qualified expected evaluation-result change and the cost and risk account support another pass. |
-| `CC-E23-7` | Decide a local stop from the achieved aim, protected trade-offs and absence of a worthwhile feasible improvement under §4.3. All-`5`, exceptional or front-reaching results neither require nor suffice for that decision. |
-| `CC-E23-7a` | Do not treat `5`, all-`5`, or `5-defensible` as a repair target. Repair below-floor results first. Exceptional-improvement work proceeds through non-dominated proposal rows that name the expected substantive content change, protected trade-offs, and cost and risk. A no-proposal or stay-at-current-value disposition is admitted only when it names the checked evaluation evidence basis, using `LoopEvaluationEvidenceBasis@Context` when the conditional structured account is needed, and explains why every plausible content improvement is dominated, unavailable, or outside the declared scope. Reject changes that add guards, relation catalogues, evidence theatre, or quality proof while reducing use, affordability, locality, or ecology. |
+| `CC-E23-7` | State which aims the object meets, what the stopping decision rests on (§4.3) and how any unmet requirement affects use. A score or position on the front alone cannot settle this. |
+| `CC-E23-7a` | Do not treat `5`, all-`5`, or `5-defensible` as a repair target. Repair below-floor results first. Exceptional-improvement work proceeds through non-dominated proposal rows that name the expected substantive content change, protected trade-offs, and cost and risk. In a search for further worthwhile improvement, a no-proposal or stay-at-current-value conclusion is admitted only when it names the checked evaluation evidence basis, using `LoopEvaluationEvidenceBasis@Context` when the conditional structured account is needed, and explains the limits of the search and why the examined improvements are dominated, unavailable, too costly or risky, or outside the declared scope. Reject changes that add guards, relation catalogues, evidence theatre, or quality proof while reducing use, affordability, locality, or ecology. |
 | `CC-E23-8` | When a neighboring claim appears during a loop, name the live claim and its subject pattern before continuing. That subject pattern still governs the claim when its object version becomes the object under improvement. E.23 organizes the improvement; it does not acquire the subject pattern's authority. |
 | `CC-E23-8a` | For a precision-restoration defect, apply F.19 as guidance and open a subject pattern only for unresolved FPF-specific meaning; claim Method or MethodDescription only after A.3.1 and A.3.2 admit it. Apply `CC-E23-4` only when actual repair Work is asserted. Consume E.21's compact `PrecisionRestorationProfile` when that evaluation is active. Require one bounded `KindRestorationCheck` when the changed expression can alter the object, kind, relation, slot or use position, claim kind, admissible use, or scope; otherwise F.19's local revalidation completes the ordinary repair. |
 | `CC-E23-9` | Apply F.19 to wording introduced or repaired by the loop; use E.10 cues and a subject pattern only for an unresolved FPF-specific name, kind, claim or use. |

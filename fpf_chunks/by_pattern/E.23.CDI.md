@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CDI.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
-line_start: 128750
-line_end: 129046
+line_start: 128472
+line_end: 128768
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -39,7 +39,7 @@ Use this pattern when one named System must become more capable of performing a 
 
 `Current:` name the holder, the named Work family, operating envelope, measures and evidence for the baseline, what is known about the limit on performance, and how long that account remains current.
 
-`Target:` name the desired measures or success predicate, representative Work that will test them, intervention and any provider, and trade-offs that must remain protected. In both accounts, use only values that can change the development decision. If the holder or Work family cannot be named, stop before choosing training, tooling, or another intervention.
+`Target:` specify the required capability, its measures or success predicate, representative Work and protected trade-offs. If an intervention is prescribed, record it and any provider. Otherwise choose it after diagnosing the gap. If the holder or Work family is unknown, resolve that first.
 
 **What goes wrong if missed.** Attendance, an exercise score, a certificate, a published description, or successful provider Work can be mistaken for changed capability. A development programme can then optimize visible activity while the holder still cannot perform the target Work under its real conditions.
 
@@ -149,7 +149,7 @@ To secure **one particular rule**, show what fits it and rules out each preferre
 * Does a rule preferred to $h$ fit all of $E_h$ too? It will still beat $h$ on any part of that collection.
 * Otherwise keep in $K$ at least one demonstration outside $E_h$. It defeats $h$ in every lesson. Without one, $E_h$ itself is an allowed lesson in which $h$ can win.
 
-These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check that participants can actually use the lesson with the time and means they have.
+These conditions suffice and each is necessary. For a common lesson collect the exclusions for all intended learners. One demonstration can meet several. Start with the collection and drop each demonstration in turn if all exclusions still hold. This leaves no dispensable demonstration, though a different selection may be smaller. With tables of fits and preferences, compare at most every ordered pair of rules across the collection. Check time and means for teaching and use. If this selection costs too much, others may still fit.
 
 **What if the lesson must leave the means to teach?** A choice can be sound only with support that passes to the next holder. Suppose a particular need of rule $h$ is met exactly when the selection contains at least one item from a set $G$. An item can include a demonstration, leave a usable record or do both. If only retained for later, it fits every rule now. Let $E_h$ include every item in the collection compatible with $h$. As before, require a rule that fits the full collection. Any selection containing $K$ is possible.
 
@@ -191,7 +191,7 @@ A causal Transformation claim additionally needs an independently identified `A.
 
 ### E.23.CDI:5 - Archetypal Grounding
 
-**Working rule.** Start from what the holder can do now and the desired result. An ensemble that loses coordination at a change of tempo may benefit from the same short joint rehearsal whether the cue comes late or the players respond on different beats. The rehearsal can supply a worthwhile next step under both explanations. To judge a gain in ensemble capability, examine the target performance under the intended support. Completion of an intervention or exercise alone is activity evidence; a transfer claim needs the representative performance and support specified above.
+**Working rule.** Start from what the holder can do and the desired result. At a tempo change, a cue may come late or the players may respond on different beats. Where the ensemble controls both, rehearse the transition together. Give a preparatory cue earlier while keeping the agreed beat for the change. Either cause can remain open while the ensemble tries this response. Assess coordination in the target performance with the intended support.
 
 The compact range table below is a recognition aid: it shows where the Method can be filled differently.
 
@@ -203,11 +203,11 @@ The compact range table below is a recognition aid: it shows where the Method ca
 | Engineering capability | A practitioner, team, builder, or engineering arrangement is the admitted holder. Training, tools, platforms, support, or an organization change may address the limitation. | Protect applicable assurance, configuration, feedback, and delivery conditions; check transfer in representative project or continuing-engineering Work. |
 | Operating capability | An operator, operating team, or operating System is the admitted holder. A changed operating Method, tool, coaching, or provider contribution may address the limitation. | Protect service, resilience, financial, human, and downstream conditions that are current; check transfer in representative cases or operating intervals. |
 
-**Incident-response team.** An incident-response team performs drills successfully but loses coordination during real handovers. The team is independently admitted as the holder System for cross-shift handover Work. Its current baseline covers the present roster, dispatch platform, and staffed incidents: in six representative incidents, three handovers omitted the current owner or next action and median coordination recovery took eleven minutes; that evidence remains current only for the present roster and platform through the next quarterly qualification point.
+**Incident-response team.** An incident-response team performs drills successfully but loses coordination during real handovers. The team is independently admitted as the holder System for cross-shift handover Work. Its current baseline covers the present roster, dispatch platform, and staffed incidents: in six representative incidents, three handovers omitted the current owner or next action and median coordination recovery took eleven minutes. Record separately the median from alert to first response and the standing requirement for uninterrupted incident coverage. All six incidents met that requirement. This evidence remains current only for the present roster and platform through the next quarterly qualification point.
 
-The target is five consecutive comparable incidents with owner, current state, and next action handed over within three minutes, without worsening response time or safety. The project changes rehearsal and handover support.
+For the next five comparable staffed incidents the team requires a handover of owner, current state and next action within three minutes every time. The response-time median may not exceed the baseline median. The same mandatory protection must hold in every incident. The project changes rehearsal and handover support.
 
-The next five comparable staffed incidents each meet the three-minute handover condition. Median response time and recorded safety outcomes meet the protected criteria for that series. This completes the specified five-incident target. To qualify the team for later incidents, establish which roster, platform, duties and operating conditions the series represents, and for how long the conclusion remains current. Attribution of change to the intervention requires its own Work-to-change grounds.
+The next five comparable staffed incidents each meet the three-minute handover condition. The alert-to-first-response median matches that of the six baseline incidents. The incident records confirm the required protection in all five. This completes the specified five-incident target. To qualify the team for later incidents, establish which roster, platform, duties and operating conditions the series represents, and for how long the conclusion remains current. Attribution of change to the intervention requires its own Work-to-change grounds.
 
 **Robotic inspection cell.** One calibrated robotic vision cell is the holder System for inspecting machined impellers under the declared lighting, temperature, part-finish, and software-configuration envelope. On 200 representative parts, the current configuration detects 89 percent of the seeded reportable cracks, raises 9 percent false alerts, and takes 40 seconds per part; the account remains current through the named calibration window.
 
@@ -221,7 +221,7 @@ A time guarantee for later parts can have a different basis. Suppose the entire 
 
 **Acquisition choice — a rhythmic controller.** This example develops the choice in A.2.2:6.5. The controller receives every pulse and a signal at each attack. At each attack it must indicate the hand that alternation on every pulse, including silent pulses, would assign. Could alternation only on attacks give the same answer? Start both rules on the left and place the attacks at pulses 0, 3 and 6 in an eight-pulse cycle. Both give left, right, left. Repeat the cycle. Three attacks reverse the starting hand under attack-wise alternation. Eight pulses restore it under pulse-wise alternation. Observing the next attack distinguishes the two rules. A phase change can also expose the difference.
 
-If the requirement is a controller for this fully specified rule and installing an implementation is allowed, choose direct implementation and check its outputs at the required phase and cycle transitions. This obtains a capable configuration without a learning experiment. Its evidence supports the configured controller, not a human performer's coordination.
+If the controller needs this specified rule and installation is permitted, compare the existing controller with direct implementation. Check the required phase and cycle transitions, response time, protected functions and cost. Where the current controller fails and an affordable implementation meets the requirements, it can supply the capability without a learning experiment. The result concerns the configured controller.
 
 Now change the requirement: the System must learn changing rule families from examples. Installing the one known rule no longer supplies that capability. A fixed sequence of examples that distinguish the relevant rules is a candidate when the distinction set is known. Adaptive selection becomes a candidate when successive observations can change which examples are useful.
 

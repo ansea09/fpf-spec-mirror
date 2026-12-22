@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:10"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__018_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:10 — Conformance Checklist"
-line_start: 113490
-line_end: 113522
+line_start: 113244
+line_end: 113276
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,16 +67,16 @@ keywords:
 
 Selecting a recovery pattern selects guidance. Kind admission, the truth of an exact claim, performed Work, and attribution are established under their direct rules. The checks below apply that shared condition to particular recovery families.
 
-**Relation-use recovery rule.** When wording hides a direct-relation claim, identify the predicate and whether the claim reports, denies, proposes or requires the relation. For a reported occurrence, establish the actual participants under the rule that defines the relation. For a condition or proposal, specify the participants it fixes and leave any open position open. Individuate one `U.Relation` occurrence only when a named receiving use needs to distinguish it. Add a reusable `RelationSignature` and A.6.5 `SlotSpec` values only when reusable typed declaration is current. Add participant designations only inside a current assertion or relation-occurrence-description episteme; the designations do not replace the actual participants.
+**Relation-use recovery rule.** When wording hides a direct-relation claim, identify the predicate and whether the claim reports, denies, proposes or requires the relation. To confirm a reported occurrence, establish the actual participants under its defining rule. For a condition or proposal, specify the participants it fixes and leave any open position open. Individuate one `U.Relation` occurrence only when a named receiving use needs to distinguish it. Add a reusable `RelationSignature` and A.6.5 `SlotSpec` values only when reusable typed declaration is current. Add participant designations only inside a current assertion or relation-occurrence-description episteme; the designations do not replace the actual participants.
 
-A filled project row that states the claim is a claim-bearing episteme. A field, edge, diagram element, or table cell remains a publication form or C.29 representation element unless a defining rule establishes another object and an explicit correspondence. Use an E.24 `onticSlotRelation` only after durable ontic settlement makes that direct relation current. A mathematical tuple or argument position stays representation-side until an explicit correspondence relates it to a declared `SlotSpec`.
+A filled row can express an assertion. Identify its claim-bearing episteme under the applicable rule. A field, edge, diagram element, or table cell remains a publication form or C.29 representation element unless a defining rule establishes another object and an explicit correspondence. Use an E.24 `onticSlotRelation` only after durable ontic settlement makes that direct relation current. A mathematical tuple or argument position stays representation-side until an explicit correspondence relates it to a declared `SlotSpec`.
 
 Using `E.10.ARCH` creates none of those objects; the author returns to the rules that define, constrain, or test them, with the PatternIDs serving only as locators.
 
 | Check | Observable conformance condition |
 | --- | --- |
 | `CC-E10ARCH-1` | `E.10` remains the compact trigger-and-applicability description; the rule content located at `E.10.ARCH` states the shared algorithm and applicability-row architecture. |
-| `CC-E10ARCH-2` | Each applicability row is an authoring/publication construct whose minimum content is recurring wording, exact recovered object, exact claim or use, exact subject assertion, `subjectPatternLocator`, repaired wording, and surviving reader use. Optional declaration, designation, reference, publication, and representation fields appear only when current. A negative boundary appears only when independent local evidence makes the exact rival reading plausible to the intended reader and deleting it changes use. Ordinary engineers are not required to fill the row. |
+| `CC-E10ARCH-2` | The shared row identifies recurring wording, the question it can hide and the rule for resolving it. The applied repair identifies the object, claim and grounds, `subjectPatternLocator`, revised wording and surviving reader use. Optional declaration, designation, reference, publication, and representation fields appear only when current. A negative boundary appears only when independent local evidence makes the exact rival reading plausible to the intended reader and deleting it changes use. Ordinary engineers are not required to fill the row. |
 | `CC-E10ARCH-3` | Direct known cases bypass restoration. The installed-bearing report, C.29 graph edge, reusable `ParticipantSlot`, and source-word `input` cases preserve direct relation, assertion, declaration, actual participant, representation, method/work/transformation/result, and subject-pattern boundaries. |
 | `CC-E10ARCH-4` | A new realization pattern is added only when no existing defining or constraining rule and subject-pattern guidance supply the stable recovery shape without duplicating repair-only doctrine. |
 | `CC-E10ARCH-5` | Each subject description keeps its primary `EntityOfConcern` and first useful move central and retains only thin first-use cues to precision restoration when wording is hidden. A guard about description or publication use appears only under the `F.19` plausible-intended-reader test and stays with the exact rule whose use it changes; it does not become the subject Solution. |

@@ -6,12 +6,12 @@ section_id: "F.7:8"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__009_invariants.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:8 — Invariants"
-line_start: 134391
-line_end: 134402
+line_start: 134117
+line_end: 134128
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -46,6 +46,6 @@ keywords:
 5. **Direction, time stance, and loss.** Asymmetric relations show direction; any design-time, run-time, or other temporal difference that changes the comparison is explicit; every material limitation remains visible.
 6. **No automatic closure.** Relations are not completed pairwise or transitively merely to fill a row.
 7. **No universal row type.** A `senseFamily` label is not required and cannot substitute for an intensional account of what is being compared.
-8. **Parsimony.** Keep only entries and columns that change the current answer.
+8. **Parsimony.** When removing material, check what the remaining entries and columns still establish together.
 9. **Didactic bound.** Split a row when its combined distinctions prevent the intended reader from recovering the comparison. Keep related claims together when their joint reading is needed.
 

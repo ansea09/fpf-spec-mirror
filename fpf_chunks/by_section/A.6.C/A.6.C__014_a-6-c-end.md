@@ -6,12 +6,12 @@ section_id: "A.6.C:End"
 section_title: "A.6.C:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__014_a-6-c-end.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:End — A.6.C:End"
-line_start: 17559
-line_end: 17560
+line_start: 17525
+line_end: 17526
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
   - "separate result and evidence"
   - "speech-act Work"
   - "the visible keyword alone does not establish its object or whether an individual relation obtains"
-  - "use the A.6 A6-AW-* branch. If its object or meaning remains unresolved"
+  - "use the A6-AW-* choices in A.6.B §4.5. If its object or meaning remains unresolved"
 ---
 
 ### A.6.C:End

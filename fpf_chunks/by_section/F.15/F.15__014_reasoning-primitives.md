@@ -6,12 +6,12 @@ section_id: "F.15:12"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__014_reasoning-primitives.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:12 — Reasoning primitives"
-line_start: 137744
-line_end: 137776
+line_start: 137470
+line_end: 137502
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -69,7 +69,7 @@ changedMemberResult(priorRef, laterRef, rscrRef, continuityOrChangeClaim, losses
   = one exact C.2.1 result claim after the rule application and its evidence are recoverable.
 ```
 
-`changedSliceOK(...)` may summarize only exact current changed-member results that pass for the named receiving use; `fail` or `undetermined` leaves the affected use unadmitted.
+`changedSliceOK(...)` requires exact current passing results for every triggered RSCR on each affected member for the named use. A `fail` or `undetermined` leaves the dependent use unadmitted.
 
 Use applicable prior results for unchanged members after a direct contradiction check. Reopen a changed member and the findings that depend on it. If the commission also calls for a fresh run or an independent examination, carry it out on the specified scope and conditions. Identify which earlier inputs were supplied when attributing that examiner's work.
 
@@ -81,7 +81,7 @@ failedRule(ruleRef, subjectClaimRef)
 An F.15 result may report the failed check. Writing another record field neither repairs nor decides the subject claim.
 
 ```text
-bridgeSuitableForUse(bridgeOccurrenceRef, useClaimRef)
+canRelyOnAffirmativeBridgeUseClaim(bridgeOccurrenceRef, useClaimRef)
   only if the Bridge obtains, the separate C.2.1 claim is affirmative for exact <use,direction,rule,tolerance>,
   and current A.10 or B.3 reliance supports that claim for the same use.
 ```

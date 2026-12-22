@@ -6,12 +6,12 @@ section_id: "C.30.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.P/C.30.P__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.P — Clarify Architecture and Structure Wording (Precision Restoration)"
   - "C.30.P:4 — Solution"
-line_start: 78099
-line_end: 78147
+line_start: 77949
+line_end: 77997
 dependencies:
   - "A.10"
   - "A.15"
@@ -105,5 +105,5 @@ Use the note only when the repair must remain inspectable. A local rewrite is en
    - named C.30 subcase -> that subpattern.
 5. **Assign non-architecture claims to their subject patterns.** If the sentence uses architecture wording to carry relation, function or functionality, mathematical-lens, characteristic and scale, quality, evidence, assurance, gate, work, decision, causal-use, release, or method claim, apply the subject pattern for that claim and keep this pattern only for the architecture or structure wording repair.
 6. **Preserve the useful conclusion.** State what the repaired wording supports. Add a blocked interpretation only when a plausible reader could take it here and the distinction changes the conclusion or action.
-7. **Stop C.30.P after assignment.** Stop after the subject pattern or ordinary-prose demotion is named.
+7. **Stop when the reader can use the repaired claim.** If readings still lead to different actions, state what would distinguish them and what remains supported meanwhile. Direct an open question to the method for resolving it.
 

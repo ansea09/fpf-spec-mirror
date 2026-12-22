@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:4"
 section_title: "Quick worked-slice starter"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__005_quick-worked-slice-starter.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:4 — Quick worked-slice starter"
-line_start: 122361
-line_end: 122372
+line_start: 122088
+line_end: 122099
 dependencies:
   - "A.10"
   - "A.15"
@@ -41,7 +41,7 @@ What needs clarifying in this sentence for the reader’s task? Start with the s
 
 | What the reader needs to recover | Possible wording |
 | --- | --- |
-| A designer needs the proposed boundary between accepting a booking and fulfilling it. | “In the proposed design the booking service validates the request. The warehouse handles fulfillment.” |
+| A designer needs the proposed boundary between accepting a booking and fulfilling it. | “In the proposed design the booking system accepts the booking after validation and sends the accepted order to the warehouse for fulfillment.” |
 | An operator needs to know how long after the stop the controller restarted. | “The incident log records the stop at 09:05 and the restart at 09:08, three minutes later.” |
 | A colleague comparing two descriptions needs to know where to find who can release the item. | “The procedure identifies the supervisor who may release the item. The diagram shows the inspection and leaves release authority unspecified.” |
 

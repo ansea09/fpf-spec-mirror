@@ -6,12 +6,12 @@ section_id: "C.39.SA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:5 — Archetypal Grounding"
-line_start: 91654
-line_end: 91661
+line_start: 91435
+line_end: 91442
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -28,5 +28,5 @@ keywords:
 
 A branch manager has to tell a customer how many crates can be issued at one branch today. The cooperative could own the same total with the crates ready at that branch, at another branch, reserved, or on a vehicle. Preserve location, reservations and availability at the promised time. A reliable count of available stock at that branch can suffice. If a transfer will be needed before collection, follow the relevant transfer work and the stock it makes available. Both inquiries concern the same cooperative. Its ownership question and the branch’s issue question select different composition ranges and model distinctions.
 
-**When you teach the choice.** A guide that supplies both counts can show how to use them. If it promises to teach how to design the explanation for the next order, the reader needs the step the author took first. Identify who owns the stock when ownership is asked about, where and when it must be usable when issue is asked about, and who may choose the means. From that commission derive which totals may be combined, which differences the recipient must retain and what grounds would be sufficient. Comparing the questions helps readers see why the boundary moves. For the ownership count, check who owns each crate. For issue, check which crates can be made available at the specified place and time.
+**When you teach the choice.** A guide that supplies both counts can show how to use them. If it promises to teach how to design the explanation for the next order, the reader needs the step the author took first. Identify who owns the stock when ownership is asked about, where and when it must be usable when issue is asked about, and who may choose the means. From that commission derive which totals may be combined, which differences the recipient must retain and what grounds would be sufficient. Comparing the questions helps readers see why the boundary moves. An adequate total can settle either question without identifying a single crate.
 

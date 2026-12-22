@@ -6,12 +6,12 @@ section_id: "E.20:4"
 section_title: "Solution — the Mechanism Introduction Protocol (MIP)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__005_solution-the-mechanism-introduction-protocol-mip.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:4 — Solution — the Mechanism Introduction Protocol (MIP)"
-line_start: 126613
-line_end: 126847
+line_start: 126321
+line_end: 126555
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -50,11 +50,11 @@ MIP governs **how changes are assigned to their governing definitions**, not how
 
 **MIP trigger triage.** Classify the proposed edit before requiring a manifest:
 
-* **MIP not triggered:** currentness, reference, typo or old-label cleanup that changes no mechanism, suite, planned-baseline, wiring, governing-definition, or citeable-token semantics.
-* **Local wording or alias-docking only:** wording clarifies an already-governed mechanism relation, or `F.18` alias docking preserves citeability of an old token without changing what the token denotes.
-* **MIP-run manifest required:** the edit changes mechanism meaning, suite denotation, suite closure, suite conditions, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, or what a citeable token denotes.
+* **MIP not triggered:** currentness, reference, typo or old-label cleanup that changes no mechanism, suite, planned-baseline, wiring, governing-definition, or citeable-token semantics and leaves the public and canonical names unchanged.
+* **Local wording or alias-docking only:** wording clarifies an already-governed mechanism relation, or `F.18` alias docking preserves citeability of an old token without changing its meaning, renaming it or changing the canonical name.
+* **MIP-run manifest required:** the edit changes mechanism meaning, suite denotation, suite closure, suite conditions, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, public or canonical naming, or what a citeable token denotes.
 
-Only the third outcome uses the manifest in `E.20:4.2`. For the first two, name the current governing locus or alias-docking relation when the text will be published. When the only result is no denotation change, the published content should not carry MIP-run vocabulary except as a short non-trigger note.
+Only the third outcome uses the manifest in `E.20:4.2`. For the first two, name the current governing locus or alias-docking relation when the text will be published. For either non-triggering case, the published content should not carry MIP-run vocabulary except as a short non-trigger note.
 
 ##### E.20:4.0.1 - Mint vs reuse
 
@@ -63,7 +63,7 @@ Only the third outcome uses the manifest in `E.20:4.2`. For the first two, name 
 * **MIP-run** — an authoring event that applies this protocol to a change set, captured as a short manifest (recorded as a DRR-linked change record or an equivalent citeable change record).
 
 **Reuses:**
-* A.6.1 `U.Mechanism` epistemes, their `MechanismDefinitionRef` designators, non-mechanism reference-reservation stubs, suite descriptions (`MechSuiteDescription` and specializations), exact A.15.2 `U.WorkPlan` epistemes and their declaration-local A.15.3 planned-filling rows, alias docking (F.18), RSCR triggers (G.Core), and PQG profiles (E.19).
+* A.6.1 `U.Mechanism` epistemes, their `MechanismDefinitionRef` designators, reference-reservation stubs, A.6.7 `MechanismDeclarationRef` member references, suite descriptions (`MechSuiteDescription` and specializations), exact A.15.2 `U.WorkPlan` epistemes and their declaration-local A.15.3 planned-filling rows, alias docking (F.18), RSCR triggers (G.Core), and PQG profiles (E.19).
 
 #### E.20:4.1 - Step 1: Classify the introduction
 
@@ -129,7 +129,7 @@ Conditional manifest fields appear only when the corresponding claim is present:
 When a change introduces a `MechanismDefinitionRef`, create one resolvable target at the subject-pattern locus before another declaration cites it. Distinguish two target states:
 
 1. **Reference-reservation stub.** This is a draft authoring episteme, not `U.Mechanism`. It reserves the designator, names the intended operation-family EntityOfConcern, cites the subject pattern, and lists the missing A.6.1 identity or content needed for introduction. A publication may expose the stub as a candidate. A suite may cite it only in a position designated for candidates; the stub cannot satisfy admitted suite membership, closure, planned-baseline, wiring, gate, reuse, or import claims.
-2. **Introduced mechanism episteme.** `MechanismDefinitionRef` resolves to one A.6.1 `U.Mechanism` episteme with recoverable identity and sufficient content for the receiving use. Only this state can fill a position whose ValueKind is `U.Mechanism`.
+2. **Introduced mechanism episteme.** `MechanismDefinitionRef` resolves to one A.6.1 `U.Mechanism` episteme with recoverable identity and sufficient content for the receiving use. Only this state can fill a position whose ValueKind is `U.Mechanism`. For suite membership use `MechanismDeclarationRef` resolving to this declaration and its explicit or uniquely determined published edition (A.6.7).
 
 A card, table row, file, or register entry may publish either state. Its layout and publication identity do not determine which state obtains.
 
@@ -173,7 +173,7 @@ The shared vocabulary keeps the suite term consistent. Each A.6.1 operation memb
 
 If the introduction changes a suite (`MechSuiteDescription` or specialization):
 
-1. **Membership set semantics (WF‑MS‑1).** `mechanisms` is a set: duplicates are nonconformant and list order carries no semantics.
+1. **Membership set semantics (WF‑MS‑1).** Resolve each `MechanismDeclarationRef` to its selected declaration edition. Count members by what these references designate. Repeating a member under another name still violates set membership. List order carries no semantics.
 2. **Ordering is only in protocols.** Express any order that matters in `suite_protocols`.
 3. **Protocol closure (WF‑MS‑2).** Each `ProtocolStep` resolves to a selected member edition and a declaration-local operation. Alternatives listed as members must meet the suite's membership and edition rules. For a joint use, establish which operations and results must be compatible in the same configuration. Where one supplies another, use A.6.7 to check the handover. One feasible handover establishes a possible route. For a promise to handle every admissible output, determine who can select a branch, when the selection binds and what that participant can then distinguish. The selected branch must work for all outputs still possible on the information available at that point. A single receiving operation may already accept them all. Where branches join, follow their inputs back to the same permitted configuration. Two acceptable results belonging to different orders or editions can pass their local checks and still fail to provide the promised combined result. For a dated delivery check the actual handover. For an agreed risk allowance use its criterion.
 4. **No hidden tails.** Required stages (e.g., normalization/aggregation/Γ‑fold) are explicit protocol steps; do not hide them inside other steps.
@@ -272,6 +272,6 @@ A reviewed MIP-run SHALL be closed as one of:
 1. **Proceed (single change set).**
 2. **Proceed via governing-definition split** (mandatory when semantics were placed under the wrong governing definition; split the change so that each edit is made at its governing definition).
 3. **Proceed via suite variant** (preferred when kernel stability is threatened by adding new required stages).
-4. **Block with explicit missing condition** (the mechanism semantics are insufficient, a reservation stub exists, and a DRR tracks the condition for completing the mechanism declaration).
+4. **Block with explicit missing condition.** State what would resolve it. This includes a missing mechanism declaration (retain the reservation and identify the open decision in the DRR) or unestablished joint feasibility despite complete declarations.
 5. **Reject** (violates invariants such as suite-as-gate, plan-as-enactment, or governing-definition ambiguity).
 

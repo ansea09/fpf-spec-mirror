@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 99360
-line_end: 99399
+line_start: 99142
+line_end: 99181
 dependencies:
   - "A.10"
   - "C.41"
@@ -36,19 +36,19 @@ For the three properties in the description, a proposed check reports only that 
 
 Check lookup separately by using the earlier order to retrieve the item and verifying which item was returned. Now consider the third property in the table. Before using an exit code to settle what happened to the earlier catalogue, establish what that code guarantees about the stored contents.
 
-The team tests its proposed before/after comparison against an altered catalogue and an unchanged one. If it passes both, it has failed the intended discrimination; if it distinguishes them, that supports the comparison for those cases.
+The team expects its comparison to reject an altered catalogue and accept an unchanged one. Agreement with both expectations supports its use for those cases.
 
 Complement that changed-catalogue challenge with a changed-question challenge. Use a constructed fixture whose before and after catalogues are both C. For these fixed facts, “Are the before and after catalogue contents identical?” has the expected answer **Yes**, while “Do the after contents differ from the before contents?” has the expected answer **No**. “Do both snapshots contain the same catalogue content?” preserves the first question and therefore its expected Yes. These answers follow from the fixture before any checker is run.
 
-A checker that returns the same verdict for the opposite conditions misses the question; one that changes the first answer merely because it is reworded is unstable on that case. Passing these contrasts supports only this bounded discrimination.
+An unchanged verdict on opposite conditions or conflicting answers to equivalent questions gives at least one wrong answer. To investigate why, use §4.2.
 
 To examine grouped judging, give a model the same before and after snapshots C, plus a report headed “Import summary”. Before any output, content identity has expected **Yes**, and the presence of that heading has its separate expected **Yes**. Compare the identity verdict when asked alone and when asked alongside the heading question, with the same evidence supplied. The extra question changes neither snapshot nor the identity predicate.
 
 Repeat the contrast with a fixture whose after snapshot changes A17 to 1: identity is then **No** in both arrangements, while the heading answer stays Yes.
 
-If grouping changes either identity verdict, investigate or restrict that arrangement; do not average the two distinct questions into a pass. Combining repeated identity verdicts has to answer to these fixture facts. Where grouped judging preserves the needed distinctions at lower cost, keep it.
+If either arrangement misjudges identity, investigate or restrict its use. A correct verdict about the heading cannot compensate. Compare any combined verdict with the same known facts. Keep the cheaper arrangement when it preserves the judgements needed.
 
-For stored data, an adequate comparison of its values remains the cheaper starting choice.
+For stored values, start with a direct comparison when it gives the required assurance at lower cost.
 
 A reliable record or applicable rollback guarantee can settle the post-state even when it was unobserved. Where neither the observation nor another adequate ground settles this run, report the state as unresolved. Tool failure is not an importer failure or success. Local parser correctness does not settle the encompassing response and catalogue state; C.41.SR connects those contributions.
 

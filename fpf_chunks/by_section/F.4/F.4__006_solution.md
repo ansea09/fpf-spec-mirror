@@ -6,12 +6,12 @@ section_id: "F.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:4 — Solution"
-line_start: 133337
-line_end: 133412
+line_start: 133063
+line_end: 133138
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -87,7 +87,7 @@ These are claims or references in an episteme. They are not `SlotSpec` declarati
 | Conditional neighboring references | Add neighboring references for assignment state, capability, Method, naming, and Bridges only when the receiving use depends on them. |
 | Non-inference boundary | Keep description, classification, assignment and other neighboring claims separate; state an explicit contrast when it prevents a plausible mistake in the current use. |
 
-A recognition description can finish here. If someone must decide whether to admit a candidate to work, use the description to identify the right criterion and test the candidate under it. Select any further questions from the actual admission conditions.
+A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. If either lies outside its scope, return `not-applicable`. With a defined criterion, settle whatever the evidence warrants. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
 
 #### F.4:4.2 - Description versus Neighboring Values
 

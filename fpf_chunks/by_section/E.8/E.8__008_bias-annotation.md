@@ -6,12 +6,12 @@ section_id: "E.8:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__008_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:6 — Bias-Annotation"
-line_start: 108899
-line_end: 108902
+line_start: 108651
+line_end: 108654
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -58,5 +58,5 @@ keywords:
 
 ### E.8:6 - Bias-Annotation
 Lenses: **Gov**, **Arch**, **Onto/Epist**, **Prag**, **Did**. Scope: **Universal** for the authoring conventions in this pattern.
-This guidance biases toward **Did** (readability, narrative flow) and **Arch** (template regularity) by design. Mitigate this bias by giving each reduced section the smallest content-bearing statement that justifies the reduction: a grounding, misuse, boundary, or reduced case. An omission placeholder cannot do that.
+The emphasis on readability and a recurring form can lead an author to move a needed premise to a later lesson or repeat a proof. If the argument works in one case, keep it there. At the choice, state what changes the decision and direct readers to that argument. Check that they can identify which conditions to establish afresh.
 

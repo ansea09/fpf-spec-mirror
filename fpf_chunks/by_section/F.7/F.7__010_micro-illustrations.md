@@ -6,12 +6,12 @@ section_id: "F.7:9"
 section_title: "Micro-illustrations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__010_micro-illustrations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:9 — Micro-illustrations"
-line_start: 134403
-line_end: 134435
+line_start: 134129
+line_end: 134161
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -54,12 +54,12 @@ keywords:
 
 #### F.7:9.2 - (b) Measurement comparison
 
-Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time for completed requests in that hour** to 200 ms. The monitor reports 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. The longer waits could put the mean on either side of 200 ms. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
+Can the service owner use the monitoring report to accept this hour of service? Suppose the agreement limits the **mean response time over a nonempty set of all requests completed in that hour** to 200 ms. The monitor reports exactly 0.18 s as the mean over those same requests, with the same start and stop events. Converting the unit gives 180 ms, so this report supports acceptance on that condition. If 0.18 s is the median instead, the owner can report that at least half the completed requests took at most 180 ms. For a single request the median also gives the mean. With three requests, 180, 180 and 180 ms pass, while replacing the last duration by 300 ms raises the mean to 220 ms without changing the median. For acceptance, use the mean, a bound that settles the threshold, or the durations from which to calculate it.
 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Compare values against a service target | SOSA result claim; ISO 80000 quantity value; ITIL metric value | Exact measurement, scale and unit, and any source-local semantic relations that obtain | Composite ITIL indices may lack unit fidelity | C.16, F.9 when needed, cited observations | Comparable only for the named characteristic, scale conversion, population, and window. |
+| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | 180 ms meets 200 ms. For the three requests the same median allows both verdicts. |
 
 
 

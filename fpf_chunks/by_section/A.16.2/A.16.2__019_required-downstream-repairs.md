@@ -6,12 +6,12 @@ section_id: "A.16.2:20"
 section_title: "Required Downstream Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__019_required-downstream-repairs.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:20 — Required Downstream Repairs"
-line_start: 37479
-line_end: 37489
+line_start: 37426
+line_end: 37436
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,5 +42,5 @@ Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, 
 If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](https://fpf.tools/C.40:4.2.1)).
 
 #### A.16.2:20.3 - Retreat timestamping and witness continuity
-Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.
+Where several revisions exist, the changed publication or accompanying note should identify the earlier publication and retained witnesses. Where timing matters, distinguish when the correction took effect from when the recipient received it. State which obtaining relation, if any, supports episteme continuity. Without that linkage, readers may not know whether two nearby texts are alternative drafts or a retreat sequence.
 

@@ -6,12 +6,12 @@ section_id: "A.12:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:0 — Use This When"
-line_start: 30449
-line_end: 30475
+line_start: 30423
+line_end: 30449
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -59,7 +59,7 @@ Typical moments:
 **Not this pattern when.**
 
 - If the current question is whether a bounded change occurred, use `A.3.4`.
-- If the current question is whether work was performed or succeeded, use `A.15` and `A.15.1`.
+- For performance use `A.15` and `A.15.1`. For success also apply the governing result criterion to the outcome.
 - If the current question is an assignment occurrence, use `A.2.1`; if it is a relation among exact local system-role kinds, use `A.2.7`. For another participation relation, use the pattern that defines that relation.
 - If the current question is evidence independence or source use, use `A.10` and the evidence-use or source-use patterns.
 - If the current question is part-whole admission, use `A.1`, `A.14`, and `C.13`.

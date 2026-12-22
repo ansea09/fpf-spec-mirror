@@ -6,12 +6,12 @@ section_id: "C.25:19"
 section_title: "Gate, Proxy, and Reporting Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__020_gate-proxy-and-reporting-discipline.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:19 — Gate, Proxy, and Reporting Discipline"
-line_start: 69852
-line_end: 69878
+line_start: 69742
+line_end: 69770
 dependencies:
   - "A.15"
   - "A.18"
@@ -46,7 +46,7 @@ When a gate uses a quality family, take its acceptance conditions from the recei
 #### C.25:19.3 - Roll-up caution
 A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
 
-**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. If one reply must meet all conditions, judge all conditions on the designated reply for that request. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
+**How many requests met every condition?** Take the same `N` requests for each of a nonempty set of tests. For a designated reply, apply every test to that reply. With a pass or fail on every test, count failures `fᵢ` per test. **How many successes can we confirm?** For that question instead let `fᵢ` count requests without a confirmed pass on test `i`, including unknowns.
 
 Count each affected request once in the union. Its size lies between the largest count and the sum capped at `N`. In either reading the corresponding number of successes satisfies
 
@@ -56,7 +56,9 @@ With only these totals both ends are attainable. Nest the smaller sets inside th
 
 A minimum at or below the lower bound is met. A minimum above the upper bound is missed. In between, establish the size of the corresponding union. For confirmation include requests lacking confirmation on at least one required test. For actual performance with unresolved outcomes, the lower bound on confirmed successes still holds. For an upper bound subtract from `N` only the largest count of known failures. If neither bound settles the target, try matching the records and resolving the outstanding cases. Missing confirmation alone cannot establish failure.
 
-For example, two stages each missed one of 100 opportunities. Together they meet a target of 98. For 99, find out whether they missed the same request. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
+**Can any one reply qualify?** Check for one usable reply meeting all conditions. A count of requests with a quick reply and a count with a fresh reply bound how often both kinds arrived. Even if both counts equal `N`, quick stale replies and late fresh replies could account for every request. Establish coincidence on the same reply or show why the protocol guarantees it. Count each request with at least one qualifying reply once.
+
+**Return to a designated reply.** Two stages test the same designated reply for each of 100 requests. Each stage fails one reply. At least 98 pass both. For 99, check whether they failed the same reply. A log of stage two covering only requests that passed stage one answers a different question. Count failures along that actual route. If exactly the first-stage successes continue and each gets one pass or fail, subtract both failure counts from the original total because the failures are disjoint.
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 

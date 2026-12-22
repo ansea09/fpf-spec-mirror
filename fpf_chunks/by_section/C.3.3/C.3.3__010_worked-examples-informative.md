@@ -6,12 +6,12 @@ section_id: "C.3.3:9"
 section_title: "Worked Examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__010_worked-examples-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:9 — Worked Examples (informative)"
-line_start: 59579
-line_end: 59602
+line_start: 59517
+line_end: 59540
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -31,7 +31,7 @@ A catalogue editor imports a factory's vehicle classifications. Can a query over
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
-The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
+The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
 
 The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 
@@ -45,5 +45,5 @@ The frontend and gateway use the same request domain, signature-validity conditi
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 
-In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion gives the jurisdictional editions, the age distinction lost and `CL^k=1`. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
+In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion states the jurisdictional editions and the loss. A source pass on the same date establishes the lower bound of 18, leaving ages below and above 21 possible. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
 

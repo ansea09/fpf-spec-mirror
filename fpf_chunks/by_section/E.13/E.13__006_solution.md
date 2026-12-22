@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 117371
-line_end: 117473
+line_start: 117126
+line_end: 117230
 dependencies:
   - "A.10"
   - "A.21"
@@ -110,10 +110,12 @@ Use partial evidence when it already settles the decision. For a course of twelv
 When the proxy has displaced the value, choose one or more of these repairs:
 
 - where the governing rule permits it, change the proxy use from target/gate/incentive to orientation or bounded measure. If a binding requirement must change, propose the amendment under its authority and keep the current requirement in force until that amendment takes effect;
-- add a protected quality or counter-metric that names the value at risk;
+- for each quality at risk, decide when deterioration warrants intervention, what to change and who can act on which evidence.
 - change the work or design where the proxy can improve while the intended value deteriorates, and assess what the change does to that value.
 - split the claim: one measure report, one value claim, one assurance or gate claim if needed;
-- suspend an unsupported claim, or state the consequence and conditions the available grounds already establish.
+- narrow the claim to the consequence supported.
+
+After any such repair, resume reliance when the repaired use is justified within the protected limits. Otherwise suspend that use and say what would reopen it.
 
 ##### E.13:4.5.1 - Can a rule based on these measures respect every required verdict?
 
@@ -129,7 +131,7 @@ Mark the lines that must pass. Follow what those approvals commit the assessors 
 
 Repeat these steps until no new marks appear.
 
-Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. An obligation to pass *some* alternative requires choosing one and following the consequences. Other choices can branch again.
+Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. If *some* proposal must be guaranteed to pass, choose one and mark all its possible lines before propagating. One complete consistent branch suffices for possibility. To prove impossibility exclude every allowed branch.
 
 **When only local improvements apply**, take fixed comparisons on each measure that include equality and are transitive. The following three results use this restriction.
 
@@ -137,7 +139,7 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 **Who needs which measures?** Compare each forbidden joint report with each compulsory one. List the measures where the former falls short or is incomparable. One check can separate the verdicts exactly when it retains a measure from each list. For separate checks on subsets of the same measures, each forbidden report needs **one check** seeing a measure from **every** list for that report. Only then is its local report unmarked there. Another check may stop another report. With equality alone this yields [selection by distinguishable inputs](https://fpf.tools/C.40:4.2.1). If choices affect which reports can occur, [derive the lists again](https://fpf.tools/B.5.RR:4.3.1).
 
-**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. To admit some case where none is prescribed, start from a clear pair that can occur. Without one no case can pass.
+**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. For a possible additional pass add one attainable pair to any required pairs. For a guaranteed pass add all rows and columns the chosen proposal can produce. Check every intersection in the resulting lists before extending them.
 
 **When improvement of the work also binds**, a new approval can force a different report through. Close again under **all** the implications after adding a proposed pass or changing what a check sees. Reject an extension that forces a forbidden case. Compare alternative extensions where the choice is open.
 

@@ -6,12 +6,12 @@ section_id: "E.18.NET:5"
 section_title: "Archetypal Grounding — worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__006_archetypal-grounding-worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:5 — Archetypal Grounding — worked cases"
-line_start: 125538
-line_end: 125655
+line_start: 125246
+line_end: 125363
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -101,10 +101,10 @@ Select the nested network values from those already established inputs:
 
 | Selected network | Direct members | Exact selected cross-member occurrence and ordered endpoint binding | Network use frame |
 |---|---|---|---|
-| `CompilerRealizationNetwork` | `CompilerEditionPreparationTFS`; `BootstrapCompilerBuildTFS` | `CompilerEditionSourceUsedByBootstrapBuild-1`: `CompilerSourceEditionReady` -> `BootstrapCompilerBuildInput` | connect the admitted source edition to the bootstrap-compiler build question |
-| `ApplicationCompilerUseNetwork` | `CompilerRealizationNetwork`; `ApplicationBuildTFS` | `BootstrapCompilerUsedByApplicationBuild-1`: exposed `ExecutableCompilerResult` -> `ApplicationCompilerUsePosition` | connect the admitted compiler to the application-build question |
-| `ReleaseAssuranceNetwork` | `ApplicationCompilerUseNetwork`; `ReleaseAssuranceTFS` | `ApplicationBuildEvaluatedForRelease-1`: exposed `ApplicationBuildResult` -> `ReleaseEvaluationSubject` | connect the application result to the release-assurance question |
-| `DeliveryOperationNetwork` | `ReleaseAssuranceNetwork`; `DeploymentOperationTFS` | `ReleasedApplicationUsedByDeployment-1`: exposed `ReleasedApplicationPosition` -> `DeploymentApplicationInput` | connect the released application to the deployment-and-operation question |
+| `CompilerRealizationNetwork` | `CompilerEditionPreparationTFS`; `BootstrapCompilerBuildTFS` | `CompilerEditionSourceUsedByBootstrapBuild-1`: `CompilerSourceEditionReady` -> `BootstrapCompilerBuildInput` | identify the source edition used for this executable. Stop if the build input cannot be tied to that edition. |
+| `ApplicationCompilerUseNetwork` | `CompilerRealizationNetwork`; `ApplicationBuildTFS` | `BootstrapCompilerUsedByApplicationBuild-1`: exposed `ExecutableCompilerResult` -> `ApplicationCompilerUsePosition` | trace the executable into this application build. Stop at delivery if use is unverified. |
+| `ReleaseAssuranceNetwork` | `ApplicationCompilerUseNetwork`; `ReleaseAssuranceTFS` | `ApplicationBuildEvaluatedForRelease-1`: exposed `ApplicationBuildResult` -> `ReleaseEvaluationSubject` | identify the evaluated application and recover its build tool when checking the evaluation scope. Revisit if the evaluated build changes. |
+| `DeliveryOperationNetwork` | `ReleaseAssuranceNetwork`; `DeploymentOperationTFS` | `ReleasedApplicationUsedByDeployment-1`: exposed `ReleasedApplicationPosition` -> `DeploymentApplicationInput` | trace the deployed build to its release and build tool. Stop at the first unestablished link. |
 
 Each named occurrence is independently established under its project predicate before selection. Each network applies its endpoint-binding and boundary-exposure constraints plus the acyclic direct-member constraint, and each keeps the use frame in its row. The local names select or add nothing by themselves.
 
@@ -118,7 +118,7 @@ The same joint-selection question recurs for a builder system: select the TFS in
 
 Shared identity creates no edge; use obtaining production, inception, participation, application, use, or other relation occurrences and their endpoint bindings.
 
-The bootstrap compiler result is exposed from the outer network through one finite member path:
+For this trace `CompilerRealizationNetwork` exposes `ExecutableCompilerResult` to identify the compiler used in the application build. `ApplicationCompilerUseNetwork` exposes that position for the evaluation’s build history and `ReleaseAssuranceNetwork` for tracing the deployed build. These exposures allow `DeliveryOperationNetwork` to locate the executable along one finite member path. To establish the history, also trace the links inside each member. Was the deployed release the evaluated build or an established transformation of it? Which build run produced that result, which compiler ran and which bootstrap build produced it? If the service evaluated X but released Y, the boundary links alone can leave this history open.
 
 ```text
 ExposedFlowPositionRef:

@@ -6,12 +6,12 @@ section_id: "F.9.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:5 — Archetypal Grounding"
-line_start: 135757
-line_end: 135788
+line_start: 135483
+line_end: 135514
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -42,11 +42,11 @@ See the `localRename` row in [F.9.1:4.3](https://fpf.tools/F.9.1:4.3).
 
 #### F.9.1:5.2 - Operational reading of a control cue
 
-An F.9 `Partial-overlap` Bridge obtains between one exact operator-alarm sense and one broader control-cue sense. A separate affirmative bounded-use claim says that this Bridge is suitable for using the alarm term in one training explanation, in the alarm-to-control direction, under a rule that preserves the response trigger but not the complete control model, with zero tolerance for treating the term as implementation authority.
+In the training exercise consider signals received by one operator. One alarm triggers a response, another is only logged. A manual cue triggers a response without an alarm. Under the definitions in use these establish `Partial-overlap` between alarms and response cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A stance note may now say: “For this training explanation, read the alarm term as operationalizing the response-trigger part of the control cue; do not read it as the complete control model or as permission to change the controller.” The stance is `operationalizes`.
+A trainer who has seen learners treat every alarm as a command could add, “This alarm calls for the response. The logged alarm does not.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 

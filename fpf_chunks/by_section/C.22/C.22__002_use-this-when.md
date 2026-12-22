@@ -6,12 +6,12 @@ section_id: "C.22:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:0 — Use This When"
-line_start: 67069
-line_end: 67080
+line_start: 66959
+line_end: 66970
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -34,7 +34,7 @@ keywords:
 
 Use this pattern when one stabilized problem-side episteme must be related to a selector-facing `TaskSignature` for eligibility, acceptance, or policy-governed selection. Typical cases include solver choice, method-family eligibility, QD archive selection, open-ended generator selection, or specialization claims that need a declared task family or work target.
 
-The working moment often sounds like this: "We are about to compare possible ways of doing, but which facts about this problem make a method family eligible, comparable, or unacceptable for this use?" Construct the smallest A.6.0 TaskSignature that a later selector can consume without selecting a method in advance, then assign it to the exact problem-side episteme and receiving use.
+Which facts about this problem could change the eligibility, acceptance or comparison of methods? Build a sufficient A.6.0 TaskSignature without selecting a method in advance. Remove redundant positions (§5.2) and assign the declaration to the problem-side episteme for this use.
 
 If problem framing remains contested or stale, use `C.22.2`. If a sufficient signature and assignment already exist and the current question is selection, use `G.5`. If a method is selected and dated enactment is being prepared, use `A.15.2`.
 

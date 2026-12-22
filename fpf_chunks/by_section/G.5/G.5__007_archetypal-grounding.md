@@ -6,12 +6,12 @@ section_id: "G.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:5 — Archetypal Grounding"
-line_start: 144324
-line_end: 144355
+line_start: 144059
+line_end: 144090
 dependencies:
   - "C.11"
   - "C.18"
@@ -61,14 +61,14 @@ The selector-bearing **System** selects among rival families under the declared 
 
 **When the surviving alternatives have no justified ranking.**
 A `CG-Frame` includes multiple decision-theoretic families with different admissibility assumptions. Evidence for some CHR traits is incomplete.
-The selector-bearing System registers the families (S1), then runs `Select` (S3) on a pinned `TaskSignatureRef`. Eligibility is tri-state; missing minimal-evidence pins require abstention for some families. Among remaining candidates, only a partial order is admissible, so the selector emits one `Shortlist` with explicit `basisPins` instead of inventing one scalar winner. No shadow acceptance logic appears in the selector; it consumes pinned acceptance and admissibility records.
+S1 supplies the registered families. The triage prescribed for this `TaskSignatureRef` admits only families meeting the stated evidence conditions. The comparisons establish which eligible alternatives are non-dominated. S3 returns them in an unordered `Shortlist` with its `basisPins`. Keep the actual comparisons. If the commission requires comparison of every family, the evidence gap can instead block selection.
 
 **When a recipient needs and can justify a ranking.**
 A bounded-specialization comparison keeps two method families live under a pinned admissible comparator that orders them, and downstream handoff needs that ordering.
-Declare one `RankedShortlist` with that ordering and comparator among its basis pins, `ShortlistId` when public identity is needed, and handoff-facing `nextUse`. If no admissible comparator supplies an order, retain an unordered `Shortlist`; the request for a ranked handoff does not establish one.
+Declare one `RankedShortlist` with that ordering and comparator among its basis pins, `ShortlistId` when public identity is needed, and handoff-facing `nextUse`. If no admissible comparator supplies an order, keep the unordered `Shortlist` for any permitted use and report the ranked handoff as blocked.
 
 **When the selection cannot proceed.**
-In this frame, one admissibility gate and one minimal-evidence gate fail at the same time.
+Here one admissibility gate and one minimal-evidence gate for the selection as a whole fail together.
 The failed gates block selection. Report the blocking pins and the next downstream-use boundary. Abstain, or escalate when a further inquiry or action is justified. An unexplained empty shortlist would hide the difference between this stop and an admitted selection that returned an empty set under its criteria.
 
 **When the task needs all the named editions together.**
@@ -76,7 +76,7 @@ A training cohort needs `FPF@C`, `Domain@D`, and `Local@L` together. The edition
 
 **When additional evidence conditions determine a Method’s eligibility.**
 
-Keep the exact admitted Methods, row editions, and grouping basis from §0.5. In a gated variant, the matching G.4 task map makes `AC_InputConditionGate-E1` from G.4 §5 applicable to `ThresholdTrendReviewMethod-E2`. Consume that clause's value and threshold rather than define either in G.5. For the two-condition case there, the returned `fail` excludes that row from the assurance-gated set. Replacing its joint probability with minimum would wrongly retain it. An otherwise admissible row stays in the set under its own declared eligibility basis; if none survives, return the existing abstain or escalation outcome.
+Keep the exact admitted Methods, row editions, and grouping basis from §0.5. In a gated variant, the matching G.4 task map makes `AC_InputConditionGate-E1` from G.4 §5 applicable to `ThresholdTrendReviewMethod-E2`. Consume that clause's value and threshold rather than define either in G.5. For the two-condition case there, the returned `fail` excludes that row from the assurance-gated set. Replacing its joint probability with minimum would wrongly retain it. Suppose triage keeps all rows with positive eligibility findings and requires at least one. Retain any others that qualify. If none do, report the stop as in §4.4b.
 
 If the dependence model is missing, use the clause's `unknown` branch rather than pass by a high F. In the ordinary, non-assurance question of §0.5, both grounded rows still form the unordered `Shortlist`. A formal proof, a limited complementary study, and an overlapping contrary result can remain separate support with their limitations; neither weak additional evidence nor the absence of an unjustified common score automatically removes a Method. A defeated necessary premise still changes the eligibility that actually relies on it.
 

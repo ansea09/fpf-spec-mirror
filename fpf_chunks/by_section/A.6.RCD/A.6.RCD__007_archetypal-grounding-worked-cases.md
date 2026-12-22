@@ -6,12 +6,12 @@ section_id: "A.6.RCD:5"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__007_archetypal-grounding-worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:5 — Archetypal Grounding — Worked Cases"
-line_start: 23850
-line_end: 23913
+line_start: 23816
+line_end: 23879
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -71,9 +71,9 @@ No production or entity-inception claim is current because `Housing_42` already 
 
 **Base and derivation.** Name the direct edge-relation kinds, direction, structure parameter, source and target parameters, path or closure rule, zero-length and cycle policies, applicability, and edge-definition editions. A one-off answer is a local compound claim. Repeated queries only about `SupplyNetwork_North_2026` may use a subject-bounded compound-law episteme whose `EntityOfConcern` is that structure and whose reuse boundary excludes other structures. When the same parameterized rule is reused across independently identified structures, publish `DirectedReachabilityPredicate_v1` as a predicate-definition episteme whose `EntityOfConcern` is that reusable definition. If its claim graph supplies A.6.0's subject and value range, Vocabulary, Laws, and Applicability, it may independently satisfy ordinary `U.Signature` membership without becoming a `RelationSignature`.
 
-**Positive case.** A path exists whose every edge is an obtaining occurrence of the admitted base relation under the selected structure and closure rule.
+**Positive case.** Follow current directed links from `Supplier_A`. A path of obtaining edges to `Plant_B` under the stated path rule establishes reachability.
 
-**Discriminating failure.** A graph representation contains a visual or stored path, but one edge points in the wrong direction, denotes a different base relation, or belongs to a superseded structure edition. Representation connectivity therefore does not satisfy the reachability predicate.
+**Discriminating failure.** A reversed, ineligible or superseded edge can defeat a displayed path. To exclude reachability under ordinary directed closure, exhibit a set containing `Supplier_A`, closed under every eligible outgoing link and excluding `Plant_B`. No path can leave that set. Check any further path conditions separately.
 
 **Disposition and stop.** The one-off query stops at disposition 2. Repeated use confined to one structure stops at disposition 3's subject-bounded branch. Cross-structure reuse stops at disposition 3's reusable predicate-definition branch and may add ordinary A.6.0 `U.Signature` membership. If a subject practice later needs reachability occurrences with action-facing identity, recurrence, continuation, or participation in another relation, the A.6.RCD application records a derived reachability-kind candidate plus a proposed direct subject settlement; apply the E.24 and E.24.UK admission tests and the A.11 parsimony test when current. Create a `RelationSignature` only for an admitted relation kind. Path identity, query-result-row identity, predicate-definition identity, subject-structure identity, and relation-occurrence identity are not interchangeable.
 
@@ -93,5 +93,5 @@ No F.9 Bridge is needed for this case as stated: the two result epistemes enter 
 
 #### A.6.RCD:5.5 - Primitive-candidate stop test
 
-A subject practice proposes a primitive relation because all accepted bases preserve co-occurrence and shared participants but lose one independently used subject distinction. The candidate advances only when the subject can name that lost distinction, show a positive and discriminating case, state its own obtaining and recurrence laws, distinguish repeated occurrences, and identify independent receiving uses. If any item is missing, the result is a local claim, reusable predicate definition, or blocker. This is disposition 4's positive test, not a license to mint a placeholder relation.
+A practice proposes a primitive relation. If the accepted constructions use only co-occurrence and shared participants, hold both fixed. Does a change in a further fact alter the required decision? Establish that both situations are admissible and give grounds for the different decisions. This rules out those constructions (§4.1 step 7). Still apply the other tests for disposition 4.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 67522
-line_end: 67718
+line_start: 67412
+line_end: 67608
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -100,7 +100,7 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**What choice has to return?** Suppose a restriction is lifted. If any satisfactory answer will do, try the old generator first. You can test whether the successor notices that the old method suffices. To force a change, find a permitted task on which every answer it can produce fails. Give the reason each fails. An unsuccessful search alone leaves that question open.
+**What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To require redesign, vary a demand within the family and show why it defeats every answer the old generator can supply with the means and time available. An unsuccessful search alone leaves that open.
 
 If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
 
@@ -152,7 +152,7 @@ Suppose each test needs its own fixture. Knowing the pair, a supplier always man
 
 Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-**What if a request allows more than two tests?** Keep one strict ranking. Each request takes its highest test. To maximise the number of distinct winners, build the ranking lowest first. Rank a starting set in any order, then repeatedly rank the sole unranked test of any request. It wins that request. If we finish, only starting tests can go unchosen. Conversely, start with all nonwinners of any ranking. Add the winners lowest first, each via a request it wins. The maximum is therefore the number of tests minus the smallest sufficient starting size.
+**What if a request offers more than two possible tests for the one permitted trial?** Keep one strict ranking. Each request takes its highest test. To maximise the number of distinct winners, build the ranking lowest first. Rank a starting set in any order, then repeatedly rank the sole unranked test of any request. It wins that request. If we finish, only starting tests can go unchosen. Conversely, start with all nonwinners of any ranking. Add the winners lowest first, each via a request it wins. The maximum is therefore the number of tests minus the smallest sufficient starting size.
 
 Try an empty start. When stuck, some remaining test must join the start. Try each in turn. Drop starts as large as the smallest success so far. On a finite table this can take exponential work. If interrupted, count winners in any completed ranking for a lower bound. For an upper bound cover all permitted choices with as few rows and columns as possible ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). Any cover gives an upper bound.
 

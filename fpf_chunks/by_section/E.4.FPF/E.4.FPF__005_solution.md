@@ -6,12 +6,12 @@ section_id: "E.4.FPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:4 — Solution"
-line_start: 104281
-line_end: 104453
+line_start: 104063
+line_end: 104235
 dependencies:
   - "C.33"
   - "C.34"
@@ -141,9 +141,9 @@ FPFEditionRebuildabilityRecord:
   selectedFirstPrinciplesSolutionMoveRefs: <reusable solution moves, consequences, and repair routes rendered by the edition>
   selectedPublicationUnitRefs: <selected FPF content-unit refs, for example: public opening | standalone Readme | Architectural Reference | ToC | pattern-body collection | card set>
   selectedPublicationFormRefs: <exact reusable formation or arrangement rules selected for named uses>
-  selectedPublicationExpressionRefs: <independently identified expressions of the selected edition for those uses, with any selected-form conformance>
-  selectedPublicationCarrierRefs: <U.EntityRefs to independently identified carriers whose actual states or realizations yield the selected public expressions, for example: all-in-one Markdown file | PDF volume | website snapshot | split-file bundle>
-  selectedAccessCarrierRefs: <U.EntityRefs to independently identified carriers whose actual states or realizations yield access-facing expressions, for example: skill-pack bundle | retrieval-index file | response document>
+  selectedPublicationExpressionRefs: <intended expressions by use, actual refs and any selected-form conformance once verified>
+  selectedPublicationCarrierRefs: <planned publication outputs, then verified U.EntityRefs for the carriers that yield those expressions>
+  selectedAccessCarrierRefs: <planned access outputs, then verified U.EntityRefs for such carriers as an index file, returned document or skill-pack bundle>
   selectedAccessRouteRefs: <identified services or routes, for example: MCP service | retrieval route | search function | assistant integration>
   relationAndEditionRefs: <direct relation and edition assertions, including edition pins and dependency boundaries; E.4.PFR rows only for a named maintenance consumer>
   firstEntryAndProjectionRefs: <E.11.PFP, E.11, E.17, Readme, Architectural Reference, ToC, and other contribution or projection loci>
@@ -171,19 +171,19 @@ For assembly or republication, use the steps below to produce the edition and it
    Apply `E.11`'s use test before assigning card form, and use the current FPF declaration above for every selected key and form plus the English compactness measure and two limits. Add another public cue only when a named reader decision or action needs it.
 
    For the established all-in-one FPF carrier, add Readme through the same non-pattern table grammar already used for Architectural Reference, preserve the compact pre-ToC shape, and keep the exact line-position and native-ToC assertions in the builder regression. Keep FPF-specific source selection, body order, and assembly here; the carrier and form remain separate from the FPF edition.
-5. Readme, Architectural Reference, ToC, the public opening, cards, and the pattern collection are publication units. Reusable rules for arranging them supply the publication form. Identify the particular expression of the selected edition that follows those rules.
+5. Readme, Architectural Reference, ToC, the public opening, cards, and the pattern collection are publication units. Reusable rules for arranging them supply the publication form. Specify the intended expression for each use.
 
-   Name the physical or digital carrier—for example, a managed Markdown file, site snapshot, PDF volume, split-file bundle, skill-pack bundle, index file, or response document—under its own domain identity rule and establish that its actual state or realization yields that expression.
+   Identify the planned carrier, such as a managed Markdown file, site snapshot, PDF volume or split-file bundle. When inspecting an existing edition, identify the carrier under its own domain rule and establish which expression its actual state yields. For a new build do this in step 9.
 
    Record an MCP service, retrieval route, search function, or assistant integration as an access route. Name any returned carrier separately. Record these units, expressions, forms, carriers, and routes as distinct subjects and relations for the `FirstPrinciplesFrameworkEdition`.
 6. State relation, dependency, edition, deprecation, supersession, publication, and access claims directly. Open an `E.4.PFR` row only for a named maintenance consumer.
 7. DPFs and local practice frameworks may depend on FPF Core. Incorporate an accepted transdisciplinary contribution through a deliberate Core amendment before Core uses it. The amended Core supplies that contribution without depending on the DPF or local framework.
-8. Complete the `FPFEditionRebuildabilityRecord` with exact selected source, publication-unit, publication-expression, publication-form, presentation-carrier, access-route, relation, practical-entry declaration, currentness, and refresh references. Use that one declaration of keys and card assignments for Readme assembly and its checks. Do not add a competing manifest or duplicate the rebuildability account.
-9. Assemble the all-in-one edition candidate from the exact predecessor, the selected edition record, the matching `FPFEditionRebuildabilityRecord`, and every selected complete pattern source. Give each replacement or insertion an explicit boundary. Derive the logical index and pattern bodies from the same selection, verify one index row per selected PatternID, report which source supplied each assembled unit, and verify that every unselected predecessor span is unchanged.
+8. Start the `FPFEditionRebuildabilityRecord` with exact references for the required inputs and plans for the outputs. Leave references to actual results open until step 9. Use that one declaration of keys and card assignments for Readme assembly and its checks. Do not add a competing manifest or duplicate the rebuildability account.
+9. Assemble the all-in-one edition candidate from the exact predecessor, the selected edition record, the matching `FPFEditionRebuildabilityRecord`, and every selected source, including the complete pattern bodies and changed opening or Readme. Give each replacement or insertion an explicit boundary. Derive the logical index and pattern bodies from the same selection, verify one index row per selected PatternID, report which source supplied each assembled unit, and verify that every unselected predecessor span is unchanged.
 
-   A missing or duplicate record, unresolved ref, index/body mismatch, ambiguous boundary, source mismatch, or changed unselected span stops construction.
+   A missing or duplicate record, unresolved required input ref, index/body mismatch, ambiguous boundary, source mismatch, or changed unselected span stops construction.
 
-   The construction result reports the assembled candidate and source correspondence. Acceptance and publication require their separate decisions and relations. Keep repository paths, commands, helper options, template names, and insertion syntax in maintainer documentation or the selected tool's help.
+   Recover the actual expression from each carrier and compare it with the selected content. Complete the same record with the actual expressions and carriers. Report the assembled candidate and source correspondence. Acceptance and publication require their separate decisions and relations. Keep repository paths, commands, helper options, template names, and insertion syntax in maintainer documentation or the selected tool's help.
 10. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
 
     For whole-FPF adequacy, use `E.2.DA` over the scoped FPF object and declared use. Use `E.21` for individual pattern bodies, `E.9.DA` for a DRR, and `E.4.DPF.DA` only for DPF or local-framework packages.

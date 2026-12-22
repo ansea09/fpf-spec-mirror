@@ -6,12 +6,12 @@ section_id: "A.2.9:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__005_problem.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:2 — Problem"
-line_start: 9723
-line_end: 9734
+line_start: 9702
+line_end: 9713
 dependencies:
   - "A.10"
   - "A.13"
@@ -53,5 +53,5 @@ How can FPF represent communicative enactments so that:
 4. **When a judgement relies on the act, it must be auditable.** Identify the occurrence in its record and cite an applicable utterance description, evidence carrier or separately governed evidence relation (SA‑C4).
 5. **Institutional effects are linkable:** the act can institute or update commitments, system-role assignments, statuses, and other exact relations by reference only after each effect's direct obtaining conditions hold.
 6. **Ambiguity is handled pragmatically:** the model supports multi-function and multi-party communication without requiring full linguistic pragmatics.
-7. **Receiving use stays affordable:** a practitioner can name who should understand or do what, judge the available evidence, and repair the smallest blocker or stop without first constructing a complete occurrence record.
+7. **Receiving use stays affordable:** a practitioner can name who should understand or do what, judge the available evidence, and address the obstacles together or stop without first constructing a complete occurrence record.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.DC.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
-line_start: 96682
-line_end: 96936
+line_start: 96464
+line_end: 96718
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -118,7 +118,7 @@ When making a finite contribution comparison, use [C.11.CRC](https://github.com/
 
 Keep four coordinate families visible: useful results; consumed resources; consequences for affected Systems and the distribution of gains and burdens; and protected conditions. Retain each characteristic's scale and polarity. Do not hide one family in another or average incompatible scales.
 
-For a Pareto-improvement claim, no coordinate in the declared complete set may worsen and at least one must improve under that same basis. Otherwise state only the supported relation, such as beneficial under a stated value judgement, harmful, dominated, non-dominated, or indeterminate. A direction with a possible gain and an unresolved protected condition is not thereby a Pareto improvement or a selected option.
+For a Pareto-improvement claim, establish that the change is at least as good on every required coordinate and better on at least one ([C.40.OC §4.4](https://fpf.tools/C.40.OC:4.4)). Otherwise state only the supported relation, such as beneficial under a stated value judgement, harmful, dominated, non-dominated, or indeterminate. A direction with a possible gain and an unresolved protected condition is not thereby a Pareto improvement or a selected option.
 
 If reachability or another necessary premise is missing, give the conditional configuration and comparison question to `C.40.JF`; do not manufacture a complete comparison. A numerical or analytical result from elsewhere remains limited to the configuration and use its supplying practice qualified.
 
@@ -186,7 +186,7 @@ This constructed example stipulates a service unit's manual qualification arrang
 
 The finite change is adding and maintaining the index, not merely subtracting twenty minutes. Discarding the index could reverse its future use but would not recover spent setup time. A later model-assisted retrieval candidate would start from whichever configuration is then assumed, including its index-maintenance burden; it cannot reuse today's `S0` silently.
 
-The return is a conditional configuration and two decisive questions: can the access owner qualify the proposed custody/use, and can the unit supply setup, verification, and maintenance without violating protected continuing Work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
+Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 
 #### C.40.DC:5.3 - The AI subject is the arrangement being changed
 
@@ -220,7 +220,7 @@ A conforming direction/support account:
 6. **MUST** preserve result, resource, affected-System/distributional, and protected coordinate families for finite comparison, with each coordinate's declared scale and polarity under a common comparison basis.
 7. **MUST** state transition burden, reversibility, and supported or conditional option effects; a later compared step must use its own starting configuration.
 8. **MUST** keep unknown support and ruled-out support different and return the missing owner-qualified result before asserting realizability or joint reachability.
-9. **MUST NOT** claim Pareto improvement when any coordinate in the complete set worsens or its necessary qualification is absent.
+9. **MUST** show that the change is at least as good on every required coordinate and better on at least one before claiming a Pareto improvement.
 10. **MUST** distinguish a direction or path from a recommendation, choice, programme, Guide, performed Work, or observed effect.
 11. **SHOULD** retain a baseline, smaller repair, or no-change alternative when it answers the inquiry, and stop when the next missing result belongs elsewhere.
 

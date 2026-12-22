@@ -6,12 +6,12 @@ section_id: "C.16.MR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:7 — Conformance Checklist"
-line_start: 62896
-line_end: 62906
+line_start: 62792
+line_end: 62802
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -29,7 +29,7 @@ keywords:
 - **CC-C16.MR-2 - Indication production.** The procedure's consequential interactions and transformations have relations with recoverable meanings.
 - **CC-C16.MR-3 - Shared values.** Composed relations agree on units, stages and shared quantities.
 - **CC-C16.MR-4 - Influences.** Consequential effects enter where they act; unknown effects retain their relevant uncertainty.
-- **CC-C16.MR-5 - First result.** A case supplies a sought value, compatible set, conditional result or missing contribution.
+- **CC-C16.MR-5 - First result.** The relation yields a value, compatible set, conditional result or a specific gap for the requested measurement.
 - **CC-C16.MR-6 - Interpretation.** A statistical expectation, sample estimate and obtained measurement retain the qualifications needed by the use.
 - **CC-C16.MR-7 - Useful return.** Further work addresses a distinction that can change the receiving result.
 - **CC-C16.MR-8 - Changed conditions.** The construction identifies which relation must be reconsidered when the procedure, range or target changes.

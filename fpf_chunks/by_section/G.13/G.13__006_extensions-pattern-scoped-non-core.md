@@ -6,12 +6,12 @@ section_id: "G.13:5"
 section_title: "Extensions (pattern‑scoped; non‑core)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__006_extensions-pattern-scoped-non-core.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:5 — Extensions (pattern‑scoped; non‑core)"
-line_start: 147742
-line_end: 147811
+line_start: 147473
+line_end: 147542
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"
@@ -98,14 +99,14 @@ Use `GPatternExtension` blocks with stable **PatternScopeId**s for provider- and
 - **PatternScopeId:** `G.13:Ext.EntityResolutionAndAliasDocking`
 - **GPatternExtensionId:** `EntityResolutionAndAliasDocking`
 - **GPatternExtensionKind:** `InteropSpecific`
-- **GoverningPatternId:** `G.13` (mapping interface), `F.17` (public naming); the selected entity-resolution method governs the identity judgement.
-- **Uses:** `{F.17, E.10}`
+- **GoverningPatternId:** `G.13` (mapping interface), `F.18` (naming), `F.17` (UTS); the selected entity-resolution method governs the identity judgement.
+- **Uses:** `{F.17, F.18, E.10}`
 - **⊑/⊑⁺:** `∅`
 
 **RequiredPins/EditionPins/PolicyPins (minimum):**
 
 * `UTSRowId[]` *(for externally‑sourced entities that become publicly citable)*
-* `ExternalIdAliasSetId?` *(labels only; canonical ids remain UTS ids)*
+* `ExternalIdAliasSetId?` *(keep the provider’s identifiers in their namespace and cite the F.17 rows for FPF public names)*
 * `TokenizationPolicyId?`
 
 **RSCRTriggerSetIds / RSCRTriggerKindIds:** `∅` *(covered by `G.13:4.1`)*

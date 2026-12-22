@@ -6,12 +6,12 @@ section_id: "E.18.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:1 — Problem frame"
-line_start: 123738
-line_end: 123780
+line_start: 123453
+line_end: 123495
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -56,7 +56,7 @@ keywords:
 
 Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Ask which accepted distinction should shape the next question, which relation and participants that question asserts, and what result or stop is needed before the next action.
 
-Method selection, planning, dated work, actual change, result interpretation, and return remain separate continuations. For each current question, apply the pattern that answers it and carry the result it returns or the reason work on that question must stop.
+Distinguish method selection, planning, dated work, actual change and interpretation. For each question carry the supported answer or what leaves it open. Where answers must work together, show why they support the same decision.
 
 Distinguish the accepted ProblemCard, the subjects of the questions answered by the cited patterns, and the materials that describe those claims. The **accepted ProblemCard** is the `EntityOfConcern` of a materialized P2W note. The note is identified under `C.2.1` by its ClaimGraph, the accepted card, and its effective reference scheme; its ClaimGraph names the receiving use and designates a separately identified viewpoint or model-use structure only when the claim uses that object and its organization changes how the receiving claim is interpreted.
 
@@ -64,7 +64,7 @@ Each cited PatternID locates the Solution passage needed for the question about 
 
 The **compact note, diagram, plan, trace, and publication** are epistemes or publication-side values that describe, constrain, or make those claims inspectable. Later method enactment or dated work can change or preserve a subject EntityOfConcern; improving a P2W note or completing its fields does not establish that subject change, work occurrence, evidence, acceptance, or result.
 
-**When P2W helps.** Use P2W only when keeping the accepted distinction changes which relation you assert, what result you write, or whether you continue, split, stop, or return. If the relation and result are already settled and another P2W note would add nothing to the decision, apply the pattern whose Solution answers the current question.
+**When P2W helps.** Use P2W only when keeping the accepted distinction changes which relation you assert, what result you write, or whether you continue, split, stop, or return. If the relation and result are already settled and another P2W note would add nothing to the decision, use the supported answer directly.
 
 E.11.PUA can begin with one practical question and a selected pattern. Obtain what its `Solution` can supply and use it to answer that question. An answer sufficient for the entire request can finish without a `ProblemCard@Context`. When it supplies a premise for a wider decision or action, use it in that decision or action.
 
@@ -84,13 +84,13 @@ The team jumps from a convincing problem-side formulation into downstream langua
 
 #### E.18.1:1.3 - What this buys
 
-The practitioner gets one concrete next move: keep the accepted claim in view, state the question and participants, apply the pattern that answers it, and use the result it returns. Split several relation claims before applying their patterns. If the relation or needed facts are missing, keep the cue and stop. If a relied-on result changes, reopen only the continuation that used it.
+Keep the accepted distinction in view. Identify the practical question it changes, reuse answers that still hold and obtain the missing contributions. Combine them for the decision they must support together. A gap limits the claims that depend on it. Revisit those claims when their grounds or conditions of use change.
 
 Add the compact note only when a recipient or a later use needs to recover that path. The accepted problem-side distinction remains useful without becoming hidden permission to start work.
 
 #### E.18.1:1.4 - Not this pattern when
 
-- there is no accepted problem-side record; use `C.22.2` or the problem-side pattern named by value first;
+- without an accepted problem-side record use `E.11.PUA` for a direct question. Use `C.22.2` or the appropriate problem-side method when the problem itself still needs formulation;
 - the FPF kind under repair, relation, and record to write are already settled; use the applicable pattern directly;
 - the requested output is a local project procedure, schedule, or work-management method; use the relevant work, planning, method, gate, or operational-management pattern;
 - the requested record or claim is an evidence case, assurance case, gate record, decision record, architecture description, publication-use claim, or wording-use repair; recover the relation and apply the pattern whose Solution answers that evidence, assurance, gate, decision, description, publication-use, or wording question.

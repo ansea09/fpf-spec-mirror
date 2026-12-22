@@ -6,12 +6,12 @@ section_id: "E.4.PFR:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:4 — Archetypal Grounding"
-line_start: 106711
-line_end: 106805
+line_start: 106493
+line_end: 106587
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -39,9 +39,12 @@ dependencies:
   - "E.4.PFAD"
   - "E.5.3"
   - "E.9"
+  - "F.0.2"
+  - "F.1"
   - "F.18"
   - "G.11"
   - "G.2"
+  - "G.3"
   - "G.5"
 keywords:
 ---
@@ -129,7 +132,7 @@ Can the advertised premises yield the requested conclusion, and would a smaller 
 
 | Bounded cell case | Exactly one disposition and retained distinction |
 | --- | --- |
-| Closed universe {{p},{p,q}}, required axes true, both yield p and their required pair is compatible | `established-compatible`; optional minimality can remain unknown without changing that result. |
+| Closed universe {{p},{p,q}}, required axes true, both yield p and their required pair is compatible | `established-compatible`; removing either base can leave that disposition intact. Removing both loses it. Removing either changes the reported family. |
 | Closed universe with one otherwise sufficient candidate and an unknown witness required by this receiver | `open-no-established`; the missing witness leaves the conjunction unresolved. |
 | Closed universe with one candidate whose exactness is false and required witness unknown | `closed-insufficient`. False exactness defeats the candidate. |
 | One established candidate in an open universe | `established-with-open-candidates`; retain the candidate while admitting further alternatives may matter. |

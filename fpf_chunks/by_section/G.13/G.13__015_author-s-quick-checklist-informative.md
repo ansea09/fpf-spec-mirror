@@ -6,12 +6,12 @@ section_id: "G.13:14"
 section_title: "Author’s quick checklist (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__015_author-s-quick-checklist-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:14 — Author’s quick checklist (informative)"
-line_start: 147923
-line_end: 147931
+line_start: 147654
+line_end: 147662
 dependencies:
   - "A.18"
   - "A.19"
@@ -19,6 +19,7 @@ dependencies:
   - "E.18"
   - "E.5.2"
   - "F.17"
+  - "F.18"
   - "G.0"
   - "G.12"
   - "G.13"
@@ -47,9 +48,9 @@ keywords:
 ### G.13:14 - Author’s quick checklist (informative)
 
 1. Establish the needed input and mapping from source definitions and actual records under :4.3; register each source snapshot with its `ExternalEdition`.
-2. Author a `ClaimMapperCard@Context` with the `MappingPolicyRef` and required edition pins.
+2. Reuse or establish the applicable `ClaimMapperCard@Context` with the `MappingPolicyRef` and required edition pins.
 3. If you derive SoS features, declare a `SoSFeatureTransform@Context` and cite CHR typing refs and provenance hooks.
 4. Publish an `InteropSurface@Context` that cites all active `…Ref.edition` values and UTS rows.
-5. For external edition or policy changes covered by a monitoring or notification duty, emit canonical RSCR trigger causes with the affected scope and payload pins.
+5. For a monitored or notifiable source, mapper, feature transform, policy, plane map or embedding change, emit each canonical RSCR cause with its scope and payload pins.
 6. Keep provider and method conditions with the applicable extension and its cited procedure.
 

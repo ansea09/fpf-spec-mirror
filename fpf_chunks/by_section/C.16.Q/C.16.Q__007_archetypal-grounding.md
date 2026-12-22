@@ -6,12 +6,12 @@ section_id: "C.16.Q:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:5 — Archetypal Grounding"
-line_start: 64061
-line_end: 64272
+line_start: 63957
+line_end: 64169
 dependencies:
   - "A.10"
   - "A.16"
@@ -46,11 +46,12 @@ keywords:
 When a draft says that *quality* improved, what improved for whom, and what comparison would establish it? Identify the subject and the property at issue before choosing the FPF terms for the claim.
 
 **A completed ordinary repair.** An architecture team is deciding which edition of a description supplies the dependency information it needs. Its report says “architecture quality improved.” Both describe the same system and serve the same three decision questions. AD1 supplies the required dependency information for two questions; AD2 supplies it for all three. The same coverage rule is applied to both descriptions. The supported statement is: “AD2 supplies the dependency information for all three declared decision questions; AD1 supplied it for two.” This can finish the wording repair. If the commission instead concerns the system's availability or security, report this finding about the description and identify the evidence still needed for the system claim. If the decision questions change, compare both descriptions against the new question set before repeating the improvement claim.
-A conforming rewrite publishes either the form for one known endpoint or one explicit `qualityTermAscription(...)` transitional record with bearer, one `QualitySense`, effective ReferenceScheme, its probe/model frame and its A.19.CPM frame or `none`, the assessing system when attributed, a separate `U.ViewpointRef`, ClaimScope, admissible normal form, `endpointPatternLocator` or endpoint source relation, and explicit boundaries among result claim, witnesses, evidence use, empirical grounding, Bridge, bounded-use claim, optional Card, and optional stance note.
+
+**When several readings still matter**, keep their differences visible. Under §4.1 use one transitional ascription per reading. Once the question is settled, use the ordinary explanation or the applicable endpoint directly.
 
 #### C.16.Q:5.2 - Show (Latent fit and control adequacy)
 
-The following pairs make alternative interpretations of each draft inspectable. Use these transitional ascriptions only while selecting the intended reading; once it is known, publish its endpoint form directly.
+The pairs below show which differences to preserve while selecting a reading.
 
 The examples stipulate their named objects and source relations. Each non-`none` `comparisonFrameRef` identifies an A.19.CPM comparison of two admitted profiles under an applicable comparator. Each non-`none` `viewpointRef` resolves one E.17.0 viewpoint episteme.
 
@@ -115,7 +116,7 @@ qualityTermAscription(
 
 **Draft:** “Quality matters before definition.”
 
-First recover what remains undefined and how quality is said to affect the work. For one constructed reading, suppose EpisodeNotes_3 states that participants noticed a felt mismatch, used it to revise the problem framing, and only then articulated the criterion for that mismatch. The ordinary repair is: “During PF3, the participants used a felt mismatch to revise the problem framing before they stated the criterion for that mismatch.” Once this is the intended account, the sentence can finish the repair without a transitional record. The records below show partial sense resolutions while the intended claim remains open.
+First recover what remains undefined and how quality is said to affect the work. For one constructed reading, suppose EpisodeNotes_3 states that participants noticed a felt mismatch, used it to revise the problem framing, and only then articulated the criterion for that mismatch. The ordinary repair is: “According to EpisodeNotes_3, during PF3 the participants used a felt mismatch to revise the problem framing before they stated the criterion for that mismatch.” Once this is the intended account, the sentence can finish the repair without a transitional record. The records below show partial sense resolutions while the intended claim remains open.
 
 **Partial interpretation A — preconceptual fit**
 ```text
@@ -225,9 +226,9 @@ The shared evaluator does not collapse the two repairs: their bearers, schemes, 
 
 **Draft:** “Quality in our QD loop.”
 
-Suppose the selector's operator asks how Candidate_7 was valued under its objective. That selects the candidate as the bearer in the example. If the operator instead asks whether the archive covers the required behaviours or the search produced better candidates, identify the archive or search and the coverage or comparison that would answer that question (C.18). One candidate's objective value can contribute to such a conclusion when the relation is established.
+Suppose an operator asks for Candidate_7’s reported value. Read it in `UseValueResultClaim_9` for `SelectionWindow_SW` under `SelectorPolicy_P4`. Use the objective definition in `CG_Frame_9` to interpret it. To attribute the assessment to a particular selector, establish who actually performed it. To retrace the calculation, recover the inputs and rule applied.
 
-**Repair**
+**If the draft still admits several readings**, one may concern the value of a candidate. Others may concern whether the archive covers the required behaviours or the search produced better candidates. For these identify the archive or search and the comparison it needs (C.18). The following ascription retains just the first reading.
 ```text
 qualityTermAscription(
   bearerTuple = {Candidate_7},
@@ -249,5 +250,5 @@ qualityTermAscription(
 )
 ```
 
-`ObjectiveDefinitionSource_CG9` cites the objective definition in `CG_Frame_9`. That frame identifies `SelectorPolicy_P4` as the rule for the supplied value. The record can be interpreted while the identity of the system that calculated it remains open. C.17 can characterize the candidate’s value under the stated objective.
+`ObjectiveDefinitionSource_CG9` cites the objective in `CG_Frame_9`. Apply C.17 for the candidate’s value under that objective. Using it to draw a conclusion about the archive or search needs grounds connecting the candidate to that result.
 

@@ -6,12 +6,12 @@ section_id: "C.22.PFR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:3 — Forces"
-line_start: 67757
-line_end: 67769
+line_start: 67647
+line_end: 67659
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -38,6 +38,6 @@ keywords:
 | Continuous identity vs repeated episodes | One adverse episode may receive many assessments; the same participants may also stand in later adverse episodes after a real recovery. |
 | Open episode use vs final interval | Current work needs to reference a Problem before the adverse episode has ended. |
 | Predicate truth vs epistemic support | Evaluation and evidence support claims about adverse truth but do not make the world-side dependent relation obtain. |
-| Solvability vs Problem actuality | Finding a method changes what can be done, not whether the current condition remains adverse. |
+| Solvability vs Problem actuality | What had to be available? Obtaining a usable method can itself meet a readiness requirement. A condition that needs repair can persist. |
 | Anticipated-condition claim vs actual occurrence | A useful forecast, scenario, or hazard card can describe a possible condition before any actual-condition relation obtains. |
 

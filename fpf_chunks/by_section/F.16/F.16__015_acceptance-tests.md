@@ -6,12 +6,12 @@ section_id: "F.16:14"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__015_acceptance-tests.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:14 — Acceptance tests"
-line_start: 138187
-line_end: 138209
+line_start: 137914
+line_end: 137936
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,10 +54,10 @@ keywords:
 
 * **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
 * **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
-* **SCR-F16-S03 (direct relations).** Every substantive relation names its exact participants and cites the pattern that defines or tests it; use A.6.RCD `missing-governor` for a proposed indicator when no rule defines or tests its relation.
+* **SCR-F16-S03 (direct relations).** Does each decisive relation have the right participants and grounds? With an indicator rule missing, which conclusions still follow directly?
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.
 * **SCR-F16-S05 (source and evidence).** Exact sources and editions and the A.10 evidence-use basis are visible where they affect the claim; B.3 appears only for an actual named assurance claim.
-* **SCR-F16-S06 (optional aids).** Cells and tables are omitted when they do not reduce reader effort; their presence or layout is not treated as evidence.
+* **SCR-F16-S06 (presentation).** Are both ends of an F.9 test resolved? Does the reader need the display?
 * **SCR-F16-S07 (time and agency).** Windows, Work, System, assignment, and attribution are explicit when material.
 * **SCR-F16-S08 (one-page parsimony).** Each item helps the reader establish the worked claim or use the promised operation. A split case preserves access to its joint premises and conclusion.
 * **SCR-F16-S09 (evaluation architecture).** When evaluation is present, its inputs, rule, supported result and applicable result scale are recoverable. Any claimed or rule-required performing System, evaluation Work, enacted Method and exact application/result binding satisfy their direct patterns; any selected EvidenceStatus, ClauseStatus or durable verdict assertion remains separate. For a claim about a class or a whole, the reader can recover the grounds for each aspect claimed. When the claim concerns interactions across a range, explain why the connection holds across that range. For an individual case, the evidence may settle that case directly.

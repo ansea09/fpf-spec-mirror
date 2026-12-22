@@ -6,12 +6,12 @@ section_id: "E.4.PFR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:intro — Intro"
-line_start: 106427
-line_end: 106452
+line_start: 106209
+line_end: 106234
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -39,9 +39,12 @@ dependencies:
   - "E.4.PFAD"
   - "E.5.3"
   - "E.9"
+  - "F.0.2"
+  - "F.1"
   - "F.18"
   - "G.11"
   - "G.2"
+  - "G.3"
   - "G.5"
 keywords:
 ---

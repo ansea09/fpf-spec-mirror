@@ -6,12 +6,12 @@ section_id: "F.15:10"
 section_title: "Twin-register checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__012_twin-register-checks.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:10 — Twin-register checks"
-line_start: 137666
-line_end: 137684
+line_start: 137392
+line_end: 137410
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,5 +72,5 @@ A high-risk Plain head receives a kind head or short recognition gloss at first 
 Reader-facing Plain wording does not silently replace the selected Tech designation in normative Core claims; both remain expressions, not the governed value.
 
 **SCR-F15-T5 (Projection-aware reuse).**
-Same-projection reuse is a designation/alias question. A named reuse between different `<ReferenceScheme, LocalSenseClaim>` projections cites an obtaining F.9 Bridge, a separate affirmative bounded-use claim, and current A.10 or B.3 reliance. A public row, copied label, Card, or earlier pass supplies none of those premises.
+Same-projection reuse is a designation/alias question. A direct semantic reuse between different `<ReferenceScheme, LocalSenseClaim>` projections cites an obtaining F.9 Bridge, a separate affirmative bounded-use claim, and current A.10 or B.3 reliance. For reuse through a chain check each link and their combined effect and establish current reliance on the composite claim (F.9:14.7).
 

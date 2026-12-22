@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:6"
 section_title: "Boundary dispositions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__007_boundary-dispositions.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:6 — Boundary dispositions"
-line_start: 122493
-line_end: 122516
+line_start: 122208
+line_end: 122231
 dependencies:
   - "A.10"
   - "A.15"
@@ -48,9 +48,9 @@ Use a different governing pattern when:
 
 | If this pattern boundary becomes primary | Recover this ordinary question first | Nearest worked recovery |
 | --- | --- | --- |
-| The repaired local lexical head is no longer the main problem and the publication unit still has unstable primary-subject or carried-move reading. | `E.17.AUD.LHR:3.2 Row 5`: one local repair no longer stabilizes one object, one move, and one outside-work boundary. | `E.17.AUD.LHR:5.5` |
+| The repaired local lexical head is no longer the main problem and the publication unit still has unstable primary-subject or carried-move reading. | `E.17.AUD.LHR:3.2 Row 5`: one local repair no longer stabilizes the subjects, connected moves and boundary needed here. | `E.17.AUD.LHR:5.5` |
 | The same unit is already stable enough and the remaining question is one bounded comparative review move over already pinned source epistemes or publications. | `E.17.AUD.LHR:3.2 Row 5`: the local lexical head now has a clear reading and the remaining question is the bounded comparison, not one more local repair. | `E.17.AUD.LHR:5.4` |
-| New evidence affects the state reported in the unit. | Retain the restored meaning of the word, update a current-state finding on its grounds, and preserve a dated finding for its original question. Reopen a wider decision when its terms require that work. | `E.17.AUD.LHR:5.6` |
+| New evidence affects the state reported in the unit. | Retain the restored meaning of the word, update a current-state finding on its grounds, and preserve what was known then. Reassess a past state when the new evidence bears on it. Reopen a wider decision when its terms require that work. | `E.17.AUD.LHR:5.6` |
 | A claim about approval, a gate, adjudication or execution still needs to be established. | `E.17.AUD.LHR:3.2 Row 4`. To communicate an existing decision, cite the authoritative outcome. Report any outstanding choice or action and who can supply it. Send it on where the commission or a standing duty requires the referral. | `E.17.AUD.LHR:5.5` and `E.17.AUD.LHR:5.6` |
 
 The comparison-side neighbor is `E.17.ID.CR ComparativeReviewUnit`: use that governing pattern when the local lexical head now has a clear reading, the unit already stays about the same primary subject, and the remaining question is one bounded comparison over already available source epistemes or publications.

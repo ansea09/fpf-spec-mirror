@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 97431
-line_end: 97667
+line_start: 97213
+line_end: 97449
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -82,7 +82,7 @@ If a credible change indicates a possible protection breach, follow the existing
 
 #### C.40.RQ:4.2 - Establish the affected use, not just a connection
 
-For one known opportunity, inspect how the changed premise supports its contribution, direction, comparison, reachability, retention, or advising boundary. Ask which action or conclusion would change if that premise no longer held. A source listed in the same bibliography may do no work in this claim; an uncited assumption may do substantial work.
+For one opportunity, ask which contributions, comparisons or commitments rely on the changed premise. Take concurrent changes together. Two sources could each replace the other and both lose coverage at once. Would the conclusion survive? What about the reason handed to a successor? An uncited assumption can matter more than a listed source.
 
 Use [A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a101---revalidate-affected-uses-when-a-relied-on-source-changes) when a changed source claim may affect several receiving uses or some of the uses must still be found. It supplies the bounded search frame, complementary source- and receiver-oriented discovery, coverage limits, direct-reliance test, and a way to establish which receiving conclusions or actions could change. Do not substitute a link scan for that result.
 

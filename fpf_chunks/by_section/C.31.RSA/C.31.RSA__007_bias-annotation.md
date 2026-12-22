@@ -6,12 +6,12 @@ section_id: "C.31.RSA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:6 — Bias-Annotation"
-line_start: 81420
-line_end: 81430
+line_start: 81203
+line_end: 81213
 dependencies:
   - "A.10"
   - "A.19"
@@ -44,7 +44,7 @@ keywords:
 | --- | --- |
 | Reuse-good bias | Do not treat more reusable structure as automatically better. Ask what repair, cost, or source-return condition follows. |
 | Share-proof bias | Do not let `ReusableStructureShare` prove modularity, quality, or any outside-RSA use named in the claim-use boundary. |
-| Hidden-unit bias | Do not sum templates, interface variants, work items, and evidence packages without a declared accounting basis. |
+| Hidden-unit bias | Do not sum templates, interface variants, work items, and evidence packages unless the stated rule makes the contributions additive. |
 | Residue-bad bias | Do not treat every bespoke exception as waste. Some residue is a bounded exception that preserves local fit or safety. |
 | Evidence-reuse bias | Distinguish a count of repeated package uses from a claim that its evidence is valid for a new use. The latter retains the required validity conditions and any material source return. |
 | Compression bias | Do not let accounting hide distinctions needed for action, assurance, causal use, law-domain review, regulatory review, or subsequent decision reopening. |

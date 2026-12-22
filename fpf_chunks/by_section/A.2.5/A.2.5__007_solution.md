@@ -6,12 +6,12 @@ section_id: "A.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__007_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:4 — Solution"
-line_start: 7189
-line_end: 7291
+line_start: 7167
+line_end: 7269
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -77,7 +77,7 @@ Do not replace the identity rule with a tuple key. One `SystemRoleAssignmentStat
 
 An affirmative assertion or occurrence description may state the currently known `systemRoleAssignmentStateExtent`. Recording an end boundary for a previously open extent refines the description of the same occurrence when assignment obtaining and predicate truth were uninterrupted. A demonstrated predicate gap separates occurrences. Thus `true → false → true` produces two state occurrences inside one continuing assignment.
 
-A later correction of an assertion interval, changed evidence relation, assertion edition, dashboard display, or publication creates no world-side occurrence while truth was uninterrupted. An evidence gap gives the receiving use unresolved reliance; it does not demonstrate a gap in predicate truth or add a third assertion polarity.
+Correcting an assertion, its evidence, display or edition while truth continues creates no new state occurrence. Keep what the evidence settles. Even with a gap, a documented lower bound can settle a minimum share of time. It may leave continuity open. A gap in the record establishes neither a break in the episode nor a third assertion polarity.
 
 #### A.2.5:4.4 - Assertion and Evidence Use
 

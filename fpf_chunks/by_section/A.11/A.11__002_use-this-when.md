@@ -6,12 +6,12 @@ section_id: "A.11:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:0 — Use This When"
-line_start: 30004
-line_end: 30026
+line_start: 29976
+line_end: 29998
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -38,13 +38,13 @@ Typical moments:
 
 **EntityOfConcern.** The parsimony claim for one candidate ontology addition.
 
-**First useful move.** Recover the candidate with `E.24.UK` or the subject pattern, then find the best current FPF expression for the receiving claim or use.
+**First useful move.** Recover the candidate with `E.24.UK` or the subject pattern, then try to express the needed claim or action with the existing kinds and relations. One adequate construction settles reuse. For necessity see §2.
 
 In this pattern, an **existing governed expression** is an expression whose use is defined by an applicable pattern. It can identify an admitted kind or dependent value, slot, relation, record, publication form, lens or local frame, or state a claim governed by the applicable pattern.
 
 **What goes wrong if missed.** FPF grows duplicate kinds for claims already carried by governed expressions. Later patterns then argue over words instead of recovering the EntityOfConcern, relation or slot, and admissible claim.
 
-**What this buys.** A small ontology can express rich project situations: A.11 either identifies the existing governed expression that carries the claim or supplies a positive parsimony finding, with a boundary, for the candidate's complete admission test.
+**What this buys.** The practitioner can show how to express the claim with existing terms, justify the need for a new one within stated bounds, or identify the alternatives still untested. A positive parsimony finding contributes to the complete admission test.
 
 **Not this pattern when.** The question is only a local display name, publication title, naming taste, or ordinary glossary cleanup. Use the relevant Part F naming pattern unless the name is being asked to carry durable ontology.
 

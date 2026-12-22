@@ -6,12 +6,12 @@ section_id: "E.17.0:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:1 — Problem frame"
-line_start: 118575
-line_end: 118592
+line_start: 118332
+line_end: 118349
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -46,5 +46,5 @@ Those uses involve different objects and relations:
 8. exact correspondence relations and epistemes that assert or describe them;
 9. publication occurrences, forms, carriers, and representations.
 
-Use the list to choose the distinctions your task needs. Ordinary positive recognition needs items 1 through 5; a negative test stops without an obtaining conformance occurrence or `U.View` membership. Construction, selection, correspondence, and publication stay outside unless the receiving use calls for them.
+Use the list to choose the distinctions your task needs. Ordinary positive recognition needs items 1 through 5; failure under this P settles nothing about another P. Construction, selection, correspondence, and publication stay outside unless the receiving use calls for them.
 

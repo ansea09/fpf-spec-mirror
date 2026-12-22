@@ -6,12 +6,12 @@ section_id: "C.19.1:5"
 section_title: "Archetypal grounding (post-2015; informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__007_archetypal-grounding-post-2015-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:5 — Archetypal grounding (post-2015; informative)"
-line_start: 66077
-line_end: 66128
+line_start: 65965
+line_end: 66016
 dependencies:
   - "A.0"
   - "A.10"
@@ -73,7 +73,7 @@ Why does the second limit hold? A deterministic rule must give the same recommen
 
 **Would an extra observation help?** Keep the proposals and earlier information fixed. Suppose each case produces one definite report. Split the group according to that report. With fully known scores, the second limit increases there exactly when **no one proposal is among the best in every part**. A single proposal tied for best or winning outright in every part already gives that total. Otherwise every fixed answer falls short in at least one part. The test concerns the limit. A report that leaves it unchanged might still make the choice easier to compute.
 
-If a case can produce several reports, counting it once under each would give it extra weight. For an expected count, distribute its one point among the reports according to their probabilities for that case. For each report, sum the weights of the cases each proposal passes and take the largest sum. Add the results across reports. For a guarantee, a choice has to work in every case that can produce the report (C.39 §4.3.4).
+If a case can produce several reports with known probabilities, split its one point among those reports in proportion to their probabilities. For each combination of earlier information and report, sum the weights of cases each proposal passes. Add the maxima for an upper bound on expected score. For error-free selection one response must pass every case still possible at each choice (C.39 §4.3.4). To guarantee at least a specified number of successes, use **one implementable rule** and bound its total from below over jointly possible reports. The best expected count need not be guaranteed.
 
 **Example of two changes that need each other.** Return to the laboratory in C.40.OP §5.4. Tests A and B need service X and cost 2 and 3 respectively. C needs Y and costs 4. D needs neither and costs 5. Score a recommendation as correct if it names a cheapest available test among all four. This is a calculation before any orders are placed. Take one case for each combination of service states. A wins both cases with X working. When X is down, C wins if Y works and D wins otherwise. B never wins. Start with the old shortlist A and C. The chooser knows the fixed list and whether X works, with no other clues.
 

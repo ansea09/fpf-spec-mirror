@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:4 — Solution"
-line_start: 45630
-line_end: 45696
+line_start: 45584
+line_end: 45650
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -24,7 +24,7 @@ keywords:
 
 ### B.1.5.EW:4 - Solution
 
-Trace the constituent–whole connection in the direction needed for this question. From an action, recover what larger work is performed through it. From an encompassing performance, recover how the actions together constitute it. Preserve before-and-after dependencies wherever they affect that inference.
+**Locate the contribution before correcting the action.** What larger work is performed through this action? What does the whole now require of it? Recover how the actions together meet that requirement. Preserve earlier-result dependencies wherever they affect the answer.
 
 #### B.1.5.EW:4.1 - Choose an action and the work being explained
 
@@ -36,7 +36,7 @@ Use ordinary verbs first: adjusting a step, comparing a measurement, adding a va
 
 Ask what larger action is being done through the selected action now. Explain the organizing connection: which part of that larger action this performs, how it combines with other contributions, and under which conditions.
 
-For example, a receiver can explain why choosing the sampling points was part of receiving a shipment. “On yesterday’s receipt we were assigned to choose the locations and draw samples there. Our work record shows us doing both on that assignment.” Sampling encompasses the choice and is itself part of receipt.
+Take the choice of sampling points. The receiving crew chose them as part of inspecting the shipment, drew samples there and used the findings in deciding whether to accept it. The inspection instructions assigned the crew that choice during receipt. The record shows when they made it and links their locations to the samples and the decision. This is how the choice participated in receipt.
 
 The same crew might have prepared the same map that morning on a separate survey order. Producing the map would belong to the survey. Using it would belong to the receipt. Either history gives the receiver the same locations. Establish when and for which job they were chosen.
 
@@ -70,7 +70,7 @@ When the question concerns coordination at a particular moment, identify what mu
 
 Follow the direction of dependence the question asks you to explain. To determine what a change in the encompassing work requires of a constituent, vary the relevant whole condition and trace it to the action or its coordination. To determine what a constituent permits the encompassing work to achieve, carry its constraint into the proposed organization. Apply an established rule directly when it answers the question. A comparison or trial is useful when a consequential dependency remains open.
 
-Where control is involved, first check whether the feedback concerns the response and interval being judged. Delayed or misleading feedback can make adequate execution look wrong. Then distinguish failure to follow the reference from accurate execution of a reference that is no longer feasible or useful. A reference may remain in force between updates; generating or revising it is separate work. C.30.LCA helps recover the control relations when those are unclear. Claims about dynamics, feasible response or timing need their subject-specific basis; a conflict requiring architecture change can continue through C.30.ILC.
+For controlled work, compare the reference, feasible responses and actual response over the same interval. Which reference reached the performer and when did it take effect (C.43 §§4.5.1, 4.6)? Does the feedback faithfully report the relevant response for that interval? A delay can make correct execution look wrong. The performer may have tracked the reference so far yet lack the means to finish. And even a feasible reference may have ceased to serve the purpose. Before correcting execution, check both remaining feasibility and current purpose. A reference can stay in effect between updates. Generating or revising it is separate work. Use C.30.LCA to recover unclear control relations and C.30.ILC for an architecture conflict. Ground the dynamics, feasibility and timing in the subject.
 
 #### B.1.5.EW:4.5 - Use the explanation to continue or correct the work
 
@@ -81,7 +81,7 @@ Where correction is needed, choose the correction that the recovered connection 
 | A needed operation is unknown or cannot be performed. | Recover, learn or obtain that contribution; retain the whole conditions while doing so. |
 | The operation is understood but this execution violates its conditions. | Correct the execution and inspect the affected encompassing result. |
 | Individually adequate operations do not fit together. | Change their coordination, order, shared conditions or allocation; examine the burden moved elsewhere. |
-| The reference or requested result cannot be met under current conditions. | Reconsider that reference, demand or available means with the participant who can change it. |
+| The reference or required result cannot be met or meeting it no longer serves the purpose. | Reconsider it with whoever can change the reference, demand or available means. |
 | The description assigns a connection that the work does not support. | Repair the account; do not change the work merely to fit the diagram. |
 | A constituent could be replaced. | Use B.1.5.RS to preserve the requirements of its receiving wholes. |
 

@@ -6,12 +6,12 @@ section_id: "A.11.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:5 — Archetypal Grounding"
-line_start: 30304
-line_end: 30355
+line_start: 30278
+line_end: 30329
 dependencies:
   - "A.10"
   - "A.11"
@@ -48,7 +48,7 @@ keywords:
 
 Would the findings change next week’s choice? Compare the team’s best decision now with the decision it could make after each finding.
 
-Suppose all three courses are available under the operating rules. The team wants to minimize expected hours of rework or deferral over the same period. In this illustration it assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
+Suppose the team can choose any of the three courses. Without this investigation it will learn nothing more about the fault before deciding. Compare investigation, rework and deferral in interchangeable hours of effort over the same period. Minimise their expected total. The team assigns probabilities of 0.4, 0.4 and 0.2 to the three cases.
 
 | Decision | Fault best addressed by A | Fault best addressed by B | Repair remains uncertain |
 | --- | --- | --- | --- |

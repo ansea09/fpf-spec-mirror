@@ -6,12 +6,12 @@ section_id: "B.5.TU:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:11 — SoTA-Echoing"
-line_start: 52368
-line_end: 52381
+line_start: 52306
+line_end: 52319
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -35,5 +35,5 @@ The selected contribution is operation recovery. Its source's requirement of aut
 
 **What does a theory's formal structure contribute to an application?** Adopt [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3)'s constructive comparison of cartesian and monoidal operations. A familiar “parallel composition” description can leave input duplication unresolved. Section :5.1 obtains the required operation or the obstruction under stated rules, then asks whether the receiving practice can supply it. This pays the cost of recovering only the consequential structure. The broader cross-disciplinary correspondences in that paper do not establish the physical copying operation in our case.
 
-The common method is a synthesis of these contributions. Reconsider how to construct the application when a better approach requires less reconstruction, when a recurring failure requires another connecting operation, or when changed tools alter the contribution the receiver must understand.
+Recover what the theory permits or rules out. Establish which operations the receiving practice can supply and what follows there. Reconsider how to construct the application when a better approach requires less reconstruction, when a recurring failure requires another connecting operation, or when changed tools alter the contribution the receiver must understand.
 

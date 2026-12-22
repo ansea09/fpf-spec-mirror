@@ -6,12 +6,12 @@ section_id: "C.25:17"
 section_title: "Repair and Boundary Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__018_repair-and-boundary-notes.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:17 — Repair and Boundary Notes"
-line_start: 69799
-line_end: 69830
+line_start: 69689
+line_end: 69720
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,7 +41,7 @@ keywords:
 
 Keep a familiar label such as *security requirement* when its content already makes the intended claim clear. If the label hides what is required, recover the endpoint:
 
-- choose the endpoint shape first,
+- fix the decision and subject, then choose the endpoint by what can still change the answer (§13),
 - state whether the value is a proposed target, a prediction, a condition of acceptance or the subject of a commitment. Identify the basis that gives it that status for this use.
 
 `C.16.Q` may still be the entry repair for overloaded quality wording, and `C.16.P` may repair characteristic, scale, score, metric, or proxy wording inside the same statement; `C.25` is the resting place only after the engineering quality family has been made explicit.

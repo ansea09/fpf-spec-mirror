@@ -6,12 +6,12 @@ section_id: "C.27:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:4 — Archetypal Grounding"
-line_start: 71598
-line_end: 71674
+line_start: 71494
+line_end: 71570
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -124,6 +124,6 @@ Comparable records before and during the scheduled period can establish a change
 | More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
 | Can we halve review time for a regulated release? | Time saved leaves the grounds for release open. | Legal, quality, safety and gate requirements |
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
-| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to decide, compare, promise or intervene. | §0 |
+| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 

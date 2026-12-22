@@ -6,12 +6,12 @@ section_id: "E.11.PFP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:4 — Solution"
-line_start: 116383
-line_end: 116473
+line_start: 116138
+line_end: 116228
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -105,18 +105,18 @@ Reserve `Support index — <lookup job>` for a secondary pattern lookup. Its exa
 
 Ordinary relation, source-return, maintenance, and reference tables may cite PatternIDs under truthful headings and other complete headers. Do not infer that they are indexes from their cell values. Reject a second `# Table of Contents`, a `Pattern Index` heading for the same job, an authoritative header outside the authoritative ToC region, or a support heading and header that do not occur together. Public-unit entries are navigation inside the one ToC, not another pattern catalogue.
 
-#### E.11.PFP:4.3 - Keep one practical-entry set and two visible forms
+#### E.11.PFP:4.3 - Choose the form of a practical entry
 
-Start the Readme body with `## Practical entries`. The product maintains one declaration for every selectable example and assigns each key exactly one public form: ordinary practical entry or Practical-Use Card. Each declared key occurs once, at H3 for an ordinary entry or at H4 for a card. A compact locator may precede or follow these examples, but it is a finding aid rather than another editable entry set.
+When the Readme offers selectable examples, start its body with `## Practical entries`. Use one product declaration. Assign each example key one form and one occurrence, H3 for an ordinary entry or H4 for a Practical-Use Card. Compact locators help readers find material. Where locators or direct answers suffice, the section can be omitted.
 
 The Readme explains what its selected examples help the reader do. In the opening, invite the reader to start from the work and question they bring. Apply E.11:4.1 when showing how to use an entry, including one that sounds familiar but answers only part of the question. Keep the index, direct patterns or another finding aid available. Use F.19:4.4 when the reader also needs help interpreting the scope of the catalogue.
 
 Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and which choices the worked case has already made.” Adapt the wording to the reader’s own question and work under F.19.
 
-The selected examples should make two uses visible without implying that every question belongs to either displayed case:
+Choose the form by what the reader needs to recover (E.11:4.1). Use either or both as warranted.
 
-- an ordinary entry shows how one direct pattern or one bounded direct route can answer a comparatively simple difficulty without a mantra; and
-- a Practical-Use Card shows a recurring complex difficulty whose useful answer spans several direct pattern contributions and whose long dependency is easier to retain with a mantra.
+- An ordinary entry leads to a direct answer without a `Mantra` field. It can include a local reminder.
+- A Practical-Use Card shows a recurring complex difficulty whose useful answer spans several direct pattern contributions and whose long dependency is easier to retain with a mantra.
 
 The `First useful result or blocker` value gives the result of the action the entry supports, or a condition preventing that action. When several actions could be meant, name the relevant action in the value.
 

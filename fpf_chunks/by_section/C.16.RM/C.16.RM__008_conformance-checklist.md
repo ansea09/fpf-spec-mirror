@@ -6,12 +6,12 @@ section_id: "C.16.RM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:7 — Conformance Checklist"
-line_start: 63367
-line_end: 63376
+line_start: 63263
+line_end: 63272
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"

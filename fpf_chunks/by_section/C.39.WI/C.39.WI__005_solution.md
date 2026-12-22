@@ -6,12 +6,12 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
-line_start: 92181
-line_end: 92358
+line_start: 91962
+line_end: 92139
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -161,7 +161,7 @@ Select verification that can expose the remaining failure: does the corrected cr
 
 Reuse checks whose grounds apply. Include diagnosis, transition, verification and continuing support in sections 4.2–4.5's comparison.
 
-**Restore dependent work and return what happened.** Establish the affected set from reliance on the changed basis: instructions derived from it, conclusions using it and results consumed later. Use existing source and use records, the work and relevant participants to establish this reach.
+**Restore dependent work and return what happened.** Start both from the commission and from what was produced. Which proposals, questions or operations could the old criterion have screened out before anyone recorded a decision? Compare what the work required with what reached consideration. Bring omissions back to the choice they could affect. Use the records and participants to follow the changed premise into instructions, judgements and later work. Keep any unresolved cause of an omission open.
 
 Shared wording can locate candidates; their dependence determines inclusion. A sampled failure can expose a cause while leaving the affected population unknown.
 

@@ -6,12 +6,12 @@ section_id: "F.3:5"
 section_title: "Minimal vocabulary (this pattern only)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__006_minimal-vocabulary-this-pattern-only.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:5 — Minimal vocabulary (this pattern only)"
-line_start: 133049
-line_end: 133058
+line_start: 132775
+line_end: 132784
 dependencies:
   - "A.11"
   - "A.7"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.3:5 - Minimal vocabulary (this pattern only)
 
-* **Interpretation basis** — the exact source and edition and the effective reference scheme used to understand the selected passages.
+* **Interpretation basis for clustering** — the exact source, edition and effective scheme used to read the passages. For F.9 compare the effective scheme and local claim (§1).
 * **Unit** — a source-local lexical note from F.2.
 * **LocalSenseClaim** — the claim that a cluster of source uses supports under that basis, explained at the detail needed by the receiving question.
 * **Supporting expressions** — the F.2 expressions consolidated by the claim.

@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__003_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:1 — Problem Frame"
-line_start: 12258
-line_end: 12263
+line_start: 12235
+line_end: 12240
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

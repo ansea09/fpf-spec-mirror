@@ -6,12 +6,12 @@ section_id: "E.13:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:5 — Archetypal Grounding"
-line_start: 117474
-line_end: 117485
+line_start: 117231
+line_end: 117242
 dependencies:
   - "A.10"
   - "A.21"
@@ -42,11 +42,11 @@ keywords:
 
 | Case | Proxy pressure | E.13 repair |
 | --- | --- | --- |
-| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use `E.21` values as measurements. Revise the pattern only where its substantive content can improve. Record what worsened when apparatus was added. |
+| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use `E.21` values as measurements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
 | DRR review | Source rows and selected-locus tables grow while the decision remains vague. | Use `E.9.DA`; the DRR improves only when selected answer, source payload, or first drafting action improves. |
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
-| Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Keep throughput as a measure; add protected qualities and a value slice for delivered usable output. |
+| Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Check delivered usable output and apply agreed limits to rework, fatigue and detected defects. Assess the risk of undetected defects separately. |
 
-Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace what happened to the units.
+Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace the units affected and establish what would have happened under the alternative.
 

@@ -6,12 +6,12 @@ section_id: "C.23:4"
 section_title: "Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__005_solution-method-sos-log-deductive-shells-over-eligibility-evidence.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:4 — Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
-line_start: 68786
-line_end: 68957
+line_start: 68676
+line_end: 68847
 dependencies:
   - "A.10"
   - "B.3"
@@ -94,7 +94,7 @@ For a restricted use, the declared branch has to express a mode and accompanying
 
 After those gates pass, use a declared family branch for `Degrade(mode)` when the use has to be restricted because of a permitted unknown, an unmet acceptance condition or a restriction imposed by policy, including U3. Check the applicable guards together. When an acceptance condition fails, its CAL failure behavior must allow the proposed restriction. An eligibility violation calls for R3. The modes are `scope-narrow`, `sandbox` and `probe-only`.
 
-Record the exact S2 unknowns, unmet conditions or policy restrictions that led to this branch, narrowed claim scope or execution mode, qualification window, governing policy edition, and result. If the branch changes the intended use, re-evaluate R0 and eligibility for that bounded use before relying on it. LOG-Degrade never changes CHR scales or planes or turns a failed CAL verdict into a pass.
+Record the exact S2 unknowns, unmet conditions or policy restrictions that led to this branch, narrowed claim scope or execution mode, qualification window, governing policy edition, and result. For a changed use reapply all relevant gates (including R0.QD where applicable), eligibility, acceptance and restrictions. Establish that the permitted work is feasible (§4.2, R1). LOG-Degrade never changes CHR scales or planes or turns a failed CAL verdict into a pass.
 
 **Note (CAL vs LOG).** CAL‑level **`degrade.order`** (fall‑back to order‑only comparisons) is governed by **G.4**/**CG‑Spec** and is **not** a LOG mode. **SoS‑LOG never overrides CAL outcomes**; a LOG branch **only narrows** `Scope(G)` or **execution mode** (e.g., `sandbox`, `probe‑only`), it **does not** alter CHR scales or admissible orders.
 
@@ -123,7 +123,7 @@ When illumination telemetry is used, it remains report-only unless **CAL** autho
 **R7 — GeneratorFamily branches (open‑ended).** If S2 includes `GeneratorIntent`, SoS‑LOG **MUST**:
 
 - (i) verify **`EnvironmentValidityRegion`** is declared and lawful;
-- (ii) verify **`TransferRulesRef`** exists; if `unknown` ⇒ `Degrade(scope‑narrow)` or `Abstain` per family policy;
+- (ii) resolve **`TransferRulesRef`** as required by C.22. Without it, withhold generator use. If an applicable transfer rule leaves the result `unknown`, follow R2 or R3 (`Degrade(scope‑narrow)` or `Abstain` as policy permits);
 - (iii) treat the selection surface as **pairs `{environment, method}`**; publish **coverage and regret** under their declared telemetry policies. When the active branch or receiving use requires **IlluminationSummary**, obtain that retained-set report under C.17:5.1 with its `Diversity_P` measurement policy, Scale, descriptor or feature basis, and distance or covering definition. Generation alone requires no illumination report. These results remain report-only unless their governing policy promotes them under **R6**.
 
 **R8 — Telemetry and refresh hooks.** When an active QD or open-ended generator branch records an illumination increase or changes its search archive, publish the current editions and actual edition increments of the definitions on which the changed use depends.
@@ -157,7 +157,7 @@ These descriptions qualify report entries; they do not extend the S2 value sets 
 
 **First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
 
-`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
+`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. Use R2 for the changed use. Failure of R0 or an applicable R0.QD, or an Eligibility violation, still requires `Abstain` for the original attempt.
 
 **How could the decision be reopened?** When the applicant needs a review, start with the reason for the refusal. For a proven violation, identify which members and uses it rules out. What could the developer change and which authorized check would distinguish the revised method? For a gap in support, work back from the first missing ground. Who can obtain a result that bears on that claim and get it to the decision maker? Check where the relevant cases could be generated, which would pass selection and which outcomes anyone would observe. If earlier decisions determined which outcomes became observable ([the selective labels problem](https://doi.org/10.1145/3097983.3098066)), the available record can leave out precisely the cases needed for review.
 
@@ -170,7 +170,7 @@ Start with evidence and permissions already usable. Find an authorized operation
 
 What do you need to know about this method family to admit it for the proposed task? Identify the family members and tasks covered, the conditions under which the claim holds and the result the user needs. Record the exact G.5 family row edition, evidence profile, claim scope and selected slices, qualification window and intended use. Give the editions of the source and method, the applicable evidence lanes (TA/VA/LA), freshness windows and reference plane. Cite the source directly, or use `AdmissionEvidenceRef` to cite an applicable `MethodFamily.AdmissionEvidenceDescription`. R5 gives the requirements for the A.10 source and any G.6 evidence path.
 
-Choose evidence for the claim. A worked example can show that a procedure was carried out for its stated inputs. If two independent evaluators repeat it on those inputs and obtain the specified result, their findings support reproducibility there. Transfer to other inputs needs grounds covering the relevant variation. Repeated wins or parity on severe community benchmarks support the reported comparison within its tested conditions. One group can establish that comparison while leaving independent replication open. When the comparison relies on an F.9 Bridge, identify its direction and loss under R4.
+Choose evidence for the claim. A derivation can establish the result under its premises. To say that the procedure ran on the stated inputs, obtain evidence of that run. If two independent evaluators repeat it on those inputs and obtain the specified result, their findings support reproducibility there. Transfer to other inputs needs grounds covering the relevant variation. Repeated wins or parity on severe community benchmarks support the reported comparison within its tested conditions. One group can establish that comparison while leaving independent replication open. When the comparison relies on an F.9 Bridge, identify its direction and loss under R4.
 
 **Example of a gap in the grounds for transfer.** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. All trials in the report you received used distinct timestamps. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
 

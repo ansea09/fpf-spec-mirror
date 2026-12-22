@@ -6,12 +6,12 @@ section_id: "C.16.Q:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:4 — Solution"
-line_start: 63696
-line_end: 64060
+line_start: 63592
+line_end: 63956
 dependencies:
   - "A.10"
   - "A.16"
@@ -54,7 +54,7 @@ Inspect quality wording when its sense, bearer, comparison or consequence is unc
 3. **Distinguish the plausible interpretations.** Use the stated purpose and interpretation scheme, together with any relevant evaluation conditions or comparison, to resolve plausible alternatives. If an existing endpoint already conveys the intended claim, use it and stop this repair. Keep a short Candidate-Set Note only when unresolved alternatives need to remain inspectable for the receiving decision or publication; use an existing explanation when it already does that job.
 4. **Follow the recovered question.** For action-oriented wording, a relation, evidence, a gate or another non-quality question, apply its subject rule. Use A.6.A, A.6.P, C.16.P or another recovery pattern only while the corresponding meaning is still unclear. An adequately expressed question can finish without a `QualitySense`.
 5. **Choose a sense when a transitional ascription is needed.** Select the applicable `QualitySense` and retain consequential rival interpretations while they remain unresolved. Explain a rejected alternative only when that distinction helps recover the intended claim.
-6. **State the supported interpretation.** Use the known endpoint's form, or the transitional form under §4.1 with its required bearer, scheme, probe/model and comparison conditions, evaluator/viewpoint, scope and normal form. Add result, evidence, grounding or cross-local references only for independently established relations used by this claim.
+6. **State the supported interpretation.** Use ordinary language when it suffices. For a known endpoint use its form. To keep rival readings inspectable in the transitional form use one ascription per represented reading (§4.1). Add result, evidence, grounding or cross-local references only for independently established relations used by that reading.
 7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish that further use under its own rule; the word “quality” and completion of the repair do not establish it.
 
 #### C.16.Q:4.1 - Transitional repair frame: quality-sense interpretation anchored by `qualityTermAscription(...)`
@@ -136,8 +136,8 @@ When the endpoint pattern or explicit endpoint source relation is already known,
 
 Typical direct endpoints are:
 
-* engineering `-ility` heads published as one `Characteristic` or one `Q-Bundle`,
-* selector-context uses published as an `Objective` headed by `QS.UseValue` unless overridden explicitly,
+* engineering `-ility` heads expressed by a `Characteristic` or `Bundle` under §4.5,
+* the selector’s evaluative Q head expressed as an `Objective` under `QS.UseValue` unless explicitly overridden,
 * architecture-description uses published under the description-side evaluative head already selected by the viewpoint bundle,
 * explanatory-merit uses published under the explicit merit bundle when that bundle head is already known.
 
@@ -197,7 +197,7 @@ A declared local use under one effective ReferenceScheme MAY operationalize one 
 **Normative interpretation rules.** Choose the family from the claim; a domain label alone does not determine its sense.
 
 * In NQD, QD or selector use, the evaluative Q head defaults to `QS.UseValue` unless another sense is explicitly declared.
-* An engineering quality claim resolves to one explicit `U.Characteristic` with its CSLC Scale, or an explicit Bundle, preferably a C.25 Q-Bundle when its conditions apply.
+* Resolve an engineering quality claim to an explicit `U.Characteristic` with its CSLC Scale or a `Bundle` (§4.5).
 * Description of experienced phenomenal character uses `QS.PhenomenalCharacter`; preconceptual fit or felt rightness uses `QS.PreconceptualFit`.
 * A claim about distributed fit in a learned representation uses `QS.LatentFit`; a claim about closed-loop adequacy uses `QS.ControlAdequacy`. A model can also receive a different evaluation under its corresponding sense; the phrase “model quality” alone selects none of them.
 * Evaluation of an explanation's epistemic merit uses `QS.ExplanatoryMerit`. A different claim, such as readability of its presentation, retains its own subject and criteria.
@@ -276,7 +276,7 @@ A conforming bundle contains:
 * prohibition on hidden scalarisation.
 
 **Engineering note.**
-For engineering `-ility` families, the preferred bundle endpoint is **`Q-Bundle`** (C.25), because it keeps **Measures[CHR]** distinct from **ClaimScope and WorkScope** and from **Mechanisms and Status**.
+For a composite engineering claim, which contributors must hold together for the same occurrence, configuration or interval? Keep **Measures[CHR]**, **ClaimScope and WorkScope**, **Mechanisms and Status** distinct. Where the claim depends on several such contributions, state their required connection in a **`Q-Bundle`** (C.25 §4.1). Ordinary prose can do this.
 `Q-Bundle` is a **C.25-governed bundle endpoint** rather than a fifth normal form beside `SignalPack | Characteristic | Bundle | Objective`.
 Do not use a free-floating bundle with hidden metric semantics.
 
@@ -299,7 +299,7 @@ C.16.Q SHALL prevent the collapse of **function or capability** claims into **qu
 * Choose the sense of **how well** by the bearer and the evaluation. Maintaining the controlled quantity under a stated class of disturbances over a given horizon uses `QS.ControlAdequacy`. Evaluating a system's maintainability under stated service conditions uses `QS.EngineeringQualityFamily`.
 * “Quality characteristic” and “functional characteristic” SHALL NOT be used as interchangeable labels.
 * In engineering contexts, `-ility` names are **quality-family labels**, not automatically Characteristics.
-  They become admissible only as one explicit `U.Characteristic` or one explicit `Bundle` (preferably expressed through `Q-Bundle` when composite).
+  Resolve them to one explicit `U.Characteristic` or `Bundle` (§4.5).
 * Cross-references are allowed; category collapse is not.
 
 #### C.16.Q:4.7 - Local repair stances and cross-local Bridge discipline
@@ -381,7 +381,7 @@ In **Tech and normative prose**:
 * **quality characteristic** MAY appear only as:
 
   * a source-local term whose cited standard or tradition supplies its meaning, with F.9 used only for a needed semantic correspondence, or
-  * a family label immediately rewritten into one explicit `U.Characteristic` or `Q-Bundle`;
+  * a family label immediately resolved to one explicit `U.Characteristic` or `Bundle` under §4.5.
 * a claim using **quality requirement or quality requirements** SHALL make the required head and its requirement or acceptance relation recoverable. Use the applicable rule for that claim; a named Characteristic, Q-Bundle head or objective can supply the evaluated content. The phrase itself establishes no requirement or acceptance result;
 * **architecture quality or architectural quality** MUST NOT appear without an explicit bearer lane (`EntityOfConcern being described`, `description` or another `episteme`, publication face, or carrier when the carrier itself is described or evaluated) and, when omission changes meaning, an explicit `referencePlane`;
 * when **quality** denotes a QD or NQD selector's Q head, use **`QS.UseValue`** by default. For wording about the reliability of a recorded input, recover what the recording procedure established;

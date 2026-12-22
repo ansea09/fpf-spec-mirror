@@ -6,12 +6,12 @@ section_id: "A.15.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:4 — Solution"
-line_start: 34594
-line_end: 34743
+line_start: 34541
+line_end: 34690
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ An arrangement remains ordinary prose unless another use needs a `U.Structure` a
    Return `missing-governor` only when no current rule can state or test the attempted claim for those participants and that use. Name capability and authority only when their claims are current.
 4. **What must survive interruption, delay or handoff?** Take two histories that leave the same record after support is lost. Give the successor the same later inputs. When would the successor first have to respond differently? Keep enough to tell those histories apart by then. Try a second change even if every first response agrees (A.3.3.PI:5.3). Ask where each needed value resides, who can update and use it, and how they establish that it is current and consistent. Distinguish the state of the world, a claim about it, its carrier and a cue to act.
 
-   **If you need the minimum**, suppose a finite model prescribes one timely response, possibly silence, and one update for each state and input. Every input sequence is possible from every state. The successor knows the rule and how many inputs the promise covers, can execute it in time and has no other access to the past. Start with all states together for zero steps. For each extra step, group states that for every input give the same response and reach the same previous group. Stop at the required horizon or when the groups stop changing. Count the groups possible at handoff. One value per group suffices then. Respond and update to the group for one fewer step. Later steps may require more storage. Two different groups need different values because some common sequence forces a different response. With several acceptable actions, seek a common feasible choice and continuations for the whole group (C.32.LCA:4.4.2). Preserving one rule can require more distinctions than meeting the service promise.
+   **If you need the minimum**, suppose a finite model prescribes one timely response, possibly silence, and one update for each state and input. Every input sequence is possible from every state. The successor knows the rule and how many inputs the promise covers, can execute it in time and has no other access to the past. Start with all states together for zero steps. For each extra step, group states that for every input give the same response and reach the same previous group. Stop at the required horizon or when the groups stop changing. Count the groups possible at handoff. One value per group suffices if the person or device preparing the record can identify and convey the group in time. Respond and update to the group for one fewer step. Count storage for later steps separately. Two different groups need different values because some common sequence forces a different response. With several acceptable actions, seek a common feasible choice and continuations for the whole group (C.32.LCA:4.4.2). Preserving one rule can require more distinctions than meeting the service promise.
 
    For example, request review once, on receiving the last of two confirmations. Each notice confirms A or B. Notices may repeat in any order, even after the request. There are no withdrawals. At handoff all notices received have been processed, including any request due. For one more notice, distinguish “waiting for A”, “waiting for B” and “stay silent either way”. For two notices the last group splits. On A followed by B, a case waiting for both needs a request on B. A completed case needs none. With all four starts possible, the minimum rises from three values to four.
 

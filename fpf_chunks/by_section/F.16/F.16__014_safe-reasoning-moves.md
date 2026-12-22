@@ -6,12 +6,12 @@ section_id: "F.16:13"
 section_title: "Safe reasoning moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__014_safe-reasoning-moves.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:13 — Safe reasoning moves"
-line_start: 138173
-line_end: 138186
+line_start: 137900
+line_end: 137913
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,8 +53,8 @@ keywords:
 1. **Recognize.** State the working situation, failure, and practical gain.
 2. **Bound.** State the reader’s question, the claim and its grounds. Which step will the example help this reader understand? If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
 3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, what makes an incident eligible, and how would the evaluator find an eligible incident that nobody handled?
-4. **Route relations.** Name the defining or testing pattern for each relation. For an alleged proxy, first test direct measurement; if a distinct indicator relation is needed and no rule supplies it, return A.6.RCD `missing-governor`.
-5. **Recover local wording.** Cite the source, edition, and scheme; add an F.17 cell only when the receiving use needs a stable local-meaning address.
+4. **Establish relations.** Show why they hold. Check direct measurement first. Missing a distinct indicator rule blocks the dependent inference (A.6.RCD `missing-governor`).
+5. **Recover local wording.** Cite its source, edition and scheme. Resolve both F.17 cells for F.9.
 6. **Show evidence and evaluation.** Recover the direct evidence-use relations, their descriptive A.10 account and its bounded-reliance disposition.
 
    When evaluation occurs, show its inputs, rule and supported result with any declared scale. Recover Work, Method and exact application/result bindings when claimed or required by the governing rule; add F.10 status or a durable verdict episteme only for their selected uses. Use B.3 only for an actual named assurance claim.

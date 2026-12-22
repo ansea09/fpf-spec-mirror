@@ -6,12 +6,12 @@ section_id: "E.21:6"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.21/E.21__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
   - "E.21:6 — Conformance checklist"
-line_start: 127523
-line_end: 127548
+line_start: 127239
+line_end: 127264
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -57,6 +57,6 @@ keywords:
 | `CC-E21-12` | Keep coordinate rationale separate from improvement proposal rows. |
 | `CC-E21-13` | Keep quality results within their declared receiving use; any further evidence, assurance, gate, work, safety, compliance, release, or publication claim requires its direct relation. |
 | `CC-E21-14` | Do not raise a pattern with a bad `PrecisionRestorationProfile` through related-pattern-boundary, projection, or quality-result praise. When the profile shows defects before the pattern of concern's primary subject action is recoverable, or enough volume to compete with the Solution, lower `EntityOfConcernPrimacyAndSemioBiasResistance` and the affected action and usability coordinates; do not offset that loss with generic related-pattern-boundary praise or correct corpus projection evidence. |
-| `CC-E21-15` | Keep ordinal values as ordinal content-evaluation result claims, not repair targets. Below-floor values require findings or repair. Values at or above the floor receive proposal rows only for concrete non-dominated content opportunities when improvement is requested; a non-`5` value is not automatically a defect. No proposal may raise a value by adding quality proof, guards, relation catalogues, or process evidence that worsens use, affordability, locality, ecology, or the pattern's own subject kind and positive action guidance. The aggregate no-proposal or stop disposition in E.21:4.7 must name checked loci and why no substantive content improvement remains. |
+| `CC-E21-15` | Keep ordinal values as ordinal content-evaluation result claims, not repair targets. Below-floor values require findings or repair. Values at or above the floor receive proposal rows only for concrete non-dominated content opportunities when improvement is requested; a non-`5` value is not automatically a defect. No proposal may raise a value by adding quality proof, guards, relation catalogues, or process evidence that worsens use, affordability, locality, ecology, or the pattern's own subject kind and positive action guidance. The aggregate no-proposal or stop disposition in E.21:4.7 must give the grounds for stopping at the requested result or within the stated search limits. |
 | `CC-E21-16` | When `E.19:4.3.3` use-value replay evidence is current, return a supported value for each coordinate in the declared scope, account for any independently commissioned assessment and keep only materially affected uses whose outcomes can differ distinguishable during assessment. Carry into the durable result only replay distinctions that affect a coordinate rationale, cap, or status; do not create a second clean-use ledger. Apply the required-failure caps and `repairBeforeUse` effects in `E.21:4.5.1`; keep optional absence non-blocking by itself while denying unsupported breadth, transfer, or value-`5` claims. Do not average outcomes, substitute an E.19 label for an ordinal value or status, compensate a failed required use with unrelated strengths, or infer values from a successful label alone. |
 

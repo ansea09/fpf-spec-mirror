@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 90713
-line_end: 90778
+line_start: 90494
+line_end: 90559
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -38,7 +38,7 @@ Before instruction in [Glogger-Frey and colleagues’ study](https://link.spring
 
 * **Change the interpretation.** Being asked to devise criteria on supplied material separates the two achievements. Revise the initial categories and reread earlier studies for how the comparison came about (*best fit* framework synthesis).
 * **Change the question and search.** If we admitted only judgements on supplied cases, we excluded opportunities to observe selection. Ask how learners recognise an informative contrast. Their notes on discarded examples may now matter. What we find can change both the question and our reading of earlier work (*critical interpretive synthesis*).
-* **Make the missing comparison.** Give learners the criteria and let them find a case and justify the disagreement. To find one, start from what warrants a favourable judgement by one criterion. Which feature could defeat the other without disturbing that ground? If the criteria agree on every available case, change the material or the criteria before setting that task. If one criterion is stricter, look for a case passing the more permissive one alone. Even a successful new comparison leaves the earlier learners’ ability open.
+* **Make the missing comparison.** Give learners the criteria and let them find a case and justify the disagreement. To find one, start from what warrants a favourable judgement by one criterion. Which feature could defeat the other without disturbing that ground? Try the reverse too. A stricter criterion can disagree only by refusing what the other allows. If they agree throughout, find different material or reconsider the task. Changing the criteria tests a new comparison. Even a successful new comparison leaves the earlier learners’ ability open.
 
 **Change the synthesis itself.** Give the next author the new study. If our common term “inventor” still merges the two achievements, even a perfect search cannot repair the attribution. Name what each contributor devised and what they received. Search again under the old names too.
 

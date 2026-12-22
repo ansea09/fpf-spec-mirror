@@ -6,12 +6,12 @@ section_id: "C.29.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:11 — SoTA-Echoing"
-line_start: 75692
-line_end: 75725
+line_start: 75559
+line_end: 75592
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -49,7 +49,7 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 [Qiskit Aer's simulator documentation](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html) supplies a comparator: dense state-vector storage, alternative simulation representations, and controls that discard matrix-product-state coefficients. **Adopt** representation-sensitive counting in :4.6 and **reject** treating a truncation setting as an accuracy guarantee for an arbitrary observable. The :5.3 payload arithmetic and restricted product-state construction expose the gain. The suitable general simulator remains unselected until the state family, operations, output and error are known. Reopen the calculation when those conditions or the algorithm change.
 
-For whole lots (§4.3.1), **adapt** [Brown’s completeness criterion](https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm) to a finite stock. If the interval breaks, [Demaine, Ku and Solomon, Lecture 18, pp. 4–6](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/f62798df9d8020e1c92130bd76a26f20_MIT6_006S20_lec18.pdf#page=4) give the subset sum recurrence and its dependence on the numeric target. We use the same choice of taking or skipping a lot to derive score limits. A test of existence alone leaves the best score open.
+For positive integer increments (§4.3.1), **adapt** [Brown’s completeness criterion](https://archive.lib.msu.edu/crcmath/math/math/b/b416.htm) to a finite list. If the interval breaks, [Demaine, Ku and Solomon, Lecture 18, pp. 4–6](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/f62798df9d8020e1c92130bd76a26f20_MIT6_006S20_lec18.pdf#page=4) give the subset sum recurrence and its dependence on the numeric target. We use the same choice of taking or skipping an increment to derive score limits. A test of existence alone leaves the best score open.
 
 #### C.29.2:11.4 - Let executing capabilities change the formulation
 

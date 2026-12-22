@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:5"
 section_title: "Archetypal Grounding - Workplace Introduction and Revision"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__007_archetypal-grounding-workplace-introduction-and-revision.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:5 — Archetypal Grounding - Workplace Introduction and Revision"
-line_start: 12592
-line_end: 12633
+line_start: 12569
+line_end: 12610
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"
@@ -49,7 +49,7 @@ In this constructed example, a team introduces a report-review Method requiring 
 
 Records show that the lesson occurred, but individual rehearsal was repeatedly cancelled. Reports released during the attempt have the required corrections. Observation of review meetings shows that experienced colleagues identified the mismatches and newcomers then corrected them. That observation supports an account of both participants' work on these reports. To decide whether to rely on unaided recognition, it still needs evidence of what newcomers can detect on their own. The proposed learning mechanism remains unsupported.
 
-The method engineer connects delivery records, the sequence of detection and correction, current capability evidence and report outcomes. This supports continuing the existing safeguarded review under its established conditions. It also identifies a rival explanation worth considering: supported joint review may supply the immediate checking function while creating a different opportunity for learning. Whether newcomers learn from that participation remains an open question.
+If the duty is immediate detection, retain joint review where access to experienced colleagues and the cost of their participation meet the conditions for continuing. For independent assignment check what newcomers detect unaided. For learning compare their performance before and after on comparable work. To credit joint review establish its contribution (§4.5).
 
 Suppose a receiving decision now concerns assigning newcomers independent reviews next month. Here is one comparison. Use archived reports with known mismatches, including an unfamiliar unit convention, alongside correct reports using the same conventions. Give each newcomer the ordinary assignment and access to the sources. Keep the answer key with the observer. Can the reviewer identify the conflicting records and also recognize when no correction is needed? Record the first answer, any help given and the final decision, including who made a correction. Include missed reviews when judging timely detection. If help on one report could reveal the next answer, use fresh cases. Allow for any learning that carries over (C.44:4.6).
 

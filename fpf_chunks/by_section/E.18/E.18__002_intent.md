@@ -6,12 +6,12 @@ section_id: "E.18:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__002_intent.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:1 — Intent"
-line_start: 122941
-line_end: 122991
+line_start: 122656
+line_end: 122706
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -60,11 +60,11 @@ GateCrossings account for changed CtxState bindings at an OperationalGate. Publi
 | `TransformationFlowStructure` | one selected A.22 organization identified by O/R/C/F, with participant and connection positions resolved under 5.1 | a description and its valuations retain their own meanings; actual Work and Transformation require their direct grounds |
 | transformation locus | an E.18 locus, path, path slice, substructure, or valuation used to express, constrain, or locate one independently identified actual bounded `U.Transformation` | actual only after the `A.3.4` occurrence basis is grounded; placement, adjacency, shared work, or a common affected referent establishes neither actuality nor composition |
 | functional behavior in a flow | a required-behavior claim positioned in the selected structure, or an actual functioning claim whose bounded change is independently grounded as one `U.Transformation`, with any selected flow position, path, slice, crossing, or valuation named by value | required behavior is not actual change. A selected functional structure, its `ArchitectureStructuralView` and `FunctionalElementClaim` epistemes, an actual transformation, the transformer system, a module allocation, a method, and a Work occurrence remain distinct; C.30.ASV links view use by reference rather than merging them into one functional-element individual |
-| slot-filler locus | a structure-positioned signature, mechanism, work plan, performed work, check, structural reinterpretation, publication, evidence, independently identified result entity or relation occurrence, refresh, or other identified value | not a transformation or a result merely by structure membership. Before calling it a result, say what it is a result of or for and point to the fact or binding that makes that reading true. If either answer is missing, stop; the flow position supplies neither. |
+| slot-filler locus | a structure-positioned signature, mechanism, work plan, performed work, check, structural reinterpretation, publication, evidence, independently identified result entity or relation occurrence, refresh, or other identified value | not a transformation or a result merely by structure membership. Before calling it a result, say what it is a result of or for and point to the fact or binding that makes that reading true. If either is missing, withhold the result claim. |
 | flow valuation | a typed partial mapping on the connection/cut domain in 5.2, with its declared channels, regime and interpretation basis | a new value or assessment does not replace a participant or selected relation occurrence |
 | `FlowPositionRef` | the pair `<transformationFlowStructureRef, localFlowPositionId>` locating one structural position in one TFS | a valuation, path, slice, filling, `DesignRunTag`, value kind, or reference mode may bind a use of the position but does not enter its identity |
 | `SubflowRef` | one parent-relative internal portion identified by the parent, included positions, selected internal relation occurrences and boundary positions | complete participants resolve in the parent; the reference adds no generic containment relation |
-| crossing or gate | one structure-local transition between identified source and receiving positions with their `CtxState` bindings, selected at one `OperationalGate(profile)` | not an F.9 semantic Bridge, scope-membership fact, plane conversion, edition change, A.6.4 arrow or use claim, gate decision, permission, penalty, or publication merely by being drawn or named; each changed binding states its from/to values and establishing basis, while any rule application, gate decision, and permission claim remain separate |
+| GateCrossing | one structure-local transition between identified source and receiving positions with their `CtxState` bindings, selected at one `OperationalGate(profile)` | not an F.9 semantic Bridge, scope-membership fact, plane conversion, edition change, A.6.4 arrow or use claim, gate decision, permission, penalty, or publication merely by being drawn or named; each changed binding states its from/to values and establishing basis, while any rule application, gate decision, and permission claim remain separate |
 | MVPK face | publication of selected structure, path, or crossing material | not the structure semantics and not evidence by itself |
 | refresh locus | a position, connection, crossing or face addressed by one of the slices covering actual dependency closure under 5.13 | the first detected slice does not bound the closure; independent uses remain available |
 

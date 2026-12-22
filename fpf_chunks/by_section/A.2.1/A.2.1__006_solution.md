@@ -6,12 +6,12 @@ section_id: "A.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:4 — Solution"
-line_start: 5578
-line_end: 5718
+line_start: 5564
+line_end: 5704
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -65,7 +65,7 @@ applicability:
   JournalReview-2026 assignment episodes
 ```
 
-`JournalReviewSystemRoleKindDomain` is the exact local C.3 domain defined by A.2. `CoolingPumpKind`, `ShortAssignmentKind`, and arbitrary local kinds cannot fill this species' assigned-kind slot merely because each is a `U.Kind`.
+`JournalReviewSystemRoleKindDomain` is the local C.3 domain defined by A.2. Check the contribution too. A circulation role can have a stable membership rule and still fail the journal’s requirement for a review function.
 
 #### A.2.1:4.2 - A Stronger Species Retains Its Real Participants
 
@@ -96,7 +96,7 @@ A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef con
 
 An assignment assertion or occurrence description can state `assignmentInterval` with a temporal reference, start, end or explicit open end, and continuity claim. A later assertion may close an open interval while referring to the same world-side occurrence when obtaining was uninterrupted. Changed claim content is separately identified under C.2.1.
 
-When evidence is missing, whether the assignment obtained remains `unknown`; the evidence gap by itself establishes neither continuity nor a split. The occurrence ends when its predicate ceases to obtain; evidence of cessation supports a conclusion about when it ended.
+A gap in evidence establishes neither continuity nor a split. Retain what the remaining evidence settles. Where it leaves the predicate open, whether the assignment obtained remains `unknown`.
 
 Keep ordinary interval content here. When a positive temporal aspect itself becomes a relied-on object—its temporal reference, validity or currentness window, duration, cadence, rhythm, or interval structure—use `C.27.TA` for that aspect and keep the assignment occurrence separate. Use `C.27` only for the different question of whether a temporal claim is adequate.
 
@@ -104,7 +104,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-If Alice has overlapping `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
+If the appointment predicate holds for Alice under each of the overlapping commissions `Commission-A` and `Commission-B`, then `ReviewAssignment-A` and `ReviewAssignment-B` are two `ProjectReviewAppointmentAssignment` occurrences even when holder and `ReviewerSystemRole` match. Their commission participants and predicates distinguish them.
 
 “Alice is the reviewer” is a readable existential projection over any qualifying occurrence. It is not a third assignment occurrence. Do not create a generic two-participant assignment beside either appointment simply to support that sentence or F.6.
 

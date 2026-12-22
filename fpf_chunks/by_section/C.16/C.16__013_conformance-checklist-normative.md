@@ -6,12 +6,12 @@ section_id: "C.16:10"
 section_title: "Conformance Checklist (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__013_conformance-checklist-normative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:10 — Conformance Checklist (Normative)"
-line_start: 62635
-line_end: 62649
+line_start: 62531
+line_end: 62545
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -66,5 +66,5 @@ For a proposed model, apply the subject, scale, model and applicable calibration
 7. **Separation:** raw output, indication, actual subject state, result, result episteme, diagnosis, verdict, and decision are not collapsed.
 8. **Comparability:** direct or transformed comparison names its basis and does not upgrade the Scale or mint a common scale.
 9. **Provenance/use:** A.10/G.6 provenance, G.11 currentness, bounded reliance, assurance, and later work remain under their subject patterns.
-10. **Boundary:** no method description, plan, signature, carrier, ledger row, evidence edge, or stored reference is used to infer actual participation, work, or result identity.
+10. **Boundary:** distinguish a record’s existence from grounds in its content for inferring actual participation, Work or result identity. A method description, plan, signature, carrier, ledger row, evidence edge or reference alone need establish none of them.
 

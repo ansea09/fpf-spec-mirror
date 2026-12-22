@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:4 — Solution"
-line_start: 43611
-line_end: 43771
+line_start: 43565
+line_end: 43725
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,10 +52,10 @@ Decide what would let this recipient act or answer. For example, a venue confirm
 1. State the question, the relevant case and time, and the range of results and circumstances it covers. For a decision someone must make, establish who can decide and by when. A question about whether a continuation exists can already have an answer even if no chooser has been designated.
 2. For a specified move, take it as the candidate. When finding a way forward is your task, work back from the result each move must make possible. Which change of arrangement, source, timing or actor would provide a genuinely different way under the constraints? Build or reuse candidate continuations on that basis. Where the route leaves a choice, establish who can choose and which information will be available in time. A continuation can also be fixed by its conditions or a schedule.
 3. State what must hold for each continuation on which the answer relies. Retain the distinctions that change availability or the grounds the recipient must explain, including dependencies between constituent actions under §4.1.1.
-4. Apply the conditions to the facts for this case and window. For a guaranteed choice, group the cases by what the chooser can tell in time. Does each group admit one action with a way to continue throughout that group as more becomes known (C.39 §4.3.4)? To test a proposed rule, look for a reachable case where its prescribed continuation is blocked. A common bound can establish availability for a whole range. Check that the chooser can compute the response from what is available then (A.3.1.QM:4.1.1).
+4. Apply the conditions to the facts for this case and window. For a guaranteed choice, group the cases by what the chooser can tell in time. Does each group admit one action with a way to continue throughout that group as more becomes known (C.39 §4.3.4)? To test a proposed rule, look for a reachable case where its prescribed continuation is blocked. For a promise to finish, also exclude reachable courses under the rule that never deliver or deliver too late. A common bound may settle a whole range. Check that the chooser can compute the response from what is available then (A.3.1.QM:4.1.1).
 5. Return the conclusion requested. For an identified candidate, give `available`, `blocked` or `unknown` with its grounds. One enabled candidate suffices to establish existence. A rule may also establish existence without identifying the same available action in every case. For a complete set, justify that the candidates or the generating rule cover every admissible continuation and determine which satisfy the conditions. Report a partial set or the outstanding distinction where the grounds fall short. An evaluation error retains its own status.
 
-For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Acceptance needs both checks to pass. Repair needs at least one failed check and a repair proposal that concerns this design.
+For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Enable acceptance exactly when both checks pass. Enable repair exactly when at least one fails and the repair proposal concerns this design.
 
 | Alternative | Present facts | Result shown on the card |
 | --- | --- | --- |

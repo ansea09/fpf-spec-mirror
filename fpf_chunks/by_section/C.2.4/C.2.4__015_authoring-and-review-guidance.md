@@ -6,12 +6,12 @@ section_id: "C.2.4:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__015_authoring-and-review-guidance.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:14 — Authoring and Review Guidance"
-line_start: 57499
-line_end: 57515
+line_start: 57437
+line_end: 57453
 dependencies:
   - "A.13"
   - "A.15"
@@ -54,7 +54,7 @@ To assign `AE`, ask:
 - which anchors, participants, actions, fields, or meanings are visible;
 - is the direct semantic branch recoverable;
 - is a complete form for that branch publishable;
-- can the named receiving use interpret it without reconstructing the meaning from the source?
+- does the complete form keep its meaning through the named use and support review of a later change without reconstructing it from the source?
 
 #### C.2.4:14.2 - Review prompt
 A reviewer should reject an `AE` claim based only on rhetorical confidence or relation-shaped presentation. The claimed level should be supported by the branch-appropriate anchors, participants, actions, fields, meanings, conditions, bounds, or stable receiving-use structure.

@@ -6,12 +6,12 @@ section_id: "C.16:6"
 section_title: "Scale-type admissibility quick reference (Informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__007_scale-type-admissibility-quick-reference-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:6 — Scale-type admissibility quick reference (Informative)"
-line_start: 62548
-line_end: 62567
+line_start: 62444
+line_end: 62463
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -60,15 +60,15 @@ A.18 governs operation admissibility by Scale type; CG-frame admissibility profi
 | Scale type   | Comparisons    | Location          | Differences        | Ratios                   | Admissible summaries                                  | Typical unsupported anti-patterns                                   |
 | ------------ | -------------- | ----------------- | ------------------ | ------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------- |
 | **Nominal**  | =, ≠           | mode, frequencies | —                  | —                        | counts, proportions                                   | averaging labels; ordering categories without a declared order      |
-| **Ordinal**  | <, =, > (rank) | median, quantiles | **not meaningful** | —                        | order‑respecting summaries (median rank, percentiles) | arithmetic mean of ranks; variance on ranks; linear blends of ranks |
+| **Ordinal**  | <, =, > (rank) | order statistics | **not meaningful** | —                        | quantiles from order alone, retaining the central pair for an even sample median | treating means, variances or blends of ranks as magnitudes of the original property |
 | **Interval** | <, =, >        | mean location     | Δ meaningful       | ratio **not** meaningful | mean, sd of **differences**, correlation              | ratio claims (“twice as hot” in °C); geometric mean                 |
-| **Ratio**    | <, =, >        | mean location     | Δ meaningful       | ratios meaningful        | arithmetic/geometric means, cv, growth rates          | adding heterogeneous units; log on nonpositive values               |
+| **Ratio**    | <, =, >        | mean location     | Δ meaningful       | ratios with nonzero divisor        | arithmetic mean, geometric mean for positive values, CV for positive mean, growth from a positive base          | adding heterogeneous units; log on nonpositive values               |
 
 **Reminders (informative; see A.18 for normative rules).**
 
 - G‑1 (Order). Ordinal transforms preserve the declared order and distinctions.
 - G‑2 (Differences). On interval or ratio, **Δ** is meaningful; on ordinal or nominal, it is undefined.
-- G‑3 (Ratios). Ratios of raw values require a ratio Scale. Ratios of derived differences require their own quantity interpretation and model conditions.
+- G‑3 (Ratios). Ratios of raw values require a ratio Scale and a nonzero divisor. Ratios of derived differences require their own quantity interpretation and model conditions.
 - G‑4 (Unit coherence). Interval or ratio arithmetic presumes compatible units (or a declared conversion).
 - G‑5 (Target polarity). If polarity is targeted, comparisons use distance‑from‑target semantics as declared by the relevant subject pattern, template, and cited method or mechanism.
 

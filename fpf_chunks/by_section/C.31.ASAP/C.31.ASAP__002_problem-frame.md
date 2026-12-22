@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:1 — Problem frame"
-line_start: 81524
-line_end: 81585
+line_start: 81307
+line_end: 81350
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -53,32 +53,14 @@ keywords:
 
 Use this pattern when a practitioner compares architecture alternatives under a declared scale variable or scale window and needs to avoid treating a modularity label, platform label, product-line label, reusable-structure share, or coarse-graining metaphor as an automatic scale-preference claim.
 
-First identify the alternatives, the scale variable and its window, and the grounds and limits of the proposed preference. An adequate ordinary account can finish; `ScaleClaimTriage` can retain it:
+**What would make you change your preference as scale changes?** Identify the outcome that matters and compare the alternatives over the required range (§4.3). Buying a platform, producing it and using it can give three different cost questions. State what supports a preference or what could reverse it. An ordinary answer can suffice. To keep a `ScaleClaimTriage` use §4.2.
 
-```text
-ScaleClaimTriage:
-  architectureAlternativeSetRef:
-  describedHolonRef:
-  claimScopeRef:
-  selectedContextSliceRefs:
-  modelUseStructureRef?:
-  scaleVariableRef:
-  scaleWindowRef:
-  claimedPreferenceUnderScale:
-  slopeEvidenceRef, scaleProbeEvidenceRef, comparisonBasisRef, or noProbeReason:
-  expectedStableOrImprovingStructure?:
-  exceptionGrowthRisk?:
-  sourceReturnCondition?:
-  relatedClaimGovernanceIfClaimed:
-  stopCondition:
-```
-
-Ordinary use starts by naming:
+Start by identifying
 
 - the alternatives and described holon;
 - the `U.ClaimScope` and relevant A.2.6 `U.ContextSlice` membership;
 - the scale variable and scale window;
-- the claimed preference under scale and whose price, effort or other outcome the commission asks you to compare;
+- the comparison to make or preference to examine and whose price, effort or other outcome matters,
 - the observations or derivation supporting the proposed scale behavior, or what remains open in their absence;
 - the structural feature or exception behavior on which that preference depends, when it calls for either.
 

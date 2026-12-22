@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 35711
-line_end: 35802
+line_start: 35658
+line_end: 35749
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -30,7 +30,7 @@ keywords:
 
 Choose an occasion in the work, show how the method could help and make the operation accessible. What would justify keeping this arrangement?
 
-Stop if what you know rules out a worthwhile gain. Construct a countercase or run a trial only if the result could change your choice.
+For optional inquiry, stop if what you know rules out a worthwhile gain. Seek a countercase or run a trial when it could change the choice and warrants the effort. Carry out any separately required trial.
 
 #### A.15.11:4.1 - Choose the work and the possible contribution
 
@@ -76,7 +76,7 @@ Keep a way to raise a consequential concern that none of the listed checks expre
 
 An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
 
-**Could the occasion itself give away the answer?** Name the choice the performer should make. To leave a yes-or-no question open, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
+**Could the occasion itself give away the answer?** Name the choice the performer should make. A cue can make one answer more likely without revealing it. To leave both answers to a yes-or-no question possible, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
 
 Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
 
@@ -90,7 +90,7 @@ What does the task require? A clearer cue or a colleague’s answer may suffice.
 
 #### A.15.11:4.5 - Try the intended arrangement
 
-When a trial can change the arrangement decision and its result is not already available, use a safe instance of the receiving work. Establish whether the cue is encountered, whether its relevance can be recovered, and what the participant then does.
+Run a required trial. For an optional one, check what it could still change in the choice of arrangement and whether finding out warrants the effort. For either, use a safe instance of the receiving work. Does the participant encounter the cue, recover its relevance and act on it?
 
 Include a condition that defeats the proposed match when a plausible false recommendation could change the outcome.
 

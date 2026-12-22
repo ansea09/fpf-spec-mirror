@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:5 — Archetypal grounding"
-line_start: 20942
-line_end: 21061
+line_start: 20908
+line_end: 21027
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -79,7 +79,7 @@ RT's representation note retains duration assignments, pulse constancy and cycle
 
 Two authors can independently report the same connections. To establish a transition, find Work that used this table to produce this diagram and relate their interpretation rules. Take the following identities, bindings and Work as givens. Without the table, diagram and omitted qualifiers we cannot replay the preservation check.
 
-Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. `Y` is a candidate episteme, not automatically a `U.View`.
+Source episteme `CoolingLoopRelationTable-X` and receiving episteme `CoolingLoopDependencyDiagram-Y` state the same two connection claims about `CoolingLoop-7` under effective schemes `TabularPlantScheme-5` and `DirectedDiagramPlantScheme-3`. Assume each row names an outlet and the connected inlet. Under the diagram’s outlet-to-inlet convention, draw that arrow and carry over any condition on the connection. `Y` need not be a `U.View`.
 
 The epistemes `TabularPlantInterpretationRulesDescription-5` and `DirectedDiagramPlantInterpretationRulesDescription-3` identify the rules for reading the table and diagram respectively. Each describes the effective interpretation at one endpoint. Independently selected `CoolingLoopReviewModelUseStructure` satisfies A.1.1 because its model-use organization changes this review.
 
@@ -141,7 +141,7 @@ A representation is changed mainly to teach or explain an existing face. Use E.1
 
 #### A.6.3.RT:5.4.a - Boundary to bridge-bearing comparison
 
-A local reliability note about Pump P-2 becomes a comparison claiming operational equivalence with Unit U-7 in another plant. That is not merely representation change. Keep any local representation delta in RT. Under F.9, first resolve the two F.17 `SchemeSenseCell` values and test that a Bridge obtains; then state the separate C.2.1 bounded-use claim for this equivalence or substitution use.
+A claim of operational equivalence between Pump P-2 and Unit U-7 at another plant needs grounds about both units under the required conditions and criteria. If comparison relies on correspondence across semantic contexts, resolve the F.17 `SchemeSenseCell` values, test the F.9 Bridge and justify its use under C.2.1. Use A.6.4 to test a proposed transfer of a finding between units. Keep any local representation change in RT.
 
 #### A.6.3.RT:5.4.b - Boundary to carrier work
 

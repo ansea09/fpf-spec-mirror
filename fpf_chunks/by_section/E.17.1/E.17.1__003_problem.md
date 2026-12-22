@@ -6,12 +6,12 @@ section_id: "E.17.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__003_problem.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:2 — Problem"
-line_start: 119155
-line_end: 119169
+line_start: 118912
+line_end: 118926
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -42,7 +42,7 @@ When recurring viewpoint families lack a stable catalogue:
 1. **Each domain invents local viewpoint families.**
    Similar families reappear under slightly different labels, but no stable catalogue `U.Episteme` records whether the underlying viewpoints are the same.
 2. **Viewpoint identity drifts.**
-   A family called `functional`, `capability`, or `operational` may differ only in name or may differ in meaning. Without a stable catalogue, users have no systematic way to tell.
+   A family called `functional`, `capability`, or `operational` may differ only in name or may differ in meaning. A catalogue saves later users from tracing the conventions afresh.
 3. **No catalogue entry to import.**
    Each describing use that needs the family must restate it locally instead of importing an existing bundle.
 4. **No reusable local declaration.**

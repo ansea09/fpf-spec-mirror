@@ -6,12 +6,12 @@ section_id: "E.17.1:4"
 section_title: "Solution - one catalogue episteme with local bundle declarations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__005_solution-one-catalogue-episteme-with-local-bundle-declarations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:4 — Solution - one catalogue episteme with local bundle declarations"
-line_start: 119180
-line_end: 119290
+line_start: 118937
+line_end: 119047
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -70,7 +70,7 @@ An eligible replacement for `R_L` must also resolve the catalogue’s designator
 - the `U.ViewpointRef` members and target-kind compatibility claim for each declaration; and
 - only maintenance claims currently needed, using the branch that matches the present claim:
   - for a current maintenance-System claim, cite the admitted maintenance `U.System`; cite a local system-role kind and its independently evaluated classification only when that classification is current;
-  - for a claim about actual maintenance Work, use A.15.1 for the dated Work. Apply A.13 to the service that performed it or to the Systems whose respective contributions you attribute. For separate jobs, identify what each accomplished. Add F.6 when attributing a particular contribution to its performer under that performer's obtaining assignment. A comparison of catalogue editions can establish that an entry was corrected even when the editor is unknown;
+  - for a claim about actual maintenance Work, use A.15.1 for the dated Work. Apply A.13 to the System or Systems that carried out the work at the scale claimed. For separate jobs, identify what each accomplished. Add F.6 when attributing a particular contribution to its performer under that performer's obtaining assignment. A comparison of catalogue editions can establish that an entry was corrected even when the editor is unknown;
   - for current maintenance responsibility, identify the duty, its holder and the applicable grounds. An obtaining assignment and a rule that attaches the duty to its holder can settle the question. Where grounds are missing, state which duty or holder is still unresolved;
   - for prospective maintenance guidance, retain only the change-control note, intended maintenance condition or `U.WorkPlan`, and scope tag; this content asserts no performed Work, current assignment, or responsibility.
 
@@ -118,7 +118,7 @@ When you name a family designator for a describing use, resolve catalogue editio
 
 A local subset identifies its source catalogue edition L, family designator, members used and omissions. When the project also asks you to choose a subset for a practical question, use §14.1.
 
-A multi-library use preserves each `<editionDesignator(L), familyDesignator>` source and member provenance rather than flattening everything into one unnamed family. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
+When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
 
 Construction, identity viewing, transformation, declaration membership, selection, naming, rendering, or publication grants neither `U.Viewpoint` nor `U.View` membership.
 

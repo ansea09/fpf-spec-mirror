@@ -6,12 +6,12 @@ section_id: "E.17.1:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__017_authoring-and-review-guidance.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:16 — Authoring and Review Guidance"
-line_start: 119487
-line_end: 119518
+line_start: 119246
+line_end: 119277
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -59,7 +59,7 @@ They should also check whether a local project has silently forked the bundle wh
 
 #### E.17.1:16.3 - For integrators and librarians
 
-Integrators should keep libraries small, curated, and editioned. Publish only the smallest declaration set the current reuse needs:
+Integrators should keep libraries small, curated, and editioned. Select declarations for the intended reuse:
 
 - one stable core declaration when a recurring family is established,
 - one explicit local extension only when local membership or meaning changes,

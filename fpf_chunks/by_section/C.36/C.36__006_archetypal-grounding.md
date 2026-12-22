@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 88071
-line_end: 88141
+line_start: 87840
+line_end: 87910
 dependencies:
   - "A.1"
   - "A.10"
@@ -67,7 +67,7 @@ For example, a dance school asks how earlier festival feedback might change what
 
 Suppose the school gives trainees recordings of the twelve rehearsals. If the camera shows only the players, it leaves the six silent cues out of view. Check what other opportunities they have to see the leader. With only those recordings, changing the camera angle can make the gesture available. That change addresses access. It still leaves the school to find out what the trainees can do.
 
-Suppose instead that all twelve recordings show the leaders clearly. In a trial with the players, trainees imitate the downbeat but omit the preparation. The players enter late. In this account, the trainees saw the complete cue and reproduced only its final movement. Have them compare entries with and without the preparation, then conduct a new entrance and listen to the result.
+Suppose instead that all twelve recordings show the leaders clearly. In a trial with the players, trainees imitate the downbeat but omit the preparation. The players enter late. The complete cue was visible. To tell whether trainees noticed the preparation then, look for evidence from that viewing. On a new recording ask what lets the players time their entry, before mentioning the preparation. Naming it first tests prompted recognition. Have them compare entries with and without the preparation, then conduct a new entrance and listen to the result.
 
 Now suppose all twelve leaders can already bring players in silently, and a rehearsal director assigned a spoken count to six and a gesture to six. The observed split then reflects the assignments. If the trainees also succeed in their concert work and can demonstrate the method to their successors, keep the arrangement for that purpose. If the next leaders must choose the cue themselves, let them decide with the performance setting known and the cue left open. If an experienced director will keep making that decision for them, the ability to carry it out may suffice.
 
@@ -89,7 +89,7 @@ A festival uses “contemporary” for performances, a way of teaching and a bod
 
 Identify the variant in the festival archive. Agree with teachers which features students must practise for the class to count. If the point is to coordinate a duet lift, a class practising only the floorwork in the same clip does not qualify. Recover from lesson records which classes taught the lift. Check the correspondence again if the choreography or syllabus changes (§4.1).
 
-Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six distinct partner classes document teaching it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with supplying a change, look for its use in teaching or rehearsal.
+Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six distinct partner classes document teaching it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with a change, trace which part teachers used and how it changed their teaching. They might already have taught that way.
 
 The project's next move may concern the archive (`C.18`), the pool of variants (`C.19`), a declared selection (`G.5`), teaching, recognition or platform mediation. Use `E.24.PUB` for a publication occurrence or audience availability and `E.17` for a source-backed projection.
 
@@ -126,7 +126,7 @@ In a constructed dance-school case, the same teachers and learners have repeated
 
 Continue the arrangement for that class. The teachers' remaining time is needed to run it; an additional comparison would displace useful teaching without changing the present continuation. The account need not invent a rival explanation or a study, and it makes no claim about other schools or long-term retention.
 
-Now suppose the next class must learn from the archive without teacher assistance. The current observations do not support that receiving condition. The school has an authorized preparation session in which the learners can try a representative task, access and support are available, and its result will determine whether the archive-only arrangement can be used or teaching support must remain.
+Now suppose the school is considering archive-only study for the next class. The current observations do not support that receiving condition. The school has an authorized preparation session in which the learners can try a representative task with only the access and support allowed for independent use, and its result will determine whether the archive-only arrangement can be used or teaching support must remain.
 
-Select that bounded trial through the teaching Method. This completes the recommendation to test, not the trial or a transmission claim for the new condition. A later tested-change claim must use the actual receiving Work and observations; causal explanation remains a separate question.
+Select the trial if its expected benefit warrants the effort and the teacher can arrange it without giving away the step under test. This completes the recommendation to test, not the trial or a transmission claim for the new condition. A later tested-change claim must use the actual receiving Work and observations; causal explanation remains a separate question.
 

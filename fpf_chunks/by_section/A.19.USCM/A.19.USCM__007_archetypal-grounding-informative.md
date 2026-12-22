@@ -6,12 +6,12 @@ section_id: "A.19.USCM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__007_archetypal-grounding-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:5 — Archetypal Grounding — informative"
-line_start: 41425
-line_end: 41449
+line_start: 41373
+line_end: 41397
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -36,7 +36,7 @@ A program manager evaluates competing rollout plans for a product launch.
 * The admitted profile includes measures like `{Cost, LeadTime, Reliability, RiskExposure, CarbonPerUnit}`.
 * The CG-Spec's SCP states the allowed transforms and their output meanings. A rescaling that preserves a ratio chart uses a positive factor; an interval-chart conversion uses its admissible affine rule. A different scoring function declares its score Scale and valuation instead of claiming that any monotone function preserves the original quantity.
 * The manager uses the declared scoring method to obtain a profile such as `{UtilityScore, RiskScore}`. Both dimensions remain available for comparison.
-* A plan lacks sufficient evidence for RiskExposure. In this constructed case the declared method can return a bounded risk-score interval from the available inputs, and the effective failure policy permits that qualified output. ScoreEligibility returns degrade only if the non-evidence conditions still hold. Audit retains the interval meaning, limitation and CN/CG editions. If the method has no defined result on the available inputs, the result is abstain instead.
+* A plan lacks sufficient evidence for RiskExposure. Here the remaining evidence confines exposure to `[L,U]`. With a nondecreasing risk score `g` on that range, `g(L) ≤ g(exposure) ≤ g(U)`. The declared method and failure policy permit this interval. ScoreEligibility returns degrade only if the non-evidence conditions still hold. Audit retains the interval meaning, limitation and CN/CG editions. If the method has no defined result on the available inputs, the result is abstain instead.
 
 A downstream comparison can use that interval only under a rule that accepts its meaning and uncertainty. The audit identifies the grounds; it does not supply a missing comparison rule.
 

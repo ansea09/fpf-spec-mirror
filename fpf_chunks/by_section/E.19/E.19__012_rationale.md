@@ -6,12 +6,12 @@ section_id: "E.19:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__012_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:10 — Rationale"
-line_start: 126482
-line_end: 126487
+line_start: 126190
+line_end: 126195
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -38,7 +38,7 @@ keywords:
 
 ### E.19:10 - Rationale
 
-Patterns are both **teaching publications** and **normative guidance publications**. A specification that grows without explicit quality gates can become a patchwork: locally good, globally inconsistent. A profile-based gate combines a short common baseline with depth selected for the live risk and pattern kind.
+Patterns guide practitioners and explain the choices their use requires. A separate learning goal can call for a pedagogical companion (E.8:4.2.1.1). A collection of locally sound instructions can still be inconsistent as a whole. A common baseline with depth selected for the live risk and pattern kind helps detect those conflicts.
 
 The baseline profile protects cross-pattern comparability and editorial sanity. Risk-selected profiles keep depth where it matters: norms, SoTA claims, cross-context reuse, terminology changes, staleness refresh, and reader fit. A pattern that is admissible in package terms but speaks to the wrong reader is still a review defect.
 

@@ -6,12 +6,12 @@ section_id: "A.2.9:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__012_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:9 — Consequences"
-line_start: 10062
-line_end: 10076
+line_start: 10039
+line_end: 10053
 dependencies:
   - "A.10"
   - "A.13"
@@ -50,7 +50,7 @@ keywords:
 * Explicit references to approvals, authorizations, and notices support state-condition and admission checks when the selected predicate or direct consumer requires the act.
 * Provides stable provenance: commitments, granted permissions, and status transitions can cite the **instituting act** explicitly.
 * Makes the actual performer recoverable in occurrence and institutional-provenance claims.
-* Lets a practitioner judge one named receiving use and repair the smallest blocker without first building a complete occurrence record.
+* Lets a practitioner judge one named receiving use and choose a feasible repair without first building a complete occurrence record.
 * Keeps observed response, achieved use, later action or change, causal contribution, and permission or admissibility as separately testable questions.
 
 **Trade-offs / mitigations**

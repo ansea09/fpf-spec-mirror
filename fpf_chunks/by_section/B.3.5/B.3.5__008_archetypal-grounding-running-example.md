@@ -6,12 +6,12 @@ section_id: "B.3.5:6"
 section_title: "Archetypal Grounding - Running example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__008_archetypal-grounding-running-example.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:6 — Archetypal Grounding - Running example"
-line_start: 48664
-line_end: 48699
+line_start: 48602
+line_end: 48637
 dependencies:
   - "B.3"
   - "C.13"
@@ -33,13 +33,13 @@ Suppose a later inventory glossary widens that phrase to include uninstalled spa
 * **Constructive grounding (Γₘ).**
   In the background, the published assertion links to `:trace_Γₘ_sum_456`, a C.2.1 episteme that names the pump and skid, the direct fastening, coupling, enclosure, terminal, flange, and seal occurrences that obtain, the applicable skid assembly rule, and the skid reidentification rule. An auditor replays that account to inspect the assertion's basis.
 
-  The same listed parts under a different assembly can form another whole, while a permitted pump replacement can preserve Skid12; the relations and reidentification rule, not the trace or input list, decide. If both installed equipment and its next service are in question, identify the service obligation separately. Two configurations with the same installed pump can require different service under their operating conditions or agreements. Select the additional relation on which the service decision depends. The pump-to-skid assertion alone can finish a request confined to installation.
+  The same listed parts under a different assembly can form another whole, while a permitted pump replacement can preserve Skid12; the relations and reidentification rule, not the trace or input list, decide. If both installed equipment and its next service are in question, identify the service obligation separately. Two configurations with the same installed pump can require different service under their operating conditions or agreements. Select the additional relation on which the service decision depends. A reference to the established pump-to-skid relation can suffice for a request confined to that installation.
 
 * **Assurance stance & R-lane.**
 Because the assertion is linked to the construction account required by its elected branch, authors set `tv:validationMode=axiomatic`. The account makes the relation's basis inspectable. B.3.3 considers the grounding and its currentness for the receiving claim and use.
 
 * **Contrast (epistemic).**
-The team also publishes `:MassFlowRepresentation RepresentationOf :FlowModel`. The diagram legend binds its arrow and displayed quantity to the mass-flow variable of this edition of `:FlowModel`. The reviewer can check that correspondence against the model. If the engineer also needs to know the accuracy of the displayed flow at a stated operating point, the calibration results for the installed meter and configuration bear on that further claim. Record the applicable validation mode for each claim covered by the profile. A configuration change can reopen the measurement conclusion while the legend still expresses the same model variable.
+The team also publishes `:MassFlowRepresentation RepresentationOf :FlowModel`. The diagram legend binds its arrow and displayed quantity to the mass-flow variable of this edition of `:FlowModel`. The reviewer can check that correspondence against the model. If the engineer also needs to know the accuracy of the displayed flow at a stated operating point, check both the installed meter’s calibration and the transformations from reading to display under those conditions. Record the applicable validation mode for each claim covered by the profile. A configuration change can reopen the measurement conclusion while the legend still expresses the same model variable.
 
 Result: **one** visible relation for engineers, a grounding reference and a validation-mode declaration for reviewers.
 

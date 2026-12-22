@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 19998
-line_end: 20151
+line_start: 19964
+line_end: 20117
 dependencies:
   - "A.15"
   - "A.20"
@@ -121,7 +121,7 @@ Ordinary direct semantic compression needs no `coarseningBranch`: state its conc
 | Optional branch cue | Additional rule it selects |
 | --- | --- |
 | source-pinned surrogate, index, or handle | Keep the named source directly reachable and limit the candidate to source-finding, retrieval, or orientation. Naming an `authoritySourceRef` only routes return to its governed relation. |
-| privacy or redaction | State the permitted audience, what the released account can support and which uses the withheld information affects. Give authorized reviewers a route to the details needed for their duties. A required full inventory belongs with the party authorized to inspect it. Keep restricted details out of disclosures that would identify the subjects. |
+| privacy or redaction | What could this audience infer by combining retained details with prior knowledge? Limit disclosure accordingly. Name the audience, permitted uses and uses that need omitted details. Keep any required inventory with the authorised party and give authorised reviewers access to what they need. |
 | exceptional interop-facing simplification | Keep `X`, `Y`, and `c` recoverable and name the operative relation claim, such as bounded contrast, broader/narrower, partial overlap, proxy, or lossy normalization. Use E.17.ID.CR when bounded comparison is primary. For an equivalence, substitution, or projection claim, establish the operative relation and support its bounded use under the pattern that governs that relation. Use F.9 when the claim requires a Bridge between local senses with different interpretation bases, and state its bounded-use claim separately; an F.9.1 stance note is optional reader help about that claim. |
 | aggregation or quotient condition | Name the distinctions combined and the aggregation rule while `Y` still concerns the same EntityOfConcern as `X`. A bounded selected set may appear inside `Y`'s claim content but is not an endpoint by itself. If several entities or alternatives become a new class-level or proxy EntityOfConcern, use A.6.4. |
 
@@ -169,8 +169,8 @@ Why check a whole group when only some of its members need checking? A rule usin
 | A short reading note about an already constituted F.9 bounded-use claim | `F.9.1`; a Card is optional packaging rather than a prerequisite |
 | Changed EntityOfConcern or proxy EntityOfConcern | `A.6.4` |
 | Carrier, export, OCR or parsing, or front-end behavior is primary | `A.7` first; then `A.6.3.RT`, `A.6.3.CSC`, `A.6.4`, or interpretation sources only if meaning-bearing structure, loss, retargeting, or interpretive lift is live |
-| Briefing treated as a Work plan or execution cue, or Work is asserted | The applicable `A.15` pattern for the plan or Work; for an authority-looking claim, select the matching `A.6` `A6-AW-*` row by the assertion and follow its direct subject pattern |
-| Constraint, gate, approval, assurance, or adjudication claim | Use the direct pattern for the asserted claim: `A.20` for the constraint and `A.21` for the gate. For authority-looking wording, first select the matching `A.6` `A6-AW-*` row by the assertion and follow its direct subject pattern |
+| Briefing treated as a Work plan or execution cue, or Work is asserted | The applicable `A.15` pattern for the plan or Work; for an authority-looking claim, select the matching `A6-AW-*` row in A.6.B §4.5 by the assertion and follow its direct subject pattern |
+| Constraint, gate, approval, assurance, or adjudication claim | Use the direct pattern for the asserted claim: `A.20` for the constraint and `A.21` for the gate. For authority-looking wording, first select the matching `A6-AW-*` row in A.6.B §4.5 by the assertion and follow its direct subject pattern |
 
 Neighboring guidance may cite CSC when controlled loss, narrower use, and source return become the primary question. CSC does not replace the concrete definitions, tests, methods, evidence rules, work rules, or gate rules used by those other questions.
 

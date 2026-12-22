@@ -6,12 +6,12 @@ section_id: "C.3:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__007_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:5 — Solution"
-line_start: 58875
-line_end: 58900
+line_start: 58813
+line_end: 58838
 dependencies:
   - "A.1"
   - "A.11"
@@ -64,7 +64,7 @@ For example, to order fittings for **all** compatible seats, the buyer needs a w
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
 3. **Use the right declaration (C.3.2).** For repeated use consider a `KindSignature`. Check candidate `ValueKind` and applicability first.
 4. **Check the condition itself.** A quality, relation, construction, episteme, registration, certification, publication occurrence or legal status can decide membership. Apply its own pattern. Serving as evidence alone does not make it a condition.
-5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. Otherwise report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
+5. **Keep four outcomes distinct.** Outside applicability, report `not-applicable`. If applicability is unresolved, withhold classification. Within applicability report `true` for satisfaction, `false` for failure and `unknown` if unsettled. Missing facts elsewhere in a compound criterion leave an independently settled result intact. A guard can decline use without changing the result.
 6. **Materialize an extension only for use.** A query, quantification, comparison or review may need the confirmed set (§4). Its rows create neither a collection nor a classification relation.
 7. **Keep the subjects distinct.** Formality characterizes the declaration. Scope belongs to claims or capabilities. `U.Work` is a kind. Establish each dated `W : U.Work` independently of the plan, log, card, fields or carrier describing it.
 

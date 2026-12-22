@@ -6,12 +6,12 @@ section_id: "D.5:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__016_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:11 — Relations"
-line_start: 102595
-line_end: 102604
+line_start: 102377
+line_end: 102386
 dependencies:
   - "A.10"
   - "B.3"
@@ -23,7 +23,6 @@ dependencies:
   - "D.3"
   - "D.4"
   - "E.13"
-  - "E.17"
   - "E.5.4"
 keywords:
 ---
@@ -36,5 +35,5 @@ keywords:
 - Coordinates with `B.3` for assurance relation and reliance.
 - Coordinates with `C.16` for metric and measurement construction.
 - Coordinates with `C.28` for causal fairness, including counterfactual-identification assumptions, estimation consistency when an estimate is used, and the bounded causal-use support result.
-- Coordinates with `E.17` when publication or publication-use relation changes admissible use.
+- Use `E.17` to present an accepted account to different readers and `E.24.PUB` to establish what was made available, in which form and to whom.
 

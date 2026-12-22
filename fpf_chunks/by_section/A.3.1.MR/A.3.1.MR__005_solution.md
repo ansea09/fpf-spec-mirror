@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:4 — Solution"
-line_start: 10903
-line_end: 10977
+line_start: 10880
+line_end: 10954
 dependencies:
   - "A.10"
   - "A.13"
@@ -30,15 +30,15 @@ keywords:
 
 ### A.3.1.MR:4 - Solution
 
-For every materially different reusable way that still fits the evidence, write a separate candidate account. Treat each account as one `U.Episteme`; use `A.3.1` to decide the candidate's Method identity while retaining the account's source support and limits. Apply `A.3.2` when the account concerns that admitted Method and a MethodDescription membership claim is needed.
+Start with the alternatives suggested by the work, sources or commission. Which differences would change the next decision? Group open possibilities by those differences. State the range you could examine. A claim that only one way fits needs grounds that the range covers the alternatives relevant to that use.
 
 #### A.3.1.MR:4.1 - Identify each candidate account truthfully
 
-Each positive candidate account is one `U.Episteme`. Before Method admission, give each possible reusable way a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
+Each positive candidate account is one `U.Episteme`. Before Method admission, give each candidate you can distinguish a working designation. That provisionally identified candidate is the account’s `EntityOfConcern`. Supply enough detail to tell it from rivals. Which actions might the performer repeat? Under what conditions and with which kinds of participants? What result or preserved condition would they seek, what can vary and where might the way cease to apply? Keep each claim within its source support.
 
 The account's effective reference scheme states only the designation and interpretation rules needed to read source terms such as performer, activity, cue, event, result, and stop. Add measurement or comparison rules only when the account uses them. This provisional entity identification admits neither a `U.Method` nor a `U.MethodDescription`.
 
-When two or more candidate reusable ways still fit the evidence, return one account episteme per candidate. Each account may mention the rivals while retaining its own `EntityOfConcern`.
+Return one account per candidate supported at that grain. Keep unresolved alternatives visible. Use `A.3.1` for Method identity and `A.3.2` for a claim that an account describes the admitted Method.
 
 Compare them in ordinary working prose. If a later use depends on a selected comparison structure, use `A.22` to identify its candidate constituents, independently obtaining relations, applied constraints and selection-use frame; a separate episteme can describe that structure. Retaining or reusing a comparison does not by itself require this construction. Several candidates do not by themselves form one subject for a combined account.
 
@@ -54,7 +54,7 @@ If no candidate entity or truthful effective scheme can be recovered, lower the 
 4. **Expose how evidence was constructed and what it misses.** State which performers, objects, successful, failed, or atypical occurrences were observable and which contributions—such as embodied perception, conversation, manual adjustment, discretion, or tacit know-how—may be absent.
 
    For event data, name the preparation Method, relied-on description or configuration, source data, dated preparation Work, resulting event-log episteme, the identified event-data collection or structure that the log describes, and the interpretation scheme. If a relied-on Method, configuration, source, correlation key, event-state encoding, or observation window is unavailable, return that limit before mining.
-5. **Distinguish each candidate subject.** For every materially different possible reusable way, state the provisional identity and scheme from §4.1. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
+5. **Distinguish each candidate subject.** For each way distinguished under §4.1, state its provisional identity and scheme. If two candidates cannot be told apart without unsupported claims, retain the ambiguity or lower the result.
 6. **Write one account per candidate.** Ask the `A.3.1` questions without granting Method membership: applicability, participant meanings, preconditions, intended result or preserved condition, reusable actions, supported parts or interfaces, allowed variation, and stops. Mark every unsupported position unknown rather than filling a familiar template.
 7. **Compare stability, variation, and alternatives.** Where several occurrences are needed, ask what recurs across them, what changes with the situation, what may be a performer-specific habit or local workaround, and whether another account explains the same evidence. Frequency alone establishes neither a Method part nor its value.
 8. **State a distinguishing question when it changes use.** If separating, repairing or lowering the candidates matters to the receiving use, identify the meaningful difference and the representative occurrence, trial, comparison or additional source that could expose it. When the evidence begins with an instruction or a selected case, check which choices it leaves open (§4.2.1). When using held-out evidence to answer the question, keep it out of account construction. The question need not be answerable now and is not a study commitment. A source-traceable provisional account can finish without designing unavailable or irrelevant follow-up.
@@ -80,7 +80,7 @@ Compare the candidates for the part of the work you need to explain. At the scal
 
 | Evidence state | Result |
 | --- | --- |
-| The evidence distinguishes one reusable way at the required grain, from one informative performance or from several, with source limits retained | One source-traceable candidate account. Seek held-out evidence only where the receiving claim still depends on it. |
+| The evidence distinguishes one reusable way within a justified range at the required grain, from one informative performance or from several, with source limits retained | One source-traceable candidate account. Seek held-out evidence only where the receiving claim still depends on it. |
 | Several accounts still explain the observations | One account episteme per candidate with source support, gaps and ambiguity; add a distinguishing question only when it changes recovery or downstream use, and a separate comparison episteme only for a named retained use. |
 | The material shows only what happened or one local regularity | A Work-related record, local regularity, observed sequence, or habit claim; no Method or MethodDescription. |
 | A required candidate identity, scheme, claimed Work occurrence, source support, or evidence-construction premise cannot be grounded | The missing information, relation, Method, configuration, source, or interpretation rule and the dependent claim or receiving use it blocks. Retain any independently supported account or record-only result. |

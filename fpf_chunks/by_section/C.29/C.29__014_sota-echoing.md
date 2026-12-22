@@ -6,12 +6,12 @@ section_id: "C.29:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__014_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:13 — SoTA-Echoing"
-line_start: 74381
-line_end: 74439
+line_start: 74250
+line_end: 74302
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -64,15 +64,9 @@ keywords:
 
 **Question and selected line.** How should a practitioner choose and bound a mathematical representation before relying on its result? Adopt problem-first domain modeling as the first-use Method: recover the question and required precision, choose an adequate construction from known structure and available data, compute its consequence, and check the application conditions. Adapt C.29 as assistance with missing correspondence, loss and transfer conditions, not a preliminary hierarchy of forms.
 
-**Same-case comparison.** Use :4.4's queue question: does halving A's service time increase sustained output? Give both approaches the same arrivals, station times, routing and service assumptions, and a reader who can use maxima, a short recurrence and minutes-per-hour arithmetic. Give both the same bounded work allowance: a four-job prefix, the two specified service-time variations and their use limits. Neither approach receives a trained surrogate, extra observations or a larger literature review.
+**Same-case comparison.** In §4.4, give both approaches the same arrivals, routing, service assumptions, four-job prefix, two service-time variations and a reader who can use maxima and minutes-per-hour arithmetic. To distinguish throughput from latency, construct the departures from arrivals and station availability. A form still needs this calculation. The direct queue method suffices when it already explains the calculation and its limits.
 
-| Usable approach | First action and result | Effort and selection |
-| --- | --- | --- |
-| Direct queue Method with problem-specific assumptions and explanation | Construct departure times from arrival and server availability; compare the original and faster-A schedules. It gives the 4-job/hour rate and the five-minute latency difference, with the explicit no-blocking and constant-service conditions. | The recurrence, two variations and application limits use the stated calculation allowance. Select this direct construction; when its account is adequate, no extra C.29 output is needed. |
-| Generic representation-selection account with C.29 recording | If it starts by choosing and filling a form, it still has to obtain the same recurrence before answering the question. The field hierarchy supplies no different capacity result. | Reject recording as the first move. In :4.1, start with the working question and actual construction; :4.4 permits the same short conditional account and references existing documentation. |
-| Reuse of only “the line produces 4 jobs/hour” for another line or a capacity commitment | The missing step is to recover what a job, station and service interval represent, and whether constant service and no blocking still hold. In the original example, adding the omitted inspection at B changes the result to 3 jobs/hour. | Retain C.29's explicit correspondence/loss return when that information is absent. It costs a return to the source model and application conditions; if the domain account already does this, use it rather than repeat it. |
-
-The first action-changing difference from an output-first procedure is the departure construction, not a more complete form. The retained transfer check can change a reused conclusion or leave reliance unresolved, but it is also part of competent domain modeling. C.29 supplies a reusable entry for that missing work; it is not selected over an already adequate domain Method.
+For a new line, “4 jobs/hour” alone leaves open what each service interval covers. Restoring the omitted inspection changes the rate to 3. Use §4.1 to recover any missing correspondence and §4.5a when the decision relies on actual capacity.
 
 **Source comparison and limits.** [Meng et al., §2.1.2](https://link.springer.com/article/10.1007/s44379-025-00016-0) compares conventional PDE solvers with physics-informed learning through confidence in equations, precision, cost and incomplete knowledge. Adapt that choice discipline, not a claim that the PDE Methods solve this queue. Known equations and a small exact computation favor the direct construction here; missing dynamics or a costly many-query problem can instead make a learned or hybrid candidate worth testing.
 
@@ -86,7 +80,7 @@ The first action-changing difference from an output-first procedure is the depar
 
 Sandberg's examples, available in the [Math section of *Links for 2026-05-12*](https://axisofordinary.substack.com/p/links-for-2026-05-12), suggest several discovery cues used in :4.2b: Stokes and boundary/exterior-derivative relations; de Rham and cohomological obstruction; a CLT fixed-point view; Lawvere-style diagonal constructions; Noether's symmetry/conservation relation; and Legendre, potential-duality and tropical-limit viewpoints. Use the example to find a candidate, then return to the chosen mathematical result and its assumptions before relying on it.
 
-In the CLT-as-RG or fixed-point viewpoint, the Gaussian is an attractive fixed point for finite-variance distributions under the usual normalization; other stable laws are other fixed points under suitable normalization.
+For the classical central limit construction take independent identically distributed summands with finite positive variance. Centre the sum and divide by its standard deviation. Repeating this combination preserves the standard Gaussian law and takes the standardized sums towards it in distribution. Other normalizations and domains of attraction can yield other stable laws.
 
 
 #### C.29:13.2 - Metric/noise coupling as a candidate lens
@@ -117,5 +111,5 @@ Adapt the obstructions and failures-of-compositionality perspective into `LostSt
 
 [Horsman, Stepney, Wagner and Kendon 2014, §§VI–VIII](https://arxiv.org/abs/1309.7979) connect abstract computation with physical preparation, evolution and interpretation. C.29.3 adopts this comparison for digital, analog and stochastic realizations. Its source discussion distinguishes the resulting computational claim, the system model and performed execution.
 
-These Methods are a methodological synthesis. Their worked cases are constructed under the stated models and conditions. Algorithm design, numerical analysis, learning, coding and distributed computation supply further construction techniques, guarantees and cost analysis when the working question needs them.
+**What the two traditions give together.** Take a proposed computation through encoding, execution and interpretation (§§4.1.2–4.1.3). What must a change to an instruction change in the answer? Trace whether the interpreter distinguishes the instructions, the device can prepare and execute them and the recipient can distinguish the required results. A failed comparison locates a place to repair. Compare again after the repair, including the cost and accuracy of realization.
 

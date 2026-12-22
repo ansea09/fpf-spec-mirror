@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 35803
-line_end: 35866
+line_start: 35750
+line_end: 35813
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -36,9 +36,9 @@ A team estimates six hours to add a chart to a weekly report. The existing repor
 
 A planner adds one question beside the estimate: “Which decision becomes better with this addition, compared with the report we already use?” The linked instruction explains how to compare an attainable addition with the current arrangement. For this example, adding and using the question takes ten minutes.
 
-For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue leaves five hours and fifty minutes available for other work compared with adding the chart. A different benefit of the chart would reopen the comparison.
+For this staffing use, the team finds no improved decision and keeps the current report. Under the stated estimates, preparing and using the cue takes five hours and fifty minutes less effort than adding the chart. Who can use the time saved, and when? A different benefit of the chart would reopen the comparison.
 
-For a different, one-off cue whose only possible benefit is saving at most two minutes, while preparation and explanation would take twenty minutes, the planner stops before creating or testing it. The known benefit does not justify that work.
+For a one-off cue, suppose the only possible benefit is saving up to two minutes. Preparing and explaining it would take twenty minutes of equally valuable time. The planner can reject it before building or testing it.
 
 Now change the report case: the new report is needed for an already accepted contractual obligation. The same optional-improvement question no longer settles whether to provide it. The team retains the obligation and compares ways to satisfy it. This contrast narrows the cue to optional additions and prevents an attractive cost comparison from silently changing the commitment.
 
@@ -78,13 +78,13 @@ The cue makes a coordination question available. It does not establish the cause
 
 The teacher now needs a movement-practice method for examining the loss of balance and choosing a suitable exercise within the learner's limits. After practice, the relevant return is to the figure with its rhythm, balance and partner relations occurring together.
 
-Repeating “notice your balance” is unhelpful once the learner already recognizes the difficulty. The next contribution lies in acquisition or execution, not in making the question more prominent.
+Repeating “notice your balance” may remind the learner of the difficulty. If they recognise it but cannot make the adjustment, repetition of the cue alone does not teach the missing skill.
 
 For an artificial performer, the corresponding next contribution must be selected from its sensing, control and learning methods; a human first-person instruction is not automatically an executable robot instruction.
 
 #### A.15.11:5.4 - A checklist supports a handover without claiming completeness
 
-A laboratory's existing handover requires the recipient to know which sample each result concerns. A short execution check asks the producer to compare the identifiers on the result and the specimen record before transfer. The action for an unresolved match is to recover that correspondence before using the result; a tick without that comparison supplies no assurance.
+A laboratory's existing handover requires the recipient to know which sample each result concerns. A short execution check asks the producer to check that the identifiers on the result and specimen record uniquely identify the same sample before transfer. The action for an unresolved match is to recover that correspondence before using the result; a tick without that comparison supplies no assurance.
 
 The identifier check can pass while the recipient cannot use the result because its unit or measurement condition is unclear. The handover therefore leaves room to name a concern outside the listed checks and obtain the relevant explanation. B.5.PI helps develop the question if neither person can yet state it.
 

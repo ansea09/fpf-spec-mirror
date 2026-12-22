@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.PO.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
-line_start: 76320
-line_end: 76554
+line_start: 76187
+line_end: 76421
 dependencies:
   - "A.18"
   - "A.19"
@@ -194,7 +194,7 @@ Suppose each function is allocated to one deployment tier, and for every declare
 
 For a discussion among engineers, combine the name from the discipline with the transdisciplinary role in the same sentence. “The engine is the system we design, the fuel pump is one of its subsystems, and the engine in turn is a subsystem of the aircraft.” A colleague can now reconstruct the whole, the intermediate whole and the part. “Three systems of different sizes” would also fit three unrelated machines. “At three scales” identifies the engineer’s choice of reach when followed by the actual participants and their relationships. The roles can change when the question changes. A request to a storekeeper who already knows the installation may need only the pump identification.
 
-**Read the explanation back.** Give a colleague the passage and ask them to point to the whole structure, the range covered, the position and the thing under discussion. Move a function to another device or replace a model while keeping its subject. Which statements must change? Try a pair on different branches and a caption read alone. Keep one short name if these moves are unambiguous. Give back the qualifier or the linking verb where two readings would lead to different actions.
+**Read the explanation back.** If ambiguity persists, ask a colleague to point to the whole structure, the range covered, the position and the thing under discussion. Move a function to another device or replace a model while keeping its subject. Which statements must change? Try a pair on different branches and a caption read alone. Keep one short name if these moves are unambiguous. Give back the qualifier or the linking verb where two readings would lead to different actions.
 
 ##### C.29.PO:4.3.2 - Follow a design through several orders
 
@@ -222,9 +222,9 @@ If a source calls a network *scale-free*, recover the particular distribution an
 
 ### C.29.PO:5 - Archetypal grounding
 
-A maintenance lead needs a crew authorized for both isolation and pressure testing. Under the same jurisdiction and conditions, the blue crew is authorized for isolation and flushing, and the green crew for isolation and pressure testing. These are the complete lists. Read x ⪯ y as “y is authorized for every operation x is authorized for”. Blue can flush and green cannot. Green can pressure-test and blue cannot. Neither authorization covers the other, although both list two operations. The green crew is authorized for both tasks in this job. A third certificate mentions isolation. Until the lead knows whether it covers pressure testing, it settles only the isolation question. If the contract also specifies the issuer, check who issued the certificate.
+A maintenance lead needs a crew authorized for both isolation and pressure testing. Under the same jurisdiction and conditions, the blue crew is authorized for isolation and flushing, and the green crew for isolation and pressure testing. These are the complete lists. Read x ⪯ y as “y is authorized for every operation x is authorized for”. Blue can flush and green cannot. Green can pressure-test and blue cannot. Neither authorization covers the other, although both list two operations. The green crew is authorized for both tasks in this job. A third certificate authorizes isolation. Until the lead knows whether it covers pressure testing, it settles only the isolation question. If the contract also specifies the issuer, check who issued the certificate.
 
-Now compare two models of the same valve. The common model permits either seal material and either opening speed. One revision fixes the material and the other fixes the speed. For the permissible material/speed combinations the common model is an abstraction of both. Each revision admits a completion the other excludes. A fully specified permissible combination can refine both revisions, so one model can have several incomparable abstractions. Counting how many items the drawings show cannot recover either comparison.
+Now compare two models of the same valve. The common model permits all four combinations of two seal materials and two opening speeds. One revision fixes only the material and the other only the speed. For the permissible material/speed combinations the common model is an abstraction of both. Each revision admits a completion the other excludes. A fully specified permissible combination can refine both revisions, so one model can have several incomparable abstractions. Counting how many items the drawings show cannot recover either comparison.
 
 ### C.29.PO:6 - Bias-Annotation
 
@@ -232,7 +232,7 @@ Lists and diagrams tend to suggest a vertical ranking. A declared preference for
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. In §4.2.4, show two possible cases that only a check within the required group can separate.
+Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grades, recover each required verdict by its threshold. To claim a group must be checked, establish two possible cases that only a check in that group can separate (§4.2.4).
 
 ### C.29.PO:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -246,9 +246,9 @@ The comparison tells you whether a threshold is met, which alternatives remain i
 
 An ordering relation tells you what carries over. If every operation allowed to one crew is allowed to another, permission for a particular operation carries in that direction. Whether a different certificate, operating condition or scale preserves the conclusion depends on the criterion used for that comparison.
 
-*Level* brings height to mind. A higher shelf does not incorporate a lower one. *Scale* can suggest size or extent, which helps a reader ask what the whole assembly must achieve. Neither size nor the word *scale* establishes membership. A large crate can contain a spare pump. An antenna mounted outside a cabinet can be a component of its radio system. Establish the contribution in each case. *Layer* can be apt for a recognizable service or responsibility, even when two layers share a device. *Level of abstraction* invites a different question about one subject. What distinctions do the models allow the reader to make?
+Height and size alone establish neither membership nor refinement. A crate can contain a spare pump. An antenna outside a cabinet can be a component of the radio. Establish how a part contributes to its whole. For refinement, ask instead what the models of one subject distinguish.
 
-The familiar name earns its place when it helps distinguish the whole arrangement, one position and a member at that position. In a protocol *stack*, the transport *layer* groups protocols by the service they provide. A deployment *tier* says where a component runs. A *rung* on the causal *ladder* identifies a class of questions. A new *stage* of work can begin once its actual start conditions hold. A *grade* names a class under its grading rule, and the *degree* of a vertex in a simple undirected graph counts its incident edges. None of these words supplies a universal height. Before using a number as a *rank* or a *depth*, give its rule. When the scales themselves are the subject, identify the constraint or inference connecting them (§4.4).
+Keep a familiar name when it distinguishes the arrangement, one position and a member there. A protocol layer can share a device with another layer. A deployment tier indicates where a component runs. Use §4.3 for the terms and §4.4 when comparing the scales themselves.
 
 Consider two systems, neither of which is part of the other, and a single exchanger incorporated in both. A drawing can repeat its symbol using the same equipment tag, and a table can list both memberships. To settle whether there is one exchanger or two, check the asset and its connections. In the order consisting of that exchanger and those two systems, with each part below its whole, the exchanger is their greatest common lower bound, and the systems have no common upper bound. The first result can already answer which part they share. A model of shared parts can be a lattice if every pair has a greatest lower bound and a least upper bound within the chosen domain. For example, all subsets of two independently selectable channels have intersection and union as those bounds. This gives an operation on channel selections. Whether a combined installation exists is a further question. A.22:4.3a gives the test for carrying information from a representation back to a named structure.
 

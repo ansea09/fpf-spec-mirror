@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:5"
 section_title: "Archetypal Grounding - Representation Difficulty in SSFD"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__007_archetypal-grounding-representation-difficulty-in-ssfd.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:5 — Archetypal Grounding - Representation Difficulty in SSFD"
-line_start: 11911
-line_end: 11928
+line_start: 11888
+line_end: 11905
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -37,5 +37,5 @@ Project 11 records a different application and many reported results. It is neit
 
 The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-In the B2 proposal the team may integrate using provisional supplier evidence, while safety closure requires reconciliation with the signed edition. Suppose a summary diagram labels the provisional integration bundle “ready for safety closure.” An engineer can correct that label now: it is ready for integration, and safety closure still depends on the signed comparison. Recheck the release views that used that label. This repairs a claim about the proposed method before its first trial.
+In the B2 proposal the team may integrate using provisional supplier evidence, while safety closure requires reconciliation with the signed edition. Suppose a summary diagram labels the provisional integration bundle “ready for safety closure.” An engineer can correct that label to “eligible as provisional input to integration under B2”. Safety closure still requires the signed comparison. Recheck the release views that used that label. This repairs a claim about the proposed method before its first trial.
 

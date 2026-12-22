@@ -6,12 +6,12 @@ section_id: "A.6.RCD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:7 — Conformance Checklist"
-line_start: 23920
-line_end: 23938
+line_start: 23886
+line_end: 23904
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -44,7 +44,7 @@ keywords:
 9. **Definition identity and reuse boundary.** A subject-bounded compound-law episteme names the subject as its `EntityOfConcern` and states that reuse does not travel to another subject. A reusable predicate-definition episteme names the reusable predicate definition as its `EntityOfConcern`. Both state applicability and visible base dependencies.
 10. **Definition/signature boundary.** A reusable predicate-definition episteme may satisfy ordinary A.6.0 `U.Signature` membership before relation-kind admission. It is not a `RelationSignature`, does not classify relation occurrences, and does not make one obtain.
 11. **Derived-kind candidate and admission.** When a named use needs stable occurrence semantics, the A.6.RCD application records a derived-kind candidate plus a proposed direct subject settlement covering derivation and dependencies, obtaining, applicability, recurrence where current, and a direct occurrence-identity rule. Apply the admission predicates defined in `E.24` and `E.24.UK`, and the parsimony predicate in `A.11` when current. Neither the proposal nor a `SubjectPatternLocator` admits the kind. Only an admitted relation kind proceeds to an A.6.0 `RelationSignature`; ordinary `U.Signature` membership of a predicate-definition episteme is independent of that branch.
-12. **Primitive-kind settlement.** A primitive candidate records the failed derivation, action-facing loss, independent uses, own obtaining and identity laws, and standalone direct pattern before A.11/E.24/E.24.UK admission can pass.
+12. **Primitive-kind settlement.** A primitive candidate records why the accepted derivations cannot suffice, action-facing loss, independent uses, own obtaining and identity laws, and standalone direct pattern before A.11/E.24/E.24.UK admission can pass.
 13. **Identity never absent.** Explicit individuation can be omitted from ordinary use; an admitted relation kind's identity rule cannot.
 14. **Representation boundary.** Formula, query, graph, tree, path, diagram, row, and name remain representations or designators connected to independently recovered content.
 15. **Neighboring claims.** Apply A.10 when the evidence source-to-use account is implicit or must remain replayable, B.3 for assurance, A.21 for gates, A.15 for work, C.11 or the decision pattern for decisions, E.24.PUB for publication availability and identity, E.17 when a reader-facing form is needed, F.18 for naming, and G.11 for currentness.

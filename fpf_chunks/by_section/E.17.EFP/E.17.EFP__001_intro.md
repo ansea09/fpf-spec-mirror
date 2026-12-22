@@ -6,12 +6,12 @@ section_id: "E.17.EFP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:intro — Intro"
-line_start: 120603
-line_end: 120677
+line_start: 120340
+line_end: 120414
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,17 +67,17 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 **What this buys.** First identify the episteme, then classify the bounded explanation use. The reader can tell which episteme is being published, how a changed target was obtained, and which stronger use remains blocked.
 
-**Not this pattern when.** For an ordinary note, if a source locator plus one natural-language bounded/blocked-use sentence already preserves meaning and prevents the credible overread, use that simpler publication note and stop. To establish rewrite, representation change, coarsening, comparison, retargeting, hypothesis production, evidence, work, assurance, or gate claims, first apply the pattern for each claim. EFP does not establish those claims.
+**Use a simpler note when it suffices.** A locator with a warning may let a reader find the source. To explain, make the needed connection and its grounds accessible. Establish separate claims about rewriting, representation, coarsening, comparison, retargeting, hypotheses, evidence, work, assurance or gate passage under the applicable patterns.
 
 **First output.** One compact explanation-use note naming the exact source or related target episteme, explanation class, source reference, bounded explanation-reader use, blocked downstream use, and reopen or boundary condition.
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** First try a source locator plus one sentence naming the allowed reader help and blocked stronger use. If that resolves an ordinary case, do not instantiate EFP. When class ambiguity still changes the next action, use the compact EFP result without a fuller field block.
+**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop. If a class distinction still changes what to do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
-**Stop condition.** Stop before EFP when the simpler source-linked boundary sentence performs the task. After EFP is triggered, stop when the class, bounded/blocked use, and reopen condition settle the next action. Add no field or check that does not change it.
+**Stop condition.** Finish when the expression and its accessible sources serve the promised use and readers can tell when to return to them. For a partial answer identify the remaining question.
 
 **Bounded explanation-use examples.**
 
@@ -105,7 +105,7 @@ If a generated explanation says "reliable" but no operative claim maps to a sour
 
 **Derivative text and adaptation source-link rule.** A fork, adaptation, abridged guide, translation, generated explanation, tutorial or access-format conversion first undergoes the same identity-and-bounded-sufficiency test. A sufficient partial expression may remain a source expression. Insufficient expression returns the exact missing source content or condition. A changed claim-bearing target requires its own identity and an obtaining direct relation. EFP then qualifies explanation use only if needed.
 
-If the result will guide work or reliance, map each operative claim to its source basis. Use `A.10` when the evidence/provenance account must remain replayable for that reliance. A missing claim-to-source map permits only reader help, a source-gap note, or prospective evidence work.
+If the result will guide work or reliance, map each operative claim to its source basis. Use `A.10` when the evidence/provenance account must remain replayable for that reliance. Withhold reliance on unmapped claims. Keep independently supported uses.
 
 **Published-expression and episteme identity over revision and regeneration.** Reidentify the source or target through ClaimGraph, exact EntityOfConcern and effective ReferenceScheme, then retest expression sufficiency for the declared use. A different selection of source content may remain another sufficient expression of the same edition. Equal words about another concern or under another effective scheme do not establish the same episteme. A changed target requires its direct source-to-target relation. Face, prompt, template, carrier or title alone settles none of these questions.
 

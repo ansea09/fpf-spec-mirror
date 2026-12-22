@@ -6,12 +6,12 @@ section_id: "C.34:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:5 — Archetypal Grounding"
-line_start: 87364
-line_end: 87393
+line_start: 87133
+line_end: 87162
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -54,9 +54,9 @@ A planner now needs the crew responsible for each station. One crew could have A
 
 Source model and generated graph case. A code-agent dependency graph matches module names in the model used as the source, but marks several edges inferred and several regions unexplored. C.34 records the observation class and directionality, the supported dependency correspondence, and the dynamic wiring whose preservation is still unestablished.
 
-The graph may help inspect candidate dependencies; safe-change or release reliance needs the missing structure and the assurance grounds for that use.
+For a proposed change, could the unresolved wiring affect a dependency the change relies on? Resolve that uncertainty, justify the change for all arrangements still possible or limit the conclusion. Check any separate assurance requirements for release.
 
-Candidate and realized structure case. A candidate architecture promises that a service split preserves interface substitutability, but the realized structure adds shared storage and a hidden orchestration dependency. C.34 records preserved interface signatures, lost runtime independence, changed coupling, and a preservation-loss condition that reopens the dependent decision premise before its reuse.
+**Which service can we change independently?** A service split preserves interface signatures. The two services share storage. Under the actual migration procedure a schema change for one service requires stopping the other. That defeats a promise to migrate independently under that procedure even though the signatures still match. Review the procedure and coupling before relying on that promise. Check substitutability against the rest of the interface contract as well.
 
 Use `A.6.M` for substitutability, `A.6.F` for a function or bearer question, `C.31` for changed coupling, `C.30` for the changed structure and `C.32.PAD` for the affected decision as each question requires.
 

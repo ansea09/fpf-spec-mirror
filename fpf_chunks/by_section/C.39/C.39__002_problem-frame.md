@@ -6,12 +6,12 @@ section_id: "C.39:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:1 — Problem frame"
-line_start: 89368
-line_end: 89383
+line_start: 89137
+line_end: 89152
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -41,7 +41,7 @@ Begin with the sought change and what would distinguish its attainment. Reuse an
 
 **When do we need a methodological synthesis?** Several schools may express the same knowledge differently. They may also know how to obtain results the others rely on. To derive, combine and revise their methods from one explanation, recover their shared distinctions, relations and operations and give practitioners a vocabulary for reasoning across the schools (§4.3.3). Use established concepts where they suffice. F.0.2 shows how to recover the conceptual grounds, including differences that change the method. An inquiry about those concepts can end there. Developing one method or arranging several in a working sequence can also be a sufficient achievement in its own right.
 
-If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5).
+**Why do I keep devising the same kinds of methods?** To reconsider which operations to take for granted and how to invent others, use [§4.3.4](https://fpf.tools/C.39:4.3.4). If you lose your place in a line of reasoning, or a reader could continue to apply a rule after it has ceased to hold, use [Tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5).
 
 The first result can be one sufficiently explained candidate, a recovered applicable Method, or a precise unsolved operation and a worthwhile next question. A connected account can extend that result when several uses need it. This transdisciplinary guidance does not supply missing professional knowledge, instruments, skill or permission, and a conditional construction does not establish empirical effectiveness.
 

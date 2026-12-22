@@ -6,12 +6,12 @@ section_id: "A.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:4 — Solution"
-line_start: 5141
-line_end: 5280
+line_start: 5126
+line_end: 5266
 dependencies:
   - "A.1"
   - "A.15"
@@ -72,7 +72,7 @@ J(candidateSystem, systemRoleKind, kindSignatureEdition, contextSlice)
 
 An assignment may be one feature only when the local `KindSignature` explicitly uses that independently obtaining assignment predicate. There is no family-wide rule that assignment means membership. The judgment being computed, a broader-kind judgment, an extension row, or the proposed `U.SubkindOf` occurrence cannot be a premise of the same judgment.
 
-For an admissible candidate and slice, a known failed criterion gives `false`; missing support for a required feature or an unavailable dependency gives `unknown`. Evidence supports the claim that a governed candidate feature holds; the feature and membership criterion determine what is being classified.
+First check applicability (C.3.2). Outside it return `not-applicable` without forming `J`. Otherwise evaluate the membership condition. A failed requirement settles a conjunction as `false` even if another requirement is untested. Return `unknown` only where the available facts leave membership open. Evidence can support a claim about a feature. Whether the evidence itself is required depends on the signature.
 
 For a `U.SubkindOf` proposal, recover the two aligned membership criteria independently. Establish under C.3.1 that satisfying the narrower criterion entails satisfying the broader one. For a claim restricted to a closed finite domain, sufficient evidence covering that domain can establish inclusion there. The edge records an already established implication; it never produces either classification judgment.
 
@@ -97,9 +97,10 @@ JournalReviewSystemRoleKindDomain : U.Kind
   criterion:
     the candidate kind has U.System candidates, a stable assignable
     work-facing membership condition, useful boundary probes, and
-    a continuity rule recovered under C.3
+    a continuity rule recovered under C.3, and its contribution
+    is one of the journal’s specified review functions
 ```
-A direct assignment species uses that local domain as the `ValueKind` of its declaration-local `AssignedSystemRoleKindSlot`. The slot therefore rejects `CoolingPumpKind`, `ShortAssignmentKind`, and arbitrary local kinds. This is local C.3 typed use, not admission of `U.Kind` as a durable public root.
+A direct assignment species uses that local domain as the `ValueKind` of its declaration-local `AssignedSystemRoleKindSlot`. The slot therefore rejects `CoolingPumpKind` and `ShortAssignmentKind`. Even `CoolingCirculatorSystemRole` (§5) contributes circulation, outside the specified review functions. This is local C.3 typed use, not admission of `U.Kind` as a durable public root.
 
 #### A.2:4.5 - Assignment Boundary
 

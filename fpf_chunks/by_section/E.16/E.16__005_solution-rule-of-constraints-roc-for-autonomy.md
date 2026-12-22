@@ -6,12 +6,12 @@ section_id: "E.16:4"
 section_title: "Solution — Rule‑of‑Constraints (RoC) for Autonomy"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__005_solution-rule-of-constraints-roc-for-autonomy.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:4 — Solution — Rule‑of‑Constraints (RoC) for Autonomy"
-line_start: 118297
-line_end: 118452
+line_start: 118054
+line_end: 118209
 dependencies:
   - "A.10"
   - "A.13"
@@ -123,13 +123,13 @@ A Method step requiring autonomy **MUST** name the required local kind and `requ
 * the authority for entry and the independent authority for each applicable override. A standing rule can permit a qualifying entry. Where a new assent is required, establish it from the authorized holder or combination of holders. Resolve the distinct assignments and every relevant prospective incompatibility under the governing terms;
 * applicable ClaimScope, qualification/accounting windows, remaining budget and every required guard.
 
-For an action drawing on a shared limit, establish what is still available to commit in that accounting window. Include consumption already recorded and outstanding permissions or other commitments that could draw on the same allowance together. Apply the policy's units and overlap rule. Enforceably exclusive alternatives may share a reservation. One performance that genuinely fulfils two obligations incurs its actual charge once.
+For a shared limit, count consumption and outstanding commitments that can draw on the allowance together, using the policy’s window, units and overlap rule. Enforceably exclusive alternatives may share a reservation. Count the actual consumption of each resource once, even when one performance meets two obligations. Secure the action’s share against competing uses as part of granting unconditional permission. Otherwise require an enforceable final check that secures it before use.
 
 A known prohibited allocation blocks the action before performance. Keep every required check present with its source outcome, including missing information, `unknown` or `notRun`, then apply the mapping in the applicable A.21 profile. A required missing or unrun result may map only to `degrade` or `block` under an explicit rule; an unknown result retains its uncertainty and the policy-qualified consequence. Any accepted uncertainty must name its subject, tolerance, permitted bounded action, consequence and recheck/expiry condition.
 
-Reserve `abstain` for a gate that makes no decision and states the remaining decision route. Aggregate only after these mappings are known; a pass permits only the bounded action under the checked conditions.
+Reserve `abstain` for a gate that makes no decision and identify any remaining route. A mapped `block` from a participating check settles the aggregate value. Keep the other required checks, their status and restrictions. A pass covers only the checked conditions.
 
-When one token remains and two distinct proposed actions would each consume it, the gate may grant one unconditional permission and reserve that token. It can also serialize commitments or make each permission explicitly conditional on an enforceable final check that secures the token before use. A later check can settle which conditional action may start. Two unconditional promises already made still have to be honoured or renegotiated. Where the policy permits a quantified risk, compare its supported probability or bound with the stated tolerance. A hard cap still governs every permitted joint use.
+With one token left and two actions each needing it, two separate checks can both see a free token. Serialize commitments or grant conditional permissions under the rule above. A later check cannot discharge conflicting promises. Keep the hard cap and seek another authorized way to meet them or renegotiate. For a risk allowance establish that the risk meets the policy ceiling. An upper bound within it suffices.
 
 Resubmitting the same action changes no action identity. Rescheduling reopens window-sensitive permission even when the action-continuation rule preserves a continuing action. Work is admitted separately from actual performance history under A.15.1.
 
@@ -167,11 +167,11 @@ Every budget **MUST** reference an `overrideProtocolRef` that defines the availa
 
 Narrowing this authorization can change who may do part of a service while the commission for the service still stands. For a request about the budget, the new limit can complete the answer. If a recipient also needs the service, establish which authorized performer or arrangement can supply the rest, or take the unresolved commitment to the holder or joint body empowered to revise it.
 
-The declaration names the A.2.7 incompatibility species and its predicate. Before a proposed pause, resume, narrowing or escalation, identify that bounded override action, its independent authority and every holder and assignment required to exercise it. The target navigation Work may already exist; the proposed override is not yet override Work.
+The declaration names the A.2.7 incompatibility species and its predicate. Before a proposed pause, resume, narrowing or escalation, identify that bounded override action, its independent authority and every holder and assignment required to exercise it. The target Work may already exist; the proposed override is not yet override Work.
 
 Apply the actual-Work species when its condition concerns the existing target Work, or the separately declared prospective species when the policy concerns allocation to the proposed override action. Resolve the actual assignments, holders, subject identity, windows and applicability for every pair the rule covers. Reject a prohibited allocation. Different labels or assignment IDs alone do not establish separation.
 
-Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. The proposal and its pass result remain distinct from that performed SpeechAct Work.
+Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. Establish when the override takes effect and which permissions and ongoing steps it covers. Check the effect by the required time. Did the affected steps stop on Pause, did Resume enable only permitted steps, did Narrow enforce the new limit or did Escalate transfer the decision? The order alone leaves its effect open.
 
 **E.16-S5 (Depletion behavior).**
 When a budget depletes — no tokens remain, an envelope is exceeded, or a cap is breached:
@@ -198,7 +198,7 @@ A UTS row that carries an autonomy claim about Work described through a local sy
 
 **E.16‑S7 (Scale & selection — optional lens).**
 When autonomy interacts with open‑ended search (C.18 and C.19), **budget consumption** and **guard violations** are **selection lenses** in Part G (G.5/G.9). Applying a **Scale‑Lens / Bitter‑Lesson** preference is **OPTIONAL**. Authors **MAY** declare a **ScaleLensPolicy** for the autonomy claim; when declared, it **MUST** state:
-* **Trigger criteria** — evidence that expected utility‑of‑scale is monotonic/non‑saturating on held‑out tasks, and a threshold at which scaling beats structured heuristics.
+* **Trigger criteria** — evidence of continued expected gain over a stated range on held-out tasks under comparable conditions and cost limits. Identify where scaling beats the structured alternatives within that range.
 * **Budget fit** — compute/latency/cost targets **within** the declared `AutonomyBudgetDecl` (Γ_time, resource_caps).
 * **Safety invariants** — scaling must not weaken guards or SoD. No policy may bypass E.16 gates.
 * **Fallback** — a degrade‑gracefully plan if scaling fails to clear the trigger criteria within budget.

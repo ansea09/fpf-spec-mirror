@@ -6,12 +6,12 @@ section_id: "C.40.OC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:4 — Solution"
-line_start: 96042
-line_end: 96173
+line_start: 95824
+line_end: 95955
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -36,9 +36,9 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 #### C.40.OC:4.2 - Select characteristics by decision difference
 
-For each candidate characteristic, ask: if its current reading, intended reading, polarity, or uncertainty were different, could the worthwhile problem, contribution, direction, reachability, protection, advice, or next question change?
+Start with required measurements. For an optional characteristic, could a different reading, aim, preference or uncertainty change the problem, proposed contribution, direction, reachability, protection, advice or next question?
 
-Also try changing the relations among the parts while holding their individual readings fixed. If either the answer or its required grounds can change, retain that relation or obtain the information that distinguishes the arrangements. Keep an individual characteristic when it makes a consequential difference alone or in combination. Otherwise omit it from the working account, while naming any intentionally unsearched area whose omission could reverse the result.
+Consider combinations that can actually occur. Can two arrangements have the same reported values yet call for different action because their parts work together differently? Identify the missing relation or observation. When two readings each determine the other, either might suffice. To drop both, show how the remaining information still supplies the distinctions you need. Apply the same test to a larger reduction. If the answer or its grounds could still change, keep the distinction or state the limit on the inquiry.
 
 Start from several directions when useful:
 
@@ -54,7 +54,7 @@ A generic capability, maturity, readiness, quality, or performance catalogue is 
 
 #### C.40.OC:4.3 - Define each selected characteristic and reading
 
-For every selected characteristic, state in ordinary language:
+For each selected characteristic, make the applicable points clear to the practitioner.
 
 1. what subject or relation bears it;
 2. what the characteristic means for this receiving use;
@@ -65,7 +65,7 @@ For every selected characteristic, state in ordinary language:
 7. intended, threshold, exploratory, or comparison reading;
 8. explicitly protected reading or boundary when current;
 9. source, method, and qualification needed for reliance; and
-10. the next claim that this reading can change.
+10. the requirement this reading fulfils or what it could change, alone or with other readings.
 
 Use [`C.16`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) when a value, score, sensor indication, rating, or comparison must be made interpretable as a measurement. A display or source link can report or locate a result; reliance needs its measurement basis and supported relation to the subject. A MethodDescription explains a way of obtaining a result without establishing that the result was obtained.
 
@@ -82,7 +82,7 @@ Keep four coordinate families visible:
 
 State required authority separately as a condition for proceeding. Include the time, fees or other resources needed to obtain or maintain permission when they matter, without treating permission itself as a consumed quantity.
 
-Do not hide one family inside another or average incomparable scales. A Pareto-improvement claim is warranted only when the declared complete set has no worsening coordinate and at least one improving coordinate under the same basis. Otherwise use only supported language such as `beneficial`, `harmful`, `dominated`, `non-dominated`, or `indeterminate`. None of these selects the direction.
+For a Pareto improvement, establish that the proposed state is at least as good on every coordinate of the declared complete comparison and better on at least one. An incomparable pair fails the first test. An unknown comparison can leave the question open. Keep the grounds for any value judgement separate. Keep the four families visible and avoid averaging incompatible scales. A comparison leaves selection open.
 
 #### C.40.OC:4.5 - Return characteristic meaning and evidence to owners
 
@@ -102,7 +102,7 @@ When a reading was established for a different bearer or configuration, rely on 
 
 #### C.40.OC:4.6 - Write the bounded characterization
 
-Use ordinary prose first. This compact form can carry a characterization across a multi-practice handoff:
+Use the representation that makes the differences at issue clear. When several practices need one account, this form can help.
 
 ```text
 ChangeRelevantCharacterization@Context:
@@ -132,7 +132,7 @@ Include only fields that serve the receiving use; an inactive request needs no f
 
 #### C.40.OC:4.7 - Choose the next result
 
-Return one of these outcomes:
+Follow each affected question to the outcome it warrants. Several can apply together.
 
 - an adequate characterization ready for opportunity search or construction;
 - a worthwhile obtainable measurement or evidence request tied to one affected claim;

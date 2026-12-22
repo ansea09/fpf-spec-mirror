@@ -6,12 +6,12 @@ section_id: "A.15.8:5"
 section_title: "Precision restoration"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__006_precision-restoration.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:5 — Precision restoration"
-line_start: 34744
-line_end: 34760
+line_start: 34691
+line_end: 34707
 dependencies:
   - "A.1"
   - "A.10"
@@ -50,7 +50,7 @@ Recover the object or relation before relying on the umbrella word.
 | *memory* | For recall and remembering to act, start at §4.2.1. Recover the holder capability, internal state, model state, record or episteme, persistent runtime state, cultural-continuation claim, or retrieval, update, and forgetting relation that is current. | Storage, retrieval, capability, knowledge, model state, and cultural continuation are one value. |
 | *computation* | Recover the operation, Method, performed Work, performing System, inputs, outputs, and resource relation when each is current. | A model, calculator, or service performs the containing Work merely because it computes. |
 | *checking* | Recover the observation, monitoring, evaluation, verification, validation, assurance, or decision and its separately governed result. Identify dated Work only when that occurrence is part of the claim. | A checklist or score performs checking, supplies authority, or proves fitness. |
-| *work state* | Recover the minimum world-side states, claims, intermediate results, commitments, configuration values, bearers, carriers, update/use relations, and currentness conditions needed for the named continuation. | A record is identical to world state, or persistence proves resumability. |
+| *work state* | Recover sufficient world-side states, claims, intermediate results, commitments, configuration values, bearers, carriers, update/use relations, and currentness conditions for the named continuation. Minimise only when required (§4.2). | A record is identical to world state, or persistence proves resumability. |
 | *cue* or *return point* | Recover the sign, representation, event, location, state condition, or source-finding aid; who or what interprets it; and the observation that it changes recovery. Use `A.2.4` for a claim used as evidence, `A.10` when its source-to-use account must remain replayable, and `A.15.4` when appearance-based reliance hides its owner. | A cue is evidence of correctness, a universal trigger, or an obtaining recovery relation by appearance alone. |
 | *configuration* or *arrangement* | Recover the Systems, values, and obtaining or proposed relations needed by the branch. Use `A.22` or `C.30` only when a selected Structure or architecture claim is required. | A support list is already one Structure, architecture, whole, or performer. |
 

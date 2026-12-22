@@ -6,12 +6,12 @@ section_id: "A.3.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:5 — Archetypal Grounding"
-line_start: 10659
-line_end: 10741
+line_start: 10636
+line_end: 10718
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -49,7 +49,7 @@ For these kinds of participants and conditions, what reusable way should a futur
 
 **Example of identifying a comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release. Both must include symptom and version data. Stop if either is missing. Comparing symptoms and versions alone can leave repeated incidents indistinguishable. Which comparison can settle the question?
 
-Suppose the service logs every incident once with a unique identifier. Each report refers to a logged incident and gives its symptoms and version accurately. For each report, find all log entries consistent with its symptoms and version. If each report identifies exactly one incident, compare the identifiers and record `same incident` or `different incidents`. Otherwise record `insufficient information`. The rule for handling several matches helps identify this method. Another evaluator might be required to investigate further before returning that verdict.
+Suppose the service logs every incident once with a unique identifier. Each report refers to a logged incident and gives its symptoms and version accurately. For each report, find all log entries consistent with its symptoms and version. If a report has no match, check the premises. Disjoint nonempty lists establish `different incidents`. A single common ID as the only match for both establishes `same incident`. If overlap leaves both answers possible, record `insufficient information`. The rule for handling several matches helps identify this method. Another evaluator might be required to investigate further before returning that verdict.
 
 **Actual-transformation branch.** The `Etch_Al2O3` case in 5.1 closes the reusable method without actual-change facts. If a later assertion says that `Wafer-22` changed during Work `W-143`, identify the Work under A.15.1 and the actual transformation of `Wafer-22` under A.3.4 separately; connect them only through a declared predicate or return `missing-governor[work-to-change]`.
 
@@ -82,7 +82,7 @@ For another pair of instructions, compare their operative choices and constraint
 
 #### A.3.1:5.2 - Optimization model
 
-**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. The planner or solver constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the selected schedule, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Missing precedence data, an unstated objective, or incompatible machine eligibility is a stop rather than permission to guess a method variant.
+**Situation and reusable way.** `JS_Schedule_v4` applies when the jobs, eligible machines, durations, precedence constraints, feasibility rules, and optimization objective are all stated for the scheduling problem. The planner or solver constructs candidate assignments under the declared search and stopping rules, rejects infeasible candidates, and compares the remainder by the declared objective. It records the best schedule found and whether optimality was established, `no feasible schedule` when infeasibility is established, or `no feasible schedule found within the stated search bounds`. Recover missing data when they can change the conclusion. A required job with no eligible machine establishes infeasibility even without an objective.
 
 To decide whether the instructions for two solver packages describe the same method, compare their rules for generating and discarding assignments. A solver that receives only a shortlist might rank it exactly as the other does. Who would generate that list after a replacement? If a package specifies only the objective and constraints, you still need to find out how the solver works.
 
@@ -90,13 +90,13 @@ The MILP formulation and solver configuration are `U.MethodDescription` or forma
 
 #### A.3.1:5.3 - Proof or derivation
 
-`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations must take another permitted step at this pivot. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
+`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations needs another permissible step or must stop. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
 
 Recover the claim-bearing episteme expressed by a textbook explanation, proof-assistant script, or formal rule set; apply A.3.2's membership test for `Gauss_Elimination`. A concrete proof-assistant run is Work, and the algebraic structure may be a formal substrate. Using the resulting proof for a project decision additionally needs an evidence or assurance relation.
 
 #### A.3.1:5.4 - Graph or query overread
 
-A graph path, SQL query, checklist predicate, or dashboard table may itself be the current direct object or may represent a relation, state, evidence structure, provenance structure, or publication face. It supports a method identification only when the project can state the reusable action, admissible inputs, intended result, and any branch or stop condition that changes that identification. A query can itself express a reusable way to find a shift’s peak inlet pressure: select the readings from the inlet gauge taken during that shift and take their maximum. A maintainer can recover those choices from the query and its field definitions. Running it on Monday’s shift supplies Monday’s result.
+A graph path, SQL query, checklist predicate, or dashboard table may itself be the current direct object or may represent a relation, state, evidence structure, provenance structure, or publication face. It supports a method identification only when the project can state the reusable action, admissible inputs, intended result, and any branch or stop condition that changes that identification. A query can itself express a reusable way to find the highest valid inlet reading recorded during a shift. Select those readings and return their maximum if any. Inferring the physical peak also needs grounds that the measurements captured it. A maintainer can recover those choices from the query and its field definitions. Running it on Monday’s shift supplies Monday’s result.
 
 Ordinary wording such as a graph “routes” or a query “calls” is usable when the operation and its participants are recoverable. Apply C.2.P.DR when a representation's form or layout is treated as sufficient to establish method order, dated Work, gate passage, or authority.
 
@@ -118,7 +118,7 @@ If the approving body guarantees that any three tests whose pairs are all listed
 
 #### A.3.1:5.5 - Clinical triage protocol
 
-`SepsisTriage_v3` applies to adult emergency-department presentations inside its declared population and assessment window. A clinician evaluates the stated signs and measurements, assigns an urgency class, and selects the next clinical response. Insufficient evidence, a patient outside the admitted population, or a presentation requiring another protocol is a stop. The visible result here is the reusable triage method and its boundary.
+To identify `SepsisTriage_v3` recover the adult emergency-department population, assessment window, stops and rule mapping observations to urgency and next response. A missing rule leaves the method underspecified. Even with the rule in hand, stop this assessment if the evidence is insufficient, the presentation lies outside its scope or another protocol is required.
 
 Recover the claim-bearing episteme expressed by the protocol PDF, order-set screen, or decision-support rule and apply A.3.2's membership test for `SepsisTriage_v3`. Keep its carrier and publication form separate. A clinician's dated assessment is Work. The physiological model or score formula may be a formal substrate or mathematical lens. Admission policy, treatment release, and evidence that triage reduced harm remain neighboring claims under their own patterns.
 

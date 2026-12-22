@@ -6,12 +6,12 @@ section_id: "E.23.CDI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:5 — Archetypal Grounding"
-line_start: 128916
-line_end: 128961
+line_start: 128638
+line_end: 128683
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -26,7 +26,7 @@ keywords:
 
 ### E.23.CDI:5 - Archetypal Grounding
 
-**Working rule.** Start from what the holder can do now and the desired result. An ensemble that loses coordination at a change of tempo may benefit from the same short joint rehearsal whether the cue comes late or the players respond on different beats. The rehearsal can supply a worthwhile next step under both explanations. To judge a gain in ensemble capability, examine the target performance under the intended support. Completion of an intervention or exercise alone is activity evidence; a transfer claim needs the representative performance and support specified above.
+**Working rule.** Start from what the holder can do and the desired result. At a tempo change, a cue may come late or the players may respond on different beats. Where the ensemble controls both, rehearse the transition together. Give a preparatory cue earlier while keeping the agreed beat for the change. Either cause can remain open while the ensemble tries this response. Assess coordination in the target performance with the intended support.
 
 The compact range table below is a recognition aid: it shows where the Method can be filled differently.
 
@@ -38,11 +38,11 @@ The compact range table below is a recognition aid: it shows where the Method ca
 | Engineering capability | A practitioner, team, builder, or engineering arrangement is the admitted holder. Training, tools, platforms, support, or an organization change may address the limitation. | Protect applicable assurance, configuration, feedback, and delivery conditions; check transfer in representative project or continuing-engineering Work. |
 | Operating capability | An operator, operating team, or operating System is the admitted holder. A changed operating Method, tool, coaching, or provider contribution may address the limitation. | Protect service, resilience, financial, human, and downstream conditions that are current; check transfer in representative cases or operating intervals. |
 
-**Incident-response team.** An incident-response team performs drills successfully but loses coordination during real handovers. The team is independently admitted as the holder System for cross-shift handover Work. Its current baseline covers the present roster, dispatch platform, and staffed incidents: in six representative incidents, three handovers omitted the current owner or next action and median coordination recovery took eleven minutes; that evidence remains current only for the present roster and platform through the next quarterly qualification point.
+**Incident-response team.** An incident-response team performs drills successfully but loses coordination during real handovers. The team is independently admitted as the holder System for cross-shift handover Work. Its current baseline covers the present roster, dispatch platform, and staffed incidents: in six representative incidents, three handovers omitted the current owner or next action and median coordination recovery took eleven minutes. Record separately the median from alert to first response and the standing requirement for uninterrupted incident coverage. All six incidents met that requirement. This evidence remains current only for the present roster and platform through the next quarterly qualification point.
 
-The target is five consecutive comparable incidents with owner, current state, and next action handed over within three minutes, without worsening response time or safety. The project changes rehearsal and handover support.
+For the next five comparable staffed incidents the team requires a handover of owner, current state and next action within three minutes every time. The response-time median may not exceed the baseline median. The same mandatory protection must hold in every incident. The project changes rehearsal and handover support.
 
-The next five comparable staffed incidents each meet the three-minute handover condition. Median response time and recorded safety outcomes meet the protected criteria for that series. This completes the specified five-incident target. To qualify the team for later incidents, establish which roster, platform, duties and operating conditions the series represents, and for how long the conclusion remains current. Attribution of change to the intervention requires its own Work-to-change grounds.
+The next five comparable staffed incidents each meet the three-minute handover condition. The alert-to-first-response median matches that of the six baseline incidents. The incident records confirm the required protection in all five. This completes the specified five-incident target. To qualify the team for later incidents, establish which roster, platform, duties and operating conditions the series represents, and for how long the conclusion remains current. Attribution of change to the intervention requires its own Work-to-change grounds.
 
 **Robotic inspection cell.** One calibrated robotic vision cell is the holder System for inspecting machined impellers under the declared lighting, temperature, part-finish, and software-configuration envelope. On 200 representative parts, the current configuration detects 89 percent of the seeded reportable cracks, raises 9 percent false alerts, and takes 40 seconds per part; the account remains current through the named calibration window.
 
@@ -56,7 +56,7 @@ A time guarantee for later parts can have a different basis. Suppose the entire 
 
 **Acquisition choice — a rhythmic controller.** This example develops the choice in A.2.2:6.5. The controller receives every pulse and a signal at each attack. At each attack it must indicate the hand that alternation on every pulse, including silent pulses, would assign. Could alternation only on attacks give the same answer? Start both rules on the left and place the attacks at pulses 0, 3 and 6 in an eight-pulse cycle. Both give left, right, left. Repeat the cycle. Three attacks reverse the starting hand under attack-wise alternation. Eight pulses restore it under pulse-wise alternation. Observing the next attack distinguishes the two rules. A phase change can also expose the difference.
 
-If the requirement is a controller for this fully specified rule and installing an implementation is allowed, choose direct implementation and check its outputs at the required phase and cycle transitions. This obtains a capable configuration without a learning experiment. Its evidence supports the configured controller, not a human performer's coordination.
+If the controller needs this specified rule and installation is permitted, compare the existing controller with direct implementation. Check the required phase and cycle transitions, response time, protected functions and cost. Where the current controller fails and an affordable implementation meets the requirements, it can supply the capability without a learning experiment. The result concerns the configured controller.
 
 Now change the requirement: the System must learn changing rule families from examples. Installing the one known rule no longer supplies that capability. A fixed sequence of examples that distinguish the relevant rules is a candidate when the distinction set is known. Adaptive selection becomes a candidate when successive observations can change which examples are useful.
 

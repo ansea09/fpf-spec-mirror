@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:3 — Forces"
-line_start: 11124
-line_end: 11133
+line_start: 11101
+line_end: 11110
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

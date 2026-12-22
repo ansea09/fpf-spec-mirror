@@ -6,12 +6,12 @@ section_id: "C.18.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65455
-line_end: 65458
+line_start: 65357
+line_end: 65360
 dependencies:
   - "C.16"
   - "C.17"
@@ -42,5 +42,5 @@ keywords:
 
 ### C.18.1:8 - Common Anti-Patterns and How to Avoid Them
 
-Hidden budget mismatches; averaging ordinals across families; **illumination in dominance by default**; unpinned editions; slope claims without an applicable uncertainty basis; training/inference phase mixing → **cure** with **G.9** parity (equal windows/editions; normalize‑then‑compare; return sets), phase‑label the claim, and record slope uncertainty per Scale‑Audit discipline.
+Compare like budgets and phases under **G.9**. Pin the applicable editions and use one `FreshnessWindows` policy across baselines (SLL‑3). Normalizing ranks supplies no grounds for averaging ordinal values. Keep illumination out of dominance unless admitted. Check uncertainty in the contrast itself under SLL‑5.
 

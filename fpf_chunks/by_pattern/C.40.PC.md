@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.PC.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
-line_start: 96483
-line_end: 96681
+line_start: 96265
+line_end: 96463
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -97,7 +97,7 @@ Return the strongest supported statement:
 - a worthwhile problem for this receiving use under stated conditions;
 - an attributed or contested value claim requiring a named resolution;
 - an unconfirmed problem hypothesis with the confirming question; or
-- rejection or revision of the lead because no worthwhile problem is supported at the chosen scale.
+- rejection or revision where the evidence rules out the proposed value at this scale. Inquiry can stop with value still unknown if no further work is justified.
 
 A receiver's desire alone does not defeat a binding protection. Conversely, missing feasibility does not disprove the problem: retain the worthwhile problem and name the unresolved way of addressing it. For a comparative claim such as “worth the transition cost,” obtain the comparison rather than treating this inquiry as its proof.
 
@@ -113,7 +113,7 @@ A research contribution can be a criticism, a discriminating experiment, a repro
 
 Explain why the proposed result could address the missing receiving result. Mark that connection as supported, conditional, disputed, or hypothetical according to its evidence. Identify what a plausible contrary answer would change.
 
-Ask a question whose answer could change the proposed contribution enough to warrant the inquiry. “If the approver were available now, which claims would the reviewer still need to trace? Once traced, what decision would still have to wait for authority?” These questions let both problems surface. “Would you like better AI?” leaves both open.
+Suppose the contribution were available now. What difficulty would disappear? What would persist? Try supplying a rival contribution instead. Pursue differences worth resolving. “If the approver were available now, which claims would the reviewer still need to trace? Once traced, what decision would still have to wait for authority?” These questions let both problems surface. “Would you like better AI?” leaves both open.
 
 Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 

@@ -6,12 +6,12 @@ section_id: "F.0.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:7 — Conformance Checklist"
-line_start: 131639
-line_end: 131659
+line_start: 131365
+line_end: 131385
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -34,7 +34,7 @@ keywords:
 #### F.0.1:7.1 - Static checks
 
 - **SCR-F01 (Recoverable source).** Every load-bearing local meaning identifies the exact source, edition, and passage directly or through an unambiguous scoped reference.
-- **SCR-F02 (Plain first result).** A readable source-backed statement answers a question about local meaning. Where the passage supplies a premise for a further conclusion, its contribution to that conclusion is identifiable.
+- **SCR-F02 (Plain first result).** The passage supports the stated reading, with unresolved alternatives where relevant. Where the passage supplies a premise for a further conclusion, its contribution to that conclusion is identifiable.
 - **SCR-F03 (Conditional cell).** A `SchemeSenseCell` appears only for a named reuse, claim, receiver, or relation need and keeps ReferenceScheme, LocalExpression, and LocalSenseClaim distinct.
 - **SCR-F04 (Separate support).** A `LocalSenseBasisRelation` is asserted only when current; source identification, reliance, and assurance are not inferred from it.
 - **SCR-F05 (No string identity).** Shared wording, family, score, or row does not establish a relation between local senses.

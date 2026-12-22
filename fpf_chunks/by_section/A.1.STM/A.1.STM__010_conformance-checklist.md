@@ -6,12 +6,12 @@ section_id: "A.1.STM:8"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__010_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:8 — Conformance checklist"
-line_start: 4973
-line_end: 4990
+line_start: 4958
+line_end: 4975
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -46,7 +46,7 @@ keywords:
 | `CC-A1-STM-7` | Can the recipient tell which subject or claim the closure covers, which facts and references support the conclusion, and which rule makes them sufficient? Where a use matters to the question, does the account distinguish its part in the closure decision from the grounds for an answer about the use itself? For an ordinary design inquiry, keep the question, supported answers, joint conditions and next useful action visible. |
 | `CC-A1-STM-8` | An admitted network has independently identified members, exact obtaining cross-member relations, applied constraints, a use frame, and complete endpoint bindings; otherwise that network proposal stays provisional. A shared systemic account does not by itself require this stronger claim. |
 | `CC-A1-STM-9` | Expected environmental effect, actual runtime transformation and system participation, production, identity inception, completion, later change, and use are separately grounded; required behaviour is not actuality, and no not-yet-existing system is transformed. |
-| `CC-A1-STM-10` | Evidence is bound to its claim, assurance is limited to a named reliance use, and changed grounds reopen only the smallest affected answer. |
+| `CC-A1-STM-10` | Bind evidence to its claim and limit assurance to the stated use. Trace each changed premise through all dependent answers. Preserve results still supported. |
 | `CC-A1-STM-11` | The account explains why the chosen answers can be used together under their actual shared conditions; it does not combine locally supported answers from incompatible variants. |
 | `CC-A1-STM-12` | The reader can follow a consequential change to the answers it affects, distinguish possible repairs and their conditions, and recover the difference between the teaching unfolding and performed Work. |
 | `CC-A1-STM-13` | Organizational work connects product use, needed creator capability and a finite locally accepted result under section 4.1.1. Resource choices and acceptance use that connection, including affected products, real provision and decision rights. Remaining uncertainty, research acceptance and later product-use evidence retain their own scope. A new contract or sale of the organization does not replace the product SoI. |

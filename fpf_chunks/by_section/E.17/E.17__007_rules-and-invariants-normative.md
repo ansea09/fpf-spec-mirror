@@ -6,12 +6,12 @@ section_id: "E.17:6"
 section_title: "Rules and Invariants (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__007_rules-and-invariants-normative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:6 — Rules and Invariants (normative)"
-line_start: 120420
-line_end: 120451
+line_start: 120157
+line_end: 120188
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -22,6 +22,7 @@ dependencies:
   - "A.6.3"
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
+  - "A.6.4"
   - "A.6.9"
   - "A.7"
   - "B.3"
@@ -61,12 +62,12 @@ For the optional formal profile, declare the source objects and arrows in scope,
    * For every composable pair `X -f-> Y -g-> Z` in that domain, `Emit_s(g o f) = Emit_s(g) o Emit_s(f)`. Derive the laws from the action on arrows, check the identities and all pairs of a finite domain, or define the action on a generating presentation and show that it respects its defining relations and extends to the specified action. A use concerning one composite can end at its verified equality.
    * If `f : X -> Y`, then `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)` is total in the selected formal substrate. An ill-typed composite blocks that formal claim. Weakening conformance does not repair it.
 2. **Face-promotion coherence.**
-   * If `s <= t`, the t-face is a more explicit publication form for the same selected source claims.
+   * A more explicit form `t` may encode the same claims differently. Before composing arrows for `s <= t`, put both actions in a common target category, directly or via specified functors. Equality below concerns the translated actions. If translation merges outcomes, check that the recipient can treat them alike. To infer equality of the original arrows, show the translation reflects that equality.
    * For a natural promotion give a component `PromoteFace[s->t]_X : FaceObj_s(X) -> FaceObj_t(X)` for every object. For every arrow `f : X -> Y`, establish `PromoteFace[s->t]_Y o Emit_s(f) = Emit_t(f) o PromoteFace[s->t]_X`. For functors on the stated domain, checking the squares on generators suffices when they generate all arrows. For a claim about just one arrow, its square is sufficient.
-   * Identity and composition of `PromoteFace` follow the selected formal substrate. `AssuranceLane` is outside the default formality chain.
+   * For a coherent family in that common category require identity promotion for `s -> s` and equality of direct promotion `s -> u` with promotion via any admitted `s <= t <= u`. `AssuranceLane` stays outside the default chain.
 3. **Source episteme and construction.**
    * Every `Emit_s` use names the source episteme edition. It resolves a `publicationViewpointRef` only when the selected episteme is claimed as a `U.View` or the formal operation's definition depends on that viewpoint.
-   * When another episteme is constructed from the source, use A.6.3 to identify that source-to-receiving construction relation. The face constructor is not a species of `U.EpistemicViewing`, and A.6.3 does not establish `U.View` membership.
+   * Apply A.6.3 to viewing constructions preserving the EntityOfConcern. Test a change of subject under A.6.4. The face constructor is not a species of `U.EpistemicViewing`, and A.6.3 does not establish `U.View` membership.
    * Changed claim content, EntityOfConcern, or effective reference scheme identifies another episteme under C.2.1. Changed form, carrier, or publication occurrence does not by itself.
 4. **Pin discipline.** Numeric or comparable claims used from a face retain the unit, scale, reference-plane, and edition pins required by the applicable characteristic and measurement patterns.
 5. **Actual publication Work.** When reporting who built, rendered, uploaded or delivered a face, apply A.13 at the scale of the claimed contribution and A.15.1 to the actual Work. For precise assignment-bound attribution, relate each relevant contribution to that performer's own obtaining assignment under F.6. Missing attribution alone leaves an independently admitted publication Work intact.

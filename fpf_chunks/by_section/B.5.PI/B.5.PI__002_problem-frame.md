@@ -6,12 +6,12 @@ section_id: "B.5.PI:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:1 — Problem frame"
-line_start: 54140
-line_end: 54149
+line_start: 54078
+line_end: 54087
 dependencies:
   - "A.1.STM"
   - "A.15.11"

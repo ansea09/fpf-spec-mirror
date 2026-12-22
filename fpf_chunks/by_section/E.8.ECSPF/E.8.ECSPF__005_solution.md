@@ -6,12 +6,12 @@ section_id: "E.8.ECSPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ECSPF/E.8.ECSPF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
   - "E.8.ECSPF:4 — Solution"
-line_start: 109339
-line_end: 109401
+line_start: 109091
+line_end: 109153
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -33,7 +33,7 @@ When an accepted `A.19.ECS` specification is selected for durable FPF publicatio
 1. **Keep the objects separate.** The accepted specification says what the evaluation requires. The publication form arranges the pattern. The authored content teaches a later practitioner how to evaluate an object. That later evaluation produces a result. The specification, its `CharacteristicSpace`, the evaluation, the evaluated object and the result each remain distinct from the pattern.
 2. **Put recognition before coordinates.** The opening text names evaluated object kind, declared use, working reader, qualification window, first evaluation use, FPF-publication boundary, what goes wrong, and what the pattern buys before any dense table.
 3. **Carry the complete accepted specification by value.** Put every required value, and every optional value whose trigger holds, where a practitioner needs it. Do not discharge this move by citing `A.19.ECS`, copying field names, or pointing to an author-only record. The `Solution` and its nearby practitioner-use sections carry the selected values from the accepted specification.
-4. **Publish the grounds for the distinctions.** Explain the rule the evaluator can use throughout the intended range, including kind fit and the floor where they can vary. Where the evaluator must change how a decision is reached, work through that change and its grounds. One derivation may establish the decision for a whole range of values. Add a contrasting case where readers need it to recognize another way of deciding. If the accepted specification excludes an outcome, explain what excludes it and how the evaluator can recognize those conditions. An unresolved possibility remains open.
+4. **Publish the grounds for the distinctions.** Explain the rule the evaluator can use throughout the intended range, including kind fit and the floor where they can vary. Where the evaluator must change how a decision is reached, work through that change and its grounds. One derivation may establish the decision for a whole range of values. Add a contrasting case where readers need it to recognize another way of deciding. If the accepted specification excludes an outcome, explain what excludes it and how the evaluator can recognize those conditions. Report an empty domain or unresolved attainability under A.19.ECS §4.4.
 5. **Keep ordinal coordinates separate and protect against proxy improvement.** Do not create an undeclared total, average, or “overall score” from ordinal coordinates. Whenever a visible value improves, ask whether any intended value or protected trade-off became worse. If the published guidance would reward that loss, stop the comparison and reopen the specification.
 
    If a bounded use needs scalarization, name the method, its use, any information loss, and its applicability and stop or return conditions; do not present that scalar as “the evaluation”.
@@ -82,7 +82,7 @@ Carry the accepted specification through the pattern in practitioner order. “B
 | Test the boundary | `DiscriminatingCaseSet` and `ObjectKindFitRule`, including which outcomes are possible under the domain and floor, and how outside-kind inputs are handled. |
 | Judge the object | `CharacteristicSlotSet`, `ScaleBindingSet`, `PolarityAndPreferredMovement`, and `FloorAndExceptionalMeaningSet`, with the coordinate and value meanings rather than their field labels. |
 | Justify and record a result | `EvaluationEvidenceBasisRule`, `EvidenceAndMissingnessRule`, `ResultRowShape`, `AdjacentValueRationaleRule`, `CalibrationPointSet`, and `CoordinateSpecificEvidencePayloadRule` whenever a coordinate triggers such a payload. |
-| Protect a useful result from false improvement | `ProtectedTradeoffSet` and `DominanceOrComparisonRule` whenever the accepted specification declares a comparison rule. |
+| Protect a useful result from false improvement | `ProtectedTradeoffSet`. Include `DominanceOrComparisonRule` whenever the accepted specification declares a comparison rule. |
 | Continue, stop, or leave this evaluation | `StatusValueSet`, `StopOrReopenCondition`, `NeighborPatternExitSet`, `E22QuestionFrameUse` when selected, and `E23StartCondition`. |
 
 The fields may be expressed in plain language, tables, or worked cases, preserving the accepted `ResultRowShape` and any serialization required by the receiving use.

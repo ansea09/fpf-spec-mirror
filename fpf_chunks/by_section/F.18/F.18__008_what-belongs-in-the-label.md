@@ -6,12 +6,12 @@ section_id: "F.18:6"
 section_title: "What Belongs In The Label"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__008_what-belongs-in-the-label.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:6 — What Belongs In The Label"
-line_start: 140174
-line_end: 140183
+line_start: 139901
+line_end: 139910
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,5 +51,5 @@ For a kind or value-family name, do not pack a current holder, temporary admissi
 
 When naming an exact assignment or performed Work occurrence under §§5.2–5.3, an occurrence designator may include an identifier, holder cue or date when needed to distinguish that occurrence. For example, the worked-case designator `HullAssemblyWork-42@2026-07-15T09:10–11:35` still resolves through the independent Work-admission and identity basis. The token does not establish that basis.
 
-Quick check: identify the value being named, remove each optional word, and retain it only when the reader would otherwise lose a needed distinction. Put current evidence, permission, status and other neighboring claims under their own rules.
+Quick check: identify the value being named, remove each optional word, and retain it only when the reader would otherwise lose a needed distinction. Try the proposed omissions together in the actual instruction. Put current evidence, permission, status and other neighboring claims under their own rules.
 

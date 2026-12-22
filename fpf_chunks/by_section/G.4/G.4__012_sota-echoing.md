@@ -6,12 +6,12 @@ section_id: "G.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:11 — SoTA-Echoing"
-line_start: 143687
-line_end: 143702
+line_start: 143418
+line_end: 143433
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,5 +70,5 @@ Use A.18/A.19 for comparison, partial-order and selected-set rules. Distribution
 
 #### G.4:11.1 - CAL architecture and publication inventory
 
-The charter fixes the pack's scope and assumptions. Typed operators and clauses define admissible applications; flows compose them; evidence profiles and the ProofLedger expose their required grounds. The `TaskMap` connects these declarations to selection. Later applications bind actual inputs and produce results under §4.4a. Extensions add only the method-specific declarations needed by that use.
+The charter fixes the pack's scope and assumptions. Typed operators and clauses define admissible applications; flows compose them; evidence profiles and the ProofLedger expose their required grounds. Where selection uses these gates, the `TaskMap` connects it to these declarations. Later applications bind actual inputs and produce results under §4.4a. Extensions add only the method-specific declarations needed by that use.
 

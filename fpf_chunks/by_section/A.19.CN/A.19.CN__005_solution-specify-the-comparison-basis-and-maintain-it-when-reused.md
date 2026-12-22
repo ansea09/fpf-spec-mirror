@@ -6,12 +6,12 @@ section_id: "A.19.CN:4"
 section_title: "Solution — Specify the comparison basis and maintain it when reused"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__005_solution-specify-the-comparison-basis-and-maintain-it-when-reused.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:4 — Solution — Specify the comparison basis and maintain it when reused"
-line_start: 39577
-line_end: 39668
+line_start: 39524
+line_end: 39615
 dependencies:
   - "A.19"
   - "A.6.1"

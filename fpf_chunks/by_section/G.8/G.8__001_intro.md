@@ -6,12 +6,12 @@ section_id: "G.8:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:intro — Intro"
-line_start: 145266
-line_end: 145279
+line_start: 144997
+line_end: 145010
 dependencies:
   - "A.10"
   - "A.21"
@@ -54,5 +54,5 @@ keywords:
 
 
 
-**Policy references.** The kit may cite the IDs of policies such as `Φ/Ψ/Φ_plane`, `FailureBehaviorPolicyId`, illumination promotion and E/E‑LOG. Cite the policies by ID only; their definitions stay with their governing sources. Under `F.8:8.1`, each must resolve, and a newly minted ID needs a resolvable `PolicySpecRef` and `MintDecisionRef`. G.8 MUST NOT silently mint policy IDs.
+**Policy references.** Cite policy identifiers such as `Φ/Ψ/Φ_plane`, `FailureBehaviorPolicyId`, illumination promotion and E/E‑LOG. Resolve each specification and scope. For introduction and any required history follow F.8:8.1. Keep the definition with its source.
 

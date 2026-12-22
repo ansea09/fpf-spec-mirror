@@ -6,12 +6,12 @@ section_id: "E.17.EFP:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:5 — Archetypal grounding"
-line_start: 120968
-line_end: 121090
+line_start: 120705
+line_end: 120827
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ This stays within `SourcePinnedExplanation` because the rendering changes readab
 
 #### E.17.EFP:5.2 - Entailed connective
 
-**Source claims under thermal scheme `RS_plantThermal`.**
+**Separate account with its own claim designators under thermal scheme `RS_plantThermal`.**
 
 - `D-14: During standard load, CL-2 outlet temperature is at most 65 °C.`
 - `D-18: During standard load, inspection criterion IC-7 is satisfied when that same outlet temperature is at most 70 °C.`
@@ -76,9 +76,9 @@ To retain the sentence, constitute exact target episteme `E_robustnessClaim` and
 
 #### E.17.EFP:5.2.b - Selected-method explanation with an explicit source relation
 
-**Source slice.** `The method-selection note chooses method M-2 because the material stays below threshold T and resource window W is available. It also says that work plan WP-17 and result measurement RM-4 remain required before and after execution.`
+**Source slice.** `The method-selection note chooses method M-2 because the material stays below threshold T and resource window W is available. It also says that work plan WP-17 is required before execution and result measurement RM-4 afterwards.`
 
-**Published explanation.** `M-2 is selected here because the material stays below threshold T and resource window W is available. Work plan WP-17 and result measurement RM-4 remain required before and after execution.`
+**Published explanation.** `M-2 is selected here because the material stays below threshold T and resource window W is available. WP-17 is required before the work, RM-4 after it.`
 
 The selection relation and both limits are explicit in the source, so this is ordinary same-ClaimGraph re-expression. It needs no `addedLinkPolicy`. It is not evidence that work occurred, a gate decision, or engineering justification.
 
@@ -110,9 +110,9 @@ This insufficiency creates no target episteme. A separate assertion of unconditi
 
 **Source episteme claim.** `The pressure-control condition is satisfied whenever the reserve valve opens within 80 ms.`
 
-**Didactic publication expression.** `For onboarding: opening the reserve valve within 80 ms is enough to satisfy the pressure-control condition. The exact condition and threshold remain in the pinned source edition.`
+**Didactic publication expression.** `For onboarding: opening the reserve valve within 80 ms is enough to satisfy the pressure-control condition. The rule alone need not settle what happens if the valve opens later.`
 
-This expression conveys the same source ClaimGraph. `DidacticRetelling` qualifies only its teaching use. If the text instead says that the whole system is safe, that different safety claim requires its own target episteme, an obtaining source-to-target relation, and the applicable safety relation before publication. A didactic label cannot supply them.
+The timing contrast explains the direction of the source implication. `DidacticRetelling` qualifies only its teaching use. If the text instead says that the whole system is safe, that different safety claim requires its own target episteme, an obtaining source-to-target relation, and the applicable safety relation before publication. A didactic label cannot supply them.
 
 #### E.17.EFP:5.4 - Speculative retelling
 
@@ -126,7 +126,7 @@ That observation may frame an abductive prompt. If `B.5.2` produces hypothesis e
 
 #### E.17.EFP:5.4.a - Anti-example: explanation that quietly becomes a new claim
 
-Report the reserve path’s availability for the observed overload interval. E.17.EFP:5.2.a works through the further grounds an editor would need to publish a claim about the design across overloads.
+Report availability for the observed overload interval (§5.2.a). Check whether a conclusion about the design would need further grounds.
 
 #### E.17.EFP:5.4.b - Anti-example: reader help that quietly becomes policy-bearing use
 **Source slice.** `The onboarding note explains, in simplified prose, that the reserve valve usually opens quickly enough to keep the local pressure condition inside the tolerated window.`
@@ -136,11 +136,11 @@ Report the reserve path’s availability for the observed overload interval. E.1
 This assurance sentence has a different ClaimGraph. It requires an exact target episteme under C.2.1 and the applicable A.10/B.3 relations. Until those obtain it is unsupported and receives no EFP class. The earlier onboarding expression may retain its bounded didactic use, but that class neither carries nor weakens the assurance claim.
 
 #### E.17.EFP:5.4.c - Boundary to lighter explanatory note with source-bearing return
-**Source slice.** `The technical incident note says the reserve path remained available during the measured load band, but it also keeps one unresolved ambiguity about recovery latency.`
+**Source slice.** `The technical incident note says the reserve path remained available during overload recovery within the measured load band, but it also keeps one unresolved ambiguity about recovery latency.`
 
-**Lighter explanatory rendering.** `In plain terms: the reserve path stayed available during overload recovery.`
+**Proposed shortening.** `In plain terms: the reserve path stayed available during overload recovery.`
 
-For a use that needs the measured load band or the unresolved latency qualification, this lighter text is insufficient. Return those source conditions. Omission alone does not constitute another episteme. If the text is instead intended to assert availability throughout overload recovery beyond the measured band, it makes a changed claim. Identify that target under C.2.1 and establish its `A.6.3.CSC` or other applicable source-to-target relation before EFP classifies a later target expression.
+Restore ‘within the measured load band’ and retain the latency uncertainty where it affects the reader’s conclusion. Omission alone need not create another episteme. An assertion about the whole recovery beyond that band changes the claim. Identify the target under C.2.1 and obtain the additional grounds. A.6.3.CSC permits a narrower use and cannot warrant this extension.
 
 #### E.17.EFP:5.5 - Class-specific reopen cues in the worked slices
 - **`SourcePinnedExplanation`** reopens when the pinned source claim set, source pins, or face-use assumptions change so that the rendering can no longer remain claim-preserving and visibly source-bound.
@@ -159,7 +159,7 @@ Compare the forms against their sources and the grounds available to this audien
 | Task and simpler alternative | What the reader can find | Meaning preserved | Comparison the author must make | Use the text supports | Editorial decision |
 |---|---|---|---|---|---|
 | **Human-authored shift note.** An engineer writes two sentences repeating inspection note N-14. The alternative is a source-linked orientation note. | The two sentences name the inspection and direct the reader to N-14. | Check the repeated claims and the conditions attached to them in N-14. | Compare the two sentences with their source. | The shift note serves as orientation and identifies N-14. The inspection record retains the uses supported by its own contents and conditions. A request to find the operating procedure needs a usable return to that procedure. A shift decision requiring two connected conditions must make both recoverable in time. | Where the simple note provides the commissioned orientation, recommend it with the source return and the use limit. An authorized editor can issue it when publication is due. |
-| **Generated incident explanation.** A report of one recovery adds `therefore the design is robust`. The alternative labels it `AI summary` and links the report. | Both versions display the new conclusion. | The source supports the recorded recovery. Design-wide robustness needs its own target claim and grounds. | Compare the scope of the added assertion with that of the source. | The editor can catch the unsupported inference even when the source link resolves. | Apply the EFP identity screen. Classify the explanation only after identifying its target and keep its use within the supported scope. |
+| **Generated incident explanation.** A report of one recovery adds `therefore the design is robust`. The alternative labels it `AI summary` and links the report. | Both versions display the new conclusion. | The source supports the recorded recovery. Design-wide robustness needs its own target claim and grounds. | Compare the scope of the added assertion with that of the source. | The editor can catch the unsupported inference even when the source link resolves. | Remove the unsupported inference. If a wider claim is still wanted, identify and justify it separately before relying on it. |
 
 The first case establishes the simpler-note boundary through unchanged claims, source recovery and a sufficient use limit. The same boundary applies when a generator produces that adequate note. In the second case, the added robustness claim calls for the identity and support check; a human author could make the same addition. The external literature supplies grounds for the generated, model-facing and interactive populations it studies.
 

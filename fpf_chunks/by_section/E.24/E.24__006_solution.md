@@ -6,12 +6,12 @@ section_id: "E.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:4 — Solution"
-line_start: 129428
-line_end: 129951
+line_start: 129150
+line_end: 129675
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -44,13 +44,15 @@ keywords:
 
 The `ClaimGraph` at E.24 defines `U.Ontic` as the FPF kind for a connected action-facing ontology unit.
 
-For a dependent use requiring an adopted unit, establish the decision or applicable rule that made its introduction effective. The introduction decision states its primary subject kind, exact identity, constitution, or recognition rule, the smallest exact relation set needed by dependent use, any identity-bearing direct relation selected by an exact identity assertion, any reusable RelationSignature declarations, rule-content locators, named dependent-use reliance, and non-use boundary.
+For a dependent use requiring an adopted unit, establish the decision or applicable rule that made its introduction effective. The introduction decision states its primary subject kind, exact identity, constitution, or recognition rule, a minimal exact relation set needed by dependent use, any identity-bearing direct relation selected by an exact identity assertion, any reusable RelationSignature declarations, rule-content locators, named dependent-use reliance, and non-use boundary.
 
-`Connected` is an admission condition. The decision names the smallest set of independently defined relations that makes the subject usable across the named dependent uses and states why each relation belongs. When an exact identity assertion selects one identity-bearing direct relation, say so; otherwise do not invent a head relation.
+**Which relations belong?** Start with a set that lets the named users perform their work together. For each relation, what inference, identification or operation would they lose without it? Remove dispensable relations and check what still works. A minimal set has no sufficient proper subset. Tests of single removals establish this when enlargement within the set preserves sufficiency (E.11.DSG). Otherwise joint removal may work where a single removal fails. Least cost requires grounds against alternatives under the stated cost measure. If only sufficiency is established, keep minimality open.
+
+`Connected` is an admission condition. State why each independently defined relation belongs. Identify an identity-bearing relation only when an exact identity assertion selects it.
 
 `Action-facing` means that the connection among rules matters to what a practitioner can understand or do. To choose the relation set, work back from that use. Which wholes and constituents enter the question for each relevant kind of holon? What must the model distinguish at those scales? Consider what the individual rules already establish. If they allow situations with different answers, identify the dependency or condition that accounts for the difference. Show how the proposed rules together, with the facts of a particular use, warrant the needed inference. One existing rule can supply it in full. A question about organizing several practices may require only one new distinction, or may be solvable entirely with existing ones.
 
-A kind's independently justified membership rule also supplies no additional ontology unit by itself. When direct rules already close the named uses, record that no additional durable ontic is needed and select direct subject-pattern use, or bounded coordination when several claims must be read together. An empty relation set is not positive evidence of connected coordination, and adding a nearby relation merely to fill the set does not establish a contribution.
+A kind’s membership rule alone supplies no further ontology unit. Where direct rules suffice, use them or constitute the bounded account needed (§4.5). Adding an unused relation cannot establish connected coordination.
 
 **When two rules lead to different decisions**, recover the question each was designed to answer. Apply both to the same proposed action with the information available to the practitioner. Which cases would one rule group together that the other would distinguish? Work out whether the proposed action would still achieve its purpose in those cases. Preserve a distinction where losing it would change what the practitioner could safely do or infer. If the two rules serve different purposes, show when to use each. If they make conflicting claims for the same use, compare their grounds with how the subject works (B.5.TC). Correct an unsound rule where it is defined and reconsider the conclusions that used it. While the dispute is open, keep the conclusions that hold on either account and state what would settle the rest.
 
@@ -83,7 +85,7 @@ When a durable ontic is selected, its branch of the ontic-introduction decision 
 
 - the primary governed subject kind and the named receiving use—such as comparison, preservation, teaching, publication, reference, work, or decision use—for which coherent identity and relation rules matter;
 - the exact identity, constitution, or recognition rule supplied by the defining `ClaimGraph`;
-- the smallest set of independently defined direct relations needed by named dependent use, with the practical use each relation enables;
+- a minimal set of independently defined direct relations, with the use each enables and what would fail without it;
 - one identity-bearing direct relation only when an exact identity assertion selects it and its defining `ClaimGraph` states participants, predicate, and occurrence identity;
 - any `RelationSignature` epistemes used to declare reusable SlotSpecs for relation-participant meanings reused;
 - the current FPF patterns that define or constrain the subject kind, identity rule, and selected direct relations;
@@ -160,7 +162,7 @@ The defining `ClaimGraph` located at E.24 states the admission conditions for `U
 
 #### E.24:4.0a - Shared E.24-Family Settlement and Atomic Co-decision
 
-E.24 and E.24.UK use one settlement schema without changing its requirements. `MinimalGovernedRelationSet` means the smallest independently defined direct-relation rules needed by named dependent use. It does not require one universal head relation. `IdentityBearingDirectRelationIfSelected` is filled only when an exact identity assertion under its defining `ClaimGraph` selects such a relation; otherwise it is explicitly `none`.
+E.24 and E.24.UK use one settlement schema without changing its requirements. `MinimalGovernedRelationSet` means an inclusion-minimal set of independently defined direct-relation rules sufficient for the named uses. It does not require one universal head relation. `IdentityBearingDirectRelationIfSelected` is filled only when an exact identity assertion under its defining `ClaimGraph` selects such a relation; otherwise it is explicitly `none`.
 
 ```text
 E24FamilySettlementDecision:
@@ -315,8 +317,8 @@ An ontic-introduction decision identifies each direct relation needed by the sel
 
 Choose the branch with three observable thresholds before opening the ontology object map:
 
-- **Direct use closes the case** when one readable claim under current subject patterns gives the named receiving use what it needs. Point to that claim and stop; do not add a coordination episteme or ontic.
-- **A bounded local episteme is needed** when the named use requires several independently governed claims about one identified subject to be read together. Reuse an adequate account or identify the bounded episteme under C.2.1. Check the dependencies that could change this choice. Each claim retains its direct governor.
+- **Direct use closes the case** when current assertions and their warranted connection give the recipient the answer. Point to the assertions and how they apply. They can concern different subjects.
+- **A bounded local episteme is needed** when the recipient needs the claims as one identifiable account of one subject, for instance to revise or cite their joint conclusion. Reuse an adequate account or constitute it under C.2.1. Each claim retains its direct governor.
 - **A durable ontic is needed** when multiple current patterns require the same independently identified ontology unit and would otherwise duplicate or disagree about its identity, constitution or necessary relations. Check existing settlements first. Repeated citations or shared words alone give no such reason.
 
 A crew choosing a pump instruction may need the equipment identity, the revision in force and the crew’s permission together. Those claims can settle the crew’s decision. If a known consumer may require their package as a reusable ontology unit, identify the dependence and resolve the durable question to the extent the evidence permits. An unknown unrelated use leaves the crew’s established result intact. When a missing fact could change the disposition, state that fact and the scope left open. Source provenance has its own status under §4.0 on every branch.
@@ -334,12 +336,12 @@ OnticIntroductionFirstUse:
   decisionEntityOfConcern: one independently identified pre-judgment candidate entity, proposal episteme, or source-construct entity; it stays fixed across the branch result.
   decisionEntityOfConcernGovernor: the direct rule that identifies that candidate before judgment.
   branchThresholdResult:
-    directUseCloses: state yes, no or unresolved and identify the one readable assertion and its governor, when that assertion settles the use.
+    directUseCloses: state yes, no or unresolved. Name the assertions, their governors and how they settle the use.
     boundedCoordinationNeeded: state yes, no or unresolved. Identify the claims to read together, the subject and receiving use they cover, and any known dependence that could change this disposition.
     durableReuseNeeded: state yes, no or unresolved. Identify the patterns requiring the same unit, the recurring disagreement or duplication its settlement would prevent, and any existing adequate settlement.
   ontologyDispositionResult:
     disposition: fill last from those thresholds: subject-pattern-use | bounded-local-episteme | durable-ontic | unresolved-stop.
-    directUseResult?: exact closing assertion and direct pattern locators.
+    directUseResult?: exact closing assertions and direct pattern locators.
     boundedEpistemeResult?: exact bounded episteme, its declared use, and stop.
     durableOnticResult?: exact ontic-settlement result, selected ontic, and subject-pattern locator.
     unresolvedResult?: exact unresolved reason and the missing evidence or rule.
@@ -347,7 +349,7 @@ OnticIntroductionFirstUse:
   blockedLocalOverread?: only an independently grounded plausible overread whose correction changes the receiving use, under F.19:4.
 ```
 
-Every candidate receives one truthful branch result. Ordinary direct, bounded, and unresolved cases stop at this card: direct use needs only its current closing assertion, and bounded use adds only the C.2.1 coordination required by that use. Omit source, publication, view, representation, Work, U-kind, and other neighboring-object fields when no such claim is current; absence is enough and needs no blank or `not current` value.
+Every candidate receives one truthful branch result. Ordinary direct, bounded, and unresolved cases stop at this card: direct use needs only the applicable claims and their connection, and bounded use adds only the C.2.1 coordination required by that use. Omit source, publication, view, representation, Work, U-kind, and other neighboring-object fields when no such claim is current; absence is enough and needs no blank or `not current` value.
 
 ##### E.24:4.3a - Authoritative Typed Object Map
 
@@ -356,9 +358,9 @@ Open only the rows whose selection question is true for the chosen branch. Later
 | Object class | Selection question | Record by value and subject pattern |
 | --- | --- | --- |
 | World-side participant | Does an obtaining predicate require this actual object in one participant meaning? | actual object and its independent identity rule, participant meaning, any kind condition required by the predicate, and the direct relation pattern; a SlotSpec or designation is not the participant |
-| Relation occurrence | Is the current claim that one direct predicate obtains among actual participants? | relation kind, participants, obtaining condition, occurrence identity, and direct governor; use this row for the one readable claim that closes direct use |
+| Relation occurrence | Is the current claim that one direct predicate obtains among actual participants? | relation kind, participants, obtaining condition, occurrence identity, and direct governor; use this row for each such assertion needed |
 | Reusable declaration | Does another use need the same participant typing without asserting an occurrence? | `RelationSignature` episteme and only the reused `SlotSpec = <SlotKind, ValueKind, refMode>` declarations under A.6.5 |
-| Claim-bearing episteme | Does the receiving use need an assertion, description, decision, or several governed claims read together? | C.2.1 identity, exact EntityOfConcern, ClaimGraph, effective ReferenceScheme, declared use, and stop; a bounded episteme governs no new ontology |
+| Claim-bearing episteme | Does the receiving use need an identifiable assertion, description, decision or joint account? | C.2.1 identity, exact EntityOfConcern, ClaimGraph, effective ReferenceScheme, declared use, and stop; a bounded episteme governs no new ontology |
 | Durable ontology unit | Must multiple current patterns reuse one independently identified unit or otherwise duplicate or disagree about identity, constitution, or the minimal relation set? | ontology-unit individual, primary subject kind, identity or constitution rule, minimal relation set and governors, governing ontic pattern, E.24.UK result when current, and dependent reliance |
 | Publication object | Is availability of one selected episteme to an audience current? | under E.24.PUB/E.17, distinguish E, audience and use declarations, exact expression X, carrier C and the obtaining publication occurrence; reusable form F and its conformance apply when selected; keep broader availability at its actual quantified granularity |
 | View | Does one identified episteme conform to an exact viewpoint for the receiving use? | E.17.0 conformance for the same episteme as `U.View`; A.6.3 construction only when that history is current; viewpoint use does not change episteme identity |
@@ -368,7 +370,7 @@ Open only the rows whose selection question is true for the chosen branch. Later
 
 Before opening the full `OnticIntroductionDecision` form, run two checks.
 
-First, state the subject's identity, constitution, or recognition rule and the smallest relation set the named dependent use needs. For every included direct relation, write one readable sentence naming its participants and predicate; mark it identity-bearing only when its subject pattern does. Only then declare `SlotKind`, `ValueKind`, and `refMode` under A.6.5 for a relation whose typed reuse is current; when `refMode` is a `RefKind`, name that declared `RefKind`.
+First, state the subject's identity, constitution, or recognition rule and a minimal relation set the named dependent use needs. For every included direct relation, write one readable sentence naming its participants and predicate; mark it identity-bearing only when its subject pattern does. Only then declare `SlotKind`, `ValueKind`, and `refMode` under A.6.5 for a relation whose typed reuse is current; when `refMode` is a `RefKind`, name that declared `RefKind`.
 
 Second, treat bare *role* as an E.10.ROLE trigger and ask only whether the current ontic decision has confused a world-side participant, a local system-role kind and its A.2/C.3.2 classification, an exact A.2.1 assignment occurrence, or a declaration-local participant meaning in an A.6.5 reusable declaration. Keep the participant under its direct subject pattern and use F.6 only when Work attribution is current. E.24 does not reconstruct any assignment signature or occurrence rule, and bare *role* supplies no common head for these objects.
 
@@ -410,7 +412,7 @@ OnticIntroductionDecisionReplay:
   publicationOccurrenceIfNeeded: if the specification is available to the maintenance team for scheduled repair work, identify E, audience declaration A, bounded-use declaration U, particular expression X and carrier C under E.24.PUB. The five participants and maximal continuous interval identify the exact publication; a broader availability claim retains its permitted alternative expressions and carriers.
   publicationFormIfNeeded: name reusable form F and establish `PublicationFormConformanceRelation(X,F)` when the use depends on its rules. For form-mediated availability, the same X must express the required E content, conform to F and be recoverable from C.
   presentationCarrierIfNeeded: independently identify the actual physical or digital entity C as a `U.Entity`, state its file-object, snapshot-value or copy-token identity as appropriate, and establish `PublicationExpressionBearingRelation(C,X)` through its relevant state or realization.
-  dependentPatterns: C.2.1 grounding and edition uses rely on the shared episteme identity and their own exact relations; `E.17.0` relies on that identity for E/P conformance; `E.24.PUB` relies on it to identify E, A and U while expression and carrier continuity follow their own predicates. `A.6.3` relies on independently identified source and receiving epistemes when viewing construction is current. Each use returns to its direct rule.
+  dependentPatterns: Which question about this same E would the remaining rules leave open? Constitution identifies E. Grounding connects its empirical claims to observations. Edition connects E to its source. Viewpoint conformance tests E against P. Publication establishes access to E for A and U through X and C. Even with the same expression on the same carrier, access can cease. Each connection needs its own grounds.
   blockedLocalOverread: grounding holon, viewpoint, view, evidence, edition work, publication occurrence, form, carrier, and representation are not extra participants of `EpistemeConstitutionRelation`.
 ```
 
@@ -422,7 +424,7 @@ You can use the following form to publish one claim-bearing ontic-introduction d
 OnticIntroductionDecision:
   OntologyDispositionResult:
     Disposition: fill last from the existing-governor, identity, connectivity-or-constitution, dependent-use, and non-duplication evidence; durable-ontic | bounded-local-episteme | subject-pattern-use | unresolved-stop.
-    DirectUseResultIfSelected: exact closing assertion and direct pattern locators; detailed governed object below.
+    DirectUseResultIfSelected: exact closing assertions and direct pattern locators; detailed governed object below.
     BoundedEpistemeResultIfSelected: exact bounded-episteme reference, declared use, and stop; identity details below.
     DurableOnticResultIfSelected: exact OnticSettlementResult, selected ontic, and ontic subject-pattern locator; settlement details below.
     UnresolvedResultIfSelected: exact unresolved reason and missing evidence or rule.
@@ -562,5 +564,5 @@ For that bounded use:
 
 **Blocked example.** The expression `workflow` points variously to a method, work plan, dated work, and transformation-flow structure, but no one identified entity, admitted collection-as-whole, or selected structure yet unifies those claims. Do not make the word or the four-item list an EntityOfConcern. Keep the source inquiry material and split any already valid direct claims until one exact subject is recovered.
 
-Precision restoration may use a bounded episteme when one receiving use needs several mapped claims read together. The episteme coordinates those claims for that use; every referenced object and relation still uses the subject pattern named in `E.24:4.3a`.
+Where precision restoration requires a single account of the mapped claims about one subject, a bounded episteme can supply it. Each object and relation retains its governing pattern (`E.24:4.3a`).
 

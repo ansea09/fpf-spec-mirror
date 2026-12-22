@@ -6,12 +6,12 @@ section_id: "C.26.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:5 — Archetypal Grounding"
-line_start: 71318
-line_end: 71349
+line_start: 71212
+line_end: 71243
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,7 +59,7 @@ The decision combines properties of CheckoutSystem-1 with demand on the incident
 
 Suppose the acceptable stale-status bound is missing. Demand of 45 already exceeds even the upper bound of 20 contacts the specialists could handle. That is enough to rule out serving all demand that hour, even if their exact attainable capacity is unknown. Keep the observed stale-status rate of 3% and recover its governing requirement when deciding whether that rate also fails or which remedy to pursue.
 
-A dashboard query is an observation operation unless a behavior-changing effect is separately established.
+Before using the dashboard as a passive observation, check whether the query or publication could have affected demand or the reported service (C.26.1 §4.4). An unresolved effect limits the conclusions that depend on it.
 
 For this hour the team can report that service fell outside the required bounds. To decide whether changing the cache setting caused the difference or would restore service in another spike, examine how the setting affected reads and updates and what else differed between the two hours. That account can guide comparison of a shorter cache duration and a bypass for payment-failure updates, including their effects on upstream work and latency.
 

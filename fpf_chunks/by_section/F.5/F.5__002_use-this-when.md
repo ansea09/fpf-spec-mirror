@@ -6,12 +6,12 @@ section_id: "F.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:0 — Use This When"
-line_start: 133611
-line_end: 133649
+line_start: 133337
+line_end: 133375
 dependencies:
   - "A.10"
   - "A.15"
@@ -71,7 +71,7 @@ Typical moments:
 
 **Primary working reader.** Use this discipline when you have a candidate meaning and need a name that lets readers recover the value’s kind and intended use.
 
-**First useful move.** Recover the exact named value and its direct meaning source before choosing the label. For a U-kind, use its accepted E.24.UK admission result or its direct admission rule. For a local system-role kind, use its A.2 and C.3 identity and criterion; use F.4 for the separate description episteme. Then choose one Tech label that preserves the recovered meaning. Add a short Plain explanation when the intended reader needs it; its scope must not exceed that meaning.
+**First useful move.** Recover the exact named value and its direct meaning source before choosing the label. For a public U-kind use its accepted E.24.UK result. For other values use their direct definition. For a local system-role kind, use its A.2 and C.3 identity and criterion; use F.4 for the separate description episteme. Then choose one Tech label that preserves the recovered meaning. Add a short Plain explanation when the intended reader needs it; its scope must not exceed that meaning.
 
 **Smallest useful result and stop.** Stop with one already identified value and one Tech label as soon as the value and its meaning resolve unambiguously for the named local use. Add a Plain explanation when that use needs one. Do not create a NameCard, public row, Bridge, description episteme, or new kind merely to complete a form. If the value or kind is unresolved, apply its direct recovery rule. Use F.18 or F.17 only for the durable or public use they address. Use C.3.3 only when there is a relation between specific local kinds, and F.9 only when there is a relation between distinct F.17 cells. If the label starts carrying assignment, Work, result, provenance, assurance, responsibility, or publication claims, stop naming and recover those objects first.
 

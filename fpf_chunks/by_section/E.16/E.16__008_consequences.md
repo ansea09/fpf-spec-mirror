@@ -6,12 +6,12 @@ section_id: "E.16:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__008_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:7 — Consequences"
-line_start: 118494
-line_end: 118526
+line_start: 118251
+line_end: 118283
 dependencies:
   - "A.10"
   - "A.13"
@@ -51,7 +51,7 @@ keywords:
 
 ### E.16:7 - Consequences
 
-* **Testability.** Budget use is checkable against declared tokens and envelopes. Work-anchored ledger entries support audit. **PauseAutonomy** stops autonomy-gated steps.
+* **Testability.** Budget use is checkable against declared tokens and envelopes. Work-anchored ledger entries support audit. Check that **PauseAutonomy** actually stops the steps it governs.
 * **Comparability.** UTS publishes the autonomy metadata used for fair selection and parity.
 * **Safety.** Required guards remain binding; depletion stops ordinary continuation, with only independently permitted, action-specific exceptions.
 

@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:1 — Problem frame"
-line_start: 84222
-line_end: 84404
+line_start: 83989
+line_end: 84171
 dependencies:
   - "A.10"
   - "A.12"
@@ -78,7 +78,7 @@ Ordinary working move:
 
 1. name the changed referent and, only when actual change is claimed, the independently admitted `U.Transformation`; keep every actor-side or Work-to-change relation separate;
 2. name exact acting and performance facts only when current;
-3. name each influence source with its kind and direct influence relation;
+3. name each influence source, its kind and the relation established or hypothesised (§4),
 4. for an exact reusable row, select one pair of obtaining C.30 `ArchitectureRelation` occurrences and keep each holon and selected-structure participant visible; when either side is only candidate, required, desired, or expected, keep the pair in the frame with its exact `ArchitectureClaim` instead;
 5. prepare source-side change, transformed-side change, joint change, or bounded mismatch candidates.
 

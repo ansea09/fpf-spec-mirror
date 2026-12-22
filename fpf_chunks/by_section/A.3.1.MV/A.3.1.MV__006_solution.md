@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:4 — Solution"
-line_start: 12282
-line_end: 12348
+line_start: 12259
+line_end: 12325
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -37,7 +37,7 @@ Identify variants only through changed reusable Method semantics, preserve admis
 6. **Establish derivation without inheriting admission.** Record the source Method or candidate, change Work or source account, changed positions, chronology when relevant, and evidence supporting the derivation claim. To attribute the change to a developer, establish which part of the revision the developer devised and what was supplied by earlier work (A.3.1.WT:4.1.2). Then admit the proposed child independently under `A.3.1` or keep it as a candidate.
 7. **Bind evidence to the right semantics and situation.** Attach available A.3.1.WT trial observations, A.3.1.CC corrections, A.3.1.FT fit or transfer results, and C.11.MV worth decisions only to the Method or candidate semantics, situation, support, capability, alternative set, and window they concern. Parent evidence does not automatically cover the child.
 8. **Maintain descriptions, representations and support relations separately.** Name the MethodDescription editions, direct representation results, any needed C.37 selection results or C.37.MP profiles, and A.15.8.MS method-base or support results relied on by the maintained use. Include publications, tools, prompts and access or use relations only when that use depends on them. For every [C.37.MP profile](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37mp42---record-the-result) retain the shared MethodDescription or candidate-account source, one complete C.37 claim group for each unlike action, cross-use correspondences, conflicting omissions, edition relations, decisions to keep representations separate, and conditions for reconsidering several selections. A changed result, edition, or relation does not by itself change variant identity.
-9. **State applicability and selection uses.** Record supported situations, situations in which an applicability claim is contradicted, missing evidence, capability and support conditions, current alternative set, and the receiving decision that may use the entry. Use A.19 selected-set semantics for a non-trivial repertoire choice; the entry itself selects nothing.
+9. **State applicability and selection uses.** Record supported situations, situations in which an applicability claim is contradicted, missing evidence, capability and support conditions, current alternative set, and the receiving decision that may use the entry. Use C.11 for local choice and A.19.SelectorMechanism with G.5 where a governed selector is needed. The entry itself selects nothing.
 10. **Maintain currentness and retirement.** State source, evidence, edition, situation, and qualification windows; superseding or defeating evidence; review trigger; and what retirement means for this use. Preserve historical and other-use access when the Method or candidate still matters elsewhere.
 11. **Return the maintained repertoire and non-variant dispositions.** Report admitted variants, candidate lineages, applicability and evidence gaps, current entries, retired entries, and the specific repertoire claim, if any, that findings about applicability, evidence, currentness or retirement require reconsidering. For every non-variant, report the changed object, separately governed maintained result, affected claim or edition, and next maintenance, reconsideration, or stop action. Do not assign repair authority or invent a relation when the governing result and next action are sufficient.
 
@@ -64,7 +64,7 @@ Compare the proposed operation with the variation the parent method permits (A.3
 | applicability and evidence | Situations, capability and support conditions, the available evidence and decisions from step 7, alternatives, gaps and qualification windows, all bound to the right semantics and receiving use. |
 | edition and support links | Relied-on descriptions; direct representation results and, when needed, C.37 selections or C.37.MP profiles with the complete basis named in step 8; method-base editions, publications, tools, prompts, and support results for each maintained use. |
 | currentness and retirement | Current selection uses, source and evidence windows, defeating conditions, retirement meaning, retained history, and reopen trigger. |
-| return | Maintained admitted-variant repertoire and candidate lineages; non-variant dispositions in the same four-part shape; the smallest defeated repertoire claim when one exists; and limits on what the repertoire establishes. |
+| return | Maintained admitted-variant repertoire and candidate lineages; non-variant dispositions in the same four-part shape; the specific repertoire claims defeated, if any; and limits on what the repertoire establishes. |
 
 #### A.3.1.MV:4.3 - What Changes in Practice
 

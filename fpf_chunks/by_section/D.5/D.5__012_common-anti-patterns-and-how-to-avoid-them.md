@@ -6,12 +6,12 @@ section_id: "D.5:3.3"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3.3 — Common Anti-Patterns and How to Avoid Them"
-line_start: 102571
-line_end: 102578
+line_start: 102353
+line_end: 102360
 dependencies:
   - "A.10"
   - "B.3"
@@ -23,7 +23,6 @@ dependencies:
   - "D.3"
   - "D.4"
   - "E.13"
-  - "E.17"
   - "E.5.4"
 keywords:
 ---
@@ -32,7 +31,7 @@ keywords:
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Ethics ghetto | Bias or fairness is left in a separate ethics note while the model, metric, release, publication, or work plan keeps operating unchanged. | Put the concern on the audited EntityOfConcern and its intended use, then name the mitigation, constraint, or accepted residual. |
+| Ethics ghetto | The findings remain in a separate note. Users cannot tell which decisions they support. | Follow the finding to the affected use. Explain what can continue, what must change and who can accept any remaining exposure. |
 | Checklist charade | A checklist is completed without answering the concern about the affected parties, evidence, use, or residuals. | Return the bounded finding or judgement; use a register or report when its content is needed for tracking or reliance. |
 | Bias whack-a-mole | One disparity is patched while proxy, representation, metric, visibility, or language concerns move elsewhere. | Follow the change through the decisions, their recipients and any others who bear the consequences. Reopen the concerns whose grounds or consequences it changes and state the use and residual that this supports. |
 

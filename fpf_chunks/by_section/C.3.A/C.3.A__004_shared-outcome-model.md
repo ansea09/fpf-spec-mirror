@@ -6,12 +6,12 @@ section_id: "C.3.A:3"
 section_title: "Shared outcome model"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__004_shared-outcome-model.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:3 — Shared outcome model"
-line_start: 60034
-line_end: 60047
+line_start: 59972
+line_end: 59985
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -37,8 +37,8 @@ All guards obey these invariants.
 
 1. **Declarations.** Identify the exact `KindSignature` editions behind the kind names.
 2. **Candidate.** A quantified claim can be checked without a wildcard candidate. To apply it, attach a test or rely on a capability input or output, identify the actual candidate.
-3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. Otherwise evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
-4. **Disposition.** Preserve the result used. Refuse on `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
+3. **Admissibility.** Check candidate and slice under the pinned declarations first. Outside applicability return `not-applicable`, without a judgment. If applicability itself is unsettled, withhold judgement. For admissible cases evaluate C.3.2 or C.3.4. Return `true` if the grounds establish the criterion, `false` if they exclude it and `unknown` if they leave it open. Even an unavailable dependency need not prevent a conclusion (§9, E3).
+4. **Disposition.** Preserve the result used. When membership is required, refuse on unresolved admissibility or `not-applicable`, `false` or `unknown` (E-04). A refusal supplies no classification.
 5. **Scope.** Check coverage of the exact slice under USM. This can neither classify the candidate nor repair kind compatibility. Translate scope when the local senses require it under A.2.6. A locality or scheme change alone is insufficient.
 
    The Scope Bridge shorthand below denotes the obtaining F.9 Bridge, while a separate affirmative C.2.1 claim states this translation's direction, rule, and permitted loss. Reliance uses the current A.10 disposition or, when a named assurance claim is current, a B.3 result supporting this same use.

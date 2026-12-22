@@ -6,12 +6,12 @@ section_id: "A.16.1:14"
 section_title: "Authoring and Practitioner Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__015_authoring-and-practitioner-checks.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:14 — Authoring and Practitioner Checks"
-line_start: 37246
-line_end: 37266
+line_start: 37193
+line_end: 37213
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -49,7 +49,7 @@ A cue pack should answer four questions:
 #### A.16.1:14.2 - Practitioner check
 A practitioner should check:
 
-- whether the pack has a clear cue nucleus;
+- what the cue is and why to keep it, even when directions for inquiry are already visible,
 - whether primary witness or primary anchor triage is explicit when needed;
 - whether preservation is being treated as sufficient grounds for an endpoint conclusion or route decision;
 - whether route language is still an early directional hint rather than route selection.

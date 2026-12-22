@@ -6,12 +6,12 @@ section_id: "B.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 44060
-line_end: 44085
+line_start: 44014
+line_end: 44039
 dependencies:
   - "A.1"
   - "A.14"
@@ -37,7 +37,7 @@ A pump skid can be a `U.System` holon whose parts include pumps, valves, control
 
 B.1 recovers the holon aggregation claim. A.14 names component or portion relations. C.13 gives constructional grounding. C.16 carries characteristics of the whole such as maximum flow or pressure envelope. A drawn graph represents the selected dependencies or other structure of the skid.
 
-A certified gross mass can settle the dispatch condition in §4.1. A certified load or applicable bound for each lifting point can settle a question about those loads. Otherwise locate the components and supports on the assembly drawing. Apply load balance under the specified conditions to find or bound the support reactions. If the assignment is to design a lifting assessment for a range of layouts, start from the permitted support arrangements and required decisions, then choose the measurements or bounds that distinguish the consequential layouts.
+A certified gross mass may settle the dispatch condition (§4.1). For lifting, use a certified load or applicable bound at each lifting point if that settles the comparison. Otherwise locate components and supports. Apply the force and moment balances for the specified conditions. If several load distributions fit, use a sufficient bound or obtain the support characteristics or measurements needed to decide. For a range of layouts, use load bounds first. Distinguish layouts that could require different lifting decisions.
 
 #### B.1:5.2 - Evidence Corpus
 

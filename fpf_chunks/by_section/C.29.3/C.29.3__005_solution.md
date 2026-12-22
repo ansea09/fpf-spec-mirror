@@ -6,12 +6,12 @@ section_id: "C.29.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:4 — Solution"
-line_start: 75778
-line_end: 75870
+line_start: 75645
+line_end: 75737
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -64,17 +64,17 @@ Follow the state that each operation leaves for the next (A.3.3, A.6.1:4.6). Est
 * **Repetition.** Check completion, reset and ordering. Completed relative increments can add. Repeating an absolute target ordinarily asks for that target again.
 * **Physical evolution.** Choose the preparation, controls, interval and readout. A continuing process may require a temporal model. A sampler may need stationarity while an estimator uses a transient.
 
-**Can we start before the entire input is known?** Work back from completion. Which states admit a successful continuation? Group possibilities by what the performer can distinguish at each choice, including observations still accessible then. Require one command per group whose every possible outcome leaves a successful continuation within the limits. At the next choice require a common action again for each group then distinguishable (C.43 §4.3). One command can leave devices in different states. Separate successful programs can depend on information unavailable at the first choice.
+**Can we start before the entire input is known?** For a guarantee over all permitted histories work back from completion. Which states admit a successful continuation? Group possibilities by what the performer can distinguish at each choice, including observations still accessible then. Require one command per group whose every possible outcome leaves a successful continuation within the limits. At the next choice require a common action again for each group then distinguishable (C.43 §4.3). One command can leave devices in different states. Separate successful programs can depend on information unavailable at the first choice. For a statistical target instead establish the distribution or statistic the executable rule produces (§§4.4–4.5).
 
-##### C.29.3:4.3.1 - Which lots can I commit before I know the order?
+##### C.29.3:4.3.1 - Which command can I issue before I know the target?
 
-Suppose you cannot revise your first dispatch. Then you learn the exact total required and can make one more dispatch from separate stock. Either shipment may be empty. Each lot travels whole. Find the attainable amounts A now and B later (C.29.2:4.3.1). Assume every combination works and the requirement can be any r in a known nonempty finite set R, whatever you send first.
+Two commands contribute additively to the result. Issue the first, learn the exact target r, then issue the second. Take finite sets A of first increments, B of second increments and R of possible targets, with R nonempty. Suppose any combination is possible and you can issue a command for each permitted increment. To construct the sets from optional increments use C.29.2 §4.3.1.
 
-Keep an amount x in A exactly when **every** `r − x` belongs to B. One failed lookup identifies the order you could miss. If no x survives, no first dispatch works for every order. Otherwise send any surviving amount and, on learning r, send the remainder. With indexed membership in B this takes at most one lookup per pair of first amount and order. For integral amounts, if B contains every integer from L through U and no others, intersect A with `[max(R) − U, min(R) − L]`. Those endpoints enforce the largest and smallest orders, respectively (§5.1).
+Keep x in A exactly when **every** `r − x` belongs to B. One failed lookup identifies a target you could miss. If no x survives, no first command guarantees success. Otherwise choose any surviving x and, on learning r, command the remainder. With indexed membership in B allow one lookup per pair of first increment and target. For integer increments and targets, if B is the entire interval from L through U, intersect A with `[max(R) − U, min(R) − L]`. The endpoints enforce the largest and smallest targets respectively (§5.1). If the first command changes the second set, use the set it actually leaves.
 
-**Example.** A customer will need one unit or three. With a lot of one available now and a lot of two later, send one. Reverse their availability. Sending two rules out one. Sending nothing rules out three. The same combined stock can still fill either order if you learn it before committing. Ask for that distinction earlier or change which lot must leave first.
+**Which lots can I commit before I know the order?** The target is one unit or three. Each command dispatches a whole lot or nothing. With one unit available now and a lot of two later, A = {0, 1} and B = {0, 2}. Send one. Reverse their availability. Sending two rules out one. Sending nothing rules out three. The same stock can fill either order if you learn it before committing. Ask for the distinction earlier or change which lot can leave first.
 
-Who holds the packing list and can reserve the lots? If the dispatcher sees only amounts, the warehouse can choose the lots from its list. For a plan check availability and authority. To credit a dispatch, trace the request to the lots actually shipped. If choosing a particular lot changes later availability, check the remainder against the stock left by **that choice**. If the dispatcher must name the lots now, two plausible lists can support the same amount yet require different commands.
+Who holds the packing list and can reserve the lots? If the dispatcher sees only amounts, the warehouse can choose the lots from its list. For a plan check availability and authority. To credit a dispatch, trace the request to the lots actually shipped. If the dispatcher must name the lots now, two plausible lists can support the same amount yet require different commands.
 
 #### C.29.3:4.4 - Construct result interpretation
 

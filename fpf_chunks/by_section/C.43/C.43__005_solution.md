@@ -6,12 +6,12 @@ section_id: "C.43:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:4 — Solution"
-line_start: 99870
-line_end: 100224
+line_start: 99652
+line_end: 100006
 dependencies:
   - "A.12"
   - "C.11"
@@ -127,7 +127,7 @@ Choose the representation by the decisions it must support. A point estimate can
 * If the decision maker can select and carry out one action that works throughout, the guarantee is within reach without further observation. It can still pay to find out which action would give a better result (§4.4).
 * If each situation allows a successful action and none works throughout, check whether the original records already distinguish situations that the working model groups together. Recover a useful distinction if it is available in time. Otherwise, consider a new observation or a change of plan that makes a common action possible.
 
-A common action can exist and still take too long to find. Try preparing a rule in advance or moving the choice to a participant who can make it in time. Check that the rule covers the situations at hand and that the needed information, authority and means reach everyone who has to act. If a search simply ran out of time, the existence of a common action can still be an open question (C.32.LCA:4.2).
+A common action can exist and still take too long to find. Try preparing a rule in advance or moving the choice to a participant who can make it in time. If only exceptions go to that participant, who can recognise them and call for help soon enough? Check that the rule covers the situations at hand and that the needed information, authority and means reach everyone who has to act. If a search simply ran out of time, the existence of a common action can still be an open question (C.32.LCA:4.2).
 
 **Would the proposed observation suffice?** For each possible report, ask which situations the decision maker would still have to allow for when the action falls due. Include the possibility of receiving no report by then if that can happen. Check that the decision maker can find and carry out one action in time for the entire group of situations left by each report. An action shared by each pair may differ from pair to pair (C.39.SMS:5.2). Include the time and resources spent obtaining the report. When participants decide separately, a choice made from their combined information may be impossible for them to carry out locally. Use C.32.LCA:4.4 to check whether each can select its own part and the parts will work together.
 
@@ -161,7 +161,7 @@ For example, one operator must route a load to one of two lines according to a l
 
 To decide what to communicate, find which responses the recipient could use across the situations that remain possible. What could the sender distinguish and convey in time? Try the proposed messages as actions in the same comparison. Include any effect of sending them on the rest of the work. A different division of work can also remove the need to communicate.
 
-**Who keeps the choice?** A plan can give the right response every time by always prescribing the same action. If the participant needs discretion, try exercising it after the earlier decisions in the plan. Which responses are still available, and which can the participant recognize as suitable? [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) shows when preserving a choice until that moment takes more information than making every combination available by advance agreement.
+**Who keeps the choice?** One response may always work. To leave the second participant every suitable response, find what the first participant’s preparation permits. If every pairing works, no message is needed for compatibility. If the lists differ, the second participant needs to know which list applies in time to exercise that full choice. Use [C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4) to derive what to communicate from what each already knows.
 
 **Will new instruments preserve what the team can do?** Start with the last choice each participant can still change. What combinations of readings could reach them in time, with the delays, shared sources and possible outages of this installation? For example, two stations may report more often yet drop the time stamps you used to associate their reports with the same event.
 
@@ -202,7 +202,7 @@ Check what each action needs from a shared machine, specialist, reserve or decis
 
 Choose the organization of decisions where it is unresolved. One rapid feedback response may protect the system while a slower plan is revised. Alternatively, the relevant decisions may need to be made together. Two frequencies in operating records can come from one controller making both decisions. To establish a division of decisions in operation, recover who or what made each decision and the information and interventions it used. In a design, a deadline warrants a proposed split only when the resulting arrangement can meet the requirement and the comparison supports that choice. An analyst may group the fast and slow variables into two layers of a model to investigate their interaction. Establish actual update rates from the implementation and its conditions of use. Use **C.32.LCA** to construct or change the observation, decision and intervention arrangement when those relations are the limiting condition.
 
-For example, to see how the timing of observations and commands limits response speed, consider the pumping station. Its pressure gauge has a **sampling interval** of 100 ms (10 Hz). The regulator’s **command-update period** is 200 ms (5 Hz). The station requires the drive to start slowing within 250 ms **from the pressure crossing the limit to the start of deceleration**. Assume immediate processing and actuation and that the pressure stays above the limit until detected. With samples at 0, 100, 200, … ms and command slots at 0, 200, 400, … ms, a sample usable in the coincident slot gives a wait of at most 200 ms. Move the slots to 80, 280, … ms. A crossing at 1 ms is now sampled at 100 ms and acted on at 280 ms, 279 ms after the crossing. The same two rates support different answers. For the actual installation include transmission, computation and drive response in the bound. An event-triggered trip can act on detection and have a maximum response delay without a fixed command period.
+For example, to see how the timing of observations and commands limits response speed, consider the pumping station. Its pressure gauge has a **sampling interval** of 100 ms (10 Hz). The regulator’s **command-update period** is 200 ms (5 Hz). The station requires the drive to start slowing within 250 ms **from the pressure crossing the limit to the start of deceleration**. Assume immediate processing and actuation and that the pressure stays above the limit until detected. The regulator retains the request to slow until the drive acts. With samples at 0, 100, 200, … ms and command slots at 0, 200, 400, … ms, a sample usable in the coincident slot gives a wait of at most 200 ms. Move the slots to 80, 280, … ms. A crossing at 1 ms is now sampled at 100 ms and acted on at 280 ms, 279 ms after the crossing. The same two rates support different answers. For the actual installation include transmission, computation and drive response in the bound. An event-triggered trip can act on detection and have a maximum response delay without a fixed command period.
 
 A two-second pressure time constant, if supported by a first-order model in this operating mode, describes how the pressure responds to a change in input. To specify settling time, say when the change starts and how close to the final pressure the response must come and stay.
 
@@ -246,7 +246,7 @@ Compare the observation with what the continuation relied on. A mismatch can ari
 
 Use **C.11.DBR** to reconsider a decision whose relied-on basis has changed. The return depends on the failed dependency:
 
-- When the purpose and causal account remain suitable but the situation has changed, update the estimate and select another action or plan.
+- When the purpose and causal account remain suitable but the situation has changed, update the estimate and reconsider the current action or plan. Keep it if the revised comparison still supports it.
 - When performed action has different consequences from those expected, examine the observations and causal account; revise the model or Method where that difference warrants it.
 - When execution is unavailable, change the allocation, provision, timing or commitment, or obtain the missing means.
 - When required timing is lost, use §4.5.1 to distinguish action placement, recurring interval, information delay, shared-resource interference and a changed reference; repair the relation on which the continuation depends.
@@ -277,8 +277,8 @@ If both joint and local decisions work, compare response times, the cost of keep
 
 Ask how observations could change the continuation. Several answers can apply at once.
 
-* If it changes where we can go from here, **replan**. In model predictive control we solve a finite-horizon problem, implement a current part of the solution and solve again. The representation of future inputs, feedback and terminal conditions determines what responsiveness and continued feasibility the calculation covers.
-* If it changes how we should respond, **adapt**. Adaptive control adjusts parameters directly from observed behaviour or through revised estimates or a model.
+* If the observation changes where we can go, **reconsider the plan**. It may still be the best available. In model predictive control we solve a finite-horizon problem, implement a current part of the solution and solve again. The representation of future inputs, feedback and terminal conditions determines what responsiveness and continued feasibility the calculation covers.
+* If it calls for a different rule of response, **adapt**. Adaptive control adjusts parameters directly from observed behaviour or through revised estimates or a model.
 * If what we learn depends on what we do, **compare the later choices too**. In dual control an informative intervention can be worth choosing for the improvement it makes possible later. Learning incidentally from an intervention leaves that comparison open.
 
 **Economic reasoning.** The same initial situation can admit competing uses of limited means. Fix whose consequences matter, their preferences and opportunities for exchange. The current configuration determines where we start. The best available use displaced by a choice determines its opportunity cost. Continuing as before may itself be inferior or infeasible.

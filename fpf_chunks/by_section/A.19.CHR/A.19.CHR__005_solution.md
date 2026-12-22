@@ -6,12 +6,12 @@ section_id: "A.19.CHR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:4 — Solution"
-line_start: 39967
-line_end: 40328
+line_start: 39914
+line_end: 40276
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -109,7 +109,7 @@ CHRMechanismSuiteDescription.mechanisms :=
 
 To prevent SlotKind drift across the CHR mechanism chain and across SoTA wiring modules, CHR mechanism declarations SHOULD use the SlotKind tokens from this lexicon whenever they refer to the corresponding semantic roles. New SlotKinds MAY be introduced, but only by first extending this lexicon (suite‑governed), then citing the new SlotKind from the affected mechanism card.
 
-**Lexicon (minimum).** Tokens below are **SlotKind** names (not types). Meanings, `ValueKind` / reference designation and binding rules come from the governing A.6.1 operation-local declarations; A.19 and G.0 constrain their domain use. A.6.5 relation SlotSpecs are not the source of these operation positions.
+**Lexicon (minimum).** Tokens below are **SlotKind** names for shared roles. A local operation may name an argument or result without introducing a suite SlotKind. Similar spelling does not establish a shared meaning. Meanings, `ValueKind` / reference designation and binding rules come from the governing A.6.1 operation-local declarations; A.19 and G.0 constrain their domain use. A.6.5 relation SlotSpecs are not the source of these operation positions.
 
 - **Core suite SlotKinds**
   - `CharacteristicSpaceSlot`
@@ -124,6 +124,7 @@ To prevent SlotKind drift across the CHR mechanism chain and across SoTA wiring 
 
 - **Scoring**
   - `InputProfileSlot`
+  - `ScoringMethodDescriptionSlot`
   - `ScoreProfileSlot`
 
 - **Aggregation**
@@ -165,7 +166,7 @@ Each `…IntensionRef` resolves through its governing pattern below to one A.6.1
 
 #### A.19.CHR:4.3 - Conditions for using the suite
 
-Use A.6.7:4.2 to state which conditions apply when the mechanisms work together. Which candidates does the selector still have to distinguish, and by which comparisons? Check that the available results cover those comparisons and that their scales support the decision. Trace which result each operation consumes and check that the producer and consumer agree on its meaning. Where the meanings differ, identify the correspondence and decide whether it preserves the comparison. The `CHRMechanismSuiteDescription.suite_conditions` set includes the following clauses once each, in any order:
+Use A.6.7:4.2 to state which conditions apply when the mechanisms work together. Which candidates does the selector still have to distinguish, and by which comparisons? Check that the available results cover those comparisons and that their scales and conclusions support the decision. A record of a comparison may still leave the order open. Trace which result each operation consumes and check that the producer and consumer agree on its meaning. Where the meanings differ, identify the correspondence and decide whether it preserves the comparison. The `CHRMechanismSuiteDescription.suite_conditions` set includes the following clauses once each, in any order:
 
 `{ semantic_correspondence_conditions,
    independent_correspondence_conditions,
@@ -288,7 +289,7 @@ select (SelectorMechanism)
 
 
 
-* The `fold_Γ` step is optional; it is not implicit inside `score/compare/select`.
+* Use `fold_Γ` only when needed. If you omit it, which admissible unaggregated profile supplies each comparison? `score/compare/select` performs no implicit fold.
 * `suite_protocols` encodes a pipeline/Uses contour between mechanisms; it does **not** define a specialisation relation (`⊑/⊑⁺`). A claimed refinement, conservative extension or equivalence uses its own `A.6.1 §4.8` content-preservation test, predicate and endpoint facts, including the applicable A.6.RCD missing-governor/substrate branch. Project extensions retain their independently declared restrictions; a pipeline order or ⊑/⊑⁺ label establishes no such comparison.
 * Any publish/telemetry step is **outside** `suite_protocols` (to preserve WF-MS-2 closure) and follows the rules for that separate use. `G.10` governs shipping Part-G outputs as a `SoTA-Pack`; `E.24.PUB` governs episteme availability, form and carrier claims. These steps are not hidden continuations of CHR mechanisms.
 
@@ -296,7 +297,7 @@ select (SelectorMechanism)
 
 *What will the next developer have to decide? What will they receive? Which different inputs could leave them with that same result? Would the decision change? Who chose that rule and who can still recover the inputs?*
 
-For an exact answer, look for two admissible cases that require different answers. Follow both through the actual operations. Find the first place where everything still available to the recipient agrees, including what they can recover elsewhere. Later calculation on that information alone cannot separate the cases. That locates the loss for this pair. To identify the first loss for the question, show that the preceding evidence still determines the answer over the entire admitted range (C.29.1:4.4). Otherwise look earlier, even at the original observations. Change what passes the affected step or secure another source in time. For a choice of any one acceptable action, check for a feasible common action across the whole group.
+For an exact answer, look for two admissible cases that require different answers. Follow both through the actual operations. Find the first place where everything still available to the recipient agrees, including what they can recover elsewhere. Later calculation on that information alone cannot separate the cases. That locates the loss for this pair. To identify the first loss for the question, show that every earlier stage determines the answer across the admitted range (C.29.1:4.4). Checking just the preceding stage suffices if it follows from each earlier one. An independent source could have restored a lost distinction. Change what passes the affected step or secure another source in time. For a choice of any one acceptable action, check for a feasible common action across the whole group.
 
 **Example of selecting a method.** On two workloads a method takes `a` and `b` minutes. Tomorrow only the second workload will matter. Can this method beat a rival taking three minutes on it? Suppose the developer receives only the indicated result. Consider three alternative losses.
 

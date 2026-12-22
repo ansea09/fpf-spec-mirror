@@ -6,12 +6,12 @@ section_id: "A.2.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:0 — Use This When"
-line_start: 6239
-line_end: 6258
+line_start: 6225
+line_end: 6244
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -39,11 +39,11 @@ Typical moments:
 
 - an SLA publication, service catalog, product offer, public API promise, utility offer, or government-service description contains a statement about what a consumer may rely on;
 - a team says "the service" but might mean promise content, provider organization, API, access point, delivery system, method, ticket, or performed work;
-- to judge fulfilment, apply the declared acceptance criteria to what the promise covers. For an individual case, establish the Work, state or direct relation required by its criteria. For a population or period, use records covering that population or state over the declared interval (§8.2). Establish a particular evaluation Work when the criterion requires that performance or the claim concerns it. Its operation result, any verdict episteme and A.10 evidence relations each have their own grounds;
+- an acceptance decision turns on whether the promise concerns one delivery, a population of requests or readiness over time (§8.2).
 
 **Primary EntityOfConcern.** The EntityOfConcern of this pattern is `U.PromiseContent`: a consumer-facing promise-content episteme. For each PromiseContent episteme, the exact C.2.1 EntityOfConcern is the A.2.3:4.1.1 `OutcomeSpec` episteme designated by `promisedOutcomeSpecRef`. Its claim graph states the promised outcome, any eligibility predicate, and acceptance claims; `accessSpec` separately describes the access method when that description is current.
 
-**First useful move.** Write the promise content as a clause: what outcome is promised, under which effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access is described when relevant, and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. For a fulfilment assertion, name the evaluation Method and the supporting evidence epistemes and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
+**First useful move.** Write the promise content as a clause: what outcome is promised, under which effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access is described when relevant, and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. To judge fulfilment distinguish testing the acceptance criterion from attributing delivery to particular Work (§8.1). Identify the evaluation Method, supporting evidence and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
 
 **What goes wrong if missed.** The word "service" starts naming provider, API, method, ticket, work, department, and promise at once. Teams then judge work against an implicit promise, treat access systems as obligations, or count performed work without knowing which promised outcome it was meant to satisfy.
 

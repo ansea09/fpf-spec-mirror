@@ -6,12 +6,12 @@ section_id: "E.24.UK:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:7 — Conformance Checklist"
-line_start: 131359
-line_end: 131388
+line_start: 131085
+line_end: 131114
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -59,11 +59,11 @@ keywords:
 | `CC-E24UK-4` | A same-individual dependent kind states its root kind, direct membership predicate, and the implication from dependent to root membership for the same individual. An identity-dependent kind states an already governed two-place dependence relation to one exact root-kind individual plus every additional discriminator; a root reference alone never closes either case. |
 | `CC-E24UK-4a` | `U.MethodDescription` preserves C.2.1 identity and uses the stable A.3.2 membership condition: one admitted `U.Method` is the EntityOfConcern and at least one substantive claim concerns that method as a way of doing; mention-only content, use adequacy, representation, publication occurrence, expression, reusable form, carrier, approval, and work do not establish membership. `U.Viewpoint` and `U.View` likewise preserve C.2.1 identity and use the stable E.17.0 membership predicates; structure selection, bundle membership, a describing use or its selected viewpoint, direct authoring, A.6.3 construction, form, carrier, publication, query execution, evaluation, and work do not substitute for those predicates. |
 | `CC-E24UK-4b` | `E24UK-NAR-EPUB-01` rejects `U.EpistemePublication` for the availability-only use in section 5.0. Plain `published episteme` states participation and identifies or permits recovery of the exact `EpistemePublicationRelation` occurrence; it is neither a reference nor a designator and does not resolve. A receiving classification use follows C.3.2 and the admission tree; changing membership alone does not decide admission. |
-| `CC-E24UK-4c` | Every retained public example resolves through one E24UK-AR-* admission-result reference to its direct membership/identity basis and decision provenance. Follow an ontic output only when the receiving use consumes it. The U.Kind R5 root result is preserved while its additional-ontic disposition is stated separately; a reconstructed result retains its cited direct passage and by-value basis. Labels, row shape and unresolved decisions establish no admission. |
+| `CC-E24UK-4c` | For positive admission follow the `E24UK-AR-*` reference to the direct test and grounds, including the subject passage for reconstructed results. Check `E24UK-NAR-*` for the stated non-admission and its limits. A missing prerequisite keeps the dependent claim open. Follow the ontic result where required. The U.Kind R5 root result stands independently of the additional-ontic decision. |
 | `CC-E24UK-4d` | Under the effective reference scheme, `ViewpointId i` designates the viewpoint episteme P and resolving `U.ViewpointRef r` that uses i yields P; i, r, and P remain distinct, and neither designation nor resolution grants membership. Membership follows only from E.17.0's predicate. A named describing use may select P, but the use and selection remain separate from designation, reference resolution, conformance, and membership. |
 | `CC-E24UK-4e` | Bootstrap co-decision `E24-CO-UONTIC-BOOT-01` returns distinct outputs `E24-OS-UONTIC-BOOT-01` and `E24UK-AR-UONTIC-BOOT-01` without presupposing an admitted `U.Ontic` or making the schema, pattern, decision episteme, or kind an ontology-unit instance. Any prerequisite kind without a resolvable accepted result remains in the open table. |
 | `CC-E24UK-4f` | Base `U.Structure` identity is context-independent and comes only from the four A.22 discriminators. `BoundedModelUseStructure` and A.22's conditional crossing-analysis specialization are same-individual dependent predicates over an already identified structure and add no second root identity. Only the bounded-model-use name currently has an F.17 public row. An A.2.6 scope or membership outcome affects identity only through an exact applied constraint that refers to it; the bare value or outcome is not a discriminator. |
-| `CC-E24UK-5` | Structural locations retain `U.*` only with settlement evidence or direct reference to an already admitted U-kind. |
+| `CC-E24UK-5` | Distinguish use of a settled name in the title, filename, heading or ToC from a heading that explicitly discusses a candidate (§4.5). Supply the applicable basis for retained names. |
 | `CC-E24UK-6` | A world-side relation participant retains its independently governed kind. The cited direct relation pattern states what that participant means in the relation; a relation kind or occurrence does not own a ClaimGraph. |
 | `CC-E24UK-6a` | A reusable declaration component remains one A.6.5 SlotSpec; its SlotKind does not become a U-kind. |
 | `CC-E24UK-6b` | A participant designation or other assertion or description field remains inside the receiving `U.Episteme`. |

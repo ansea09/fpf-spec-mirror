@@ -6,12 +6,12 @@ section_id: "D.5:3"
 section_title: "Bias and Fairness Recognition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__006_bias-and-fairness-recognition.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3 — Bias and Fairness Recognition"
-line_start: 102474
-line_end: 102522
+line_start: 102256
+line_end: 102304
 dependencies:
   - "A.10"
   - "B.3"
@@ -23,7 +23,6 @@ dependencies:
   - "D.3"
   - "D.4"
   - "E.13"
-  - "E.17"
   - "E.5.4"
 keywords:
 ---

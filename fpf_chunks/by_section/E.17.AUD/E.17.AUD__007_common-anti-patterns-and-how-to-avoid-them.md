@@ -6,12 +6,12 @@ section_id: "E.17.AUD:6"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__007_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:6 — Common Anti-Patterns and How to Avoid Them"
-line_start: 122121
-line_end: 122130
+line_start: 121848
+line_end: 121857
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -39,5 +39,5 @@ keywords:
 | Treating form labels as if they changed the publication unit under review | `table`, `sheet`, or `screen` is used as if it already named a different ontology or downstream claim or effect | treat those as presentation forms first; only leave this pattern when the problem situation changes |
 | Laundering comparison through stability language | teams keep saying the unit is unstable when the active problem situation is already bounded comparison | apply `E.17.ID.CR ComparativeReviewUnit` and name the exact source publications |
 | Treating clearer prose as evidence of approval or reliance | a well-written progress note is taken as a decision, gate or work order | clarify what the note communicates. For an actual decision or effect, identify the authority and effective act. An existing authoritative disposition can settle the question |
-| Letting three repair choices act at once | lexical-head repair, whole-unit stabilization, and a neighboring-pattern application are patched in parallel with no shared primary-subject interpretation | use the working card first and name one repair choice before patching the unit |
+| Letting three repair choices act at once | lexical-head repair, whole-unit stabilization, and a neighboring-pattern application are patched in parallel with no shared primary-subject interpretation | establish the subjects and intended use, use a local repair for a local cause and follow any remaining question |
 

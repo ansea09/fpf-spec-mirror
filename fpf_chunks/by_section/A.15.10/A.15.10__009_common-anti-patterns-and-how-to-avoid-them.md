@@ -6,12 +6,12 @@ section_id: "A.15.10:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 35619
-line_end: 35629
+line_start: 35566
+line_end: 35576
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -31,7 +31,7 @@ keywords:
 
 | Failure | Consequence | Repair |
 | --- | --- | --- |
-| Resume from a cursor alone | The performer applies a different rule to the right item. | Recover the governing method and the last established result. |
+| Resume from a cursor alone | The performer may change the rule or skip an earlier gap. | Recover the governing method and compare established results with the work owed. |
 | Turn a planned step into a completed step | Later reasoning relies on a result that was never obtained. | Inspect the result or reconstruct the smallest safe missing contribution. |
 | Retain everything in a separate report | Preparation, reading and synchronization displace the work. | Keep only the threatened contributions in existing working material. |
 | Trust the old account as present state | A changed input, tool or physical condition invalidates continuation. | Inspect the dependencies that can change the next use. |

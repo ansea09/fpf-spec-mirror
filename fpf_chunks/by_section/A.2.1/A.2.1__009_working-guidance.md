@@ -6,12 +6,12 @@ section_id: "A.2.1:7"
 section_title: "Working Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__009_working-guidance.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:7 — Working Guidance"
-line_start: 5779
-line_end: 5790
+line_start: 5765
+line_end: 5776
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -40,7 +40,7 @@ keywords:
 2. Select or admit the direct assignment species; do not start from a universal root signature.
 3. Confirm the holder and exact local system-role-kind domain.
 4. Declare every real additional participant and the species predicate; reject placeholder fields.
-5. Decide whether a receiver needs explicit occurrence identity. Stop at the readable assertion when it does not.
+5. For a positive claim establish the predicate for these participants over the claimed interval. Stop at the readable assertion if the receiver needs no explicit occurrence identity.
 6. Distinguish repeated episodes by uninterrupted predicate obtaining, not by storage identifiers.
 7. Keep classification, capability, state, Method, Work, responsibility, commitment, permission, authority, access, evidence, reliance, and publication under their direct patterns.
 8. Use reference fields ending in `...SystemRoleAssignmentRef` only with `U.RelationRef constrained to U.SystemRoleAssignment` and an exact recovered occurrence.

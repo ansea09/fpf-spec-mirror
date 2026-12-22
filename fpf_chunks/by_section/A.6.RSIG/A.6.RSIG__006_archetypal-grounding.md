@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:5 — Archetypal grounding"
-line_start: 16030
-line_end: 16132
+line_start: 15996
+line_end: 16094
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -39,9 +39,9 @@ Why the cue is not enough yet:
 
 Recognition repair:
 
-First recover the defining description; the cue alone leaves its boundary claim unresolved. For the worked branch below, suppose inspection of that defining episteme establishes a request-admissibility condition. If the source instead prescribes a duty or states another boundary claim, recognize that content and apply its corresponding entry.
+Which condition makes a request ineligible? Suppose the note cites the boundary policy in [A.6 §4.2](https://fpf.tools/A.6:4.2). `A-AC-1` gives a necessary header condition. Establish the duty to reject and any actual rejection separately.
 
-1. `description_seen` = one boundary-presented admissibility description.
+1. `description_seen` = the note on rejecting invalid requests.
 2. `encountered_carrier_or_projection` = one clause or excerpt where the
    description is seen.
 3. `reader_viewpoint` = the perspective of a practitioner or reviewer deciding whether this is
@@ -50,8 +50,7 @@ First recover the defining description; the cue alone leaves its boundary claim 
    admissibility conditions.
 5. `excludes` = downstream effect claims, duty allocation, or evidence claims
    not stated by this description.
-6. `definitionEpistemeRef` = the governing boundary description, not one local
-   paraphrase or summary note.
+6. `definitionEpistemeRef` = for the header condition, the policy at the edition the note cites (`A-AC-1`).
 7. `nearby_false_description_or_wrong_definition_episteme` = an evidence/work claim or
    a different routed-quadrant statement mistaken for the governing admissibility
    description.
@@ -78,11 +77,8 @@ Recognition repair:
    deployment initiation under the conditions in the defining description.
 4. `excludes` = success, completion, rollout, or downstream effect guarantees
    not present in the access description itself.
-5. `definitionEpistemeRef` = the defining episteme for the access description;
-   inspect the specification or pattern governing downstream effect separately if that question is current.
-6. `first_admissible_entry_stop_or_reroute` = "this is the access description to
-   inspect first: it describes invocation of `POST /deploy` and deployment
-   initiation, not guaranteed successful completion."
+5. `definitionEpistemeRef` = missing from this cue. Obtain the deployed API’s applicable specification for `POST /deploy`.
+6. `first_admissible_entry_stop_or_reroute` = inspect the operation clause for what an invocation starts and under what conditions. Check permission to invoke and any completion guarantee separately.
 
 #### A.6.RSIG:5.3 - Episteme-side worked recognition repair: method-description applicability
 

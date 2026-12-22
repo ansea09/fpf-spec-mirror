@@ -6,12 +6,12 @@ section_id: "E.4.DPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:4 — Solution"
-line_start: 105136
-line_end: 105725
+line_start: 104918
+line_end: 105507
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -142,7 +142,7 @@ Before authoring a new edition, the `E.4.PFAD` architecture answer states:
 
 During source comparison, recover useful wholes and their consequential joins as well as constituent operations. Source-coverage evidence answers what the sources contributed; it does not by itself establish recurrence, audience need or worthwhile public inclusion. Carry a missing composite, a meaningful variant or an anticipated use as a contribution to compare, rather than removing it because its parts already exist or publishing every source construction.
 
-When audience preparation, the cost of learning and continued application, or a shared change boundary alters the framework answer, use E.4.PFAD:4.1.1. Its selected arrangement can include a method account for competent readers, pedagogical companions and short-use routes; E.8:4.2.1.1 keeps their content responsibilities distinct. An unwritten companion does not supply the learning it promises.
+When audience preparation, the cost of learning and continued application, or a shared change boundary alters the framework answer, use E.4.PFAD:4.1.1. Its selected arrangement can include a method account for competent readers, pedagogical companions and short-use routes. Apply E.8:4.2.1.1. What can a practitioner decide from the pattern and its sources when conditions change within scope? Where can a learner develop a missing skill? If the design relies on a companion, locate the activity and feedback learners can use.
 
 Before placing a proposed narrower contribution, apply `E.8:4.1.3` to it and the broader available contribution in one recognizable situation. Keep or merge a warranted difference that changes the reader's action or result; omit or merge a true duplicate; repair or reject an unwarranted difference.
 
@@ -284,7 +284,7 @@ Rejected source payload and why rejected:
 Recurring domain wording whose repeated misreading needs a local E.10.ARCH entry, if any:
 Recurring domain or local problem situations and forces:
 Reusable solution moves and consequences:
-Candidate first patterns, each with problem frame, positive solution, worked slice, and local anti-pattern:
+Candidate first patterns, each with problem frame, positive solution, grounding under E.7, and local anti-pattern:
 Field or practice promised by the public name, intended reader, first use, stop or wrong-turn return, qualification window, and any independently grounded non-use boundary:
 Recurring problem families, characteristic failures, useful result families, selected problem-family pattern sets, material relations, and what the framework omits:
 Representative application crossing the patterns and problem-family sets needed for first use:
@@ -317,7 +317,7 @@ Do not present generated text as authoritative. Before relying on it, name the u
     Treat a one-pattern candidate as a strong warning and run the same framework-scale test used at every count. If the candidate lacks connected problem-family coverage, material pattern relations, a representative application, an internally usable first use, or a credible edition, change, and refresh boundary, keep it as a seed or contribution; the count itself does not decide. Keep the selected answer, acceptance, DRR, package architecture, direct relation assertions, any relation or edition records required by a named maintenance use, edition dependencies, authoring, and any ADR-like publication distinct.
 4. **Name and wording preparation.** Use `E.10` for kind discipline and `F.18` for durable names before public pattern heads or abbreviations stabilize. When a recurring domain wording failure blocks use, apply `E.10.ARCH` to write a local entry beside the affected DPF patterns. Create a separate profile only for a named maintained multi-entry use. A table can present its entries in a reusable layout.
 5. **Architecture-use preparation.** Before relying on all-in-one carriers, tables of contents, relation graphs, source summaries, search outputs, transformed views, or generated candidates as architecture evidence, apply `C.33` to selected-structure recovery or `C.34` to structure-preservation comparison when that question is current. For an exact generated or discovered result intended to inform architecture work, use `C.35` to establish what kind of result it is, the organization concerned and the status of the actual or proposed claim, including any unresolved basis, next-use condition, and limit and return.
-6. **Pattern drafting.** Draft patterns with `E.8`: recognition text, positive solution, worked cases, boundary, local anti-patterns, SoTA-Echoing, conformance checks, and relations. E.8 supplies authoring and publication-form rules; it does not make every pattern episteme a `U.MethodDescription`. Apply A.3.2 only when the episteme has one independently admitted Method as its EntityOfConcern and substantively describes how that Method is carried out.
+6. **Pattern drafting.** Draft patterns with `E.8`: recognition text, positive solution, grounding for the decision under E.7, with a direct return to any shared application it uses, boundary, local anti-patterns, SoTA-Echoing, conformance checks, and relations. E.8 supplies authoring and publication-form rules; it does not make every pattern episteme a `U.MethodDescription`. Apply A.3.2 only when the episteme has one independently admitted Method as its EntityOfConcern and substantively describes how that Method is carried out.
 
     In a DPF, the pattern bodies render selected domain or local problem-situation architecture and solution-move architecture. When repeated first use benefits from an attentional aid, write a Plain local mantra by compressing that pattern's Solution without dropping the distinction that makes the move work or the stop, return, or redirect condition. Keep an established local name such as `mnemonic`, `watchword`, or `heuristic` when it explains the aid better.
 
@@ -334,7 +334,7 @@ Do not present generated text as authoritative. Before relying on it, name the u
     Keep ordinary framework material as a support publication unit; keep an independently useful subject separate and point to its exact edition or state. Treat shared use and a combined carrier only as boundary probes.
 11. **Framework publication-carrier assembly and access-route check.** Expose the selected framework episteme edition through exact publication and access relations. An independently identified physical or digital artifact supplies a publication- or access-facing carrier when its actual state or realization yields the selected expression; identify the service or route through which readers reach it separately and name any returned carrier.
 
-    When a Markdown carrier bears a publication containing the full `E.8` pattern bodies, use `E.11.PFP` for the common reader-facing title and edition cue, one logical index, and one practical-entry set with five-field ordinary entries and six-field selected cards. Show authorship, date, dependency, language, access, or a product-declared maintenance status, support window, or currentness window in the opening only when a product-specific publication rule names the reader decision or action they change.
+    When a Markdown carrier bears a publication containing the full `E.8` pattern bodies, use `E.11.PFP` for the common reader-facing title and edition cue, one logical index, and the forms for any practical entries selected under §4.0.2. Show authorship, date, dependency, language, access, or a product-declared maintenance status, support window, or currentness window in the opening only when a product-specific publication rule names the reader decision or action they change.
 
     Keep the FPF heading hierarchy in that publication: the framework title and major publication units or Parts are H1, each PatternID and pattern title is H2, each canonical `E.8` section is H3, and each nested section is exactly one level deeper. Navigation may surround a body, but it must not demote the body or merge two source heading levels.
 
@@ -366,7 +366,7 @@ In an all-in-one Markdown publication that contains the full pattern bodies, the
 5. Framework Architectural Reference: the full public account required by `E.11.PFP:4.7` and `E.11.DSG`, embedded here in the all-in-one carrier. Explain the whole's purpose, constituent Methods and their connections, shared conditions, architectural reasons, source synthesis, serious alternatives, limits and worked use, including the structure families the carrier foregrounds, coarsens, defers or returns to sources and pattern bodies. Give this one account the qualified public title and the `Reference` section key defined by E.11.PFP:4.7.1. A separate preface or independently managed account is not required, and readers can enter a known pattern directly.
 6. Package carrier structure-account: intended reader and use, selected source-structure denominator, recurring problem-situation structures, reusable solution-move structures, captured structure, deliberately coarsened, abstracted, omitted, or lost structure, source-return condition, and quality or epiplexity route. Integrate this explanation into the architectural reference, with a short Readme cue where it changes first entry; it does not require a second account.
 7. Package boundary and subject-pattern routing: Core subject patterns reused, local terms bounded, and source, evidence, assurance, publication, and refresh exits named.
-8. Pattern bodies: each drafted through `E.8`, with its PatternID and title at H2, canonical sections at H3, and deeper sections retaining their relative levels; each carries recognition text, positive solution, worked cases, local anti-patterns, SoTA-Echoing, conformance checks, and relations, and each is evaluated or marked as a seed under `E.21` before the package is claimed for public, teaching, enterprise, or reliance-bearing use.
+8. Pattern bodies: each drafted through `E.8`, with its PatternID and title at H2, canonical sections at H3, and deeper sections retaining their relative levels; each carries recognition text, positive solution, the application of the rule under E.7, local anti-patterns, SoTA-Echoing, conformance checks, and relations, and each is evaluated or marked as a seed under `E.21` before the package is claimed for public, teaching, enterprise, or reliance-bearing use.
 9. Grounds for the claimed use and transfer. Establish which relations hold over the declared range, which choices the practitioner must make and how the pattern set supports them together. Use a contrasting application when it helps the reader recover or test a distinction the available account leaves unclear. A single argument can establish the full stated range.
 10. Support maps or appendices: detailed architecture-bridge, source-use, precision or package-name lookup material placed after pattern bodies unless a short first-entry trigger table is needed. Figures and tables needed to understand the architectural reference remain with that explanation.
 11. Source use and refresh map: source rows with adopted payload, rejected or bounded readings, the conditions that reopen a direct source use, F.1 source cut, F.0.2 comparison, or optional G.2 pack, and the conditions under which source currentness or refresh must be reconsidered with `G.11`.
@@ -407,13 +407,13 @@ Starter evaluation characteristics for a principle-framework improvement loop:
 | Refreshability | Are source decay, edition pins, local-use telemetry, and supersession conditions actionable? Use `G.11`. |
 | Package navigability | Can the selected pattern set, direct relation assertions, any current relation or edition records, source packs, decision records, quality evidence, and practical-use publication or access-facing carrier and any access route be found without treating the package as runtime machinery? Use `E.11` to repair discovery of already adequate contents. Use `E.4.PFR` when the missing contribution is a relation or edition account, and `G.5` only when the use needs a registry, dispatch or selected-set result; return that result to the package use. |
 | Adoption telemetry | Are repeated reader errors, skipped records, stale sources, and local-use failures made an explicit refresh or improvement trigger? Use `G.11` and `E.23`. |
-| Didactic first use | Can a first-time domain or local author write the first useful output without prior FPF developer knowledge? Use `E.11`, `E.12`, `E.21`, and `E.23`. |
+| Didactic first use | Can a first-time domain or local author write the first useful output without prior FPF developer knowledge? With the worked answer withheld, can a practitioner justify the choice from the explanation and revise it after a relevant change? Use `E.11`, `E.12`, `E.21`, and `E.23`. |
 
 These are evaluation characteristics for selecting and framing improvement Work. They are not measurement programs by themselves. If the pass needs a DPF package adequacy result, use the predicate defined in `E.4.DPF.DA`; if it needs individual pattern quality, use `E.21`. For DRR adequacy, FPF-level Pillar adequacy, measurement, or architecture-characteristic evaluation, state the exact subject assertion under `E.9.DA`, `E.2.DA`, `C.16`, or the relevant architecture-characteristic pattern.
 
 For evidence use, retain the relied-on claim, its independently established sources and support relations, and the conditions of bounded reliance. Use `A.10` when that source-to-use account remains implicit or must remain replayable; assess currentness when it can change the use. Keep each local result under the pattern that defines or tests it.
 
-This episteme's A.3.2 MethodDescription use and its result-and-use account are sufficient only when a reader can answer all eight questions.
+For a decision to use an existing answer, justify its fit and check that no architecture question remains. For authoring a framework edition, its MethodDescription (A.3.2) and account of results and uses must answer all eight questions.
 
 - Which framework episteme edition is being authored?
 - What problem-and-solution architecture does it render?
@@ -637,11 +637,11 @@ FrameworkAuthoringDependencyPosition:
 
 The minimum positions are one `fpfEdition` and one `sourceBasis`. For an available `fpfEdition` position, `dependencyValueRef` identifies the selected FPF edition; the next-use boundary names the Core claims required for the declared authoring use. A change to that edition or a material change to those claims reopens the affected use.
 
-Add another dependency kind only when the declared next authoring use relies on it or deliberately retains it for a named later use. A `frameworkArchitectureAnswer` position is optional: include it only when that use needs the accepted answer or its rationale, and point to the accepted answer and `E.9` DRR rather than to a PFAD relation or record.
+Add another dependency kind only when the declared next authoring use relies on it or retains it for a named later use, or while an identified dependence is under investigation. A `frameworkArchitectureAnswer` position is optional: include it only when that use needs the accepted answer or its rationale, and cite the answer and `E.9` DRR when available. If missing, state what would supply them (§4.5). A PFAD record cannot fill this position.
 
 When `dependencyAvailability=available`, the exact dependency value and kind refs are present and the acquisition-condition description is absent. When `dependencyAvailability=missing`, those refs are absent and the acquisition-condition description is present.
 
-Relevance remains independent: `missing + currentForNextAuthoringUse` blocks the next use and opens the stated return, while `missing + retainedForLaterUse` does not block current work. Record a condition on using an available dependency in the pattern that defines the dependency or in the next-use boundary, not in the acquisition position.
+Relevance remains independent: `missing + currentForNextAuthoringUse` blocks the next use and opens the stated return, while `missing + retainedForLaterUse` does not block current work. For `relevanceUnsettled`, name the choice that may depend on this contribution and settle that dependence before relying on the choice. Continue independent work. Record a condition on using an available dependency in the pattern that defines the dependency or in the next-use boundary, not in the acquisition position.
 
 As authoring proceeds, a dependency description may refer to an accepted framework-architecture answer and its `E.9` DRR; `E.4.PFR` relation records and edition dependencies; `G.2` source packs; subject-home NameCards; `E.8` pattern drafts; `E.24.PUB`, `E.11`, or `E.17` publication and access uses; `E.4.DPF.DA` evaluation results; `E.23` improvement results; and `G.11` currentness relations.
 

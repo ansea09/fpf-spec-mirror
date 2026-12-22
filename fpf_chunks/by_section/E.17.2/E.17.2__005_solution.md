@@ -6,12 +6,12 @@ section_id: "E.17.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:4 — Solution"
-line_start: 119653
-line_end: 119833
+line_start: 119412
+line_end: 119592
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -31,7 +31,7 @@ keywords:
 
 ### E.17.2:4 - Solution
 
-**Local mantra.** To materialize a local instance, constitute L and bind `f_eng`, four references, and four P targets. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
+**Local mantra.** To materialize a local instance, obtain four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
 
 Use the mantra to recall the procedure. The rules below specify the positions, how to materialize a local family, how to use the conformance test and when to stop. Their variables do not denote repository-shipped values.
 
@@ -63,17 +63,17 @@ The four `r_*` variables must be bound to local `U.ViewpointRef` values. The fou
 
 The template does not admit P as `U.Viewpoint`, make another episteme a `U.View`, or establish publication. Use E.17.0 for both dependent-kind membership tests, E.17.1 for L and its declaration claim block, and E.24.PUB for publication.
 
-The four positions are fixed for a project declaration that claims conformance to this template. Safety, assurance, information, mission, deployment, business, and publication-oriented viewpoints use another local E.17.1 declaration or a later project catalogue edition with an explicitly revised declaration. A recurring label alone neither binds nor extends `f_eng`.
+The four positions are fixed for a project declaration that claims conformance to this template. For other viewpoints use E.17.0 directly. When reusable import is needed use another local E.17.1 declaration or a revised declaration in a later catalogue edition. A recurring label alone neither binds nor extends `f_eng`.
 
 #### E.17.2:4.2 - Materialize each local viewpoint before binding its reference
 
 Each `P_*` variable must be bound to one C.2.1 episteme that independently gains `U.Viewpoint` membership under E.17.0.
 
-Start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
+Reuse an adequate viewpoint. For new ones start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
 
-Use the structured C/Q/S branch below only when separately versioned convention components and their organization change a named project reuse, comparison, or maintenance action.
+Choose the structured branch for a new P under E.17.0:4.6.2.
 
-For any one of the four positions:
+To establish any of the four positions for a new P:
 
 1. identify the target kind and the complete fixed claims required by E.17.0;
 2. in the ordinary self-contained branch, constitute P with that target kind as EntityOfConcern;
@@ -142,7 +142,7 @@ A label creates no kind, classification, or assignment. A classification judgmen
 
 **Module-interface.** A conforming candidate episteme foregrounds constituent holons, dependency structures, boundaries, interfaces, compatibility, substitutability, and change policy. It remains distinct from the functional viewpoint. Many modules may support one transformation, one module may support several transformations, and either description may be incomplete without becoming the other.
 
-The following are practitioner recognition and claim-shape cues, not embedded `StakeholderFamilies` or `AllowedEpistemeKinds` fields. A reader label creates neither a system-role classification nor an assignment and enters neither viewpoint nor view identity. Every example needs its EntityOfConcern, the predicate and participants of each claimed relation, its obtaining test, and its E.17.0 conformance result.
+The following are practitioner recognition and claim-shape cues, not embedded `StakeholderFamilies` or `AllowedEpistemeKinds` fields. A reader label creates neither a system-role classification nor an assignment and enters neither viewpoint nor view identity. When illustrating view recognition, identify the subject of E and show which rules of P its claims satisfy. For another question, show the participants and grounds of the relation on which its answer depends.
 
 | Template position | Typical readers or concern holders | Distinctive claim-shape and conformance cues |
 |---|---|---|
@@ -162,7 +162,7 @@ TEVB keeps two subjects explicit:
 
 `EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then is the same episteme E a `U.View`. Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
 
-For one current describing use, its use qualification carries a single `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
+For each selection in a describing use, including each of several used together, carry one `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. An account can satisfy two viewpoints even when only one was selected for use. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
 
 Recover H only as `EntityOfConcern(E)` from E's C.2.1 constitution. Do not import a legacy context tuple, generic bounded-context object, or model-use identity field into E, P, S, conformance, or selection. Another use may select another P while E remains unchanged. For a combined reading, resolve each viewpoint separately and establish how the descriptions relate to the same H. Use C.13 when the question concerns the collection or its membership.
 

@@ -6,12 +6,12 @@ section_id: "F.9:19"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__021_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:19 — Archetypal Grounding"
-line_start: 135534
-line_end: 135551
+line_start: 135260
+line_end: 135277
 dependencies:
   - "A.10"
   - "A.13"
@@ -63,7 +63,7 @@ When two practices use different terms, establish which meanings correspond and 
 
 #### F.9:19.2 - Show: service lane
 
-The service team in §12.1 wants to compare an availability observation with its target. It checks that both use the same quantity, that the windows align and that conversion and rounding preserve the distinction the comparison needs. These grounds let it use this observation for the comparison. Whether the target was met depends on the observed value and the target criterion. Acceptance requires the act or rule that gives that result its effect.
+The service team in §12.1 wants to compare an availability observation with its target. It checks that both use the same quantity, service intervals and denominator and that conversion and rounding preserve the distinction the comparison needs. These grounds let it use this observation for the comparison. Whether the target was met depends on the observed value and the target criterion. Acceptance requires the act or rule that gives that result its effect.
 
 #### F.9:19.3 - Show: access-control lane
 

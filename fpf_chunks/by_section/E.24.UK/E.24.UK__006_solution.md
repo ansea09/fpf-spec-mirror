@@ -6,12 +6,12 @@ section_id: "E.24.UK:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:4 — Solution"
-line_start: 130981
-line_end: 131266
+line_start: 130705
+line_end: 130992
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -80,7 +80,7 @@ Test a proposed new durable U-kind against these eight conditions. It may receiv
 4. **Action-facing need.** FPF users need to state, compare, constrain, transform, or otherwise reason about those individuals under this kind; a wording preference alone does not qualify.
 5. **Non-duplication.** Existing U-kinds, direct relations, declaration SlotKinds, local C.3 kinds, and selected structures cannot preserve the needed distinction without this durable kind.
 6. **Defining locus.** One primary rule passage or accepted governed source set states the kind's identity or membership, intended extent, admissible use, and non-use boundary.
-7. **Shared E.24-family settlement.** Fill `E.24:4.0a` with the subject kind and identity rule, the smallest governed relation set needed by the named use, any direct relation that the subject’s identity predicate selects as identity-bearing (including its defined participants and occurrence-identity rule), the declarations the receiving use reuses, direct defining or testing rules, receiving use, and non-use and reopen boundaries. Also cite the durable-membership rule and scheme, the same-individual inclusion law or identity-dependence relation when applicable, and the exact result references. Record whether the receiving use needs an additional durable ontic.
+7. **Shared E.24-family settlement.** Fill `E.24:4.0a` with the subject kind and identity rule, a minimal set of governed relations sufficient for the named uses (§4 of E.24), any direct relation that the subject’s identity predicate selects as identity-bearing (including its defined participants and occurrence-identity rule), the declarations the receiving use reuses, direct defining or testing rules, receiving use, and non-use and reopen boundaries. Also cite the durable-membership rule and scheme, the same-individual inclusion law or identity-dependence relation when applicable, and the exact result references. Record whether the receiving use needs an additional durable ontic.
 
    If direct rules suffice, return the direct-use or bounded-coordination disposition and no new ontic result. Only when both new outputs are independently needed does an atomic co-decision return separate outputs on independent grounds. Both remain provisional while a required branch is unresolved.
 8. **By-value dependence.** Current or selected downstream uses cite the kind by value rather than only repeating its label.
@@ -159,6 +159,8 @@ Reopen a row if its direct membership or identity predicate, intended extent or 
 | `E24UK-AR-UONTIC-BOOT-01` | `U.Ontic`; `root`, bootstrap | `E.24:4` plus `E24-OS-UONTIC-BOOT-01`; connected action-facing ontology unit | E.24-family and dependent ontology reuse; a topic cluster, form, or registry row is not the unit |
 | `E24UK-AR-USYSTEM-RG-01` | `U.System`; `root`, RG | `A.1:4.4`; constructively recognized acting holon | A.2 and A.15; a local system-role kind, system-role-assignment occurrence, relation-participant position, declaration or representation position, Method, capability record, work record, or ordinary organizational title is not a System by that fact alone |
 | `E24UK-AR-UEPISTEME-RG-01` | `U.Episteme`; `root`, RG | `C.2.1:4.1`; ClaimGraph, EntityOfConcern, and scheme constitute one episteme | A.3.2, A.15.2, E.17.0, and this registry; carrier, publication, or view use adds no second identity |
+| `E24UK-AR-USIGNATURE-RG-01` | `U.Signature`, `same-individual-dependent` under `U.Episteme`, RG | `A.6.0:4.1` applies to the same episteme. Its interpreted content declares subject and value kinds, reusable vocabulary, laws, applicability and required dependencies | A.6.0 profiles and A.6.1 reuse the declaration. A vocabulary list alone supplies no laws or applicability. |
+| `E24UK-AR-UMECHANISM-RG-01` | `U.Mechanism`, `same-individual-dependent` under `U.Episteme` through `U.Signature`, RG | `A.6.1:4.1–4.3` requires that same signature to declare the operation family, typed arguments and results, application and binding rules, laws, admission conditions and applicability | A.6.7 and E.20 need operation semantics. A signature giving postulates alone lacks those semantics. |
 | `E24UK-AR-UMETHOD-RG-01` | `U.Method`; `root`, RG | `A.3.1:4`; one semantic way of doing | method-description and enactment uses; a description, plan, or dated work occurrence is not the method |
 | `E24UK-AR-UWORK-RG-01` | `U.Work`; `root`, RG | `A.15.1:4`; one dated performed occurrence | A.15 and P2W; a plan, log, result, delivery, or effect is not the Work occurrence |
 | `E24UK-AR-UTRANSFORMATION-RG-01` | `U.Transformation`; `root`, RG | `A.3.4:4`; one grounded actual bounded change | transformation and production uses; a planned, modeled, asserted, or represented change is not actual change |
@@ -177,7 +179,7 @@ Reopen a row if its direct membership or identity predicate, intended extent or 
 
 ##### E.24.UK:4.2c - Open Prerequisites, Blocked Candidates, and Non-admission Results
 
-When the shared decision encounters a public kind name without a resolvable accepted admission result, record the name as an open prerequisite. A new admission cannot assume that the named kind has already been accepted.
+When the shared decision encounters a public kind name without a resolvable accepted admission result, keep any reliance on durable membership open. Use a direct definition or an adequate C.3 classification where that suffices. A new admission cannot assume that the named kind has already been accepted.
 
 C.2.1:4.1.1 explains how to obtain claim content in writing, recover its effective interpretation and compare exact values. That may suffice without classifying all possible constituents. For the receiving ranges stated there, C.2.1:4.1.2 supplies the positive C.3 declarations `EpistemeInterpretationScheme` and `NonemptyClaimContent`. C.2.1:4.2.6 supplies exact constituent designations and their resolution without admitting another RefKind.
 
@@ -271,7 +273,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
 2. **Try an admitted durable kind.** If one accepted result already preserves those individuals, the criterion, extent, boundary, and use, record `reuse` through that result and stop.
 3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient.
 4. **Test the need for a new durable kind.** Proceed to positive admission only when repeated cross-pattern use needs one stable membership law that existing durable kinds and direct relations cannot preserve. Run the eight tests and name each downstream question, its defining or testing rule, and the PatternID that locates that rule.
-5. **Choose the positive form.** Use `root` for independently identified individuals, `same-individual-dependent` when one root individual gains an additional stable membership predicate and inclusion law, or `identity-dependent` when a distinct individual has an already governed dependence relation to one root individual plus all discriminators.
+5. **Choose the positive form.** First ask whether the added predicate applies to the very same individual of an admitted root. Use `root` for individuals with their own independent identity rule, `same-individual-dependent` when one root individual gains an additional stable membership predicate and inclusion law, or `identity-dependent` when a distinct individual has an already governed dependence relation to one root individual plus all discriminators.
 
    Fill the shared E.24-family decision and separately test the need for additional durable coordination. Direct-rule sufficiency permits positive kind admission with an explicit no-additional-ontic conclusion; use atomic co-decision only when both new outputs are needed.
 
@@ -300,7 +302,7 @@ Select the FPF object for each contribution the receiving work needs:
 | claim quantification, membership, extent, subkind, kind bridge, or bounded local classification | C.3 `U.Kind`, C.3.1 `U.SubkindOf`, and typed-reasoning rules; record `local-kind` only through one exact current C.3.2 declaration referenced by `LocalKindDeclarationRef` |
 | public durable FPF kind needed across patterns | use E.24.UK with the shared E.24:4.0a decision; admit the kind on its direct membership/identity grounds and record whether a needed ontic is reused, both new outputs are independently needed, or direct rules suffice without an additional durable ontic |
 | a reusable coordination of one primary governed subject kind, its identity rule, minimal independently governed relation set, optional identity-bearing direct relation selected by the exact subject predicate and occurrence-identity rule, declarations actually reused, and dependent-use reliance | use the `E.24:4.0a` ontic settlement; do not invent a universal core relation or a relation whose participants are kinds, patterns, declarations, or the ontic |
-| imported formal symbol or declared range in a signature or mechanism | A.6 `U.Signature` identified by `<content, EntityOfConcernRef, effectiveReferenceScheme>` with direct `SubjectKind` and `RangedValueKind` declarations, a symbol bound by that signature, a Concept-Set row, or an admitted durable U-kind |
+| imported formal symbol or declared range in a signature or mechanism | Recover the A.6.0:4.1 `U.Signature` or its A.6.1 operation specialization (admissions in §4.2b). Identify the symbol it binds, any Concept-Set row and the declared range separately. The range can use a bounded C.3 criterion or an admitted durable U-kind. |
 | source-name alignment between exact F.17 cells | F.9 Bridge, F.17 term row, F.18 naming, and explicit loss notes |
 | quoted source construct with no current FPF classificatory, ontic, naming-alignment, or implementation use | retain source wording with its exact local sense and quote-only or reduced-use boundary under E.10 and E.10.ARCH |
 | implementation or serialization category | representation, publication form, record field, schema field, or direct implementation artifact handled under the rule that defines or tests its use |
@@ -315,7 +317,7 @@ Use this rule:
 
 - **Prose occurrence:** recover the local claim, the rule that defines or tests it, and that rule's PatternID locator.
 - **Table row or record field:** recover whether it is one SlotSpec, one assertion or description field, one reusable-form element, or an already governed object.
-- **Heading:** retain `U.*` only when the section's primary EntityOfConcern is that object or the heading directly references an already admitted U-kind.
+- **Heading:** retain `U.*` when the governed object is that admitted kind or the heading directly references an admitted kind. For discussion of a candidate mark its status explicitly.
 - **Pattern title or host filename:** retain `U.*` only when the pattern's primary EntityOfConcern is that root or dependent U-kind.
 - **ToC row:** retain `U.*` only when the row points to the passage that carries the accepted settlement; otherwise name the direct governed object or repair the wording with E.10.
 

@@ -6,12 +6,12 @@ section_id: "E.6:4"
 section_title: "Solution — Order the explanation and keep practical entry separate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__005_solution-order-the-explanation-and-keep-practical-entry-separate.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:4 — Solution — Order the explanation and keep practical entry separate"
-line_start: 107790
-line_end: 107814
+line_start: 107572
+line_end: 107596
 dependencies:
   - "E.2"
 keywords:
@@ -38,7 +38,7 @@ Keep the main explanatory sequence recoverable:
 7. **Part F — Unification Suite.** Keep concept-set, sense and system-role unification methods in their own Part. Reach them directly when the question calls for them.
 8. **Part G — Discipline SoTA Patterns Kit.** Keep the discipline source-synthesis, comparison and refresh methods in their own Part.
 
-Part H remains reserved. Examples and extended explanations belong with the pattern whose contribution they explain. Tooling guides and executable examples follow their separate family and lexical rules.
+Part H remains reserved. Keep the reasoning needed for use with the pattern or its named supplier (E.8:4.2.1.1). Ground the decision under E.7. A sequence of lessons with a learning objective of its own belongs to a pedagogical companion (E.11.PFP:4.4). Tooling guides and executable examples follow their separate family and lexical rules.
 
 This publication order does not require readers to traverse every Part. Practical entries return to the pattern needed by the reader’s question.
 

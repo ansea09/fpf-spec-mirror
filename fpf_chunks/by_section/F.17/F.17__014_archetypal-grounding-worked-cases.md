@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 138543
-line_end: 139314
+line_start: 138270
+line_end: 139041
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ keywords:
 
 One project has an exact local `DesignReviewerSystemRole` kind and another has an independently governed `ExternalAuditReviewerSystemRole` kind. Both local expressions say `reviewer`, but one classifies an admitted System that may perform design-review Work and the other classifies an admitted assurance System that may produce an audit report. Any actual assignment and Work are separately identified.
 
-For example, suppose a joint handbook needs to cite each project's choice of name, local meaning and rule for classifying reviewers. The project rules describe the kinds but omit the naming decisions. Each project has recorded its decision on a local NameCard. The handbook needs a stable entry for each name that connects that decision to the applicable project rule. Given the exact inputs in §4 and no suitable entries, create two rows, one for each independently governed local reviewer kind. When making them available (E.24.PUB), check that the handbook's readers can reach both the rule and the decision from each entry. If a project keeps its card private, arrange permitted access or leave that citation unresolved. If an existing row covers one citation, reuse it and supply only the missing one. A request to identify who performed a particular review calls for the work record.
+For example, suppose a joint handbook needs to cite each project's choice of name, local meaning and rule for classifying reviewers. The project rules describe the kinds but omit the naming decisions. Each project has recorded its decision on a local NameCard. The handbook needs a stable entry for each name that connects that decision to the applicable project rule. Given the exact inputs in §4 and no suitable entries, create two rows, one for each independently governed local reviewer kind. When making them available (E.24.PUB), check that the handbook's readers can reach both the rule and the decision from each entry. If a project keeps its card private, arrange permitted access or leave that citation unresolved. If an existing row covers one citation, reuse it and supply only the missing one. A request to identify who performed a particular review calls for evidence about that work and its performer at the scale claimed.
 
 The handbook can cite the two naming decisions independently. If a named use needs correspondence between their two exact sense cells, cite an obtaining F.9 Bridge and an affirmative C.2.1 claim that names direction, label rule and tolerated loss. Each row cites the pattern that defines or constrains its local system-role kind, its `SystemRoleKindDescription` when current, and the `F.18` NameCardRef. Use A.10 for ordinary reliance on the use claim and B.3 when a named assurance claim is current; the row and card establish neither assignment nor review Work.
 
@@ -67,7 +67,7 @@ A team proposes `BlockedReviewer` as a public label. In its local UI the label c
 
 A DPF or dashboard proposes one public `Learning` row, perhaps with `LearningProgress` as its value. Apply `E.10.LRN` first. Teaching or practice Work, a holder's capability, a fitted model edition, an inference result, acquired information, a representation relation, cultural change, and a course or other product are independently governed values and claims. Performance, capability evidence, information gain, model fit, prediction error, compression, and representation change are likewise different progress coordinates; shared spelling does not make them one governed value, one `SchemeSenseCell`, or an F.9 Bridge.
 
-F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. When the direct claim is already readable or durable reuse is absent, stop with no UTS row. For a question about what a participant can now do, recover the participant’s work and the assistance available for the action in question. To establish a change, compare what the same holder could actually do earlier and later on comparable tasks, with the relevant assistance available and used on each occasion. The cause of the change may remain open. To attribute it to teaching, establish the contribution of that teaching against what would otherwise have happened. Naming practice Work and capability on separate rows supplies no such evidence.
+F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. If the account and reference suffice for this citation or no use under §6 calls for a row, stop there. For a question about what a participant can now do, recover the participant’s work and the assistance available for the action in question. To establish a change, compare what the same holder could actually do earlier and later on comparable tasks, with the relevant assistance available and used on each occasion. The cause of the change may remain open. To attribute it to teaching, establish the contribution of that teaching against what would otherwise have happened. Naming practice Work and capability on separate rows supplies no such evidence.
 
 #### F.17:12.3 - Relation and slot names become reusable
 
@@ -101,7 +101,7 @@ A.22.CGUS:4.4 permits a separate C.2.1 episteme that shows one traversal through
 
 Use *demonstrative walkthrough* as ordinary readable wording for a shown traversal when the sentence makes the exact slice clear. Keep *mantra* as bounded seminar or pattern-local recall wording when repetition and attention are the point. Neither expression creates a kind, episteme, scheme, cell, Bridge, row, or publication occurrence. `mantra move` remains E.10.MOVE Plain wording for an E.11.PUA practice-continuation description when such a description is shown; ordinary long and local mantras receive no F.17 row.
 
-If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second cell and F.9 Bridge are justified only when another exact scheme-and-sense projection and a named current correspondence use both exist. For a claim of availability, identify the E.24.PUB expression, carrier and audience access for the selected row edition. Admission through an authorized public register may already supply them. Follow any further issue requirements of the actual publication arrangement.
+If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second expression can require another cell under the same scheme and sense. Test for an F.9 Bridge when a use depends on a correspondence between different scheme-and-sense projections. For a claim of availability, identify the E.24.PUB expression, carrier and audience access for the selected row edition. Admission through an authorized public register may already supply them. Follow any further issue requirements of the actual publication arrangement.
 
 #### F.17:12.4d - Bounded model-use structure public row
 

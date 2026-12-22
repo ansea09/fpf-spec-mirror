@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-006"
 section_title: "Practical-Use Cards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__007_practical-use-cards.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-006 — Practical-Use Cards"
-line_start: 116486
-line_end: 116625
+line_start: 116241
+line_end: 116380
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -58,11 +58,11 @@ Every selectable ordinary entry and card shares one product-wide semantic-key na
 
 A card has zero or one expansion. Its compact portion ends after `Stop or return`; the expansion ends at the next H4-or-higher heading or the end of the group. The expansion may explain branch choices, examples, or exact result support, but cannot contain another H4 card or H5 expansion.
 
-The product-language application declares a deterministic measure of compactness and two maxima, one for the mantra and one for the complete compact card. Choose a count that makes sense for the language. For example, the English FPF profile allows 80 whitespace-separated tokens for the mantra and 220 for the compact card. At the same count, one version may assume a prerequisite its reader has never learned.
+A product using cards declares a deterministic measure of compactness and two maxima, one for the mantra and one for the complete compact card. Choose a count that makes sense for the language. For example, the English FPF profile allows 80 whitespace-separated tokens for the mantra and 220 for the compact card. At the same count, one version may assume a prerequisite its reader has never learned.
 
-Use the limits to keep the short form compact. Judge the reader's effort or ability to recover a choice under the intended conditions. If a choice depends on a distinction the short form cannot carry, put it in the direct pattern or, when needed for the first choice, the same-key expansion.
+Show how to make the first choice the practitioner faces in the work. Try it with just the short form and the declared prerequisites. If a later decision needs a distinction that will not fit, say when to open the direct pattern or same-key expansion and defer that decision.
 
-Applying this grammar does not select a card, prove that the examples cover the product, or show that every cited pattern is needed in a particular case. `E.11` defines the direct-entry/card comparison, cross-pattern mnemonic-gain test, and non-exhaustive discoverability purpose. The product-specific E.4 pattern declares its selected example keys, forms, compactness measure, and two limits. A validator consumes those values and checks structure; it does not decide content value.
+`E.11` supplies the comparison and recall test. The product-specific E.4 pattern declares the selected keys and forms, with the measure and both limits for cards. Validation checks structure. It cannot decide which examples readers need or whether they cover the product.
 
 Use `First useful result or blocker` for this field in new entries. In existing publications, `First useful result or honest blocker` identifies the same field, with the same value and position; including both labels in one entry repeats the field.
 
@@ -76,7 +76,7 @@ Use `E.4:4.1` to decide an adjacent product boundary from the useful result and 
 
 Examples include a source registry, MethodDescription collection, decision-support publication, inquiry evidence package, practitioner guide, pedagogical companion, catalogue, tool reference, access service, or inquiry programme. Their labels do not decide the boundary. Where an independent boundary is useful, point to the exact product edition or state. An annex may carry a declared snapshot or projection with a return to that product. Where ordinary framework use needs the material within the same boundary, include it as a named support publication unit.
 
-One outer presentation carrier may expose several products. Each keeps its own identity, edition or state, form, access, and any separately established status or maintenance relation. Apply this profile to the FPF, DPF, or LPF constituents. A catalogue, evidence package, guide, service, programme, or other non-framework product uses the form selected for its own kind.
+One outer presentation carrier may expose several products. Give readers the choice at entry. For a framework with an accompanying course, can a practitioner reach the Method and its grounds without working through a lesson? Can a learner reach the practice and feedback the course promises? Each product keeps its own identity, edition or state, form, access, and any separately established status or maintenance relation. Apply this profile to the FPF, DPF, or LPF constituents. A catalogue, evidence package, guide, service, programme, or other non-framework product uses the form selected for its own kind.
 
 DRRs, build manifests, quality runs, digests, logs, and campaign state are process or maintainer evidence by default. A selected public use can justify a separate reader product or a public explanation drawn from that evidence. Publish durable use-changing reasons in the whole account or the relevant pattern; keep the dated decision, review, and release history in their records.
 
@@ -91,7 +91,7 @@ The deterministic part of the form check handles recoverable syntax and projecti
 - product-declared Readme and architectural-reference entries in the established ToC grammar, before the logical pattern index, with no generic rival mini-menu;
 - one correctly addressed, content-free architectural-reference end heading at the boundary of that unit;
 - authoritative index segments, aggregate current-pattern row/body bijection, distinct future-facing `PlannedCatalogEntry` rows, duplicates, and reserved support-index grammar;
-- the Readme's one practical-entry set; the product's declaration of example keys and forms; exactly one H3 ordinary entry or H4 card per declared key; five ordered ordinary-entry fields; a non-empty card-group explanation; six ordered card fields; the shared compactness measure and mantra/card limits; and zero or one same-key H5 expansion with the declared boundary; and
+- any selectable examples in one Readme set, their declared keys and forms, one occurrence per key with the heading and ordered fields in §4.3, and for cards the group explanation, common measure, both limits and boundary of any same-key expansion, and
 - equality and source agreement of every optional public cue that is projected.
 
 Check Markdown grouping with a focused source-hazard scan and a parser-backed render of the same candidate. Inspect the rendered heading outline and the block, list, table, code and link structure together. Reuse matching unchanged results. A clean mechanical result supports but does not replace the reader-visible judgement.
@@ -164,7 +164,7 @@ A pattern can participate in several profiles, and a profile can draw on several
 
 For a mathematical view, select the elements and relation being modeled and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
-A partial order needs its order properties; a lattice additionally needs the required bounds for every relevant pair. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
+A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 
 ##### E.11.PFP:4.7.1 - Make an architectural-reference section recognizable on its own
 

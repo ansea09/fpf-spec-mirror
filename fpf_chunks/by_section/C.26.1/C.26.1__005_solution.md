@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 70465
-line_end: 70647
+line_start: 70357
+line_end: 70539
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -62,7 +62,7 @@ Performative-prediction analysis can explain behavior changed by a deployed pred
 
 #### C.26.1:4.2 - Finish conditions
 
-The pattern emits one of these results:
+Give the supported interpretation or the gap. A change of procedure or further inquiry may also be warranted.
 
 | Result | Meaning |
 | --- | --- |
@@ -79,7 +79,7 @@ The pattern emits one of these results:
 
 #### C.26.1:4.3 - Probe-coupled context-cut worked use slice
 
-The following constructed case shows a DDD workshop that changes the meaning and use of its own result.
+In this workshop suppose that comparing recovery paths leads the teams to adopt a new escalation rule. What can a participant infer about their earlier practice?
 
 Ask whether the bounded-context cut was only discovered or whether the interaction changed alignment, ownership, vocabulary, export validity, or viability. Examine the workshop, dashboard use, API extraction, bridge use, split, merge, or orchestration involved.
 
@@ -89,9 +89,9 @@ Ask whether the bounded-context cut was only discovered or whether the interacti
 | Ordinary DDD finding | Checkout and Payment use different local meanings for `Order.status`, `PaymentFailure`, and `Retryable`; an ordinary `F.9` bridge is needed. |
 | Probe / intervention | The event-storming workshop starts from payment-failure dashboards and asks teams to place incidents by owner, customer impact, and recovery path. |
 | Post-probe reading | Product, Support, and Payment start treating payment failure as a customer-risk gate, not only a technical retry condition. |
-| Evidence | Incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |
+| Subsequent observations | After agreement, incident labels are reclassified, escalation changes, backlog priority changes, and the dashboard query is rewritten. |
 | Export loss | Copying `PaymentFailure = customer risk` into both contexts loses the difference between retryable technical failure, promise breach, and support escalation trigger. |
-| Decision output | Treat the workshop result as evidence of the post-workshop reading; recover the separate local senses and their `F.9` correspondence/loss before export. Assess the proposed split and escalation promise under their ordinary design and authority grounds; the probe effect alone does not select or authorize them. |
+| Decision output | The agreement supports the new rule. Earlier agreement and the cause of later changes need separate grounds. Recover the separate local senses and their `F.9` correspondence/loss before export. Assess the proposed split and escalation promise under their ordinary design and authority grounds; the probe effect alone does not select or authorize them. |
 
 #### C.26.1:4.4 - Boundary interaction under concern and operational sequence
 
@@ -161,7 +161,7 @@ A useful result remains incomplete when the receiving use still depends on an un
 A minimal supported result may be:
 
 - "this dashboard value evidences readiness behavior while the displayed score is used to allocate staffing";
-- "the workshop changed agreement, so its closing note is evidence of the resulting alignment";
+- "the signed workshop agreement records the new escalation rule. Check later incidents for its use",
 - "this API response contains the value sampled before the write."
 
 Add a limit or further route only for a live unsupported use.
@@ -206,7 +206,7 @@ Use the direct relation pattern when the relation and participants are known, `A
 | Service split | To learn how Checkout normally handles failures, the team separates Checkout and Payment during a trial. Its routing log then records recovery under the split. To apply that reading to the original service, establish which recovery paths the trial preserved or use evidence from the original arrangement. | A prediction of how a proposed split would affect support load can be assessed under the boundary and quality patterns. |
 | Incident metric | Publishing "cache failover is the primary risk" shifts attention, staffing, and reproduction work. | If the metric is only a report of already-carried evidence, use `A.10` for any source-recovery or bounded-reliance question, and `B.3` only for a named assurance claim. |
 
-The positive examples establish probe-coupled interaction readings. Use those results without QL wording when the ordinary subject patterns carry the case. Retain QL only when the additional C.26 activation test establishes one named contextual-model obstruction that survives those patterns and changes the admissible inference or action.
+These cases stipulate the effects. Establish any effect in your own work from the interaction (§4.4). Use an adequate ordinary explanation directly. Retain QL only for a contextual-model obstruction that survives the ordinary explanation and changes what can be inferred or done (C.26 §4).
 
 #### C.26.1:4.9 - Evidence posture for probe-coupled claims
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.CC.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
-line_start: 11771
-line_end: 11991
+line_start: 11748
+line_end: 11968
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -103,7 +103,7 @@ Start with the operation you need to attribute. Trace its input from whoever pre
 
 Try to reconstruct one occurrence that satisfies all the reports. Where two reports refer to the same input at the same point in the work, use one value for it in both. Distinguish what a participant was supposed to do from what the participant did. One reconstruction establishes compatibility. Before crediting a participant, try to account for the same evidence with someone else performing the operation, with two participants sharing it or with everyone skipping it. Which contributions does the evidence establish across the accounts that remain possible?
 
-If the reports cannot all be true, locate the conflicting claims (B.5.QD.CF:4.2). Try setting aside each disputed claim in turn. What would have had to happen for the others to hold? Compare the possible explanations at the first point where they disagree about what someone received or did. Seek independent evidence at that point or in a later consequence that still distinguishes the accounts. Restoring consistency by dropping a claim gives you a question to investigate. Until the evidence settles it, withhold the joint conclusion and preserve any conclusions with independent grounds.
+If the reports cannot all be true, locate the conflicting claims (B.5.QD.CF:4.2). What would have to change for the reports to agree? Check whether setting aside a disputed claim leaves another conflict. Seek the combinations of corrections that would settle all conflicts relevant to the conclusion. Compare the possible explanations at the first point where they disagree about what someone received or did. Seek independent evidence at that point or in a later consequence that still distinguishes the accounts. Restoring consistency by dropping a claim gives you a question to investigate. Until the evidence settles it, withhold the joint conclusion and preserve any conclusions with independent grounds.
 
 #### A.3.1.CC:4.2 - Record the Result
 
@@ -136,7 +136,7 @@ Claim: that representation exposes those operations in order for the named revie
 
 A.15.8.MS supplies the current conversion table used in `W-Disc-1`.
 
-The trial evidence records that `Reviewer-17` normalized the Celsius/Kelvin values before comparison and stopped the release decision. Inspection of `REP-UR-Flow-4`, however, shows identification followed directly by tolerance comparison; the normalization operation is absent. The finding is not “the Method is incoherent”. The construction claim, description claim, support edition, and observed Work agree within this slice. The contradicted claim is the `C37-UR-Flow-4` exposure claim for its action; no C.37.MP profile exists or is needed for this one-use case.
+The trial evidence records that `Reviewer-17` compared the readings in common units and stopped release. Inspection of `REP-UR-Flow-4`, however, shows identification followed directly by tolerance comparison; the normalization operation is absent. The finding is not “the Method is incoherent”. The construction claim, description claim, support edition, and observed Work agree within this slice. The contradicted claim is the `C37-UR-Flow-4` exposure claim for its action; no C.37.MP profile exists or is needed for this one-use case.
 
 Return `CORR-C37-UR-1` to the owner of the flow representation and its use row. For the commissioned pre-release review, restore the normalization step before tolerance comparison and show where an unresolved mismatch stops release. Recheck that a reviewer using this representation can recover both decisions. If the owner retains the view for a smaller task, identify that task in the row. The original reviewer still needs a qualifying guide or an agreed change to the commission. Preserve `M-Unit-Review-1`, MethodDescription edition 4, `W-Disc-1`, its task result and the conversion-table support result. The trial establishes what this reviewer did with the help actually available.
 
@@ -176,7 +176,7 @@ Project 11 records a different application and many reported results. It is neit
 
 The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-In the B2 proposal the team may integrate using provisional supplier evidence, while safety closure requires reconciliation with the signed edition. Suppose a summary diagram labels the provisional integration bundle “ready for safety closure.” An engineer can correct that label now: it is ready for integration, and safety closure still depends on the signed comparison. Recheck the release views that used that label. This repairs a claim about the proposed method before its first trial.
+In the B2 proposal the team may integrate using provisional supplier evidence, while safety closure requires reconciliation with the signed edition. Suppose a summary diagram labels the provisional integration bundle “ready for safety closure.” An engineer can correct that label to “eligible as provisional input to integration under B2”. Safety closure still requires the signed comparison. Recheck the release views that used that label. This repairs a claim about the proposed method before its first trial.
 
 ### A.3.1.CC:6 - Bias-Annotation
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.5.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
-line_start: 59851
-line_end: 60002
+line_start: 59789
+line_end: 59940
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -101,7 +101,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
+**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. If the recipient must continue a construction, does each permitted change have a permitted counterpart with the required result? Check both directions for interchangeable representatives. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
 
 ### C.3.5:4 - Manager heuristics (informative)
 

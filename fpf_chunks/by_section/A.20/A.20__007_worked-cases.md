@@ -6,12 +6,12 @@ section_id: "A.20:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.20/A.20__007_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
   - "A.20:5 — Worked cases"
-line_start: 42675
-line_end: 42688
+line_start: 42629
+line_end: 42642
 dependencies:
   - "A.10"
   - "A.15"
@@ -41,5 +41,5 @@ If the implementation returns 297.15 K for 25 °C, that output violates the form
 
 #### A.20:5.3 - Lossy retargeting
 
-Suppose an A.6.4 arrow r relates an episteme about a detailed equipment classification to one about three maintenance classes. A separate q affirmatively states that the receiving classes preserve the maintenance action selected for every source case under named conditions and allows loss of manufacturer-specific distinctions for that use. Because that proposition is the named internal constraint here, A.20 tests it on the stated cases. A sample supports only those sampled cases unless the evaluation also supplies an argument covering the proposition’s universal quantifier. No reverse mapping is part of that constraint. Facts that establish the invariant and keep loss within the boundary yield the A.20 outcome `satisfied`; a counterexample yields `violated`; a missing deciding fact yields `unknown`. The separate A.6.4 current-case judgement then compares all current facts with q's conditions and proposition and reports `satisfies`, `fails`, or `cannot decide`; the A.20 outcome does not replace it. Any operation that produced the receiving episteme remains separate.
+A.6.4 arrow r relates an episteme about a detailed equipment classification to one about three maintenance classes. Claim q states that under the specified conditions each source case retains its prescribed maintenance action and loss of manufacturer distinctions is acceptable for this use. To test q as an internal constraint, compare the action each case requires with the one recovered in its class. Different requirements within one class defeat a single class answer. Even a unanimous requirement can be misrepresented. One mismatch gives `violated`. Establish agreement across the claimed range and permitted loss for `satisfied`. A sample alone leaves unexamined cases open. Return `unknown` if deciding facts are missing. No reverse mapping is required. Judge the current case separately under A.6.4 (`satisfies`, `fails`, `cannot decide`), including q’s conditions. Production of the receiving episteme is a separate operation.
 

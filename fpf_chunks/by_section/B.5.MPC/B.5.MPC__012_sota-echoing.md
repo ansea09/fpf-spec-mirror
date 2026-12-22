@@ -6,12 +6,12 @@ section_id: "B.5.MPC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:11 — SoTA-Echoing"
-line_start: 50688
-line_end: 50723
+line_start: 50626
+line_end: 50661
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -35,7 +35,7 @@ keywords:
 
 ### B.5.MPC:11 - SoTA-Echoing
 
-For the declared coordination question, the selected answer is the combination of physical interpretation, operation-preserving mathematical use, computational formulation and realization comparison. The sources below supply advances and alternatives. The combined Method is a methodological synthesis. The three cases are constructed under their stated conditions.
+The synthesis connects physical interpretation, mathematical operations, computation and realization. From the physical account and available observations, derive what you can predict or do. From a required effect, work back to the computation and observations it takes to achieve it (§§4.3–4.5). The sources below supply advances and alternatives. The three cases are constructed under their stated conditions.
 
 **How should a discrepancy between a physical prediction and an indication be investigated?**
 

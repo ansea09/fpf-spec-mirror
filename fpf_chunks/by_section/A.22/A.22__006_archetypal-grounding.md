@@ -6,12 +6,12 @@ section_id: "A.22:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:5 — Archetypal Grounding"
-line_start: 43474
-line_end: 43481
+line_start: 43428
+line_end: 43435
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -72,6 +72,6 @@ keywords:
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | Start with what a different arrangement would change for the recipient. Choose the relevant constituents, relations and distinctions in the description, then establish what obtains. A diagram can supply grounds for that work when its interpretation and scope support the claim. |
-| Show: `U.System` | In a plant, vehicle, software system, or neural-network model, the selected structure may be transformation-flow, control, module-interface structure, placement, information, scale, or declared logical structure. The structure record does not become the system and does not prove that the system is safe, maintainable, or ready. |
-| Show: `U.Episteme` | A paper, model, generated relation graph, dashboard, architecture note, or mathematical-lens output may describe or present a description of selected structure. A selected-structure claim may rely on that description through a source-description relation or an A.6.6 base-dependence relation. The episteme, view, and publication remain separate from the structure and from each relied-on relation; name that relation and any validation boundary required by its definition or intended use; add a structure-use return condition when §4.5 requires it. |
+| Show: `U.System` | For planning isolation (§4.8), trace the paths that can supply energy or material to the pump. An omitted live feed bypassing every planned isolation point would change the plan. Restore it and recheck completeness. Planning from those paths leaves actual isolation to be established. |
+| Show: `U.Episteme` | For the refrigerator drawing in §4.8 use the legend to recover which stage directly follows the compressor. The direction answers a question about the design. To infer actual circulation you need further evidence. State what the description supplies, any reliance boundary and when to recheck it (§4.5). Test any claimed A.6.6 base dependence separately. |
 

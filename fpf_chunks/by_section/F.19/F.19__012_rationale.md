@@ -6,12 +6,12 @@ section_id: "F.19:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__012_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.19 — Ontology-First Plain Technical Rewriting"
   - "F.19:10 — Rationale"
-line_start: 140921
-line_end: 140928
+line_start: 140648
+line_end: 140655
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -38,5 +38,5 @@ Precise plain language has two obligations. The sentence must be semantically co
 
 Either obligation alone is insufficient: a fully typed sentence can still be noise, and a short sentence can still hide its object.
 
-Recover the governing message and relations, remove unsupported structure and displaced apparatus, then write the shortest ordinary sentence that preserves the live meaning. Use `E.10` for cues and unresolved FPF wording. `F.19` supplies the ordinary connected reading. Attention management remains outside the language pattern.
+Recover the governing message and relations, remove unsupported structure and displaced apparatus, then write concisely while preserving the reasoning and live meaning. Use `E.10` for cues and unresolved FPF wording. `F.19` supplies the ordinary connected reading. Attention management remains outside the language pattern.
 

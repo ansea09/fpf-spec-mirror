@@ -6,12 +6,12 @@ section_id: "G.11:5"
 section_title: "Archetypal Grounding — System and Episteme (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__007_archetypal-grounding-system-and-episteme-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:5 — Archetypal Grounding — System and Episteme (informative)"
-line_start: 147135
-line_end: 147164
+line_start: 146866
+line_end: 146895
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -49,7 +49,7 @@ keywords:
 ### G.11:5 - Archetypal Grounding — System and Episteme (informative)
 
 **`U.System` illustration — Safety-critical maintenance loop (pump and calibration).**
-A centrifugal pump is serviced under a documented procedure (method description). The sensors report vibration drift and a new edition of the calibration standard becomes available. Which inspections relied on conditions that actually changed? In this example a revised calibration condition affects the acceptance thresholds used for certain inspections. The team plans work on those uses under `G.11` and reports the actions performed, citing the new edition and the evidence or source relations. The pattern governing acceptance identifies the obsolete thresholds and issues deprecation notices while preserving identifier continuity. The date of the edition alone would leave open whether a threshold had changed.
+Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Compare the old and new acceptance clauses under G.4. Where do the changes apply? Plan the reviews and report what was done. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
 
 **`U.Episteme` illustration — Living review and benchmark pack (claims and parity).**
 A claim sheet behind a shipped SoTA pack changes (new evidence, retraction, or revised measurement definition). Calibration evidence changes, potentially affecting a bounded-use claim or a justified loss consequence. The maintainers identify which receiving uses depend on the changed row, retain matching results that remain supported, and use the canonical triggers to plan any needed targeted parity rerun. Re-shipping follows only when the publication needs the resulting change; a CL revision alone grants or withdraws no use.

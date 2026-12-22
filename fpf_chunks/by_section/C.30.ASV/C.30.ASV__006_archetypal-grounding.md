@@ -6,12 +6,12 @@ section_id: "C.30.ASV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:5 — Archetypal Grounding"
-line_start: 79347
-line_end: 79356
+line_start: 79158
+line_end: 79167
 dependencies:
   - "A.1"
   - "A.10"
@@ -68,8 +68,8 @@ keywords:
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. C.30.ASV turns that question into structure-kind triage or a full description-plus-conformance record. |
-| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she follows the flow from the source to that user in the remaining installation. |
-| Show: `U.Episteme` | A diagram, model, generated relation graph, ADR, dashboard, SysML view, or C4 diagram may express or publish a description episteme. That same episteme is an architecture structural view only when C.2.1 identity, selected structure, structure kind, viewpoint, obtaining E.17.0 conformance relation, hidden and lost structure, correspondence, source or reliance relation, and admissible use are recoverable. |
+| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she checks supply throughout isolation, including the switch to an alternative source or reserve. |
+| Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§4.1). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
 
 The Method case in §4.5a shows a different use: composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
 

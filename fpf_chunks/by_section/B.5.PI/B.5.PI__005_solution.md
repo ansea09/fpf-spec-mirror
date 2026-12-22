@@ -6,12 +6,12 @@ section_id: "B.5.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:4 — Solution"
-line_start: 54169
-line_end: 54248
+line_start: 54107
+line_end: 54186
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -67,7 +67,7 @@ A felt difficulty can lead to the same questions by tracing what the work should
 
 #### B.5.PI:4.3 - Keep the part that the familiar account loses
 
-Retain the episode, expression or contrast that cannot yet be explained. B.5.EA helps a participant develop a distinction when familiar words conceal it. The listener should try the proposed interpretation on the original case: if following the offered advice would leave the concern untouched, reconsider the interpretation.
+Retain the episode, expression or contrast that cannot yet be explained. B.5.EA helps a participant develop a distinction when familiar words conceal it. The listener should try the proposed interpretation on the original case: if the advice would leave the concern untouched, check the reading and the proposed action separately.
 
 Use the conversation, document or work already available before asking the participant to collect more evidence. Ask for a missing fact when it is needed; do not require the participant to supply the diagnosis that the joint work is meant to develop.
 
@@ -91,9 +91,9 @@ An adequate known explanation, instruction or correction may finish this use. If
 
 Choose what is missing: an existing answer, one discriminating comparison, accessible expertise, a capability to develop, or a larger inquiry. Judge the effort against what the answer could change in the encompassing work. C.11.DUA examines burdens imposed by advice; C.11.CRC compares an attainable change with continuing as now. They help choose an intervention, not decide whether a participant is allowed to voice an unresolved concern.
 
-Carry an answer back to the receiving use. Does it let the recipient act, understand or ask a better question? If a small comparison can discriminate between plausible explanations, make that comparison before prescribing a larger change. If the performer understands the needed action but cannot execute it, obtain support or a suitable learning method; repeating the question does not develop the capability.
+Carry an answer back to the receiving use. Does it let the recipient act, understand or ask a better question? Before prescribing a larger change, use a small comparison if it can distinguish plausible explanations and change the choice enough to warrant its cost. If the performer understands the needed action but cannot execute it, obtain support or a suitable learning method; repeating the question does not develop the capability.
 
-If no worthwhile improvement is available, retain the adaptation with its relevant conditions. If inquiry cannot be afforded or a needed observation is inaccessible, say what remains unknown and what that means for the use. Inability to investigate does not certify adequacy. A retained cue and an available later occasion can be the bounded result. Where consequences require a decision now, obtain it through the applicable subject and authority rules rather than letting unresolved uncertainty authorize continuation.
+If no worthwhile improvement is available, retain the adaptation where continuation remains justified and permitted. If inquiry cannot be afforded or a needed observation is inaccessible, say what remains unknown and what that means for the use. Inability to investigate does not certify adequacy. A retained cue and an available later occasion can be the bounded result. Where consequences require a decision now, obtain it through the applicable subject and authority rules rather than letting unresolved uncertainty authorize continuation.
 
 #### B.5.PI:4.6 - Keep the opening usable while the whole work continues
 

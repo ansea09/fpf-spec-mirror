@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:4 — Solution"
-line_start: 46049
-line_end: 46088
+line_start: 46003
+line_end: 46042
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -35,8 +35,8 @@ Work back from the required result. Construct the missing arrangement or recover
    Carry a permitted situation through the proposed arrangement. Can its participants deliver the required result together under the available information, resources and authority? Hold the result of one part fixed and vary its timing, its use or another part's choice if that can change the whole result. Follow such a difference into the constituent or enclosing Method that governs it. Keep model distinctions needed for the caller's action and for explaining why it is supported. An argument covering the permitted variations can establish this fit for the design before any enactment.
 5. **Test the positive branch.** Record an obtaining composition only when the whole and parts are identified as Methods and the required `B.1.5` relations are shown to obtain within the bounded claim.
 6. **Return a prospective account where needed.** Show how the chosen contributions fit and which variations still serve the caller. Retain the conditions and open questions in §4.2 that affect that use.
-7. **Settle the question.** A supported fragment can settle a question about one relation. One incompatibility can decide feasibility. If a required contribution or connection is still yours to design, construct it. If blocked, explain what the supported part delivers and what prevents completion.
-8. **Decide what to try.** For optional work compare what a realization or trial can settle with access, allocation, authority, time and cost (C.11.DUA). Carry out required work or identify the obstacle and who can resolve it. For selected work establish observations, authority, acceptance, failure and reconsideration conditions. Prepare a WorkPlan where coordination needs one.
+7. **Settle the question.** A supported fragment can settle a question about one relation. An unavoidable conflict rules out this arrangement for the affected use. If the question still requires a solution, try another allowed combination under the same requirements. If a required contribution or connection is still yours to design, construct it. If blocked, explain what the supported part delivers and what prevents completion.
+8. **Decide what to try.** For optional work compare what a realization or trial can settle with access, allocation, authority, time and cost (C.11.DUA). Carry out required work or identify the obstacle and who can resolve it. For selected work, what counts as a trial? State its entry, acceptance and failure conditions. Which observations require an immediate stop? Which count towards revising the design? One trial can fail for several reasons and its recovery still succeed. Check who may act at each decision. Prepare a WorkPlan where coordination needs one.
 
 **Which tests need doing again?** Separate the observed answer, the answer required and the decision. Who builds the test, who runs it, who uses the comparison (B.1.5.EW §4.3)? Can the successor still do each of these or obtain the contribution in time? A change to a requirement can call for a new comparison with the old observation (A.6.0 §4.10.1). When the procedure changes too, what could have changed the observation itself?
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 85075
-line_end: 85089
+line_start: 84844
+line_end: 84858
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -48,5 +48,5 @@ keywords:
 | **Product comparison nowhere** | One favored publication arrangement conceals an independent field or maintenance need. | Compare the arrangements that could meet that need and give the reasons to the product decision maker. |
 | **Model equals its subject** | A view or matrix is treated as a world-side whole or relation. | State the described subject, model use, correspondence, and preserved and lost distinctions. |
 | **Project choice equals cultural success** | A deliberate intervention is taken as proof of later recognition, spread, selection, or retention. | Keep the project claim and each cultural-change claim separate; use `C.36` for the latter. |
-| **Notation as the first result** | The account becomes precise but unusable to the practitioner who must act on it. | Lead with the short prose synthesis; retain notation only where it catches an ambiguity or supports a later check. |
+| **Notation without its use** | The account becomes precise but unusable to the practitioner who must act on it. | Which observations or design choices determine the values? What can the practitioner infer or change from the answer? |
 

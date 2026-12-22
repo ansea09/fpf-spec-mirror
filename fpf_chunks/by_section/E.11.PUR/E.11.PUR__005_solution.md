@@ -6,12 +6,12 @@ section_id: "E.11.PUR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:4 — Solution"
-line_start: 115945
-line_end: 116185
+line_start: 115700
+line_end: 115940
 dependencies:
   - "A.10"
   - "A.15"
@@ -34,9 +34,9 @@ keywords:
 
 ### E.11.PUR:4 - Solution
 
-Evaluate candidate uses against five fit aspects. An ordinary reversible judgement may remain conversational: keep the aspects in one compact rationale, state the aggregate applicability when the current question needs it, then compare the expected receiving value and full burden of the serious continuations, including continuing without a new pattern use.
+Before choosing new work, check what earlier results settle (§4.2.1). For each proposed use, judge its contribution under the five aspects below. Keep a reversible decision in one compact explanation when no later reliance needs separate findings.
 
-Before repeating a recommended use, apply the result-reuse branch in `4.2.1`. Materialize separate findings or a recommendation episteme only when a named later use needs addressable support.
+Compare the value and full burden of serious continuations, including doing without a new use.
 
 When coordinating several candidates, recover the result their use together must support. Specify order where one use requires something from another. Also identify any common condition or compatibility on which the result depends, including when either use can come first.
 
@@ -72,9 +72,9 @@ PatternUseApplicabilityFinding@Context <: U.Episteme:
   missingBasisBoundaryRef?: U.EpistemeRef, referencing one PatternUseBoundaryCondition@Context
 ```
 
-The five criteria refer to one candidate. When its basis must be addressable, consume PUA §4.4's ordinary C.2.1 claim about that candidate and its exact supporting claims, relations or evidence uses; no candidate-basis U.Relation is required. A contradicted product-law premise and missing dependence information remain distinct inputs to these fit tests.
+Judge one candidate in the work it must serve. For addressable grounds use PUA §4.4. Contradicting a premise differs from lacking evidence for it.
 
-In ordinary conversation, inspect all five without materializing five findings. State the aggregate applicability when it answers the current question; if the later comparison supports a recommendation, carry that result into the recommendation.
+Compare the problem with the work at hand. Which pressures (*forces*) could defeat this use? Can the Solution’s conditions be met when needed? Distinguish a prerequisite you can obtain from one you cannot. Would the ordinary boundary direct you elsewhere? Finally, can the result do its part in the receiving work? A contribution can fit through its use with another even when it would accomplish little alone.
 
 `PatternUseApplicabilityFinding@Context` is the reliance-bearing support episteme: when it exists, its five findings cover each criterion exactly once.
 
@@ -130,26 +130,26 @@ When a stronger neighboring pattern better addresses the current question, name 
 
 ##### E.11.PUR:4.2.1 - Reuse an earlier result when it still answers the concern
 
-After identifying an applicable candidate use, ask whether an earlier result episteme already answers the present concern. Use the pattern that defines or tests that result to compare:
+Before comparing continuations check what earlier results already establish, even if the original procedure can no longer run. Use the rule for the result to compare
 
 - the result episteme's `EntityOfConcern` and edition;
 - the question answered and declared use;
 - the source and dependency conditions on which the answer relies; and
 - its qualification and currentness boundary.
 
-When those values still match, cite and use the earlier result.
+Where they still match, cite and use that contribution. Reconsider any proposed ordering that assumed a new performance was needed.
 
 Use `A.10` when a named claim or bounded action relies on that result and the source-to-use account is still implicit. Add a dated `U.Work` occurrence only when that Work is itself a current claim. Use `G.11` when currentness or refresh changes the use.
 
 A matching result can complete a commission for the answer. If the commission also specifies a fresh application, a particular performer or an independent judgement, establish whether that performance has taken place on those terms. The earlier result can still supply an input.
 
-When one value changed, reopen the smallest affected result question under the pattern that defines or tests that result. A new performance of the complete use is warranted when the scope of the earlier result cannot be established or the commission calls for that performance. If the applicable pattern supplies no basis for comparing the earlier result with the present concern, stop at `insufficient result-comparison basis`.
+Reopen the affected question when a condition changes. If the grounds for comparison are missing, say `insufficient result-comparison basis`. Consider repeating the work if the gap warrants it and repetition is feasible. Account for a separately required performance.
 
 The candidate pattern use, the earlier result episteme, a later reliance relation, a currentness assertion, and later Work remain separate. This branch introduces no generic result-reuse relation.
 
 #### E.11.PUR:4.3 - Coordination without forced order
 
-For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Two uses in the right order can concern different versions of the object. The order answers the sequencing question. Version compatibility can decide whether the resulting conclusion is usable. Retain the rationale and any established ordering relations as addressable epistemes when a later use needs them.
+For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Two uses in the right order can concern different versions of the object. The order answers the sequencing question. Version compatibility can decide whether the resulting conclusion is usable. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
 
 ```text
 PatternUseOrderingModeValue = unordered | partialOrder | totalOrder
@@ -179,7 +179,7 @@ PatternUseCoordination@Context <: U.Episteme:
 
 `unordered` has no ordering relations. `partialOrder` and `totalOrder` use explicit pairwise relations. A total order is the bounded `PatternUseSequence@Context` specialization under its named receiving use; it is not a universal route or project WorkPlan.
 
-Treat the declared pairwise precedence as strict: its transitive closure must be irreflexive. A `totalOrder` additionally compares every pair of distinct members.
+Treat the declared pairwise precedence as strict: its transitive closure must be irreflexive. For a `totalOrder`, that closure must compare every pair of distinct members. A chain through another use can settle their order.
 
 A cycle or unresolved required pair blocks that ordering claim; preserve the known dependencies and state the unresolved coordination question.
 
@@ -188,7 +188,7 @@ A cycle or unresolved required pair blocks that ordering claim; preserve the kno
 A pairwise precedence relation is an applicable directed constraint between two exact candidate uses for the governed coordination question. It can obtain before either is performed. Establish its branch predicate:
 
 * **prerequisiteResult:** the dependent use's direct rule requires exact content, and the coordination has a stated basis for selecting this prerequisite use to supply it. Cite that rule, content and selection basis together with the prerequisite candidate's exact expectation. Matching output kinds alone is insufficient. The result need not yet exist for the dependency to obtain.
-* **methodPrecondition:** performing the dependent use first would invalidate a condition that the prerequisite use needs, and the proposed order preserves that condition. Name both uses and the condition; unary candidate fit alone supplies no pair.
+* **methodPrecondition:** reversing the proposed order would invalidate a condition needed by the first use. Identify that condition and check that the proposed order preserves both uses’ required conditions. Fitting each separately cannot establish the order.
 * **sharedConstraintResolution:** an applicable schedule or priority rule selects this direction to resolve the actual shared constraint. Shared-resource exclusion alone establishes conflict, not A-before-B. A rule selecting B-before-A defeats the proposed A-before-B claim.
 
 ```text
@@ -201,7 +201,7 @@ PatternUseOrderingRelation@Context <: U.Relation:
   dependentCandidatePatternUseRef: U.EpistemeRef
   precedenceBasis: PatternUsePrecedenceBasisValue
   precedenceBasisResultExpectationRef?: U.EpistemeRef  // prerequisiteResult only
-  requiredContentAndSelectedSupplierBasis?:  // prerequisiteResult only
+  requiredContentAndSelectedSupplierBasis?: U.EpistemeRef  // prerequisiteResult only
   precedenceConditionRef: U.EpistemeRef, describing the applicable semantic condition
   constitutiveOrderingRuleRef?: exact schedule or priority rule when it constitutes this order
   orderingRationaleRef: U.EpistemeRef
@@ -228,7 +228,7 @@ A changed closure can change readiness without changing the prospective dependen
 
 #### E.11.PUR:4.5 - Procedure
 
-1. Recover each candidate's current concern, direct pattern, Solution, expectation, and ordinary boundary.
+1. Recover the concern and any earlier result (§4.2.1). Identify what remains open, including any fresh or independent work due. For each candidate recover the direct pattern, Solution, expectation and ordinary boundary.
 2. Keep a local reversible applicability, recommendation, or coordination judgement conversational when no named later reliance needs it. When a recommendation must remain addressable, choose `ordinaryCompact` unless that reliance needs the fit aspects separately addressable; use `relianceBearing` only for that reliance.
 3. Inspect all five fit aspects. In ordinary use, keep them in one compact rationale. Under `relianceBearing`, materialize five separate findings and one applicability finding.
 4. Establish the aggregate applicability under `4.1`. A known `misfit` ends the applicability inquiry for that candidate under the inspected conditions.
@@ -237,8 +237,8 @@ A changed closure can change readiness without changing the prospective dependen
 
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
 5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the receiving decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
-6. Compare any earlier result under `4.2.1`. Use it for what it already settles. Identify any outstanding result question and any fresh or independent work required by the commission.
-7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open.
+6. Check whether each contribution is available or still to be obtained.
+7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 

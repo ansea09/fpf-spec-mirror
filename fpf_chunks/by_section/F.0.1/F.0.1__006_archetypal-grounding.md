@@ -6,12 +6,12 @@ section_id: "F.0.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:5 — Archetypal Grounding"
-line_start: 131557
-line_end: 131629
+line_start: 131283
+line_end: 131355
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -33,7 +33,7 @@ keywords:
 
 #### F.0.1:5.1 - Entry, stop, and continuation
 
-Start with one troublesome use in one already selected source. Return one ordinary sentence plus a source pointer. Stop when it answers the question.
+What in the passage favours one reading? Give the answer with its source, retaining live alternatives that could change the use.
 
 Continue only for the next result you need:
 
@@ -50,7 +50,7 @@ A **worked result** below names the exact source, edition, passage, and meaning 
 
 ##### F.0.1:5.2.1 - *process* and *activity*
 
-- **Worked result — OMG BPMN 2.0.2 (January 2014), §10.1, Processes.** *Process* denotes the designed sequence or flow of Activities in an organization.
+- **Worked result — [OMG BPMN 2.0.2, §10.1, p. 143](https://www.omg.org/spec/BPMN/2.0.2/PDF#page=173).** The note below Figure 10.1 identifies *Process* by its flow elements. Their arrangement describes the designed flow of activities. The same design can govern executions with different throughputs.
 - **Worked result — W3C PROV-O Recommendation (30 April 2013), §3.1, Starting Point Terms.** *Activity* denotes something that occurs over a period of time and acts upon or with entities, including using or generating them.
 
 A request about the two expressions may end with their local meanings. If the reader needs a reusable cross-source correspondence, recover the two F.17 cells and test the proposed F.9 relation, including what it preserves about concurrency or traces. To decide whether Tuesday’s work followed the process, use F.11 and A.15.1. Find the applicable process specification and evidence of the actions and ordering in that execution. The source terms can retain their meanings whether the work followed the plan or departed from it.
@@ -74,14 +74,14 @@ The verified SOSA reading alone establishes no service-metric relation. Once the
 - **Worked result — W3C OWL 2 Structural Specification and Functional-Style Syntax, Second Edition (11 December 2012), §9.1.1, Subclass Axioms.** `SubClassOf(CE1 CE2)` states that the first class expression is a subclass of the second.
 - **Recognition cue — engineering glossary.** If *is-a* is being used as a less formal kind-of relation, identify the exact glossary, edition, and entry before relying on that reading.
 
-Keep the verified formal reading and the unresolved cue separate. Relate them only when the receiving artifact needs the formal relation and an exact second passage supports the correspondence.
+Keep the formal reading and the open question separate.
 
 ##### F.0.1:5.2.5 - *permission* and RBAC *role*
 
 - **Worked result — W3C ODRL Information Model 2.2 Recommendation (15 February 2018), §2.6.1, Permission Class.** A Permission allows an action on an Asset when its refinements and constraints are satisfied and its duties are fulfilled.
 - **Recognition cue — NIST RBAC.** If *role* is being used for an access-control grouping through which permissions are assigned, identify the exact NIST publication, edition, and passage before using that reading.
 
-Recover the RBAC *role* meaning from its source before relating it to the ODRL *Permission* meaning for a receiving access-control use.
+
 
 #### F.0.1:5.3 - Quick checks for later use
 
@@ -94,11 +94,11 @@ Recover the RBAC *role* meaning from its source before relating it to the ODRL *
 
 #### F.0.1:5.4 - Quick reference
 
-- **Ordinary result:** one source-backed plain meaning statement.
+- **Ordinary result:** a plain account of the supported reading or the alternatives still open.
 - **Durable local meaning:** an optional F.17 `SchemeSenseCell`.
 - **Current support:** an optional obtaining `LocalSenseBasisRelation`.
 - **Different local meanings:** separate cells; use F.9 only for an actual relation.
 - **Source selection:** F.1; **synthesis:** F.0.2; **naming:** F.18; **subject reasoning:** the defining or testing rule for the recovered claim.
 
-> What does the reader need from this passage? Identify its source and edition, locate the expression and give its local meaning. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.
+> What does the reader need from this passage? Identify its source and edition, locate the expression and give the reading or readings the passage supports. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.
 

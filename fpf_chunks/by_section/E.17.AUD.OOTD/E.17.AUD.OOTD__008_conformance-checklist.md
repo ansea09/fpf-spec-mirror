@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:7 — Conformance Checklist"
-line_start: 122844
-line_end: 122866
+line_start: 122559
+line_end: 122581
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,6 +59,6 @@ keywords:
    If an entityOfConcernRef-preserving transform, explanation, bridge, comparative-review, ontology, gate, approval, or execution claim becomes primary, use the neighboring pattern that defines or constrains that claim.
 8. **CC-OOTD-8 - Claim-bearing lens is stated when needed.**
    If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state that lens, projection, or policy.
-9. **CC-OOTD-9 - Choose the least-cost suitable unit architecture.**
-   Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependency, and overread costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
+9. **CC-OOTD-9 - Choose a suitable unit architecture at justified cost.**
+   Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependencies, authority requirements, risks of misreading and costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
 

@@ -6,12 +6,12 @@ section_id: "C.11.MV:5"
 section_title: "Archetypal Grounding - Field Evidence and Alternatives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__007_archetypal-grounding-field-evidence-and-alternatives.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:5 — Archetypal Grounding - Field Evidence and Alternatives"
-line_start: 61979
-line_end: 62031
+line_start: 61875
+line_end: 61927
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -46,16 +46,16 @@ The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md
 
 | Alternative | Proposed way of working | Consequence for this decision |
 | --- | --- | --- |
-| A | Wait for signed supplier evidence before integrating the software; hold one final board. | With evidence arriving at `D-8`, the team misses the `D-21` integration slot. Arrival by `D-21` removes that timing disadvantage. |
+| A | Wait for signed supplier evidence before integrating the software; hold one final board. | With evidence arriving at `D-8`, the team misses the `D-21` integration slot. A can retain that slot if the evidence arrives early enough to check it and start integration as scheduled at `D-21`. |
 | B | Integrate at `D-21` from a versioned provisional edition and reconcile it with signed evidence at `D-8`. Keep the provisional edition, its uncertainty and its earlier use traceable. The safety engineer performs all `2.00 h` of preparation of the changes between editions. | Estimated peak safety demand is `4.40 h`, above the `3.20 h` limit in an eight-hour day. |
 | B2 | Use B's integration and reconciliation order and retain the same evidence history, but allocate `1.60 h` of that preparation to the supplier-configuration role and `0.40 h` to the safety engineer. | The work counted so far takes an estimated `2.80 h` of the safety engineer’s time that day. About `0.40 h` remains for other work within the `3.20 h` limit. |
 | Stop or next slot | Stop the proposed change or defer the release to an authorized later slot when the required conditions cannot be met. | State the delay or foregone result and the condition needed to reconsider. |
 
-On these estimates, B2 frees `1.60 h` of the safety engineer’s time by transferring that much work to the supplier configuration specialist. Check who has undertaken the preparation, their ability to do it, the time available and access to both editions under the supplier agreement. Include displaced work and the effort to exchange, check and recover records through the repository, PLM and CI systems. Charge any further verification and rework to the participants and days on which it falls. For example, if the safety engineer needs another hour that day, B2 also exceeds the limit.
+B2 frees `1.60 h` of the safety engineer’s time. Check the supplier’s ability, agreement, time and access to both editions. Include displaced work, handovers, repository, PLM and CI effort. Charge rework and further verification to the people and days affected. One extra safety hour on that day would defeat B2 too.
 
 The WorkPlan covers up to three trials. `C-EC-Release-v2` remains a candidate account. Use the observed results of the three support tasks within their scope (§16.9.9.3). The support arrangement remains a proposal. If a decision calls for a selected structure, check its basis under A.22 for that use. The observed tasks leave AI-provider use and feedback untested. The proposed effect of the timing change, `CUR-EC417-CadenceEffect-1`, remains `unsupported`.
 
-With evidence expected at `D-8`, A would miss the integration slot. B already exceeds the safety engineer’s allowance. Recommend a bounded trial of B2 only if the full peak workload fits, the supplier can undertake its share and the other entry criteria hold. If the evidence is ready by `D-21`, reconsider A before entry. If neither route is available, stop or seek an authorized later slot.
+A misses the slot on the expected evidence date. B exceeds capacity. Can B2 justify its cost against deferral? After early integration A is gone. A missing signature at the agreed `D-8` checkpoint forces recovery R. Compare the gain from keeping the slot against the risk of delay and cost of the work R would still require (FPF.Reference §16.9.8). Recommend a trial only if that comparison warrants it, the supplier can contribute, the full peak fits and the other entry criteria hold. Reconsider A if the evidence can be checked in time for the scheduled start. If neither route works, stop or seek an authorized later slot.
 
 For EC-417, `SafetyReviewer-17` judges the entry evidence. `ReleaseDecider-17` decides whether to enter B2 under `AUTH-ReleaseDecision-17` and later whether to release, withhold or move to the next slot. Check the scope, window and recorded decision for each exercise of authority (§16.9.5). `AD-EC417-B2-Trial-1` allows selection of up to three trials. Establish coverage for each subsequent release.
 

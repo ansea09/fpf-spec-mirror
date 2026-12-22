@@ -6,12 +6,12 @@ section_id: "F.18:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__009_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:7 — Worked Cases"
-line_start: 140184
-line_end: 140364
+line_start: 139911
+line_end: 140091
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -73,7 +73,7 @@ NameCard:
   SubjectPatternLocator: A.2 with C.3
   ReferenceScheme: Shipyard-Production-Scheme
   ClaimContent: NameCard.ShipbuilderSystemRole.ShipyardProduction.2026.ClaimGraph
-  LocalSenseRef: local expression `shipbuilder (system role)`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current shipbuilding condition, member/non-member boundary, and continuity rule; ShipyardProduction provenance locates this settlement but does not identify the kind
+  LocalSenseRef: local expression `shipbuilder (system role)`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current shipbuilding condition. Boundary probes and the continuity rule concern the kind; ShipyardProduction provenance locates this settlement but does not identify the kind
   LocalSenseBasisRelationRef: absent; no independent local-sense basis relation is current
   TechLabel: ShipbuilderSystemRole
   PlainLabel: shipbuilder (system role)
@@ -102,7 +102,7 @@ NameCard:
   SubjectPatternLocator: A.2 with C.3
   ReferenceScheme: FPFCoreReferenceScheme
   ClaimContent: NameCard.ReviewerSystemRole.JournalReview.2026.ClaimGraph
-  LocalSenseRef: local expression `reviewer (system role)`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current substantive-review condition, member/non-member boundary, and continuity rule; JournalReview-2026 provenance locates this settlement but does not identify the kind
+  LocalSenseRef: local expression `reviewer (system role)`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current substantive-review condition. Boundary probes and the continuity rule concern the kind; JournalReview-2026 provenance locates this settlement but does not identify the kind
   TechLabel: ReviewerSystemRole
   PlainLabel: reviewer (system role)
   CandidateSet: ReviewerSystemRole; ReviewerRole; ReviewerSystemRoleKind; ReviewerSystemWorkRole; reviewer
@@ -124,7 +124,7 @@ A lab says: “Vasya is an engineer, does robot engineering, is therefore an eng
 Recovered values:
 
 - Vasya as an admitted system; `MusicalRobotLab_2026` is the lab and Work locus in its direct relations, not a generic assignment participant;
-- `RoboticsEngineerSystemRole`, one local system-role kind whose admitted-system candidates count when they satisfy the current robotics-engineering condition, boundary probes, and continuity rule; MusicalRobotLab provenance locates the definition but does not identify the kind;
+- `RoboticsEngineerSystemRole`, one local system-role kind whose admitted-system candidates count when they satisfy the current robotics-engineering condition. Boundary probes and the continuity rule concern the kind; MusicalRobotLab provenance locates the definition but does not identify the kind;
 - robotics as the qualification that distinguishes this local engineering kind, with any non-monotonic restriction retained as a separate A.2.7 relation;
 - `MusicianSystemRole` as another exact local kind when its own music-performance condition and boundary matter separately;
 - any current engineering or musician assignments as occurrences of their declared A.2.1 species;
@@ -141,7 +141,7 @@ NameCard:
   SubjectPatternLocator: A.2 with C.3 and A.2.7 for the separately current qualification relation
   ReferenceScheme: MusicalRobotLab-Scheme
   ClaimContent: NameCard.RoboticsEngineerSystemRole.MusicalRobotLab.2026.ClaimGraph
-  LocalSenseRef: local expression `engineer-roboticist`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current robotics-engineering condition, member/non-member boundary, and continuity rule; MusicalRobotLab provenance locates this settlement but does not identify the kind
+  LocalSenseRef: local expression `engineer-roboticist`; sense claim: the C.3 kind whose admitted-system candidates satisfy the current robotics-engineering condition. Boundary probes and the continuity rule concern the kind; MusicalRobotLab provenance locates this settlement but does not identify the kind
   LocalSenseBasisRelationRef: absent; no separate source-bearing basis relation is current for this use
   TechLabel: RoboticsEngineerSystemRole
   PlainLabel: engineer-roboticist
@@ -162,7 +162,7 @@ Name a current Method, MethodDescription, or performed Work through A.3.1, A.3.2
 
 #### F.18:7.2a - Method Relation Structure and Method Algebra Name
 
-A lab says: "Use the robot-engineering method algebra: choose scouting, then calibration, then training; fall back to teleoperation if training fails." An operator asking what to do on a training failure can already use the stated fallback. A terminology editor asks what must keep the same name if the lab revises those instructions. Keep the list of methods fixed and change the fallback to apply on a calibration failure. The individual methods can keep their names while the arrangement changes. This identifies the relation structure as a candidate for its own name if a reader needs to cite that arrangement. To devise a fallback, first establish the result the lab still requires, how the operator will recognize the condition in time and which alternative can deliver that result.
+A lab says: "Use the robot-engineering method algebra: choose scouting, then calibration, then training; fall back to teleoperation if training fails." An operator asking what to do on a training failure already knows the prescribed fallback. To act, check whether teleoperation is available and can still achieve the required result. A terminology editor asks what must keep the same name if the lab revises those instructions. Keep the list of methods fixed and change the fallback to apply on a calibration failure. The individual methods can keep their names while the arrangement changes. This identifies the relation structure as a candidate for its own name if a reader needs to cite that arrangement. To devise a fallback, first establish the result the lab still requires, how the operator will recognize the condition in time and which alternative can deliver that result.
 
 Recovered values:
 

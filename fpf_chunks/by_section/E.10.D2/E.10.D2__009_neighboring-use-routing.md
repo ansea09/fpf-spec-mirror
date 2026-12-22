@@ -6,12 +6,12 @@ section_id: "E.10.D2:8"
 section_title: "Neighboring use routing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__009_neighboring-use-routing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:8 — Neighboring use routing"
-line_start: 114169
-line_end: 114246
+line_start: 113924
+line_end: 114001
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -84,7 +84,7 @@ Use E.24.PUB to distinguish these publication-side objects and relations:
 | particular expression X | conveys the required claims of E for U | carrier identity or availability to an audience |
 | reusable publication form F | constrains eligible expressions through its rules | which particular claims an expression contains |
 | independently identified carrier C | supplies an actual state or realization from which X can be recovered | episteme identity or truth of the expressed claims |
-| publication occurrence | makes the selected edition available to the declared audience for the declared bounded use | expression, bearing, access work, reading, or reliance |
+| publication occurrence | makes expression X of the selected edition available on C to the declared audience for the declared use | who provided access, who read X or who relied on it |
 
 E.24.PUB defines `PublicationExpressionRelation(E,X,U)`, `PublicationExpressionBearingRelation(C,X)` and exact `EpistemePublicationRelation(E,A,U,X,C)`. A selected reusable F adds X/F conformance. Its form-mediated relations preserve their quantified uses with the same X as witness for availability.
 

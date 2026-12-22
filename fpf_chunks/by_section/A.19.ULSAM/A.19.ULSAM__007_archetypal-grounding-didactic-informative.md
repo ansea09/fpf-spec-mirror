@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:5"
 section_title: "Archetypal grounding (didactic, informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__007_archetypal-grounding-didactic-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:5 — Archetypal grounding (didactic, informative)"
-line_start: 41706
-line_end: 41721
+line_start: 41654
+line_end: 41669
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -40,7 +40,7 @@ For a `U.System`, what do the contributions establish about the whole under the 
 **Does adding the reported counts answer the readiness question?**
 A team has admitted measurements or scores. It wants one readiness measure for comparison or selection. What counts as ready, for which set and at what time? Identify the fold and edition, check the scale and admissibility rules, then apply the evidence policy (§4.1). Record the actual contributors or how to recover them. If no justified fold answers the question, keep the measures and their criteria separate.
 
-Suppose the dispatch supervisor asks how many parcels are ready at the cutoff. The two packing stations cover the complete dispatch, apply the same readiness criterion at that cutoff and report 18 and 12 ready parcels. Their checked lists identify disjoint parcels. The station counts are additive contributions to this dispatch total under the declared count scale and membership rule, so the supervisor can report 30 ready parcels. If three parcel identifiers occur on both lists and all other entries are distinct, the same question asks for 27.
+At the same cutoff two stations report 18 and 12 ready parcels under the same criterion. Their lists cover the dispatch, use a common scheme with a unique identifier per parcel and contain no internal repeats. The supervisor needs the number of distinct ready parcels. Add the counts when the lists are disjoint. With three shared identifiers subtract the overlap once, giving 27. Without knowing the overlap, the counts alone leave the total open.
 
 **Do the proposed contributions have a common basis for aggregation?**
 - Suppose the team wants to combine measures with different bearers, membership rules, scales, comparison bases, or reference planes. The team first checks whether one admitted set and lawful fold can be stated. If the conclusion relies on an F.9 Bridge, kind relation, aggregation or membership relation, or plane relation, the team cites that obtaining relation and its loss. If a required relation is absent or unresolved, keep independently supported folds separate or abstain from the dependent fold.

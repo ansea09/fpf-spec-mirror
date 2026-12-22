@@ -6,12 +6,12 @@ section_id: "E.11.PFP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:5 — Archetypal Grounding"
-line_start: 116677
-line_end: 116698
+line_start: 116432
+line_end: 116453
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -48,7 +48,7 @@ keywords:
 
 **Condition of a whole combination.** Three proposed activities each need seven observer-hours that cannot be shared. Eighteen observer-hours are available. Any pair fits this hours constraint. All three need twenty-one hours, so obtaining at least three more is necessary for the whole. To commit to a subset, a coordinator also needs authority to allocate the time and qualified observers available when the activities take place. The whole account can state the shared constraint once.
 
-**Inquiry and direct use.** Four pump inspections show three repeated orders and one reversal after a vibration cue. `A.3.1.MR` compares a fixed order with an exception against an order that calls for reversal on that cue. Both accounts fit the four records. A commission to compare them on those records can finish here. If the choice depends on the cue, examine a suitable held-out inspection or obtain an observation. Keeping the order when the cue requires reversal would challenge the cue-responsive account. Another reversal still fits both while the exception condition is unknown.
+**Inquiry and direct use.** Three pump inspections without a vibration cue followed the usual order. In the fourth the person choosing the order received that cue before choosing and reversed the order. `A.3.1.MR` compares a fixed order with an unspecified exception against reversal on that cue. Both fit. For a comparison on those records, stop here. To test the cue rule, look for a comparable held-out inspection where the decision maker had the cue in time. The usual order there would contradict the rule. Another reversal still fits both accounts.
 
 **Shared profile.** A Russian-language profile supports both a guide and a slidement. It inherits `F.19` for recovering a sentence's claim, participants, and useful action, and adds Russian agreement checks. For example, English “the team are checking the result” can take plural agreement in British usage. Russian «группа проверяет результат» takes singular agreement when «группа» is the subject here. The named team performs the work in both versions. The translator can correct the verb without changing who acts. Read the repaired sentence under F.19; reuse that matching result when the unchanged sentence appears in both formats. The guide and slidement retain their own format and use conditions. The profile's public account explains this shared contribution and language-specific delta once, with returns from both uses.
 

@@ -6,12 +6,12 @@ section_id: "A.19.CPM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__007_archetypal-grounding-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:5 — Archetypal Grounding — informative"
-line_start: 42012
-line_end: 42045
+line_start: 41962
+line_end: 41995
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -29,7 +29,7 @@ keywords:
 
 **What can the team conclude about two options?** Identify the characteristics that could decide the comparison, how they were measured and which rule relates the two profiles. Then check whether the evidence supports that comparison. Under Pareto dominance one option dominates another if it is at least as good on every characteristic under comparison and better on at least one. See A.19 §5.2.2.1.
 
-For example, two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. Each wins on one workload, so they are Pareto incomparable. If the customer instead minimizes mean time with the second workload twice as frequent, both take two minutes on average. This tie follows from a different comparator. It establishes neither equal times on each workload nor interchangeable methods.
+Two methods take (2, 2) and (4, 1) minutes on two workloads. Shorter is better. Each wins once, so they are Pareto incomparable. If the second workload occurs twice as often, mean times are `(2 + 2×2)/3` and `(4 + 2×1)/3` minutes. They tie at two minutes under the mean-time comparator. The workload trade-off remains.
 
 Return to the rule the recipient needs. If evidence is missing, ask whether the policy admits a narrower comparison (§5.2). A trade-off needs grounds of its own.
 
@@ -50,7 +50,7 @@ The `Compare` result is a set of relation tokens. It can express a tie, an order
 
 #### A.19.CPM:5.3 - Show (U.Episteme) — uncertainty‑aware comparison with set‑valued outcomes
 
-**Example of choosing which claim about performance to compare.** A research lead compares two proposed methods for a system component. Both methods have performance estimates with uncertainty bounds (e.g., distributions or prediction intervals). What aspect of performance should decide the comparison? To compare mean latency on a common workload, look for grounds that bound the difference between the two means. A prediction interval for one future run answers a different question. If the claim is that A takes less time than B for every allowed pair, an upper bound for A below a lower bound for B suffices. Overlapping bounds alone leave that ordering open. Select the uncertainty quantification method, such as a conformal prediction method for a suitable prediction task, for the quantity actually needed.
+**Which performance claim?** For mean latency on the same workload, bound the difference in means (§4.2). A prediction interval for a future run instead concerns that run. Preserve the population, conditions and stated coverage of that prediction. A pair of separate prediction intervals need not give that same joint coverage.
 
 * The team uses `USCM` to obtain interval-valued or otherwise uncertainty-annotated score profiles.
 * The chosen comparator is uncertainty‑aware and declared as a `ComparatorSpec` (edition‑pinned) in `CG‑Spec.ComparatorSet`.

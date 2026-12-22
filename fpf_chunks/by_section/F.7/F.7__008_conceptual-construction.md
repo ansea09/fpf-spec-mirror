@@ -6,12 +6,12 @@ section_id: "F.7:7"
 section_title: "Conceptual construction"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__008_conceptual-construction.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:7 — Conceptual construction"
-line_start: 134382
-line_end: 134390
+line_start: 134108
+line_end: 134116
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -43,6 +43,6 @@ keywords:
 * **Bring exact local meanings.** Use F.0.1, F.2, F.3, and F.17 only as needed.
 * **Show established relations.** Cite the direct pattern and evidence for each relation that matters.
 * **State the receiving-use conclusion separately.** Say what the current comparison permits, with its basis and limits.
-* **Keep the row focused.** Add an entry only when it changes the answer.
+* **Keep the row focused.** Include what the entries establish together. Two entries may affect the answer only in combination.
 * **State the outcome the evidence warrants.** Show a contrast when a supported difference answers the question. Where the evidence leaves the proposed relation open, say which further conclusion depends on it and what could settle it.
 

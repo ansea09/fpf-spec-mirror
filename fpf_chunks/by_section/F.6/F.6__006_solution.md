@@ -6,12 +6,12 @@ section_id: "F.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:4 — Solution"
-line_start: 133976
-line_end: 134117
+line_start: 133702
+line_end: 133843
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -76,7 +76,7 @@ S = attributedPerformerSystem(W, RA) = RA.HolderSystemSlot
 
 `S` is the admitted System already recovered as an actual performer through A.13 and used by A.15.1 to admit `W`; F.6 does not discover it. `RA` is the assignment under which that Work is attributed. The projection exposes the holder already carried by `RA` only to test equality with `S`; it creates neither performerhood, Work, attribution, classification, nor a generic assignment occurrence and discards none of RA's additional participants.
 
-`performedBy` remains only a deprecated source relation name. Read it through the direct Work-assignment relation only after A.13 and A.15.1 have independently established the actual performer and admitted Work, and after holder equality is checked. New practitioner-facing claims say that the already recovered performer System performed the Work under the assignment, or name `performedUnderAssignment` when the relation name is needed; they never make the assignment the performer or use F.6 to discover one.
+A legacy `performedBy` claim can simply identify a performer. Recover that System through A.13 and the dated Work through A.15.1. To attribute performance to a particular assignment, also establish the link under §4.2. Say that the holder performed this Work under this assignment (`performedUnderAssignment`).
 
 No evidence, log, status, MethodDescription, result, publication, context record, or assignment-state assertion is a generic attribution participant.
 
@@ -112,7 +112,7 @@ PerformedUnderAssignmentOccurrenceKey =
 
 This key identifies an already obtaining relation; it does not make one obtain. The attribution extent follows `W`. Extending an open Work interval or later recording its end does not create another attribution occurrence while both participants and the direct relation remain the same. Another Work occurrence, separately identified Work part, or assignment episode yields another possible pair whose relation must be checked independently.
 
-An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. Missing evidence leaves reliance unresolved; missing pair grounding leaves the positive attribution unasserted. A demonstrated different performer, non-covering assignment, or false direct pair can support a stronger negative claim.
+An assertion can state the exact pair, and evidence can support reliance on that assertion. Neither the assertion nor its evidence constitutes the world-side relation. Missing evidence leaves reliance unresolved; missing pair grounding leaves the positive attribution unasserted. If another performer is established, rule this one out only where their contributions are incompatible. Failure of coverage or of the direct link rules the pair out.
 
 #### F.6:4.3 - Preserve the Exact Assignment Species
 
@@ -135,10 +135,10 @@ Do not replace the species with one `Context` value. Recover what the source tok
 
 1. Start from the exact `U.Work` occurrence already admitted by A.15.1 without an F.6 premise.
 2. Recover the assignment occurrence, including its declared species, identity-bearing participants, rule, applicability, and time span.
-3. Recover the link from the assigned contribution and actual initiation, execution or return of result as in section 4.2. Identify the fact that distinguishes this Work–assignment pair from any live competing pair; matching holder and interval alone is insufficient.
-4. Confirm that the assignment holder is the actual performer.
+3. Recover the link from the assigned contribution and actual initiation, execution or return of result as in section 4.2. Test every proposed pairing on its own grounds. More than one may hold.
+4. Confirm the A.13 basis for this performer, contribution, exact agential kind and classification, and this very assignment, including holder equality and the applicable conditions (§4.2).
 5. Confirm that the assignment predicate obtains throughout the attributed Work interval.
-6. When all five checks pass, state the F.6 relation or say that the holder System performed the Work under that assignment. If the facts show that a required condition fails, rule out this pair. If the facts needed to decide the link or a condition are missing, leave the pair unresolved. Retain Work whose independent admission grounds still hold, and apply section 4.2's premise-recheck rule when the finding also affects those grounds; do not select another covering assignment.
+6. When all five checks pass, state the F.6 relation or say that the holder System performed the Work under that assignment. If the facts show that a required condition fails, rule out this pair. If the facts needed to decide the link or a condition are missing, leave the pair unresolved. Retain Work whose independent admission grounds still hold, and apply section 4.2's premise-recheck rule when the finding also affects those grounds; test any alternative separately.
 7. Keep assertions and evidence separate: they can support reliance on the attribution claim but do not make the relation obtain.
 8. Send classification, assignment state, capability, Method, evidence, source use, result, acceptance, publication, bridge, responsibility, and authority questions to their subject patterns.
 

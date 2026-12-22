@@ -6,12 +6,12 @@ section_id: "E.10:4"
 section_title: "Solution - compact cues with lexical routes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__006_solution-compact-cues-with-lexical-routes.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:4 — Solution - compact cues with lexical routes"
-line_start: 111186
-line_end: 111195
+line_start: 110938
+line_end: 110947
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,11 +60,11 @@ keywords:
 
 ### E.10:4 - Solution - compact cues with lexical routes
 
-Apply the connected `F.19` reading to the complete natural span. If ordinary meaning settles the issue, repair the text and stop. Only a surviving FPF lexical question opens the subordinate `LEX-BUNDLE` or `ULR` material.
+Apply the connected `F.19` reading to the complete natural span. If ordinary meaning settles the issue, repair the text and check its use (§0.4). Only a surviving FPF lexical question opens the subordinate `LEX-BUNDLE` or `ULR` material.
 
 **LEX-BUNDLE** and **ULR (Unified Lexical Rules)** name subordinate register, naming, morphology, and local rewrite checks inside the current `E.10` pattern. They do not name a second pattern, a second ontology, or a second audit. The retained detail covers lexical strata and their meaning constraints, Tech and Plain pairs, token generality, naming morphology, overloaded FPF heads, and conformance of durable lexical choices. Use only the detail needed for the selected problem.
 
 This subordinate material does not replace `F.19`, `E.10.ARCH`, a selected precision-restoration pattern, the concrete pattern for the recovered claim, or `F.18`. `F.19` governs the ordinary semantic and pragmatic reading. When subordinate material conflicts with `E.10:0.2`, `E.10.ARCH`, `A.3.4.P`, `A.6.F`, `C.2.P`, `E.24.*`, `F.18`, or another named pattern, the current applicability table and the pattern that defines the claim control the repair.
 
-Use the exact subject pattern as soon as the governed object and claim become clear. After the lexical repair, reread the changed sentence through `F.19` and return to the substantive task.
+Use the exact subject pattern as soon as the governed object and claim become clear. After the lexical repair, reread through the dependent decision (`F.19`) and return to the substantive task.
 

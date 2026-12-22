@@ -6,12 +6,12 @@ section_id: "C.30.LCA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 79787
-line_end: 79796
+line_start: 79581
+line_end: 79590
 dependencies:
   - "A.10"
   - "A.20"
@@ -53,5 +53,5 @@ keywords:
 | Control-layer-as-generic-level | `Layer`, `level`, `tier`, or `stack` is used without a direct control relation, inter-layer relation, rate band, or `B.2.5` supervisor-subholon relation. | Apply `C.30.STRAT`; use C.30.LCA only after a control-specific relation is recovered. |
 | Agentive episteme, kind, or assignment | A policy, model, dashboard, local system-role kind, assignment or architecture note is said to watch, decide, plan or adapt. | Recover the control relation and participant meanings. Ordinary instrumental wording alone makes no Work claim. For actual Work establish the performer and assignment under A.13 and the occurrence and Method under A.15.1. Apply F.6 for precise attribution. Check publication, supply, reliance, authority, responsibility, gates, safety and evidence separately. |
 | Transformation-flow and LCA substitution | A transformation-flow graph expression is treated as control architecture, or an LCA diagram is treated as the transformation-flow graph expression. | Recover both selected structures and description epistemes separately; use E.17.0 only for viewpoint conformance. |
-| Hidden rate claim | Multi-rate control is used to claim adequacy, but the timing relation needed by that property is not established. | Recover the stated rates, their relations and bounds. Use `C.27.TA` for temporal aspects or rate bands, `C.27` for an action-guiding temporal claim, and the applicable dynamics or control rule for stability or performance. Merely reporting different update periods need not assert adequacy. |
+| Hidden rate claim | Multi-rate control is used to claim adequacy, but the timing relation needed by that property is not established. | Trace the required response across the allowed phase offsets and delays (§4.1). Use `C.27.TA` for temporal aspects or rate bands, `C.27` for an action-guiding temporal claim, and the applicable dynamics or control rule for stability or performance. Merely reporting different update periods need not assert adequacy. |
 

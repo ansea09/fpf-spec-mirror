@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__005_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:3 — Forces"
-line_start: 9358
-line_end: 9368
+line_start: 9337
+line_end: 9347
 dependencies:
   - "A.10"
   - "A.13"
@@ -38,7 +38,7 @@ keywords:
 | Force | Tension |
 |---|---|
 | Latitude vs duty | Permission makes an action allowable; it does not require the action. |
-| Weak evidence vs world relation | A complete-frame search can support non-prohibition, while an incomplete search is unresolved. |
+| Weak evidence vs world relation | Finding a controlling prohibition can settle the action. Finding none supports non-prohibition only with adequate coverage of the applicable rules. |
 | Enduring grant vs instituting act | A speech act can ground a permission without being the continuing relation. |
 | Beneficiary variety vs kind discipline | System-role kinds, exact assignment occurrences, and parties all occur in practice, but one generic beneficiary U-kind would erase their different eligibility tests. |
 | Current grant vs actual exercise | A grant may obtain without work; work may occur without matching or exercising the grant. |

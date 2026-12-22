@@ -6,12 +6,12 @@ section_id: "F.13:11"
 section_title: "Extended examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__012_extended-examples.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:11 — Extended examples"
-line_start: 136953
-line_end: 136989
+line_start: 136679
+line_end: 136715
 dependencies:
   - "F.1"
   - "F.17"
@@ -55,7 +55,7 @@ keywords:
 * **Contexts:** *OWL 2 (types, design)*; *SPEM 2.0 (methods, design)*.
 * **Issue:** A row labeled **“Class”** tried to absorb **“WorkProductKind”** by a `renames`.
 * **Diagnosis.** Here *Class* can apply to classes of people as well as classes of things made. *WorkProductKind* groups work products. Expressing such a category as a class can be useful, but replacing either term with the other would change what the reader could include.
-* **Move:** Reject the proposed rename. If the old row already combined both meanings, apply `splits("class" ⇒ {"type‑class","work‑product‑category"})` and preserve the earlier reading path.
+* **Move:** Reject the rename. If the team adopts distinct labels for the two meanings formerly sharing one, record `splits("class" ⇒ {"type‑class","work‑product‑category"})`. Preserve the earlier reading path and any comparison that needs both.
 * **Pay-off:** Later descriptions can cite the exact local meaning they use. Any SystemRoleKindDescription still describes its independently recovered system-role kind under F.4; a source-cell pointer does not establish that kind.
 
 #### F.13:11.4 - Enactment × KD‑CAL — replacing a misleading metaphor

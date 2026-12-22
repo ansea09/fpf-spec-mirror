@@ -6,12 +6,12 @@ section_id: "A.15.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:4 — Solution"
-line_start: 33612
-line_end: 33699
+line_start: 33559
+line_end: 33646
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,12 +59,12 @@ For a verdict on a particular plan item, start with this sentence:
 
 `P` is a WorkPlan episteme; `J` and `I` are its plan-local ClaimGraph content. A.15.3 applies when that content selects a member of an admitted declaration. `C` is the criterion episteme applicable to that item and evaluation time. `R` is one local `ReadinessResultValue`. If the account also identifies a dated checking occurrence W, admit it independently under §4.2's A.13/A.15.1 rule and add F.6 only for a consumed assignment-bound claim. The readiness verdict remains separate from that Work, a gate decision, permission or commitment.
 
-The local value family is:
+Require C to give one verdict on the stated facts. If its rules conflict, recover their precedence or repair C before relying on a result. Apply failure and closure rules with any exceptions C allows.
 
-- `ready` — every input required by C is determined and satisfies C for V;
-- `readyWithKnownGaps` — C explicitly admits the named gaps for this bounded use, every non-waived input is determined and satisfied, and V plus the stop condition expose the remaining risk;
-- `notReady` — an applicable failure or closure condition in C is determined for this case; and
-- `unknown` — one required fact, currentness result, predicate, or applicability basis cannot be determined, and no already determined applicable failure or closure condition settles the result as `notReady`. Absence of an assertion or persisted episteme is not by itself `notReady`.
+- `ready` — all required inputs are determined and satisfy C together for V without a gap allowance.
+- `readyWithKnownGaps` — at least one gap is established. C admits the actual combination of gaps for this use, every remaining requirement is established, and V and the stop condition expose the remaining risk.
+- `notReady` — the facts establish an applicable failure or closure condition in C.
+- `unknown` — a required fact, currentness result, predicate, or applicability basis cannot be determined, and no already determined applicable failure or closure condition settles the result as `notReady`. Absence of an assertion or persisted episteme is not by itself `notReady`.
 
 When the result needs a separate identity, its C.2.1 episteme has P as EntityOfConcern and a ClaimGraph stating J, I, C, R, the evaluated facts, evaluation time, reliance window and recheck condition under the effective reference scheme. Include W only when its occurrence is a claimed input. C.2.1 supplies identity. For reusable predicate semantics use A.6.RCD's corresponding branch; open relation-kind admission only when a receiving use needs distinct readiness occurrences.
 
@@ -82,9 +82,9 @@ When each trial needs one session and distinct sessions are compatible, try assi
 
 For example, a workshop is to issue one replacement cartridge to each of two crews on the same day. It has one cartridge and can obtain another only the following morning. Each issue considered alone fits the stock. The first issue exhausts it before the second crew can be served. Under an agreement for just one issue to whichever crew claims it first, that same stock covers the quantity due. These terms determine which stock condition belongs in the criterion.
 
-For a reusable criterion, specify the work it covers, the conditions that would permit or prevent entry and the time at which each condition must be met. Show how the rule treats the combinations of demands and later choices within the agreement. When applying it to a proposed start, state:
+For a reusable criterion, specify the work it covers, the conditions that would permit or prevent entry and the time at which each condition must be met. Give the rule for resolving any overlap between verdicts. Show how the rule treats the combinations of demands and later choices within the agreement. When applying it to a proposed start, state:
 
-- the exact WorkPlan and its present EntityOfConcern, PlanItem, intended-performance designator, any exact intended-work target and intended outcome or value claim current in the plan, any current intended-work kind or work-family classification, target `U.Method`, evaluation time, and applicability window it judges;
+- the exact WorkPlan and its present EntityOfConcern, PlanItem, intended-performance designator, any exact intended-work target and intended outcome or value claim current in the plan, any current intended-work kind or work-family classification, target Method or family as required, evaluation time, and applicability window it judges;
 - each required positive or negative predicate, the allowed named gaps if any, and the rule for `ready`, `readyWithKnownGaps`, `notReady`, and `unknown`;
 - which changed fact, expired interval, new conflict, source revision, or resource or assignment change ends reliance; and
 - the stop, degraded-use, preparation, or recheck action for each non-ready result.
@@ -96,7 +96,7 @@ Full-kit thinking helps recognize possible inputs. Check only the input claims t
 3. resource-availability or reservation claims, intended performer Systems and local system-role-kind conditions, any already obtaining occurrence of an exact directly declared `U.SystemRoleAssignment` species when C requires an assignment, capability threshold or fit result, and commitment claims when C uses them; plus any current work-in-progress or load and flow-policy claims under the pattern that defines their counted work, boundary, threshold, and qualification window;
 4. preparation or checking results required by C, and separately admitted preparation/checking Work only when its occurrence is consumed by the criterion;
 5. the applicable prospective permission basis, including a standing rule and the facts satisfying it, or the particular A.2.8.PER grant or finding the criterion uses, within its effective scope and time; and
-6. an exact A.21 `GateDecisionResult` only when a current A.21 profile application governs the declared check applications and their mappings to that decision. The gate decision remains a separate result.
+6. an exact A.21 `GateDecisionResult` only when a current A.21 profile application governs the declared check applications and their mappings to that decision. A gate used as a premise needs an independent basis. Exclude the decision that depends on this readiness verdict.
 
 A post-launch variance or recheck result may enter only after the target Work is actual and only through the measurement, comparison, evaluation, resource, temporal, acceptance, or other pattern that defines that result. Name the target Work, comparison or evaluation rule, local result, qualification window, and subject pattern. It may trigger or inform an explicitly marked recheck; it neither proves that readiness held before entry nor rewrites the earlier readiness result.
 For each input, name the subject pattern, exact proposition or relation occurrence, and the interval or currentness result on which this readiness check relies. A generic input, evidence, context, resource, assignment, or policy reference supplies none of those facts. Omission says only that the current criterion did not consume that input; it does not prove absence.
@@ -115,7 +115,7 @@ The older labels `readyForProbe`, `readyForCommitment`, `committed`, `blocked`, 
 
 When the readiness criterion depends on permission, establish how it arises under `A.2.8.PER`. A standing rule and the qualifying facts can directly permit entry. For a criterion that calls for one or more of the following values, identify each required value within its qualification: a current `GrantedPermissionRelation@Context` occurrence with its beneficiary, permitted-action specification, `U.ClaimScope`, and `validityWindow`; a distinct `NonProhibitionFinding@Context` with its frame and `evaluationWindow`; and any `PermissionNormConflictFinding@Context` with its `overlapWindow` and disposition. For a settled conflict, retain the applicable precedence rule and its qualification, or the current resolution result and `effectiveWindow`, according to A.2.8.PER:4.6. Non-prohibition is not a grant, and a grant does not itself settle a conflict. An unresolved conflict limits the readiness use under C; the affected action remains blocked under the permission rule. Cite `PermissionExerciseRelation@Context` or `NonViolationFinding@Context` only for already dated Work: either as evidence about a different Work occurrence or in an explicitly marked post-launch recheck after the target Work is actual, retaining its own `exerciseInterval` or `evaluationWindow`. Those retrospective findings support their named past claims; prospective grant, capability, readiness and entry claims need their own current grounds.
 
-Use A.21 when a current profile application governs the declared check applications and their mappings to a distinct `GateDecisionResult`. Keep that result, scope, currentness and qualification window recoverable. Use `DecisionLogRef` when a log supplies the access, audit or replay path or the applicable policy requires it.
+Use A.21 when a current profile application governs the declared check applications and their mappings to a distinct `GateDecisionResult`. If the gate supplies an input, first establish that result independently of the readiness check. Keep that result, scope, currentness and qualification window recoverable. Use `DecisionLogRef` when a log supplies the access, audit or replay path or the applicable policy requires it.
 
 #### A.15.5:4.4 - Relation to A.15 Family
 

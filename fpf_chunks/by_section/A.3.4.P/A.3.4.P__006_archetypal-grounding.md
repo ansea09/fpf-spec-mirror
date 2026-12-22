@@ -6,12 +6,12 @@ section_id: "A.3.4.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:5 — Archetypal Grounding"
-line_start: 14943
-line_end: 14985
+line_start: 14920
+line_end: 14962
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -68,7 +68,7 @@ For the design reader, identify the compressor, condenser, expansion and evapora
 
 Source wording says: "The attention block transforms activations in the model pipeline."
 
-Repair: the block may be an architecture locus or module allocation. For a claimed action, apply the dated-Work or non-Work test in 4.4 and establish any Work-to-activation relation required by the use. A design organization, Method, toolchain or communication System that influenced the block keeps its own kind and influence relation. Activation and tensor-shape claims use their participant, port, operation-application or signature relations. An episteme describing an admitted attention Method may be a MethodDescription under A.3.2; C.29 governs a mathematical-representation use when one is made. The pipeline may be a transformation-flow structure. Use the applicable evidence or evaluation pattern when relying on a benchmark or ablation result.
+For design, try “The diagram assigns the activation update to the attention block.” For an actual run use §4.4 and establish any claimed Work-to-activation connection. Tensor shapes and changes require the corresponding port, signature or operation relations. Keep the designer, toolchain and any claim about their influence distinct. An account of an admitted attention Method can qualify under A.3.2. Use C.29 for its mathematical representation, E.18 for a pipeline modelled as a flow structure and the applicable evaluation method for a benchmark or ablation.
 
 #### A.3.4.P:5.3 - CRISPR editing workflow
 

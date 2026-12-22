@@ -6,12 +6,12 @@ section_id: "C.22:14"
 section_title: "Practical Use Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__017_practical-use-checks.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:14 — Practical Use Checks"
-line_start: 67508
-line_end: 67514
+line_start: 67398
+line_end: 67404
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -35,5 +35,5 @@ keywords:
 - If two candidate approaches are answering different `TaskKind`s or different `ScopeSlice(G)` cuts, a direct comparison is not admissible yet.
 - For a specialization claim, recover the holder or portfolio, task family, performance criterion and grounds. Recover acquisition history and the C.22.1 adaptation budget and threshold-crossing basis when those are the claim or comparison being made.
 - If crossing, normalization or missingness changes the comparison, state the relevant meaning and rule in the signature or its cited basis. Ordinary explanatory prose is sufficient when it supplies that declared content; an undocumented assumption is not.
-- If `QD` or `OEE` heads are in scope, archive and generator fields belong in the same typed signature rather than in a detached explanatory appendix.
+- Include archive or generator fields in that same typed signature only for the relations that require them (§5.1).
 

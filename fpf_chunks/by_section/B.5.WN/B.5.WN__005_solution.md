@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 50017
-line_end: 50098
+line_start: 49955
+line_end: 50036
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -64,7 +64,7 @@ Read the two thoughts with their grounds. Try the relevant operation:
 
 State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
 
-A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When a connection works, **try to use it without the help that first made it visible**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
+A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. When the connection works and later use requires independence from the original help, **try making the first choice the help supplied**. Did a collaborator retrieve two notes, select the cases to compare or already supply the inference? Find the first choice you would now have to make. Can you use the reason for the old choice to construct alternatives before you know which case applies?
 
 Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
 

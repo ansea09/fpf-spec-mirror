@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2 — Semantic Synthesis across Source Ontologies"
-line_start: 131710
-line_end: 131965
+line_start: 131436
+line_end: 131691
 dependencies:
   - "A.2.4"
   - "C.2.1"
@@ -161,9 +161,9 @@ A Systems Engineering DPF author must decide what a practitioner should do when 
 
 A lexical crosswalk that maps both *using system* and *containing system* to one *parent system* entry erases the use-versus-parthood distinction. The author can then no longer compare changing the project system's construction with changing how an external system uses it.
 
-The comparison concerns **priority within an iterative process**. Starting from an internal construction can narrow the alternatives before the outside behavior and operating conditions are known. Begin with the outside-use question. Once the information needed for a particular design question is explicit, explore construction and feasibility while refining the use account; leave a dependent construction choice open while its decisive use conditions remain unknown.
+The comparison concerns **priority within an iterative process**. Starting from an internal construction can narrow the alternatives before the outside behavior and operating conditions are known. Begin with the outside-use question. Once the information needed for a particular design question is explicit, explore construction and feasibility while refining the use account. Leave a dependent choice open if the decisive use condition can be learned in time. Otherwise establish what works across the remaining conditions or state the limit.
 
-The author records the **provisional synthesis** branch at local locator `SE-CS-USE-01` with this claim: **“For one Systems Engineering concept decision, first establish the proposed outside behavior, operating conditions and system-in-hand sufficiently to compare internal constructions. Develop and test candidate constructions against that use; refine both accounts as new information arrives, and reopen the use, boundary or construction when realization evidence defeats it. State the subjects and direct relations that change the decision.”** This retains the proposal's outside-before-inside priority, reconciled with dependency-aware concurrent and iterative work.
+The author records the **provisional synthesis** branch at local locator `SE-CS-USE-01` with this claim: **“For one Systems Engineering concept decision, first establish the proposed outside behavior, operating conditions and system-in-hand sufficiently to compare internal constructions, retaining material alternatives where use is uncertain. Develop and test candidate constructions against that use; refine both accounts as new information arrives, and reopen the use, boundary or construction when realization evidence defeats it. State the subjects and direct relations that change the decision.”** This retains the proposal's outside-before-inside priority, reconciled with dependency-aware concurrent and iterative work.
 
 **Replay the clock choice.** A team begins comparing gear arrangements for a clock. In this constructed case the engineers ask what the clock will time and where. They propose a **use hypothesis**. The clock is to distinguish events a millisecond apart beside a running rocket engine, under vibration and acceleration up to 30 g. They check that prediction with the team that will use the readings. The timing and vibration tests can be prepared in parallel. To choose a construction, establish which timing distinctions the clock can make under the expected loads. If the proposed use proves infeasible, reconsider the use or the system concept and compare again.
 
@@ -190,11 +190,11 @@ An engineer consults a handbook and its later edition only to recover the curren
 
 An author is deciding whether an explanation may treat inference about a hidden condition and changing an observed output as the same operation. Recover the source-local operations first. In the Introduction and “The Generative Model”, [Parr and Pezzulo (2021)](https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2021.772641/full) describe hidden-state inference together with policy-conditioned transitions and preferred outcomes. [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf) describes intervention as replacing a generating mechanism.
 
-Use the [binary load/alarm case in C.28:4.4][fpf-c28-4-4-ref]. Under exact inference from the same stipulated joint distribution, either account obtains a high-load probability of 0.9 after an alarm and 0.1 after an ordinary low reading. In the separately specified intervention model, setting the alarm output low leaves the load mechanism unchanged, so the high-load probability is 0.5.
+Use the [binary load/alarm case in C.28:4.4][fpf-c28-4-4-ref]. Under exact inference from the same stipulated joint distribution, either account obtains a high-load probability of 0.9 after an alarm and 0.1 after an ordinary low reading. In the separately specified intervention model, start with the same prior and no alarm observation. Forcing the output low leaves the load mechanism unchanged, so the high-load probability remains 0.5.
 
 An active-inference action can be compared with that intervention after its state-transition and observation consequences are specified. An action that changes only the output agrees on this load prediction. An action that initiates cooling requires the later load transition and its time order in both models. Comparing which action to select also needs the objectives or preferences used in selection.
 
-Both accounts give the stated observational inference from the same joint distribution. Agreement about an action requires a correspondence between the specified mechanisms.
+Compare the effects claimed for corresponding actions under matching conditions. Mechanisms can differ even when they predict the same outcome. Here reading the alarm and forcing its output low answer different questions.
 
 The receiving explanation decision can adopt this contrast and keep the two questions explicit. Reopen the comparison when the receiving question, source account, inference approximation or action mechanism changes.
 
@@ -218,7 +218,7 @@ This pattern favors explicit source roles and positive integration over a single
 - `CC-F0.2-2` Every load-bearing source claim has a recoverable EntityOfConcern, effective ReferenceScheme, edition, and source role; locators are not treated as source-use relations.
 - `CC-F0.2-3` The source cut covers the intended use, known rival explanations, action-changing counterexamples, transfer limits, and material non-fit by relevance rather than by a universal count or distance threshold.
 - `CC-F0.2-4` Similarity, correspondence, Bridge, framework fit, or `G.2` pack conformance is used as input and not as synthesis truth or permission to merge.
-- `CC-F0.2-5` The result is one provisional synthesis claim, contrast claim or unresolved-inquiry claim whose content, subject, interpretation basis and sources are recoverable. Add a stable local locator when later citation or replay needs it.
+- `CC-F0.2-5` For each conclusion recover its content, subject, interpretation basis and sources. The same decision can use a provisional synthesis on one point, a contrast on another and an unresolved inquiry on a third. Add a stable local locator when later citation or replay needs it.
 - `CC-F0.2-6` What can the recipient now infer or do? For a synthesis, which distinctions and operations can readers recover in each school's terms from the common vocabulary and its grounds? What remains open? Keep any decision record required for this use.
 - `CC-F0.2-7` The result identifies the source claims and editions it relies on, why each matters, retained differences and limits, and material reopen conditions.
 - `CC-F0.2-8` An unresolved-inquiry claim identifies the open premise, its consequence for the receiving question, what remains warranted and any attainable source or action that could settle it. A missing fact alone leaves the disputed claim open.

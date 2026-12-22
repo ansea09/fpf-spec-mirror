@@ -6,12 +6,12 @@ section_id: "B.5.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:5 — Archetypal Grounding"
-line_start: 54249
-line_end: 54292
+line_start: 54187
+line_end: 54230
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -53,7 +53,7 @@ If the receiver shows that the marker means “no production”, is never used i
 
 A reader says, “This guide misses something,” and points to its instruction to ask for help when trouble occurs. The assistant proposes a more visible help button. The reader objects again but cannot name the missing method.
 
-The assistant returns to the available exchange and tests its advice. A person who regards the work as ordinary would still have no reason to use the button. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
+The assistant returns to the available exchange and tests its advice. Suppose the button makes help easier to reach without prompting the worker to notice a difficulty. A person who regards the work as ordinary would still see no reason to use the button for this difficulty. This comparison preserves a difference between reaching help and finding a reason to seek it. The assistant can examine ordinary work occasions instead of requiring the reader to prove a new diagnosis.
 
 If the reader can only point to the phrase and must leave, keep that passage and the unresolved concern in the existing conversation. A usable question may come later. Neither a polished paraphrase nor the reader's departure proves that the concern has been answered.
 

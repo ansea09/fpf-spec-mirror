@@ -6,12 +6,12 @@ section_id: "C.32.MWA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:4 — Solution"
-line_start: 84970
-line_end: 85032
+line_start: 84739
+line_end: 84801
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -54,10 +54,10 @@ A discipline can describe one reusable method. If the decision calls for compari
 1. **Choose an entry.** For a claim about performed Work, start with an identified occurrence and recover its A.13 and A.15.1 grounds. For a claim about what can already be obtained, check the applicable agreement, qualification, access and availability. For a proposed organization of Method use, start with the intended use or WorkPlan and identify what must become effective. An approval can settle a design obligation before the first use. To establish performance or its effect, recover evidence for that claim.
 2. **Name the subject and participants.** State the subject under discussion (`EntityOfConcern`) and the kinds of the participants before classifying rows or positions. A source word such as *practice*, *layer*, *role*, *model*, or *provider* does not settle those kinds.
 3. **Build alternatives for the question.** State whether the alternatives are competing architecture accounts of the same arrangement, proposed changes to that arrangement, or both. Competing accounts can reveal a relation that a sequence-only description misses; proposed changes alter how the Methods would be used or supported. Keep those comparisons distinct. Develop or reuse alternatives that can change the decision or fail on different cases. When NQD is the current generation test, retain NQD-distinct candidates: their novelty is not a relabeling, their use-value preserves the declared constraints, and their diversity exposes different failure modes. A first layout needs examination against the question; retain it when it supplies an adequate answer. Do not turn NQD into one scalar score.
-4. **Recover each relation used.** In ordinary words first, state whether the source claim concerns Method composition or order, Work parthood or overlap, a subject relation, description or model use, a capability or provider dependency, cultural dynamics, or another admitted relation. Use the pattern that defines or constrains that relation when the claim matters to the answer. For structures of a Method and its uses, C.30.ASV:4.5a helps select the question before drawing its representation.
+4. **Recover each relation used.** In the practitioner’s terms, state whether the source claim concerns Method composition or order, Work parthood or overlap, a subject relation, description or model use, a capability or provider dependency, cultural dynamics, or another admitted relation. Use the pattern that defines or constrains that relation when the claim matters to the answer. For structures of a Method and its uses, C.30.ASV:4.5a helps select the question before drawing its representation.
 5. **Separate the described objects from their descriptions.** Keep identified Methods, Work, Systems and their relations distinct from the descriptions, models, views and coarse-grained accounts about them. A description can itself be used in Work; name that use separately from what it describes. State the correspondence and the distinctions each description preserves or loses.
 6. **Resolve a whole-identity question when needed.** Use `B.2` when the current claim raises a consequential question about retaining the identified Method, Work, System or Discipline whole or identifying a new one. Keep the existing whole when a supported explanation is sufficient, and retain uncertainty when the needed basis is missing. Reidentify a selected structure under `A.22`'s four identity discriminators when the claim requires a different selected structure.
-7. **Compare conflict and moved burden.** Follow the change to the people, agents or equipment that receive the work. Establish what their extra effort or waiting changes for the required result. A shorter drafting step can yield a later accepted release when the reviewer becomes available late (C.32:5.1). Attribute the elapsed time of a completed release from its actual start and acceptance. If the claim concerns who designed the change, recover the choices already supplied and the ones that the performer made.
+7. **Compare conflict and moved burden.** Follow the change to the people, agents or equipment that receive the work. Establish what their extra effort or waiting changes for the required result. A shorter drafting step can yield a later accepted release when the reviewer becomes available late (C.32:5.1). For elapsed work time use the actual start and finish. For a delivery promise compare the agreed dates or interval with what happened, counting from the start specified in the agreement. Acceptance dates delivery only where the agreement makes it so. If the claim concerns who designed the change, recover the choices already supplied and the ones that the performer made.
 8. **Return to the work the arrangement must sustain.** Explain what the proposed connections would supply or which connections held in actual use. Follow a changed contribution through the obligations that depend on it. When the question extends to cultural change, distinguish the project’s deliberate intervention from the subsequent transmission, use and retention of the practice.
 
 #### C.32.MWA:4.2 - Short working result
@@ -77,7 +77,7 @@ Alternative that changes the current decision:
 Source-return or later-test condition:
 ```
 
-A compact table can support this account. Symbolic predicates are optional assurance and belong after the readable explanation. The result stops at architecture evidence; comparison, selection, decision, publication, evidence, assurance, or gate claims use their own patterns when those claims become current.
+Use a table, diagram, formula or prose in which practitioners can find the relations that change their choice. Explain any unfamiliar operation needed to use it. The result stops at architecture evidence; comparison, selection, decision, publication, evidence, assurance, or gate claims use their own patterns when those claims become current.
 
 #### C.32.MWA:4.3 - Conditional product-boundary comparison
 

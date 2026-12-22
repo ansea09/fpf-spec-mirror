@@ -6,12 +6,12 @@ section_id: "A.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:4 — Solution"
-line_start: 8533
-line_end: 8756
+line_start: 8512
+line_end: 8735
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -125,18 +125,18 @@ For a release-action species, identify the artifact edition, target environment,
 
 The kind relation can obtain under its constituting policy before any prohibited allocation occurs.
 
-Actual assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; missing required facts leave that receiving decision unresolved or deferred under A.21. Any independent authority and other gate conditions remain separate.
+Actual or proposed assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; where missing facts could change the result, leave that decision open or defer under A.21. Any independent authority and other gate conditions remain separate.
 
 Once performance occurs, identify its Work under A.15.1 and match it to prior permission through the policy's actual action-match rule. The actual-Work species and §4.6 continuity law remain unchanged.
 
 #### A.2.7:4.4 - Monotonic Kind Order and Residual Qualification
 
-When one system-role kind appears to narrow another, test `C.3.1 U.SubkindOf` first. Use that relation only when the paired classification judgments satisfy monotonicity under the aligned editions and effective-reference-scheme edition required by C.3.1:
+When one system-role kind appears to narrow another, test `C.3.1 U.SubkindOf` first. Establish inclusion under the aligned criteria and effective-reference-scheme edition required by C.3.1. A finite check must cover the entire declared finite domain to establish inclusion there. The condition on membership is
 
 ```text
 for every candidate x in the defined comparison domain:
-  judgment(x, NarrowerSystemRoleKind) = true
-  implies judgment(x, BroaderSystemRoleKind) = true
+  x satisfies the narrower criterion
+  implies x satisfies the broader criterion
 ```
 
 The proposed `U.SubkindOf` edge is never a premise for either membership judgment. Compare the independently defined feature criteria. Their meanings may establish the implication for every case they cover. On a closed finite domain, sufficiently complete classification evidence can establish it there. A known narrower `true` with broader `false` refutes the relation. Missing information leaves the order unresolved when it could conceal a counterexample and no separate entailment argument settles it.
@@ -173,7 +173,7 @@ The predicate is identified by the order-insensitive set, joint-admission and ho
 
 Current assignments and the receiving window remain inputs to the later check. The bundle specifies a joint condition over distinct system-role kinds. Repeating the same kind in a set cannot express a requirement for two independent holders. Establish their number, assignments and independence under the receiving rule. Use the applicable direct pattern when assignment, team, or Work identity is needed. A list of labels without a joint-admission and allocation rule is not a bundle relation.
 
-To find an allocation, start from all the contributions required together. For each, identify who could supply it and when. If a substitute qualifies for two contributions, can the same holder supply both? If each contribution needs one available performer for one period and each such slot can serve only one contribution, try reallocating the holders (C.32.MWA.PP §4.7.1). First check whether you can decide eligibility for each pairing separately. Where one appointment changes who may take another, fix that appointment and compare complete allocations for the different choices.
+To find an allocation, start from all the contributions required together. For each, identify who could supply it and when. If a substitute qualifies for two contributions, can the same holder supply both? If each contribution needs one available performer for one period and each such slot can serve only one contribution, try reallocating the holders (C.32.MWA.PP §4.7.1). First check whether you can decide eligibility for each pairing separately. Where one appointment changes who may take another, fix that appointment and compare complete allocations for the different choices. For a guarantee before all facts are known, keep only initial assignments with workable continuations on the information each participant can use at each later decision (A.2.2 §3 step 6, C.32.LCA §4.4).
 
 #### A.2.7:4.6 - Occurrence Identity and Continuity
 
@@ -181,7 +181,7 @@ For substitution and residual qualification, one occurrence begins when fixed or
 
 When a declaration, scheme, `KindSignature`, Bridge or other cited semantic-basis edition changes, compare the rule, orientation or set semantics, applicability, system-role-kind identities and meaning-bearing semantic basis. If these identity-bearing values remain unchanged, predicate identity is preserved. If a value changes, identify the changed predicate and establish whether it obtains for its participants; a new relation occurrence begins only when it does. If the comparison is unresolved, leave predicate continuity unresolved. Equal displayed labels establish no continuity.
 
-An affirmative assertion or occurrence description may state the known `systemRoleKindRelationExtent` only after current facts or accepted constituting history satisfy the predicate and the identity rule recovers the occurrence. Evidence that fixes a previously unknown endpoint can refine the description of an uninterrupted occurrence. If the evidence contradicts an interval that the description already asserted, correct that assertion. A demonstrated predicate-false gap ends it; later truth begins another. Missing evidence leaves reliance unresolved and does not demonstrate a truth gap.
+An affirmative assertion or occurrence description may state the known `systemRoleKindRelationExtent` only after current facts or accepted constituting history satisfy the predicate and the identity rule recovers the occurrence. Evidence that fixes a previously unknown endpoint can refine the description of an uninterrupted occurrence. If the evidence contradicts an interval that the description already asserted, correct that assertion. A demonstrated predicate-false gap ends it; later truth begins another. A gap in evidence leaves open only what depends on it and cannot alone establish a break.
 
 `systemRoleKindRelationExtent` is content of an affirmative assertion or occurrence description, not a temporal SlotSpec. A target `declaredSystemRoleKindRelationEvaluationWindow` belongs to the receiving assertion or check and is not part of the direct relation signature or occurrence identity.
 
@@ -221,7 +221,7 @@ When ordinary wording says *subrole*, *role part*, or *combined role*, start fro
 | Engineering question | Recovered object |
 |---|---|
 | May this assignment satisfy a condition written for another system-role kind? | directional admission-substitution relation |
-| Does every true narrower classification imply the broader classification? | `C.3.1 U.SubkindOf` after independent paired judgments |
+| Must every member of the narrower kind belong to the broader one here? | `C.3.1 U.SubkindOf` by criterion entailment or exhaustive comparison on a shared closed finite domain |
 | Does one kind restrict another without monotonicity? | residual system-role-kind qualification relation |
 | Must assignments to two kinds not overlap under a condition? | symmetric incompatibility relation |
 | Must assignments to several kinds be present together under an allocation rule? | order-insensitive bundle relation |
@@ -245,11 +245,11 @@ Apply the direct rule for each claim of bounded-use suitability, an A.2.7 relati
 
 #### A.2.7:4.10 - Lightweight Path
 
-Ordinary prose may state a readable relation and stop:
+Once the rule supports the proposed substitution, ordinary prose can state the relation directly.
 
 ```text
-For pump pressure-test Work, an assignment to SeniorHydraulicsTechnicianSystemRole
-may satisfy the condition written for HydraulicsTechnicianSystemRole.
+For pump pressure tests at Plant A in 2026H2, a SeniorHydraulicsTechnicianSystemRole assignment
+may satisfy the HydraulicsTechnicianSystemRole requirement while PressureTestReady holds.
 ```
 
 Add a direct-species `RelationSignature` when reusable participant typing matters. Individuate an occurrence only when another claim depends on its identity. Assign a stable reference only when another episteme needs it. Build a `SystemRoleKindRelationStructure` only when several selected relations must be used together and all four A.22 discriminators are recoverable. Completeness is not a reason to materialize every layer.

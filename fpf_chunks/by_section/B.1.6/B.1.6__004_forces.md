@@ -6,12 +6,12 @@ section_id: "B.1.6:1.1"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:1.1 — Forces"
-line_start: 46230
-line_end: 46239
+line_start: 46168
+line_end: 46177
 dependencies:
   - "A.1"
   - "A.10"
@@ -35,6 +35,7 @@ dependencies:
   - "C.27"
   - "C.29"
   - "E.17"
+  - "E.24.PUB"
   - "G.11"
   - "G.6"
 keywords:
@@ -47,6 +48,6 @@ keywords:
 | Measured work vs. planned work | Expected yield, duration, or resource use helps planning, but cannot prove performed-work resource use. |
 | Typed resources vs. convenient totals | Energy, mass, time, cost, data volume and attention need compatible accounting bases and any conversion required for the proposed comparison. |
 | Boundary accounting vs. local convenience | Resource values need an accounting scope and time basis, together with any holon-delimitation, boundary-crossing or stock relations on which that account depends. |
-| Additivity vs. shared contributions | Disjoint resource contributions can be added; repeated inclusion of the same use, stock portion or contribution requires a justified allocation or deduplication rule. |
+| Additivity vs. shared contributions | Add disjoint contributions where the quantity and accounting rule are additive. Handle overlap separately, since repeated inclusion of the same use, stock portion or contribution requires a justified allocation or deduplication rule. |
 | Efficiency vs. whole reidentification | Apparent free gain may be measurement, changed accounting basis, substitution, or a new whole; B.1.6 cannot decide that by resource wording alone. |
 

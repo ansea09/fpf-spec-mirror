@@ -6,12 +6,12 @@ section_id: "C.32.MWA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:3 — Forces"
-line_start: 84958
-line_end: 84969
+line_start: 84727
+line_end: 84738
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -41,7 +41,7 @@ keywords:
 | --- | --- |
 | **One answer vs several structures** | The decision needs a coherent account, while the useful structures may remain non-isomorphic. |
 | **Actual use and prospective design** | Performed Work has a history. An agreement can already be effective for future work. A proposal needs grounds for the realization or performance on which the receiving decision relies. |
-| **Precision vs readable entry** | Exact kinds and relations prevent false claims; notation-first prose can make the Method unusable to the practitioner who needs it. |
+| **Precision vs readable entry** | Exact kinds and relations prevent false claims; notation unfamiliar to the practitioner can make the Method unusable to the practitioner who needs it. |
 | **Candidate breadth vs proportional effort** | The first source layout is rarely enough; an unlimited candidate search can delay the decision without changing it. |
 | **Local gain vs moved burden** | One structure can improve while another inherits cost, delay, evidence burden, loss of control, or unresolved residual. |
 | **Project choice vs cultural change** | A project can deliberately choose or change an arrangement; distributed generation, transmission, selection, retention, and loss are different claims. |

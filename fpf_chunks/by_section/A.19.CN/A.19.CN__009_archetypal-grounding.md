@@ -6,12 +6,12 @@ section_id: "A.19.CN:8"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__009_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:8 — Archetypal Grounding"
-line_start: 39712
-line_end: 39851
+line_start: 39659
+line_end: 39798
 dependencies:
   - "A.19"
   - "A.6.1"
@@ -39,16 +39,16 @@ keywords:
 
 ### A.19.CN:8 - Archetypal Grounding
 
-On the welding line, we need to distinguish a difference in physical porosity from a difference in grey-level calibration. The comparison below states which measured characteristic must survive normalization.
+On the welding line, we need to distinguish a difference in physical porosity from a difference in grey-level calibration. Which measurements go into a porosity estimate comparable across welds?
 
-> The cases use plain-language normalization descriptions to illustrate the choices. Applying a selected normalization requires its A.19.UNM method and instance references and the backing required by C.16.
+> For coordinate normalization identify the A.19.UNM method and instance and the backing required by C.16. Distinguish the work that produces the estimate to be compared.
 
 #### A.19.CN:8.1 - **Industrial line** — *Weld‑quality CN‑frame* (`AssemblyLine_2026`)
 
 * `cs_basis`: *BeadWidth\[mm] (target 6.0±0.2)*, *Porosity\[ppm] (↓)*, *SeamRate\[1/min] (↑ until limit)*
 * `chart`: reference jig, fixture ID, torch type; `MethodDescription#Weld_MIG_v3`
-* `normalization`: affine rescale on gray‑level calibration → invariant = physical porosity
-* `comparability`: **normalization‑based (UNM)** (calibration tables applied)
+* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. Does the uncertainty still support the decision?
+* `comparability`: compare the recomputed values coordinatewise on the common chart.
 * `aggregation`: a minimum bound only for a declared bottleneck quality model; commutative count addition only for disjoint contributions; time = per-shift histograms
 * **RSG hook.** This frame lets the evaluator compare bead width with its width tolerance and calibrated porosity with its porosity limit for the same seam. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
 
@@ -57,8 +57,8 @@ On the welding line, we need to distinguish a difference in physical porosity fr
 * `cs_basis`: *P50Latency\[ms] (↓)*, *P99Latency\[ms] (↓)*, *Load\[req/s]*
 * `chart`: client vantage, trace sampler v4; `MethodDescription#HTTP_probe_v4`
 * Before comparing a client end-to-end reading with a server processing reading, resolve their Characteristic and observation basis. Both may use ms yet answer different questions. Keep separate coordinates or obtain readings for the same declared characteristic and basis; a unit conversion alone cannot supply that match.
-* `normalization`: convert the start and finish of each request to the calibrated time scale, then subtract to obtain client latency in milliseconds. A common correction of the form `t_corrected = a × t + b` with `a > 0` multiplies each duration by the same factor and preserves their order. For a varying clock rate, recompute the latencies before finding P50 and P99. For example, if recorded times 0, 2 and 3 map to 0, 1 and 3 ms, consecutive durations of 2 and 1 become 1 and 2 ms.
-* `comparability`: **normalization‑based (UNM)** with declared normalization
+* `measurement`: convert the start and finish of each request to the calibrated time scale, then subtract to obtain client latency in milliseconds. A common correction of the form `t_corrected = a × t + b` with `a > 0` multiplies each duration by the same factor and preserves their order. For a varying clock rate, recompute the latencies before finding P50 and P99. For example, if recorded times 0, 2 and 3 map to 0, 1 and 3 ms, consecutive durations of 2 and 1 become 1 and 2 ms.
+* `comparability`: compare the percentiles coordinatewise on the common chart. For the same percentile reported in seconds, use the declared UNM instance to convert seconds to milliseconds.
 * `aggregation`: use a max-of-mins latency fold only when the declared service model justifies it; a WLNK bound needs its own bottleneck model. Neither follows from latency percentiles alone.
 * **RSG hook.** The client-side P99 reading can settle the named service-level condition over its admission window. Apply it to `DeployerRole.Active` only through the applicable role-state rule, for the holder and the service it covers. Establish that the particular assignment is in force at the relevant time and that its state predicate holds. The rule determines any further conditions for the transition.
 
@@ -78,8 +78,8 @@ On the welding line, we need to distinguish a difference in physical porosity fr
     scale: { type: ratio, unit: years }
     polarity: none
 * `chart`: cohort definition; `MethodDescription#TrialProtocol_v5`
-* `normalization`: the named propensity-score case-mix adjustment uses its declared covariates and target population to estimate the specified ΔBP contrast. Preserve the estimand, adjustment assumptions and residual limitations; the adjusted estimate is an output, not an invariant guaranteed by the method name.
-* `comparability`: **normalization‑based (UNM)** (post‑adjustment)
+* `chart` for comparison — estimate the same ΔBP contrast for the same target population under the declared covariates and propensity-score adjustment assumptions. Keep the residual limits visible. Case-mix adjustment needs the observations from which the contrast is estimated.
+* `comparability`: compare supported estimates **coordinatewise** on the common chart. Use UNM only for a declared conversion of individual Coordinates.
 * `aggregation`: recombine subcohorts only under the declared population and weighting model; select the law or supported bound for each named safety outcome under its own justified dependency model.
 * **RSG hook**: evidence-use validation of an admission requires CN-frame acceptance. A named assurance claim uses B.3 and the relation or bounded-use evidence its argument needs; CL may summarize that evidence but supplies no automatic assurance result.
 
@@ -120,7 +120,7 @@ _Relational stub:_
 | **STATE_ASSERTION** | `SA_ID`; `RA_ID`; `STATE_ID`; `CHK_ID`; `WINDOW_FROM`; `WINDOW_TO`; `VERDICT`; `NORMALIZATION_INSTANCE_ID?`; `BRIDGE_USE_CLAIM_REF?` |
 | **WORK** | `WORK_ID`; `PERFORMER_SYSTEM_ID`; `METHOD_ID`; `WINDOW_FROM`; `WINDOW_TO`; result and evidence refs as needed |
 
-The RCS snapshot keeps the characteristic, value, any applicable unit, scale, window, and result identity visible. A StateAssertion separately identifies any normalization instance and any claim that uses a Bridge. An enactment query can therefore ask whether the latest admissible assertion for this assignment has an enactable state and a passing verdict without treating a role label, CN-frame, or Bridge as the acting System.
+The RCS snapshot keeps the characteristic, value, any applicable unit, scale, window, and result identity visible. A StateAssertion separately identifies any normalization instance and any claim that uses a Bridge. For entry, find the assertions the rule requires for this assignment and window. Resolve conflicting reports by that rule. A later report may concern another state. Check the required state, verdict and other entry conditions (A.15.5). To claim performance, establish the acting System and Work (A.13, A.15.1).
 
 ##### A.19.CN:8.4.2 - Assurance CN‑frame — evidence freshness and related local meanings
 

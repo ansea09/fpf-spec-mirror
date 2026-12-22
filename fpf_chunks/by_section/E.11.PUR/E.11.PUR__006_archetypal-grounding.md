@@ -6,12 +6,12 @@ section_id: "E.11.PUR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:5 — Archetypal Grounding"
-line_start: 116186
-line_end: 116265
+line_start: 115941
+line_end: 116020
 dependencies:
   - "A.10"
   - "A.15"
@@ -34,11 +34,11 @@ keywords:
 
 ### E.11.PUR:5 - Archetypal Grounding
 
-#### E.11.PUR:5.1 - Applicable but not recommended
+#### E.11.PUR:5.1 - Separate grounds for assessment, gate and permission
 
 A team considering a high-cost pump test is asked whether its causal model gives it grounds to expect the proposed intervention to work. C.28 can supply that assessment. A separate decision concerns Friday's use of the rig. A.21 can assess the test against an applicable gate profile. Permission to use the rig depends on the governing rule, who is authorized and when the permission is effective. The causal question can arise before anyone has established an actual C.22.PFR Problem.
 
-For advice on the model, recommend C.28 and give its qualified result. For a decision about running the test, even a favourable model assessment and a passed gate are compatible with the operator's permission taking effect on Thursday or only on Monday. Establish the assessment and permission required for the same test and whether each applies by Friday. A standing rule may already authorize the operator without a separate gate. If an authority must decide and can check the test arrangements while the model is being assessed, the inquiries can overlap. If the decision requires the assessment, allow time to act on it.
+For advice on the model, recommend C.28 and give its qualified result. For a decision about running the test, even a favourable model assessment and a passed gate are compatible with the operator's permission taking effect on Thursday or only on Monday. Establish the assessment and permission required for the same test and whether each will apply when the test runs on Friday. A standing rule may already authorize the operator without a separate gate. If an authority must decide and can check the test arrangements while the model is being assessed, the inquiries can overlap. If the decision requires the assessment, allow time to act on it.
 
 For a local, reversible recommendation with no later reliance, the team can explain the fit and its decision in the working conversation. A recommendation to obtain both results gives the team a way to proceed. The decision to run the test depends on the results it actually obtains.
 
@@ -58,7 +58,7 @@ If new operating conditions change the causal-use assumptions or qualification w
 
 ##### E.11.PUR:5.1.2 - No new use is worth recommending
 
-A team considers an optional check that fits its concern and conditions. The most it could save is ten minutes; performing it takes an hour. The present work already meets the needed result, and no obligation requires this check.
+An optional check costs an hour and could save at most ten minutes of the same scarce time. It offers no other gain. The present work already meets the need.
 
 The team establishes applicability, compares the hour with the possible saving, and continues without selecting a new use. It needs neither a recommendation episteme with a fictitious candidate nor a refusal document.
 
@@ -68,7 +68,7 @@ If new information makes that check capable of preventing a consequential loss, 
 
 #### E.11.PUR:5.2 - Unordered complementary uses
 
-A clinical team needs both a terminology repair and an evidence-basis review before revising a protocol. Neither result is a prerequisite for the other in the current context.
+A clinical team needs both terminology repair and evidence review before revising a protocol. Would changing a term alter which studies count? If so, revisit the search or align the scopes before combining results. Here both wordings select the same studies and observations and support the same use of the findings. Neither task needs the other’s result. Both retain their conditions of use in either order.
 
 State an unordered coordination with respect to the two results. Neither is a prerequisite for the other. Available working hours may still determine which pattern can be used first. With a flexible calendar one practitioner can choose either sequence. To schedule the uses concurrently, check that the people, permissions and resources for both are available in the same interval. The local judgement needs no coordination episteme or ordering relation.
 
@@ -80,7 +80,7 @@ A design team's comparison rule requires the exact evaluation coordinates for ca
 
 When the actual spec and its basis meet those receiving conditions, readiness can be supported. A named later reliance that needs addressable closure also requires the current PUA finding.
 
-If an earlier ECS result already meets them under §4.2.1, use it to supply the required spec. A separately commissioned new comparison is due even if the spec answers the technical question. A spec for a different question needs its own grounds.
+If an earlier ECS result already meets them under §4.2.1, use the spec and reconsider the need to put a new ECS use first. A separately commissioned new comparison is due even if the spec answers the technical question. A spec for a different question needs its own grounds.
 
 If the comparison rule no longer requires this content, the dependency fails; if the rule itself is missing, the dependency is unresolved. Neither result changes candidate inspection or supplies Work authorization.
 
@@ -108,7 +108,7 @@ A new rendering of S1 is descriptive; an actual change from S1 to S2 is constitu
 
 #### E.11.PUR:5.6 - A higher recommendation score can reduce useful fit
 
-An assistant ranks candidate pattern uses by historical recommendation acceptance. The familiar `A.21` gate candidate receives a higher score and is recommended first more often for causal-use uncertainty. Recommendation acceptance rises, but wrong-turn returns also rise because the needed `C.28` causal-use result is still absent.
+An assistant ranks candidate pattern uses by historical recommendation acceptance. The familiar `A.21` gate candidate receives a higher score and is recommended first more often for causal-use uncertainty. For the same mix of requests, acceptance rises while extra detours delay the needed `C.28` assessment without compensating benefit.
 
-The score improved while first-result fit and receiving-use value worsened. Keep the historical score as telemetry, apply `E.13` to the substitution, and base the recommendation on current applicability, expected result, any current receiving use, and the other candidates still under consideration. A higher score is not another fit finding.
+The score rose while the time to a useful result worsened. Keep the historical score as telemetry, apply `E.13` to the substitution, and base the recommendation on current applicability, expected result, any current receiving use, and the other candidates still under consideration. A higher score is not another fit finding.
 

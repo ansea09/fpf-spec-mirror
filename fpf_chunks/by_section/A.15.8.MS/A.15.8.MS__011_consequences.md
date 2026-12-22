@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__011_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:9 — Consequences"
-line_start: 35217
-line_end: 35224
+line_start: 35164
+line_end: 35171
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.15.8.MS:9 - Consequences
 
-Declared task coverage and observed performance show what users can obtain from the Method material and where the configuration needs repair. Repairs are smaller because the defeated task row, edition, representation-use claim, relation, constraint, permission, authority, capability input, interaction, or Work result is visible. A useful result may be one supported configuration, several retained candidates, a stated split, or a missing priority or test.
+Declared task coverage and observed performance show what users can obtain from the Method material and where the configuration needs repair. Repairs can be confined to the affected uses when the defeated task row, edition, representation-use claim, relation, constraint, permission, authority, capability input, interaction, or Work result is visible. A useful result may be one supported configuration, several retained candidates, a stated split, or a missing priority or test.
 
 The cost is preserving the distinctions and grounds needed by the named uses. Results, collection and edition facts, publication, participants, relations, observations and criteria may share a sufficient account when its C.2.1 focus and claims remain truthful. Separate them when their uses require it; retain durable accounts only for later reliance.
 

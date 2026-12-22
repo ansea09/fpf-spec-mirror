@@ -6,12 +6,12 @@ section_id: "E.24.PUB:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__013_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:11 — SoTA-Echoing"
-line_start: 130864
-line_end: 130899
+line_start: 130588
+line_end: 130623
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -44,7 +44,7 @@ The practical question is what an audience can obtain for a stated use, and whic
 | --- | --- | --- |
 | Exact publication with fixed E, A, U, X and C | Which expression of this episteme was available to this audience, for this use, through this carrier? | Select it when the provided content or copy matters. Comparing X first makes an expression change visible without inferring a change of E. |
 | Form-mediated availability with a permitted expression X | Is some expression of E conforming to F available through C for A and U? | This is sufficient when the receiving use needs availability in that form. It leaves the particular X open; identify X as well when the question becomes what exactly was provided. |
-| Individual routes, possibly changing over time | Can each intended reader reach E when needed? | Establish one permitted route per reader and required time. A supported failover arrangement can establish continuous coverage. |
+| Individual routes, possibly changing over time | Can each intended reader reach E when needed? | Find permitted routes covering all required readers and times within shared capacity. A supported failover arrangement can establish continuous coverage. |
 | Shared carrier or session | Can the intended group use the required carrier together? | Check the same-carrier and simultaneous-use conditions that the job specifies, including permissions and capacity. |
 | Shared editing | Can the group maintain the agreed version by the deadline? | Check authority to edit, reconciliation and timely visibility of the entries. Synchronized replicas can serve one logical log. |
 | Exact publication with mandatory F as an additional participant | Which exact expression and reusable form were provided? | Record a selected F through form conformance. Making F a fixed participant of every publication requires a separate form selection even when the receiving use needs only the ordinary expression. |

@@ -6,12 +6,12 @@ section_id: "F.16:8"
 section_title: "Worked micro-example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__009_worked-micro-example.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:8 — Worked micro-example"
-line_start: 138056
-line_end: 138113
+line_start: 137783
+line_end: 137840
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,11 +72,11 @@ If a separately recovered F.10 rule maps `Met` to `ClauseStatus=Satisfied` for t
 
 **Variation for teaching how to handle missing observations.** The monthly rule allows 43.2 minutes of downtime. Start with 40 confirmed unavailable minutes. If two more minutes are unclassified and all others are known to be available, at most 42 minutes were lost. The threshold was met. With 44 confirmed unavailable minutes, the result is already `NotMet`.
 
-Now suppose there are 40 confirmed unavailable minutes and four minutes with no observations. All remaining minutes were available. If service was available for at least one full minute of the gap, downtime was at most 43 minutes. If service was unavailable throughout the gap, it was 44. Suppose both outcomes fit the evidence. The evaluator can now ask whether other evidence establishes even one full minute of availability in the gap. That would suffice to establish that the threshold was met.
+With 40 confirmed minutes lost and four unobserved, the rest available, both verdicts may fit. What evidence could settle it? At most 3.2 more minutes can be lost. Establishing 0.8 minutes of availability in the gap would suffice for `Met`, one minute if measured in whole minutes.
 
 **Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
 
-For the author choosing an example, the June total suffices when readers need to apply the monthly rule. Suppose the lesson instead asks them to decide which records support a promise for **each day**. To see what the monthly total leaves open, construct two new histories with the same thirty minutes of downtime in June. In one, thirty minutes of downtime fall on one day. In the other, one minute falls on each of the thirty days. Both histories meet the monthly 99.9% threshold. Each 1,440-minute day permits 1.44 minutes of downtime. Only the second history meets 99.9% every day. This difference explains why the author retained the day in the model. To let readers choose what to retain, give them the actual promise and records before showing the grouping. A sufficient bound on the worst day can also settle that promise.
+**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations use the full allowance per day. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
@@ -94,9 +94,9 @@ To recognize the runbook as a MethodDescription under A.3.2, identify its one ad
 
 **Relations and limits.** State which observations concern which Work. First ask whether the observation and its measurement model directly concern the promised availability characteristic. If they do, use C.16 and A.10 and add no proxy.
 
-If alarm-state intervals instead indicate a distinct unavailable-service characteristic, name both participants and the pattern that defines or tests that relation, with covered modes and blind spots. Use C.16.P to recover the relation and stop at A.6.RCD `missing-governor` when no such rule exists.
+If alarms indicate a distinct characteristic, recover the rule relating the two, its covered modes and blind spots (C.16.P). With no rule, report A.6.RCD `missing-governor` for that inference. What can the direct observations still settle?
 
-If the case uses an indicator, apply E.13 only when that indicator is optimized or drives a target, incentive, gate, release argument, reputation signal, repair, or decision. F.9 is needed only if the exact local meanings of *alarm state* and *unavailable service* are themselves related.
+If the case uses an indicator, apply E.13 only when that indicator is optimized or drives a target, incentive, gate, release argument, reputation signal, repair, or decision. Use F.9 when the claim depends on whether the local meanings of *alarm state* and *unavailable service* correspond.
 
 **Result.** A System performs evaluation Work, enacts the evaluation Method, and applies the declared availability rule to June's in-scope observations. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
 
@@ -104,5 +104,5 @@ Map the result to `ClauseStatus=Satisfied` or `ClauseStatus=Violated` only throu
 
 Create a verdict episteme only if another use needs it. State whether the promise was met, was not met, or cannot yet be judged from the evidence. The approved runbook establishes none of these results or statuses.
 
-**Checks.** Actual subjects; a defining or testing pattern for each relation; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
+**Checks.** Actual subjects; grounds for each decisive relation, including any governing pattern; direct-measurement-before-proxy; evaluation Work, application and result binding; declared result scale; separate EvidenceStatus and ClauseStatus; matching window and population; the indicator’s limit when one is used; and no row-created fact.
 

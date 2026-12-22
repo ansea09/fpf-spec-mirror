@@ -6,12 +6,12 @@ section_id: "A.2.9:5"
 section_title: "Worked Communication Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__008_worked-communication-uses.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:5 — Worked Communication Uses"
-line_start: 9918
-line_end: 10019
+line_start: 9895
+line_end: 9996
 dependencies:
   - "A.10"
   - "A.13"
@@ -47,9 +47,9 @@ keywords:
 
 #### A.2.9:5.1 — Receiving-Use Judgement and Observation Record
 
-When a named receiving use is current, first state who should understand or do what, what evidence would be enough, and the smallest repair or stop. Keep the act of communicating, its wording and medium, observed response, achieved use, later effect, causal contribution, and authority or permission questions distinct.
+When a named receiving use is current, first state who should understand or do what, what evidence would be enough, and what change might suffice or why to stop. Keep the act of communicating, its wording and medium, observed response, achieved use, later effect, causal contribution, and authority or permission questions distinct.
 
-When governance or gating depends on “someone said or did X”, first identify that saying or doing as `SA : U.SpeechAct` through the A.13-qualified performer, grounded communicative history, Method, extent, and containment required by A.15.1. Then, if the gate relies on the exact assignment under which it was performed, establish F.6 separately through the same A.13 assignment. Add a `SpeechActRecord` only to state relied-on claims about the already admitted act, and keep any MethodDescription, optional channel, utterance text, and carriers separate. If the occurrence institutes an obligation, recommendation-as-duty, or prohibition, cite a separately obtaining `U.Commitment`; if it institutes strong permission, cite a `GrantedPermissionRelation@Context`. The act institutes neither effect without an applicable policy or rule and independently satisfied conditions.
+When governance or gating depends on a particular communicative act, first identify it as `SA : U.SpeechAct` through the A.13-qualified performer, grounded communicative history, Method, extent, and containment required by A.15.1. Then, if the gate relies on the exact assignment under which it was performed, establish F.6 separately through the same A.13 assignment. Add a `SpeechActRecord` only to state relied-on claims about the already admitted act, and keep any MethodDescription, optional channel, utterance text, and carriers separate. If the occurrence institutes an obligation, recommendation-as-duty, or prohibition, cite a separately obtaining `U.Commitment`; if it institutes strong permission, cite a `GrantedPermissionRelation@Context`. The act institutes neither effect without an applicable policy or rule and independently satisfied conditions.
 
 **An example with two uses for one note.** An engineer sends an operator a change to the review threshold for a queue that holds up to 25 jobs. Reaching the threshold triggers a request for review. The operator needs to identify the new threshold and the next safe action. The engineer also wants to recover the reason for the change later.
 
@@ -57,7 +57,7 @@ When governance or gating depends on “someone said or did X”, first identify
 
 **When the engineer returns.** Why 20? Requesting review with five places left and requesting it at four fifths of capacity both give 20. For a capacity of 40, the first rule gives 35 and the second 32. Someone who can repeat the old instruction may still have to invent a rule for the new queue.
 
-Look for the decision the engineer used when setting the threshold. A link added later might lead to a calculation that merely fits the value 20. Suppose the engineer recorded the reason when choosing 20. Up to five more jobs could arrive between the request and the start of the review, so the engineer subtracted five from the capacity to reserve those places. To use 35 today, check whether a reserve of five still suffices. If only 20 survives, a fresh calculation can justify a new setting while the earlier reason remains unknown.
+Look for the decision the engineer used when setting the threshold. A link added later might lead to a calculation that merely fits the value 20. Suppose the engineer recorded the reason when choosing 20. Up to five more jobs could arrive between the request and the start of the review, so the engineer subtracted five from the capacity to reserve those places. For capacity 40, check the count when review can actually be requested. If a batch can jump from 34 to 37, a threshold of 35 may leave only three places. Allow for overshoot and subsequent arrivals. If only 20 survives, a fresh calculation can justify a new setting while the earlier reason remains unknown.
 
 To make later recovery possible, give the engineer a way from the threshold entry to the decision behind that change. Try following it from the entry the engineer will actually see.
 

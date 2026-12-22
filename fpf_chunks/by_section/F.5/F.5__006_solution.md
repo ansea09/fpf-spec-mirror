@@ -6,12 +6,12 @@ section_id: "F.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:4 — Solution"
-line_start: 133688
-line_end: 133774
+line_start: 133414
+line_end: 133500
 dependencies:
   - "A.10"
   - "A.15"
@@ -107,12 +107,12 @@ If a later naming use needs the identity of a dated Work occurrence, the Work mu
 
 If the naming record or its user needs precise attribution, identify that assignment, confirm that its holder is the performer and establish the link to this Work under F.6. Failure to establish attribution alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by its A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. When the naming use does not consume a dated Work identity, keep the activity in ordinary wording.
 
-For a U-kind, the Tech designation should be neutral enough that no witness wins by vocabulary alone. If witnesses disagree between `Observation`, `Reading`, and `MeasurementResult`, a Concept-Set row preserves the comparison; the exact shared value and invariants must still pass E.24.UK admission or their direct defining rule before an author uses F.5 to choose a name.
+For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. What subject and invariants would each name preserve? Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
 
 #### F.5:4.3 - Positive Naming Rules
 
 1. **Recover the object first.** State the governed kind or construction of the value—for example, a U-kind, local system-role kind, description episteme, classification judgment, assignment, relation, Method, Work, status, evidence use, slot, lens, or another object.
-2. **Recover the meaning source.** Use the exact E.24.UK or direct admission for a U-kind; A.2 with C.3 for a local system-role kind; F.4 for its description; A.2.7 for relations among kinds; A.3, A.15, G.5, or the exact composition pattern for Method and Work names; and the direct relation for status, evidence, source, clause, publication, assurance, gate, decision, and relation-position names.
+2. **Recover the meaning source.** Use the accepted E.24.UK result for a public U-kind, A.2 with C.3 for a local system-role kind; F.4 for its description; A.2.7 for relations among kinds; A.3, A.15, G.5, or the exact composition pattern for Method and Work names; and the direct relation for status, evidence, source, clause, publication, assurance, gate, decision, and relation-position names.
 3. **Use minimal generality.** The designation's scope is no wider than the admitted invariants.
 4. **Keep interpretation metadata out of the label.** Edition, source, witness, local boundary, reference scheme, and threshold belong in the direct declaration, description, relation, or NameCard.
 5. **Make morphology object-sensitive.** Concrete local system-role kinds use `...SystemRole`; description epistemes use `...SystemRoleKindDescription`; states use state or level wording; slots say `Slot`, `Argument`, `Endpoint`, or another exact position head.

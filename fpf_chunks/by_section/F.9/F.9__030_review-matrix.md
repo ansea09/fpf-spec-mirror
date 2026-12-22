@@ -6,12 +6,12 @@ section_id: "F.9:28"
 section_title: "Review matrix"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__030_review-matrix.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:28 — Review matrix"
-line_start: 135632
-line_end: 135646
+line_start: 135358
+line_end: 135372
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,8 +62,8 @@ A reader can test bridge integrity with eight questions:
 1. Do both endpoint refs resolve exact F.17 `SchemeSenseCell` values from different semantic contexts?
 2. Does the profile say only which semantic relation holds, with its endpoint readings, condition, applicability, truth rule, and stop dependencies?
 3. Is the Bridge claimed only after that fixed predicate is true?
-4. Does each proposed use separately name the action, direction, correspondence rule, tolerated loss, and polarity?
-5. Does the same use have a current descriptive A.10 evidence-provenance path citing independently established direct relations and a local disposition or, when an actual named assurance claim is current, its B.3 `AssuranceResult`?
+4. Are action, direction, rule and tolerated loss clear? Is the claim affirmed, denied or left open on the evidence?
+5. For reliance on a judgement, does that use have a current descriptive A.10 evidence-provenance path citing independently established direct relations and a local disposition or, when an actual named assurance claim is current, its B.3 `AssuranceResult`?
 6. Are semantic suitability, reliance, assurance, and authorization kept distinct?
 7. If someone says the use happened, is the actual Work, assertion, publication, relation, operation application, or other object recovered under its own pattern?
 8. Does any card remain optional packaging rather than the source of relation truth, permission, or occurrence?

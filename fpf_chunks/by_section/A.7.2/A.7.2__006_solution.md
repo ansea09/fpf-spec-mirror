@@ -6,12 +6,12 @@ section_id: "A.7.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.2/A.7.2__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7.2 — FPF Ontology-Premise Reconciliation"
   - "A.7.2:4 — Solution"
-line_start: 28522
-line_end: 28636
+line_start: 28492
+line_end: 28606
 dependencies:
   - "A.10"
   - "A.7.1"
@@ -39,7 +39,7 @@ keywords:
 1. Name the disputed receiving claim or decision. Recover the wording, edition, scope and intended force of each clause. Are they alternatives under consideration, or must they govern the same decision together?
 2. To compare rules, choose a situation in their common scope that the shared background conditions allow. Follow each clause under the same facts and interpretation to what it requires, permits, rules out or leaves open. One admissible case that would require incompatible answers establishes a conflict for joint use over the proposed range. Agreement in one case settles only that case unless the reason for agreement covers the range.
 3. When the question concerns actual applications, recover the result claim or decision, the facts, the clause or premise applied and the practical consequence for each. Recover dated Work and source-use occurrences to the extent the historical claim needs them. Use A.7.CP reasoning-basis occurrences for claims actually used.
-4. Compare the consequences for the same receiving use. One clause can leave a choice open that the other settles. Check whether both can be honored, including any right each would grant. Where differing scopes remove the conflict, explain the split. A decision that both clauses support in one case can be returned for that case even if their consequences differ elsewhere. A conclusion about compatibility across their shared domain needs grounds covering that domain. If the commission asks whether a procedure can honor both rules in operation, consider what the performer can know when each commitment falls due. Among the histories still possible on the information then available, is there a permitted move with a workable continuation in every one? A later observation may allow those continuations to differ. If no move works before an irreversible deadline, identify the incompatible demands on that decision and what earlier information, available action or changed timing could resolve them. The two rules can still be in force.
+4. Compare the consequences for the same receiving use. One clause can leave a choice open that the other settles. Check whether both can be honored, including any right each would grant. Where differing scopes remove the conflict, explain the split. A decision that both clauses support in one case can be returned for that case even if their consequences differ elsewhere. A conclusion about compatibility across their shared domain needs grounds covering that domain. If the commission asks whether a procedure can honor both rules in operation, consider what the performer can know when each commitment falls due. Can the performer choose a permitted move on that information and continue successfully? Apply the same test to every later choice. Histories indistinguishable to the person or system choosing then need a common response, even if an earlier participant could tell them apart. If no move works before an irreversible deadline, identify the incompatible demands on that decision and what earlier information, available action or changed timing could resolve them. The two rules can still be in force.
 5. Compare source content through direct evidence, formal-semantics, domain, scope, and currentness patterns. Do not rank source labels.
 6. Translate candidate distinctions into FPF objects and constructive consequences. Test them against subject evidence and only the `A7CP-*` claims used by the reconciliation work.
 7. When the comparison establishes a defective clause or subject-pattern decision, repair the smallest affected decision set. Follow the changed rule through the disputed case and check its consequences over the range for which compatible use is claimed. Re-evaluate the affected recorded conclusions under the repaired clauses when the receiving decision relies on them. Where the grounds warrant neither correction, use the appropriate `doNotCompose` or `unresolvedEscalation` result under §4.2.
@@ -50,10 +50,10 @@ keywords:
 The result episteme uses exactly one local disposition:
 
 - `reconciledCompatibility` — the repaired clauses support compatible use for the named claim and scope, with checked application results when those results are at issue;
-- `contextSplit` — the apparent incompatibility disappears under the recovered contexts or scopes; each claim retains its separate subject-matter warrant;
+- `contextSplit` — the claims hold separately and the receiving use needs the distinction between their contexts or scopes to avoid a spurious conflict;
 - `doNotCompose` — both may remain current, but their outputs must not be combined for the named use;
 - `unresolvedEscalation` — evidence or decision authority is insufficient, with the blocked use and receiving subject pattern named;
-- `noConflictStop` — the apparent conflict disappears after claim, consequence, or scope recovery.
+- `noConflictStop` — the apparent conflict disappears on recovering the claims, consequences or scopes and no separate treatment is needed.
 
 These are reconciliation-result dispositions, not new U-kinds. Compatible co-use is demonstrated only when warranted. A conflict does not have to end in one winner.
 
@@ -143,7 +143,7 @@ Different use functions are neither automatically comparable nor automatically i
 
 #### A.7.2:4.5 - Stop and reopen
 
-Stop with `noConflictStop` when the shared claim or consequence disappears after recovery. Stop with `contextSplit` or `doNotCompose` when that boundary truthfully protects the use. Stop unresolved only with the missing evidence basis or decision predicate and source and blocked use.
+Use `contextSplit` if the recipient must keep the scopes apart, `noConflictStop` if recovery removes the apparent conflict without that need. Use `doNotCompose` for a combination the applicable rules exclude. For an unresolved decision identify the missing grounds or authority, the source to consult and the use that remains blocked.
 
 Reconsider affected uses when a source or receiving-claim edition changes, needed currentness changes, new domain or formal evidence bears on the same claim, a grounded blocked-overread issue becomes relevant, the consumed FPF decision changes, or later applications of repaired clauses yield incompatible same-scope consequences. Reopen only dependent source-use, application-result and receiving decisions; preserve results whose grounds remain unchanged.
 

@@ -6,12 +6,12 @@ section_id: "E.10.D1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D1/E.10.D1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
   - "E.10.D1:5 — Archetypal Grounding"
-line_start: 113927
-line_end: 113940
+line_start: 113682
+line_end: 113695
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -41,7 +41,7 @@ keywords:
 
 If the source-local meaning were still unclear, the author would apply `F.0.1` first. `F.1`, `F.9`, and `F.0.2` remain closed unless source selection, a cross-local relation, or comparison of several source ontologies becomes a live question.
 
-**Model-use decision.** A change note says, “The controller change stays inside the press-control context.” If the decision asks only whether `PressControlModel-5` applies to `Press-3` within the stated claim scope, the engineer states that `ModelApplicabilityRelation` and stops.
+**Model-use decision.** A note says, “The controller change stays inside the press-control context.” Does `PressControlModel-5` still apply to `Press-3`? Compare the changed configuration and intended use with the model’s applicability conditions. A change beyond a required operating limit defeats applicability. When the changed setting is unknown and could straddle the limit, leave the decision open. State the supported `ModelApplicabilityRelation` where the conditions hold.
 
 If release review depends jointly on model applicability, actual assigned-Work use, fixed-content coherence, applied constraints, and one selection-use frame, the engineer selects their A.1.1 `BoundedModelUseStructure`. The word *context* does not decide between those branches.
 

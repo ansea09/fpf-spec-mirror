@@ -6,12 +6,12 @@ section_id: "C.2.P:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__011_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:9 — Consequences"
-line_start: 56121
-line_end: 56142
+line_start: 56059
+line_end: 56080
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,11 +66,11 @@ keywords:
 For each repair:
 
 1. start from the sentence's function and practical consequence, not from a word list;
-2. preserve any E.10 cue or routing result and recover only the one still-hidden episteme, publication, carrier, source-to-use, or use-disposition distinction;
+2. preserve any E.10 cue or routing result and recover the distinctions still needed under §0,
 3. use the direct pattern as soon as it is known;
 4. choose direct repair before a compact row, and a compact row before a full check;
 5. keep the final sentence readable to a cold practitioner and state what action or non-use remains;
-6. reopen only when a material field or use changes.
+6. use §4.6 for completion and reopening, including a surviving earlier reading.
 
 Do not perform global lexical replacement. Do not treat every FPF pattern edit as a full epistemic-restoration case. Do not retain a compatibility field whose only function is to remember a previous internal schema.
 

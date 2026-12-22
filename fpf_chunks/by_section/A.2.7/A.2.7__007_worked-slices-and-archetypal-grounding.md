@@ -6,12 +6,12 @@ section_id: "A.2.7:5"
 section_title: "Worked Slices and Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__007_worked-slices-and-archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:5 — Worked Slices and Archetypal Grounding"
-line_start: 8757
-line_end: 8889
+line_start: 8736
+line_end: 8868
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -157,7 +157,7 @@ The lab proposes:
 RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole
 ```
 
-The proposal is not a premise for classifying Vasya or any other system. Under the aligned `KindSignature` editions and effective reference-scheme edition, direct robotics-engineering features are evaluated against both kinds. Only if every defined true `RoboticsEngineerSystemRole` judgment implies a true `EngineerSystemRole` judgment may C.3.1 establish the relation.
+Under the aligned `KindSignature` editions and effective reference-scheme edition, does qualifying as a robotics engineer require every engineering qualification? If so the criteria establish inclusion. For inclusion limited to a closed finite roster the lab can also check that roster exhaustively. Classify Vasya and the other candidates independently of the proposed edge.
 
 A known robotics-engineer `true` with engineer `false` refutes the relation. A missing broader dependency can leave an individual judgment `unknown`. It leaves the proposed order unresolved when that gap could conceal a counterexample and the aligned criteria do not already establish inclusion. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
 

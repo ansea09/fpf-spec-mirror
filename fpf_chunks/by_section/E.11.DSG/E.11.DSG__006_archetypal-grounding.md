@@ -6,12 +6,12 @@ section_id: "E.11.DSG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:5 — Archetypal Grounding"
-line_start: 117026
-line_end: 117072
+line_start: 116781
+line_end: 116827
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -37,15 +37,15 @@ keywords:
 
 #### E.11.DSG:5.1 - Organization change and continuing operation
 
-A manager asks how to reorganize a service while daily operation continues. Name the proposed change and who can keep accepting today's orders during each transfer of responsibility. If the sole authorized dispatcher has two incompatible mandatory duties at the same time, the proposed staffing cannot keep both covered. To promise continuity, change the timing or establish who else can take a duty. If the handovers and staffing cover the interval, the manager has a sufficient arrangement. A joint use on this project establishes no dependency between the two DPFs.
+Who can keep taking orders throughout a reorganization? If the sole authorized dispatcher has two simultaneous, incompatible duties, change their timing or arrange qualified cover. A roster settles coverage if it establishes who is qualified, authorised and free for each duty throughout. At each handover check the incoming dispatcher’s authority, access to outstanding orders and ability to take new ones. A project’s use of two DPFs creates no dependency between them.
 
 If the decision is safety-critical or legally constrained, add the exact source date, jurisdiction or applicability, authority boundary, warning, and reopen condition because those values change the answer and action. The simple and expanded answers use the same distinctions; they carry different justified detail.
 
 #### E.11.DSG:5.2 - External suppliers and a translated Reference
 
-A Reference may combine results from narrative, language-practice and pedagogical DPFs for one lesson-planning question. It labels each as a constituent or an external supplier according to the actual field architecture; their co-use alone creates no Suite.
+A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. Use the narrative account to locate the switch, the language account to identify a cue and the teaching account to find out whether learners notice the switch without a hint and can repair the attribution. Adding names throughout can clear up the reading even if they missed the switch. Identify the suppliers as constituents or external sources from the field architecture.
 
-Explain how the selected resources together provide what the lesson planner needs. Keep that sufficient combination when the order asks for one that works. If the planner needs to omit resources, test the proposed omissions, using the criterion in §4.4 for a claim about every proper subset. Retain the alternatives still available.
+For one working combination, establish that these contributions together suffice. If the planner needs to omit resources, test the proposed omissions, using the criterion in §4.4 for a claim about every proper subset. Retain the alternatives still available.
 
 A Spanish translation of an English Reference is a derivative episteme when its effective scheme changes. It remains in the same Reference product only while it uses the same reader and use, access rule, warning rule, later-review rule, and retirement rule. A separately established maintenance relation changes product identity only when the identity rule says so. A different Spanish use or current state may select another Reference product even when its title and cited DPFs remain recognizable.
 

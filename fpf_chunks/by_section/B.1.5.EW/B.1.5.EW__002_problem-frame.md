@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:1 — Problem frame"
-line_start: 45603
-line_end: 45612
+line_start: 45557
+line_end: 45566
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ Use this pattern when you need to understand, perform, teach, divide or change a
 
 Start from the work the recipient needs to explain, carry out or change. If the question starts from an action, ask what encompassing work is being done through it and how. If it starts from a delivery, an ongoing service or a shared performance, work back to the actions that constitute it and to the contributions it receives from elsewhere.
 
-Show how the action and its constituents perform the encompassing work and what, if anything, needs to change in the action or its organization. A short demonstration can supply this result. A retained diagram or record is useful only when someone needs it later.
+To locate the change, identify what the whole needs from the action, what the participants can do together and what they actually do (§§4.2–4.5). Keep an account of the connection when someone must use it again.
 
 Reuse understood connections. Stop where further detail would leave performance, learning, division of work and correction unchanged. Use B.1.5 to decide whether several Methods form one composite Method and C.32.MWA to synthesize several structures into a practice architecture.
 

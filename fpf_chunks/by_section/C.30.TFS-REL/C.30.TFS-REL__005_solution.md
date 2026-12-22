@@ -6,12 +6,12 @@ section_id: "C.30.TFS-REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.TFS-REL/C.30.TFS-REL__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
   - "C.30.TFS-REL:4 — Solution"
-line_start: 80289
-line_end: 80541
+line_start: 80083
+line_end: 80324
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,14 +55,16 @@ keywords:
 
 C.30.TFS-REL is the C.30 entry record to E.18 and E.18.NET when an actual architecture relation, bounded architecture claim, selected architecture-relevant structure, architecture structural view, or conditional architecture description uses one selected `TransformationFlowStructure`, one selected `TransformationFlowStructureNetwork`, or a current path, crossing, or flow valuation.
 
+**Which part of a flow matters to this design?** Work back from the effect to the recipient who needs it. Which results must reach that recipient? Which conditions must hold together? Identify the participants in each joint condition and where it applies. For a transfer, trace the production, passage and use of the result. Which alternative sources and paths remain available under the proposed change? Follow the surviving connections forward to check the combined effect. A feasible path can establish possibility. For a required outcome, account for the choices or failures the design must tolerate.
+
 It supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
 
 ```text
 ArchitectureTransformationFlowStructureRelation minimum:
-  architectureLocusRef: exactly one actual ArchitectureRelation,
+  architectureLocusRef: one principal architecture subject for this use, an actual ArchitectureRelation,
     selected architecture U.Structure, description/view episteme,
     or bounded ArchitectureClaim used by this question
-  flowLocusRef: exactly one E.18 TFS, E.18.NET network,
+  flowLocusRef: one principal flow subject for this use, an E.18 TFS, E.18.NET network,
     unfolding, member-local path/slice/crossing, or valuation
   requiredOrDesiredEffectClaimRefs?: claim content only
   actualTransformations?: only with complete A.3.4 basis
@@ -72,7 +74,7 @@ ArchitectureTransformationFlowStructureRelation minimum:
   nonAdmissibleUse?:
 ```
 
-At least one architecture-side field and at least one E.18 or E.18.NET field must be named by value. Network branch fields obey `C.30.TFS-REL:4.4a`; other optional trace fields follow the ordinary minimum in section 1. The explanatory `nonAdmissibleUse` guard follows the ordinary minimum in section 1 and needs no absence entry unless a concrete receiving use requires that distinction.
+Name both subjects by value. Keep all supporting references for the pairing, including the relations and participants of an inter-holon use. Make a separate pairing for another question that needs a different branch. Network branch fields obey `C.30.TFS-REL:4.4a`; other optional trace fields follow the ordinary minimum in section 1. The explanatory `nonAdmissibleUse` guard follows the ordinary minimum in section 1 and needs no absence entry unless a concrete receiving use requires that distinction.
 
 #### C.30.TFS-REL:4.1 - Use trigger
 
@@ -201,11 +203,13 @@ If a reference depends on another holon or architecture relation, add it only wh
 
 The branches are mutually exclusive. When `transformationFlowStructureNetworkRef` is absent, `networkCrossFlowRelationRowRefs[]` and all network branch fields are absent. A network ref without one complete branch is not ready for architecture use.
 
-When the record also names a path, slice, crossing, valuation, required effect, or actual transformation, bind it to the member TFS that owns the value and to the local positions, participants, or bindings that identify that value. When it names a network-aware unfolding, the E.18.3 substrate branch must name the same network and preserve its admitted position mappings, while `selectedCGUSRef` continues to name the separate A.22-selected CGUS. The network ref does not lift member-local values into network-global state.
+When the record also names a member’s path, slice, crossing, valuation, required effect or actual transformation, bind it to the member TFS that owns the value and to the local positions, participants, or bindings that identify that value. When it names a network-aware unfolding, the E.18.3 substrate branch must name the same network and preserve its admitted position mappings, while `selectedCGUSRef` continues to name the separate A.22-selected CGUS. The network ref does not lift member-local values into network-global state.
 
 Use `networkCrossFlowRelationRowRefs[]` only for E.18.NET-owned composite locators. Each locator's current containing record must describe the same selected network, and the direct occurrence plus complete ordered endpoint-binding identity must resolve exactly one nested row. Zero matches, several matches, or a record for a different network stop this architecture use. The locator identifies the row; it neither creates the relation occurrence nor changes its direct governor.
 
 For every maintainability, capability, responsibility, production, safety, or other architecture-characteristic claim made or used by this record, name the holon, actual architecture relation, selected structure, description/view episteme, bounded claim, or other bearer governed by C.30 or the characteristic's direct owner. A network may have selected structural facts—members, relations, recursion, or exposed positions—but those facts do not make an unnamed network the bearer of holon characteristics, agency, Work, production, required effects, or actual transformations.
+
+For an effect required of a whole, identify that whole and trace the contributions from all the member flows it needs. For a transfer recover what passes, who produces it and how it is used. For a joint condition, such as release of a product on qualified equipment, name all participants and their positions. Check whether all can meet the condition together (E.18.NET §4). A member’s output can meet its own specification and arrive too late to contribute.
 
 A network diagram, member graph, mathematical description, publication, or `TransformationFlowStructureNetworkRecord` may supply facts or claims used in the account. Its form alone establishes neither an architecture relation nor the applicable branch. Keep its identity distinct from the network and any architecture relation, and qualify its representation, description or publication use under the applicable pattern.
 
@@ -221,22 +225,7 @@ A detached account carries Q's disposition, H, N, basis and usable return; the b
 
 #### C.30.TFS-REL:4.5 - Worked slices
 
-**Functional architecture with a transformation-flow relation being claimed.** A team says, "The functional architecture is this flow diagram." The repair is:
-
-```text
-functionalStructureViewRef: view episteme about required effects and dependencies
-functionalBehaviorClaimRefs?: required-effect claim `authorize payment`
-requiredOrDesiredEffectClaimRefs?: required-effect claim `authorize payment`
-selectedTransformationFlowStructureRefs: selected payment-authorization TFS
-transformationFlowStructureViewRef: description/view episteme about the selected E.18 structure, path, crossing, or flow valuation
-transformationFlowStructureRef: TransformationFlowStructure@PaymentAuthorization
-selectedPathOrSliceRefs: path slices used for the architecture claim
-correspondenceClaimOrRelationRefs: bounded claim that the required effect corresponds to the flow path
-stopOrReturnCondition: stop at the bounded correspondence claim; open actual transformation, Work, evidence, gate, or decision use only through its direct predicate
-nonAdmissibleUse?: flow diagram as functional architecture itself
-```
-
-This required-effect account asserts no actual transformation.
+**Functional architecture and a flow diagram.** To check whether the required effect *authorize payment* depends on the path drawn, first recover the functional structure view. What conditions does that view put on the effect? Which flow, if any, does the diagram show providing it under those conditions? Could another path do so? Compare the views and state the warranted correspondence. To find which branch actually supplied an authorization, follow the issued decision back to its source below.
 
 For the filled record below, suppose the current checkout configuration and its verified connections independently establish the cited CheckoutService architecture relation. With only the proposed diagram, retain the bounded architecture claim and omit the occurrence. For the designer’s question, identify the effect the path is meant to support and which dependency the drawing preserves. An operator asking how a particular request was authorized needs evidence of the decision actually returned. The route matters to that question to the extent that it distinguishes the answer.
 
@@ -276,11 +265,11 @@ The account names the plant architecture locus, selected E.18 path or crossing, 
 
 **Neural-network dataflow change.** Source labels such as attention block, SSM block, convolution block, memory mechanism, cache mechanism, and MoE expert-selection go through `C.30.STRAT` unless the changed value is already recovered. C.30.TFS-REL applies only when the changed structure kind and transformation-flow relation are named. A benchmark, ablation, or pruning result may bear on a non-architecture claim named by value, but it does not make the flow relation an architecture decision, actual transformation, or evidence sufficiency by itself.
 
-**Extracted relation graph.** In a generated graph distinguish an import present in a source edition, a call permitted in a configuration and a call actually observed. An allowed path with jointly compatible conditions establishes a possible route in the model. A response marked `authorized` could have come from a cached decision or an invoked payment service. Matching send and receive records can establish contact with the handler. To identify the source of the issued response, establish which decision the responding branch used. A background refresh can contact the service while the caller receives the cached decision. One response known to have used the cached decision refutes the claim that every response used a fresh decision from the service. To refute the claim that every request contacted the service, establish a completed request with no such contact. A feasible path that completes without contacting the service can refute a claim that the architecture requires contact, while leaving the history of particular requests open. To conclude that no bypass exists, account for the permitted alternatives, including any paths outside the extraction. Retain the edition, extraction locus and relation semantics needed to repeat that judgement. If a generator supplied both branches and an analyst verified which decision Q used, the analyst established which branch supplied Q’s response. Any other calls made while handling Q remain a separate question. To credit the analyst with discovering the bypass, recover how they identified it and what the generator had already supplied.
+**Which branch supplied the authorization?** In a generated graph distinguish an import present in a source edition, a call permitted in a configuration and a call actually observed. An allowed path with jointly compatible conditions establishes a possible route in the model. A response marked `authorized` could have come from a cached decision or an invoked payment service. Matching send and receive records can establish contact with the handler. To identify the source of the issued response, establish which decision the responding branch used. A background refresh can contact the service while the caller receives the cached decision. One response shown to have relied only on a decision made before the request refutes the claim that every response used a service decision made for that request. To refute the claim that every request contacted the service, establish a completed request with no such contact. A feasible path that completes without contacting the service can refute a claim that the architecture requires contact, while leaving the history of particular requests open. To conclude that no bypass exists, account for the permitted alternatives, including any paths outside the extraction. Retain the edition, extraction locus and relation semantics needed to repeat that judgement. If a generator supplied both branches and an analyst traced the issued decision for Q to one of them, the analyst established which branch supplied Q’s response. Any other calls made while handling Q remain a separate question. To credit the analyst with discovering the bypass, recover how they identified it and what the generator had already supplied.
 
 #### C.30.TFS-REL:4.6 - Lowering and currentness conditions
 
-Lower, narrow, or reopen the relation at the smallest changed locus when:
+Start at the changed premise, such as a flow relation or the edition of the source from which the flow was generated. Follow its effect through every dependent branch and join, including connections across members (E.18 §5.13 and E.18.NET). Reopen the uses whose grounds could change. Return when any of the following changes affects that use.
 
 - E.18 one-TFS structure, path, crossing, or flow-valuation semantics change;
 - E.18.NET network identity, direct membership, exposed positions, cross-member relations, or nested-row locator resolution changes;
@@ -292,7 +281,7 @@ Lower, narrow, or reopen the relation at the smallest changed locus when:
 - a non-flow claim is being made and requires the direct governing pattern identified in `C.30.TFS-REL:4.3` rather than this architecture-to-flow record;
 - C.29, C.16, C.28, A.10, G.6, B.3, A.20, A.21, A.15.1, A.15, C.30, C.30.AD, C.30.ASV, A.6.F, C.30.STRAT, E.18, or E.18.NET changes the governing boundary used by the relation.
 
-Admissible repair results are the following alternatives:
+Where such a change matters, choose the repair that restores the intended use or limits it to what still holds.
 
 - update the affected TFS or network reference, network branch, or row locator;
 - add or change correspondence or the hidden relation-structure return condition;

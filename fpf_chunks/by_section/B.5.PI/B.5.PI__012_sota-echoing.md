@@ -6,12 +6,12 @@ section_id: "B.5.PI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:11 — SoTA-Echoing"
-line_start: 54338
-line_end: 54355
+line_start: 54276
+line_end: 54293
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.PI:11 - SoTA-Echoing
 
-The practice question is how ordinary work becomes open to useful inquiry before its performer recognizes a problem. The synthesis combines problem detection, questioning of assumptions and examination of successful work.
+Before anyone reports a problem, look at a successful outcome. Was an adjustment needed? If so, recover what it supplied and why it mattered. Where would that contribution be missing or insufficient next time? Use the difference to question an assumption of the current method (§§4.1–4.3).
 
 **Interpretation, not only signal strength.** Klein, Pliske, Crandall and Woods, [Problem detection](https://doi.org/10.1007/s10111-004-0166-y) (2005), is a historical account of how context and interpretation affect recognition. It motivates comparing accounts and revisiting explanations in §§4.2–4.3.
 

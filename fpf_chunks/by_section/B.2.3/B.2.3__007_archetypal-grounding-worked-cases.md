@@ -6,12 +6,12 @@ section_id: "B.2.3:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__007_archetypal-grounding-worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47398
-line_end: 47473
+line_start: 47336
+line_end: 47411
 dependencies:
   - "A.1"
   - "A.10"
@@ -96,9 +96,9 @@ Systems use and cite the doctrine, use it in training, and let its claims guide 
 
 A family of models can remain a toolbox. To propose one theory, identify the claims they support together, what they concern and how to interpret them across the models. Apply :4.1. Assess empirical grounding and explanatory or predictive uses separately.
 
-For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
+For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset without changing submissions. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
 
-Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other its filter sees one common input, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, a fixed rule sees identical inputs, including all indirect clues and state, so it must pass or withhold all three. Both models supported exactly the same list of possible selections before the change.
 
 To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 

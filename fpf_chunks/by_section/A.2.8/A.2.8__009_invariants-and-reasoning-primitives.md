@@ -6,12 +6,12 @@ section_id: "A.2.8:6"
 section_title: "Invariants and Reasoning Primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__009_invariants-and-reasoning-primitives.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:6 — Invariants and Reasoning Primitives"
-line_start: 9219
-line_end: 9246
+line_start: 9198
+line_end: 9225
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -46,7 +46,7 @@ keywords:
 3. Generic normative content, individual relation, and describing assertion remain separate.
 4. The direct predicate includes an applicable constitutive rule and the actual basis that rule requires.
 5. Modality, scope, validity, and referents are explicit.
-6. Missing evidence makes reliance unresolved; it does not invent or negate the relation.
+6. Missing evidence leaves open only claims that still depend on it.
 7. Assignment turnover does not transfer a duty automatically.
 8. Responsibility, permission, authority, access, Work, result, and compliance remain separately governed.
 9. Compatible record correction does not decide world-side continuity.

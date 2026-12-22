@@ -6,12 +6,12 @@ section_id: "A.8:4.1"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.8/A.8__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.8 — Universal Core Principle: Test a U-Kind Across Domains"
   - "A.8:4.1 — Common Anti-Patterns and How to Avoid Them"
-line_start: 29066
-line_end: 29074
+line_start: 29036
+line_end: 29044
 dependencies:
   - "A.11"
   - "C.3"
@@ -30,8 +30,8 @@ keywords:
 
 | Anti-pattern | Why it fails | Correct action |
 |---|---|---|
-| Same-word admission | A term is admitted because many domains use the same word. | Require three domain-family projection records that show the same abstract contribution. |
-| Prestige admission | A famous source or standard is treated as universal-core evidence by itself. | Record how the candidate is used in multiple domain families and state difference and loss. |
+| Same-word admission | A term is admitted because many domains use the same word. | Require distinct tests of the same contribution across at least three foundationally different families. |
+| Prestige admission | A famous source or standard is treated as universal-core evidence by itself. | Apply CC-A8-3–5. State the local grounds for each use and what is lost on transfer. |
 | Local success as kernel status | A local pattern works well and is therefore promoted to universal primitive. | Try dependent value, Concept-Set row, C.3 `U.Kind`, or direct subject-pattern value first. |
 | False demotion by vocabulary mismatch | A universal candidate is rejected because domains use different names. | Compare abstract contribution, not spelling. After the ontic test, use F.18 for naming and F.9 only for a remaining cross-local semantic-correspondence claim. |
 

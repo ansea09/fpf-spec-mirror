@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:5"
 section_title: "Archetypal Grounding - SSFD Workplace Projects"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__007_archetypal-grounding-ssfd-workplace-projects.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:5 — Archetypal Grounding - SSFD Workplace Projects"
-line_start: 11676
-line_end: 11701
+line_start: 11653
+line_end: 11678
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -45,5 +45,5 @@ The useful A.3.1.WT result is therefore not “SSFD works”. It is a set of rep
 
 The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference169---choose-the-method-development-result-needed-for-release-ec-417) supplies the receiving problem, alternatives, calculations and the distinct limits used below.
 
-The three EC-417 records document retrieval, tailoring and selection support. They can serve as a baseline for those tasks. A later trial report must identify the release that actually took place and which method the team followed.
+The three EC-417 records document retrieval, tailoring and selection support. They can serve as a baseline for those tasks. A later trial report must identify the Work performed, the method followed and where the team stopped, even if nothing was released.
 

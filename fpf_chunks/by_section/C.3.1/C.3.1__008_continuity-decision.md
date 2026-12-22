@@ -6,12 +6,12 @@ section_id: "C.3.1:6"
 section_title: "Continuity Decision"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__008_continuity-decision.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:6 — Continuity Decision"
-line_start: 59076
-line_end: 59093
+line_start: 59014
+line_end: 59031
 dependencies:
   - "A.1"
   - "A.11"
@@ -48,13 +48,13 @@ Compare the old and proposed declarations in this order:
 
 | Question | Continuity consequence |
 | --- | --- |
-| What candidate domain and operative membership condition did the old kind use? | Write at least one intended member and one relevant non-member or boundary case that exposes the discriminator. |
+| What candidate domain and operative membership condition did the old kind use? | Use an intended member and a relevant boundary or non-member where available to expose the distinction. |
 | What criterion, domain, assumption, dependency, or interpretation changed? | Separate a wording, unit, source, or scheme change from a changed membership law. |
-| Under an explicit alignment, do the old and new conditions classify the boundary probes alike for the receiving typed use, and does the operative discriminator keep the same meaning? | If yes, the same kind may continue; cite the actual declaration edition in each judgment. If no, identify another kind. |
+| Under an explicit alignment, do the full domain and operative distinction continue under the identity rule? | If both continue, retain the kind. A changed membership distinction requires another kind. Matching probes alone cannot establish continuity. If the alignment is missing, leave the comparison open. Cite the actual declaration in each judgement. |
 | Did only the practice, source, team, or publication locality change? | Run the same comparison. Locality alone supplies no result and no `KindBridge`. |
 | Are two distinct kinds now being related? | State an obtaining `U.SubkindOf` fact when its criterion or closed-domain branch passes. Use C.3.3 only for a separately justified directional correspondence. |
 
-**Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; new judgments cite edition 3.
+**Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; cite the declaration used. A new rendering alone would leave the declaration episteme unchanged (C.2.1).
 
 **Changing the criterion or the candidate?** Suppose a pump now qualifies when the register lists it as `CoolingPump`. With complete registration data, a working cooling pump known to be unlisted fails this new criterion. Now suppose we classify the rows themselves by label. Asking whether the physical pump is such a row returns `not-applicable`. Neither change preserves the original kind.
 

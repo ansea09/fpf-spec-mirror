@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__007_archetypal-grounding-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:5 — Archetypal Grounding — informative"
-line_start: 42344
-line_end: 42400
+line_start: 42296
+line_end: 42354
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -42,7 +42,9 @@ keywords:
 
 **Which candidates does the rule tell you to retain?** Start with the intended use. Retaining every nondominated candidate, choosing one and forming a portfolio can call for different comparisons of the same candidates. Use `CriteriaSlot` and the applicable policy to identify the pairs needed and what to do if evidence is missing.
 
-For each required pair, check what `CompareEligibility` returned and which relations `Compare` established. A finding of incomparability can support keeping both members. If a required pair lacks a comparison because `CompareEligibility` returned `abstain`, stop on this basis. Using a later comparison requires a new basis. For `degrade`, check which reduced use the policy specifies, which candidates remain and whether all comparisons needed for them are covered. If the policy leaves a choice between several reductions, establish who can settle it. Include that choice in the declared criteria or policy for the proposed selection.
+For each required pair recover the eligibility result and the relations established. An abstention by `CompareEligibility` leaves the required comparison missing. Stop on this basis. A later comparison needs a new basis. For `degrade` apply the permitted restriction, even where the candidate set stays the same. Resolve any choice between restrictions with the responsible party and bind it in the criteria or policy.
+
+In §5.2 the policy excludes C for lack of an attestation. Empty outputs for the pairs involving C could never establish its inferiority. In §5.3, actual dominance results justify both exclusions. Compare the different grounds under §4.2.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:7 — Conformance Checklist"
-line_start: 96209
-line_end: 96225
+line_start: 95991
+line_end: 96007
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -27,7 +27,7 @@ keywords:
 A conforming characterization or companion account:
 
 1. **MUST** identify the subject and configuration, receiving use, horizon and scenarios, together with any time stance or evidence window required to interpret or rely on the selected readings.
-2. **MUST** select each characteristic by an explicit way it can change the current inquiry or a protected condition.
+2. **MUST** identify the requirement for each characteristic or show what it can change in the inquiry, alone or with others.
 3. **MUST** state the bearer, meaning, Scale or levels, Unit when applicable, and polarity for every relied-on characteristic. Include any time stance or evidence window required by its value, support or measurement claim.
 4. **MUST** distinguish current, intended or exploratory, protected, and unknown readings.
 5. **MUST** keep result, resource, affected-System or distributional, and explicitly protected coordinate families visible when finite comparison is current.

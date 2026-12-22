@@ -6,12 +6,12 @@ section_id: "C.32.LCA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:7 — Conformance Checklist"
-line_start: 82891
-line_end: 82905
+line_start: 82658
+line_end: 82672
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -33,6 +33,6 @@ keywords:
 - [ ] The timing calculation includes work, waiting, communication and access to resources up to the last useful action. When authority depends on an event, the performer can tell in time whether the action is permitted.
 - [ ] Initial conditions and continuation are jointly possible; component claims are not silently promoted to whole guarantees.
 - [ ] A learned contribution is qualified for its function and its changed use is followed through the arrangement.
-- [ ] The comparison preserves the same demand and includes transition and displaced burden.
+- [ ] Compare on the same demand or distinguish the changed commitment as a separate alternative. Include transition costs and burdens moved elsewhere.
 - [ ] The result distinguishes a proposal, a conditional derivation and evidence of actual operation, and names its relevant return condition.
 

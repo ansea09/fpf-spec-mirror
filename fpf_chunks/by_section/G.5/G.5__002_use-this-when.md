@@ -6,12 +6,12 @@ section_id: "G.5:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:0 — Use this when"
-line_start: 143728
-line_end: 143837
+line_start: 143459
+line_end: 143570
 dependencies:
   - "C.11"
   - "C.18"
@@ -55,11 +55,11 @@ keywords:
 ---
 
 ### G.5:0 - Use this when
-Use `G.5` to declare a selector-facing result when several already identified candidates remain available for downstream choice, or when several already identified members are all included for one named use. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. The declared result states the outcome kind, members or keyed member entries, ordering status, named use when applicable, and basis pins. It does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
+Use `G.5` to declare a selector-facing result when several already identified candidates remain available for downstream choice, or when several already identified members are all included for one named use. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. The declared result states the outcome kind, members or keyed member entries, ordering status, named use when applicable, basis pins and next use. It does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
 
 Use `Shortlist` or `RankedShortlist` for alternatives retained for later choice. Use `JointUseSet` only when every named member is included for one bounded use. This joint-use branch consumes exact member identities under their own rules; it does not require `MethodRef`, a method-family registry row, or Method classification for framework editions or other non-Method values.
 
-When an earlier choice or another current inclusion basis has fixed the members, use `G.5-6 DeclareSetResult`. Supply their exact refs, named use, inclusion conditions, ordering and sufficient basis pins. Declaring the set neither registers method families nor runs `G.5-3 Select`. For a `JointUseSet` over non-Method members, it is the required branch (CC-G5.46).
+When an earlier choice or another current inclusion basis has fixed the members, use `G.5-6 DeclareSetResult`. Supply their exact refs, named use for `JointUseSet`, inclusion or selection conditions, ordering, next use and sufficient basis pins. Declaring the set neither registers method families nor runs `G.5-3 Select`. For a `JointUseSet` over non-Method members, it is the required branch (CC-G5.46).
 
 For ordinary method-family dispatch, open `G.5` when two or more already admitted Methods are live under grounded selector rows for the same declared task and the current question is the selector-facing set result: which candidates remain admissible, whether the admitted comparison orders them, and whether the result must be a shortlist, narrowed handoff, abstention, or escalation. If the live question is still one local choice among available options, first constitute the exact C.11 choice assertion under its predicate. Reuse existing grounded method-family rows. Create a new reusable row only when the grouping itself must recur, carry family-level policy, be versioned, or be published. Use the crossing, evidence/reliance, assurance, stable public identity and publication branches when their conditions apply.
 
@@ -80,7 +80,7 @@ For Method dispatch, resolve each exact A.3.1 Method and the row's independent g
 - one registry that keeps rival method families distinguishable and dispatchable
 - one selector result form that uses the closed `SelectorOutcomeKind` rules in §4.4b and the closed `SetResultFamily` set when the result is set-shaped
 - a trace with basis pins that DRR and SCR records can address, making the selection rationale recoverable
-- one declared selector outcome with its kind, applicable public label, ordering and basis pins. Give the members or keyed entries for a set, the named use for joint inclusion, the content of a handoff, or the condition for abstention or escalation.
+- one declared selector outcome with its kind, applicable public label, ordering, next use and basis pins. Give the members or keyed entries for a set, the named use for joint inclusion, the content of a handoff, or the condition for abstention or escalation.
 
 Registry and dispatch remain the primary concern. A set declaration can communicate their outcome or identify already established members for downstream use. The declaration neither registers families nor dispatches them.
 
@@ -95,16 +95,16 @@ Registry and dispatch remain the primary concern. A set declaration can communic
 
 #### G.5:0.4 - First output
 
-State one `SelectorOutcome` under §4.4b: its kind, applicable members or keyed entries, ordering, named use and inclusion conditions where required, handoff or blocking content, and sufficient basis pins. Use the quick card in §4.4c. For an ordinary result over grounded rows, direct refs to the grouping, eligibility and comparison basis plus the S3 audit refs suffice; the same compact record can carry them.
+State the outcome and next use under §4.4b. Use the quick card in §4.4c. When declaring an established set, identify the members and what settles their inclusion and ordering. If selecting, carry the actual inputs and audit basis of S3 (§4.2).
 
 A prior C.11 choice, C.19 pool-policy result, C.24 next action or another governed inclusion basis can supply the inputs. G.5 states the resulting membership or handoff. Exact framework editions retain their own identities and use `G.5-6 DeclareSetResult`; E.4.PFR governs their dependency or compatibility claims. Add a stable public identity only when needed. For audience availability, use E.17's source-backed face and E.24.PUB's publication conditions through S5.
 
 #### G.5:0.5 - Minimum ordinary slice and bounded non-use
 
-**Situation.** A maintenance planner asks which vibration-review methods meet the task conditions. To answer, test the candidates against the conditions. A preference between the survivors would need an additional ground. In this project the pump-maintenance team has two already admitted A.3.1 Methods, `ThresholdTrendReviewMethod-E2` and `SpectralResidualReviewMethod-E1`, behind the exact project-local selector rows `<ThresholdTrendReview-local, R3>` and `<SpectralResidualReview-local, R2>`. These are `MethodFamilyRowRef` values: each fixes its row edition, exact `MethodRef[]`, and declared grouping basis `PumpTriageCandidateGrouping-E1`. The same `TaskSignatureRef=PumpVibrationTriage-T1` and effective reference scheme apply to both. The task signature requires a 24-hour series input and a 30-minute review budget, and both declared Method interfaces meet those constraints. No G.4 CAL gate is current in this ordinary case, so `TaskMapRef` is absent. Each method therefore qualifies on the given basis, and no admitted comparator orders them. Hand the planner both alternatives with the conditions for using them.
+**Situation.** The pump team has established which vibration reviews meet `PumpVibrationTriage-T1`. Its current `PumpTriageEligibility-E1` decision covers both rows below under the same reference scheme. Each Method can review the specified 24-hour series within 30 minutes. The decision retains both alternatives and supplies no preference. The planner needs the result of that decision. Use `G.5-6 DeclareSetResult`. To decide eligibility afresh under a CG-Frame, use S3 with the inputs of §4.4.
 
 
-The minimum truthful result is:
+The existing rows identify the admitted A.3.1 Methods. The declaration cites those exact editions and the decision.
 
 ```text
 GroundedCandidateRows = [
@@ -122,6 +122,8 @@ SelectorOutcome(
   setResultFamily = Shortlist,
   members = [<ThresholdTrendReview-local, R3>, <SpectralResidualReview-local, R2>],
   ordering = unordered,
+  task = PumpVibrationTriage-T1,
+  inclusionConditions = [24_hour_input, review_within_30_minutes],
   basisPins = [<ThresholdTrendReview-local, R3>,
                <SpectralResidualReview-local, R2>,
                PumpTriageEligibility-E1],
@@ -132,7 +134,7 @@ SelectorOutcome(
 )
 ```
 
-**What changes in practice.** The team stops leaving the retained pair implicit in a comparison note and stops saying “the spectral method is best.” It emits one unordered `Shortlist` that another receiver can cite, with the exact survivors and basis visible, while making no local-choice, actual-use, or winning-method claim. A later receiver can request one missing comparator, use the bounded handoff, or open its separately governed decision question without rewriting either Method or inventing a winner.
+**What changes in practice.** The planner can recover the two alternatives and their conditions. Choosing between them still needs a criterion. If the input or deadline changes, recheck the decision for the changed task (S2–S3 for a new selection). Revise a registry row under S1 if its own basis changes.
 
 
 **Near misses and non-use.** Do not use `G.5` merely because several names appear in one list.

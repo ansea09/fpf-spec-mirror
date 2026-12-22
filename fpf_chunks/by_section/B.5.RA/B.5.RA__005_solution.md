@@ -6,12 +6,12 @@ section_id: "B.5.RA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:4 — Solution"
-line_start: 51226
-line_end: 51347
+line_start: 51164
+line_end: 51285
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -51,7 +51,7 @@ Distinguish a supplied premise, an earlier result and a temporary assumption. Re
 
 **Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Hold the requirements fixed and try a different construction. To show a choice is forced, start from what **every** successful construction must achieve. For example, when the required result just attains a bound, find exactly when equality can hold. Which changes would make the bound unattainable? Can you use the remaining freedom to generate alternatives (§5.1)?
 
-A lemma's statement and conditions may suffice to apply it. To change the proof, recover its internal reasoning.
+A lemma's statement and conditions may suffice to apply it. To change a proof, recover the reasoning affected by the change.
 
 #### B.5.RA:4.4 - Explain the transition that is missing
 
@@ -61,7 +61,7 @@ A useful self-explanation supplies this relation. “I understand this line” r
 
 Work a small instance when it helps reveal an operation or dependence. Identify what carries the inference through the stated domain. In :5.1 the step for an arbitrary integer holds throughout the range, including when shown in a drawing. Substituting 3 checks one value. One admissible failure would suffice to refute an assertion made for every value.
 
-If the source's resources do not close the gap, ask for the missing step with its premises and desired result. A proposed repair is new reasoning until it is justified. Keep the consequence conditional when a premise remains unresolved and conditional use is sufficient.
+If the source's resources do not close the gap, ask for the missing step with its premises and desired result. Justify your repair and keep it distinct from the author’s reasoning. Keep the consequence conditional when a premise remains unresolved and conditional use is sufficient.
 
 Where the missing step constructs an auxiliary object, use B.5.RC. Where it makes a statistical, causal or other subject inference, use that subject's method and conditions.
 

@@ -6,12 +6,12 @@ section_id: "G.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:intro — Intro"
-line_start: 143258
-line_end: 143271
+line_start: 142987
+line_end: 143000
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,9 +62,9 @@ keywords:
 
 **Use this when.** Typed characteristics are available, and you need to publish reusable operators, acceptance clauses, and legal compositions before any candidate is evaluated. The working object is one design-time `CAL Pack@CG-Frame`, not an evaluation run, verdict, selector outcome, assurance case, or decision.
 
-**First move.** Start from the decision the clause will govern. Determine which requirements apply to one result, which apply to each of several results, and which concern what they deliver together. Once the terms are established, a clause can take this form. “For a subject `x` of the admitted kind, when the conditions of this use fall within claim scope `S` and satisfy any further temporal condition of the clause, apply operator `O` to a C.16 measurement result for Characteristic `K` that argument declaration `R` admits. When applying the clause, bind current result episteme `E`. The application of clause `A` returns `pass | fail | unknown` under threshold or policy `P` and any currentness conditions needed for that use.” Publish the reusable operator and clause definitions. Each later application of clause `A` identifies the result episteme it uses.
+**First move.** Ask which requirements apply to a single result, which to each of several results and which to what they deliver together. For each, declare the applicable subjects, scope, timing, operator and admissible inputs. Does the rule call for a measured property or a class assigned by a particular authority (§4.2)? Bind the actual results at use. The clause gives `pass | fail | unknown` under the stated rule and currentness conditions.
 
-**Smallest viable CAL pack.** Publish one charter for the exact CG frame, one typed operator card, one acceptance clause with `ClaimScope`, any evaluation window required by its predicate or receiving use, and unknown or failure behavior, one legal flow, one evidence and currentness profile, one proof-or-gap row and one worked declaration example. Publish a minimal editioned `TaskMap` that cites the exact charter, the C.22 `TaskSignatureRef`, and the declaration refs used by selection. Stop there when this pack answers the task; method-family extensions, archive surfaces, crossing records, and additional policy pins enter only when the case needs them.
+**Smallest viable CAL pack.** For the exact CG frame publish a charter, typed operator, acceptance clause with scope, applicable windows and behavior on failure or missing grounds, legal flow, evidence and currentness profile and proof or explicit gap. Include a worked declaration and the tests in C8. Add an editioned `TaskMap` when selection uses these gates (C9). Stop when the pack answers the task. Add extensions and policy pins as needed.
 
 **What changes in practice.** Thresholds and failure behavior become inspectable, illegal arithmetic becomes an authoring defect, and runtime workers can cite stable declarations when applying an operator or clause.
 

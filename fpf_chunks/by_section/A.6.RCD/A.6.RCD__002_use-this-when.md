@@ -6,12 +6,12 @@ section_id: "A.6.RCD:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:0 — Use This When"
-line_start: 23610
-line_end: 23642
+line_start: 23576
+line_end: 23608
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -50,7 +50,7 @@ Typical first-minute situations are:
 
 **What this buys.** You can stop with an existing direct relation or a local compound claim when that settles the question. Reuse may call for a predicate definition, possibly accompanied by a separately admitted derived relation kind. A primitive relation kind requires grounds for its irreducibility. The ontology grows only when the receiving use needs occurrence semantics that claim content alone cannot supply.
 
-**Ordinary non-use boundary.** If a current direct predicate settles the claim, use it and stop. A negative, hypothetical, forecast or rule-qualified modal claim needs no obtaining relation occurrence. If the test fails or a fact is missing, use §0.1. For wording, mathematical-lens adequacy, naming, evidence, assurance and publication questions use `E.10`, `C.29`, `F.18`, `A.10`, `B.3` and `E.17` respectively.
+**Ordinary non-use boundary.** If a current direct predicate settles the claim, use it and stop. A negative, hypothetical, forecast or rule-qualified modal claim needs no obtaining relation occurrence. If the test fails or a fact is missing, use §0.1. For wording, mathematical-lens adequacy, naming, evidence, assurance and publication questions use `E.10`, `C.29`, `F.18`, `A.10`, `B.3` and `E.24.PUB` respectively. Use E.17 for views.
 
 **Cheap stop.** If a readable current direct relation closes the receiving use, stop before constructing a compound claim. If a local compound claim closes it, stop before publishing a reusable definition. If a reusable definition closes it, stop before admitting a relation kind.
 

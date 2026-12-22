@@ -6,12 +6,12 @@ section_id: "B.5.TC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:4 — Solution"
-line_start: 52426
-line_end: 52498
+line_start: 52364
+line_end: 52436
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -37,7 +37,7 @@ Say what you want to explain, predict, construct or decide, and what would count
 
 Compare applications, including what each can actually deliver. A rival theory may promise more than the calculation you have. Construct its application or identify the missing contribution.
 
-If the accounts address different questions, find a shared question. Agreement about what was observed can still leave a proposed intervention in dispute. What new question does this open? What did we establish for the original one? B.5:4.4 connects this result to problem development.
+For rival answers, identify the shared question. Accounts answering different questions may instead contribute together. What does the intended use require from each? Agreement about what was observed can still leave a proposed intervention in dispute. What new question does this open? What did we establish for the original one? B.5:4.4 connects this result to problem development.
 
 #### B.5.TC:4.2 - Recover an application of each account
 
@@ -61,17 +61,17 @@ Agreement of reported numbers is informative only after their meanings and condi
 
 #### B.5.TC:4.4 - Locate what causes the difference
 
-Follow each answer back to the first step where the applications cease to agree. Use the following distinctions where they resolve that case.
+For rival answers, follow each back to the first step where the applications cease to agree. Use the following distinctions where they resolve that case.
 
 | What differs | Next useful operation |
 |---|---|
-| The question or output meaning | Restate the common question; keep other answers as complementary contributions. |
+| The question or output meaning | Look for a supported correspondence. The answers may be complementary or unrelated. |
 | A premise, boundary or retained distinction | Work the accounts under aligned premises, or show which case requires the additional premise or information. |
 | A construction or inference | Recover the competing steps. Derive their relation or exhibit where one fails under its stated conditions. |
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
 | The proposed physical or causal account | Derive the consequence on which they disagree; use the available domain knowledge and evidence for that consequence. |
 
-Aligning one premise may expose another difference. If a correspondence or operation is missing, give the conditional answers or a useful weaker result. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
+Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Seek further evidence only where it could change the use. Try an available derivation, counterexample, observation or established result first. C.11.DUA helps decide whether to obtain more.
 
 **What exactly did we rule out?** If both theories require a property that the proposed method loses, try to derive the missing operation from that property. Which relation would make the loss vanish? Can we use it to construct the next step? Check the remaining requirements separately.
 

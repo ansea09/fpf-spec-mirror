@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NU.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
-line_start: 96280
-line_end: 96482
+line_start: 96062
+line_end: 96264
 dependencies:
   - "C.17"
   - "C.18"
@@ -77,7 +77,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-Use the following search prompts selectively.
+**What could we do with this?** Start with what the change lets someone detect, make or prevent. Follow the result to an operation that could use it. What could its performer now do that was out of reach? Which other contributions would it take? If the first use fails, follow the same effect into different work.
 
 | Operation | Question to try | Difference to retain |
 | --- | --- | --- |

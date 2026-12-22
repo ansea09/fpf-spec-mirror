@@ -6,12 +6,12 @@ section_id: "F.2:11"
 section_title: "Further recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__012_further-recognition-cues.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:11 — Further recognition cues"
-line_start: 132915
-line_end: 132939
+line_start: 132641
+line_end: 132665
 dependencies:
   - "A.11"
   - "A.7"
@@ -33,7 +33,7 @@ keywords:
 
 ### F.2:11 - Further recognition cues
 
-The entries in this section are possible readings to inspect, not completed lexical notes. Recover each exact source basis before relying on the proposed gloss.
+These cues suggest readings to investigate. First recover the source passage and its interpretation. Use a completed note where available.
 
 #### F.2:11.1 - Enactment and sensing
 
@@ -41,8 +41,8 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 
 #### F.2:11.2 - Control and services
 
-* **State-space control source, cited passage and scheme** — `actuation`; Plain **signal applied to the plant**; claim: “A signal applied to influence plant state or output.”
-* **IEC 61131-3, cited runtime passage and scheme** — `task`; Plain **unit that calls programs on a cycle or in response to an event**; claim as above.
+* **State-space control.** Does `actuation` mean a signal applied to influence plant state or output? Locate the source’s distinction between command and response.
+* **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
 For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, use the schedule or another record that establishes it. For a contractual question about the response clock, apply its agreed start condition.
@@ -50,9 +50,9 @@ For the reported fault, establish whether the service suffered the interruption 
 #### F.2:11.3 - Kind, method, and knowledge sources
 
 * **OWL 2 profile source** — `subClassOf`; Plain **class inclusion**; claim: “Every instance of the first class is an instance of the second.”
-* **FCA source** — `formal concept`; Plain **extent–intent pair**; claim: “A maximal object–attribute pair under the stated Galois connection.”
-* **SPEM 2.0 and ISO 24744 sources** — `method`; Plain **way of doing**; claim recovered from the cited method passage.
-* **SOSA/SSN (2017)** — `procedure`; Plain **observation recipe**; claim: “A description of how an observation may be carried out.”
+* **Formal concept analysis.** Under the incidence relation, a `formal concept` pairs a set of objects with all their shared attributes and includes all objects with those attributes.
+* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Would ‘way of doing’ preserve both claims?
+* [SOSA/SSN (2017), §4.8.2.1](https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/#SOSAProcedure). The label “observation recipe” narrows `sosa:Procedure`. The reusable instructions can also specify how to take a sample or operate an actuator.
 
 Classifying an FCA concept as a root kind or identifying a Method from a procedure description requires a separate claim under the relevant pattern. Once recovered, the source meanings can inform those judgements.
 

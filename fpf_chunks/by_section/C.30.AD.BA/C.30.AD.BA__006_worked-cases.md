@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:3"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__006_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:3 — Worked Cases"
-line_start: 77941
-line_end: 77968
+line_start: 77791
+line_end: 77818
 dependencies:
   - "A.1"
   - "A.10"
@@ -70,7 +70,7 @@ If the engineer claims that the control revision will reduce the daily consumpti
 
 An air-handling unit has a product-aspect designation and a location-aspect designation. Each designation use names its scheme, selected structure, designated entity, qualification window, and direct relation when one obtains. A bounded correspondence claim or obtaining correspondence relation lets the maintenance team retrieve both descriptions without making the product structure identical to the location structure.
 
-For the proposed arrangement, identify the compartment boundaries covered by the requirement and establish whether the proposed flow and control structures preserve that function in each required mode. For a decision about a mode, one may establish the same answer for every admissible arrangement, even when a different mechanism supplies the grounds in each. To identify the actual mechanism, distinguish the arrangements whose mechanisms differ. For a claim about the installed system’s capability, establish its actual configuration and grounds for its behavior in the required modes. For an account of a past event, establish which mode and paths were involved then. The separate energy comparison retains its own unit, period and measurement basis.
+For each required mode, trace proposed paths across each required compartment boundary. Which controls would maintain the specified separation or flow? Check their availability and effect in that mode. To conclude that every admissible arrangement can serve a mode, establish that at least one is admissible and that all meet its requirements. For a common design, check that one arrangement can serve all required modes and that the available signals permit the required control actions in time. To identify the actual mechanism, distinguish the arrangements whose mechanisms differ. For a claim about the installed system’s capability, establish its actual configuration and grounds for its behavior in the required modes. For an account of a past event, establish which mode and paths were involved then. The separate energy comparison retains its own unit, period and measurement basis.
 
 #### C.30.AD.BA:3.2 - Bridge inspection twin
 
@@ -78,5 +78,5 @@ A bridge operator wants to know whether a strain reading warrants inspecting a p
 
 A bridge operator combines an as-maintained geometry model, structural-member view, inspection history, strain telemetry, and a simulation view. The bridge remains the built asset across model editions. The structural-member and sensor-placement structures are selected explicitly; each description keeps C.2.1 identity and each claimed view E.17.0 conformance. Inspection and telemetry claims retain their evidence, grounding, source-use, and currentness relations. A revised simulation model retains the same C.2.1 episteme identity when its claim content, EntityOfConcern, and effective reference scheme are unchanged. Otherwise identify another episteme; assert an `EpistemeEditionRelation` only when its historical-continuation predicate obtains. Assess any declared lineage or continuity claims separately for the intended reuse.
 
-When the operator compares an original design description with the as-maintained geometry, inspection history, and live telemetry, `designRunSeparationUse` cites the design-side and run-side descriptions, the design, inspection or maintenance Work claimed, the sources and currentness conditions needed by the comparison, and any separately governed design-to-realization correspondence. `actualTransformationRefs` remains absent unless a repair or other physical change satisfies A.3.4. The architecture description can therefore support a decision to inspect or redesign a connection while retaining the route back to the geometry publication, measurement descriptions, and selected structures. It cannot treat a successful data-exchange check, recent sensor sample, simulation result, polished dashboard, or local design/run classification as proof that the bridge architecture is adequate or that design and realized objects are identical.
+When the operator compares an original design description with the as-maintained geometry, inspection history, and live telemetry, `designRunSeparationUse` cites the design-side and run-side descriptions, the design, inspection or maintenance Work claimed, the sources and currentness conditions needed by the comparison, and any separately governed design-to-realization correspondence. `actualTransformationRefs` remains absent unless a repair or other physical change satisfies A.3.4. Apply the inspection criterion for this configuration to the reading with its uncertainty. The inspection rule may already require action on that uncertainty. If the rule leaves the choice unresolved, obtain the missing distinction or leave the decision open. A successful data-exchange check, recent sensor sample, simulation result, polished dashboard, or local design/run classification cannot by itself establish that the bridge architecture is adequate or that design and realized objects are identical.
 

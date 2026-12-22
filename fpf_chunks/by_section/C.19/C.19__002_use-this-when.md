@@ -6,12 +6,12 @@ section_id: "C.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:0 — Use this when"
-line_start: 65521
-line_end: 65557
+line_start: 65423
+line_end: 65459
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -56,13 +56,13 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 #### C.19:0.1 - What goes wrong if missed
 
 - scalarized top-1 picks are mislabeled as "the frontier", so it becomes unclear whether the result names one lens-ranked winner or the admissible live set
-- exploration continues without one named pool, one named governing lens, or one explicit next treatment
+- exploration continues without identifying which lines to retain, on what grounds and at what cost
 - local option choice, pool policy, enactment planning, selector-result declaration, and publication availability collapse into one blurred result
 
 #### C.19:0.2 - What this buys
 
-- one explicit pool-governance result for exploration, graduation, narrowing, and sunset treatment
-- one explicit link from lens or policy state to the next pool-side treatment
+- a treatment for each affected part together with grounds for adopting them jointly
+- a way to decide when to revisit each treatment
 - one repeatable way to preserve heterogeneity and frontier discipline without forcing inadmissible totalization
 
 #### C.19:0.3 - First-minute questions
@@ -77,7 +77,7 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 
 For loop-engineering practice, use this first output only when the question is pool policy over live candidates such as loops, harnesses, workflows, method families, or framework seeds. A `C.19` record may say that the pool should widen, keep its frontier, narrow to an internal subset, or sunset a line under a declared lens. If the question leaves pool policy, retain the established result or qualified open question and use the handoff in `C.19:4.4`.
 
-When a treatment is supported, state the live pool, governing policy, treatment and the event that would justify changing it. A sufficient ordinary explanation can complete that result. To record it for reuse, use `governingLens` and one `currentTreatment` token from the closed set `widen | keep_frontier | narrow_to_subset | sunset_line`. When a missing fact or commitment can change the treatment, report what is established and identify what would settle the choice. Use `nextQuestionPatternLocator` from `C.19:4.4` when another question has become current.
+Which lines would you start, keep active, retain for later use or retire? State what changes under the governing policy, why the commitments fit together and what could prompt reconsideration. Ordinary prose can suffice. A reusable `PoolPolicyResult` records one treatment for the identified part (§4.1). Use `nextQuestionPatternLocator` under §4.4 when the question changes.
 
 A claim-bearing account of the pool treatment is an episteme under `C.2.1`; identify its EntityOfConcern and claim content when that identity matters. An existing adequate account can supply it.
 

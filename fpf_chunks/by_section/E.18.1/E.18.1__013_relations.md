@@ -6,12 +6,12 @@ section_id: "E.18.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__013_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:12 — Relations"
-line_start: 124356
-line_end: 124385
+line_start: 124064
+line_end: 124093
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -76,7 +76,7 @@ keywords:
 | Alignment; dated Work; planning; planned filling; appearance-based reliance; work-entry readiness; work-to-change; production; unresolved result wording | Alignment -> `A.15`; Work -> `A.15.1`; planning -> `A.15.2`; planned filling -> `A.15.3`; reliance repair -> `A.15.4`; readiness -> `A.15.5`; work-to-change -> its named subject predicate or the applicable `A.6.RCD` route; production -> `A.15.PROD`; unresolved result, input, or handoff wording -> `A.6.P.WMR`. P2W cites the returned claim or blocker rather than repeating its proof. |
 | Generator autonomy; evidence; assurance; provenance | Generator autonomy -> `E.16`; evidence -> the applicable subject-support grounds and `A.2.4`; implicit or required-replayable source-to-use account -> `A.10`; assurance for a named reliance -> `B.3`; a needed citable or shared provenance path -> `G.6`. An autonomy declaration supplies none of evidence, assurance, permission, or performed Work. |
 | Acceptance record, label, or claimed acceptance | Name the acceptance question and apply the pattern that defines or tests its predicate. Carry its result or blocker. A record or label does not establish acceptance, and `C.25` defines no universal acceptance predicate. |
-| Step constraint validity; subject or regulatory conformance; FPF pattern-quality review or admission | E.18 step validity -> `A.20`; other conformance -> the pattern or regulation that defines its test; FPF pattern-quality review -> `E.21`; admission, refresh, or return after that review -> `E.19`. None supplies universal conformance. |
+| Step validity, regulatory conformance, review or publication | Test any applicable step-internal constraint under `A.20` and compliance under the applicable rule. Evaluate pattern quality under `E.21`. For admission or refresh review and preservation of uses apply `E.19`. Check an actual release against its own conditions and publication under `E.24.PUB`. |
 | Gate decision; permission; release; work-entry readiness; local choice; commitment | Gate decision -> `A.21`; permission, exercise, or conflict -> `A.2.8.PER`; grant or revocation act -> `A.2.9`; obligation or prohibition -> `A.2.8`; release Work -> `A.15.1`; subject-release relation -> the pattern for its named predicate; readiness -> `A.15.5`; local choice -> `C.11`. Ask these separately. |
 | Architecture; architecture description; structural view; problem-to-structure architecturing; reusable structure; residual across scales of a holon or across other scopes | Architecture -> `C.30`; architecture description -> `C.30.AD`; structural view -> `C.30.ASV`; problem-to-structure architecturing -> `C.32.P2S`; reusable structure -> `C.31`; residual across scales of a holon or across other scopes -> `C.30.ILC`. |
 | Module interface; function-like claim; wording use | Module-interface relation -> `A.6.M`; function-like claim -> `A.6.F`; wording-use repair -> `E.10`. |

@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:2 — Solution"
-line_start: 77775
-line_end: 77940
+line_start: 77625
+line_end: 77790
 dependencies:
   - "A.1"
   - "A.10"
@@ -130,13 +130,13 @@ A single IFC publication may carry source descriptions for several rows. Convers
 
 #### C.30.AD.BA:2.2 - Recover a reference designation as a relation
 
-A reference designation makes information about an entity retrievable under stated structuring and designation rules. When comparing two identifiable systems of designations, E.5.2.L:4.1 supplies the tests for formation, reading and resolution. For one asset, give the rules by value when that already identifies its aspect, issuer and effective interval. A well-formed but unassigned code in a complete register, two possible assignments and an unavailable register give different answers about which asset the reader can locate. First recover the designation or reference relation through its direct representation/reference/naming owner. `C.30.AD.BA` records only its built-asset architecture-description use; a code, field, repeated string, list row, or the record below neither admits a relation kind nor makes an occurrence obtain. If no current subject pattern supplies the needed relation, keep the designation use as bounded C.2.1 claim content; apply `A.6.RCD` only when a named repeated receiving use needs a reusable predicate definition or admitted direct relation.
+A reference designation makes information about an entity retrievable under stated structuring and designation rules. When comparing two identifiable systems of designations, E.5.2.L:4.1 supplies the tests for formation, reading and resolution. For one asset, give the rules by value when that already identifies its aspect, issuer and effective interval. Omit `designatedEntityRef` when no unique assignment is established. A complete register may show the code is unassigned. Multiple matches call for the distinguishing aspect or condition. An unavailable register can leave even assignment open. First recover the designation or reference relation through its direct representation/reference/naming owner. `C.30.AD.BA` records only its built-asset architecture-description use; a code, field, repeated string, list row, or the record below neither admits a relation kind nor makes an occurrence obtain. If no current subject pattern supplies the needed relation, keep the designation use as bounded C.2.1 claim content; apply `A.6.RCD` only when a named repeated receiving use needs a reusable predicate definition or admitted direct relation.
 
 ```text
 BuiltAssetReferenceDesignationUse:
   designationValue: local designation value, byValue
   referenceDesignationScheme: designation rules and their domain, byValue
-  designatedEntityRef: U.EntityRef
+  designatedEntityRef?: U.EntityRef, when established
   selectedAspectStructureRef: SelectedStructureReference
   designationOrReferenceRelationRef?: U.RelationRef
   qualificationWindow:
@@ -146,7 +146,7 @@ BuiltAssetReferenceDesignationUse:
   nonAdmissibleUse?:
 ```
 
-`selectedAspectStructureRef` names the structure in which the designation is interpreted, such as a functional, product, location, or declared local structure. It is not a free aspect label. `designatedEntityRef` names the entity designated in that structure. Include `designationOrReferenceRelationRef` only when the designation or reference relation kind is admitted and the occurrence independently obtains. If a design object and a realized component both need to be retrieved, name the two entities and a bounded correspondence claim or independently obtaining correspondence relation rather than letting one code silently collapse them.
+`selectedAspectStructureRef` names the structure in which the designation is interpreted, such as a functional, product, location, or declared local structure. It is not a free aspect label. Where resolved, `designatedEntityRef` names the entity designated in that structure. Include `designationOrReferenceRelationRef` only when the designation or reference relation kind is admitted and the occurrence independently obtains. If a design object and a realized component both need to be retrieved, name the two entities and a bounded correspondence claim or independently obtaining correspondence relation rather than letting one code silently collapse them.
 
 The designation use permits retrieval and cross-description coordination. Part-whole, function, location, identity across aspects, and evidence claims still come from their direct relations or claim owners. Repeated appearance of the same designation expression is insufficient to merge referents when the scheme, selected structure, local sense, or qualification window differs.
 
@@ -159,7 +159,7 @@ An IFC exchange or another machine-readable model is a representation and public
 3. record the source-to-use path into the architecture description or view episteme;
 4. state the admissible architecture use and any lost, inferred, unknown, stale, or unavailable relation content.
 
-An exchange checker can establish which records satisfy a computer-interpretable information specification. State the population it actually checks. If each exported equipment occurrence carries a maintenance identifier, the receiver can report that property from the checker’s result. To accept the delivery, use the agreement governing acceptance (§2.4). For coverage of the installation, use an established correspondence to all equipment in scope. A verified complete export of a current asset register may already provide it. Otherwise reconcile the export with a grounded inventory and check for omitted units or multiple records for one unit. A shared equipment type may suffice to select maintenance instructions. Establishing which unit was serviced requires a correspondence to the individual unit. Use the relevant architecture, characteristic, evidence or assurance method for conclusions about the asset.
+An exchange checker can establish which records satisfy a computer-interpretable information specification. State the population it actually checks. If the checker verified a maintenance identifier on every exported equipment occurrence, the receiver can report that property of the export. Establish what reached the recipient. Apply the agreement (§2.4), including when passing that check itself effects acceptance. For coverage of the installation, use an established correspondence to all equipment in scope. A verified complete export of a current asset register may already provide it. Otherwise reconcile the export with a grounded inventory and check for omitted units or multiple records for one unit. A shared equipment type may suffice to select maintenance instructions. Establishing which unit was serviced requires a correspondence to the individual unit. Use the relevant architecture, characteristic, evidence or assurance method for conclusions about the asset.
 
 #### C.30.AD.BA:2.4 - Keep a digital-twin description coupled without merging its objects
 
@@ -211,7 +211,7 @@ Recover the release-looking claim before routing it. An actual release action is
 
 - A changed asset or selected structure reopens the dependent description identity, built-asset trace, or structural-view use.
 - Changed view conformance reopens that one view admission.
-- A changed designation scheme, referent, or qualification window reopens only its `BuiltAssetReferenceDesignationUse`.
+- A changed designation scheme, referent, or qualification window reopens its `BuiltAssetReferenceDesignationUse` and uses that depend on it.
 - A changed source, model, publication, or telemetry edition or freshness/fidelity boundary reopens its source-to-use or currentness locus.
 - Changed design/run classification, cited Work, source/currentness ref, correspondence, coupling, or transformation reopens only the affected `BuiltAssetDesignRunSeparationUse` and dependent admissible cross-lifecycle use.
 - A changed project-use relation or direct governor reopens only that relation reference and dependent admissible-use conclusion.

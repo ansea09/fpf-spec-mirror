@@ -6,12 +6,12 @@ section_id: "E.17.0:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:intro — Intro"
-line_start: 118549
-line_end: 118574
+line_start: 118306
+line_end: 118331
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -43,7 +43,7 @@ keywords:
 
 **First action.** For selection, identify what the reader must be able to distinguish for the question, explanation or decision at hand, then use §4.8 to choose the distinctions the description must preserve. Use §4.6 if a needed convention must be authored or revised. For recognition, recover candidate E through C.2.1, resolve the existing `U.ViewpointRef` to P, and read the rules fixed by P. The first result of that test is the conformance judgment below.
 
-**Result for the commission.** For selection, identify the existing viewpoint whose distinctions serve the describing use. If the question can be answered directly from an adequate description, that answer may suffice. For construction, supply the viewpoint and its reference with a fixed test a later author can apply to a description. For recognition, state the judgment: either `episteme E conforms to viewpoint edition P`, in which case the same E is a `U.View`, or `E does not conform to P`, naming the failed fixed rule without inventing a negative relation occurrence. Keep the identities of E and P recoverable. If missing identity or interpretation prevents the fixed predicate from being evaluated, report the unresolved condition rather than manufacturing a negative result.
+**Result for the commission.** Select an existing viewpoint whose distinctions serve the use. An answer from an adequate description may suffice. When constructing a viewpoint, give its reference and fix the test a later author can apply. For recognition, identify episteme E and viewpoint edition P. If all P’s required conditions hold, E conforms to P and that same E is a `U.View`. Name any failed requirement that rules out this P. Preserve established conformance to other viewpoints. If the pair is unclear or the available interpretation settles neither result, report what remains unresolved.
 
 **Ordinary stop.** If the next work needs only view recognition, stop after that judgment. Add an occurrence designator, explicit result ValueKind, evaluation package, source-viewing relation, correspondence model, collection or structure, publication occurrence, form, or carrier only when a named receiving use depends on it.
 

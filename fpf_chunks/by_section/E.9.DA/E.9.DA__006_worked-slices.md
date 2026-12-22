@@ -6,12 +6,12 @@ section_id: "E.9.DA:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__006_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:5 — Worked slices"
-line_start: 110259
-line_end: 110278
+line_start: 110011
+line_end: 110030
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -29,7 +29,7 @@ keywords:
 
 **Ordinary case — an overbroad wording DRR.** `DRR-ROLE-TRIGGER-03@2` selects this answer for an E.10 amendment and its named consumers: “replace every bare *role* with *system role*.” The review request fixes the use as authoring input for that amendment. The E.9.DA default floor is `3`.
 
-Before assigning coordinates, the evaluator checks the wording problem, system-role practice, the strongest meaning-recovery alternative, misuse and recovery cases, and the predecessor text of the affected `A.6.5` consumer. `A.6.5:1` and `A.6.5:4.1` expose the omitted question. Does each occurrence denote a local system-role kind, or does it denote a relation-participant meaning, a declaration-local slot, an assignment, or an ordinary non-terminological use? The answer changes the proposed rule.
+Before assigning coordinates, the evaluator checks the wording problem, system-role practice, the strongest meaning-recovery alternative, misuse and recovery cases, and the predecessor text of the affected `A.6.5` consumer. `A.6.5:1` and `A.6.5:4.1` expose the omitted question. Does each occurrence denote a local system-role kind, or does it denote a relation-participant meaning, a declaration-local slot, an assignment, or an ordinary non-terminological use? The warning uses ‘role’ to name the ambiguous word. Replacing that quotation changes the warning. In the declaration distinguish the assigned system-role kind from the SlotKind designating the position.
 
 Return `repairBeforeDrafting`. The blanket replacement collapses distinct objects and uses into one term. First repair the DRR so it selects recovery of the intended meaning. Write *system role* for the local kind. Where the text denotes an assignment, participant meaning, SlotKind, or ordinary use, name that meaning. Reopen when the revised DRR distinguishes those uses, names the consumers that depend on the change, and the actual-host replay preserves precision and readability. The compact result suffices here.
 

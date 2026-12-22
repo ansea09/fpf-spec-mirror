@@ -6,12 +6,12 @@ section_id: "F.11:8"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__009_invariants.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:8 — Invariants"
-line_start: 136311
-line_end: 136321
+line_start: 136037
+line_end: 136047
 dependencies:
   - "A.13"
   - "A.15"
@@ -45,7 +45,7 @@ keywords:
 
 ### F.11:8 - Invariants
 
-1. **Method and description distinction.** A MethodDescription is the same episteme recognized by A.3.2, with one admitted Method as its exact `EntityOfConcern`; it is not the Method, and *describes* adds no binary relation.
+1. **Method and description distinction.** Apply A.3.2 to the episteme’s exact subject and substantive content (§4). Saying it *describes* the Method adds no binary relation.
 2. **Occurrence distinction.** Work is an actual dated occurrence, not its plan, report, record, or output.
 3. **No universal actuation kind.** A control or transformation output is typed and related under its direct pattern.
 4. **Supported enactment.** Assert that Work enacts a Method only when the exact relation and its basis are established.

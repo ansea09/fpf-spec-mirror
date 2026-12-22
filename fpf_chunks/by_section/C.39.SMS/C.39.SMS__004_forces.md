@@ -6,12 +6,12 @@ section_id: "C.39.SMS:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:3 — Forces"
-line_start: 90370
-line_end: 90373
+line_start: 90149
+line_end: 90152
 dependencies:
   - "B.5.MR"
   - "C.36"

@@ -6,12 +6,12 @@ section_id: "C.32.MWA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:6 — Bias-Annotation"
-line_start: 85047
-line_end: 85058
+line_start: 84816
+line_end: 84827
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -44,6 +44,6 @@ keywords:
 | **Gov** | The synthesis is treated as a decision, authorization, accepted product boundary, published result, or current practice. | State the next use and apply the separate decision, publication, acceptance, or currentness pattern only when that claim is current. |
 | **Arch** | One source stack, lifecycle, matrix, or preferred view becomes the architecture. | Select only structures that change the question; recover their relations and correspondences; retain non-isomorphism. |
 | **Onto-Epist** | A model, description, row, level label, or future design is treated as the described object or an obtaining relation. | Name the subject and participant kinds, distinguish obtaining from prospective, and state what each description preserves and loses. |
-| **Prag** | The synthesis becomes a large mandatory dossier or a relation inventory no decision uses. | Start with the short result; add a view or formal check only when it changes the current decision or prevents a demonstrated overread. |
-| **Did** | Formal notation and specialist ontology appear before the working situation and first useful result. | Use ordinary case language first, give nearby plain glosses for necessary FPF terms, and keep symbolic assurance optional. |
+| **Prag** | The synthesis becomes a large mandatory dossier or a relation inventory no decision uses. | Give direct access to the result and the grounds needed to use or check it. Supply other views when the work calls for them. |
+| **Did** | A practitioner must master the author’s notation or reconstruct a proof to find out what to design. | Start from a choice in the work. Keep familiar professional notation. Explain or link any operation the practitioner still needs. |
 

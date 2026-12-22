@@ -6,12 +6,12 @@ section_id: "E.18:9"
 section_title: "E.18 LEX Discipline (registration)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__012_e-18-lex-discipline-registration.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:9 — E.18 LEX Discipline (registration)"
-line_start: 123602
-line_end: 123605
+line_start: 123317
+line_end: 123320
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -39,5 +39,5 @@ keywords:
 
 ### E.18:9 - E.18 LEX Discipline (registration)
 Register Tech tokens (ASCII) used by this pattern with twin labels: `TransformationFlowStructure`, `TransformationFlowValuation`, `StructuralReinterpretation`, `OperationalGate`, `GateCrossing`, `CrossingRef`, `CrossingBundle`, `GateProfile`, `GateCheckRef`, **`GateCheckKind`**, `DecisionLog`, `USM.CompareGuard`, `USM.LaunchGuard`, `FlowPositionRef`, `SubflowRef`, `FlowEmbed`, `SentinelId`, `PathSliceId`, `SliceRefresh`, `FinalizeLaunchValues`, `VALATA`. `Bridge`, `BridgeCard`, and `CL` retain their F.9/C.2.1 meanings and are not E.18 crossing tokens. Reference MVPK E.17 naming for faces.
-**CtxState Extension Registry.** Register any extra CtxState slot beyond ⟨L,P,E⃗,D⟩ with: slot id, informal intent, partial‑order rule (with neutral or absorbing), SquareLaw compatibility note, and the applicable change rule, including any required Gate profile. Absence of registration ⇒ **non‑conformant**.
+**CtxState Extension Registry.** Register any extra CtxState slot beyond ⟨L,P,E⃗,D⟩ with: slot id, informal intent, order and combination rules where used (including any neutral or absorbing values), SquareLaw compatibility note, and the applicable change rule, including any required Gate profile. Absence of registration ⇒ **non‑conformant**.
 

@@ -6,12 +6,12 @@ section_id: "C.29:4"
 section_title: "Solution - selected answer"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__006_solution-selected-answer.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:4 — Solution - selected answer"
-line_start: 73560
-line_end: 74220
+line_start: 73456
+line_end: 74089
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -81,13 +81,13 @@ Its Solution constructs a transferable consequence, a justified bound or a speci
 
 The needed answer is identified, but the available representation and operations do not yet explain how to obtain it. Use **C.29.2 - Computational Formulation** to select the distinctions retained in computational state, construct a procedure or solver formulation, establish the claimed result and estimate the cost that matters to its use.
 
-Its Solution starts from either a question or available computational means. Worked cases develop an interpreter, a bounded root calculation, a memory-limited quantum-state representation, two questions about the same circuit, and a probability estimate. The result is a usable computation under stated conditions or the missing construction that prevents it.
+Translate the required distinctions into operations on encoded inputs. Which answers are still obtainable with the representation and resources at hand? If two inputs require incompatible answers, check where they must remain distinguishable. Change the encoding or the procedure there (§4.1.3 for execution).
 
 ##### C.29:4.1.3 - Realize the computation and read its result
 
 A computation is available, but how a concrete system performs it is unsettled. Use **C.29.3 - Computational Realization** to connect input preparation, system actions and result interpretation, then compare the required result with the interpreted execution. For a design calculation, the comparison uses the supplied system model; a claim about an actual run uses its observations.
 
-The result is a conditional realization, an interpreted result or a located failure in preparation, operation or readout. Digital, analog, stochastic and manual arrangements can enter through the same question. Its robot, analog addition and admission-card cases show repairs of range, scale and shared-state conditions. B.5.MPC coordinates these results with the physical account, mathematical construction and receiving action.
+Follow those distinctions through preparation, operation and readout. If the command field is too narrow, rescale at both ends within tolerance or split the command where the actions compose (C.29.3 §5.1). If the required travel exceeds a physical limit, change the arrangement or the plan. If the representation itself loses a required choice, return to C.29.2. For a correction to the physical account or mathematical question use B.5.MPC.
 
 #### C.29:4.2 - Mathematical Lens Use Principle
 
@@ -181,7 +181,7 @@ Architecture work may use C.29-local descriptions for graph, flow, control, stru
 | `MLU.Description@RGArchitecture` | scale map over architecture descriptions, fixed-point or basin metaphor, or declared coarse-graining map | scale-stability of an architecture vector and exploding exceptions | a literal physical-RG claim requires its domain theory |
 | `MLU.Description@MultilevelLearningFrustration` | multilevel learning over structurally renormalizable descriptions, frustrated optimization landscape, or variational residual model | residual-reducing architecture moves across declared scopes or composition scales | a project-wide optimization claim requires a separately justified global function |
 
-`MLU.Description@RGArchitecture` applies only when the use names a declared aggregation scope, scale variable or scale window, coarse-graining rule, preserved structure, lost structure, source-return condition, declared use, and stop condition. Include a blocked overread only when it passes F.19's plausible-reader test. If the claim becomes a scale-preference claim, `C.31.ASAP` governs the architecture preference side; C.29 keeps the declared mathematical-lens use.
+`MLU.Description@RGArchitecture` applies only when the use names a declared aggregation scope, scale variable or scale window, coarse-graining rule, preserved structure, any loss and applicable source-return condition, declared use, and stop condition. Include a blocked overread only when it passes F.19's plausible-reader test. If the claim becomes a scale-preference claim, `C.31.ASAP` governs the architecture preference side; C.29 keeps the declared mathematical-lens use.
 
 Content of an RG architecture description, using an adequate existing account where available:
 
@@ -275,54 +275,27 @@ MathLensUse.LensCandidateNote@ArchitectureP2W := {
   CandidateLensFamily: boundary and variational heat-flow lens,
   CandidateMathObject?: temperature field with boundary-condition relation and optional energy functional,
   WhyThisLensCouldHelp: the lens can expose whether the useful distinction is a preserved heat-flow invariant, a boundary-condition mismatch, or a deformation factor outside the model,
-  ExpectedVisiblePayoff: a net heat-flow imbalance would require stored-energy change; a balanced total alone would still leave the spatial gradient needed for the deformation question unresolved,
+  ExpectedVisiblePayoff: net energy inflow determines storage change but a total alone leaves spatial gradients open,
   ObservableOrControllableCue?: boundary temperatures, heat-flow observations, reference-plane assignment, deformation readout,
-  NextLensUseAction: define the fixture control volume and heat paths; compare measured inflow and outflow, then obtain spatial temperatures and mechanical constraints before deriving deformation,
+  NextLensUseAction: define the control volume and account for heat, work, energy carried by matter and other transfers. Apply the fixture’s thermomechanical model to the temperature field, loads and constraints,
   OrdinaryRivalOrFallback: ordinary deformation narrative plus local measurement note,
-  StopCondition: keep this as a candidate until the heat balance and temperature-to-deformation correspondence are specified; return to the deformation question when omitted gradients or constraints can change its answer,
+  StopCondition: keep this as a candidate until the energy balance and thermomechanical correspondence are specified; return to the deformation question when omitted gradients or constraints can change its answer,
   NextMathLensUseOutput: MathLensUse.OneLine or NeighborGoverningPatternNote
 }
 ```
 
-The heat balance is the proposed first mathematical operation. A formal vocabulary/law declaration uses A.6.0 only when that separate declaration is needed; carrying accepted problem-side distinctions into later work uses E.18.1. The receiving conditions are stated in :4.4.6.
+The energy balance is the proposed first mathematical operation. A formal vocabulary/law declaration uses A.6.0 only when that separate declaration is needed; carrying accepted problem-side distinctions into later work uses E.18.1. The receiving conditions are stated in :4.4.6.
 
 
-```text
-MathLensUse.LensCandidateNote example := {
-  TargetPhenomenon: slow Product-X team flow,
-  ProblemStructureCue: waiting and work-in-progress look more important than individual task difficulty,
-  CandidateLensFamily: queue or flow lens,
-  CandidateMathObject?: single-server or multi-server queue candidate,
-  WhyThisLensCouldHelp: arrivals, service time, WIP, and waiting time could expose the bottleneck,
-  ExpectedVisiblePayoff: decide whether delay is arrival-rate, service-rate, batching, or WIP-boundary pressure,
-  ObservableOrControllableCue?: arrivals, service time, wait time, WIP limit,
-  NextLensUseAction: observe the variables before claiming queue adequacy,
-  OrdinaryRivalOrFallback: ordinary process narrative without queue assumptions,
-  StopCondition: stay with the candidate note until observations support queue adequacy; use the ordinary process narrative if the queue candidate does not change the next action,
-  NextMathLensUseOutput: NoMathLensUseNeededNote or MathLensUse.OneLine after observation
-}
-```
+**From a candidate to a correspondence.** Slow Product-X work may be waiting for service (`LensCandidateNote`). Observe when work becomes available, when service begins and ends, how much remains in progress and whether a batch release or a storage limit holds up a start. Which restriction warrants investigation?
 
-```text
-MathLensUse.OneLine example := {
-  TargetPhenomenon: Product-X backlog delay,
-  CandidateMathObject: queue model over arrivals, service time, waiting time, and work in progress,
-  LensMappingMode: representation,
-  PreservedStructure: flow, bottleneck candidates, wait, WIP, service-rate pressure,
-  LostStructure: motivation, priority politics, contractual duties, skill learning, quality of work,
-  VisiblePayoff: identify whether delay is arrival-rate, service-rate, batching, or WIP-boundary problem,
-  NextLensUseAction: observe arrivals, service, wait, and WIP; test one local WIP-limit or batching hypothesis,
-  ObservationOrReadoutNeeded?: service-time and wait-time observations,
-  OrdinaryRivalOrFallback: process narrative without queue assumptions,
-  StopCondition: return to the process narrative or choose another lens when observations do not support the queue representation or its declared losses prevent the next action
-}
-```
+For a single queue (`MathLensUse.OneLine`), match release, service and wait to the recorded events. Check whether the available work and server occupancy account for starts. An idle server with work apparently ready suggests checking batch and priority rules. A queue omitting learning, motivation, contractual priorities and quality cannot on its own settle their effects. Where they matter, recover the work process before deciding. For a proposed change compare the resulting flows under the applicable assumptions.
 
 **Worked conditional queue comparison.** A production manager asks whether speeding station A would raise the line's output. The manager may need the sustained production rate or the number of finished jobs by a specified deadline. Keep both questions open until the intended use selects one. To choose the model, hold the two station times fixed and ask what could change the answer. If each station independently completes a different product, there is no handover between them. If every item must pass through both in order, release from A makes that item available to B, and B may still be occupied by the previous item. For the latter arrangement, keep each item's arrival and each station's availability. They determine when the next completion can occur. For a count of yesterday's departures, a complete and reliable dispatch record could already supply the answer. Here the manager asks about a proposed change, so the model must also represent what the change would leave in force. Use a stipulated case: identical jobs arrive at `a_n = 10n` minutes, starting with `n = 0`, and pass through A then B. Both stations have one server, first-come-first-served non-preemptive service, no failures or rework, and an unbounded intermediate queue in the model. For a finite run the same calculation applies while its actual buffer does not fill. Transfer time is zero. A takes 10 minutes per job; B takes 15. The line starts empty.
 
 The mathematical object is a deterministic two-station tandem queue. A job represents one part; an arrival is its release to A; service is uninterrupted processing at the named station; a departure from A is the arrival at B. This preserves order, routing, occupied service time and interstation waiting. Variable product mix, stoppages, rework and finite-buffer blocking are omitted. The network correspondence and the importance of blocking are introduced in [Wu's queueing-network lecture, slides 9 and 23–24](https://web.mit.edu/1.041/spring2023/lectures/L10-queuing-network-models-2023sp.pdf); the following deterministic numbers and derivation are constructed here.
 
-A job can start only after it has arrived and the previous job has left that station. With previous departures initialized to zero, its departure times therefore obey:
+Both stations start each job as soon as it arrives and the server is free. With previous departures initialized to zero, its departure times therefore obey:
 
 ```text
 d_A(n) = max(a_n, d_A(n−1)) + 10
@@ -425,7 +398,7 @@ State the declared lens use in `declaredLensUse` and its stopping or return boun
 
 Use the mathematical consequence where the recipient needs it. For example, on a line where every job visits the same station, derive a throughput limit from that station’s maximum service rate. Attaining that rate requires compatible flow elsewhere. To schedule successive jobs in a given order on an unblocked line with no other constraints, carry forward each station’s next free time and start each job when both job and station are available. For actual deliveries, a complete record of arrivals may settle the count directly. Bring missing subject results back from :4.4.6.
 
-**What if the next question comes later?** Take whole lots. A total can settle how much passed. To say how much of that could have come from one site, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To plan a delivery, [find the attainable quantities](https://fpf.tools/C.29.2:4.3.1) and [choose what to ship before the final order](https://fpf.tools/C.29.3:4.3.1). Regrouping the same lots by dispatch time can change the decision.
+**Which contributions can I recover, construct or commit?** For an additive result, fix a contribution and ask whether the rest can supply the difference. Given the total, [recover the possible contributions](https://fpf.tools/C.29.1:4.4.1.2). To produce it, [construct a selection that attains it](https://fpf.tools/C.29.2:4.3.1). To start before the required total arrives, [keep first actions that leave every required difference attainable](https://fpf.tools/C.29.3:4.3.1). If the first action changes what can follow, derive the remaining choices from that action.
 
 **Dense storage.** At 16 bytes each, `2^50` complex amplitudes for 50 qubits require `2^54` bytes, or 16,777,216 GiB. This rules out that dense array in 64 GiB. Ordinary storage arithmetic needs no lens card. What observable is required? [C.29.2:5.3](https://fpf.tools/C.29.2:5.3) derives a smaller representation under restricted operations. For another domain or approximation, obtain the algorithm, cost and accuracy. Check conversion and losses through [A.6.3.RT:4.1][fpf-a6-3-rt-4-1-ref].
 
@@ -619,7 +592,7 @@ For causal explanation through a learned representation, state which variables a
 
 | Failed or missing item | Required repair |
 |---|---|
-| no `CandidateMathObject` | If the problem still needs a mathematical lens for the next lens-use action, first name the `ProblemStructureCue` and write a `MathLensUse.LensCandidateNote` with the cheapest candidate lens family and next lens-use action; downgrade to ordinary prose or remove the mathematical claim only when no candidate lens changes action. |
+| no `CandidateMathObject` | If the next decision needs a lens, name the `ProblemStructureCue`, a promising family and a next step that could discriminate (`MathLensUse.LensCandidateNote`). Where none would help, use the domain account directly. |
 | no `LensMappingMode` | Choose a lens mapping mode or downgrade to analogy-only prompt. |
 | no `PreservedStructure` | Recover the structure needed by the inference and establish its preservation. If that cannot be done, narrow or withdraw the dependent mathematical claim. |
 | no `LostStructure` account | Describe the omitted source distinctions. If none are lost for this use, explain why the relevant distinctions and operations are preserved. C.29.1 supplies the comparison. |
@@ -646,7 +619,7 @@ For causal explanation through a learned representation, state which variables a
 | Compression loses a needed distinction or you can no longer recover what survived from the variables, cases, observations, mechanism or episteme | Block the unsupported use. Where possible recover the missing basis (`SourceReturnCondition?`) and restate `PreservedStructure` and `LostStructure`, or narrow the use or lower the output class. |
 | A new or changed claim or basis in measurement, time, causation, bridging, scale law, evidence, assurance, selection, benchmarking, decision, release or work | Name the governing subject pattern (:4.4.6) before giving any C.29 result. Apply it for that claim. Otherwise return just the mathematical prediction under its conditions, distinction, obstruction, diagnostic limit or stop. |
 
-For AI-assisted work, apply the same subject boundary first, even for a full question. **Given only a term** such as *field-like*, *quantum-like*, *category-like*, *manifold*, *entropy*, *RG*, *graph* or *embedding*, first recover the intended use. If C.29 applies, give at least `CandidateMathObject`, `PreservedStructure`, `LostStructure`, `NextLensUseAction` and `StopCondition`. For an initial suggestion use `LensCandidateNote`. Where no lens is needed, say so (`NoMathLensUseNeededNote`).
+Given only a term such as *field-like*, *quantum-like*, *category-like*, *manifold*, *entropy*, *RG*, *graph* or *embedding*, an AI assistant should first recover the intended use. Suggest a candidate when the object remains open. For an actual inference give the object, correspondence, preservation, any relevant loss, consequence and limit (§4.4). Use an adequate subject calculation directly.
 
 C.29 edge-case boundary results:
 

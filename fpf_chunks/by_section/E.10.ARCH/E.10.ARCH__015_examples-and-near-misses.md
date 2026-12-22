@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:9"
 section_title: "Examples and near misses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__015_examples-and-near-misses.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:9 — Examples and near misses"
-line_start: 113453
-line_end: 113476
+line_start: 113207
+line_end: 113230
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -80,10 +80,10 @@ Read each wording with its stated use. Apply a route only while that FPF questio
 | "The evidence path authorizes release." | Use A.10 to recover the claim's source, independently established evidence or provenance relations, currentness and bounded reliance. State a current authorization or release claim separately under its authority, gate or release rule. Use `C.2.P.DR` only when `path` wording turns the relation into an action route or permission. | The provenance or evidence claim and the separately justified authorization or release decision. |
 | "The solver algorithm is the mechanism." | Use `A.3.1` to recover whether the wording denotes one exact method or a direct method-side relation. An episteme qualifies as `U.MethodDescription` under A.3.2 only when that admitted Method is its exact EntityOfConcern and it makes at least one substantive claim about the Method as a way of doing. Formal substrate, C.29 representation, mechanism declaration or realization, Work, result, and quote-only wording remain separate subject assertions under their own defining or constraining rules. | The method or method-side relation and any independently admitted mechanism claim. |
 | "This record is admissible." | State the record's admissible use and the exact assertion under the rule that establishes it. Recover the bearer, claim kind, source relation, or value frame only while that basis remains unclear. Use `A.19.SPR` only if a state-family object or frame remains hidden; otherwise use the direct subject rule. | The use for which the record is admissible and the rule establishing it. |
-| "This score proves readiness." | Use `C.16.P` to recover characteristic, scale, value, score, threshold, and comparison reference set; state gate, evidence, and decision assertions separately under their own defining or constraining rules. | The measured score, readiness criterion, and evidence or decision supporting the readiness claim. |
+| "This score proves readiness." | If “readiness” hides the decision, resolve it through `E.10.MOVE` first. Use `C.16.P` to recover characteristic, scale, value, score, threshold, and comparison reference set; state gate, evidence, and decision assertions separately under their own defining or constraining rules. | The measured score, readiness criterion, and evidence or decision supporting the readiness claim. |
 | "This source supports the claim." | Use the direct subject rule for an already clear support claim. Use `C.2.P` while a source-currentness relation or publication relation set remains unresolved, and `A.6.P` only while the direct predicate or an actual participant remains hidden. State the recovered relation or grounded non-use result. | The exact passage used as a premise, rule or evidence, the receiving claim and the limit of that use. |
 | "Quality improved." | Use `C.16.Q` to recover quality characterization or evaluative characterization, or state the exact characteristic, evaluation, relation, action, Work, or bridge assertion under the rule located through `C.16.P`, `C.16.Q`, `C.25`, or the pattern that defines or tests the recovered assertion. | The quality or evaluative characterization and the particular change being claimed. |
-| "The function improved maintainability." | Use `A.6.F` to recover the FPF kind, relation, or claim when hidden; then state the exact quality or maintainability assertion under the rule located through `C.16.P`, `C.16.Q`, `C.25`, or the pattern that defines or tests the recovered assertion. | The recovered function claim and the separately stated maintainability change. |
+| "The function improved maintainability." | Use `A.6.F` to recover the FPF kind, relation, or claim when hidden; then state the exact quality or maintainability assertion under the rule located through `C.16.P`, `C.16.Q`, `C.25`, or the pattern that defines or tests the recovered assertion. | To credit the function with the improvement, establish how it changed maintenance under the relevant conditions. |
 | "Read this pattern for improvement proposals." | Follow an ordinary reading instruction without restoration. Use `E.22` only when a declared pattern-under-improvement evaluation makes this an improvement-oriented quality review. Distinguish source-publication use or a bounded comparative review unit only when that use is claimed. | An ordinary reading instruction versus a declared improvement-oriented quality review. |
 | "This summary is enough for action." | `E.10` checks whether the wording is precision restoration or controlled precision reduction. If coarsened source-to-rendering use is current, `A.6.3.CSC` names source-bearing side, loss mode, narrower admissible use, non-admissible downstream use, and reopen condition. | The source-to-summary loss, the narrower admissible use, and the condition for returning to the source. |
 

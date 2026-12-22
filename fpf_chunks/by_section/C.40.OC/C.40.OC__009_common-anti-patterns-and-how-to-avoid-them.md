@@ -6,12 +6,12 @@ section_id: "C.40.OC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 96226
-line_end: 96239
+line_start: 96008
+line_end: 96021
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -34,5 +34,5 @@ keywords:
 | Person-to-system transfer | Human capability or learning evidence is reused for an AI model or organization. | Identify the bearer and configuration, then obtain the transfer basis from the practice owning the receiving characteristic and its evidence under `C.40.OC:4.5`. |
 | Benefits-only comparison | Resources, affected Systems, distribution, and protections vanish. | Orient the complete coordinate set before finite comparison. |
 | Unknown as favorable | A missing premise enters a direction as if it had passed. | Preserve `unknown` and identify each dependent claim that remains unsupported. |
-| Characterization as diagnosis of everything | Entry burden expands beyond the decision. | Keep only action-changing characteristics and name relevant unsearched areas. |
+| Characterization as diagnosis of everything | Entry burden expands beyond the decision. | Keep required readings and the distinctions the answer or its grounds depend on. Identify relevant gaps. |
 

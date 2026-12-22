@@ -6,12 +6,12 @@ section_id: "C.25:13"
 section_title: "Decision Test: Single Characteristic or Bundle?"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__014_decision-test-single-characteristic-or-bundle.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:13 — Decision Test: Single Characteristic or Bundle?"
-line_start: 69700
-line_end: 69715
+line_start: 69590
+line_end: 69605
 dependencies:
   - "A.15"
   - "A.18"
@@ -37,7 +37,7 @@ keywords:
 
 ### C.25:13 - Decision Test: Single Characteristic or Bundle?
 
-Try changing the proposed use while holding the reported value fixed.
+For the intended use, hold the proposed reading fixed and vary an admissible condition. Could it change the decision? A different use may require different contributors.
 
 #### C.25:13.1 - Use one `U.Characteristic` when
 

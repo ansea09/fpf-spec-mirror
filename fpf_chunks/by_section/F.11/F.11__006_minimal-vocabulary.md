@@ -6,12 +6,12 @@ section_id: "F.11:5"
 section_title: "Minimal vocabulary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__006_minimal-vocabulary.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:5 — Minimal vocabulary"
-line_start: 136260
-line_end: 136270
+line_start: 135986
+line_end: 135996
 dependencies:
   - "A.13"
   - "A.15"
@@ -46,7 +46,7 @@ keywords:
 ### F.11:5 - Minimal vocabulary
 
 * **Method** — a `U.Method`, the way of doing.
-* **MethodDescription** — a `U.MethodDescription`, the already identified episteme that A.3.2 recognizes as having one admitted Method as its exact `EntityOfConcern`; *describes* is plain shorthand for that judgement.
+* **MethodDescription** — an episteme whose exact `EntityOfConcern` is one admitted Method and which makes a substantive claim about it, such as a precondition (A.3.2).
 * **Work** — a dated `U.Work` occurrence.
 * **Control or transformation output** — the exact signal, command, value, output, or changed entity defined by the direct domain pattern when the case contains one.
 * **Description use** — the exact claim that a System or Work used, followed, interpreted, or departed from a MethodDescription; do not assume one universal relation.

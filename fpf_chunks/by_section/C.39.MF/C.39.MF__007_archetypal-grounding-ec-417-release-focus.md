@@ -6,12 +6,12 @@ section_id: "C.39.MF:5"
 section_title: "Archetypal Grounding — EC-417 Release Focus"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-ec-417-release-focus.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:5 — Archetypal Grounding — EC-417 Release Focus"
-line_start: 92054
-line_end: 92084
+line_start: 91835
+line_end: 91865
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -42,13 +42,13 @@ The PLM, CI, test rig, AI provider, safety capability, and supplier responsibili
 | one Method: `C-EC-Release-v2` | the project has no grounds to rely on this whole as an established Method for the current release |
 | established release-Method family | rejected because no governed family membership is supplied |
 | project-local `LG-EC417-ReleaseMethods` grouping | retained only as a comparison locator; no family claim |
-| candidate account: `C-AI-Trace-Review` | not selected as the focus because its bounded trace suggestions supply neither the evidence-reconciliation result nor a release-authorization result; candidate-account status is preserved |
-| relations among the four Methods and two reconciliation accounts | selected because evidence timing, result use, allocation, and authority relations change the release decision |
+| `C-AI-Trace-Review` | a trace suggestion could locate a missing link to an approved revision. It cannot determine whether integration may precede signature. |
+| relations among verification, integration, approval and release | investigate which evidence integration requires and when it must be available |
 | test-rig support decision | retained as a rival non-Method return, but evidence does not make it the sole focus |
 
-The schedule puts the planned signature after integration. If integration requires that signature first, the plan conflicts with the required order. If the applicable method permits provisional integration and reconciliation before release, the dates alone leave feasibility open. Recover which evidence rule governs this case. These connections support a Method-relation focus without making the three subjects one Work.
+Integration is planned before signature. If signature must come first, even perfect tracing and immediate rig access leave the schedule infeasible. If provisional integration is allowed, check whether reconciliation and the remaining work can finish before release. So recover the applicable rule first. The schedule alone leaves the causes of the eight reopenings open.
 
-The release team can now investigate the Method relation that affects integration. If a later commission asks whether these contributions could form one whole Method, that proposed whole can itself become the design subject. Its constitution and adequacy then have to be established.
+With the rule known, reconsider tracing, rig access or the plan where they could change the decision. A proposal to constitute a single release Method would pose a separate design question.
 
-The team agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable.
+The team also agreed to investigate rig access if two of the next three comparable delays occur with all required evidence ready and the rig unavailable. Check access now if this release already depends on it.
 

@@ -6,12 +6,12 @@ section_id: "F.9:21"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__023_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:21 — Conformance Checklist"
-line_start: 135561
-line_end: 135580
+line_start: 135287
+line_end: 135306
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,7 +64,7 @@ A positive Bridge claim conforms if and only if it meets the applicable conditio
 3. the Bridge has exactly two participants and one relation-semantic profile;
 4. the profile contains no receiving-use or reliance content;
 5. the profile applies, its Boolean predicate is true, and its dependencies are present before a positive occurrence is cited;
-6. every proposed use is a separate C.2.1 claim naming `u`, `d`, `r`, `t`, polarity, and effective scheme;
+6. each judgement of suitability is a separate C.2.1 claim naming `u`, `d`, `r`, `t`, polarity, and effective scheme;
 7. observed loss stays in evidence while permitted loss stays in the bounded-use claim;
 8. current ordinary reliance uses the A.10 branch for the same bounded use; when an actual named assurance claim is current, use its B.3 `AssuranceResult` for that use;
 9. no reliance or assurance statement is read as authorization;

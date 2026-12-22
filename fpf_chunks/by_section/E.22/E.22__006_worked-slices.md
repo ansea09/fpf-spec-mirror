@@ -6,12 +6,12 @@ section_id: "E.22:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__006_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:5 — Worked slices"
-line_start: 127944
-line_end: 127984
+line_start: 127664
+line_end: 127704
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -51,11 +51,11 @@ An adequate answer may instead return a proposal worth testing, with the exact c
 
 Deleting the whole source proposal over one unsupported inference can remove its useful propose–criticize–revise construction. Ask the evaluation to inspect both the repaired connection and the contribution it must preserve.
 
-When the ground for one later application changes, retain the source-fidelity judgement and any unaffected use, and reopen the dependent application claim. If a proposed change to the evaluation itself was developed on these cases, use A.19.ECS:4.5 to compare it with adequate execution of the incumbent evaluation and examine an independently grounded new case before claiming broader improvement.
+When the ground for one later application changes, retain the source-fidelity judgement and any unaffected use, and reopen the dependent application claim. If a proposed change to the evaluation itself was developed on these cases, use A.19.ECS:4.5 to compare it with adequate execution of the incumbent evaluation and obtain independent grounds for the proposed reach. A general argument or applicable existing evidence may suffice.
 
-**Exceptional improvement.** A pattern already passes the floor. The frame asks for substantive non-dominated improvements for named coordinates while protecting usability and related-pattern fit. The result gives proposal rows for content improvements such as missing worked cases, source-currentness carry-through, mature-comparator discharge, deletion of displaced apparatus, or relation cleanup, and gives checked no-candidate dispositions for coordinates where no non-dominated content move remains. A `5` on every coordinate is not the aim.
+**Exceptional improvement.** A pattern already passes the floor. The frame asks for substantive non-dominated improvements for named coordinates while protecting usability and related-pattern fit. The result gives proposal rows for content improvements such as missing worked cases, source-currentness carry-through, mature-comparator discharge, deletion of displaced apparatus, or relation cleanup, and gives checked no-candidate dispositions for coordinates where the examined changes offer no warranted improvement within the stated limits, including cost and risk. A `5` on every coordinate is not the aim.
 
-**Absorption.** External review returns many suggestions. The frame asks for `absorptionEvaluation`. The result says which changes improved coordinates, which were already satisfied, which introduced trade-offs, and which belong outside the evaluation.
+**Absorption.** External review returns many suggestions. The frame asks for `absorptionEvaluation`. The result says which changes improved coordinates, which were already satisfied, which introduced trade-offs, which left the defect or its outcome unresolved and which belong outside the evaluation.
 
 **Proposal portfolio.** A candidate improvement campaign needs alternatives before editing. The frame asks for `candidateImprovementProposalEvaluation`. The result returns bounded proposal rows. For example, a proposal to reduce latency and a proposal to reduce energy consumption remain two alternatives with their own trade-offs. Listing the first twice or swapping their display order leaves the proposal set unchanged. A separate protection set can keep both latency and energy coordinates visible. Selection or generation uses its own governing pattern.
 
@@ -65,7 +65,7 @@ This case asserts dated test-bench evaluation Work. The bench is the evaluating 
 
 An exact application of the declared vibration-evaluation operation returns the finding of excessive RMS vibration at one operating point under its result declaration. The result binding connects that application to the finding. The frame, subject-pattern reference, assignment, expected evidence basis, and result-form description remain separate.
 
-The proposal's `reviewLocationDescriptionRef` points to that evaluation row. Its `correctionTargetRef` points to `ImpellerBladeGeometryDescription@v3`, the design episteme that would change. The measurement row is the finding location. The affected coordinate is RMS vibration. The coarse proposal effect is `repairFloor` because the proposal addresses excessive vibration. `kindRestorationCheckDisposition=notTriggered`; the protected trade-offs are efficiency and manufacturability.
+The designer proposes changing blade geometry. Excessive vibration warrants seeking a repair but leaves the choice open. Compare the effects at the affected operating points while protecting efficiency and manufacturability. The proposal's `reviewLocationDescriptionRef` points to that evaluation row. Its `correctionTargetRef` points to `ImpellerBladeGeometryDescription@v3`, the design episteme that would change. The measurement row is the finding location. The affected coordinate is RMS vibration. The coarse proposal effect is `repairFloor` because the proposal addresses excessive vibration. `kindRestorationCheckDisposition=notTriggered`.
 
 If the proposal is selected for a repeated loop, E.23 adds a scale-qualified `ExpectedEvaluationResultChange@Context`. Manufacturing a new impeller remains dated Work under A.15.1 rather than an E.22 result.
 

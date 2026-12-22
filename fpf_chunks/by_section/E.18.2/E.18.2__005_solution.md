@@ -6,12 +6,12 @@ section_id: "E.18.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:4 — Solution"
-line_start: 124468
-line_end: 124581
+line_start: 124176
+line_end: 124289
 dependencies:
   - "A.10"
   - "A.15"
@@ -83,7 +83,7 @@ When the question is whether a proposed calculation on the summaries preserves a
 
 Empty-path identity and associative concatenation belong to the mathematical description. Check E.18’s complete-path admissibility separately, including required side inputs, editions, modes and budgets. Those laws establish neither actual execution nor a prescribed Work order.
 
-For a guaranteed limit, an upper bound on all outcomes of a nonempty admissible domain can suffice. When the agreed criterion permits a specified risk, compare a supported probability or risk bound with that criterion. A list of possible outcomes by itself gives no probability. Reopen the omitted relation only when the available answer leaves the intended judgement open.
+For a guaranteed ceiling, a bound covering all admissible outcomes suffices if the domain is nonempty and the bound lies at or below that ceiling. If that bound exceeds the limit, look for a realizable violation or a closer bound. An overestimate alone cannot establish failure. When the agreed criterion permits a specified risk, compare a supported probability or risk bound with that criterion. A list of possible outcomes by itself gives no probability. Reopen the omitted relation only when the available answer leaves the intended judgement open.
 
 #### E.18.2:4.2 - Expression families
 
@@ -113,7 +113,7 @@ If the claim publishes a graph, table, equation, diagram, card, or other face, u
 
 The same visible source may require several records, but each E.18.2 description chooses one described ontic subject branch.
 
-Ask what happens to the expression itself. A paper flowsheet on a wall can describe valve operations. A controller can also interpret an approved, machine-readable flowsheet to dispatch those operations. To change the drawing for a reader, edit its published representation. To change the running sequence, establish which revision the interpreter loads, what its instructions mean and which commands reach the actuators. A rendering can change while those instructions stay identical. An edited instruction can change the executed sequence when it reaches the running system. For an inquiry into that processing, the interpreted flowsheet is an input to another transformation; for an inquiry into what it describes, retain its correspondence with the equipment (E.18:5.1).
+Ask what happens to the expression itself. A paper flowsheet on a wall can describe valve operations. A controller can also interpret an approved, machine-readable flowsheet to dispatch those operations. To change the drawing for a reader, edit its published representation. To change the running sequence, establish which revision the interpreter loads, what its instructions mean and which commands reach the actuators. For the actual valve movements establish the response of each actuator under load. A rendering can change while those instructions stay identical. An edited instruction can change the executed sequence when it reaches the running system. For an inquiry into that processing, the interpreted flowsheet is an input to another transformation; for an inquiry into what it describes, retain its correspondence with the equipment (E.18:5.1).
 
 A refrigerator principle scheme may include an E.17 publication face, a functional-architecture view, one selected E.18 TFS, a thermodynamic mechanism claim, and an E.18.2 graph or equation description. A network diagram may similarly publish an E.18.2 description of one already selected E.18.NET network.
 
@@ -129,7 +129,7 @@ E.18.2 defines the mathematical description of the selected TFS or network. For 
 | one bounded change under conditions | Apply A.3.4's occurrence test and identity rule to identify the changed referent, boundary, actual change facts, and continuity or reidentification basis. |
 | one selected transformation-flow structure, flow valuation, path, slice, crossing, or refresh locus | Apply E.18's identity, selection-constraint, and local-value rules to select that TFS and identify the local values used by the claim. |
 | one selected network of independently identified TFS or nested-network members and cross-member relations | Apply E.18.NET's membership, boundary, and cross-member relation requirements to select the members and identify the obtaining cross-member relation occurrences. |
-| one A.22-selected CGUS qualified through an independently identified E.18 substrate, with constraints and guarded alternatives whose applied-claim, E.18-event, or independently defined relation basis remains separate, plus preserved/lost structure, neighboring values connected by supporting relations, and stop or reconsideration questions | `E.18.3` qualifies that selected CGUS for this substrate use without identifying the substrate or neighboring values |
+| one A.22-selected CGUS qualified through an independently identified E.18 substrate, with constraints and guarded alternatives whose basis in an applied claim or relation is established separately from the events it concerns, plus preserved/lost structure, neighboring values connected by supporting relations, and stop or reconsideration questions | `E.18.3` qualifies that selected CGUS for this substrate use without identifying the substrate or neighboring values |
 | mathematical-lens adequacy, preserved/lost structure, payoff, or stop condition | `C.29` returns the bounded lens-use result |
 | method | Apply A.3.1's method criteria to identify the `U.Method`. |
 | method-description membership | `A.3.2` tests one C.2.1 episteme against one admitted `U.Method` |

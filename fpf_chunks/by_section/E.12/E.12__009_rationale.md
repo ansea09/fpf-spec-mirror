@@ -6,12 +6,12 @@ section_id: "E.12:8"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.12/E.12__009_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
   - "E.12:8 — Rationale"
-line_start: 117262
-line_end: 117299
+line_start: 117017
+line_end: 117054
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -51,7 +51,7 @@ Its domain is service/interface research; it supplies neither a psychometric wor
 
 Use actual reading when the F.19 conditions require it, particularly when competing reconstructions or an observed miss can change the repair.
 
-In §4.4 the expert can recover the four conditions for using the earlier answer from the preceding list, so the shorter explicit sentence is not automatically a better instruction.
+In §4.4 the preceding list already supplies the conditions for reuse. Judge whether spelling them out again helps the intended reader make that decision.
 
 If the intended reader's first attempt misses one duty, the task-bound comparison can distinguish a hidden antecedent from missing subject preparation.
 

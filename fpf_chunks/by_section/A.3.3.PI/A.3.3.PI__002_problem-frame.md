@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:1 — Problem frame"
-line_start: 14135
-line_end: 14146
+line_start: 14112
+line_end: 14123
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -28,7 +28,7 @@ keywords:
 
 Use this pattern when a description of the present leaves a future result unresolved, or when you want to simplify a predictive account without losing an answer that matters. A total can hide components that change at different rates. A current readout can merge situations whose next outcomes have different probabilities. A summary adequate for the next output can lose information needed two steps later.
 
-**First useful move.** Fix the future question, the horizon and how the inputs are supplied. If an action depends on a later report, use the rule for responding to that report (§4.2.1). Try to derive the requested result or a sufficient bound from the retained information. To exhibit a loss, find two admitted situations with the same description and compare their futures under the supplied change rule. For example, suppose a treatment leaves half the mass of A and a quarter of B. Of one kilogram to be treated, any fraction from zero to one can be A and the rest is B. The total alone lets us predict a range from a quarter to half a kilogram after treatment.
+**First useful move.** Fix the future question, the horizon and how the inputs are supplied. If an action depends on a later report, use the rule for responding to that report (§4.2.1). Try to derive the requested result or a sufficient bound from the retained information. To challenge an exact prediction, look for admissible situations with the same description but different answers. For an estimate, ask whether one answer can meet the tolerance throughout. For example, suppose a treatment leaves half the mass of A and a quarter of B. Of one kilogram to be treated, any fraction from zero to one can be A and the rest is B. The total alone lets us predict a range from a quarter to half a kilogram after treatment.
 
 The Method constructs information sufficient for a stated prediction: additional state values, a usable history, a distribution over possible states or a bound that settles the question. Its result can also identify which missing distinction would change the answer. It connects the state, transition and observation contributions recognized by A.3.3.
 

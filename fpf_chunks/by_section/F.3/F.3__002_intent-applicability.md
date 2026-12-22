@@ -6,12 +6,12 @@ section_id: "F.3:1"
 section_title: "Intent & applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__002_intent-applicability.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:1 — Intent & applicability"
-line_start: 133012
-line_end: 133019
+line_start: 132738
+line_end: 132745
 dependencies:
   - "A.11"
   - "A.7"
@@ -38,5 +38,5 @@ keywords:
 
 **Use this when.** Several expressions or uses from a selected source may carry one meaning, or one expression may carry several meanings that matter to the receiving question. Repeat when a changed passage, edition, or interpretation basis changes that partition.
 
-**Do not use this when.** The local meaning is already clear enough, or the question is whether two meanings from distinct interpretation bases are related. That is an F.9 question. F.3 creates no kind, assignment, cross-source sameness, or permission.
+**Do not use this when.** The local meaning is already clear enough. For a proposed correspondence between two distinct `⟨ReferenceScheme, LocalSenseClaim⟩` pairs use F.9, even within one source. F.3 creates no kind, assignment or permission.
 

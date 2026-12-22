@@ -6,12 +6,12 @@ section_id: "C.20:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:5 — Archetypal Grounding"
-line_start: 66594
-line_end: 66657
+line_start: 66482
+line_end: 66545
 dependencies:
   - "A.1"
   - "A.14"
@@ -61,11 +61,11 @@ The field assembly makes these exact contributions current:
 - `HazardAnalysisMethod-v4` supplies the reusable analysis practice by which those meanings constrain identification and treatment of hazards;
 - `IncidentLearningMethod-v2` supplies the reusable practice by which separately governed incident and evaluation results can challenge or refine the canon claims.
 
-The three exact relation occurrences are `disciplinePartOf(HazardCausalityCanon-v5, SafetyEngineering-SE)@I-SE-core-1`, `disciplinePartOf(HazardAnalysisMethod-v4, SafetyEngineering-SE)@I-SE-core-1`, and `disciplinePartOf(IncidentLearningMethod-v2, SafetyEngineering-SE)@I-SE-core-1`. They share the maximal current continuous obtaining interval `I-SE-core-1 = [2024-04-01T09:00Z, open)`: its left boundary is the dated field-assembly activation at which all three contributions first became jointly required.
+The three exact relation occurrences are `disciplinePartOf(HazardCausalityCanon-v5, SafetyEngineering-SE)@I-SE-core-1`, `disciplinePartOf(HazardAnalysisMethod-v4, SafetyEngineering-SE)@I-SE-core-1`, and `disciplinePartOf(IncidentLearningMethod-v2, SafetyEngineering-SE)@I-SE-core-1`. They share the maximal current continuous obtaining interval `I-SE-core-1 = [2024-04-01T09:00Z, open)`: assume that this assembly first came into existence at that instant with these three contributions (§4). None could have been a part of this field earlier.
 
-At the continuation check `2026-07-31T23:59Z`, each contribution remains required, the canon meanings remain connected to method preconditions and result meanings as stated by the exact whole-forming claims, the same candidate and reidentification rule continue, and no cessation boundary has occurred; therefore the right boundary remains open. If any contribution ceases and later resumes, that part's interval ends at cessation and a new `disciplinePartOf` occurrence begins at resumption. The field assembly requires those contributions, and the reidentification rule admits them as current parts.
+At the continuation check `2026-07-31T23:59Z`, each contribution remains required, the canon meanings remain connected to method preconditions and result meanings as stated by the exact whole-forming claims, the same candidate and reidentification rule continue, and no cessation boundary has occurred; therefore the right boundary remains open. If the part ceases to qualify under §4.2 and later qualifies again, its interval ends at cessation and a new `disciplinePartOf` occurrence begins on return. The field assembly requires those contributions, and the reidentification rule admits them as current parts.
 
-The local A.17 Characteristic `PracticeKnowledgeCouplingReplayability` has the exact subject `SafetyEngineering-SE` and the ordinal A.18 Scale `broken < partial < replayable`: its criterion asks whether the named canon-to-Method constraints and result-to-canon revision routes remain executable across the declared safety-work classes. No constituent can have that whole value alone.
+The A.17 Characteristic `PracticeKnowledgeCouplingReplayability` concerns `SafetyEngineering-SE`. For each declared class of safety work, can the canon constrain the Methods and can their results lead to revision of the canon? On this local ordinal Scale, `broken` means both directions work together in no class, `partial` in some but not all, `replayable` in all. Require a nonempty set of classes. If the evidence allows more than one rating, keep that uncertainty. No constituent has this whole property alone.
 
 If a current use needs a measured value, C.16 requires the exact measurement subject, method, model, Scale, dated measurement Work, uncertainty, and result episteme; the label alone supplies no reading.
 
@@ -75,7 +75,7 @@ The reidentification rule permits a compatible canon revision or replacement Met
 
 For A.1's larger-assembly test, the separately identified rule episteme `EngineeringFieldAssemblyRule-v3` describes a governed larger-field construction whose applicability requires one constituent field to expose stable hazard-constraint meanings, analysis-result meanings, and identity-preserving interfaces to design and verification practices. `SafetyEngineering-SE` has those interfaces and its reidentification rule preserves them, so it is compatible with that possible assembly while remaining the same candidate. The rule episteme does not create the compatibility facts, and this result asserts no actual `disciplinePartOf(SafetyEngineering-SE, Engineering-E)` occurrence.
 
-Consider a verification team that uses the incident reports. Its safety argument now depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Ask an incident investigator what the source records actually date. If they already identify the events on a comparable time basis, the verification team can recover the order without changing the investigation Method. If only receipt times survive and either order is possible, the earlier case remains unresolved. For subsequent cases, the two practices can agree which events must be distinguishable, arrange observations with sufficient timing resolution and test whether investigators can recover the order. The hazard guidance must say which comparisons the results support, and verification teams must be able to apply that guidance to the next case. If the timing is still too coarse, the field now has grounds to limit its inference. A verification team can make use of this improvement as an external customer.
+Consider a verification team that uses the incident reports. Its safety argument now depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Ask an incident investigator what the source records actually date. If event times are comparable and only one order fits their resolution and uncertainty, the verification team can recover the order without changing the investigation Method. If only receipt times survive and either order is possible, the earlier case remains unresolved. For subsequent cases, the two practices can agree which events must be distinguishable, arrange observations with sufficient timing resolution and test whether investigators can recover the order. The hazard guidance must say which comparisons the results support, and verification teams must be able to apply that guidance to the next case. If the timing is still too coarse, the field now has grounds to limit its inference. A verification team can make use of this improvement as an external customer.
 
 A stronger conclusion is possible if a verification discipline actually incorporates the safety field. Suppose its operative assembly requires the safety field to maintain the hazard assumptions used across design comparisons, and its verification findings feed the safety field's incident-learning practice. Establish that the assembly admits the identified safety discipline in that role, that both connections operate in the interval being examined and that the field's continuity rule retains this contribution. Those facts can warrant the particular inclusion under §4.2. A contract for individual reports establishes only the contribution the contract specifies.
 

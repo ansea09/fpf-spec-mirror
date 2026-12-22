@@ -6,12 +6,12 @@ section_id: "E.18.NET:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 125685
-line_end: 125697
+line_start: 125393
+line_end: 125405
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -46,7 +46,7 @@ keywords:
 | Universal cross-flow edge | `creates`, `produces`, `uses`, `input`, `result`, `handoff`, or `transfer` labels stand in for several relations. | Apply the pattern that defines or tests that relation and carry its result. Only after a positive occurrence, test endpoint bindings and other network discriminators separately. |
 | Record makes the world | Filling `directMemberRows[]` or drawing edges is treated as establishing members and relations. | Ground members and relation occurrences first; keep the record descriptive. |
 | Recursive flattening | A parent copies all nested positions and state into one global graph. | Keep finite member paths and expose only the boundary positions needed by the parent use. |
-| Global design/run ladder | One `DesignRunTag` is assigned to the network. | Restore one tag per leaf position binding. |
+| Global design/run ladder | One `DesignRunTag` is assigned to the network. | Restore each applicable tag at its leaf position binding. |
 | Network as actor or workflow | The network builds, evaluates, repairs, schedules, or authorizes. | Name the acting system and its Work, or the decision, gate, or assurance claim and its result; keep the network non-agentive. |
-| Pretty graph as network | A connected diagram is accepted without exact members, relations, constraints, and use frame. | Keep it as an E.18.2 or provisional description until all four A.22 discriminators are recoverable. |
+| Pretty graph as network | A connected diagram is accepted without exact members, relations, constraints, and use frame. | Keep the network sketch provisional until the four A.22 discriminators hold. E.18.2 can already describe a separately established constituent structure. |
 

@@ -6,12 +6,12 @@ section_id: "C.29.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:4 — Solution"
-line_start: 75384
-line_end: 75476
+line_start: 75251
+line_end: 75343
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -66,19 +66,19 @@ Use the relevant method for recurrences, search, optimization or discretization.
 
 ##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
 
-You may take or leave each lot once. Weights are positive integers in one exact unit. Start with zero. Adding a lot of weight w leaves every old sum available and adds a copy of the old sums shifted by w. These are all the choices, since a selection either uses this lot or leaves it out.
+Which targets can I reach, and how? Take a finite list of independently optional increments, each a positive integer in one exact unit. Each may be used once. A whole lot that can be taken or left contributes one such increment. Start with zero. An increment of size w leaves every old sum available and adds a copy of those sums shifted by w. These are all the choices.
 
-**Try one interval first.** Sort the weights in increasing order, keeping ties. Initially P = 0. Before each step we have reached every integer from 0 through P, the sum so far. If `w ≤ P + 1`, the shifted interval starts at or before the next integer. Increase P by w. At the first failure, P + 1 is impossible. The preceding lots fall short and every remaining lot weighs more. Thus passing every step justifies keeping capacity alone for possible totals. To fill any such order from the list, work backwards through the sorted lots. Take the last lot if the order exceeds the capacity before that lot. Subtract what you took and repeat. The interval argument ensures the remainder fits at each step.
+**Try one interval first.** Sort the increments in increasing order, keeping ties. Initially P = 0. Suppose we have reached every integer from 0 through P, the sum so far. If `w ≤ P + 1`, the shifted interval starts at or before the next integer. Increase P by w. At the first failure, P + 1 is impossible. The preceding increments fall short and each remaining one is larger. Passing every step therefore justifies keeping capacity alone for possible totals. To construct a selection for any such target, work backwards through the list. Take the last increment if the target exceeds the sum before it. Subtract what you took and repeat. The interval argument ensures the remainder fits at each step.
 
-**If there are gaps**, a failed scan can still settle a small order. For requests up to a nonnegative integer T, start with just entry 0 marked in a table from 0 to T. For each lot visit t from T down to w. Mark t if `t − w` is marked. Keep existing marks. Going down reads the old table, so a lot cannot be used twice. To name a selection, record the lot when each sum is first reached and follow the subtractions back to zero. The recorded lots then come from successively earlier steps.
+**If there are gaps**, a failed scan can still settle a small target. For requests up to a nonnegative integer T, start with just entry 0 marked in a table from 0 to T. For each increment w visit t from T down to w. Mark t if `t − w` is marked. Keep existing marks. Going down reads the old table, so an increment cannot be used twice. To name a selection, record the increment’s index when each sum is first reached and follow the subtractions back to zero. The recorded increments then come from successively earlier steps.
 
-**If the value of a selection matters**, give each lot weight w and score v. For additive scores keep the best score D(t) at each attainable weight. Initially only D(0) = 0 is available. In the same descending order take the better of
+**If the value of a selection matters**, assign a score v to each increment w. For additive scores keep the best score D(t) at each attainable sum. Initially only D(0) = 0 is available. In the same descending order take the better of
 
 `D(t)   and   D(t − w) + v`
 
-among available candidates. The two cases again exhaust the choices. Earlier choices with the same weight can use the same remaining lots, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To name the lots, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
+among available candidates. The two cases again exhaust the choices. Earlier choices with the same sum can use the same remaining increments, so only the better score matters. If neither exists leave t unavailable. Keep a negative score if it is the best attainable. For a minimum take the smaller. With just group subtotals S and a score c per unit in that group, take the best of `D(t − x) + c·x` over feasible x in S using the table **before** this group. To return an optimizing selection retain the choices by stage or recompute them. A later improvement can overwrite a predecessor. With group tables this recovers group amounts. To identify the increments, keep a witness for each amount you need or arrange access to the lists (C.29.3:4.3.1).
 
-**Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n lots. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the lot list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
+**Price the alternatives.** The scan takes linear work after sorting. Allow T + 1 entries and at most n(T + 1) updates for n increments. When processing whole groups, allow two such tables and up to T + 1 visits per listed group value. Allow space for the input and any reconstruction. Count the bits for indices and signed scores. The table grows with the amount, which can be enormous even for a short list. An index of possible totals can cost more than the original list. For repeated use compare preparing it once with recomputing from that list. Try the capacity bound first if it can settle the decision (C.29.1:4.5).
 
 #### C.29.2:4.4 - Explain the result and progress
 

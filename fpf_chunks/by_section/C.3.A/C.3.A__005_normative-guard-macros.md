@@ -6,12 +6,12 @@ section_id: "C.3.A:4"
 section_title: "Normative guard macros"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__005_normative-guard-macros.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:4 — Normative guard macros"
-line_start: 60048
-line_end: 60149
+line_start: 59986
+line_end: 60087
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -42,7 +42,7 @@ Names such as `Guard_TypedClaim` are editorial handles. A context may alias them
 `Guard_TypedClaim(C, k_claim, claimSignatureEdition, k_receive, receiveSignatureEdition, TargetSlice, thresholds?)` SHALL:
 
 1. recover both exact `KindSignature` editions with the respective kinds as `EntityOfConcern`. Their domains and effective schemes must cover the use. Record an identical declaration once.
-2. Establish declaration compatibility by one of these means.
+2. For a universal claim, establish coverage by one of the following means. For other quantifiers justify the intended inference under their own rules. In particular, existence in a broader kind alone gives no witness in a narrower one.
    - Identity or `SubkindOfObtains(k_receive, k_claim; effectiveReferenceScheme)` under C.3.1. Identify `R_sub : U.SubkindOf` only when occurrence identity matters.
    - An obtaining directional KindBridge from `k_claim` to the independently identified distinct `k_receive` under the paired editions. Recover the current separate assertion with mapping, applicability, definedness, pinned editions, loss, evidence, admitted use and any `CL^k` the assurance or calibration account requires.
 3. require `U.ClaimScope(C)` to cover the exact `TargetSlice`, preserve every declared slice selector, and name an explicit `Gamma_time` when membership depends on time under A.2.6;
@@ -62,8 +62,8 @@ Cover the receiving candidates for which the claim will be used. Inclusion prove
 
 1. identify the candidate under its direct governor before classification;
 2. perform the declaration, kind-compatibility, and Scope/time checks in `Guard_TypedClaim` steps 1–3 for the same editions and slice;
-3. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`;
-4. continue candidate-bearing use only on `true`: for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone claim-kind consequence; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
+3. check receiving admissibility. Refuse on `not-applicable`. If admissibility is unresolved, withhold judgement and refuse use. Only on `admissible` evaluate `J(candidate, k_receive, receiveSignatureEdition, TargetSlice)`.
+4. continue candidate-bearing use only on `true`. Establish the intended inference from `C` and the candidate facts. Then for a proper subkind, the already established `SubkindOfObtains(k_receive, k_claim; RS)` supplies the monotone consequence for a universal rule; for a bridged use, rely only through the obtaining KindBridge and its current assertion, without inventing a source-context candidate judgment;
 5. refuse on known `false` while retaining that value;
 6. refuse on `unknown` and retain what remains unsettled and why, including any missing dependency or support.
 7. for a `true` receiving judgment, complete the R, freshness, and policy checks in `Guard_TypedClaim` steps 4–6 before allowing use.
@@ -84,7 +84,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **What is promised at the join?** To accept every permitted output, establish compatibility over the whole promised output domain. A proof for one batch covers that batch. Restricting a universal claim (§4.1) uses the other direction. Scope widening cannot fix a mismatch. Declaration compatibility alone classifies no actual output.
 
-A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3).
+A filter can ensure every forwarded output meets B's criterion by forwarding nothing. For feasibility find a permitted execution reaching the promised result. For guaranteed delivery establish how the participants, with the means, authority and information then available, can secure it for every required input through every allowed course of events. Trace a rejected input through the proposed repair (§9, E3). For acceptance of actual work match what was due to what was produced (Annex C §C.2).
 
 #### C.3.A:4.4 - Guard_MaskedUse — exact RoleMask use
 
@@ -95,7 +95,7 @@ A filter can ensure every forwarded output meets B's criterion by forwarding not
 1. recover the exact C.3.4 RoleMask declaration episteme, its base kind, pinned base signature edition, intended use, candidate-feature constraints, bindings, dependencies, and definedness;
 2. for cross-context use, compare base-kind identity and recover target declarations; when this use requires a correspondence between distinct kinds, establish the KindBridge relation and assertion under C.3.3 and recover any needed `MaskAdapter` declaration;
 3. check artifact scope separately through USM;
-4. check receiving admissibility; refuse on `not-applicable` without forming a judgment, otherwise evaluate `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)`;
+4. check receiving admissibility and refuse use without forming a judgement if outside applicability or if admissibility remains open. Distinguish `not-applicable` from unresolved admissibility. Only when admissible evaluate `J_mask(candidate, kind, kindSignatureEdition, roleMaskEdition, TargetSlice)`;
 5. continue only on `true`, refuse while preserving known `false`, and fail closed while preserving `unknown`;
 6. keep context predicates out of the candidate-feature criterion; and
 7. apply any justified bridge consequence to R and complete required freshness and policy checks before allowing use.
@@ -110,7 +110,7 @@ For each line, the guard SHALL:
 
 1. recover the same governed claim, quantified kind, and signature edition;
 2. perform the declaration, kind-compatibility, and Scope/time checks in `Guard_TypedClaim` steps 1–3 for that line's slice;
-3. when a line's evidence is candidate-specific, bind each exact candidate, check admissibility, and retain its judgment when admissible;
+3. for candidate-specific evidence bind each candidate, check admissibility and, if admissible, retain its membership judgement separately from the test of the claimed property (EA-3). Exclude defeated support from the union;
 4. complete that line's R, freshness, and policy checks, preserving its bridge consequences;
 5. provide the USM independence justification; and
 6. include no slice outside the union of covered line scopes.

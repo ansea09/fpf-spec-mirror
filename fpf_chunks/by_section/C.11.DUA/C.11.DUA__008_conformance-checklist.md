@@ -6,12 +6,12 @@ section_id: "C.11.DUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:7 — Conformance Checklist"
-line_start: 61770
-line_end: 61784
+line_start: 61665
+line_end: 61679
 dependencies:
   - "A.10"
   - "C.11"
@@ -38,6 +38,6 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.4 | For a disputed criterion, what decision would change under an alternative and who would gain or bear the cost? Check whether the observations support that distinction, what rule applies today and who could change it. |
 | CC-C11DUA.5 | The result supports the judgement or action commissioned by this recipient, or identifies what still prevents it. Keep the useful basis with the decision. Inactive inquiry adds no placeholder, waiver or omission account. |
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
-| CC-C11DUA.7 | The stated continuation is feasible under the current conditions, or the answer identifies the impasse. Future authorization or evidence is not treated as obtained. |
+| CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:4 — Solution"
-line_start: 21243
-line_end: 21448
+line_start: 21209
+line_end: 21414
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -118,7 +118,7 @@ At a change of branch, try carrying forward an assumption peculiar to the previo
 
 **Choose what the expression will do at that place.** Show which participant, value or earlier choice stays the same. Show what now varies, who can vary it and how long that freedom lasts. If the operation changes, make its starting point and direction recoverable. If the grounds change, supply the new grounds or leave the question open. An extra marker helps when the needed relation is already available but the change is easy to miss. Omit it when the expression and the conventions already show the turn in time.
 
-**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Which participant has to choose? Set aside what they could consult or interpret only later. At the time of the choice, which situations would still look alike? To guarantee completion, try an action they can take in all of them. At the next choice, identify who decides then. Group the possible situations by what that participant can tell, including earlier observations they can still use. For each group, find one action that works for the whole group. The actions can differ between groups. Repeat the comparison at each choice, including any branches that become indistinguishable again. If a later choice fails, try changing an earlier action. You can postpone a distinction if you still have a way to finish and can recover the distinction by the time you need it.
+**Could I recover it in time to use it?** Stop at the choice the expression is meant to support. Which participant has to choose? Set aside what they could consult or interpret only later. At the time of the choice, which situations would still look alike? To guarantee completion, try an action they can take in all of them. At the next choice, identify who decides then. Group the possible situations by what that participant can tell, including earlier observations they can still use. For each group, find one action that works for the whole group. The actions can differ between groups. Follow choices all the way to the required result in time. Check branches that become indistinguishable again and loops that can go on offering moves without finishing. If a later choice fails, try changing an earlier action. You can postpone a distinction if you still have a way to finish and can recover the distinction by the time you need it.
 
 **Who sees the whole picture?** If several participants decide separately, try reading the account once for each of them. On each reading, keep only what that participant can use in time, including what they can recall or infer. Could two situations now look alike yet call for different actions under your proposed rules? Look for rules each can follow with their own information. Check that the resulting actions work **together** in every situation ([C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4)). Giving the reader a joint view can hide the need for a message between participants.
 
@@ -214,7 +214,7 @@ I give my verdict later using only the evidence available then. I can always tel
 
 **When will I know what I have to decide?** Suppose the report will be available again at the verdict, but I have to choose a test before I learn which question about the table I will face. I want to be able to answer any such question. There are four possible tables, two choices for A times two for C. If the signal names the method already tried, I ask about the other one and recover the table. If it tells me only whether the report mentions Y, it groups AY with CY. Asking about A after AY repeats a known result and leaves C open. Asking about C after CY leaves A open. Skipping the test helps neither. Even with the report back, I could fail to answer a question about the untested method.
 
-**Back to choosing a form.** For the coverage question, I can put the task first. I need only distinguish Y from the other two tasks, even if the report never returns. If I learn the question later and the report will return, I put the method first. Can I act on the first field, or does the parser wait for the whole record? If both fields are available in time, I can also tell when to skip a test.
+**Back to choosing a form.** For the coverage question, I can put the task first. I need only distinguish Y from the other two tasks, even if the report never returns. If I learn the question later and the report will return, I put the method first. Can I act on the first field, or does the parser wait for the whole record? With both fields in time I can skip a test on AZ or CY for coverage. To answer any later question about the table, I still need the other method’s result.
 
 Try the same comparison on a chart with a mark at the intersection of a method column and a task row. Which coordinate can I read from my position? Which part of the chart will I be able to consult when the reply comes?
 

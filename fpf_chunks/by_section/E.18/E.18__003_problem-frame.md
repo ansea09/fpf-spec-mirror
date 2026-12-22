@@ -6,12 +6,12 @@ section_id: "E.18:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__003_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:2 — Problem frame"
-line_start: 122992
-line_end: 123013
+line_start: 122707
+line_end: 122728
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -43,7 +43,7 @@ One selected `TransformationFlowStructure` can carry many **well-typed flow valu
 
 Under one function-oriented viewpoint P selected through a `U.ViewpointRef`, those valuations may concern transformations of one already identified target holon, for example in a qualified holder-ability claim under A.2.2 or a transformation claim; `VP.Functional`, when used, is only P's ordinary designator. That target remains distinct from the selected structure and does not become a context object merely because an engineering description concerns it; the E.18 `EntityOfConcern` is the selected structure over transformations and adjacent identified positions.
 
-`E.18.1 P2W Problem-to-Work Carry-Through` begins with an accepted `ProblemCard@Context` claim and carries it into whichever method, plan, dated Work, transformation, evaluation, decision, entity, relation occurrence, interpretation, stop, branch, or local return becomes current. For each continuation, state the question now at issue and apply the pattern whose Solution answers it. Before calling one of those values a result, say what it is a result of or for and cite the fact, relation, or binding that makes that reading true; otherwise stop.
+`E.18.1 P2W Problem-to-Work Carry-Through` begins with an accepted `ProblemCard@Context` claim and carries it into whichever method, plan, dated Work, transformation, evaluation, decision, entity, relation occurrence, interpretation, stop, branch, or local return becomes current. For each continuation, state the question now at issue and use the available answer or the methods needed to obtain it. Before calling one of those values a result, say what it is a result of or for and cite the fact, relation, or binding that makes that reading true; otherwise withhold that claim.
 
 Apply the adjacent result-claim assurance check only when a named reliance use needs it, and never mistake the flow position for assurance.
 

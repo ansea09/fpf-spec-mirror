@@ -6,12 +6,12 @@ section_id: "C.37:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:1 — Problem frame"
-line_start: 88241
-line_end: 88262
+line_start: 88010
+line_end: 88031
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -40,11 +40,11 @@ keywords:
 
 **Plain name.** Selecting and using representations for one action.
 
-**Use this when.** One person, team, organization, or other consuming System must take one action or make one decision, and several diagrams, tables, models, records, plans, descriptions, views, notations, or other results may each support only part of that use.
+**Use this when.** A person, team, organization or other System must act and it is unclear what a diagram, table, model, record or other result can support in that decision. Do several accounts supply the needed grounds together? Does one already suffice?
 
 This is the one-use selection branch of representation work. Decide how the receiver may use independently governed candidate results for that action. C.37 does not decide what those results are, whether their subject-side claims obtain, whether an episteme is a view, whether a graph is mathematically admitted, whether evidence may be relied on, or whether the receiving action is authorized. Those answers remain with the patterns that govern those claims.
 
-**Primary working reader.** A practitioner who has more than one plausible way of seeing or carrying information into an action and needs a selection without building a universal representation taxonomy.
+**Primary working reader.** A practitioner deciding which claims to rely on and what they leave open for this action.
 
 **First useful move.** Name the receiver and what they must decide or do. Which fact permits the next action or rules an alternative out? Find a source for that fact. A second source may resolve a question the first leaves open or supply corroboration required by the governing rule.
 
@@ -56,5 +56,5 @@ If retained as a standalone claim-bearing object, it has ordinary C.2.1 identity
 
 **What this buys.** The practitioner can say which candidate is selected, declined, or unresolved for one use; which claim is being carried; what remains hidden or transformed; what result supports the use; and what change requires return or reconsideration.
 
-**Not this pattern when.** Use the pattern governing the candidate and stop when it already returns the complete one-result/one-use selection and limits. Use `E.17.0` for view conformance, `C.29` for a mathematical-lens use, `A.6.3.RT` for changing representation while preserving content, `A.22` for selected structure, `C.13` for a construction or collection question, `E.24.PUB` for publication, and `C.2.P.DR` for declarative-representation overread. Use C.37 only when the receiving action still needs the cross-kind selection account after those results are available.
+**Not this pattern when.** Use the pattern governing the candidate and stop when it already returns the complete one-result/one-use selection and limits. Use `E.17.0` for view conformance, `C.29` for a mathematical-lens use, `A.6.3.RT` for changing representation while preserving content, `A.22` for selected structure, `C.13` for a construction or collection question, `E.24.PUB` for publication, and `C.2.P.DR` for declarative-representation overread. Use C.37 for the remaining question about relying on the result in this action, even for one candidate or two reports of the same kind.
 

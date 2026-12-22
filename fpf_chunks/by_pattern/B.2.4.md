@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.4.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
-line_start: 47532
-line_end: 47698
+line_start: 47470
+line_end: 47636
 dependencies:
   - "A.10"
   - "A.15"
@@ -123,7 +123,7 @@ If the same holder with a different allocation or better coordination suffices, 
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 
-Which necessary contribution cannot be obtained while preserving the existing whole? For example, an operating cell may need coordination and external commitments beyond what the old aggregate can provide. A platform can have commitments that no one service can carry. For a team and its toolchain, trace who can change the enacted Methods. For a theory, test what its interpreted claims can explain.
+Can the existing whole provide the required contributions together while preserving its identity? Which contribution or combination defeats that arrangement? For example, an operating cell may need coordination and external commitments beyond what the old aggregate can provide. A platform can have commitments that no one service can carry. For a team and its toolchain, trace who can change the enacted Methods. For a theory, test what its interpreted claims can explain.
 
 Use B.2 for the remaining comparison and, when required, the test of a candidate new whole. When needed, preserve the comparison in its optional result episteme or an established new whole in its reidentification record.
 

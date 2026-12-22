@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OD.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
-line_start: 97668
-line_end: 98005
+line_start: 97450
+line_end: 97787
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -189,7 +189,7 @@ Enter where a sufficient result is already available. An existing adequate Metho
 
 Construct alternatives far enough to compare their attainable effects, costs and receiving uses. C.40.DC constructs possible directions, C.40.JF tests their joint reachability, and C.40.CU develops a reproducible way. Take the characteristics that matter to the affected roles and specify the constraints for acceptance and the improvements sought. For alternatives compared under common conditions, one dominates another when it does at least as well on every selected criterion and better on at least one. The remaining trade-offs call for a choice. A change of criteria can reveal a different problem and calls for a fresh comparison.
 
-Retain an alternative in an accessible archive when its later use warrants the cost. The portfolio contains the undertakings actually selected within the available capacity, time, authority and resources. A trial can earn its place by opening a direction that current performance alone would miss. Strategizing supplies a justified choice and commitments when the direction or means are unsettled (STR.18). Work on the chosen way and evidence from its use establish what changed.
+Retain an alternative in an accessible archive when its later use warrants the cost. The implementation portfolio contains the undertakings actually selected within the available capacity, time, authority and resources. A trial can earn its place by opening a direction that current performance alone would miss. Strategizing supplies a justified choice and commitments when the direction or means are unsettled (STR.18). Work on the chosen way and evidence from its use establish what changed.
 
 Several routes can be live together:
 
@@ -228,7 +228,7 @@ The typical network thus remains an aid to constructing and revising concrete pr
 
 #### C.40.OD:4.9 - Qualify continuation without promising infinity
 
-Distinguish a better explanation, a new Method, a prepared performer and an accessible offer. What does each now make possible? Compare with the earlier position. For a worthwhile new problem identify who can begin, with what retained means and support, and what would settle it. A proposal can justify asking about feasibility. An opportunity needs a warranted path to a first attempt. Actual inquiry requires a performer, means and work begun. To show self-development identify how the agent chose the next problem, what work it began and what help it used. For growth beyond producing more of the same, find a new class of problems or a change in how further improvements arise.
+Distinguish a better explanation, a new Method, a prepared performer and an accessible offer. What does each now make possible? Compare with the earlier position. For a worthwhile new problem identify who can begin, with what retained means and support, and what would settle it. A proposal can justify asking about feasibility. To claim reachability, establish a path to a first attempt. Actual inquiry requires a performer, means and work begun. To show self-development identify how the agent chose the next problem, what work it began and what help it used. For growth beyond producing more of the same, find a new class of problems or a change in how further improvements arise.
 
 **What choice did a good revision settle for us?** Compare the idea with a close rival. Keep what made it promising while changing that choice. Turn an instruction into a relation. What else could we take as given? If the conditions force the choice, whose purpose do they serve?
 
@@ -258,7 +258,7 @@ The immediate customer result is an adequately processed report. The proposed de
 
 The first lead initially frames the problem as inaccurate estimation. With a development adviser, she reconstructs the episode: which input premise was used, why the first sample supported it only weakly, and where the later output ceased to mean the intended business quantity. They contrast the episode with a familiar feed whose replacement semantics are documented and covered by suitable tests. This shows that the consequential difference is not simply project size or programmer speed. In the new case, the necessary processing operation depends on a source behavior that has not yet been established.
 
-The lead can now state the problem for this report. When an export corrects an earlier record, the customer needs the corrected amount to count once. Replaying a known correction must produce that total and retain the other records. This formulation gives the lead a test for any proposed processing method. It also changes the question from “How many more days do we need?” to “Which source behavior must we establish to choose a valid processing way, and what can we responsibly commit before that is known?” The adviser asks for the competing implications rather than supplying a schedule. The subject specialist helps formulate two feasible possibilities: a feed with stable record identities and explicit revisions, or one without sufficient information for reliable automatic replacement. The first permits a bounded processing construction; the second requires changed source provision or a narrower agreed result. A small obtained source history, its interpretation with the data owner and a replay against a known correction can distinguish those possibilities for this decision.
+The adviser asks what would change the lead’s commitment. With the specialist, the lead works out two possibilities. Corrections must count once and leave other amounts intact. Which entry does the source say a revision replaces? If the same export could mean either a correction or a new entry, with different totals, the lead cannot promise automatic replacement on that evidence. Obtain the missing distinction or agree a narrower result. A stable identifier and an explicit revision rule can support replacement. With the data owner, establish where that rule applies. Replaying a known correction then checks the operation on that history.
 
 This inquiry is not automatically a scientific research programme. Existing professional knowledge may be enough to construct and interpret it. The lead arranges access to a permitted history and obtains the owner's explanation; the specialist examines the relevant semantics; the lead works through what each possible result permits. They preserve the existing task-estimation routine for the part whose premises remain valid.
 

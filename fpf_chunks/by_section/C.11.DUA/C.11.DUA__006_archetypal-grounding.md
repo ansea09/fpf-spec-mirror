@@ -6,12 +6,12 @@ section_id: "C.11.DUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:5 — Archetypal Grounding"
-line_start: 61704
-line_end: 61763
+line_start: 61599
+line_end: 61658
 dependencies:
   - "A.10"
   - "C.11"
@@ -65,7 +65,7 @@ The distinction between the two quantities answers the colleague’s question. T
 
 In this example both formats cover the agreed content and comply with the rules protecting participants. The course permits either without the proposed study. The teaching team will use the revision only if it works with the tools in the room. A thirty-minute setup rehearsal by the instructor in that room can settle compatibility before any students take part.
 
-For planning, the team estimates ninety minutes of preparation per session with the current exercise and thirty with the revision if it works. The room and tools will be the same for all four sessions. The team puts the chance of compatibility at one half and can fit the rehearsal into the preparation window. Among the permitted options the team prefers the one that takes less instructor time.
+Preparation takes an estimated ninety minutes per session now, thirty with a compatible revision. All four sessions use the same room and tools. The team estimates an even chance of compatibility. Time allows for the rehearsal and preparing either exercise afterwards. Among the permitted options the team prefers lower expected instructor time.
 
 If the tools are compatible, the instructor saves an hour of preparation per session, four hours in all. Otherwise the team retains the current exercise and saves nothing. The expected saving is two hours before the rehearsal and ninety minutes after allowing for it. Keeping the current exercise without a rehearsal would forgo that opportunity.
 
@@ -78,11 +78,11 @@ The advice gives the team a decision it can now make about the rehearsal. Compat
 
 #### C.11.DUA:5.4 - Earn a long research horizon
 
-**Example of judging the value of research before an intervention is available.** A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting their predicted ranges overlap in the middle and differ at the ends, even after allowing for measurement error. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
+**Example of judging the value of research before an intervention is available.** A research group has two rival explanations of a recurrent anomaly. Neither yet supports an intervention. For one instrument setting the two ranges of possible readings, including measurement error, overlap in the middle and differ at the ends. The instrument is available for four weeks. A broader survey would exhaust the year's allocation without separating the predictions.
 
 The group must choose a design for its next instrument. A result compatible with only one model would change that design. The group judges the chance and value of resolving this design choice worth the four weeks, after comparing the best other use of that time. A result in the overlap would leave both models in contention.
 
-**Completed advice.** “Use the four weeks for the measurement. Compare the observed result, including its uncertainty, with both prediction ranges. If only one accommodates it, use that finding in the design choice. If both do, retain both explanations. If neither does, check the measurement and reconsider both models. The broader survey offers no comparable basis for the design choice.”
+**Completed advice.** “Use the four weeks for the measurement. Compare the reading with both ranges of possible readings. If only one accommodates it, use that finding in the design choice. If both do, retain both explanations. If neither does, check the measurement and reconsider both models. The broader survey offers no comparable basis for the design choice.”
 
-The attainable gain is a better basis for instrument design. No immediate operational intervention is required. If instrument uncertainty makes every attainable result compatible with both predictions, or a more valuable use of the four weeks becomes available, reconsider the allocation.
+The attainable gain is a better basis for instrument design. No immediate operational intervention is required. If instrument uncertainty leaves the same range of possible readings under both models, or a more valuable use of the four weeks becomes available, reconsider the allocation.
 

@@ -6,12 +6,12 @@ section_id: "A.2.7:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__005_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:3 — Forces"
-line_start: 8520
-line_end: 8532
+line_start: 8499
+line_end: 8511
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -38,7 +38,7 @@ keywords:
 | Direct relation realism vs socially constituted rules | A row does not create predicate truth, while some specialized social relations depend on an accepted act or decision named by their direct rule. |
 | Readable claim vs occurrence identity | Ordinary use should stop at a direct sentence, while a later assertion may need one relation occurrence. |
 | Kind relation vs holder assignment | A relation among kinds may guide a check; each holder assignment must obtain under its own direct rule. |
-| Monotonic order vs residual restriction | True subkind order must preserve every defined classification judgment; many useful semantic restrictions do not. |
+| Monotonic order vs residual restriction | Does satisfying the narrower criterion entail satisfying the broader one in the stated domain? A useful restriction can fail this test. |
 | Joint admission vs compound kind | Several assignments may be required together without creating a combined system-role kind. |
 | Stable predicate vs changing semantic basis | A compatible edition may preserve meaning; a changed rule or identity-bearing basis requires another predicate whose obtaining must be established. |
 | Structure vs representation | A graph or matrix can make organization inspectable without becoming that organization. |

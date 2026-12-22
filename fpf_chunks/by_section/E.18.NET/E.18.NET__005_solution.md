@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 125340
-line_end: 125537
+line_start: 125048
+line_end: 125245
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -62,7 +62,7 @@ As in the first-use result, the four fields identify the direct members, selecte
 
 `forbiddenOverread?`, also called `groundedForbiddenOverread?`, records an optional explanatory guard under F.19:4's plausible-reader test. It remains outside `networkUseFrame` and structure identity. A change to that explanation alone leaves the network unchanged; if its content changes an applied constraint or a use-frame value, compare that existing discriminator.
 
-The direct-member set contains at least two members. Each member is one independently identified `TransformationFlowStructure` or one independently identified E.18.NET-conforming `TransformationFlowStructureNetwork`. At least one selected relation occurrence binds positions in different direct members or in different leaf TFS members reached through them.
+The direct-member set contains at least two members. Each member is one independently identified `TransformationFlowStructure` or one independently identified E.18.NET-conforming `TransformationFlowStructureNetwork`. At least one selected relation occurrence must span different direct members through their admitted positions, including any nested exposures. A connection internal to one member cannot establish one at its parent.
 
 The use frame states the concrete question or action, how this selection will be used, and its stop or return condition. “Current use”, “appropriate network”, and the title of a diagram are not use frames.
 
@@ -101,7 +101,7 @@ ExposedFlowPositionRef := <
 >
 ```
 
-Every hop in `memberPath[]` resolves through the preceding network's direct members. Its final member is the TFS named by `leafFlowPositionRef`. When the path crosses a nested network, the leaf position must be one of the boundary positions that nested network exposes for the current use by the containing network. Two different paths to the same leaf TFS position are two different exposures.
+Every hop in `memberPath[]` resolves through the preceding network's direct members. Its final member is the TFS named by `leafFlowPositionRef`. When the path crosses a nested network, the leaf position must be one of the boundary positions that nested network exposes for the current use by the containing network. Two different paths to the same leaf TFS position are two different exposures. That difference alone establishes no cross-member relation.
 
 The parent network may compose the finite path and use the exposed boundary. It must preserve the nested member’s internal structure without copying or flattening it. A separate mathematical description may flatten the nesting for a declared use when it states what the flattening preserves and loses. `FlowValuation`, `PathSliceId`, actual fillings, and `DesignRunTag` qualify use of a position; they are not part of `FlowPositionRef` or `ExposedFlowPositionRef` identity.
 
@@ -206,7 +206,7 @@ Resolve the record ref first, then match `crossFlowRelationRows[]` by the occurr
 
 #### E.18.NET:4.7 - Keep descriptions, demonstrations, architecture, and Work outside identity
 
-**Which systems do the work, and how do they do it?** For a question spanning several flows, locate the result that connects them. Identify the work that produced it and the work in which it was used. At each end, recover the performer and the method it applied (A.3, A.15). The same connection can matter in two different accounts.
+**Which systems do the work, and how do they do it?** For a handover, evaluation or shared constraint, establish its own participants and test (§4.5). For production and use across flows, locate the result that connects them. Identify the work that produced it and the work in which it was used. At each end, recover the performer and the method it applied (A.3, A.15). The same connection can matter in two different accounts.
 
 * **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. What, if anything, did the system perform? How, if at all, did another performer use it, its action or its result? Both contributions are possible (A.15 §4). For example, a system that carries out a test may also serve the reviewer who uses the warning to stop a release.
 * **A view of the methods** shows how the result obtained by one method contributes to work by another. Identify the operation in which the next performer uses a value, works with a tool or learns how to proceed from a description. Where one method was used to devise another, name the method used and the one devised. To claim that one is a constituent of the other, identify the operation it supplies within that method (B.1.5).
@@ -215,7 +215,7 @@ Try replacing the performer while keeping the method, then changing the method w
 
 **Can you put the two accounts back together?** Try changing which work used which method, or which output reached which user, while keeping both accounts true (C.39:4.3.5). Would you still reach the same conclusion about the work? If the answer changes, find evidence that distinguishes the possible connections. You may need to identify the particular output used, even when you already know who made it and by which method.
 
-**Which part of the network?** In ordinary discussion name the flows and the relation of interest. For a position within a flow or a portion of that flow, use `FlowPositionRef` or `SubflowRef`, respectively (E.18:5.2b). For a connection across flows, name the result or participant and both positions it connects, keeping any other participants the relation needs (§4.5). Call a group of flows a *member network* when it has been identified as a network in its own right and selected as a member (§4.3). To locate a position exposed through nested members, follow the finite `memberPath[]` in its `ExposedFlowPositionRef` to the flow and its local position. A path in a drawing can help you find any of these. State what the path represents before drawing a conclusion about the work.
+**Which part of the network?** In ordinary discussion name the flows and the relation of interest. For a position within a flow or a portion of that flow, use `FlowPositionRef` or `SubflowRef`, respectively (E.18:5.2b). For a connection across flows, name the occurrence with all its participants and the positions they occupy (§4.5). Call a group of flows a *member network* when it has been identified as a network in its own right and selected as a member (§4.3). To locate a position exposed through nested members, follow the finite `memberPath[]` in its `ExposedFlowPositionRef` to the flow and its local position. A path in a drawing can help you find any of these. State what the path represents before drawing a conclusion about the work.
 
 For the same use, these can be two views of one network (§4.2). If you say “network of performers” or “network of methods”, say what connects them. A network of performers who can replace one another and a network of methods taught together would express different relations. If you now want to know which systems can substitute for one another, or which methods can be combined in a proposed design, establish the relevant relations for that question. Apply §4.1 again when the selection changes.
 

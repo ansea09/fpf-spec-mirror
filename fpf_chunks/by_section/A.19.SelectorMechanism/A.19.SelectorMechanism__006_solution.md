@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:4 — Solution"
-line_start: 42177
-line_end: 42343
+line_start: 42127
+line_end: 42295
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,7 +38,7 @@ keywords:
 
 ### A.19.SelectorMechanism:4 - Solution
 
-Identify the candidate set, selection conditions and effective policy. Derive the required pairs. For each one, recover the actual CPM application, eligibility and returned relations. Check the coverage and the source of each token, then establish whether selection can proceed (§4.1). Apply the criteria to those results (§4.2). If the team also needs to develop a new candidate, check what the recipient can actually build (§5.1).
+Identify the candidates, criteria and effective policy. Recover the required CPM comparisons. Which decisions do the results support? Use §4.2 to work this out and §4.1 for eligibility and selection. For developing a candidate see §5.1.
 
 Method semantics and SoTA algorithm families do not live inside the kernel: they connect via `G.2` SoTA packs and wiring modules, and via declared specializations subject to the local restrictions in CC‑A19SelectorMechanism‑10. A claimed refinement, conservative extension or equivalence uses its own comparison test in `A.6.1 §4.8`; the labels `⊑` and `⊑⁺` do not supply that test.
 
@@ -81,9 +81,9 @@ Each argument below is declared separately for Select and SelectEligibility, exc
 | Argument | CNSpecSlot | CN-Spec supplying admission/acceptance and candidate-use conditions | CNSpecRef; 1 |
 | Argument | CGSpecSlot | CG-Spec supplying selector admissibility and default evidence conditions | CGSpecRef; 1 |
 | Argument | MinimalEvidenceSlot | MinimalEvidence override used instead of CGSpecSlot.MinimalEvidence | MinimalEvidenceRef; 0..1 |
-| Argument | comparisonBasis | Finite set of binary CPM Compare application references, each with its left/right pair, realized eligibility and own output binding or explicit absence | ByValue set; 1 |
+| Argument | comparisonBasis | Finite set of binary CPM Compare application references, each with its left/right pair, comparator, realized eligibility and own output binding or explicit absence | ByValue set; 1 |
 | Argument | requiredComparisons | Finite set of required binary comparisons derived from the candidates, criteria and effective policy, including direction/comparator distinctions that affect selection | ByValue set; 1 |
-| Argument | tokenProvenance | Mapping from every consumed token to at least one producing CPM output binding in comparisonBasis | ByValue; 1 mapping |
+| Argument | tokenProvenance | For each use of a token, a producing CPM output binding for that pair, direction and comparator in comparisonBasis | ByValue, 1 mapping |
 | Argument | claimScope | `U.ClaimScope` for claims about comparability and selection under the specified conditions. `CandidateSetSlot` binds the candidates considered in this application. | ByRef; 1 |
 | Argument | selectedSlices | Set of selected U.ContextSlice members of claimScope under A.2.6 | ByValue set of references; 1 set |
 | Argument | characteristicPredicate | A.19 CharacteristicSpacePredicate basis shared as required with the relevant CPM members | ByValue; 0..1, explicitly absent when none governs the use |
@@ -123,19 +123,19 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
   1. **Set‑returning by default:** a conformant `Select` MUST return a declared selected set by default. It MUST NOT silently collapse partial orders or incomparabilities to a single winner; a singleton outcome MUST follow from the explicit criteria applied to the admitted comparison outcomes.
   2. **No hidden thresholds or constants:** a conformant publication MUST NOT smuggle thresholds, weights, dominance rules, or tie‑breakers. Selection‑level commitments MUST be explicit in `CriteriaSlot` and, where needed, in policy defaults exposed through `TaskSignatureSlot`. Admissibility and acceptance thresholds are applied only via `SelectEligibility` using `CNSpecSlot.acceptance` and the effective evidence policy (`MinimalEvidenceSlot?` or `CGSpecSlot.MinimalEvidence`).
-  3. **No hidden scalarization or token aggregation by assertion:** a conformant publication MUST consume `ComparisonResultSlot` as the union of the finite basis members' justified set-valued or partial outputs. Every consumed token MUST be traceable to at least one producing CPM application. Scalar summaries or relation tokens inferred from a missing pair, empty output, `degrade`, or `abstain` are forbidden; scalar summaries, if produced at all, are report-only unless explicitly promoted by policy outside suite closure.
+  3. **Use the justified relations.** `ComparisonResultSlot` contains the union of the finite basis members’ justified outputs. For every use of a token identify a producing application for that pair, direction and comparator. A missing pair, empty output or guard judgement alone supplies no relation. Under `degrade` use only relations `Compare` establishes for the permitted use. Scalar summaries are report-only unless explicitly promoted by policy outside suite closure.
   4. **Evidence gating is explicit:** when selection depends on evidence, it MUST cite either `MinimalEvidenceSlot` or the effective `CGSpecSlot.MinimalEvidence` policy and evaluate selection with the tri-state predicate. Candidate-level ineligibility handling MUST be explicit in current criteria or upstream results and bound by the selection application; the kernel MUST NOT invent evidence thresholds.
   5. **No competing defaults:** effective `PortfolioMode`, dominance regime, and other defaults come from declared policy refs and are bound by the application.
   6. **Binding changes require a new selection:** `Select` does not change candidate universe, comparison-application basis membership, required comparison coverage, any member's pair, eligibility or output binding, selection conditions, A.19 predicate basis, claim scope, selected context slices, reference scheme or plane, or evaluation window. A changed binding is another selection application and may require new binary comparisons.
-  7. **Guard-output separation:** `GuardDecision` is not a selected-set member. On `abstain`, no `SelectionSlot` value is fabricated. A `degrade` eligibility value permits a reduced set only under the bound failure behavior and criteria.
+  7. **Guard-output separation:** `GuardDecision` is not a selected-set member. On `abstain`, no `SelectionSlot` value is fabricated. A `degrade` eligibility value restricts use as the bound policy and criteria prescribe. The set may stay the same.
 
 * **AdmissibilityConditions** (tri-state guard; fail-closed on missing admissibility, comparison coverage, token provenance, or evidence)
 
   * `SelectEligibility(CandidateSetSlot, ComparisonResultSlot, CriteriaSlot, CNSpecSlot, CGSpecSlot, TaskSignatureSlot?, MinimalEvidenceSlot?; selection-use bindings) → GuardDecision ∈ {pass|degrade|abstain}`.
-  * `pass` requires: (i) every basis member's pair lies inside `CandidateSetSlot`; (ii) the basis covers every binary comparison required by the candidate universe and explicit selection conditions; (iii) every consumed relation token traces to a member's own output binding; (iv) explicit selection conditions and tie-breakers; (v) compatible claim scope, selected A.2.6 context slices, reference plane, and evaluation window across the basis and selection, together with any A.19 predicate governing the comparisons or selection criteria; (vi) coherent CN-Spec and CG-Spec editions; and (vii) satisfied admission, acceptance, and effective MinimalEvidence predicates under their owners.
+  * `pass` requires: (i) every basis member's pair lies inside `CandidateSetSlot`; (ii) the basis covers every binary comparison required by the candidate universe and explicit selection conditions; (iii) each token use traces to the corresponding member output and the justified relations suffice for the requested selection; (iv) explicit selection conditions and tie-breakers; (v) compatible claim scope, selected A.2.6 context slices, reference plane, and evaluation window across the basis and selection, together with any A.19 predicate governing the comparisons or selection criteria; (vi) coherent CN-Spec and CG-Spec editions; and (vii) satisfied admission, acceptance, and effective MinimalEvidence predicates under their owners.
   * If `MinimalEvidenceSlot` is absent, `SelectEligibility` MUST evaluate evidence against `CGSpecSlot.MinimalEvidence`, and missing or unknown evidence MUST NOT yield `pass`.
-  * A basis member with `GuardDecision = degrade` may support a reduced set only when a current selector policy names the candidate-level failure behavior and the remaining basis still covers the comparisons required for that reduced use. The selection application binds that policy and its own realized eligibility value.
-  * If a required comparison lacks a completed Compare application (including abstention by CompareEligibility), or a consumed token cannot be traced, `SelectEligibility` returns `abstain`. There is no selected set.
+  * A member with `GuardDecision = degrade` permits only a use specified by current selector policy. The policy states which candidates remain eligible and for what purpose. The basis MUST still cover the required comparisons and establish the relations needed for that use. Bind the policy and the selector’s own eligibility result.
+  * Return `abstain` for a missing required `Compare` application (including abstention by `CompareEligibility`) or untraceable token use. If the relations leave the selection open and no expressly permitted restriction settles it, also abstain. Return no selected set.
 
 * **Applicability:**
 
@@ -167,7 +167,7 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
   To replay the selection, recover:
 
-  * the candidates, required pairs and any missing results, including known abstentions by CompareEligibility. For each basis member recover the CPM application, pair, realized GuardDecision and returned token set or explicit absence. Trace each consumed token to its producing member.
+  * the candidates, required pairs and any missing results, including known abstentions by CompareEligibility. For each basis member recover the CPM application, pair, comparator, realized GuardDecision and returned token set or explicit absence. Trace each token use to its corresponding output.
   * one `U.ClaimScope`, selected A.2.6 context slices, the optional A.19 predicate basis (explicitly absent when none governs), effective reference scheme and plane, and evaluation point or interval shared as required by the selection conditions;
   * `CNSpecRef.edition`, `CGSpecRef.edition`, and `TaskSignatureRef.edition` when TaskSignature is used;
   * the effective MinimalEvidence policy, either the explicit override or `CGSpecSlot.MinimalEvidence`;
@@ -185,6 +185,8 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 1. **Selection consumes a traceable finite basis of upstream CHR products; it does not invent them.** Any indicator-derived scoring or comparison input retains its A.19 basis and the UINDM positions selected under that declaration. A changed basis requires rechecking affected upstream position resolutions and dependent results, preserving reuse where their grounds still hold; the selector cannot carry old naked indices into the new declaration.
 
    The selection application binds binary CPM applications separately and supplies `ComparisonResultSlot` only as the union of their justified outputs. If two comparisons both report “left wins”, read each result with its own pair. A union containing those words once cannot identify the two winners. The kernel MUST NOT perform normalization (UNM), indicatorization (UINDM), scoring (USCM), folding (ULSAM), comparison (CPM), batch-result fabrication, or missing-pair completion inside `Select`. If a scalar “overall score” is desired, it must be declared upstream as an admissible scoring or comparator choice, not invented inside selection.
+
+   **Do the results settle the selection?** For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
 
 2. **Threshold discipline (acceptance is not selection).** Acceptance and admission thresholds are not selection criteria: they remain in their governing declarations and are applied only through `SelectEligibility`. Selection-level tie-breakers, `PortfolioMode`, and selected-set constraints may exist, but they MUST be explicit in current criteria or policy refs and bound by the selection application, never hidden as unnamed constants.
 

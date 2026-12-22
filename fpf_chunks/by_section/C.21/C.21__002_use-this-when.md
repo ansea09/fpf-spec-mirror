@@ -6,12 +6,12 @@ section_id: "C.21:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:0 — Use This When"
-line_start: 66787
-line_end: 66799
+line_start: 66675
+line_end: 66687
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -50,7 +50,7 @@ keywords:
 
 Use this pattern when you need to characterize the health, maturity, or structure of an already identified discipline for a practical decision. Typical questions concern reproducibility, formal standard status, actual adoption, cross-tradition alignment, disruption balance, evidence resolution, diversity, engineering-claim recoverability, or pressure to mistake representations for their subjects.
 
-**What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, entropy and concentration are read in the same direction, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
+**What goes wrong if missed.** Field-health claims become labels: incompatible readings are compared, ordinals are averaged, formal approval is treated as adoption, one reads entropy as concentration, stale evidence looks current, and a dashboard or standards list is treated as the discipline or as proof of health.
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 

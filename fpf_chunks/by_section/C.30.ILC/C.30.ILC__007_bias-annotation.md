@@ -6,12 +6,12 @@ section_id: "C.30.ILC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:6 — Bias-Annotation"
-line_start: 80086
-line_end: 80098
+line_start: 79880
+line_end: 79892
 dependencies:
   - "A.10"
   - "A.22"
@@ -48,7 +48,7 @@ keywords:
 * **Pseudo-level bias.** `Level`, `layer`, or `scope` sounds precise but no declared composition scale or declared scope exists. Repair through `declaredHolonScaleRefs` or `declaredScopeRefs`.
 * **Generic-structure-conflict bias.** Before treating a conflict as architectural under this pattern, identify the affected parts, wholes or uses and how the structure couples their outcomes. Different uses of one system can conflict at a single scale. Use `C.30`, `C.30.ASV` or the subject pattern while the link remains unknown.
 * **Frustration-ontology bias.** A useful conflict or frustration entry label becomes a new first-order architecture kind, physics ontology, biology ontology, or psychology claim. Repair by recovering declared composition scales or declared scopes, the structure carrying the affected parts or scopes, conflict carriers, residual-bearing locus, and the subject pattern for any lens, proof, evidence, mediation, or synthesis claim.
-* **Global-optimizer bias.** Local optimization at one composition scale or declared scope is used as if the architecture optimizes one global function. Repair by keeping the local optimization claim as a triage input unless `C.29` supplies an admissible mathematical-lens use with recoverable level mapping or scale mapping and the candidate-set or decision pattern carries any synthesis or selection claim.
+* **Global-optimizer bias.** To claim that the arrangement is optimal for the whole, justify the objective for the whole or make the conclusion conditional on that objective. Establish feasibility and show why no permitted alternative does better. Trace how local choices affect that objective, including shared resources and interactions. Use `C.29` for any remaining mathematical question and the relevant candidate or decision pattern for synthesis or selection.
 * **Measurement-first bias.** A number is used as a cross-scope residual without identifying its characteristic, bearer or comparison basis. Use `C.16` or the applicable characteristic rule to establish that measurement; it may help discover the residual before architecture triage is complete. The architecture conclusion still needs the affected scopes and structural relation.
 * **Mediation-default bias.** Every conflict is treated as ethical mediation or negotiation. Repair by checking whether the use under repair is architecture structure, allocation, interface grammar, control, work or evidence scope, source-return, or another architectural relation linking the affected scopes.
 * **Synthesis-jump bias.** A local residual immediately triggers candidate generation. Repair by identifying the first admissible architecture move before applying `C.32.MLAO` and `C.32`; use `G.5` only when selected-set result declaration is current.

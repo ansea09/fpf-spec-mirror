@@ -6,12 +6,12 @@ section_id: "E.10:19"
 section_title: "E.10 regression cues (concept-only “diff” triggers)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__021_e-10-regression-cues-concept-only-diff-triggers.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:19 — E.10 regression cues (concept-only “diff” triggers)"
-line_start: 112104
-line_end: 112122
+line_start: 111858
+line_end: 111876
 dependencies:
   - "A.10"
   - "A.15"
@@ -74,6 +74,6 @@ Re-review your prose when any of these happen:
 * **A declarative representation starts to sound imperative** → recover the represented object and correspondence through `C.2.P.DR` or the exact subject pattern, with `C.29` for mathematical-lens use. Treat a path, table, dashboard, formula, or pattern relation as action only when an action claim is established.
 * **New token minted** → ensure `LEX.TokenClass` is declared and perform collision checks. If an enumeration is current, name its closed value set, classified kind, and classification rule; add a `CharacteristicSpace` only when the enumeration is the declared CSLC scale of one named `U.Characteristic`.
 * **Suffix drift** (e.g., `…Work` on a plan) → fix via **LEX.Morph**.
-* **A label is reused across local sources, practices, or schemes** → recover each local meaning. Keep them distinct unless an F.9 Bridge obtains between exact cells; state any proposed use and reliance separately.
+* **A label is reused across local sources, practices, or schemes** → preserve the local meanings. Is an F.9 Bridge claimed? If so, establish what correspondence it supports between which exact cells. Check proposed transfer and reliance separately.
 * **A guarded head needs a new label** → prefer a guarded-head note first; if no admissible existing token remains for one durable reusable name, settle the value and its use, record the applicable **F.8** decision, and use **F.18** plus an **F.17** row when public publication is current.
 

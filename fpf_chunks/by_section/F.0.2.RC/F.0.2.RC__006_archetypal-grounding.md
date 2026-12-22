@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:5 — Archetypal Grounding"
-line_start: 132218
-line_end: 132247
+line_start: 131944
+line_end: 131973
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -30,9 +30,9 @@ This constructed case starts with handbook H, edition 3, §4: “Reuse an earlie
 
 A candidate language has a “Reuse review” entry and cites H and L, but its body says only “reuse the prior review for display changes”. The destination map marks H §4 and L §2 as covered.
 
-The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
+The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question, grounds and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
 
-After repair, the body states the matching-claim/question/window condition and the local source stop. Repeat the same use: the reader can now distinguish permitted reuse from a recheck lacking its basis. This is a constructed content check, not a measurement of review effectiveness.
+Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck any judgement whose basis changed.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
 
 #### F.0.2.RC:5.2 - Change one source without rewriting the repertoire
 

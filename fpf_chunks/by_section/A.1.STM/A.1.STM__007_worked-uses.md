@@ -6,12 +6,12 @@ section_id: "A.1.STM:5"
 section_title: "Worked uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__007_worked-uses.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:5 — Worked uses"
-line_start: 4856
-line_end: 4951
+line_start: 4841
+line_end: 4936
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -75,7 +75,7 @@ If later operation shows that reliable water delivery depends on an upstream res
 
 A shared laboratory has agreed test commitments to the extended enterprises supplying water-supply pumps and irrigation pumps. Water-supply pumps face frequent starts; irrigation pumps run continuously. These product uses require different test conditions. The laboratory has eight available bench-hours tomorrow, with four promised to each product line. A water-supply failure now needs four additional diagnostic hours. Renaming that work a priority project would not supply twelve hours or settle the irrigation commitment.
 
-The laboratory manager compares the consequences: delaying diagnosis blocks the water-supply commissioning decision; displacing the irrigation test delays its delivery. No qualified extra shift is available. A qualified external laboratory can perform the irrigation Method and return the required result before its deadline, including sample transport. Outsourcing is allowed for that result, and the manager has authority to buy it within a reserve that covers the confirmed price.
+The laboratory manager compares the consequences: delaying diagnosis blocks the water-supply commissioning decision; displacing the irrigation test delays its delivery. No qualified extra shift is available. Both water-supply jobs, including preparation, fit the eight hours in order after their samples arrive and before their deadlines. A qualified external laboratory can perform the irrigation Method and return the required result before its deadline, including sample transport. Outsourcing is allowed for that result, and the manager has authority to buy it within a reserve that covers the confirmed price.
 
 The manager obtains that commitment, informs the affected receivers and keeps the eight internal hours for the promised water-supply test and the additional diagnosis. Both product requirements and deadlines remain explicit. The decision is local because the manager's delegated authority covers the changed provision and expenditure. Without a suitable external commitment or that authority, the manager would have to return the unresolved trade-off to those entitled to change the product commitments; calling the laboratory the SoI would not settle it.
 
@@ -107,7 +107,7 @@ The manufacturer, its contributing organizations and customer agree the work and
 
 The customer's component-production work uses the machine as a means of production. In the extended enterprise organized to supply components for a receiving use, the components are the product SoIs. That use gives the construction and provision choices their reason. In work maintaining this capability, the machine is the local system-in-hand. Its repair can finish under its own acceptance conditions before another component is produced. Changing contractors need not change either the reason for the repair or the point at which the customer can accept it. Check whether the new contractor can meet those terms.
 
-Suppose, for example, that the customer must also be able to reconsider a rejected repair method if any one of the required checks is dropped. Access to the machine ends at handover. Both contractors can say whether the method passes today. One can supply each test result. The other's instrument stops at the first failure. If the customer drops that check, an untested condition may decide the new verdict. Before choosing the contractor, find out who can change the order or arrange a second run and whether the reports would then suffice (C.39.MC §4.4.1). If the customer might replace a check, establish how to obtain the new result as well.
+Suppose the customer can drop one check after handover and every retained check must pass. One contractor reports every result. The other stops at the first failure and loses access at handover. Could the customer still reconsider a rejected repair method? With fixed independent checks and stable results, repeat before handover without the first failed check if possible. A second failure rules out acceptance under any single omission. If all remaining checks pass, dropping the first failure reverses the rejection. If two complete orders must be set in advance, use one order and its reverse. Each retained check precedes the omitted one in one run or a retained failure already settles the verdict (C.39.MC §4.4.1). Before choosing the contractor, establish which tests and reports it can supply in time. Replacing a check can require a new result.
 
 In general, derive the capability you require of the creator from the choices the recipient must retain. Watching a creator carry out a supplied test plan can show whether it can run the test. To assess whether the creator can devise the test, leave that choice to the creator (A.2.2 §2.1).
 

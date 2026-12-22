@@ -6,12 +6,12 @@ section_id: "C.32.MWA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:7 — Conformance Checklist"
-line_start: 85059
-line_end: 85074
+line_start: 84828
+line_end: 84843
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -49,5 +49,5 @@ keywords:
 | **CC-MWA-8 — Conflict and moved burden** | When the work depends on a conflict, identify the conditions that cannot jointly hold. For a claimed improvement, account for material burdens the change moves to other participants or occasions. |
 | **CC-MWA-9 — Conditional product branch** | A guidance-product boundary comparison develops the arrangements that could serve the receiving practice and explains any consequential exclusion. Other product boundaries have their own alternatives. |
 | **CC-MWA-10 — Deliberate/distributed distinction** | Project choice and intervention remain distinct from cultural generation, transmission, recognition, selection, retention, and loss. |
-| **CC-MWA-11 — Usable result** | A cold reader can recover the short synthesis, any alternative required by the decision, the next use, and the stop or reopen condition without reading symbolic assurance first. |
+| **CC-MWA-11 — Usable result** | A prepared reader new to this account can recover the short synthesis, any alternative required by the decision, the next use, and the stop or reopen condition without having to invent an operation. |
 

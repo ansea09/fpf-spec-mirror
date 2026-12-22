@@ -6,12 +6,12 @@ section_id: "A.11.OP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:7 — Conformance Checklist"
-line_start: 30368
-line_end: 30384
+line_start: 30342
+line_end: 30358
 dependencies:
   - "A.10"
   - "A.11"
@@ -40,7 +40,7 @@ keywords:
 | --- | --- |
 | `CC-A11.OP-1` Proposed step | Which action or use of apparatus is under consideration, on what occasions and up to which decision, result, assurance or recovery? |
 | `CC-A11.OP-2` Substantive receiver | Identify the receiving use and what it depends on beyond recording that the step was completed. |
-| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
+| `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step and with any other omissions allowed at the same time. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
 | `CC-A11.OP-4` Material plausibility | Each claimed difference has the basis appropriate to its subject, evidence, risk, causal, decision, or assurance claim; bare logical possibility and information volume are insufficient. |
 | `CC-A11.OP-5` Deterministic realization | Keep the step when it produces a needed result that would otherwise be missing. Check separately whether anyone undertook to perform it again. |
 | `CC-A11.OP-6` Delayed decision value | For an inquiry proposed for a later decision or reliance, at least one materially plausible result reaches that named use inside the horizon. This contribution is not sufficient to require acquisition; a live inquiry decision also establishes obtainability and worthwhile contribution under its direct owner. |

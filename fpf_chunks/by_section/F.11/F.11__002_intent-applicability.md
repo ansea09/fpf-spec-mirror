@@ -6,12 +6,12 @@ section_id: "F.11:1"
 section_title: "Intent & applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__002_intent-applicability.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:1 — Intent & applicability"
-line_start: 136211
-line_end: 136225
+line_start: 135937
+line_end: 135951
 dependencies:
   - "A.13"
   - "A.15"
@@ -48,7 +48,7 @@ keywords:
 **Intent.** Give the reader four practical questions that prevent common category errors:
 
 1. What **`U.Method`**, the way of doing, is meant?
-2. What **`U.MethodDescription`**, the episteme whose one exact `EntityOfConcern` is that Method, is being used?
+2. Which **`U.MethodDescription`** concerns that Method alone and makes a substantive claim about it, even just a precondition? Which edition, if any, did the performer use?
 3. What dated **`U.Work`** occurred?
 4. Did that Work produce a domain-specific output that matters to this claim?
 

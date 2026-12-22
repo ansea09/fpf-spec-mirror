@@ -6,12 +6,12 @@ section_id: "A.22:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:1 — Problem frame"
-line_start: 43068
-line_end: 43116
+line_start: 43022
+line_end: 43070
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -75,7 +75,7 @@ Start from the use that calls for a structural account. Which change of arrangem
 
 1. Identify the subject and the relations on which the recipient’s decision depends. Two independent organizations can authorize a handover through a relation between them. When composition matters, trace a part to the whole whose use it affects, or trace a whole result to the parts whose arrangement can change it. Another System may use a part's output without containing that part. Where several kinds matter, distinguish, for example, the operations of a Method from the performers or performances it calls for.
 2. Choose the relations and constraints that account for that difference. Does the answer depend on a property of each participant, on what one supplies to another or on a condition they must meet together? Identify the participants in each selected relation. Establish each claimed occurrence under its own predicate, including any membership in a whole used in the argument.
-3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the required action or its justification, retain the distinction or find a sufficient premise for the original question.
+3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the required action or its justification, that pair defeats sufficiency. Restore the distinction or limit what you claim. To rely on it, show how the distinctions it retains determine the required answer across the stated range.
 4. State the selection-use frame, the constraints applied, the selected organization and the conclusion it warrants. A design can describe how proposed relations would meet the requirement. Establish that they obtain before using them as the actual structure of an installation.
 
 When the account asserts dated selection Work, establish its independent grounds under §4.1. The act of selecting an organization gives the selector no automatic place in it. If the judgment must persist, identify a separate C.2.1 result episteme whose claim content designates the selected structure.
@@ -106,7 +106,7 @@ StructureQuestionCard@Project:
 
 The `@Project` suffix is a local retrieval cue. If the account separately asserts a composite project `U.Work`, identify that Work and how the current selection, decision or description concerns it. The suffix supplies neither identity nor that relation; the same applies to `ArchitectureStructureKindTriage@Project`.
 
-Stop when the selected organization and next use are clear. Develop a neighboring description, view, publication, extraction, comparison or other claim only when the receiving task needs it.
+Stop when the organization is established as required for that use and the distinctions you kept (§1) support the conclusion, or identify the grounds still needed. Develop a neighboring description, view, publication, extraction, comparison or other claim only when the receiving task needs it.
 
 What goes wrong if A.22 is missed: the practitioner reasons from the visible diagram, source publication, source-use record, lens output, generated representation, project record, or architecture description instead of asking which organization is selected and what loss or reliance boundary matters for action.
 

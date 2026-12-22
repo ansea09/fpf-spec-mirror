@@ -6,12 +6,12 @@ section_id: "C.3.4:5"
 section_title: "Solution — Declaration, Correspondence, and Judgment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__007_solution-declaration-correspondence-and-judgment.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:5 — Solution — Declaration, Correspondence, and Judgment"
-line_start: 59695
-line_end: 59733
+line_start: 59633
+line_end: 59671
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -35,7 +35,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. Otherwise use
+First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. If admissibility remains open, withhold judgement. Only for an admissible candidate and slice use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -45,7 +45,7 @@ An optional pinned-edition representation may list admissible candidates judged 
 
 **Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-For one proposed revision, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4) gives a direct test for implications and forbidden combinations.
+For one proposed revision, first check that at least one combination fits the evidence. If so, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4) gives a direct test for implications and forbidden combinations.
 
 **What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
 

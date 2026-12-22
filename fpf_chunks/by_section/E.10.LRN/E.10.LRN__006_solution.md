@@ -6,12 +6,12 @@ section_id: "E.10.LRN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:4 — Solution"
-line_start: 112205
-line_end: 112266
+line_start: 111959
+line_end: 112020
 dependencies:
   - "A.10"
   - "A.15"
@@ -94,14 +94,14 @@ An FPF pattern is an action-guiding episteme. In a named cultural case it can al
 
 #### E.10.LRN:4.4 - Lightweight local result
 
-Suppose a training record identifies a minimax optimization run, its resulting generator G-17, and sample evaluations T1–T3. The record supports this clarification.
+Suppose a training record records optimization of both networks and links that minimax run to its resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. This supports the following clarification.
 
 ```text
 source wording: the GAN learned the target distribution
 supported clarification:
   - the recorded run optimized generator and discriminator parameters under its minimax objective
   - generator G-17 produced the samples evaluated in T1–T3
-  - these observations support the reported evaluation results; exact distributional recovery remains a separate mathematical claim
+  - use the actual T1–T3 measurements to report performance. Exact distributional recovery needs its own grounds
 continuation: use the statistical-model-fitting Method for any remaining fitting question; examine deployment capability only if the receiving use needs it
 ```
 

@@ -6,12 +6,12 @@ section_id: "F.16:6"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__007_invariants.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:6 — Invariants"
-line_start: 138035
-line_end: 138046
+line_start: 137762
+line_end: 137773
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,10 +50,10 @@ keywords:
 
 ### F.16:6 - Invariants
 
-1. **Claim first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
+1. **Question first.** The reader can identify the worked claim and its practical use. For a method to be reused, the reader can recover what to do when case values change, which premises must still hold and why they suffice.
 2. **Actual subjects.** At the point where a general distinction affects the inference, the reader can tell which object has which type, what relates the objects and how that changes the conclusion. A separate list of types leaves this work to the reader.
-3. **Direct relations.** Every substantive relation cites the pattern that defines or tests it; F.9 is conditional on a real local-meaning relation, and the word *proxy* never supplies an indicator relation.
-4. **Optional aids.** F.17 cells and F.7 tables appear only when they reduce reader effort; their presence or layout does not supply evidence.
+3. **Direct relations.** Identify grounds for each decisive relation. Test a proposed correspondence under F.9. Calling something a *proxy* leaves its relation to the target to establish.
+4. **Reading aids.** Distinguish resolving a necessary meaning from displaying it. No layout supplies evidence.
 5. **Source precision.** Source and edition and the effective scheme are explicit where wording or interpretation changes the claim.
 6. **Time and object distinctions.** MethodDescription, Work, observation, and output remain distinct; windows are stated when they change the result.
 7. **Agency precision.** Every asserted dated Work uses the performer's recovered A.13 core and independent A.15.1 admission. The core includes its obtaining assignment; add F.6 only when the worked claim needs precise assignment-bound attribution. Recover a separately needed local-kind or description claim under its own rule.

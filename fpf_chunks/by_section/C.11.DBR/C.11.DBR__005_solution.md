@@ -6,12 +6,12 @@ section_id: "C.11.DBR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:4 — Solution"
-line_start: 61417
-line_end: 61473
+line_start: 61310
+line_end: 61366
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -33,7 +33,7 @@ Recover the reliance, compare the later result, separate affected from preserved
 
 Start with one earlier result, its issuer or chooser and the receiving use now in question. Find the assumption, expected consequence, evidence-use claim, comparison value, constraint or condition on which that use depended. Recover the subject, configuration, horizon and any condition for reconsideration from the decision, calculation, instruction or responsible contributor.
 
-Test the proposed reliance by explaining its role: did it make an option admissible, support its preference, promise an outcome, or limit where the result could be applied? A nearby document or a plausible retrospective explanation is only a candidate basis. Use the actual rationale, derivation or established subject relation to settle it. If it cannot be recovered, return that uncertainty; do not infer what was intended from the eventual outcome.
+Which premise made an option admissible, supported its preference, promised an outcome or limited its use? Follow the derivation through intermediate judgements. Distinguish the stated reason, what the chooser actually relied on and what would justify the choice today. Use evidence of the original reasoning to establish past reliance. Keep any gap open.
 
 Keep separate grounds separate. A choice of operating arrangement may rely on an expected time saving while a distinct service obligation remains binding. A failure of the saving premise does not establish failure of that obligation. Conversely, if both uses relied on one failed contribution, both belong in the reconsideration.
 
@@ -43,7 +43,7 @@ Establish what was observed, where, when and under which conditions, and what in
 
 Compare the later result with the recovered basis at the same relevant subject, configuration, population, measure and horizon. For each difference in conditions, ask whether a justified transformation makes comparison possible, whether the earlier claim simply concerns another use, or whether the comparison remains unresolved. A weekly total and a per-case rate, for example, answer different questions until volume and scope are aligned.
 
-Apply the condition that matters to this decision. It may be a threshold, a change in preference, lost feasibility, a violated assumption or an agreed condition for return. It need not be numerical. If the original basis contains no applicable criterion, recover what the current use requires; do not silently invent a retrospective threshold and attribute it to the old chooser.
+Apply the condition that matters to this decision. It may be a threshold, a change in preference, lost feasibility, a violated assumption or an agreed condition for return. One occurrence can defeat a guarantee over the whole population. For a forecast establish how the observation bears on future occurrences. If the original basis contains no applicable criterion, recover what the current use requires; do not silently invent a retrospective threshold and attribute it to the old chooser.
 
 The comparison has three useful outcomes:
 
@@ -57,7 +57,7 @@ These are findings about the named use. A large numerical difference can leave a
 
 #### C.11.DBR:4.3 - Bound what changes and preserve the rest
 
-Begin with the known use. Add another receiving decision only when its direct reliance on the changed premise can be established and its disposition matters to the present question. Follow that dependence until no further receiving conclusion can change. A graph, citation or organizational adjacency can suggest where to look but cannot establish the dependency.
+From the changed premise follow each established dependency that matters to the present question, through intermediate conclusions to the decisions that used them. Stop where no further conclusion could change. A link or citation suggests where to look.
 
 State the inspected boundary. Retain decisions and claims whose independent grounds and conditions remain satisfied. Leave an uninspected branch uninspected rather than declaring it unaffected. This reconsideration is bounded by the receiving question; A.10.1 owns unknown-receiver discovery after source change.
 

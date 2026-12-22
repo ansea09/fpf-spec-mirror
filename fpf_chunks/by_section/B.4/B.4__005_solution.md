@@ -6,12 +6,12 @@ section_id: "B.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:4 — Solution"
-line_start: 48942
-line_end: 49020
+line_start: 48880
+line_end: 48958
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -26,7 +26,7 @@ keywords:
 
 ### B.4:4 - **Solution**
 
-Begin with the recipient’s decision. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the choices the recipient supplied and make the rest yourself. To assess unaided choice, obtain the first attempt before showing examples.
+Begin with the recipient’s decision. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the decisions already supplied. Make the remaining choices entrusted to you. To assess unaided choice, obtain the first attempt before showing examples.
 
 Work back from what the recipient will do with the answer. When the scope or model is yours to choose, ask what difference in the subject could change the action or the ground the recipient needs. Whose use is affected? Hold one component’s behavior fixed and vary where, when or alongside what else it is used. Would the decision about the whole change? Hold an overall reading fixed and vary how it arises across parts or occasions. Would a different participant have to act, or would the stated reason cease to hold? Follow the relevant links in each direction until the decision and its grounds are preserved. A rule about each part, dependence of one use on another and an outcome of their combination can require different evidence. A direct ground about the whole can settle the question without reconstructing its parts.
 
@@ -56,7 +56,7 @@ State authority, responsibility, permission, acceptance, or admission through it
 
 #### B.4:4.3 - Keep the four phase claims distinct
 
-Work back from the last time an authorized response could still affect the result. Who can observe what by then? Which responses remain feasible, including retaining the current way? For a guarantee, one choice must work in all cases still possible at that decision, allowing later decisions on what will be known then. If none works, identify the missing timely distinction or limit the promise. Check that participants can act together with their actual information and shared resources. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
+Work back from the last time an authorized response could still affect the result. Who can observe what by then? Which responses remain feasible, including retaining the current way? For a guarantee, one choice must work in all cases still possible at that decision, allowing later decisions on what will be known then. If no common choice works, check first for situations with no feasible response even if identified. Change the means, timing or authority or narrow the promise for those. Elsewhere, which distinction would let the chooser respond in time? Check that participants can act together with their actual information and shared resources. Deliver any commissioned recommendation with its grounds. Obtain a decision or notify another party when required.
 
 To explain an actual adaptation, trace the observation or instruction used, the response chosen and its effect. Compare the relevant property or relation before and after on a common basis. A new indicator or recording practice can change the account alone. Attributing a difference to the response requires grounds for what would otherwise have happened. A new run alone cannot recover a lost fact about an earlier one.
 
@@ -88,7 +88,7 @@ For a cue worth publishing while its interpretation remains open, use `A.16.1` (
 
 **Will the change hide the next reason to revise it?** Compare two ways of correcting the same failure. What would prompt the next developer to reopen the choice? Follow that observation back through each proposed change. Which operations will still produce it? Who will see it and be able to change the rule in time?
 
-For example, a shop’s checker consults the approval register for each joint in a drawing. It rejects a particular joint because approval is pending. To save these checks the developers set the generator to omit every design with that joint. Both arrangements let the same drawings through today. Tomorrow the register may admit the joint. Even with fresh demand, the checker now receives no such drawing. A successor who knows the reason for the exclusion can still miss the approval. Arrange for the register to notify the successor of approval. Or, when demand returns, have the successor resubmit a saved drawing directly to the checker. Ask for a verdict on this joint even if another fails. Use that reply to set the filter before generating designs.
+For example, a shop’s checker consults the approval register for each joint in a drawing. It rejects a particular joint because approval is pending. To save these checks the developers set the generator to omit every design with that joint. If submissions differ only by those omissions and the remaining verdicts stay the same, both arrangements admit the same drawings today. Tomorrow the register may admit the joint. Even with fresh demand, the checker now receives no such drawing. A successor who knows the reason for the exclusion can still miss the approval. Arrange for the register to notify the successor of approval. Or, when demand returns, have the successor resubmit a saved drawing directly to the checker. Ask for a verdict on this joint even if another fails. Use that reply to set the filter before generating designs.
 
 **Back to development.** Compare the cost of obtaining the observation with that of enabling a different response (C.40 §4.2.4). For a claim that the revised service helped improve its own successor, trace a finding from that service to the participant who used it to change the next version. For a gain in capability compare what changes the developer can now devise, implement and test with the assistance that remains (C.43 §4.8).
 

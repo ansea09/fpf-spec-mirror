@@ -6,12 +6,12 @@ section_id: "C.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:4 — Solution"
-line_start: 56258
-line_end: 56420
+line_start: 56196
+line_end: 56358
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -108,7 +108,7 @@ Without a common numerical model, keep the separate support and limitations. A r
 
 You know the number of passes on each test. How many units qualified? Can you name one? For instance, a team might qualify by reproducing at least two of three findings. If there are three teams and each reproduces just one finding, a different one for each team, every finding has a replication and no team qualifies.
 
-For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. Qualification requires at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
+For the general calculation take the same `n ≥ 1` units on each of `m` tests, one pass or failure per unit per test. A unit qualifies exactly when it has at least `k` passes, with `1 ≤ k ≤ m`. Suppose the test totals are the only constraints. Write `sᵢ` for the passes on test `i`.
 
 **Could at least `t` units qualify?** For `1 ≤ t ≤ n`, add the passes, counting at most `t` from each test. The answer is yes exactly when
 

@@ -6,12 +6,12 @@ section_id: "E.14:6"
 section_title: "Archetypal Grounding (System and Episteme cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__009_archetypal-grounding-system-and-episteme-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:6 — Archetypal Grounding (System and Episteme cases)"
-line_start: 117797
-line_end: 117850
+line_start: 117554
+line_end: 117607
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -28,18 +28,18 @@ keywords:
 
 * **Publication (Working‑Model).** Authors state structure using familiar relations (e.g., *Impeller* **ut\:ComponentOf** *Pump*; *Pump* **ut\:ComponentOf** *Skid*).
 
-  For the installed skid, establish the impeller's place in this pump and this pump's place in this skid. A drawing may prescribe these connections for every conforming assembly. To use that drawing for a claim about the delivered skid, connect it to this configuration and its actual assembly. The drawing itself can settle what the design prescribes.
-* **Assurance (downward grounding).** When the publication elects `B.3.5`, first recover the exact skid, parts, direct fastening, coupling, enclosure, terminal, flange, and seal occurrences, the applicable skid assembly rule, and the skid reidentification rule.
+  A drawing can settle what the design prescribes. For an installed skid, establish the pump’s place in that skid. A sealed pump may have arrived assembled. Evidence of installation alone can leave the actual impeller unknown.
+* **Assurance (downward grounding).** For each assertion covered by `B.3.5`, recover the relevant whole, its parts, the direct connections, assembly rule and reidentification rule. For the pump on the skid these may include fastenings and couplings. For the impeller use the pump’s own assembly evidence.
 
-  Then link the readable claim to one current C.2.1 `sum` trace that reports those facts and declare `validationMode=axiomatic`.
+  Link each covered assertion through `tv:groundedBy` to one current C.2.1 `sum` trace reporting the relevant facts and declare `validationMode=axiomatic`.
 
   If another named current requirement calls for a construction account, follow its stated obligations instead of borrowing `B.3.5` automatically. The account remains below the Working-Model; order and time stay in their own relation families.
 * **Reading result.** Readers see the Working-Model relations first. A construction account supports those claims; the relations retain their own definitions.
 
 #### E.14:6.2 - `U.Episteme` - Working-Model first; Logical, Mapping, and exact empirical support as appropriate
 
-* **Publication (Working-Model).** Authors connect meaning-bearing epistemes or publications using exact knowledge relations (for example, **RepresentationOf** or **UsageOf**) in the same human-oriented style.
-* **Assurance (downward grounding).** If the direct knowledge relation is sufficient, stop after the readable claim. When interpretation or alignment needs assurance, select Logical or Mapping support.
+* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval.
+* **Assurance (downward grounding).** If interpretation alone suffices, stop there. Use Mapping for the channel names and Logical support for the rule relating chart values to readings where needed.
 
   When observation supplies the needed basis, retain the target claim, supported result, scope and temporal qualification required by the use.
 

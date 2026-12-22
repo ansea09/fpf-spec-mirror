@@ -6,12 +6,12 @@ section_id: "E.17.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:1 — Problem frame"
-line_start: 119147
-line_end: 119154
+line_start: 118904
+line_end: 118911
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -41,5 +41,5 @@ keywords:
 
 `MultiViewDescribing` lets engineers recognize several epistemes about one entity as views under viewpoint editions and recover cross-view relations only when those relations obtain. Many viewpoint families recur across projects and schools. Engineering teams reuse functional, procedural, structural and interface viewpoints. Governance teams reuse risk, control, compliance and operations viewpoints. Research teams reuse theory, experiment, inference and limitation viewpoints.
 
-E.17.1 provides a pattern for packaging reusable viewpoint families. With it, authors can import them, name them stably, review them once, and keep viewpoint-family identity separate from document labels, publication faces, and publication forms.
+E.17.1 provides a pattern for packaging reusable viewpoint families. With it, authors can import them, name them stably, reuse a review while its grounds hold, and keep viewpoint-family identity separate from document labels, publication faces, and publication forms.
 

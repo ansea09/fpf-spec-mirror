@@ -6,12 +6,12 @@ section_id: "A.21:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:0 — Use this when"
-line_start: 42766
-line_end: 42789
+line_start: 42720
+line_end: 42743
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -36,7 +36,7 @@ keywords:
 
 Use A.21 to decide whether a bounded action or transition may proceed under a named gate profile.
 
-**First useful move.** Identify the action and the rule that applies. For each check it requires, establish the subject and criterion. Apply the rule to each result or its absence. The worst mapped value wins. One `block` settles the value even while another check is outstanding. To start work, establish what the operating rule authorizes on passage of this gate and which other entry conditions apply.
+**First useful move.** Identify the action and profile. Establish the subject and criterion of each check the profile uses. Apply it to each result or absence. With consistent inputs one `block` settles the worst value even with a check outstanding (§4.5). Before starting, check what the rule authorizes and which other entry conditions apply.
 
 **Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Both checks are performed and satisfied. Both results map to `pass`, so the gate returns `pass` (§5.1). If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
 

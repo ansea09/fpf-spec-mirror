@@ -6,12 +6,12 @@ section_id: "A.6.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:4 — Solution"
-line_start: 26585
-line_end: 26834
+line_start: 26551
+line_end: 26804
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -39,7 +39,7 @@ keywords:
 
 ### A.6.7:4 - Solution
 
-Start with what the users must obtain and the conditions of use. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Compare the candidate combinations against the required results and any constraints on using the operations together. Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
+Start with what the users must obtain and the conditions of use. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Check forward too (§4.4). Can the members deliver those results together starting with the available inputs? Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
 
 #### A.6.7:4.1 - `MechSuiteDescription` (data model)
 
@@ -191,7 +191,11 @@ SuiteSpecPins := ⟨
 
 #### A.6.7:4.4 - SuiteProtocols
 
-A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. Express it for the permitted combination. A shared edition alone leaves their order open. The protocol description:
+A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition constrains the combination but leaves the order open.
+
+**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? Carry their actual or guaranteed outputs forward, checking joint conditions as you go. A cycle of promises may supply no starting input. Where a step can be skipped or a guard can abstain, follow what remains possible. State when the protocol can still deliver the promised result and when it stops short.
+
+The protocol description:
 
 * MUST name the member mechanisms it uses,
 * MAY mark steps as optional,
@@ -246,7 +250,7 @@ The case's independently stipulated specification editions are:
 
 These definitions are the cited case specifications, outside the suite description. `OfferBasis@1` gives position `cost` the price Characteristic and EUR ratio scale, and position `quality` the declared defect-free proportion Characteristic and a dimensionless ratio scale. The already admitted measure profiles are A=(10 EUR, 0.8), B=(12 EUR, 0.9). Both use these positions, with complete exact stipulated values.
 
-**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared conditions are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. The one protocol contains four required steps:
+**Filled suite description.** `OfferChoiceSuiteDescription` has `mech_suite_id = OfferChoiceSuite`, membership `{Dcmp, Dsel}`, required spec references `{OfferCN@1, OfferCG@1}`, and required policy/comparator references `{OfferSelection@1, OfferPareto@1}`. Its shared conditions are tri-state eligibility with unknown never passing, explicit numeric admissibility, a set of relation tokens from comparison and a set of candidate references from selection in this suite, without hidden scalarization or totalization, and gate-decision separation. Successful selection requires all four steps. On abstention skip the barred operation. `SelectEligibility` can still assess a proposal with missing comparisons.
 
 | Selected member | Operation | Required references |
 | --- | --- | --- |

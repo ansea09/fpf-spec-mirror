@@ -6,12 +6,12 @@ section_id: "F.7:11"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__012_worked-example-and-application-sketches.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:11 — Worked example and application sketches"
-line_start: 134451
-line_end: 134484
+line_start: 134177
+line_end: 134210
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -53,15 +53,15 @@ Section 11.1 supplies exact source bases for one contrast row. Sections 11.2–1
 | --- | --- | --- | --- | --- | --- |
 | Report selected PLC task runs as provenance activities | IEC task-execution claim; PROV Activity claim | A stated source-local semantic or representation relation, direction IEC → PROV, when established for those entries | PROV omits scan-cycle and scheduling semantics | F.9 or the direct representation pattern plus evidence | Report only the covered occurrence facts; do not infer that every PROV Activity is an IEC task run. |
 
-Performed-Work attribution remains an A.15.1 and F.6 claim about actual Work and system-role assignment. The table supplies neither.
+For actual Work and its performer use A.15.1 and A.13. Add F.6 for attribution to an exact assignment. The table alone establishes none of these.
 
 #### F.7:11.3 - Measured value and target
 
-Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, let n requests complete with that 180 ms mean and m time out. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit if n is at least 90m. Knowing that ratio or a bound that settles the inequality is enough to decide acceptance.
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, bound the total before deciding. A sample or composite indicator requires separate grounds for the agreed statistic and population.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Judge an observed service characteristic against a target | SOSA observation and its result; ISO quantity value if used; ITIL service target | Measurement, scale, and unit relations; F.9 only for a relation between source-local meanings | Composite KPI, sampling, and unit limits | C.16, A.10, B.3, and F.12 | Compare only the named characteristic, population, and window with adequate evidence. |
+| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | With n completions and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Bounds may suffice. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 

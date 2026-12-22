@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:5"
 section_title: "Archetypal Grounding - Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__006_archetypal-grounding-worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:5 — Archetypal Grounding - Worked Slices"
-line_start: 112968
-line_end: 113074
+line_start: 112722
+line_end: 112828
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -122,11 +122,11 @@ Use A.10 to recover the selected claim, exact sources, independently established
 
 Source sentence: "The next move is to heat-treat the shaft."
 
-If this names the reusable way of changing the shaft, recover the Method under A.3.1; use A.3.2 only if the claim depends on a particular episteme's MethodDescription membership. If it places a heat-treatment operation in intended work, recover the WorkPlan or PlanItem under A.15.2.
+If this names the reusable way of changing the shaft, recover the Method under A.3.1; use A.3.2 only if the claim depends on a particular episteme's MethodDescription membership. For a recommendation, say why and when to heat-treat. If it has entered a plan, recover its WorkPlan or PlanItem under A.15.2.
 
 If heat treatment has occurred, recover the dated A.15.1 Work occurrence, affected shaft, method enactment, and result. If the question is whether that intended work can start, recover A.15.5 work-entry readiness.
 
-If the receiving context does not select among them, return the blocker: "Specify whether this describes the heat-treatment method, plans the work, reports completed heat treatment, or asks whether the planned work can start."
+If the receiving context does not select among them, return the blocker: "Specify whether this describes the heat-treatment method, recommends it, plans the work, reports completed heat treatment, or asks whether the planned work can start."
 
 #### E.10.MOVE:5.8 - Clinical readiness
 

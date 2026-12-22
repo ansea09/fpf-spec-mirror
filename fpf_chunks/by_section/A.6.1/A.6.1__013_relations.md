@@ -6,12 +6,12 @@ section_id: "A.6.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__013_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:12 — Relations"
-line_start: 19178
-line_end: 19210
+line_start: 19144
+line_end: 19176
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -70,7 +70,7 @@ For a `U.Mechanism` identification, state that its defining predicate is not sat
 
 For an actual application or binding, retain the §4.5 missing-governor blocker when a required declaration-local predicate, extent rule, or identity rule is absent. When those rules are present, state any known predicate failure or the missing participants and case facts that leave the claim unresolved.
 
-A realization does not obtain when the entity fails to preserve a declared law for admitted use; leave the realization claim unresolved when its required scope, interval, or case facts cannot be recovered.
+Failure to provide a required operation, enforce admission or preserve a law on admitted uses refutes realization in that scope and interval. Leave it open if missing facts prevent a verdict.
 
 Return to the smallest changed object:
 

@@ -6,12 +6,12 @@ section_id: "A.15.6:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:1 — Problem frame"
-line_start: 33813
-line_end: 33850
+line_start: 33760
+line_end: 33797
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -59,11 +59,11 @@ In the process branch, identify whether the question concerns `U.Method`, a `U.S
 
 In the system branch, distinguish the project's system-of-interest from the current subject of inquiry or local work, and an actual holder from a future description. Keep designation, the participants' working agreement, technical classification and assignment as separate claims.
 
-**Three short recognition cases.** Use these before the full pump example.
+**Is this a project, a process or a case?** Choose the question that affects your decision. The same undertaking can raise all three.
 
-- **Project:** a plan designates `PumpUnit-3` for an upgrade. While work is only intended, use A.15.2 for the `U.WorkPlan` and stop there. After performance, use A.15.1 to identify the composite project `U.Work`; add a work-to-pump or work-to-change relation only under its own predicate. Stop when the current plan or Work question is answered—the plan, Work, and pump are not one project object.
+- **Project:** for an intended upgrade to `PumpUnit-3` the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the pump.
 - **Process:** several inspections use `BearingInspectionMethod-4`. Use A.3.1 for that reusable `U.Method` and stop when the way-of-doing question is answered. Open A.22 only when the organization of identified method-side objects and obtaining relations changes the next action, and E.18 only when transformation flow is the question. One inspection Work enacts the Method.
-- **Case:** a failed pressure test opens a closure question about `PumpUnit-3` or about one readiness or acceptance claim. Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Name later release or pumping use, when relevant, as outside the case closure.
+- **Case:** a failed pressure test opens a closure question about `PumpUnit-3` or about one readiness or acceptance claim. Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later release or pumping use from evidence required for closure.
 
 **What goes wrong if missed.** A plan is counted as performed work, a temporary organization is identified with its project, one work occurrence is mistaken for a repeatable process, or a case record replaces the named subject or claim whose bounded closure is being managed. Parallel `@Project`, `@Process`, and `@Case` names then create apparent kinds without identity rules.
 

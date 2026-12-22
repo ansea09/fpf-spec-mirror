@@ -6,12 +6,12 @@ section_id: "F.10:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:5 — Archetypal grounding"
-line_start: 136080
-line_end: 136111
+line_start: 135806
+line_end: 135837
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,7 +47,7 @@ keywords:
 
 **Which conclusion does the availability figure support?** The service operator reports 99.95% availability in July. The measured result (C.16) is the share of the agreed service hours during which users could connect. The report states that claim (C.2.1). Under the monitoring scheme, the calibrated observations and the coverage of those hours warrant `EvidenceStatus=Measured` for the claim (A.2.4).
 
-**Compare two uses of the same threshold.** A customer shortlists services with at least 99.9% availability over those July hours, using this measure. The reported 99.95% qualifies the service for the shortlist. The customer had also asked the operator for 99.9% availability. What did the operator undertake to provide? Look for the terms the parties accepted. If they agreed on that same measure, period and threshold, the comparison establishes fulfilment of the availability clause as well. Until you know what was agreed, report the selection result and leave fulfilment open.
+**Compare two uses of the same threshold.** A customer shortlists services when the reported value of this measure for those July hours reaches 99.9%. The reported 99.95% qualifies the service for the shortlist. The customer had also asked the operator for 99.9% availability. What did the operator undertake to provide? Look for the terms the parties accepted. If they agreed on the same test on that reported value, the comparison establishes fulfilment of the availability clause as well. Until you know what was agreed, report the selection result and leave fulfilment open.
 
 For the agreed clause, report `ClauseStatus=Satisfied` for July if the status rule assigns that value to a passing result. To explain how the evaluator obtained it, identify the evaluation Work, the rule applied and the values used.
 
@@ -55,7 +55,7 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available whenever either of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 

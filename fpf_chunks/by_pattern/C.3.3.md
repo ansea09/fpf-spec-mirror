@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.3.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
-line_start: 59415
-line_end: 59632
+line_start: 59353
+line_end: 59570
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -74,10 +74,10 @@ One source can use different kinds, several sources the same kind. Names, compat
 2. **Stop on same-kind reuse.** Use the receiving declaration and KB-04. A separate requirement for a current or independent examination still governs the work. Changing practice, team, source, scheme or wording alone requires no bridge.
 3. **Open a bridge only for two distinct kinds.** A `KindBridge` occurrence is an obtaining direct relation between one source kind and one target kind. Its directional predicate states the correspondence and definedness required by the named receiving use. Identify each kind independently under C.3.1.
 4. **Keep the assertion separate.** A C.2.1 bridge-assertion episteme designates the relation when needed and carries paired `KindSignature` editions, mapping rule, selected order-preservation results, loss notes, evidence, and admitted use. Include `CL^k` when the consumed assurance or calibration account requires it. A card, row, F.9 relation, or publication does not make the bridge obtain.
-5. **For candidate-bearing use, evaluate the receiving candidate.** First check admissibility under the receiving signature and slice. For an admissible request, return `true`, `false`, or `unknown` from the target criterion. A supported source fact can determine that answer if its implication for this candidate, criterion and slice is established. Reuse those grounds. Where the mapping loses a difference the target criterion needs, retain the uncertainty or obtain the missing fact.
+5. **For candidate-bearing use, evaluate the receiving candidate.** First establish admissibility under the receiving signature and slice (§6, KB-04). For an admissible request, return `true`, `false`, or `unknown` from the target criterion. A supported source fact can determine that answer if its implication for this candidate, criterion and slice is established. Reuse those grounds. Where the mapping loses a difference the target criterion needs, retain the uncertainty or obtain the missing fact.
 6. **Route consequences narrowly.** When a receiving claim relies on the obtaining bridge, apply only the justified `CL^k` consequence to R. Scope and any sense relation retain their own objects and rules; F and G do not change.
 
-The ordered kind pair determines the relation occurrence. A new scheme or signature edition can call for a fresh test of the correspondence (§6.2).
+The ordered kind pair determines the relation occurrence. Check correspondence for the receiving use. A different use, scheme or signature can change what the same pair supports (§6.2).
 
 `KindBridge` is the direct relation kind governed here under A.6.REL. This spelling does not by itself admit a public dependent U-kind named `U.KindBridge`. If admission later matters, E.24.UK must close it separately.
 
@@ -105,7 +105,7 @@ The separate bridge assertion states whether obtaining is affirmed, denied, or u
 
 Another assertion, mapping expression, card, signature, scheme edition, or publication does not create another relation occurrence. A changed interpretation prompts a renewed obtaining test. If the same ordered participants and correspondence continue, the same relation continues; if not, the prior obtaining claim is no longer current.
 
-**KB-04 (Receiving classification).** Check admissibility for the receiving candidate, signature edition and slice. `not-applicable` forms no classification judgment. For an admissible case, use `true`, `false`, or `unknown` under the receiving criterion. An earlier answer can settle that judgment when its conditions still hold, or when an established correspondence makes its result sufficient under the target criterion. If the target distinguishes cases that the earlier result leaves open, obtain the needed grounds or return `unknown`. An unavailable bridge limits conclusions that depend on it.
+**KB-04 (Receiving classification).** Check admissibility for the receiving candidate, signature edition and slice. `not-applicable` forms no classification judgment. Unresolved admissibility leaves the check open (C.3.2 §6). For an admissible case, use `true`, `false`, or `unknown` under the receiving criterion. An earlier answer can settle that judgment when its conditions still hold, or when an established correspondence makes its result sufficient under the target criterion. If the target distinguishes cases that the earlier result leaves open, obtain the needed grounds or return `unknown`. An unavailable bridge limits conclusions that depend on it.
 
 #### C.3.3:6.3 - Order & Monotonicity
 
@@ -169,13 +169,13 @@ A typed receiving guard first determines whether the same kind continues or a di
 * Compare kind definitions first (§5). For distinct kinds prefer a suitable existing target. Author a needed new declaration before asserting the bridge.
 * Name the relevant standards, editions and environmental conditions. Give the direction, the properties preserved, relaxed or lost and the order facts needed. Mark unresolved order claims `unknown`.
 * Say what the loss changes. For example, “The catalogue groups electric vehicles with combustion vehicles. The import also drops battery readings, so we can no longer select by battery health from these data.”
-* Calibrate any required `CL^k` against preserved properties and concrete counterexamples.
+* Show which target condition follows from which source facts. Justify any required `CL^k` against the chosen anchors using preserved properties and actual losses.
 
 #### C.3.3:8.2 - Review prompts
 
 1. **Identity checked first?** Same kind reused without a bridge, or two distinct kinds and the obtaining correspondence shown? Add Scope or F.9 relations only when the receiving use consumes them.
 2. **Check the order claims.** Any `⊑` inversions? Collapses disclosed?
-3. **When `CL^k` is used, is it plausible?** Based on preserved properties, not name similarity?
+3. **Is the `CL^k` rating supported?** When rated, can you recover it from the anchors and the stated losses (§8.3)?
 4. **Loss consequences clear?** Do they change the justified inference, require more basis or leave the intended use adequate?
 5. **Definedness area clear?** Outside it, does the guard decline this bridge use while preserving the independent classification result?
 6. **Reliance consequence justified?** Any numerical change to R needs its receiving model; F and G remain unchanged.
@@ -194,7 +194,7 @@ A catalogue editor imports a factory's vehicle classifications. Can a query over
 
 Source kinds `Vehicle` and `PassengerCar`, target kinds `TransportUnit` and `PassengerTransportUnit`, and their declaration editions are independently identified. One KindBridge relation obtains from `Vehicle` to `TransportUnit` and another from `PassengerCar` to `PassengerTransportUnit` under the pinned scheme editions.
 
-The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`, while the EV distinction is collapsed; it records `CL^k=2`, the lost battery-health invariants, and definedness limited to `registryAPI v1.4` in the selected time window.
+The bridge assertion states that source fact `SubkindOfObtains(PassengerCar, Vehicle; sourceRS)` is preserved by target fact `SubkindOfObtains(PassengerTransportUnit, TransportUnit; targetRS)`. Under the declared correspondence, the separate source subkinds of battery-electric and combustion-only passenger cars both map to `PassengerTransportUnit`. The assertion records this collapse and the loss of battery-health data and limits the mapping to `registryAPI v1.4` in the selected time window.
 
 The editor checks receiving admissibility and classification under KB-04. The preserved order allows inclusion of passenger transport units. Any scope translation has its own grounds. The kind correspondence leaves F and G unchanged.
 
@@ -208,7 +208,7 @@ The frontend and gateway use the same request domain, signature-validity conditi
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 
-In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion gives the jurisdictional editions, the age distinction lost and `CL^k=1`. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
+In this example the minimum age is 18 for `AdultPatient` and 21 for `AdultPerson_Y`. The bridge assertion states the jurisdictional editions and the loss. A source pass on the same date establishes the lower bound of 18, leaving ages below and above 21 possible. Suppose the other target conditions hold. A source judgment compatible with both 20 and 22 on the target date leaves the receiving judgment `unknown`. A guard requiring a positive result can refuse use. Any admitted evidence settling the threshold will do, for example a lower bound of 22. A separately required birth-date record remains due.
 
 ### C.3.3:10 - Anti‑patterns & Remedies (informative)
 

@@ -6,12 +6,12 @@ section_id: "A.6.H:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:4 — Solution"
-line_start: 27673
-line_end: 27774
+line_start: 27643
+line_end: 27744
 dependencies:
   - "A.1"
   - "A.10"
@@ -71,10 +71,10 @@ Enter with:
 - the receiving use that would change if the wording were read differently; and
 - any already known definition, constraint, or test and its PatternID locator when that reference must travel.
 
-Return one of:
+Return the applicable results together. A missing rule for one claim can leave another settled.
 
 1. one or more readable direct claims, each naming the predicate or claim family, ordered participants, material qualification, and the PatternID locator when its defining or testing content must be cited;
-2. one next action for a still-current measurement, evidence-use, episteme, publication, Method, plan, Work, production, or completion question: apply the named rule when its entry holds, or stop when no such question remains; or
+2. the next action for each remaining measurement, evidence-use, episteme, publication, Method, plan, Work, production, or completion question: apply the named rule when its entry holds, or stop when no such question remains;
 3. an A.6.RCD `missing-governor[...]` result naming the participants, proposed predicate, affected use, and absent definition, applicability, or occurrence-identity rule. Name a future pattern or declaration need only when one is identifiable.
 
 When evidence cannot yet select among several readings, keep the candidate objects, discriminating questions, and affected receiving use explicit in ordinary prose. Under an already known rule, missing case facts leave the claim unknown; contrary facts can support a negative result. Neither is a missing-governor result. An ordinary shared note may hold the alternatives, keeping each separately recoverable. Its contents may supply claims or grounds, but its presence alone establishes no whole, relation occurrence, identity, coverage, assurance result, or new kind.
@@ -91,7 +91,7 @@ Use the following sequence only as far as the current sentence requires:
 6. **Add construction or selected structure only when the receiving use consumes it.** `C.13` may report already recovered parts, relations, constraints, and a construction rule. `A.22` may identify one selected structure when its selection basis and identity discriminators are current. Their presence alone establishes no direct part or relation; apply the relevant rule to the claims and grounds they supply.
 7. **Recognize or reidentify the whole only when that question is current.** Use `A.1` for holon recognition and `B.2` for a remaining whole-reidentification question after direct existing-whole explanations have been tested. A changed adjective or part list alone decides neither.
 8. **Separate coverage, completion, and performed Work.** Name what is covered, under which scope and criterion, by which relation, and whether the claim concerns a MethodDescription, capability, plan, Work occurrence, production result, evidence set, or another subject. Apply the rule for that subject. For a deliberately asserted dated Work, recover A.13's performer basis and independently admit the occurrence under A.15.1; use F.6 afterward only for attribution through the same assignment. A.15.PROD governs its production claim when applicable. Ordinary practitioner action needs no invented Work identity.
-9. **Stop after unpacking.** State each recovered whole, relation, characteristic, Work, evidence use, or verdict directly. Apply another named rule only when one question remains and its entry holds; otherwise stop with the completed claims or blocker.
+9. **Stop after unpacking.** State the results directly. For each remaining question apply its rule if the entry holds. Say which claims remain blocked and why.
 
 #### A.6.H:4.3 - Classify `integrity` by the claim it carries
 
@@ -121,7 +121,7 @@ If several readings remain possible, compare what each supports for the current 
 
 #### A.6.H:4.5 - Unpack `complete`, `turnkey`, and `end-to-end`
 
-Ask what the claim of completeness allows the next reader to do.
+Ask what the claim of completeness lets the recipient do. For the promise alone establish its scope, conditions and any relevant undertaking. To judge completion or fulfilment derive the required coverage from the applicable promise or completion criterion independently of the items found. Compare what is covered with what is needed, including the connections that make the parts work together. Which gaps are established? Which remain uncertain? Claim completion only to the extent the criterion warrants.
 
 | Candidate reading | What must be named | Direct return |
 | --- | --- | --- |

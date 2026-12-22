@@ -6,12 +6,12 @@ section_id: "A.19.CHR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:7 — Conformance Checklist"
-line_start: 40357
-line_end: 40439
+line_start: 40305
+line_end: 40387
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -93,7 +93,7 @@ If any suite protocol relies on defaults (e.g., `PortfolioMode`), the suite desc
 
 **CC‑A67CHR‑8 (Protocol explicitness + closure).**
 If `suite_protocols` is present, a conforming `CHRMechanismSuiteDescription` SHALL:
-1) express any dependence as an explicit protocol step (no hidden invocation of UNM/UINDM/ULSAM inside score/compare/select), and
+1) express any dependence as an explicit protocol step (no hidden invocation of UNM/UINDM/ULSAM inside score/compare/select), checking that inputs suffice even when an optional fold is omitted, and
 2) satisfy WF‑MS‑2: every step resolves to one member declaration edition and one operation in that declaration, with no unresolved edition choice.
 
 **CC‑A67CHR‑8a (Canonical protocol is available when protocols are published).**

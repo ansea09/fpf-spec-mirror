@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 123032
-line_end: 123418
+line_start: 122747
+line_end: 123133
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -38,9 +38,9 @@ keywords:
 ---
 
 ### E.18:5 - Solution - Transformation-flow structure model and relation disciplines
-**Ordinary uses.** Five uses are central in E.18: name one selected transformation-flow structure; distinguish the selected structure from a flow valuation and from its mathematical descriptions; place gates only on crossings or on a pre-run work-entry claim; preserve the comparison’s required common basis, normalize when needed, and retain declared set returns; and keep cycles under budget plus `PathSlice` refresh.
+**Ordinary uses.** Five uses are central in E.18: name one selected transformation-flow structure; distinguish the selected structure from a flow valuation and from its mathematical descriptions; identify the action each gate governs; preserve the comparison’s required common basis, normalize when needed, and retain declared set returns; and keep cycles under budget plus `PathSlice` refresh.
 
-A gate may authorize or block an intended entry, but it neither creates a future Work occurrence nor fills fields in one. Use S12 when engineering or publication work calls for a viewpoint mapping.
+Use a GateCrossing for a governed change of binding and a LaunchGate for a governed work-entry question. A local gate can govern another action. Its verdict creates no future Work or launch values. Use S12 when engineering or publication work calls for a viewpoint mapping.
 
 #### E.18:5.1 - S1 - Selected Structure (conceptual)
 
@@ -59,13 +59,13 @@ This selection identifies an organization; it does not create its participants o
 
 An occurrence may itself be a constituent participating in another relation. An exact scope or budget contributes to S through C when it is an applied selection constraint; a record, diagram, selecting system or valuation is not an extra identity discriminator.
 
-The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constitutive relation explains how to perform the preparation method. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constituent relation tells the designer where to look for dosing instructions. Read the target mass and stop rule in the recipe and dosing procedure. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
 
 A.6.1:4.5 supplies actual application and declaration-local argument/result bindings. Use the subject's direct rules for physical transfer, Work, actual Transformation, production, causation, source use or other participation. A local compound claim can state what follows from established base relations without becoming an additional relation occurrence in R.
 
 **Follow the transformation the question concerns.** In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
 
-The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. For that conclusion, name the controller that executed the diagram, the revision and input it used, the command that reached the valve and the resulting change to the batch. E.18.2 describes a selected flow mathematically when that is the result needed.
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. To attribute a change to that setting, compare command selection at the two settings for the same input, holding other relevant conditions fixed. Link the actual command to the running revision and the batch observations. To attribute a difference in amount, follow both settings through valve response and feedback under comparable external conditions. A separate cutoff could end both deliveries at the same point. E.18.2 describes a selected flow mathematically when that is the result needed.
 
 If the required governor is absent, return missing-governor; if a deciding fact is unavailable, return missing-information; if sufficient facts fail the positive test, return factually unsupported. A negative conclusion requires its own applicable non-obtaining criterion. A proposed arrangement can remain useful as a description or model while the stronger selected-structure claim is unresolved.
 
@@ -90,7 +90,7 @@ S remains the same only while O/R/C/F remain the same. A new valuation, alias, p
 
 **Invariants.** A raw connection step preserves `CtxState` (`⟨L,P,E⃗,D⟩`). A changed use binding has an explicit from/to account and the basis required for that change. When an applicable A.21 profile governs the transition, represent it as a GateCrossing at `OperationalGate(profile)`. Retain every required check and action consequence; the gate decision remains separate from the facts identifying either binding, a Work occurrence or an obtaining relation.
 
-**Extension discipline.** A conforming use registers any extra slot beyond ⟨L,P,E⃗,D⟩ in the **E.17 publication discipline and the E.18 LEX “CtxState Extension Registry”** with slot‑id, intent, partial‑order rule (neutral or absorbing), and SquareLaw compatibility; unregistered extensions are non‑conformant.
+**Extension discipline.** Register extra slots beyond ⟨L,P,E⃗,D⟩ in E.18’s **CtxState Extension Registry**. Publish the definitions needed for interpretation under E.17.
 
 **Data-shape location.** E.18 defines the connection/cut valuation domain, `PathId`, `PathSliceId`, Gamma pins and crossing references. `A.20` supplies current internal-constraint claims, `G.6` evidence-provenance path visibility and `G.11` the currentness and dependency rules used by 5.13. Their references retain their own subject meanings.
 
@@ -105,12 +105,12 @@ S remains the same only while O/R/C/F remain the same. A new valuation, alias, p
   - `Mechanism` **≡** **A.6.1** `U.Mechanism` (law-governed application over a SubjectKind and RangedValueKind), with placement and stabilization relations in `E.20` when current.
   - `WorkPlanning` **≡** one **A.15.2** `U.WorkPlan` when that plan occupies the structure position. Declaration-local A.15.3 `SlotFillingsPlanItem` rows remain content inside that WorkPlan and do not occupy a locus or identify a relation independently.
   - `Work` **≡** a dated Work individual admitted under **A.15.1 `U.Work`**. A structure locus may point to that occurrence after it exists; before execution it points only to a `U.WorkPlan`, A.15.5 readiness relation, or another identified work-entry claim. No second enactment kind is introduced.
-  - `Check` **≡** `OperationalGate(profile)` when a gate/check locus is present. A.20 supplies exact internal-constraint results when those constraints are current; A.21 defines the gate profile, independent check retention, result mapping, aggregate decision, and publication minima when a gate decision is current.
+  - `Check` identifies the applicable check or gate. An internal-constraint check under A.20 can stand alone.
   - `StructuralReinterpretation` is only the E.18 position of an independently identified A.6.4 arrow r, bounded-use assertion q, and current-case judgement; it is not a new retargeting kind. E.18 records r and q, the case basis and judgement result needed by this placement, and path-slice locality. q's ClaimGraph carries the invariant, visible loss, named receiving use, conditions, and affirmative or negative polarity; the judgement separately reports `satisfies`, `fails`, or `cannot decide`. A `cannot decide` result names the missing fact and reopen condition. F.9 is additional only when the same case asserts a semantic relation between two exact F.17 local senses and its predicate obtains; its bounded-use claim, optional `CL`, evidence, and reliance remain separate.
 
-`OperationalGate` is the E.18 check locus when a gate or check position is present. A.20 supplies an internal-constraint result when the claim about that constraint is at issue. When a gate decision is current, A.21 supplies the profile application, independently identified check-application results, `GateDecisionResult`, and rationale. A `DecisionLog` is added only for a current audit, history, replay, or reuse need.
+When a gate decision is due, `OperationalGate(profile)` uses A.21. Keep the profile application, each independent check result or its absence, the `GateDecisionResult` and its rationale. Add a `DecisionLog` for audit, history, replay or reuse as needed.
 
-For structural reinterpretation, E.18 adds a structure-local placement rule: retain the independently identified A.6.4 arrow r, affirmative q, current-case judgement of `satisfies`, their basis and `PathSliceId`. With unchanged `CtxState`, this placement is not a GateCrossing. For a changed binding, state its from/to values, establishing basis and any applicable declaration, rule and current application; add a GateCrossing when an applicable gate profile governs that transition. A Bridge, card, UTS row, optional `CL`, witness publication, gate decision or permission claim supplies neither r, q’s polarity nor the case judgement.
+For a supported structural reinterpretation, E.18 adds a structure-local placement rule: retain the independently identified A.6.4 arrow r, affirmative q, current-case judgement of `satisfies`, their basis and `PathSliceId`. With unchanged `CtxState`, this placement is not a GateCrossing. For a changed binding, state its from/to values, establishing basis and any applicable declaration, rule and current application; add a GateCrossing when an applicable gate profile governs that transition. A Bridge, card, UTS row, optional `CL`, witness publication, gate decision or permission claim supplies neither r, q’s polarity nor the case judgement.
 > **MVPK integration (import).** Every locus with an external publication face is published via **MVPK** faces (`PlainView`, `TechCard`, `AssuranceLane`, `InteropCard`) under a declared **PublicationScope** (E.17). E.18 reuses MVPK's source-reference, pin, declared-order, and no-new-claim rules. The optional morphism profile keeps the signature authoritative and checks the claimed publication composition under E.17:6. E.18 adds the structure-scope constraints in S3 and **CC-E18-09 and CC-E18-10**; it does not define a second publication semantics.
 
 **GateCrossing (normative)**
@@ -146,7 +146,7 @@ For example, an analytical use can change its unit binding from metres to centim
 | `D : DesignRunTag` | From/to tag values and the facts that establish them. Keep the A.21 gate decision and any A.15.5 prospective work-entry result as separate values. |
 | EntityOfConcern retargeting (outside `ChangedBindingIds`) | Exact endpoint epistemes and EntitiesOfConcern, one A.6.4 arrow r, separate q, current case facts, and a separate current-case judgement. Retargeting is not a `CtxState` binding and creates no GateCrossing; any crossing in the same case rests on a changed `L`, `P`, `E⃗`, or `D` binding. Any operation application, applicable rule, and Work remain separate. A kind difference alone only reopens the C.2.1 identity test. |
 
-`A.20` may supply an exact current constraint-validity result and witness or reason; `A.21` supplies the gate profile, retained check results, mapping, aggregate decision, and decision log. Neither supplies a changed locality, plane, edition, tag, retargeting fact, rule application, or permission claim.
+`A.20` may supply an exact current constraint-validity result and witness or reason; `A.21` supplies the gate profile, retained check results, mapping, aggregate decision and rationale, with an optional decision log. Neither supplies a changed locality, plane, edition, tag, retargeting fact, rule application, or permission claim.
 
 **Canonical reference.** `CrossingRef := ⟨TFSRef, GateId, FromPositionRef, ToPositionRef, FromCtxStateRef, ToCtxStateRef, ChangedBindingIds, PathSliceId⟩`. A DecisionLog or downstream use that depends on the crossing cites this ref and the required per-binding accounts.
 
@@ -204,7 +204,7 @@ Re-emit faces whose current claim or required publication status changes; retain
 
 **Several valuations, a subflow or a network.** State, regime, path, slice and local tag differences alone do not reidentify S. Verify its four A.22 discriminators before treating nominal-load and emergency-load values as valuations of one organization. A parent-relative internal portion uses 5.2b. When separately identified TFS members and an obtaining cross-boundary relation are needed, preserve their identities and use E.18.NET; a connection position q is not a universal cross-member relation.
 
-**What “flow = valuation” contributes.** This Eulerian account assigns a quantity or object to a declared place in an identified organization under a given regime. Revaluation makes changed assessments and values comparable without implying that the description creates a new actual event.
+**What “flow = valuation” contributes.** This Eulerian account assigns a quantity or object to a declared place in an identified organization under a given regime. Before comparing valuations, establish compatible positions, regimes, units and interpretation for the question. Revaluation creates no new event in the plant.
 
 When the question instead depends on a particular delivery, receipt, displacement, possession or causal episode, retain the domain's complete transfer predicate, participants, applicability, extent and recurrence rule in R. Equal payloads can belong to different episodes; two descriptions can concern one episode. For an operation's actual use of an earlier result, the A.6.1 bindings can already provide the needed distinction. The arrow style establishes neither a transfer episode nor an operation’s use of a result.
 
@@ -251,7 +251,7 @@ Every included and boundary position must resolve through `FlowPositionRef` in t
 
 The tuple is the complete `SubflowRef` identity. Replacing the parent, an included position, an included internal relation occurrence, or a boundary position gives another reference; reidentifying the parent invalidates the old resolution. Changing only a valuation, path or slice, tag, actual filling, graph, mathematical description, publication, or demonstrative view leaves the reference unchanged while the tuple still resolves. Branching, joining, or cycling inside the portion does not make it a network.
 
-**Quick discriminator.** Grinding, dosing, and wetting may be shown as a coffee-preparation subflow while their positions, internal relation occurrences, entry, and exit all remain in one coffee-brewing TFS. If heating instead has its own TFS identity and boundary and an identified relation connects it to preparation, stop using `SubflowRef` and apply `E.18.NET`.
+**Quick discriminator.** Grinding, dosing, and wetting may be shown as a coffee-preparation subflow while their positions, internal relation occurrences, entry, and exit all remain in one coffee-brewing TFS. If heating instead has its own TFS identity and boundary and an identified relation connects it to preparation, use `E.18.NET` for that connection. The network members are heating and brewing. Locate preparation within brewing by `SubflowRef`.
 
 #### E.18:5.3 - S3 - Publication discipline (faces)
 
@@ -280,7 +280,7 @@ The recipient may read the needed input or output declarations in the identified
 
 An `EntityOfConcernRef` change is not established by a UTS row, mapping label, card, `CL`, or GateCrossing; a kind change alone only reopens the C.2.1 identity test.
 
-First recover the A.6.4 arrow r from its endpoints, arrow rule or designator, and formal equivalence. Separately recover q, whose ClaimGraph states the invariant, visible loss, named receiving use, conditions, and affirmative or negative polarity. Compare the current case facts with q and keep the current-case judgement separate: `satisfies`, `fails`, or `cannot decide`; for `cannot decide`, name the missing fact and reopen condition.
+First recover the A.6.4 arrow r from its endpoints, arrow rule or designator, and formal equivalence. Separately recover q, whose ClaimGraph states the invariant, visible loss, named receiving use, conditions, and affirmative or negative polarity. Compare the current case facts with q and keep the current-case judgement separate: `satisfies`, `fails`, or `cannot decide`; for `cannot decide`, name the missing fact and reopen condition. Preserve failed or unresolved judgements and negative assertions separately. To support the placement require affirmative q and `satisfies`. Account separately for any accompanying binding change.
 
 Any application occurrence and Work remain separate. If the use also needs a semantic relation between two exact local senses, apply F.9 separately and keep its own bounded-use claim, optional `CL`, evidence, and reliance separate.
 
@@ -366,7 +366,7 @@ Coordination wording may be published as **LexicalView** labels over a P2W carry
 
 **Imported interface.** E.17.0 defines viewpoint membership and episteme–viewpoint conformance. E.17.1 defines local catalogue declarations and `U.ViewpointRef` members. E.17.2 provides the project-local TEVB authoring template; it ships no catalogue, reference, or viewpoint episteme value. S12 uses those results and does not copy their catalogue or conformance procedure. E.24.PUB defines publication, and C.29 defines any separately current representation or correspondence.
 
-**First useful move.** Resolve one `viewpointRef : U.ViewpointRef` under the effective reference scheme to the named viewpoint episteme. Then name only the E.18 participant positions, selected internal relation occurrences r, resolved connection positions q, gates, crossings, paths or valuations consumed by the mapping. A relation reference names r under its direct predicate; a connection reference names q with rho(q)=r.
+**First useful move.** Resolve one `viewpointRef : U.ViewpointRef` under the effective reference scheme to the named viewpoint episteme. Start with a claim the viewpoint calls for. Trace the positions and bindings needed to establish it. Name only the E.18 participant positions, selected internal relation occurrences r, resolved connection positions q, gates, crossings, paths or valuations consumed by the mapping. A relation reference names r under its direct predicate; a connection reference names q with rho(q)=r.
 
 The viewpoint reference is not a relation, the viewpoint episteme is not a template position, and the mapping establishes neither the selected subject relations nor episteme–viewpoint conformance.
 

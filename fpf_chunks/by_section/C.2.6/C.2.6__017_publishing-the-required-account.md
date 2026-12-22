@@ -6,12 +6,12 @@ section_id: "C.2.6:16"
 section_title: "Publishing the Required Account"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__017_publishing-the-required-account.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:16 — Publishing the Required Account"
-line_start: 57959
-line_end: 57969
+line_start: 57897
+line_end: 57907
 dependencies:
   - "A.10"
   - "A.16"
@@ -51,5 +51,5 @@ Identify the episteme and the receiving use, then state or cite only the source,
 Distinguish the source episteme, any receiving episteme and their publication forms under C.2.P. State provenance, evidence and use claims about the participants. A prose form alone establishes neither a document as the original source nor a change in the observation or interaction being reported.
 
 #### C.2.6:16.3 - Joint-use account
-When several relations jointly enable the use, identify their separate contributions and which facts establish each. Retain the known relations while recovering a missing one; uncertainty about one does not erase the others or establish a mixture.
+When several relations jointly enable the use, identify their separate contributions and which facts establish each. Can the recipient obtain those contributions together (§15.1)? Retain the known relations while recovering a missing one; uncertainty about one does not erase the others or establish a mixture.
 

@@ -6,12 +6,12 @@ section_id: "E.18.3:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__011_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:9 — Consequences"
-line_start: 125196
-line_end: 125207
+line_start: 124904
+line_end: 124915
 dependencies:
   - "A.10"
   - "A.15"
@@ -47,7 +47,7 @@ Each stronger neighboring claim obtains only when current facts or evidence sati
 
 Identifying the structure, establishing its qualification and recovering the values for a named use all take work. Undertake that work only when qualification, comparison, publication, or stronger reliance requires it. A selected CGUS qualifies for E.18.3 through its E.18 substrate case, subjects, locus-to-flow mappings, and obtaining occurrences. Current continuation judgements, description loss, publication, and stronger claims remain separate results or uses.
 
-An ordinary card can stop after naming the subject, alternatives, conditions, and missing fact or rule.
+An ordinary card can stop with the answer for the requested alternatives and conditions or the precise gap preventing it.
 
 The benefit is change locality. A changed demonstration, valuation, path slice or tag usually changes only that use; it does not reidentify the selected structure. A changed selected constituent, occurrence, applied constraint or named selection-use frame changes an A.22 discriminator and therefore requires a different structure selection.
 

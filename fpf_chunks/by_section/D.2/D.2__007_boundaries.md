@@ -6,12 +6,12 @@ section_id: "D.2:4"
 section_title: "Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__007_boundaries.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:4 — Boundaries"
-line_start: 101840
-line_end: 101845
+line_start: 101622
+line_end: 101627
 dependencies:
   - "A.1"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "E.1:4"
 section_title: "Solution — Shared Grounds and Reusable Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__005_solution-shared-grounds-and-reusable-methods.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:4 — Solution — Shared Grounds and Reusable Methods"
-line_start: 102641
-line_end: 102664
+line_start: 102423
+line_end: 102446
 dependencies:
   - "E.2"
 keywords:
@@ -43,7 +43,7 @@ FPF expresses these shared grounds and reusable contributions through:
    * **Cross‑Scale Coherence** — preserve shared distinctions across scales and qualify each part–whole algebra for its subject and the structure it preserves;
    * **Didactic Transparency** — each element exposes its reasoning path.
 
-For a proposed rule or artifact, take one affected use through these steps:
+Start with one affected use of a proposed rule or artifact. For a claim across uses, apply E.2 §4 to the other uses and the grounds they share.
 
 1. Identify whose work the proposal would change, the decision or action at issue, and the failure it addresses. If the intended benefit is a capability, say who could then do what, with which support.
 2. For a normative rule, name at least one core invariant and explain the rule's contribution in that use. A copied invariant label is insufficient; if the contribution is unresolved, retain the proposal and return the missing argument or case before treating it as charter-conformant.

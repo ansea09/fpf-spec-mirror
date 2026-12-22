@@ -6,12 +6,12 @@ section_id: "C.11.DBR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:5 — Archetypal Grounding"
-line_start: 61474
-line_end: 61512
+line_start: 61367
+line_end: 61405
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -33,13 +33,13 @@ A team chose arrangement A for one recurring report. Its recorded comparison exp
 
 Recovering the basis separates the expected saving from the Friday obligation and from the completed rollout. Inspecting the dashboard then reveals that it combines two reports; the earlier comparison concerned one. Six is not yet a comparable observation. The useful answer is the scope mismatch, with the delivery obligation and rollout history preserved. No causal or reversal conclusion follows.
 
-**Change the evidence.** A corrected, qualified observation now establishes five hours for the same content and volume. The current decision rule requires at least two hours of total effort saving relative to B, including A's support burden; all other relevant conditions are stipulated unchanged. A now requires six hours in total and supplies no saving, so it fails that condition. This challenges continued reliance on the expected saving, but does not establish why the shortfall occurred.
+**Change the evidence.** The corrected observation establishes five hours for one report. For this comparison assume the same demands and stable preparation times for subsequent reports of that content and volume. The current decision rule requires at least two hours of total effort saving relative to B, including A's support burden; all other relevant conditions are stipulated unchanged. A now requires six hours in total and supplies no saving, so it fails that condition. This challenges continued reliance on the expected saving, but does not establish why the shortfall occurred.
 
 The responsible manager receives the comparison, with Friday delivery and rollout history preserved. A supported adjustment C takes three preparation hours plus one support hour and meets the unchanged delivery and quality constraints. C takes four hours in total against six each for A and B. On the stipulated preference for lower total effort, the analyst can recommend C. The manager can choose it on those grounds without another study of A's cause.
 
 The manager's actual choice, any necessary plan revision and the later performance of C are separate results. If the manager has not decided, the analyst returns the comparison and recommendation, not an implemented change.
 
-**Change the observation instead.** Had the qualified observation been three preparation hours for A with its other conditions unchanged, its four total hours would provide the required two-hour saving. Preserve the earlier choice for this use; the fact that three differs from the original estimate of two does not require a new choice.
+**Change the observation instead.** Under the same stability assumption, had the observation been three preparation hours for A with its other conditions unchanged, its four total hours would provide the required two-hour saving. Preserve the earlier choice for this use; the fact that three differs from the original estimate of two does not require a new choice.
 
 If C was already an available improvement, comparing it would be a separate live opportunity, not proof that the original basis had failed.
 

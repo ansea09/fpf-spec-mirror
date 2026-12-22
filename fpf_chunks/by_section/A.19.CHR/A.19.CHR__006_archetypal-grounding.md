@@ -6,12 +6,12 @@ section_id: "A.19.CHR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:5 — Archetypal Grounding"
-line_start: 40329
-line_end: 40346
+line_start: 40277
+line_end: 40294
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -63,5 +63,5 @@ A research group compares methodological claims across traditions where some eva
 
 The comparison cites `CNSpecRef` (comparability mode and indicator policy) and `CGSpecRef` (SCP, ComparatorSet, MinimalEvidence and Γ_fold when used). On a P2W path these references belong to the planned baseline. The application uses the selected `UINDM` operation to choose indicators, `USCM` to compute scale-lawful scores, `ULSAM` only for a selected fold, and `CPM` to preserve the comparison distinctions. The selector returns a selected set rather than forcing a single winner.
 
-If a draft evaluation writes “take the mean rank and pick the minimum”, replace that step with a scale-lawful comparator declared in CG-Spec. For report-only telemetry, retain the rank distribution or another summary justified by the declared ordinal scale, such as a median when applicable. An arithmetic mean requires a separately justified quantitative model; calling it telemetry does not make ordinal averaging lawful.
+If an evaluation calls for the mean rank, first check which arithmetic the Scale allows. A mean needs a justified quantitative model even for reporting. For ordinal data consider the rank distribution or a median where applicable. For Pareto dominance require at least as good a rank on every required test and a better one on at least one. Opposite advantages can rule out both directions. Leave unresolved comparisons open. Declare the comparator in CG-Spec.
 

@@ -6,12 +6,12 @@ section_id: "E.10.LRN:5"
 section_title: "Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__007_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:5 — Worked Slices"
-line_start: 112267
-line_end: 112300
+line_start: 112021
+line_end: 112054
 dependencies:
   - "A.10"
   - "A.15"
@@ -57,7 +57,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A print studio retrains its image generator and discriminator on its poster set. That run is optimization Work on the two sets of parameters under the training objective. The studio identifies the saved generator edition by its architecture, weights and preprocessing and notes which edition produced the prints. The reviewer can judge those prints. To report that the new edition gives better small lettering than the previous one, compare prints from the two editions on the same held-out lettering task and print settings. Record that benchmark result with its settings. The training loss tells the studio how the optimization run fared on its objective. For a live order, use the print comparison if the service reproduces its conditions. If the renderer has changed, a proof from the current setup lets the studio judge the lettering the customer will receive.
+A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. Compare the fraction of letters read correctly under the same viewing protocol. Record which edition produced each print. This settles the comparison on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
 
 #### E.10.LRN:5.3 - Variational inference
 

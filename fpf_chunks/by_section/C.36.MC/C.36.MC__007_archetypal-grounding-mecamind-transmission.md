@@ -6,12 +6,12 @@ section_id: "C.36.MC:5"
 section_title: "Archetypal Grounding - MeCaMinD Transmission"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__007_archetypal-grounding-mecamind-transmission.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:5 — Archetypal Grounding - MeCaMinD Transmission"
-line_start: 101340
-line_end: 101419
+line_start: 101122
+line_end: 101201
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -36,9 +36,9 @@ A facilitator therefore needs a connected account: which intended result guides 
 
 For this case, `MEC-TransmissionPredicate-1` concerns a way of preparing or conducting a session that a facilitator obtained from a particular source and used. Identify the source and the receiving action. The authors document how one facilitator selected a warm-up from the cards and used a second group game suggested by a teacher. The session plan and the account of that suggestion connect the teacher to this particular choice. The teacher could pass on a game developed elsewhere. A plan and a successful session on their own establish performance under the observed conditions. If the facilitator already knew the procedure, these observations alone leave transmission from the named teacher open. A.6.RCD keeps the claim local to the identified source, recipient, practice and interval. The project designers' account of revising their materials establishes their role in that past work. Any decision about changing a future course requires the corresponding authority. [Study of the novice facilitators, Table 1 and discussion of warm-up activities](https://academic.oup.com/iwc/article/38/2/214/8099905)
 
-Two explanations can matter to a later choice. H-MEC-1 says the revised cards and board support a usable plan after self-study, before tutoring. H-MEC-2 says teaching, tutoring, background or local tailoring supplies indispensable support. Reported later facilitation is a bounded positive observation; overload and reliance on the board expose conditions a simpler account must address. The available observations do not isolate the explanations.
+Two explanations can matter to a later choice. H-MEC-1 says the revised cards and board support a usable plan after self-study, before tutoring. H-MEC-2 says teaching, tutoring, background or local tailoring supplies indispensable support. Reported later facilitation is a bounded positive observation; overload and reliance on the board expose conditions a simpler account must address. Both can hold if the facilitators already have the necessary background and adapt the materials. To decide how much tutoring to retain, compare the proposed amounts of help on comparable tasks with similar prior preparation, freedom to adapt and required outcomes. Include the burden of each.
 
-Return `branch`. All five facilitators prepared and ran sessions with the support available at the school. That result supports retaining the arrangement for a comparable course. Credit particular materials or teachers with the choices that the study traces to them. How the same facilitators would have planned using the cards alone remains open. If a later course needs less tutoring, name the planning or adaptation the facilitator must undertake with the reduced support and examine that work under the changed conditions. Seek a comparison that accounts for prior practice and differences between tasks if the decision turns on the effect of tutoring.
+Return `branch`. All five facilitators prepared and ran sessions with the support available at the school. Consider retaining the arrangement where support remains available and its burden is acceptable (§11). Credit particular materials or teachers with the choices that the study traces to them. How the same facilitators would have planned using the cards alone remains open. If a later course needs less tutoring, name the planning or adaptation the facilitator must undertake with the reduced support and examine that work under the changed conditions. Use the comparison above to judge the effect of tutoring.
 
 A useful new adaptation need not contradict the earlier description. When a receiving repertoire or future support use warrants keeping it, recover the changed operation and conditions, then use A.3.1.MV for a proposed reusable difference or A.3.2.DE, C.37.MP, A.15.8.MS for an explanation, representation or support contribution. The warranted proposal can go to the owner of the issued card. Before changing that card, establish the authority for the change. If it is missing, return `missing-change-authorization` for that intervention. Neither this account nor a proposed inquiry establishes Method admission, independent capability, long-term retention, wider recognition or selection, adoption beyond the five facilitators, or causality; causal reliance opens C.28.
 
@@ -46,7 +46,7 @@ A useful new adaptation need not contradict the earlier description. When a rece
 
 **Did the organization adopt the practice?** Consider the study of security risk assessment (SRA) at a telecommunications company by Ardi, Sandahl and Gustafsson (§11). Here the selecting participant is the company as an organizational System. Ask whether it adopted a rule that decisions in feature pre-studies during the reported period had to refer to the result of an assessment actually performed. Study this company’s decisions separately from the work of the facilitators in §5. Use the candidate or observed-practice branch unless there are independent grounds for FPF Method admission.
 
-To establish adoption, recover the rule in force, its scope and date. For `SRA-SelectionPredicate-1`, trace each decision subject to the rule to the assessment actually performed. A reference to that result supports compliance. A completed field alone leaves compliance open. Non-use of the practice alone cannot settle whether the company adopted the rule. Keep this claim local (A.6.RCD).
+To establish adoption, recover the rule in force, its scope and date. For `SRA-SelectionPredicate-1`, trace each decision subject to the rule to the assessment actually performed. Check that the reference points to the relevant assessment for that decision. This is evidence of compliance in that instance. A completed field alone leaves compliance open. Non-use of the practice alone cannot settle whether the company adopted the rule. Keep this claim local (A.6.RCD).
 
 To find out what supported the practice, distinguish the mandatory security-impact field, the recorded definition of done and the release checklist. Distinguish the SRA forum as a System from the Work done there. Look separately at training, expert help, outdated descriptions and templates, reorganizations, links between tools and the appointment of guardians. A source label alone cannot establish that material qualifies as a `U.MethodDescription`. Each observation still needs to be related to the organization’s choice or to actual performance.
 

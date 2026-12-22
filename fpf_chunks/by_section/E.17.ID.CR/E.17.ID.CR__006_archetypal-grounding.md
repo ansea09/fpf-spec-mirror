@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:5 — Archetypal grounding"
-line_start: 121587
-line_end: 121806
+line_start: 121324
+line_end: 121533
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -49,7 +49,7 @@ Make the ordinary minimum recoverable for the current comparison unit; if the bo
 #### E.17.ID.CR:5.1 - One comparison unit
 
 `ComparativeReviewUnit` applies when you prepare one stated, bounded comparison over source epistemes or source publications with already declared references, while any stronger crossed claim remains outside until the governing pattern for that claim is named.
-Keep the unit small enough for a reviewer to recover the shared review frame, the same `EntityOfConcernRef` when the compared sources describe the same entity, the declared comparison criterion, the blocked downstream claim or effect, and the boundary trigger that would end interpretation.
+Keep the unit small enough for a reviewer to recover the shared review frame, the same `EntityOfConcernRef` when the compared sources describe the same entity, the criteria for each contrast, the blocked downstream claim or effect, and the boundary trigger that would end interpretation.
 
 #### E.17.ID.CR:5.2 - Same service episode
 
@@ -66,15 +66,11 @@ Keep the unit small enough for a reviewer to recover the shared review frame, th
 
 #### E.17.ID.CR:5.3 - Two analytic renderings
 
-**Source slice.** Two pinned renderings draw on the same records of episode S-17. The `SourceLinkedExplanationReconstruction` on the `TechCard` gives the recorded effort for two recovery actions: one operator spent four minutes on isolation, a second spent six on restoration. The comparison sheet records that the isolation check finished before restoration began. The reviewer needs the combined operator effort on the two actions and their recorded order.
+**Source slice.** Two pinned renderings draw on the same records of episode S-17. The `SourceLinkedExplanationReconstruction` on the `TechCard` gives the recorded effort for two recovery actions: one operator spent four minutes on isolation, a second spent six on restoration. The comparison sheet records that the isolation check finished before restoration began. The reviewer needs the combined operator effort on the two actions and the timing of the isolation check relative to restoration.
 
-**Comparative review unit.** `The TechCard gives ten operator-minutes across these two actions. The sheet establishes that isolation preceded restoration.`
+**Comparative review unit.** `The TechCard gives ten operator-minutes across these two actions. The sheet establishes that the isolation check finished before restoration began.`
 
-**Why this stays here.**
-- the base-case governing patterns remain identifiable;
-- the comparative lift is explicit and bounded to one reviewer task;
-- explanation-face governance and same-entity transform discipline remain with their neighboring patterns;
-- explanatory questions, action selection, and authority-bearing use remain governed by their respective neighboring patterns.
+The comparison uses one rendering for effort and another for order. Each keeps its own grounds and conditions. The result alone selects no recovery action.
 
 #### E.17.ID.CR:5.4 - Worked boundary examples
 
@@ -90,9 +86,9 @@ Why it stays under `F.9.1`:
 
 ##### E.17.ID.CR:5.4.2 - Mixed primary-pattern composition with `A.6.3.RT`
 
-**Base-case rendering.** A same-entity comparison sheet retabulates one pinned incident note into columns for trigger, pressure, and recovery.
+**Base-case rendering.** A same-entity comparison sheet retabulates one pinned incident note into columns for trigger, pressure and recovery. Trigger entries give alarm codes without times. Recovery entries give elapsed times to reset measured from comparable triggers on one time basis.
 
-**Comparative review unit.** `In the retabulated view, the recovery column makes the operator-induced asymmetry easier to inspect than the trigger column, but the table is not treated as establishing a new causal hierarchy.`
+**Comparative review unit.** `The recovery column permits a direct comparison of these reset intervals. The trigger codes alone leave them open. The operator’s contribution to the delays remains unresolved.`
 
 Why the case uses both patterns:
 - `A.6.3.RT` still governs the base representation shift;
@@ -101,20 +97,17 @@ Why the case uses both patterns:
 
 ##### E.17.ID.CR:5.4.3 - Mixed primary-pattern composition with `E.17.EFP`
 
-**Base-case rendering.** A `TechCard`-face explanation rendering is already classified as `SourceLinkedExplanationReconstruction` and publishes a bounded connective policy.
+**Base-case rendering.** A `TechCard`-face explanation rendering is already classified as `SourceLinkedExplanationReconstruction` and publishes a bounded connective policy. The source paragraph gives arrival rates, queue growth and operator effort in that order. The card places arrival rate and queue growth alongside operator effort.
 
-**Comparative review unit.** `For maintenance reviewers, this rendering foregrounds the difference between operator load and throughput pressure more than the original prose, but it is not treated as a design-level recommendation.`
+**Comparative review unit.** `The card juxtaposes the three figures. The prose presents them in sequence. Whether the card helps maintenance reviewers find a difference faster remains open.`
 
-Why the case uses both patterns:
-- `E.17.EFP` still governs explanation class and face bounded use;
-- bounded comparison adds only bounded comparative use for one reviewer task;
-- `E.17.EFP` still governs explanation-face use; any authority-bearing use must name its governing pattern.
+`E.17.EFP` governs the explanation. The comparison concerns the placement of the figures. Any authority to act needs separate grounds.
 
 ##### E.17.ID.CR:5.4.4 - Guided review aid with bounded interaction mode
 
-**Source slice.** A reviewer UI presents two pinned source notes side by side for the same described operational episode.
+**Source slice.** A reviewer UI presents two pinned source notes side by side for the same described operational episode. A groups the delays by operator response time and B by ambient temperature.
 
-**Guided comparative review unit.** `Question: which note foregrounds variance introduced by operator timing rather than environmental drift? Bounded comparative use: bounded comparative triage only. Misuse risk: do not treat this aid as action selection or release guidance.`
+**Guided comparative review unit.** `Choose the grouping you need. For operator timing inspect A, for temperature inspect B. Neither grouping establishes the cause of delay or selects an intervention.`
 
 Why it stays here:
 - the interaction mode is explicit but still bounded;
@@ -134,7 +127,7 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Source slice.** The release reviewer needs two answers about the same candidate. Does it return the agreed status when the sender repeats a request? Can the previous release read the records this candidate wrote? The vendor bulletin quotes a test in which a repeated request returned that status. The internal checklist records a rehearsal in which the previous release read three records written by the candidate.
 
-**Comparative review unit.** For the repeat-request question, the reviewer can cite the bulletin’s test. For recovery of those three records, the checklist supplies an observation. If the agreement includes other record formats, check which of those the earlier release can read.
+**Comparative review unit.** For the repeat-request question, the reviewer can cite the status observed under the tested conditions. For a guarantee, establish coverage of the permitted repetitions and failure conditions. The three successful reads establish those cases. For a read guarantee cover all permitted records, including values and versions within a format.
 
 
 
@@ -142,26 +135,26 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Source slice.** A researcher is preparing a replication of a study of musicians’ timing. Two syntheses discuss the same takes by the same players. The first reports a pooled spread in entry times and says its analysis did not separate differences between players from differences between takes by one player. The second gives the starting cue, tempo and rule for locating the first note on the common recording.
 
-**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player so that variation within one player can be estimated separately.
+**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player under comparable cue and tempo conditions so that variation within one player can be estimated separately.
 
 
 
 ##### E.17.ID.CR:5.4.6.b - Program and cultural-review comparison case
 
-**Source slice.** Partners of a four-concert series want to know how many returning residents opened the invitation on opening night. Both briefs cover the same 60 enrolled residents. The attendance brief records that 24 attended at least two concerts. The publicity brief records that 48 opened the invitation. The briefs give group totals only.
+**Source slice.** Partners of a four-concert series want to know how many returning residents opened the invitation on opening night. Both briefs cover the same 60 enrolled residents. The attendance brief records that 24 attended at least two concerts. The publicity brief records that 48 opened the invitation on opening night. The briefs give group totals only.
 
-**Comparative review unit.** At most 12 residents left the invitation unopened. Even if all 12 returned for another concert, at least 12 of the 24 returning residents opened it. As many as 24 could have opened it. The partners can already report that at least half of the returning group opened the invitation. An exact count would require matching the two groups.
+**Comparative review unit.** On opening night 12 residents left the invitation unopened. Even if all 12 returned for another concert, at least 12 of the 24 returning residents opened it. As many as 24 could have opened it. The partners can already report that at least half of the returning group opened the invitation. A joint count for these two conditions would settle the exact number without disclosing individual matches.
 
 
 
 ##### E.17.ID.CR:5.4.6.c - Exogenous-change stop-and-reopen case
 
-**Source slice.** An internal release-review comparison sheet already compares one control checklist and one vendor bulletin for the same declared release candidate and the same control scope.
+**Source slice.** An internal release-review comparison sheet already compares one control checklist and one vendor bulletin for the same declared release candidate and the same control scope. The bulletin details each protocol check and merely names rollback. The checklist details each rollback step and cites the protocol.
 Mid-review, an external incident bulletin arrives and changes the rollback assumptions governing use of that same candidate.
 
-**Initial comparative review unit.** The pinned vendor bulletin foregrounds protocol conformance over rollback evidence. The pinned internal checklist gives rollback evidence greater prominence. The contrast helps a reviewer see what each account covers. A release decision requires its own applicable grounds.
+**Initial comparative review unit.** The pinned vendor bulletin foregrounds protocol conformance over rollback steps. The pinned internal checklist gives rollback steps greater prominence. The contrast helps a reviewer see what each account covers. A release decision requires its own applicable grounds.
 
-**Working-boundary follow-through.** The new incident bulletin does not change what the two pinned texts foreground. Their contrast still answers the commissioned comparison. It can no longer establish whether an assumption about current rollback capability holds.
+**Working-boundary follow-through.** The new incident bulletin does not change what the two pinned texts foreground. Their contrast still answers the commissioned comparison. The contrast alone never established actual rollback capability. Revisit the independent grounds that relied on the earlier assumption.
 
 **What the new bulletin changes.**
 - Retain the comparison of the two texts for its declared purpose.
@@ -170,20 +163,17 @@ Mid-review, an external incident bulletin arrives and changes the rollback assum
 
 ##### E.17.ID.CR:5.4.6.d - Lighter comparison note with source-return discipline
 
-**Source episteme and source publication set.** A release team already has the full internal rollback worksheet, vendor bulletin, and incident-note bundle for one release candidate. A short comparison note is then prepared for the daily review stand-up.
+**Source episteme and source publication set.** A release team already has the full internal rollback worksheet, vendor bulletin, and incident-note bundle for one release candidate. As above, the bulletin details protocol checks and the worksheet details rollback. A short comparison note is then prepared for the daily review stand-up.
 
-**Comparative review unit.** `For today's review, the vendor bulletin foregrounds protocol conformance more than rollback evidence, while the internal rollback worksheet foregrounds rollback evidence more than protocol conformance; this short note is only a review aid over the same release candidate, and the full source episteme or source publication set remains primary for any bridge, release, coarsening, or work or reliance claim.`
+**Comparative review unit.** `For protocol checks open the vendor bulletin. For rollback steps open the internal worksheet. Read both with the current incident notes before judging this release.`
 
-Why it still stays here:
-- the comparison unit is still one bounded comparative review unit, not a replacement for the source episteme or source publication set;
-- the note remains source-pinned through the already available source episteme or source publication set, and bridge, gate, or work or reliance use remains with the governing pattern for that claim;
-- any attempt to treat the short note as enough for equivalence, release approval, execution claim or effect, or a reduced-use source substitute requires source-bearing return, `A.6.3.CSC Controlled Semantic Coarsening`, or another neighboring pattern.
+This note helps the reader find the grounds for review. Return to the sources for any claim about equivalence, approval or execution. Treat a deliberate reduction of use under `A.6.3.CSC`.
 
 ##### E.17.ID.CR:5.4.6.e - Functional versus constructive-description comparison
 
 **Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** For the maintenance review, take the required cleaning duty from the first document and the identities of the installed filters and valves from the second. Can the operator isolate one housing while water still flows through the other to the outlet? Trace the permitted valve settings and connected pipework on the applicable installation. Two filters in the equipment list are compatible with several connections. The review note can identify the missing flow path for the designer to establish.
+**Comparative review unit.** Take the cleaning duty from the functional description and the housings and valves from the construction description. Establish which cartridges are installed. For each cartridge find a permitted arrangement that maintains filtered flow to the outlet throughout cleaning. Recover the missing connections and check flow and bypasses under operating conditions.
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -195,7 +185,7 @@ Why it stays here:
 
 **Source slice.** The reviewer has two descriptions for the same bore-finishing task. M-1 quotes a setup cost of EUR 60 per lot. M-2 specifies a final measurement with a justified error bound of ±0.02 mm under the stated conditions. M-1 gives no final measurement rule and M-2 gives no setup price.
 
-**Comparative review unit.** To quote the setup cost, the estimator can use M-1’s figure for its stated lot. To check the dimensional requirement of 10.00 ±0.05 mm, the inspector can use M-2’s rule under its stated conditions. A reading of 10.00 mm then places the diameter in [9.98, 10.02] mm, wholly within tolerance. For a choice based on both cost and inspection, obtain M-2’s setup price and M-1’s way of establishing the finished diameter.
+**Comparative review unit.** To quote the setup cost, the estimator can use M-1’s figure for its stated lot. To check the dimensional requirement of 10.00 ±0.05 mm, the inspector can use M-2’s rule under its stated conditions. A reading of 10.00 mm then places the diameter in [9.98, 10.02] mm, wholly within tolerance. At 10.04 mm the same bound spans the upper limit, leaving compliance open. For a choice based on both cost and inspection, obtain M-2’s setup price and M-1’s way of establishing the finished diameter.
 
 Why it stays here:
 - the reviewed source epistemes are pinned;
@@ -203,11 +193,11 @@ Why it stays here:
 - no selected-method, work-plan, performed-work, evidence, or engineering-justification claim is added;
 - if the team chooses a method or prepares a work plan, record the selected method as project `U.Method`, record the work plan as `U.WorkPlan` under `A.15.2`, and use `A.15.1` only when a dated `U.Work` occurrence is the governed occurrence claim.
 
-**Nearest neighboring-work examples.** Use the next four cases to recognize prompt pressure, same-entity viewing, ontology shift, and gate or authority misuse when the boundary rows near the beginning point beyond the comparison.
+**Nearby cases.** For prompt pressure, same-entity viewing, a change of subject or a claim of authority, choose the case where the corresponding boundary matters.
 
 ##### E.17.ID.CR:5.4.7 - Upper-boundary prompt-bearing case
 
-**Prompt-bearing review unit.** "This contrast raises the question whether both systems are being constrained by the same hidden gating variable, so we normally publish a U.AbductivePrompt around that shared control possibility."
+**Prompt-bearing review unit.** “What accounts for the delays in the two systems?” The reviewer publishes a `U.AbductivePrompt`. A shared gating condition is one proposed explanation.
 
 Why `ComparativeReviewUnit` no longer governs:
 - an explanatory question with rival explanations still open governs the next action;
@@ -243,7 +233,7 @@ Why `ComparativeReviewUnit` no longer governs:
 
 ##### E.17.ID.CR:5.4.11 - Invalid publication and repair example
 
-**Source slice.** Source note SN-12 and receiving note RN-12 use maintenance terms from different local semantic contexts.
+**Source slice.** Source note SN-12 and receiving note RN-12 use maintenance terms from different local semantic contexts. For a maintenance intervention both notes give the time from alarm to the operator’s first response on the same clock. Only SN-12 also reports completion.
 
 **Invalid review unit.** `These two views describe the same entity for current operations, so the team can use whichever wording is easier.`
 
@@ -252,7 +242,7 @@ Why it is invalid here:
 - bridge-mediated comparison is being implied without identifying an obtaining Bridge and its bounded-use claim;
 - the invitation to use either wording implies substitution and authority that the comparison does not establish.
 
-**Minimal repair.** `Under Bridge B-12 between the local senses pinned by SN-12 and RN-12, bounded-use claim UC-12 has B-12 as its EntityOfConcern and says, with affirmative polarity, that the SN-12-to-RN-12 direction is suitable for comparing only the operator-timing concern in this review task; the remaining source distinctions are tolerated loss, not substitution. A current A.10 result supports relying on UC-12 for that use. Both notes foreground the concern, but they are not substitution-equivalent and the source episteme or source publication set remains primary. The pattern for the proposed review decides authorization, and evidence of the review Work says whether it occurred. Card BC-12 may be cited when that optional package is useful.`
+**Minimal repair.** `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
 
 What the repair does:
 - restores the source references and verifies `bridgeOccurrenceRef`, the bounded-use claim's `EntityOfConcern`, its use/direction/rule/loss/polarity tuple, and current A.10 reliance for that positive use, while keeping any `bridgeCardRef` optional;

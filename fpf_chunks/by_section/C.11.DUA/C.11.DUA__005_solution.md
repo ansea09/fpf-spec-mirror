@@ -6,12 +6,12 @@ section_id: "C.11.DUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:4 — Solution"
-line_start: 61616
-line_end: 61703
+line_start: 61509
+line_end: 61598
 dependencies:
   - "A.10"
   - "C.11"
@@ -32,7 +32,9 @@ Start from what the recipient is trying to settle. Recover the work hidden in th
 
 #### C.11.DUA:4.1 - Recover the receiving question and demanded work
 
-Identify the question the recipient needs answered and the horizon at which an improvement matters. Read an existing instruction as something somebody would have to perform: what would they believe, do, stop doing, postpone or spend if they followed it?
+Identify the question, the recipient and the horizon. If they followed the advice, what would they believe, do, stop doing, postpone or spend?
+
+**Does the advice only describe success?** Start where the recipient still has to make a choice. What could they tell apart and change there? Work back from the desired result to what would produce it. Give the operation they need to find or create a suitable option, or take them directly to it. If different options would be needed in situations they cannot distinguish, look for a way to distinguish them, a course that works across them or a way to defer the choice (C.43 §4.2). Say what remains out of reach. A criterion for judging the result can suffice when judgement alone is the task.
 
 Recover the performer, resources, access, time or authority that affects feasibility. A study ending after the decision window serves a different use. For a request for help, establish whose result is wanted. For a shared deliverable, identify the work each participant can supply. If the recipient is to acquire an ability, identify what they must later do under the support conditions intended for that use and what performance would show it. Successful joint work alone warrants the claim about the deliverable (Library Reference §9.3.1).
 
@@ -56,7 +58,7 @@ For an optional inquiry, identify a plausible result that would change the concl
 
 Compare what the inquiry adds over the same horizon (C.11.CRC). Allow for cost, delay, displaced work and downside. **What could the recipient still do after finding out that way?** If a test closes an option, compare another way to learn the same thing. If the tester knows more than the chooser, [try choosing with the report](https://fpf.tools/C.11:4.2.2) and only the other information the chooser will have in time.
 
-Qualitative or ordinal judgement often suffices. Where plausible judgements could reverse important advice, examine them at proportionate effort. Estimate the value of information or computation when that helps. Keep distinct consequences visible where a single score would hide the trade-off.
+Qualitative comparison often suffices. Compare the expected gain with the burden. Rule out an optional inquiry if even its greatest gain falls short of its least cost on a scale adequate for this choice (C.11 §4.2.4). For a close choice examine what could reverse it and what it would cost to find out. Keep distinct consequences visible where a single score would hide a trade-off.
 
 An inquiry can be useful even if the physical action stays the same. It may establish which claim is warranted, meet an applicable evidence condition or make a proposed use admissible. Conversely, inability to obtain evidence does not make the stronger claim true or admissible.
 
@@ -90,7 +92,7 @@ For an activity specified by a proposal or rule, compare what it adds to the pro
 
 For example, a reported limit below the incoming background raises a question about **which quantity the criterion governs**. If it limits the increase attributable to an operation, estimate that increase. If it limits the total, account for the incoming background as well. Reducing the total can involve changing the incoming conditions. That distinction tells the engineer which effects to compare before judging the limit (§5.1).
 
-**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result in time, say so.
+**What can the recipient do now?** Find the rule, agreement or decision that applies to this case. Check whom it covers, when it applies, what it permits and what each party undertook. Identify who can apply it, authorize an exception or change its terms (A.11.OP §4.4). A proposal can guide design before anyone agrees to it. For the current decision, compare only the options permitted by the rule in force. Where an exception is available, check whether it has been granted for this use. Give the recommendation and the feasible route to a change. If no permitted course can deliver the result under the required conditions, including any time limit, explain what prevents it.
 
 When applying apparatus under `C.19.2`, compare eligible applications under the current result, guarantee and constraints. A cheaper method that drops a required guarantee is a different proposal. Resume under a revised declaration only when that revision is available through its governing authority or agreement.
 

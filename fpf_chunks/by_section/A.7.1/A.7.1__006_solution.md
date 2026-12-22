@@ -6,12 +6,12 @@ section_id: "A.7.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:4 — Solution"
-line_start: 28338
-line_end: 28405
+line_start: 28308
+line_end: 28375
 dependencies:
   - "A.11"
   - "A.7"
@@ -66,11 +66,11 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
-1. Select the first locus capable of resolving the delta.
+1. Start with a difference that could affect the result. Which of the four inquiries can resolve it?
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.
-5. Return the repaired result immediately when the next action is truthful at the declared guarantee.
+5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the decision they block.
 
 The method result uses one of these closed local dispositions in its result episteme:
 

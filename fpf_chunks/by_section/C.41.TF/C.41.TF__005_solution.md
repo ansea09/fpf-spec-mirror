@@ -6,12 +6,12 @@ section_id: "C.41.TF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:4 — Solution"
-line_start: 98671
-line_end: 98716
+line_start: 98453
+line_end: 98498
 dependencies:
   - "C.37"
   - "C.41"
@@ -40,7 +40,7 @@ If a form opens with an answer already entered, make its source recoverable wher
 
 #### C.41.TF:4.2 - Give answers enough expressive range
 
-Use answer forms that preserve consequential distinctions. In the examples here, **Yes** asserts the question's condition on the stated basis; **No** denies it on such a basis; **unknown** says the available grounds do not settle it; **not checked** says no check was performed for this occasion. These are local answer meanings, not a universal state taxonomy. An old adequate result may be reused even when no fresh check occurred.
+Use answer forms that preserve consequential distinctions. In the examples here, **Yes** asserts the question's condition on the stated basis; **No** denies it on such a basis; **unknown** says the available grounds do not settle it; **not checked** says no check was performed for this occasion. These are local answer meanings, not a universal state taxonomy. If both the condition and the fact of a fresh inspection matter, report them separately. With adequate prior evidence the condition can merit **Yes** and the inspection status **not checked** on this occasion.
 
 Use **not applicable** only with a reason why the question does not concern this subject or use. Missing access is a reason for an unresolved answer, not for inapplicability. Some questions call for a quantity, identified alternative or short account rather than Yes/No. Choose that form when it carries the distinction more faithfully.
 

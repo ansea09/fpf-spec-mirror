@@ -6,12 +6,12 @@ section_id: "C.36.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:4 — Solution"
-line_start: 100954
-line_end: 101039
+line_start: 100736
+line_end: 100821
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -92,14 +92,14 @@ Delivery of a procedure and working access can complete a handover before the fi
 
 Two groups can sustain each other yet each need the other to start. Suppose more partners only help. In a group still using the old practice, could anyone switch first even if everyone outside joined? If nobody could, no individual start is possible even with universal adoption outside. Change what makes joining possible or worthwhile, or arrange a joint start.
 
-**Whom should we teach first?** In a fixed finite network draw every possible transfer. Suppose each arrow suffices for learning and teaching in turn, and learning persists. Group participants who can reach one another, counting singletons. Each group without an incoming arrow needs a start inside it. One per such group suffices. Follow incoming arrows backwards between groups. A cycle would already form one group, so we reach a starting group. Does a demonstration really enable teaching?
+**Whom should we teach first?** Draw the possible transfers in a finite network. Suppose each learner can then teach along any outgoing arrow, retains the skill and can make the transfers in turn. Group participants who can reach one another, including singletons. Check that a demonstration really enables the learner to teach. Each group without an incoming arrow needs a teacher or learner already able to start it. One start per such group suffices. Follow incoming arrows backwards between groups. A cycle would already form one group, so we reach a starting group. To teach in time, work forwards from those starts. Can each new teacher learn before the next teaching opportunity closes? Can they reach all the learners they must teach? If those opportunities conflict, more starts or a different arrangement may be needed.
 
-**What if several contributions must meet?** For a finite repertoire of compatible contributions, use closure (C.39.SMS §4.4) to find what can start. Suppose adding one never disables another. With $X$ in hand let $B(X)$ give all possible additions with initial help, including joint starts, and $R(X)$ all we can renew under ordinary conditions.
+**What if several contributions must meet?** For a finite repertoire of compatible contributions, use closure (C.39.SMS §4.4) to find what can start. Suppose adding one never disables another and individually available contributions can all be obtained together. With $X$ in hand let $B(X)$ give all possible additions with initial help, including joint starts, and $R(X)$ all we can renew under ordinary conditions.
 
 * Retain gains. Repeat $X ↦ X ∪ B(X)$ until stable. A first step beyond this set would already have been available.
 * Keep what participants learnt, withdraw temporary help and repeat $X ↦ X ∩ R(X)$ from those reached. Every set they can renew together survives each removal since extra contributions cannot hurt. At stability the survivors meet one another’s needs, giving the largest renewable set among those introduced.
 
-Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, check joint feasibility (C.30.ILC §4).
+Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, test joint access for both initial learning and renewal (C.30.ILC §4) before relying on either calculation.
 
 **When today's learners must also teach.** A way of solving can persist even as the means to teach it disappear. What do learners inherit besides the solution? A teacher who learnt from rival explanations may pass on only the winner. A collection of recordings may preserve the contrast for newcomers even when the last teacher leaves.
 

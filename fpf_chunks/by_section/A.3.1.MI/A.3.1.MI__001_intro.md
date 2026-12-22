@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:intro — Intro"
-line_start: 12445
-line_end: 12449
+line_start: 12422
+line_end: 12426
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"

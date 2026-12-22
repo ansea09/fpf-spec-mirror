@@ -6,12 +6,12 @@ section_id: "E.11.PUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:5 — Archetypal Grounding"
-line_start: 115747
-line_end: 115830
+line_start: 115502
+line_end: 115585
 dependencies:
   - "A.13"
   - "A.15"
@@ -78,7 +78,7 @@ A machining team applies a planning pattern for a dimensionally accepted compone
 
 The plan is the result at the `selectedPatternApplicationFlowResult` position and keeps its A.15.2 identity. The component remains an open `downstreamSubjectWorkFlowResult` expectation until dated machining Work occurs. The team may continue with the A.15 work patterns; it cannot fill the component position with the plan, simulation, inspection checklist, or generated prose.
 
-After machining Work occurs, identify the A.3.4 transformation and the applicable work-to-change predicate or admitted local claim. If the Work first makes a new component satisfy its identity rule, cite the separate A.15.PROD inception claim; if a completion criterion is satisfied, cite the separate completion claim. Evaluation, dimensional evidence, and acceptance remain separate.
+After machining, check what changed. Establish any A.3.4 transformation and the grounds for attributing it to the Work. If the Work first makes a new component satisfy its identity rule, cite the separate A.15.PROD inception claim; if a completion criterion is satisfied, cite the separate completion claim. Evaluation, dimensional evidence, and acceptance remain separate.
 
 A reliance-bearing PUA closure must additionally name the category-correct basis that makes the component or changed state the result relative to the machining Work or another named relative object; neither the flow position nor result wording supplies it.
 
@@ -86,7 +86,7 @@ A reliance-bearing PUA closure must additionally name the category-correct basis
 
 A clinician uses a direct decision pattern to state one treatment-plan episteme. The decision pattern and C.2.1 govern the plan; a claim that dated decision Work first constituted it requires its local A.15.PROD inception basis. The plan may describe an intended receiving use, but it does not establish that treatment occurred or that the patient's state changed.
 
-After treatment Work occurs, identify the clinical change through A.3.4 and the applicable treatment-work-to-change predicate or admitted local claim. The clinical state and the case-note episteme can both be current, but they keep different identities and relations. The note may support grounding and later reliance; it does not become the patient's state.
+After treatment, establish whether the clinical state changed (A.3.4). Attribution to the treatment requires its own grounds. The clinical state and the case-note episteme can both be current, but they keep different identities and relations. The note may support grounding and later reliance; it does not become the patient's state.
 
 If the clinically relevant state existed before the current pattern use, state what the examination, measurement, diagnostic, or evidence-use relation establishes about it for the present question. Materialize a `PreExistingResultGroundingFinding@Context` only when a named reliance needs that addressable account. The examination does not produce that state or supply an unknown earlier treatment history. Missing direct grounding returns its exact blocker.
 
@@ -116,5 +116,5 @@ Remove the unsupported component closure and any realized receiving-use finding 
 
 An automated report raises pattern-use trace completeness to 100 percent by filling every candidate, rationale, expectation, and boundary position. Operators begin treating the green report as completion, while the direct basis for the claimed result and the intended receiving use remain absent more often.
 
-The trace measure improved while subject progress worsened. Keep completeness as a trace-quality measure, apply `E.13` to the substitution, and judge PUA success by the useful result or honest interim entity, the direct pattern and basis needed to make that claim true, and any separately current later-use disposition. Empty result-basis positions are not repaired by adding more support records.
+The report became more complete while support for completion weakened. Check the work itself to see whether progress also suffered. Use E.13 to keep trace quality separate from the result obtained, its grounds and any later use.
 

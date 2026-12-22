@@ -6,12 +6,12 @@ section_id: "E.17:10"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:10 — Common Anti-Patterns and How to Avoid Them"
-line_start: 120534
-line_end: 120546
+line_start: 120271
+line_end: 120283
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -22,6 +22,7 @@ dependencies:
   - "A.6.3"
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
+  - "A.6.4"
   - "A.6.9"
   - "A.7"
   - "B.3"
@@ -55,5 +56,5 @@ keywords:
 4. **Face presented as a view without conformance.**
     *Fix:* Resolve the viewpoint episteme and apply E.17.0 to the candidate episteme; redesign or re-emit the face only after the semantic repair.
 5. **`InteropCard` equivalent to `TechCard` duplication.**
-    *Fix:* When `InteropCard` adds a type or shape to `TechCard`, check which source values, claims and answers the consuming interface must carry. An integer field can represent counts exactly. If the source admits fractional measurements, establish a conversion that preserves the required answer, change the field, or tell the recipient which use the projection can support.
+    *Fix:* When `InteropCard` adds a type or shape to `TechCard`, check which source values, claims and answers the consuming interface must carry. An integer field can represent counts in its range exactly. If the source admits fractional measurements, establish a conversion that preserves the required answer, change the field, or tell the recipient which use the projection can support.
 

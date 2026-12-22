@@ -6,12 +6,12 @@ section_id: "A.1.CSD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:7 — Conformance Checklist"
-line_start: 4526
-line_end: 4542
+line_start: 4511
+line_end: 4527
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -50,6 +50,6 @@ keywords:
 | `CC-A1-CSD-8` | keeps each bearer's change and conditions available and establishes the dependence, rule or evidence about the whole used for a joint conclusion. |
 | `CC-A1-CSD-9` | identifies the constraint, alternative, probe, specialist return, monitoring condition, reversible step, or gap needed by the receiver. |
 | `CC-A1-CSD-10` | returns one ordinary C.2.1 episteme with one focus EntityOfConcern, exact ClaimGraph, and effective ReferenceScheme, or keeps the claims local. |
-| `CC-A1-CSD-11` | retains the missing bearer or path and reopen condition needed by the receiving use; any further inquiry is worthwhile and obtainable separately and as a programme, without a mandatory no-inquiry record. |
+| `CC-A1-CSD-11` | retains the missing bearer or path and the condition for reopening the question. Judge any further inquiry by its contribution to a worthwhile, feasible programme. This check adds no separate record of a decision to stop (C.11.DUA). |
 | `CC-A1-CSD-12` | leaves measurement, causality, value, comparison, authority, assurance, and domain decisions with their direct owners. |
 

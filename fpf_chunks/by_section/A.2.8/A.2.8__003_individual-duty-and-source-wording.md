@@ -6,12 +6,12 @@ section_id: "A.2.8:0.1"
 section_title: "Individual Duty and Source Wording"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__003_individual-duty-and-source-wording.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:0.1 — Individual Duty and Source Wording"
-line_start: 8998
-line_end: 9003
+line_start: 8977
+line_end: 8982
 dependencies:
   - "A.10"
   - "A.15.1"

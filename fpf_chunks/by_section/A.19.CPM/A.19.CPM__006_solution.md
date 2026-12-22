@@ -6,12 +6,12 @@ section_id: "A.19.CPM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:4 — Solution"
-line_start: 41868
-line_end: 42011
+line_start: 41816
+line_end: 41961
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -163,7 +163,9 @@ For example, an admitted Pareto comparison takes supplier A with cost 10 and qua
 
 #### A.19.CPM:4.2 - Interpretation notes — informative
 
-With a declared total order the answer can be a singleton set. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
+With a declared total order the comparison can return a single relation. Keep thresholds, priorities and tie rules in the effective ComparatorSpec or acceptance clauses (Law 5). When comparability relies on normalization, recover the upstream operation and its preserved distinctions, including any required Uses relation (Law 6).
 
 **Did they tie?** For a preorder ask in both directions, “Is this one at least as good as the other?” If both hold, the options tie under that rule. If both are false, the options are incomparable. If exactly one holds, it establishes a strict preference. Missing evidence may leave the answer open. If neither strictly dominates, a preorder alone allows a tie or incomparability. Under a total preorder that same finding establishes a tie.
+
+**Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. Use shared constraints on the pair. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
 

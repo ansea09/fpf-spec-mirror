@@ -6,12 +6,12 @@ section_id: "F.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:intro — Intro"
-line_start: 132307
-line_end: 132319
+line_start: 132033
+line_end: 132045
 dependencies:
   - "A.10"
   - "A.7"
@@ -40,7 +40,7 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-> **One-sentence summary.** Find inspectable material for the current question, expose search and access limits, and select the smallest sufficient source set when its claims, rivals or counterexamples need a justified basis.
+> **One-sentence summary.** Find inspectable material for the current question, expose search and access limits, and select a sufficient source set when its claims, rivals or counterexamples need a justified basis.
 
 **Historical titles (informative).** *Domain-Family Landscape Survey*; *Question-Relative Source Selection*.
 **Aliases (informative).** *Source cut*; *question-relative source selection*; *question-led source finding*.

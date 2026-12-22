@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 30230
-line_end: 30303
+line_start: 30204
+line_end: 30277
 dependencies:
   - "A.10"
   - "A.11"
@@ -50,7 +50,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
 2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
-3. Ask what the participants could still do if they left the step out. Include results that are already available. A record of completion matters here only if a further use relies on what it certifies.
+3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
 
@@ -66,11 +66,11 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 
 For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
 
-Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? A common way may itself matter when others rely on repeating the operation or comparing its results. C.42 §4.1 develops the change across all affected uses.
+Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? Before making several steps optional, check the omissions that would then be allowed together. Two steps may each replace the other. If the result requires one of them, require a sufficient alternative and check who can provide it. Keep a common means where repetition or comparison itself requires one. C.42 §4.1 develops the change across all affected uses.
 
 When a proposed inquiry could matter but its worth remains open, apply `C.11.DUA` to the demand and receiving question. Identify the attainable observation, what it could change, and its whole cost within the receiving horizon. Compare available continuations through `C.11` when a local choice is needed. A useful possible result can still arrive too late, require unavailable means, or cost more than its contribution. Keep the presently supported answer or select a feasible alternative under its limits. Do not invent an OptionSet or an inquiry merely to certify that none is needed.
 
-If the step makes no contribution in the cases under consideration, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
+If the step makes no contribution even with the other omissions allowed, leave it optional or omit it where the decision is yours. Convenience may justify offering it as an option. Past expenditure alone gives no reason to insist on it.
 
 #### A.11.OP:4.3 - Judge material plausibility through the subject claim
 

@@ -6,12 +6,12 @@ section_id: "E.17.1:15"
 section_title: "Worked family shapes, not shipped catalogue values"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__016_worked-family-shapes-not-shipped-catalogue-values.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:15 — Worked family shapes, not shipped catalogue values"
-line_start: 119453
-line_end: 119486
+line_start: 119212
+line_end: 119245
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -39,7 +39,7 @@ keywords:
 
 #### E.17.1:15.1 - Hypothetical TEVB project binding
 
-E.17.2 supplies an authoring template, not a repository-shipped family. One project may constitute catalogue L and bind four local variables:
+E.17.2 supplies an authoring template, not a repository-shipped family. To declare this family in catalogue L, bind all four variables and establish each referenced P. A later import may select just the positions needed.
 
 - `r_functional -> P_functional`,
 - `r_procedural -> P_procedural`,
@@ -61,11 +61,11 @@ This is an example of a possible declaration shape, not a current family. Each l
 
 #### E.17.1:15.3 - Hypothetical research-method shape
 
-A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. A local inquiry note can import a subset only after the project has constituted L, bound each retained variable to a reference and P, and made omitted members visible in one declaration claim block.
+A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. A local inquiry note can import a subset only after the project has constituted L, declared the family with all positions bound, resolved each retained variable to a reference and P, and made omitted members visible in one declaration claim block.
 
 #### E.17.1:15.4 - Cross-family description relation positions
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
 
-Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. To find the specified order, follow the design view to its local catalogue and declaration. To find the rule cited for rescheduling, follow the governance view to its own catalogue. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 

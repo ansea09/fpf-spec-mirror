@@ -6,12 +6,12 @@ section_id: "A.1.RI:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:intro — Intro"
-line_start: 3325
-line_end: 3330
+line_start: 3310
+line_end: 3315
 dependencies:
   - "A.1"
   - "A.3.3.PI"

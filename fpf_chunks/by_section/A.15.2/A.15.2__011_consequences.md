@@ -6,12 +6,12 @@ section_id: "A.15.2:7c"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__011_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:7c — Consequences"
-line_start: 32691
-line_end: 32699
+line_start: 32669
+line_end: 32677
 dependencies:
   - "A.10"
   - "A.15"
@@ -63,6 +63,6 @@ keywords:
 | --- | --- |
 | Plans become inspectable without being confused with performed work. | More explicit claims; mitigate by using compact `PlanItem` content for ordinary coordination. |
 | Variance becomes meaningful because planned baseline and performed work stay separate. | Requires discipline around baselines; keep the plan episteme and baseline visible, and name an edition relation only when its predicate obtains. |
-| Cross-context reuse exposes the correspondence and conditions on which the proposed transfer depends. | Apply checklist item 7 to the changed sense or value being reused; establish its required correspondence, use claim and reliance basis. |
+| Cross-context reuse exposes the correspondence and conditions on which the proposed transfer depends. | Apply §5, item 7 to the changed sense or value being reused; establish its required correspondence, use claim and reliance basis. |
 | P2W carry-through can supply intended-work coordination. | Use `A.15.1`, `A.15.3`, `A.15.4`, `A.15.5`, `A.10`, `B.3`, `A.20`, or `A.21` only when the source makes the corresponding performed-work, planned-filling, appearance-based reliance, readiness, evidence, assurance, internal constraint, or gate claim. |
 

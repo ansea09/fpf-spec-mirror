@@ -6,12 +6,12 @@ section_id: "F.3:14"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__015_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:14 — Relations"
-line_start: 133209
-line_end: 133226
+line_start: 132935
+line_end: 132952
 dependencies:
   - "A.11"
   - "A.7"
@@ -46,7 +46,7 @@ keywords:
 - **F.4** may cite an exact cell but never infers a local system-role kind from it.
 - **F.7** displays exact local claims or cells and already obtaining relations for one stated comparison or use; F.3 clustering creates neither a row relation nor permission.
 - **F.8** compares proposed wording with exact existing designations and claims without treating either as the value being named.
-- **F.9** tests a relation only between exact local meanings whose interpretation bases differ. F.3 establishes no Bridge, cross-source sameness, substitution, or use licence.
+- **F.9** tests a relation only between two cells with different `⟨ReferenceScheme, LocalSenseClaim⟩` pairs. F.3 establishes no Bridge, cross-source sameness, substitution, or use licence.
 
 **Used by.** Part C patterns may cite a local-sense claim under its exact source and scheme; the direct pattern defines or constrains the substantive value or relation in the example.
 

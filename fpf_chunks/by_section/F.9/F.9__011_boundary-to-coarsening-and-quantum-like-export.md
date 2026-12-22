@@ -6,12 +6,12 @@ section_id: "F.9:9"
 section_title: "Boundary to coarsening and quantum-like export"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__011_boundary-to-coarsening-and-quantum-like-export.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:9 — Boundary to coarsening and quantum-like export"
-line_start: 135250
-line_end: 135264
+line_start: 134976
+line_end: 134990
 dependencies:
   - "A.10"
   - "A.13"
@@ -62,8 +62,8 @@ Open F.9 when a receiving use needs an actual semantic relation between exact lo
 For a question that includes both a Bridge and its use, the use determines which correspondence to investigate. Establish the independent grounds in this order.
 
 1. resolve the exact F.17 cells, state the relation-semantic profile, and test whether the Bridge obtains;
-2. state the proposed use separately as `<u,d,r,t>` and give the C.2.1 claim its polarity;
-3. recover the descriptive A.10 evidence-provenance path, the independently established direct relations it cites, and local disposition or, when an actual named assurance claim is current, its B.3 `AssuranceResult` for the same use;
+2. state the proposed use as `<u,d,r,t>`. Test the suitability claim or leave the question open.
+3. for reliance on a judgement, recover the descriptive A.10 evidence-provenance path, the independently established direct relations it cites, and local disposition or, when an actual named assurance claim is current, its B.3 `AssuranceResult` for the same use;
 4. if the use happened, identify the actual governed object and apply its subject pattern;
 5. add a Bridge Card only if durable packaging pays;
 6. open A.6.3.CSC, C.26.1, or C.26.2 only when coarsening, probe effects, or failure of any faithful-enough report is the live question.

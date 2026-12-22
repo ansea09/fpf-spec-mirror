@@ -6,12 +6,12 @@ section_id: "F.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__010_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:9 — Consequences"
-line_start: 132726
-line_end: 132746
+line_start: 132452
+line_end: 132472
 dependencies:
   - "A.10"
   - "A.7"
@@ -37,7 +37,7 @@ keywords:
 
 An unfamiliar name or incomplete search view need no longer end finding silently. The practitioner can construct a route from the available source, words or references, repair a consequential blind spot and return material with its limits. That result may support a direct answer without requiring source selection.
 
-The source cut becomes small enough to inspect, while a decisive rival, counterexample, or transfer limit cannot be discarded merely to satisfy a count. Later work can recover why each source was present, which edition was used, what the cut deliberately omitted, and what change reopens it.
+Testing what can be omitted can reduce inspection work. A decisive rival, counterexample, or transfer limit cannot be discarded merely to satisfy a count. Later work can recover why each source was present, which edition was used, what the cut deliberately omitted, and what change reopens it.
 
 Selection needs an explicit judgement about what each source can change and which gaps could matter. The judgement may come from a capable search service, an author or a team with access to the relevant passages. Unknown rivals can still be missed, so citation chasing, expert leads, search aids, or a domain review method may remain necessary. A lead supplies a candidate. A reasoned cut from such a contributor can already meet the request when it identifies the inspected claims and why they matter.
 

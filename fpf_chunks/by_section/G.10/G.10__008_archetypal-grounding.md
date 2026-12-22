@@ -6,12 +6,12 @@ section_id: "G.10:7"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__008_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:7 — Archetypal grounding"
-line_start: 146710
-line_end: 146721
+line_start: 146441
+line_end: 146452
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -63,5 +63,5 @@ A collection manager opens a published review to choose a way to record the soun
 
 To make a review of this kind useful in another rehearsal, publish which methods were admitted and what each can preserve. Score entry and a room recording remain options for documenting the rehearsal even though only the recording serves the manager’s immediate listening purpose. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. The shipped pack carries CN/CG spec refs, evidence path citations, and method‑of‑obtaining‑output disclosure; downstream selection uses set‑valued outcomes, and refresh can be scheduled when the synthesis pack or key pins change.
 
-For the G.5 pump review, name the two methods the selector actually returned: ThresholdTrendReview and SpectralResidualReview. Both meet the 24-hour series and 30-minute review constraints, and the comparison supplies no order between them. This answers the planner’s question about eligibility. If the planner is to assign a method to Friday’s job, check which eligible method can be provided in the available slot and apply any agreed choice rule. Either can be selected if both fit and the choice is entrusted to the planner. An archived trial of a third method can travel in the same pack as supporting material. Readers can inspect the trial there. To offer that method for the job, establish that it also meets the applicable selection rule. To require two methods together, recover an actual joint-use decision.
+For the G.5 §0.5 pump review, cite the two rows and their decision. ThresholdTrendReview and SpectralResidualReview both fit the 24-hour input and 30-minute budget. The decision gives no preference. For Friday’s job check availability and apply the agreed choice rule. If both fit, the planner can choose either when entrusted with the choice. If proposing a method from another trial, check its eligibility. A proposal to use two methods together still needs a decision to include both for the named use and grounds for their joint feasibility.
 

@@ -6,12 +6,12 @@ section_id: "E.16:9"
 section_title: "Mini conformance checklist (cross-E-F; author's quick use)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__010_mini-conformance-checklist-cross-e-f-author-s-quick-use.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:9 — Mini conformance checklist (cross-E-F; author's quick use)"
-line_start: 118534
-line_end: 118546
+line_start: 118291
+line_end: 118303
 dependencies:
   - "A.10"
   - "A.13"
@@ -55,10 +55,10 @@ Use the steps for the result commissioned. A prospective declaration can be comp
 
 1. **Declare or recover the boundary:** name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
 2. **Identify the proposed action:** keep an unscheduled budget prospective; use action-bound for a scheduled action, its work-entry claim, real assignments/holders and independent authority. Apply the declared action identity and continuation rule.
-3. **Gate permission to start.** Check the bounded action against the prospective allocation, guards and budget still available after overlapping commitments. Recheck permission-relevant changes and state any condition that must still hold before use.
+3. **Gate permission.** Check the proposed allocation for incompatible roles, authority for the action, guards and available budget. Secure its share against competing claims at grant or make permission conditional on securing it before use. Recheck material changes.
 4. **Record actual Work:** after independent A.15.1 admission, emit the Work-anchored ledger entry, attribution and actual delta; relate it to prior permission through the policy-supported action match.
-5. **Check override separately:** distinguish the existing target Work from the proposed override; apply the selected actual-Work or prospective-action species to the real assignments and applicable window, and independently test authority before performance.
-6. **Publish what users need:** expose the budget edition, binding state, policy, override protocol, scope, and window in the UTS row.
+5. **Check overrides.** Establish authority and separation under the applicable species before acting. Check what changes for outstanding permissions and ongoing steps.
+6. **Publish for the binding state.** Include the required S6 references, scope and window in the UTS row.
 
-Telemetry and selection lenses are optional.
+Telemetry is optional. S3 accounting still applies. In S7 selection use consumption and guard violations. The Scale-Lens preference is optional.
 

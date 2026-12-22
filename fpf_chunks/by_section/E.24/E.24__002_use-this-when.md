@@ -6,12 +6,12 @@ section_id: "E.24:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:0 — Use This When"
-line_start: 129352
-line_end: 129401
+line_start: 129074
+line_end: 129123
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -58,7 +58,7 @@ Typical examples include:
 - a source expression or project-side expression keeps pointing to several FPF values at once;
 - a draft ToC row names a calculus or object family, but no current defining or constraining `ClaimGraph` states its meaning;
 - one pattern description begins to repeat local slot-relation doctrine that other uses also need;
-- a proposed subject needs one stable identity, constitution, or recognition rule plus the smallest set of governed relations that dependent use must keep coherent.
+- a proposed subject needs one stable identity, constitution, or recognition rule plus a minimal set of governed relations that dependent use must keep coherent.
 
 **Primary EntityOfConcern.** The pattern defines or constrains `U.Ontic`, the durable action-facing ontology unit. Each ontic-introduction decision episteme has one independently identified EntityOfConcern before judgment: a candidate entity, proposal episteme, or source-construct entity that carries the inquiry before any disposition is known. That object remains the EntityOfConcern for direct, bounded, durable, and unresolved results.
 
@@ -80,7 +80,7 @@ Then run Checks 1–4: reuse existing exact predicates and `ClaimGraph` sources,
 
 **What this buys.** A durable ontic has a stated identity and named direct relation kinds, participant meanings, obtaining conditions, and occurrence-identity rules. RelationSignature and SlotSpec declarations are added only where dependent uses need reusable participant typing.
 
-When those rules already close the receiving use, apply them directly. Add a bounded local episteme only when that use needs several already governed claims read together; its `ClaimGraph` cites their subject assertions and rule-content locators.
+Use existing claims together where their connection supplies the answer. Make a bounded local episteme when the recipient needs that account as a unit. Its `ClaimGraph` cites the assertions and their rule-content locators.
 
 **Not this pattern when.**
 

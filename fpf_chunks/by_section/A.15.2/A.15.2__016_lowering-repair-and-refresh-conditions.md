@@ -6,12 +6,12 @@ section_id: "A.15.2:10"
 section_title: "Lowering, repair, and refresh conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__016_lowering-repair-and-refresh-conditions.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:10 — Lowering, repair, and refresh conditions"
-line_start: 32733
-line_end: 32742
+line_start: 32711
+line_end: 32720
 dependencies:
   - "A.10"
   - "A.15"
@@ -65,5 +65,5 @@ When intended-work content changes, revise the affected claims and reconsider de
 
 Do not rewrite an independently identified Work occurrence when only the plan changes, and do not make a revised plan evidence that Work occurred. Repair an actual participant, resource use, change, result, production, delivery, acceptance, evidence, or downstream effect under the pattern that defines that claim. When a one-case local fulfilment or variance assertion is no longer enough, use A.6.RCD disposition 3 if a stable predicate definition is sufficient. Only when a named receiver needs distinguishable relation occurrences does kind admission open; if no truthful occurrence settlement or governing pattern is available, preserve the plan, local assertions, and reusable definition and return `missing-governor` for that stronger use.
 
-Before a new reliance-bearing use, confirm that the selected plan and supporting claims remain applicable and sufficiently current. Reuse unchanged grounds and recheck affected dependencies. Where the use crosses local senses, apply checklist item 7 to the actual correspondence, proposed transfer and reliance question; establish any required value conversion or verdict use under its own predicate. Keep only intended-work claims in the plan being used; route a separate readiness, performance, evidence, gate or result claim to its governing pattern.
+Before a new reliance-bearing use, confirm that the selected plan and supporting claims remain applicable and sufficiently current. Reuse unchanged grounds and recheck affected dependencies. Where the use crosses local senses, apply §5, item 7 to the actual correspondence, proposed transfer and reliance question; establish any required value conversion or verdict use under its own predicate. Keep only intended-work claims in the plan being used; route a separate readiness, performance, evidence, gate or result claim to its governing pattern.
 

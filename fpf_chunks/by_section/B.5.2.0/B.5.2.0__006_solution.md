@@ -6,12 +6,12 @@ section_id: "B.5.2.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:4 — Solution"
-line_start: 53506
-line_end: 53574
+line_start: 53444
+line_end: 53512
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,10 +42,10 @@ keywords:
 
 #### B.5.2.0:4.1 - Starter canonical species and conditional extension species
 - starter canonical species:
-  - `AnomalyStatement`
-  - `ProblemCuePrompt`
-  - `OpportunityCuePrompt`
-  - `ProbeCuePrompt`
+  - `AnomalyStatement` asks how a failure, contradiction or surprising departure from the current model arose.
+  - `ProblemCuePrompt` asks what sustains a difficulty in obtaining an intended result.
+  - `OpportunityCuePrompt` asks what explains an indicated advantage.
+  - `ProbeCuePrompt` asks for explanations of an observation or predicted contrast associated with a stated probe.
 - conditional extension species:
   - `TaskFamilySpecializationPrompt`
   - `AdaptationProbePrompt`

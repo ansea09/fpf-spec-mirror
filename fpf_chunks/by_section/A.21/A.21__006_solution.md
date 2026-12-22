@@ -6,12 +6,12 @@ section_id: "A.21:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:4 — Solution"
-line_start: 42817
-line_end: 42971
+line_start: 42771
+line_end: 42925
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -123,13 +123,13 @@ If a profile deliberately accepts known uncertainty, its mapping rule names the 
 
 #### A.21:4.5 - Aggregate and action meaning
 
-**The worst mapped value wins.** Map each required result or its absence under the profile. A value is settled when every completion consistent with the facts and profile gives that same worst value. One established `block` suffices. Leave the value open if it can still vary. Keep outstanding checks and duties to complete or report them. Combine values in this order.
+**The worst mapped value wins.** Map required results and absences. Include optional checks where the profile gives them effect. Establish at least one completion consistent with the facts and rules. Resolve contradictions before inferring a value. A common worst value is settled, for example by one established `block`. Leave it open if it can still vary. Keep outstanding checks and reporting duties. Combine values in this order.
 
 `abstain <= pass <= degrade <= block`.
 
 The join is associative, commutative, and idempotent. `abstain` is neutral and `block` absorbs other values, but those algebraic properties do not change the source results.
 
-**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. Retain all restrictions unless an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
+**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. One value can leave different restrictions open. Proceed only with an action allowed in all remaining cases, or obtain the deciding facts first. Retain established restrictions until an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
 
 | Decision | Meaning for the bounded action |
 | --- | --- |

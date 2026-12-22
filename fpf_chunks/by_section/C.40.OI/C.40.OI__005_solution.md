@@ -6,12 +6,12 @@ section_id: "C.40.OI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:4 — Solution"
-line_start: 95776
-line_end: 95876
+line_start: 95558
+line_end: 95658
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -91,7 +91,7 @@ Start at that selected contribution. Publication order does not require the earl
 
 #### C.40.OI:4.7 - Return the bounded inquiry or exact gap
 
-Use ordinary prose first. The following compact form can support a handoff when several parties must inspect the same boundary:
+Use wording or notation the participants can read. When several parties need to inspect the same boundary, this form may help.
 
 ```text
 BoundedOpportunityInquiry@Context:
@@ -112,7 +112,7 @@ BoundedOpportunityInquiry@Context:
 
 This is a local working form. An unsettled future receiver can remain unknown while the local question guides the inquiry. Keep the fields that change the next action or how another reader can use the result.
 
-A complete return can be modest: “By Friday, use three of the six available staff-hours to locate one evidenced incident-handoff difficulty and the next question it warrants, using permitted examples and two brief clarifications. Preserve service workload and confidential records. This is enough to choose what to investigate next for Mira's work over four months; it does not select a course.” Section 5.1 shows why that inquiry earns its budget.
+A complete return can be modest: “By Friday, use three of the six available staff-hours to locate one evidenced incident-handoff difficulty and the next question it warrants, using permitted incident records and two brief clarifications. Preserve service workload and confidential records. This is enough to choose what to investigate next for Mira's work over four months; it does not select a course.” Section 5.1 shows why that inquiry earns its budget.
 
 #### C.40.OI:4.8 - Stop, reuse, and reopen locally
 

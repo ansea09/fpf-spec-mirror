@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 85205
-line_end: 85527
+line_start: 84974
+line_end: 85296
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -45,7 +45,7 @@ For an E.18 or E.18.NET account, use its qualified positions, members and relati
 
 When the question spans several organizations, independent communities or people, do not invent a containing organization to make the picture tidy. Name the participants and the agreements or other relations on which the proposal depends. A network is not the Agent that performs the work or holds all its obligations.
 
-Walk one supplied path forward and one necessary result backward. Forward, ask what the receiver can do with each result. Backward, ask which operation supplies the needed condition. Stop at an understood operation or qualified existing result. Where “develop competence”, “create culture” or “provide support” hides the operation, recover it through section 4.2 before allocating its performance.
+Start by following one supplied path forward and one necessary result backward. Forward, ask what the receiver can do with each result. Backward, ask which operation supplies the needed condition. Stop tracing that contribution at an understood operation or qualified existing result. Cover all the obligations on which the promised result depends (§4). Where “develop competence”, “create culture” or “provide support” hides the operation, recover it through section 4.2 before allocating its performance.
 
 Keep the remit revisable. A provider may arrange access to every required specialty without claiming to perform all of them. A person may acquire one capability and use another through an AI or expert service. If the proposed local arrangement cannot jointly supply the required results, compare a different way or return the affected promise to its strategic owner; do not quietly remove a difficult result while keeping the same offer.
 
@@ -85,7 +85,7 @@ Select only the structures that can change this design. A compact cross-referenc
 | What constitutes the Method, or may substitute for a constituent? | Identified Methods, composition, admitted alternatives and receiving conditions. | A chapter, task assignment or team is not thereby a Method part. |
 | What changes and which result can be used elsewhere? | The governed subject, transformation conditions and qualified connections among the supplied flow accounts. | A drawn arrow does not establish an actual transformation, handover or permission. |
 | What work must occur, repeat or overlap? | Intended Work and later actual occurrences, their results, timing and relevant constituent work. | Method order does not determine every work schedule; a plan is not performed Work. |
-| Who or what can perform it under these conditions? | Capability holders, relevant evidence, tools, supports and provider contributions. | A role title, tool installation or successful heavily assisted attempt does not supply the claimed capability. |
+| Who or what can perform it under these conditions? | Capability holders, relevant evidence, tools, supports and provider contributions. | A title or tool alone leaves capability open. For an assisted performance, compare the support given with what the claim allows. |
 | Which organizational relations make the contribution obtainable? | Parts of actual Systems where established; assignments, interfaces, access, obligations and decision authority. | Working for the same employer is not the same as sharing a Method or having compatible authority. |
 | Which resources and costs interact? | Qualified time, shared means, money, attention, information access and the periods in which they are needed. | A total budget or aggregate headcount does not establish simultaneous availability. |
 | How does the practice continue among carriers? | Participation, learning, example, recognition, transmission, variation, selection, rejection and loss. | Deliberate intervention does not control or prove every cultural process. |
@@ -187,7 +187,7 @@ For a small case, place the required work in actual windows and compare it with 
 
 Count common preparation once at the declared scale. Count recurring performance and support wherever they occur. If one group episode obtains several results, credit them only where each required participant contribution and receiving condition is preserved. Neither multiplying shared preparation by every user nor assuming all group learning is free counts the demand correctly.
 
-**Can the work fit at all?** Compare the total demand on each qualified person or resource in the period with the capacity available then. An excess rules out the arrangement. Even when the totals fit, try placing the work in time. Check order, simultaneous commitments, location, recovery and access. For a fixed booking, find a feasible allocation. For a promise about future requests, establish which requests may coincide, who can allocate the resource and what they can know before committing it. The allocation rule must serve the permitted cases the promise covers. For a rate or forecast, evaluate the population and conditions specified in that commission.
+**Can the work fit at all?** Compare the total demand on each qualified person or resource in the period with the capacity available then. If the work necessarily requires more than that capacity, the arrangement fails. A high upper estimate alone leaves the question open. Even when the totals fit, try placing the work in time. Check order, simultaneous commitments, location, recovery and access. For a fixed booking, find a feasible allocation. To keep a fallback open, work back from the last time you can secure it. Include time to detect the need, decide and act. Moving one appointment may leave other deadlines in force. For a promise about future requests, establish which requests may coincide, who can allocate the resource and what they can know before committing it. The allocation rule must serve the permitted cases the promise covers. For a rate or forecast, evaluate the population and conditions specified in that commission.
 
 **How much time would a transfer have to save?** Take a person whose work exceeds the time available in this period. By how much? Try moving a contribution identified in §4.5. How much of the original work would disappear from that person's schedule? Subtract any extra time that person would spend briefing, checking or correcting during the same period. If the saving falls short of the excess, this transfer alone cannot remove the overload. If several transfers together appear sufficient, calculate the saving for the combined arrangement from the original schedule. Two proposals may both claim to save the same hour.
 

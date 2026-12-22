@@ -6,12 +6,12 @@ section_id: "E.17:14"
 section_title: "Minimal authoring template (Part E)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__017_minimal-authoring-template-part-e.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:14 — Minimal authoring template (Part E)"
-line_start: 120581
-line_end: 120596
+line_start: 120318
+line_end: 120333
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -22,6 +22,7 @@ dependencies:
   - "A.6.3"
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
+  - "A.6.4"
   - "A.6.9"
   - "A.7"
   - "B.3"
@@ -50,13 +51,13 @@ keywords:
 
 * **Current source/account:** `<recoverable source and edition or current subject>`
 * **Reader and use:** `<the question or choice the reader must be able to handle, alone or with others>`
-* **Minimal publication-form set (MVPK faces):** `<one or only the needed forms>`
+* **Forms and expressions (MVPK):** `<which expressions carry the source claims and which forms they follow>`
 * **Bounded-use declaration for each form:** `<reader, permitted use, and blocked stronger use>`
 * **Preserved and omitted:** `<which source claims and connections support that use, and what remains open for the original question>`
 * **Return to source:** `<where the reader checks or reopens the source>`
-* **Stop:** `<why no additional face or apparatus changes this use>`
+* **Stop:** `<how the selected expressions support each required use>`
 
-**Add only when triggered:** `publicationViewpointRef` and E.17.0 conformance for a material `U.View` claim; `U.PublicationScope`; E.24.PUB occurrence/expression/form/carrier identities; pins; F.9 Bridge and bounded-use claim; selected `ReferencePlane` and applicable transfer or comparison rule; provenance, evidence, gate, release, or assurance references for the concrete receiving use.
+**Add only when triggered:** resolve `publicationViewpointRef` for an operation depending on P and check E.17.0 conformance for a `U.View` membership claim; `U.PublicationScope`; E.24.PUB occurrence/expression/form/carrier identities; pins; F.9 Bridge and bounded-use claim; selected `ReferencePlane` and applicable transfer or comparison rule; provenance, evidence, gate, release, or assurance references for the concrete receiving use.
 
 **Optional morphism profile:** declare `F_face` and the source morphism; use `Emit_s` and `PromoteFace` witnesses only for faces that claim compositional publication.
 

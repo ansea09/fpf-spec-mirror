@@ -6,12 +6,12 @@ section_id: "F.9.1:10"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__011_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:10 — Bias-Annotation"
-line_start: 135829
-line_end: 135834
+line_start: 135555
+line_end: 135560
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -38,5 +38,5 @@ keywords:
 
 **Favored reading.** Prefer disciplined, claim-local comparative reading to sweeping synonym claims.
 
-Do not turn harmless comparison into a Bridge, bounded-use claim, reliance judgment, and stance note when that machinery changes no action. Apply the four checks in 4.1; when item 4 has no reader benefit, stop.
+If the comparison is already clear, stop. Use §4.1 when an interpretive note would change what the reader understands or does.
 

@@ -6,12 +6,12 @@ section_id: "B.5.2:15"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__016_worked-examples.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:15 — Worked Examples"
-line_start: 53399
-line_end: 53450
+line_start: 53337
+line_end: 53388
 dependencies:
   - "A.10"
   - "A.16"
@@ -37,7 +37,7 @@ The evening timing keeps the backup conjecture live. The queue alone cannot rank
 
 **Suppose we can still vary the number of reads per request.** In a controlled replay, two accounts of extra elapsed time remain. One adds a fixed wait per request. The other adds a known positive delay `q` per read. Each allows an arbitrary timing offset fixed across replays. Assume the errors of §4.4. Which two requests should we try?
 
-Ask for the least and greatest feasible read counts in one series. If they differ by `k`, the predicted increases are zero and `qk`. We need `qk > 4e` for a guarantee. With that margin, an increase above `qk/2` picks the second account if one of the two holds. Applying the result to the original spikes still requires comparable conditions.
+Choose two counts attainable together in one series. With a difference of `k` reads, the predicted increases are zero and `qk`. A guarantee requires `qk > 4e`. Maximize the feasible separation if needed. Does the observed change fit either prediction within `2e`? With that margin and assuming one account holds, an increase above `qk/2` selects the second. Applying this to the original spikes still requires comparable conditions.
 
 **What should a successor ask the supplier for?** Who chose the counts, who ran the pair and who used the comparison? If the timing offset can reset arbitrarily between runs, even both readings leave the added delay open. With one offset keep the signed change `d` and the conditions. A new rival predicting change `p` fits exactly when `|p − d| ≤ 2e`. For example, with `e > 0`, changes of `qk` and `qk + 2e` both favour the second account over the first. Only the latter admits `p = qk + 4e`.
 
@@ -71,9 +71,9 @@ In the trial, smooth and ribbed specimens from each of two batches ran at the sa
 
 #### B.5.2:15.3 - Probe-driven theory repair
 
-A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In matched trials the short jobs still take 2 minutes and the long jobs 10. Which assumption in a model that treats the mean as a property of the equipment should the group reconsider? This is its `ProbeCuePrompt`.
+A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In a probe that holds job class fixed, matched trials show that the short jobs still take 2 minutes and the long jobs 10. How could the production mean rise while neither class slowed in the trials? This `ProbeCuePrompt` leads the team to reconsider treating the mean as a property of the equipment.
 
 The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
 
-The mix can reconcile the two observations and the booking notes support the direction of change. Retain it as the working conjecture. Counts by class and start-to-finish times from the two reporting periods would distinguish that account from a production delay missed by the trials.
+The bookings make the changed mix a live conjecture. Weight each class’s earlier production mean by its later share and sum. Compare that prediction with the later overall mean. This calculation needs an earlier mean for each class with positive later share. Compare the two production means within each class as well. Opposite shifts can cancel. A changed mix and a delay can occur together.
 

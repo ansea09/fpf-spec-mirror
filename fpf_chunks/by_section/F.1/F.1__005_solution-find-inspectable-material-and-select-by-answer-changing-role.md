@@ -6,12 +6,12 @@ section_id: "F.1:4"
 section_title: "Solution — find inspectable material and select by answer-changing role"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__005_solution-find-inspectable-material-and-select-by-answer-changing-role.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:4 — Solution — find inspectable material and select by answer-changing role"
-line_start: 132363
-line_end: 132533
+line_start: 132089
+line_end: 132259
 dependencies:
   - "A.10"
   - "A.7"
@@ -59,8 +59,8 @@ Use identified sources whose relevant claims can be inspected. A discipline or d
 **Step 3 — Inspect the answer-changing role of each candidate.**
 Ask what claim or limit from that edition can change the answer. A qualified contributor may already have inspected the passage and justified its selection. If the commission entrusts the selection to a particular participant, distinguish the candidate list, excerpts or recommended choices supplied from the judgement that participant actually made. Use F.0.1's ordinary branch only when that role depends on a disputed expression. Pause selection just long enough to name the exact source, edition, and passage, and say in plain language what the expression means there. Then return to source selection. Look deliberately for intended-use contributions, rival explanations, action-changing counterexamples, transfer limits, and material non-fit. One source may serve several roles.
 
-**Step 4 — Take the smallest sufficient cut.**
-Retain the sources that together cover the needed grounds. Two passages may be useful only together, for instance when one identifies an item and another states a condition that applies to that item. Check what links their claims. Exclude a candidate when its inspected content adds nothing the receiving use needs. Do not optimize for a fixed count, diversity score, canonical status, or exhaustive appearance.
+**Step 4 — Keep a sufficient set and test proposed omissions.**
+Use the sources together. One passage may identify the item to which another supplies an applicable condition. Try removing a source. Can you still justify the answer, identify the relevant alternatives and recover the limits? Test the next removal against what remains. Two accounts may each be replaceable by the other. If the task requires the cheapest adequate set, specify whose costs matter and rule out a cheaper adequate selection on that basis or report the gap.
 
 **Step 5 — Record exclusions, gaps, limits, and reopen conditions.**
 Name deliberate exclusions and why they do not change this answer. State a load-bearing source gap rather than treating an unavailable source as irrelevant. Say which question, use, edition, rival, counterexample, or transfer-boundary change would reopen the cut.
@@ -73,7 +73,7 @@ After the cut is stable, create an F.17 local-sense cell only for a retained exp
 
 ##### F.1:4.2.1 - When the cut will support a SoTA claim
 
-A source cut used to claim SoTA has a stricter role test because source relevance and source currentness do not establish the best-known answer. Use `E.8:11` for the FPF definition of SoTA and its comparison roles. F.1 records the sources’ roles and leaves selection of the best-known line to that comparison. For each retained source, record one of those roles in plain wording: **best-known-line candidate**, **serious current rival**, **failure or counterexample evidence**, **official or popular comparator**, **lineage only**, or **identity/currentness only**.
+A source cut used to claim SoTA has a stricter role test because source relevance and source currentness do not establish the best-known answer. Use `E.8:11` for the FPF definition of SoTA and its comparison roles. F.1 records the sources’ roles and leaves selection of the best-known line to that comparison. For each contribution of a retained source, record its role in plain wording: **best-known-line candidate**, **serious current rival**, **failure or counterexample evidence**, **official or popular comparator**, **lineage only**, or **identity/currentness only**.
 
 The first three roles can supply answer-changing evidence. An official or popular comparator may stay only when its named defect is necessary to the comparison. Roles are assigned by contribution, not institution: an official standard or widely used practice may instead be a best-known-line candidate when its substantive answer wins against the serious alternatives. Official status, prevalence, maintenance, citation, freshness, or academic praise contributes nothing to that rank. An official catalogue, publisher page, or registry entry may verify the source's identity, edition, publication date, or maintenance state; it establishes neither truth, adequacy, nor SoTA rank.
 
@@ -93,7 +93,7 @@ Its ClaimGraph states:
 - the receiving question and intended use;
 - every retained source and exact edition;
 - the answer-changing role of each retained source;
-- for a SoTA-supporting cut, each retained source's plain role and any unresolved rival, counterexample, or synthesis gap;
+- for a SoTA-supporting cut, the role of each retained contribution in plain terms and any unresolved rival, counterexample, or synthesis gap;
 - deliberate exclusions and their reasons;
 - known limits and load-bearing source gaps;
 - the distinction between designed and performed material when it affects the answer; and
@@ -192,10 +192,10 @@ For finding:
 
 For source selection:
 
-- **Answer-change test.** What can each retained source change in the answer or action? If nothing, exclude it or state the missing role.
+- **Answer-change test.** What needed contribution would be lost? If another source supplies it, test the remaining set after the omission.
 - **Rival-and-limit test.** Is a known rival explanation, counterexample, or transfer limit still hidden? Add the source that makes it inspectable or return the source gap.
 - **One-source test.** Does one already identified source close the ordinary question? If yes, stop without additional F.1 steps. If the cut will support a SoTA claim, take this exit only when that source is a current critical synthesis of the serious alternatives and no known action-changing rival or counterexample remains hidden.
-- **SoTA-role test.** Has each retained source been classified under one of the comparison roles defined in `E.8:11`? If not, classify it there before using the cut for a SoTA claim; do not recreate the role meanings in F.1.
+- **SoTA-role test.** Has each contribution of the retained sources been assigned its comparison role among those defined in `E.8:11`? If not, classify it there before using the cut for a SoTA claim; do not recreate the role meanings in F.1.
 - **Rank test.** Did official status, popularity, maintenance state, date, or a catalogue check raise a source's SoTA role? Remove that inference; keep the check only as source identity/currentness evidence.
 - **Gap test.** If the best-known line cannot be established, does the note return the missing rival, counterexample, or synthesis need as a source gap rather than naming the newest available source?
 - **Locality test.** Have two sources been treated as saying the same thing merely because they use the same word? If so, use the ordinary F.0.1 branch on the exact passages before deciding their roles, then return to selection.

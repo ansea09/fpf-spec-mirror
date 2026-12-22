@@ -6,12 +6,12 @@ section_id: "F.7:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__005_core-idea-didactic.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:4 — Core idea (didactic)"
-line_start: 134339
-line_end: 134353
+line_start: 134065
+line_end: 134079
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -42,7 +42,7 @@ keywords:
 A **Concept-Set row** is a didactic grouping for one stated comparison or use. It contains:
 
 * the exact sources and editions;
-* each source-local claim, or its F.17 SchemeSenseCell when durable addressability is useful;
+* each local claim, with its F.17 SchemeSenseCell for an F.9 relation or when a durable address helps;
 * every **already obtaining** relation that matters here, with direction and declared loss;
 * the separate conclusion about the named receiving comparison or use;
 * the evidence or direct pattern that supports each substantive claim;

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CU.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
-line_start: 95156
-line_end: 95415
+line_start: 94938
+line_end: 95197
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -83,7 +83,7 @@ If the present material and known conditions already support the receiving use, 
 
 #### C.40.CU:4.2 - Construct a worthwhile receiving use
 
-Describe a result the response could help obtain, the receiver, use and conditions of acceptability. Start from the effect rather than the construct's customary name or intended function. A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
+Start from what the construct can do. [Follow the effect to a possible use](https://fpf.tools/C.40.NU:4.2). Who could obtain what result with it, on what terms? A weight can supply resistance, a surface can support alignment, and a response to a task can reveal something about the environment.
 
 Try the connection between the available response and the needed intermediate result. If a gap appears, ask whether to change the problem, the construct, the method, the performer or the supporting conditions. C.40.CD develops that reciprocal change; C.39.RO makes a successful construction reusable.
 
@@ -243,7 +243,7 @@ Environmental redesign can hide burden transfers to installers, maintainers or o
 | The environment is a single agent | Identify the contributing systems and relations needed by the claim. |
 | Two valid endpoints guarantee a valid transition | Examine trigger detection, changeover and transient result conditions. |
 | Repeat the successful demonstration with its expert | Use evidence for the receiver’s actual conditions and permitted support. Obtain a new performance when it is owed or needed to establish the claim. |
-| Matching words prove shared meaning | Compare consequential actions and expectations on the same object. |
+| Matching words prove shared meaning | For a shared criterion, compare judgements on the same facts and question. Roles can call for different actions. |
 
 ### C.40.CU:9 - Consequences
 

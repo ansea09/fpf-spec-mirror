@@ -6,12 +6,12 @@ section_id: "A.6.A:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__007_bias-annotation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:6 — Bias-Annotation"
-line_start: 24709
-line_end: 24721
+line_start: 24675
+line_end: 24687
 dependencies:
   - "A.15"
   - "A.16"
@@ -50,7 +50,7 @@ keywords:
 ### A.6.A:6 - Bias-Annotation
 
 * **Gov bias:** this pattern may tempt authors to smuggle decisions into invitation language.
-  *Mitigation:* explicit A.6.B claim classification and obligation barrier.
+  *Mitigation:* establish each prescription, duty, permission or entry condition under its own rule (§4).
 * **Arch bias:** an interpretation menu can be mistaken for one ontology of all action-oriented claims.
   *Mitigation:* recover each subject and its rule; make the menu and recovery record optional.
 * **Ontology and episteme bias:** this pattern insists on separating invitation from evaluation, capability, commitment, and work.

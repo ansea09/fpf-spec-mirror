@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OP.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
-line_start: 97147
-line_end: 97430
+line_start: 96929
+line_end: 97212
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -124,7 +124,7 @@ Stop expanding the account when the next missing result belongs to a holder prac
 
 **Build the service plan.** Rehearse the disruptions, including normal service where possible. Put them in rows. Mark the alternatives that [can complete the promised job](https://fpf.tools/Library.Reference:1.1.7) with the available authority, time and budget (C.38 §4.1). Include upkeep. For simultaneous requests mark plans that meet them together. Does the customer need service, the cheapest service or the names of all the cheapest providers?
 
-**Try the proposed withdrawal.** Cross out disabled plans. Place matching notices side by side, including silence. The dispatcher needs a plan for that notice that works on all those rows. It can include [a check on arrival](https://fpf.tools/C.39:4.3.4.1) if there is still time to act on it. To report all winners, the names must also agree (C.18 §4.4). Losing a notice can join rows just as losing a service erases their last shared plan.
+**Try the proposed withdrawal.** To match the best price in each disruption, mark all cheapest feasible plans in that row. If retiring options must preserve that price, mark winners *before* retirement. Cross out disabled plans. Group rows by timely notice, including silence. Regroup if a notice disappears. To dispatch, keep one plan that serves the group throughout. It can include [a check on arrival](https://fpf.tools/C.39:4.3.4.1) if time permits. To match the price, it must win throughout. One winner per row can miss the only common winner. To retain every tied option in the archive keep them all. For a report alone, compare the requested lists across rows the reporter cannot distinguish. For provider names, convert winning plans to names first. The names can agree even when dispatch needs more information (C.18 §4.4).
 
 **Calculating a guarantee against joint failures.** Use a finite table of disruptions with separate rows for alternative readings that can actually occur. Fix the services and possible readings. Losses are known, extra items can be ignored and plans for different reports can coexist. Take a selection of rows `G` containing at least one row. List two forms of protection.
 

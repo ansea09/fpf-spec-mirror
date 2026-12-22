@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 95450
-line_end: 95615
+line_start: 95232
+line_end: 95397
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -94,13 +94,13 @@ Stop widening when the inquiry has enough materially distinct leads to expose th
 
 #### C.40.OCN:4.3 - Turn a lead into a problem and a proposed promise
 
-For each lead worth further inquiry, connect four things in ordinary language: the receiving situation, the useful difference, the proposed contribution and the evidence or hypothesis linking them. Then ask whose facts or judgment can confirm whether that difference matters at the needed scale.
+For each lead worth further inquiry, connect four things in the terms of the work: the receiving situation, the useful difference, the proposed contribution and the evidence or hypothesis linking them. Then ask whose facts or judgment can confirm whether that difference matters at the needed scale.
 
 For example, “use a new model in engineering” may become “help a receiving engineer recover which acceptance conditions a supplied evidence package does not yet support.” The proposed promise concerns recoverable qualification information, not faster approval, higher quality or automatic acceptance. Those stronger benefits need separate evidence.
 
 Keep the niche, problem and promise distinct. A niche names the possible fit. The problem explains why the missing or inadequate result matters. The proposed promise says what could be supplied and judged. A useful research opportunity need not be a commercial offer; it needs a worthwhile question and an inspectable result.
 
-Reject or revise a lead that has no supported worthwhile problem after proportionate inquiry. If value remains uncertain, retain a problem hypothesis with the confirming question, not a positive value claim. A provider's existing promise is evidence about what it offers, not that this receiver needs it or that it will be fulfilled.
+Reject or revise a lead when evidence defeats it. Where value remains uncertain, keep the hypothesis and the question that could settle it, even if further inquiry would cost too much. A provider's promise shows what it offers. Does the receiver need it? Can the provider deliver it?
 
 
 

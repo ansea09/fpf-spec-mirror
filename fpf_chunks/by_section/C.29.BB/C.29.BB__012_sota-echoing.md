@@ -6,12 +6,12 @@ section_id: "C.29.BB:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:11 — SoTA-Echoing"
-line_start: 76294
-line_end: 76307
+line_start: 76161
+line_end: 76174
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -31,7 +31,7 @@ keywords:
 
 For the changed tank question, compare two accounts with the same supplied interval amounts and elementary arithmetic. Direct accounting at the tank boundary uses the line's 15 L departure and 13 L arrival to obtain 43 L. Accounting over tanks plus line gives 45 L; recovering the tank amount then needs the line's final 2 L store. Choose the account whose needed quantities are available. Applying only the outside exchange to A+B gives the wrong 45 L answer because it omits the line's increase. If a balance already answers the question, another account adds no benefit.
 
-The boundary-revision procedure is a methodological synthesis of additive accounting, physical storage and computational conservation. The tank and job continuations are constructed cases under their stated models. Detailed continuum transport, chemical reaction accounting and stochastic queue models need their own subject Methods.
+**Change the boundary, keep the exchange.** Cancel matching internal transfers in an additive balance. For material in transit include its store or keep the two crossings distinct (§4.2). To recover the smaller total subtract the added stores at the same instant. In a numerical update use the same transfer on both sides (§§4.3–4.6). The balance leaves the rates of transport, reaction or processing to their subject Methods.
 
 Reconsider the quantity, boundary or balance form when membership changes, needed storage information is unavailable, boundary motion changes the crossing law, or a cheaper adequate construction becomes available.
 

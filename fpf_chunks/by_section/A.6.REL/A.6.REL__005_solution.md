@@ -6,12 +6,12 @@ section_id: "A.6.REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:4 — Solution"
-line_start: 17618
-line_end: 17862
+line_start: 17584
+line_end: 17828
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -149,7 +149,7 @@ Start from the decision. Would it change if two reports concerned the same occur
 3. A report on the present assignment may need only the direct sentence. For a count or a bound, use §4.2.1. For a history that tracks particular assignments, a check that two reports concern the same occurrence or a relation with that occurrence as a participant, continue to steps 5–7.
 4. Stop when the direct sentence or the count settles the question. Add a separate description of an occurrence only when someone needs it.
 5. Carry forward the judgement from step 1. If the predicate is false for these entities under these conditions, there is no such occurrence. If the grounds leave its truth open, individuation lacks a premise. To distinguish an occurrence that the grounds establish, recover the direct identity rule. Use `A.6.P` when the claim itself is unclear and `A.10` when the grounds for reliance are in question.
-6. Apply the subject pattern’s rule for telling one occurrence from another. If no occurrence fits a reference, check the reference and its grounds. If several fit, leave the match unresolved. Give a distinguishable occurrence an identifier only when stable reference is needed.
+6. Apply the identity rule across histories consistent with the evidence. Which occurrence can the reference identify? If none fits, check the reference and its grounds. When comparing two reports, first find a consistent history in which both have referents. Qualify the comparison if either reference is uncertain. Could the occurrences coincide? Could they differ? The reports may agree in every consistent history without identifying which occurrence it was. Exhibit a history for possibility and cover all for necessity. Resolve a remaining ambiguity if it matters. Assign an identifier for stable reference.
 7. Once you can identify the occurrence, use the subject pattern for the receiving object to check the claim you need.
 
    - Designate the occurrence in a receiving assertion or description episteme;
@@ -204,7 +204,7 @@ Also recover the enacted constructor Method, input entities, and the identity co
 
 An installed-part relation is a hypothetical candidate here: installation Work may distinguish its occurrences only after an accepted pattern for that relation declares the participant meanings, obtaining predicate, applicability, and constitutive identity contribution. Until then, do not infer an installed-part occurrence from the Work, row, drawing, assertion, designation, or representation.
 
-A changed episteme contributes to occurrence identity only when that episteme itself is a constitutive participant under the direct identity rule. A changed publication occurrence contributes only when that publication occurrence is itself a constitutive participant under the same rule. A system merely learning about the relation, describing it, or publishing an episteme about it changes no world-side occurrence.
+Use the relation’s own identity and continuity rule. An edition or publication may be a participant, supply a required ground or change a condition for continuation. For instance, a grant can lapse on a policy change unless carried forward (A.2.8.PER §4.4). Merely learning about a relation or describing it anew leaves the occurrence unchanged.
 
 #### A.6.REL:4.4 - Separate occurrence, assertion, reifier, relator, description, and publication
 
@@ -264,7 +264,7 @@ Whenever current wording or work says that a relation occurrence, claim, reusabl
 
 A relation occurrence has identity under its direct rule; a temporally extended occurrence also has temporal history under that rule. Revising an episteme about an occurrence does not by itself establish a change in that occurrence.
 
-Check whether the changed episteme or performed Work is constitutive under the direct rule. Current case facts or constituting history must separately satisfy the direct continuation, cessation, or same-versus-new-occurrence rule. Another edition of an assertion, signature, or description episteme, or another publication occurrence, therefore does not by itself entail a new relation occurrence.
+Check whether the changed episteme or performed Work changes a participant, a ground or continuity under the direct rule. Current case facts or constituting history must separately satisfy the direct continuation, cessation, or same-versus-new-occurrence rule. Another edition of an assertion, signature, or description episteme, or another publication occurrence, therefore does not by itself entail a new relation occurrence.
 
 Use `A.10` only for a separate evidence-based reliance question. Determine world-side continuation, cessation, or a new occurrence from current-case facts or constituting history under the direct identity rule.
 

@@ -6,12 +6,12 @@ section_id: "C.40.OC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:5 — Archetypal Grounding"
-line_start: 96174
-line_end: 96197
+line_start: 95956
+line_end: 95979
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -28,7 +28,7 @@ keywords:
 
 Mira has four months to improve what an incident reviewer can hand on to the next reviewer. To choose characteristics, try two ways the later work could turn out. A gap found too late can delay the handoff. A gap found early but reported without giving the grounds may still leave the next reviewer unable to act. This leads Mira to look for the time taken to identify a material gap and for the adequacy of the explanation at handoff. The possibility of an unsupported model answer makes detection relevant. The service must also protect confidential data and keep review workload sustainable. Since the commission covers two representative incident classes, it matters whether the contribution carries to both. Each reading now has a use that the label “better at AI” left open.
 
-The current account has qualified examples for explanation quality and workload, but no comparable evidence for transfer or unsupported-output detection. Those readings remain unknown. The intended contribution is faster detection without worsening explanation quality, confidentiality, or sustainable workload. The applicable human-capability practice supplies the human demand, capability, support, and transfer evidence. The characterization returns those useful readings and unknowns; it supplies no course recommendation or transfer claim. If the commission calls only for this account, Mira can stop here. If it also calls for observing both incident classes, the observations are still due.
+Observations of past handoffs support judgements about explanation quality and workload. Mira lacks comparable evidence for transfer or detection of unsupported answers. These remain unknown. She wants earlier detection while protecting explanation quality, confidentiality and sustainable workload. If asked only for an account of current evidence, she can stop here. To assess her capability, look for performance on the intended work with the help she will be allowed. If asked to observe both incident classes, she still owes those observations. Neither a course recommendation nor a transfer claim follows.
 
 #### C.40.OC:5.2 - Organization without one maturity score
 
@@ -38,7 +38,7 @@ Lead time has a lower-is-better quantity scale under a stated window. Team auton
 
 #### C.40.OC:5.3 - AI arrangement and configuration identity
 
-A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, tool permissions, evaluator, human escalation path, and operating environment. Selected characteristics include task success under the declared evaluation, false-action rate, explanation adequacy, data exposure, escalation latency, compute use, operator workload, and robustness to changed inputs.
+A team wants to “improve the model.” The subject is a model edition with a retrieval corpus, tool permissions, evaluator, human escalation path, and operating environment. Can a wrong answer trigger an action through a tool before anyone can intervene? Compare escalation and response time with the time still available. Include the false-action rate. The team also examines task success under the declared evaluation, explanation adequacy, data exposure, compute use, operator workload, and robustness to changed inputs.
 
 A benchmark from the bare model does not characterize the deployed arrangement. Human learning evidence does not establish model adaptation. The next question is whether the current evaluation covers the intended tool-enabled configuration and protected safety/security conditions.
 

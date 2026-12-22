@@ -6,12 +6,12 @@ section_id: "E.19:5"
 section_title: "Archetypal Grounding — perform the selected review"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__007_archetypal-grounding-perform-the-selected-review.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:5 — Archetypal Grounding — perform the selected review"
-line_start: 126365
-line_end: 126392
+line_start: 126073
+line_end: 126100
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -44,15 +44,15 @@ The situations in section 0.2 help a reviewer recognize which questions to selec
 
 E.21:5.0 supplies the complete compact pattern `EX.1@source-pin-1`. It asks the user to record a source edition, the rule used and its effect on a decision, then concludes: "Reopen the decision whenever the source publishes any new edition." The present E.19 question is a bounded refresh review of that last instruction, read with the whole quoted pattern. The relying use is to keep a decision connected to its source grounds.
 
-The reviewer selects PCP-BASE and PCP-REFRESH. The edition-change instruction can repeatedly create work and can determine which decisions receive attention. The reviewer therefore examines the trigger condition. The small scope permits inspect-repair-verify within the reviewer's authority.
+For this rehearsal on a quotation the reviewer selects PCP-BASE and PCP-REFRESH. The trigger determines which decisions receive attention. In a live normative pattern also check the practical consequences under PCP-PRAG and the changed obligation under PCP-NORM. Here the reviewer can test the repair directly.
 
-The reviewer compares the trigger with the reliance described earlier in the pattern. In one constructed new edition the title changes while the used rule, applicability and limitations remain the same. The instruction reopens a decision whose stated ground is unchanged. In another edition the relied-on maximum inspection interval becomes shorter, affecting the chosen interval. Here reconsideration is needed. The difference identifies the defect: publication of an edition is being used in place of a material change to the decision's basis.
+The reviewer compares the trigger with the reliance described earlier in the pattern. In one constructed new edition the title changes while the used rule, applicability and limitations remain the same. The instruction reopens a decision whose stated ground is unchanged. In another edition the relied-on maximum inspection interval falls below the chosen interval. Here reconsideration is needed. The difference identifies the defect: publication of an edition is being used in place of a material change to the decision's basis.
 
 The reviewer replaces the last instruction with:
 
-> When a source changes, compare the used rule, its applicability and its stated limitations. Reopen the relying decision where that comparison changes its grounds. Retain decisions whose grounds remain applicable. If the used rule or edition cannot be recovered, apply the existing stop-and-retrieve instruction before relying on it.
+> When a source changes, compare the used rule, its applicability and its stated limitations. Where a change bears on the decision, recheck it. Retain it if still justified. If the used rule or edition cannot be recovered, apply the existing stop-and-retrieve instruction before relying on it.
 
-Focused verification applies the two changes to the revised instruction. The title change now calls for preserving the recovery route while retaining the decision. The shortened interval sends the affected decision back for reconsideration. The source-identity and stop-and-retrieve contributions remain intact. The review can close this bounded refresh question with the repaired instruction and that comparison. E.21's evaluation of the deliberately defective quoted edition remains an evaluation of its original text.
+Keep the source traceable after a title change. Neither that change nor a new limit confined to another equipment class calls for reopening this schedule. With the other requirements still met, recheck a lower applicable limit. Retain a compliant interval and revise one that now exceeds it. The source-identity and stop-and-retrieve contributions remain intact. The review can close this bounded refresh question with the repaired instruction and that comparison. E.21's evaluation of the deliberately defective quoted edition remains an evaluation of its original text.
 
 #### E.19:5.2 - Keep a pattern-quality conclusion within its authority
 

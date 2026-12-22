@@ -6,12 +6,12 @@ section_id: "C.40.NP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:4 — Solution"
-line_start: 98271
-line_end: 98316
+line_start: 98053
+line_end: 98098
 dependencies:
   - "C.18"
   - "C.19"
@@ -30,7 +30,7 @@ keywords:
 
 #### C.40.NP:4.1 - Recover the changed starting position
 
-Start from the result and the conditions under which it holds. Recover what a performer can now notice, attempt or combine, or what an improved account now enables someone to infer. A revised Method can open a new class of performances. A change in a discipline's repertoire or standard of evidence can make previously unsupported investigations possible. Compare the old and new position and formulate the worthwhile problem that has come within reach. A completed project can satisfy all its acceptance conditions. Repeating it on schedule can also remain useful routine work.
+Start from the result and the conditions under which it holds. Recover what a performer can now notice, attempt or combine, or what an improved account now enables someone to infer. A revised Method can open a new class of performances. A change in a discipline's repertoire or standard of evidence can make previously unsupported investigations possible. Use §4.2 to turn the change into a new problem. A completed project can satisfy all its acceptance conditions. Repeating it on schedule can also remain useful routine work.
 
 For example, a lead who can now revise a planning assumption may become able to notice that the organization has no way for another lead to dispute an inherited assumption. The next problem concerns the conditions under which a judgement can be reconstructed, challenged and renewed across people. Repeating the planning course does not supply that result. The new direction can require a different way of discussing evidence, a different information-use rule and learning support for another carrier. It uses the first result without making the first project endless.
 
@@ -42,7 +42,7 @@ When several occasions reveal the same costly limitation in noticing, framing, c
 
 Recover the starting position established by the qualified result: attainable work, support dependence, new constraints, retained possibilities and newly exposed limits. C.40.OP and C.40.RQ preserve opportunities and requalify changed premises. B.5.PI and C.40.CD support the next inquiry even if the completed project meets all its declared criteria.
 
-Ask what became worth attempting that was previously inaccessible or invisible. A Goldilocks problem stretches what can currently be achieved and is within reach of the agents undertaking it with the support, time and resources available for the attempt. Judge the value of the advance and the cost of an unsuccessful attempt. A reversible trial can make a demanding problem worth taking up. Record the fit for this use under C.22.2:9. A change in support can change the difficulty. Ending one undertaking can free the means for a more important one.
+What is newly worth attempting? Try varying a condition the first success left untested. Where would the old answer stay the same while a practitioner’s decision should change? What can we now notice, attempt or combine to resolve that difficulty? A Goldilocks problem stretches what can currently be achieved and is within reach of the agents undertaking it with the support, time and resources available for the attempt. Judge the value of the advance and the cost of an unsuccessful attempt. A reversible trial can make a demanding problem worth taking up. Record the fit for this use under C.22.2:9. A change in support can change the difficulty. Ending one undertaking can free the means for a more important one.
 
 Separate the end of a project, a provider's contract, one chosen direction and the subject's continuing development. A provider may complete a good bounded service while another provider or the subject takes the next work. If nobody can yet continue without the original helper choosing the problem, retain the supported-development result and identify what remains before claiming the intended self-development. For a claim that self-development has begun, identify the developing agent, the problem it chose, the first step it took and the support it used.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.QD.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
-line_start: 52606
-line_end: 52907
+line_start: 52544
+line_end: 52845
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -169,7 +169,7 @@ Choose an entry that exposes what must be done. A small case is useful when chan
 
 A success can reveal a reusable relation. A failure can expose a missing premise, a conflict or an operation to develop. If admissible cases sharing the description give different answers, what would distinguish them? What would still hold for both?
 
-A case establishes its result. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
+The premises and reasoning establish the particular result. A counterexample can settle a universal claim. A broader mathematical claim needs a derivation and a physical application needs grounds for its model. Use the first attempt to show what the question could yield.
 
 Begin with what you can already establish. A bound or conditional answer may suffice. Seek evidence only if the possible answers could change the inquiry enough to warrant the effort (C.11.DUA).
 
@@ -225,7 +225,7 @@ For an array of integers, start at `S[0] = 0` and accumulate `S[i+1] = S[i] + a[
 
 We needed only the total 8. **What else can we find quickly?** Number the boundaries 0 through n. For `0 ≤ l ≤ r ≤ n`, interval `[l,r)` contains positions l through r−1. Splitting the first r entries at l gives the interval sum `S[r] − S[l]`. The last two entries give `S[4] − S[2] = 7`.
 
-With all the prefixes stored, each answer costs two lookups and a subtraction. Changing entry i by d adds d to every S[j] for j > i. Frequent changes raise another question. Which arrangement of data suits this mix of updates and queries?
+With all the prefixes stored, each answer costs two lookups and a subtraction. Changing entry i by d adds d to every S[j] for j > i. Check that the differences, updates and resulting values also fit the arithmetic. Frequent changes raise another question. Which arrangement of data suits this mix of updates and queries?
 
 **Suppose we inherit only sums for certain intervals.** The totals for `[0,2)`, `[1,3)`, `[2,4)` and `[0,4)` cover every entry. Each entry belongs to a different combination of intervals. What could still escape us?
 
@@ -244,7 +244,7 @@ Thus for unrestricted integers and these operations alone, a path is necessary a
 
 Can we edit every interval whose sum we can find? Check each measurement link. If its ends share an edit group, an edit path can replace that link. If any link fails, it gives a counterexample. Exchange drawings to test the converse. Both hold exactly when the groupings agree, even with different links.
 
-**Which new freedom matters?** Look where adjacent labels differ. To gain all intervals in either drawing, add available links joining still separate groups. From c groups we need c−1 such links. Each removes one separation. If several groups remain, no available link crosses between them.
+**Which new freedom matters?** Look where adjacent labels differ. To gain all intervals in either drawing, add available links joining still separate groups. From c groups we need c−1 successful joins. Each removes one separation. If more than one group remains after exhausting the allowed joins, no available link crosses between them.
 
 Check the operations. With increases alone a path requiring subtraction can fail as an edit. Could another sequence work? For arbitrary groups even the arithmetic matters. From all pair sums of three integers, halve the sum of the three totals and subtract the opposite pair to find each entry. Yet adding or subtracting 1 on a pair always changes the grand total by an even number.
 
@@ -307,7 +307,7 @@ For deriving an inquiry from competing substitution rules, **adapt** [Dyer and R
 
 For a successful computation **adopt** the all-prefix-sums operation in [Blelloch (1993), §1.1](https://www.cs.cmu.edu/afs/cs/academic/class/15750-s11/www/handouts/PrefixSumBlelloch.pdf). Keeping intermediate results opens other questions. Associativity alone does not supply subtraction. Reconsider §5.3 with different arithmetic, operators or workloads. The parallel implementations are separate methods.
 
-**Extend** the [AtCoder range-sum argument](https://atcoder.jp/contests/abc238/editorial/3370?lang=en) from the grand total to finding an unanswerable question. Shifting the prefix values on a component excluding boundary 0 preserves [all observed differences](https://www.cs.columbia.edu/~djhsu/coms3251-f22/notes/connectivity.pdf#page=8). Section 5.3 turns that shift into both a rival account and an obstruction to editing. Compare [Sevi and Laulainen, p. 4](https://arxiv.org/pdf/2611.30070#page=4), a preprint on alternatives that agree throughout the observed combinations. For §4.2 ask what can still vary before choosing which uncertainty to reduce. Revisit the alternatives if the admissible changes or observations differ.
+**Extend** the [AtCoder range-sum argument](https://atcoder.jp/contests/abc238/editorial/3370?lang=en) from the grand total to finding an unanswerable question. Shift the prefix values on one component and subtract the new value at boundary 0 from all prefixes. This preserves [all observed differences](https://www.cs.columbia.edu/~djhsu/coms3251-f22/notes/connectivity.pdf#page=8). Section 5.3 turns that shift into both a rival account and an obstruction to editing. Compare [Sevi and Laulainen, p. 4](https://arxiv.org/pdf/2611.30070#page=4), a preprint on alternatives that agree throughout the observed combinations. For §4.2 ask what can still vary before choosing which uncertainty to reduce. Revisit the alternatives if the admissible changes or observations differ.
 
 For questions beyond a fixed objective, **adapt** Wang et al.'s *Enhanced POET* (2020), §§2–3, through C.40's coupled development of problems and ways. Relative difficulty and transfer can make a question worth retaining even when it is poorly served by the present best method. Against requiring a known route to a final objective, :4.5 keeps a useful nearer contribution and examines its cost.
 

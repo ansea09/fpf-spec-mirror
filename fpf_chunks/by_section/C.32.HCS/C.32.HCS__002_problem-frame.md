@@ -6,12 +6,12 @@ section_id: "C.32.HCS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:1 — Problem frame"
-line_start: 83498
-line_end: 83557
+line_start: 83265
+line_end: 83324
 dependencies:
   - "A.19"
   - "C.11"
@@ -84,7 +84,7 @@ The practitioner gains a small starting set for C.32.ACS to bind to project use.
 
 The result is a short starter set with first project questions. Likely bearers and scales remain proposals until their project binding is established.
 
-Not this pattern when the project already has admitted architecture-characteristic rows with bearers, scales, and use classes. Also not this pattern when the current work is composite-quality modeling, measurement, eval design, candidate synthesis, comparison, selected-set result declaration, actual publication, local choice, or project architecture decision.
+Reuse criteria already covering the question. Return here if another concern calls for a characteristic the current set lacks. Use the subject method for composite-quality modeling, measurement, eval design, candidate synthesis, comparison, selected-set result declaration, actual publication, local choice, or project architecture decision.
 
 Common exits by claim kind:
 

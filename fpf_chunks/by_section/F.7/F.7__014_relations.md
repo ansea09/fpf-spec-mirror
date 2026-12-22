@@ -6,12 +6,12 @@ section_id: "F.7:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__014_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:13 — Relations"
-line_start: 134496
-line_end: 134511
+line_start: 134222
+line_end: 134237
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -42,7 +42,7 @@ keywords:
 **Builds on:**
 
 - Use **F.1** for the exact source cut and receiving question, and use **F.2** and **F.3** for exact expressions and source-local claims.
-- Use **F.17** only when durable local-meaning addresses are needed.
+- Use **F.17** cells for F.9 or where a durable local-meaning address is needed.
 - Use **F.5** for selected designations without making them the values being named.
 - When the relation is between distinct source-local meanings, use **F.9** to define and test it for those meanings and to state the separate bounded-use claim. A table creates none of these facts.
 

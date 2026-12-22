@@ -6,12 +6,12 @@ section_id: "E.18.NET:1"
 section_title: "Problem frame — intent and first useful result"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__002_problem-frame-intent-and-first-useful-result.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:1 — Problem frame — intent and first useful result"
-line_start: 125252
-line_end: 125310
+line_start: 124960
+line_end: 125018
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -45,7 +45,7 @@ Begin with the **structure of the systems that build, equip or develop other sys
 
 When the question depends on a connection between independently identified flows, select a **network of transformation flows**. For example, the cell-commissioning and gearbox-assembly flows can be members. The rig is a participating system. The flow that built it can remain outside this network if the calibration range and availability exposed at its boundary settle the question. If the cell’s adjustment is in question, trace the work inside the commissioning flow. Include the rig-building flow when how the rig was made can change the answer and its connection to commissioning is established. If the rig was instead accepted into stores and commissioning was cancelled before use, the storekeeper’s receipt can establish the handover. If building and stocking are independently identified member flows, the actual handover can connect their positions. A plan to commission the cells gives a possible later use.
 
-In the case where both cells do use the rig, that shared use leaves their mutual order open. For a required precedence, establish what imposes it: one operation may need the other’s output, or a rule may reserve the rig for one cell first. For the actual order, dated work records can show which calibration occurred first even when either order was allowed. For a functional layer, state which contributions the grouping serves. To estimate a delay, find when a result was ready and when the receiving operation could use it. A change sent back for the next rig edition adds a return relation. These creation and use relations supply no absolute level for every creator.
+In the case where both cells do use the rig, that shared use leaves their mutual order open. For a required precedence, establish what imposes it: one operation may need the other’s output, or a rule may reserve the rig for one cell first. For the actual order, dated work records can show which calibration occurred first even when either order was allowed. For a functional layer, state which contributions the grouping serves. To find the earliest opportunity for use, find the first interval when the result was ready, accessible and usable by the recipient together. Exclude earlier opportunities before calling it the first. To measure the actual wait from readiness to use, also establish when use began. A change sent back for the next rig edition can establish transmission. Check its influence separately. These creation and use relations supply no absolute level for every creator.
 
 Start from what the recipient needs to establish across the flows. For a handover, trace which result from the supplying flow reached the recipient. For a claim of use, work back from the operation that used the result to the flow that supplied it and any other flow on which that use depended. At a nested boundary, ask whether the exposed result suffices or whether two internal arrangements with that same result could change the answer. Follow the difference only as far as the question requires. Use a shared constraint when it affects what several members can provide together. Then select among the three cases in step 1 and continue with steps 2–5 when the question requires a network.
 

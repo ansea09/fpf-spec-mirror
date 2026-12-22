@@ -6,12 +6,12 @@ section_id: "C.26.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__010_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:9 — Consequences"
-line_start: 70693
-line_end: 70698
+line_start: 70585
+line_end: 70590
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -40,7 +40,7 @@ keywords:
 
 ### C.26.1:9 - Consequences
 
-This pattern corrects the interpretation used by a boundary decision. It turns "the workshop showed the split" into "the workshop both showed and changed the split-relevant state." It turns "the dashboard says ready" into "the dashboard is probe-coupled evidence with a limited decision use."
+The team can now tell which boundary decision the evidence supports. An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
 
 Dashboards, workshops, surveys, API reads and messages remain useful. A supported probe effect changes only the readings it affects; an unresolved effect limits the dependent conclusion.
 

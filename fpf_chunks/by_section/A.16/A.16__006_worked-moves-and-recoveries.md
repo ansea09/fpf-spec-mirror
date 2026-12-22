@@ -6,12 +6,12 @@ section_id: "A.16:5"
 section_title: "Worked moves and recoveries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__006_worked-moves-and-recoveries.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:5 — Worked moves and recoveries"
-line_start: 36703
-line_end: 36740
+line_start: 36650
+line_end: 36687
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -63,11 +63,11 @@ A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a control
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the tachometer reading taken during each spectrum measurement. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
+Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the simultaneous tachometer readings. Here measurement uncertainty is small enough to distinguish the predicted frequencies that differ from 50 Hz. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
 
-Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. A further run at 40 revolutions per second with the same peak would do so. The summary “each failed somewhere” would still be true.
+Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. Suppose a third run at 40 revolutions per second now confirms the same peak. It rules out both hypotheses. The summary “each failed somewhere” would still be true.
 
-For any subset of hypotheses, readers need one surviving run contradicting them all whenever one exists. In A.15.9 §4.3 a run’s failure set lists the hypotheses it **fails to rule out**. Set k to the total number of hypotheses. Without withdrawals the third run alone would suffice. Add the hypothesis that the peak occurs at 1.25 times shaft frequency. Only the third run fits this new hypothesis. Each run now uniquely rules out a different pair. Keep all three. For withdrawals, count how many runs could lose all their evidence together. The minimum in §4.3 assumes any losses up to that count are possible. Keep access to measurements needed for new hypotheses.
+For any subset of hypotheses, readers need one surviving run contradicting them all whenever one exists. In A.15.9 §4.3 take a run as a candidate and each hypothesis as a test. The run passes that test when it rules out the hypothesis. Its failure set lists the others. Set k to the total number of hypotheses. Without withdrawals the third run alone would suffice. Add the hypothesis that the peak occurs at 1.25 times shaft frequency. Only the third run fits this new hypothesis. Each run now uniquely rules out a different pair. Keep all three. For withdrawals, count how many runs could lose all their evidence together. The minimum in §4.3 assumes any losses up to that count are possible. Keep access to measurements needed for new hypotheses.
 
 #### A.16:5.3 - Three identity cases in one line
 
@@ -83,7 +83,7 @@ A `RoutedCueSet` may keep evaluative and abductive routes live. If review later 
 
 #### A.16:5.6 - Silent route drift into Work planning
 
-If an evaluative note starts guiding Work planning, make the changed route or operational use explicit in the existing material or an accompanying note. Apply A.15.2 to the WorkPlan content. Name an acting system, Method, system-role assignment, or Work only when the claim depends on that distinction.
+If an evaluative note starts guiding Work planning, keep the same edition if the content and other discriminators are unchanged. Make the changed route or operational use explicit in the existing material or an accompanying note. Apply A.15.2 to the WorkPlan content. Name an acting system, Method, system-role assignment, or Work only when the claim depends on that distinction.
 
 #### A.16:5.7 - Recover the content rules behind a face
 

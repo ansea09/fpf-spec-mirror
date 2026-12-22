@@ -6,12 +6,12 @@ section_id: "A.19.ECS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ECS/A.19.ECS__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.ECS — CharacteristicSpace Construction: Define What Counts as Better"
   - "A.19.ECS:5 — Archetypal Grounding"
-line_start: 38400
-line_end: 38411
+line_start: 38347
+line_end: 38358
 dependencies:
   - "A.17-A.19"
   - "C.16"
@@ -37,5 +37,5 @@ keywords:
 
 **Name improvement.** The evaluated object is a durable term candidate. `F.18` already supplies a grouped lexical quality vector: `SemanticFidelity`, `CognitiveErgonomics`, `MorphologicalActionFit`, and `AliasRisk`, plus NQD discipline over candidate names. `A.19.ECS` treats `F.18` as an existing local evaluation for naming, not as a reason to build another one.
 
-**No evaluation yet.** A team says "make this onboarding method better" but cannot say better for whom, by what values, or with what stop. `A.19.ECS` opens before `E.23`: it names evaluated object kind, user, use, contrast cases, candidate characteristics, scales, floors, missingness, protected trade-offs, and neighbour governing relations. Only then can `E.22` frame an improvement-oriented quality evaluation and `E.23` improve the method.
+**No evaluation yet.** “Make onboarding better” leaves the intended change open. Must newcomers finish in time with coaching or decide on their own? A newcomer who can decide independently and one who cannot may both finish in time if a coach supplies the decision. To assess independent choice, recover what the newcomer did before help. §4 gives the characteristics, floors, evidence and trade-offs E.22 needs to frame the evaluation and E.23 to improve the method.
 

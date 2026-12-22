@@ -6,12 +6,12 @@ section_id: "C.30.ASV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:4 — Solution"
-line_start: 78618
-line_end: 79346
+line_start: 78425
+line_end: 79157
 dependencies:
   - "A.1"
   - "A.10"
@@ -155,7 +155,7 @@ An architecture claim can carry positive, negative, unresolved, required, desire
 
 `viewConstruction?` records provenance when that history is known and needed. It is separate from the E.17.0 conformance test: a candidate can satisfy the fixed viewpoint rules even when its generation history is unknown. If the receiving use requires that history, the gap limits that use. Direct authoring, A.6.3 construction, query, extraction, selection or publication does not by itself establish conformance or the selected structure.
 
-`structureKnowledgeState?` states how the selected structure is known when partial knowledge matters: declared, observed, inferred, generated, simulated, extracted, hypothesized, or with an unknown region present. Unknown or inferred structure may guide inspection or source return; it cannot by itself supply architecture truth, assurance, gate, release, causal proof, or architecture decision.
+`structureKnowledgeState?` states how the selected structure is known when partial knowledge matters: declared, observed, inferred, generated, simulated, extracted, hypothesized, or with an unknown region present. Where several layouts remain possible, try bounding the effect over a nonempty range that covers them. A flow bound may settle capacity even though the actual path is unknown. To identify that path, recover the distinguishing connection. A status label supplies no proof of the layout, decision, assurance, gate, release or causal effect.
 
 #### C.30.ASV:4.2 - Architecture structure-kind classifier
 
@@ -198,11 +198,13 @@ Select the structure kinds by the distinction the recipient needs to explain or 
 - applicable patterns for non-ASV claims;
 - a selected-structure admission test, plus the effective `ReferenceScheme` when the local classifier name depends on one.
 
-Each structure kind needs a short definition, allowed relation families, locally triggered overreads, applicable patterns for its non-ASV claims, and example architecture structural-view records. This is a controlled classifier set over `U.Structure` values, not a new root-kind set.
+Each structure kind needs a short definition, allowed relation families, locally triggered overreads, applicable patterns for its non-ASV claims. Demonstrate a difficult classification where that helps the reader. This is a controlled classifier set over `U.Structure` values, not a new root-kind set.
 
 #### C.30.ASV:4.3 - Small triage output
 
 Retain an adequate triage sentence for comparison or handoff. `ArchitectureStructureKindTriage@Project` can organize the result when the practitioner needs its fields; it is not a required step before a full view record. In either triage form, include `effectiveReferenceScheme` only when the selected classification or description claim needs its interpretation rules stated separately, and name the claim those rules interpret. The value is an `EpistemeInterpretationScheme`; satisfying that range does not establish the selected-structure admission test or viewpoint conformance.
+
+The `@Project` suffix helps retrieve a record. If project locality matters, identify the composite `U.Work` under `A.15.6`. Establish how this use concerns it. Use A.6.RCD for a missing relation definition. For a known rule with an unresolved occurrence, retain the open question and omit the relation reference. When locality is immaterial omit both project fields.
 
 ```text
 ArchitectureStructureKindTriage@Project ::= {
@@ -221,7 +223,7 @@ ArchitectureStructureKindTriage@Project ::= {
   sourcePhrase?,
   inspectedDescriptionOrViewRef?: U.EpistemeRef,
   candidateStructureKindRefs: FinSet(ArchitectureStructureKindRef),
-  smallestUsefulStructureKindRefs: FinSet(ArchitectureStructureKindRef),
+  usefulStructureKindRefs: FinSet(ArchitectureStructureKindRef),
   selectedStructureRefs?: FinSet(SelectedStructureReference),
   hiddenOrLostStructureCueRefs?,
 
@@ -233,6 +235,8 @@ ArchitectureStructureKindTriage@Project ::= {
   stopCondition
 }
 ```
+
+In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move. Try dropping a kind. What can the practitioner no longer decide? An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
 
 `architectureConcernCue?` and `sourcePhrase?` are recognition wording. `claimPatternRefs?` names only patterns that define or test separate claims; it does not assert that a pattern-application occurrence exists. `inspectedDescriptionOrViewRef?` and `candidateViewEpistemeRef?` name epistemes only when identified under C.2.1. None creates an `ArchitectureStructureKindRef`, selected structure, architecture relation, or `U.View`.
 
@@ -272,7 +276,7 @@ ArchitectureCandidateStructuralDescription:
   NextQuestionPatternLocator:
 ```
 
-If the candidate cannot name a selected structure or structure kind, keep it in `C.18`, `C.19`, or `G.5`. If the description is used only to publish, compare, or explain the candidate, use `C.30.AD`, the comparison pattern, or the publication-use pattern named by value. It is an `ArchitectureStructuralView` only when the same candidate description episteme independently conforms to the viewpoint under E.17.0.
+If the candidate cannot name a selected structure or structure kind, keep it in `C.18`, `C.19`, or `G.5`. If the description is used only to publish, compare, or explain the candidate, use `C.30.AD`, the comparison pattern, or the publication-use pattern named by value. It is an `ArchitectureStructuralView` only when the description has the selected structure as its EntityOfConcern and conforms to the viewpoint under E.17.0. Relate a separate structural view to the candidate description on the grounds in §4.7.
 
 #### C.30.ASV:4.4 - Project-local architecture viewpoint-family template and binding rows
 
@@ -368,12 +372,12 @@ Classifier values defined outside C.30.ASV remain admissible when they are the a
 | Classifier value defined outside C.30.ASV | ASV use | Full semantics and applicable patterns |
 | --- | --- | --- |
 | `WorkMethodStructure` | A Method's organization or an arrangement of performed work changes the architecture move. | §4.5a selects the relevant questions for Methods. `A.3.1` supplies Method identity and relation recovery; `B.1.5` qualifies Method composition and interfaces. `A.15` keeps MethodDescription, one WorkPlan and dated Work occurrences separate. Use the rule for an allocation, exception, launch or gate claim when that claim is being made. |
-| `AllocationResponsibilityStructure` | Responsibility relations or enactor-allocation relations change the architecture move. | Preserve each admitted direct responsibility predicate and occurrence through the view. Keep the System, local system-role kind, separate System-classification judgment, assignment, enactor relation, organization relation, Work basis, concern or affected-party relation, authority, ownership, stewardship, and responsibility distinct. Recover `owner`, `steward`, and `stakeholder` from the claim they make and use the corresponding ownership, governance, stewardship, concern, affected-party, participation, responsibility, authority, or ordinary-label route. Use `E.10.ROLE` only when the source wording uses unresolved claim-bearing *role*. Return `missing-governor` for a required relation rather than treating an org chart, title, assignment, or Work as that relation. |
+| `AllocationResponsibilityStructure` | Responsibility relations or enactor-allocation relations change the architecture move. | Preserve each admitted direct responsibility predicate and occurrence through the view. Keep the System, local system-role kind, separate System-classification judgment, assignment, enactor relation, organization relation, Work basis, concern or affected-party relation, authority, ownership, stewardship, and responsibility distinct. Recover `owner`, `steward`, and `stakeholder` from the claim they make and use the corresponding ownership, governance, stewardship, concern, affected-party, participation, responsibility, authority, or ordinary-label route. Use `E.10.ROLE` only when the source wording uses unresolved claim-bearing *role*. Use `missing-governor` when the required rule is absent. With a rule, check the assignment, chart or act against it and leave an unestablished occurrence open. |
 | `EvidenceAssuranceStructure` | Evidence reuse or assurance arrangement changes affected structure or source return. | Use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim; the applicable result pattern establishes evidence sufficiency. ASV only names the structure and loss boundary. |
 | `ScaleEvolutionStructure` | Scale window, replacement or change policy, trajectory reference, or coarse-graining changes the architecture move. | Use `C.29`, `C.16`, temporal, source-return, or decision patterns for scale, characterization, or selection claims. |
 | `OtherDeclaredStructureKind` | A local structure kind is declared because none of the seed or externally defined values fits. | Name its definition, selected-structure admission test, relation families, applicable patterns, and effective reference scheme when local meaning depends on one; do not mint a root kind by label alone. |
 
-Minimum useful seed examples:
+How to recognise a structure kind and where the next claim belongs
 
 | Structure kind | Minimal example | False interpretation | Pattern for the first non-ASV claim |
 | --- | --- | --- | --- |
@@ -432,9 +436,9 @@ SafetyLossControlStructureNote:
     SecurityTrustBoundaryStructure | InformationDataStructure |
     EvidenceAssuranceStructure
   claimPatternRefs:
-    A.3.3 dynamics, C.27 temporal or rate,
-    C.28 causal-use, A.10 or G.6 evidence,
-    B.3 assurance, A.20 internal-constraint validity, A.21 gate decisions
+    A.3.3 dynamics, C.27.TA temporal aspect or rate, C.27 temporal claim adequacy,
+    C.28 causal use, A.10 bounded source-to-use reliance, G.6 citable provenance paths,
+    B.3 named assurance, A.20 internal-constraint validity, A.21 gate decisions
   nonAdmissibleUse?:
     not safety proof, not safety-case verdict, not regulatory acceptance
 ```
@@ -555,7 +559,7 @@ Compositional formalisms may express composition structures, view relations, and
 
 #### C.30.ASV:4.7 - Correspondence and source return
 
-When a view relates structures, state the correspondence and its basis. An ordinary sentence can carry a warranted correspondence claim; use a record when it helps retain or compare that content. Shared packaging or graph adjacency alone supplies no correspondence.
+When a view relates structures, state the correspondence and its basis. An ordinary sentence can carry a warranted correspondence claim; use a record when it helps retain or compare that content. Shared packaging or graph adjacency alone supplies no correspondence. For a timing comparison, match the events at the two ends, their operating conditions and the clocks or time bases used. Follow the intervening path. An allowance for a whole connection must cover its interactions as well as the component delays.
 
 Correspondence examples:
 
@@ -563,7 +567,7 @@ Correspondence examples:
 | --- | --- |
 | "This function is implemented by that module." | `FunctionToModuleAllocationRef` or the allocation or relation record named by value. |
 | "This flow crosses that runtime boundary." | `FlowToRuntimeInteractionCorrespondence`. |
-| "This evidence covers the replacement." | `EvidenceReuseToAffectedStructure`; use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim. Establish sufficiency under the applicable result pattern. |
+| "This evidence covers the replacement." | `EvidenceReuseToAffectedStructure`; use `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, and `B.3` only for a named assurance claim. Identify which premises of the old result still hold for the replacement. Under the applicable rule, does that result suffice for the new use? Recheck where the conditions or the requirement change. |
 | "This requirement constrains that structure." | Identify the condition, its basis and which structural choices it rules out. Use `ConstraintStructure` for their organization. |
 | "This scale window changes the structure kind." | `ScaleWindowToStructureKindCorrespondence`; assign scale-lens claims to `C.29` when those claims are being made. |
 
@@ -591,7 +595,7 @@ SourceReturnAction:
     openNeighborPattern | stop
 ```
 
-Require source return when a hidden distinction carries a selected reliance relation, assurance, law-domain, comparison, causal, gate, or decision commitment. The condition is needed only when the repaired text still relies on the hidden source-side distinction. Keep source return optional for ordinary local recognition when no hidden distinction is being used for action.
+Before relying on a hidden distinction, follow the return to a source that resolves it. If an omission cannot affect the decision, show why. Otherwise narrow reliance until it can be resolved. Naming a source or recording a loss leaves the distinction unresolved.
 
 Model cards, system cards, and evaluation harness reports may publish or substantiate an architecture structural view only when the structural-view claim is recoverable. The view must name the relevant structure kind, such as `RuntimeInteractionStructure`, `InformationDataStructure`, `SecurityTrustBoundaryStructure`, `EvidenceAssuranceStructure`, `ModuleInterfaceStructure`, or another declared structure kind.
 
@@ -663,7 +667,7 @@ stop condition:
   the account explains continuity or loss of the required separation under the permitted changes, or identifies the unresolved path that changes the answer
 ```
 
-**Chiplet or device architecture.** A team wants to know whether a replacement can meet the agreed interface and timing conditions in its assembled package. A packaging diagram or interconnect sketch may describe several relevant structures.
+**Chiplet or device architecture.** A team wants to know whether a replacement can meet the agreed interface and timing conditions in its assembled package. A packaging diagram or interconnect sketch may describe several relevant structures. Match the events at both ends under the required operating conditions (§4.7). Include propagation along the package path when comparing assembled timing with the allowed window.
 
 ```text
 Chiplet and device architecture first recovery:

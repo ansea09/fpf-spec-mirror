@@ -6,12 +6,12 @@ section_id: "A.15.9:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__006_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:5 — Worked cases"
-line_start: 35374
-line_end: 35411
+line_start: 35321
+line_end: 35358
 dependencies:
   - "A.10"
   - "A.13"
@@ -35,7 +35,7 @@ keywords:
 
 #### A.15.9:5.1 - Which payroll scheduling question can the existing result answer?
 
-An administrator asks whether moving one contractor submission from Thursday to Friday will miss the current pay run. The existing Thursday submission is already admissible under the contractor arrangement; only the proposed later date is unresolved. Before requesting new payroll Work, the administrator finds a dated payroll result covering the same payroll entity, cutoff, and calendar edition. The source is current for employee payments but explicitly excludes the contractor batch.
+An administrator asks whether moving one contractor submission from Thursday to Friday will miss the current pay run. The payroll office has confirmed Thursday for this contractor in this run. Only the proposed later date is unresolved. Before requesting new payroll Work, the administrator finds a dated payroll result covering the same payroll entity, cutoff, and calendar edition. The source is current for employee payments but explicitly excludes the contractor batch.
 
 The answer about Friday is still open. The employee calendar would read the same whether the contractor cutoff was Thursday or Friday. If that answer is needed to decide on the move, obtain the rule for this contractor and this pay run while the choice is still available. For a recipient who only needs one date already known to make the current run, Thursday answers the question. An agreement to retain Thursday can close the scheduling decision.
 
@@ -53,7 +53,7 @@ An engineering team is choosing a compressor operating region. It already has a 
 
 Suppose the existing qualified operating region remains available, but the proposed region could meet an important capacity need before the controller choice. The acoustics team can answer the configuration-specific question in that window using an available test setup; the expected gain over keeping the existing region warrants the preparation, test, interpretation, and delay together. This case premise selects acquisition; a general rating or merely cheap test would not do so.
 
-The team requests: “For the controller decision, return the observed tonal-noise and vibration limits for this compressor, mounting, room, and speed range, with the tested conditions and unsupported region. A supported limit, objection, or missing-test blocker is useful; the acoustics result does not choose the controller.”
+The team asks for the observed tonal-noise limits for this compressor, mounting, room and speed range, with the tested conditions and unsupported region. For vibration limits, check for a separate requirement. If optional, add them only if the expected further gain warrants the extra cost and time while the choice is still open. A supported limit, objection or missing-test finding can inform the controller decision.
 
 The acoustics practice keeps its Method and evidence rules; the engineering team keeps the architecture decision.
 

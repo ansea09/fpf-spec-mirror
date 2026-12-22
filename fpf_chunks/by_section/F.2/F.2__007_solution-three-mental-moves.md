@@ -6,12 +6,12 @@ section_id: "F.2:6"
 section_title: "Solution — three mental moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__007_solution-three-mental-moves.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:6 — Solution — three mental moves"
-line_start: 132846
-line_end: 132865
+line_start: 132572
+line_end: 132591
 dependencies:
   - "A.11"
   - "A.7"
@@ -49,5 +49,5 @@ Choose the LNF with minimal editing and explain the LocalSenseClaim. When the re
 
 Ask: **“What has this source use not established?”**
 
-A local reading establishes what the expression denotes in its source. Take a proposed relation between source meanings to F.9. When the question is whether particular work followed a process, recover the method and the performed actions through F.11. Matching words across two records cannot establish performance.
+A local reading establishes what the expression denotes in its source. For a proposed correspondence compare the pairs `⟨ReferenceScheme, LocalSenseClaim⟩`. Use F.9 for different pairs, including within one source. Wording alone can change while the pair stays the same. When the question is whether particular work followed a process, recover the method and the performed actions through F.11. Matching words across two records cannot establish performance.
 

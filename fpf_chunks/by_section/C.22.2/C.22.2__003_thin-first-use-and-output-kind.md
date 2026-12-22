@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 68152
-line_end: 68308
+line_start: 68042
+line_end: 68198
 dependencies:
   - "A.10"
   - "A.15"
@@ -108,7 +108,7 @@ Distinguish detection, actual adversity, an anticipated condition, an improvemen
 
 **The order was filled. Who still has a problem?** Work back from what had to be possible. Find the first choice the performer could not make with the information and means available then. Who actually chose, including during preparation? Who can change that step in time and with what authority? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
 
-For example, in [C.22.1:9](https://fpf.tools/C.22.1:9) the supplier knew the order and fitted the test fixtures. The technician supplied good material. Now the workshop must guarantee a good member of any requested pair. Exactly one material in stock is bad. The fixtures must be in place **before** anyone in the workshop learns anything about the order. An early message depends only on which pair the customer wants. Before the customer reveals the pair, the technician can test just one material. It must belong to the pair, or a good test result could leave either member bad. Each material needs its own fixture. No material belongs to all three pairs AB, AC and BC, so they need at least two fixtures. DE requires a third. Training cannot make two fixed fixtures suffice. Could the manager extend the bench, or the customer allow a change of fixture after the message?
+In [C.22.1:9](https://fpf.tools/C.22.1:9) the choice of test depends on the request. Suppose a supplier knew the request and fitted the test fixtures. The technician supplied good material. Now fix the fixtures **before** any message and keep them through the test. Any one material could be the sole bad one. The technician receives only a message determined by the pair, then tests one sample reliably. The customer then names the pair. To guarantee a good member, supply a tested good member or, after a bad test, the other. Testing outside the pair could leave either member bad. With one fixture per material, AB, AC and BC need at least two fixtures because no material occurs in all three. DE needs another. Fitting A, B and D suffices if the customer can name one fitted member before testing. Three such messages are necessary too, since each selects just one test. Can the manager extend the bench, or the customer allow a fixture change after the message?
 
 To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](https://fpf.tools/C.22.1:7.1)).
 
@@ -145,7 +145,7 @@ Use these readable labels only when current for the case:
 
 - problem signal and exact signal reference;
 - one ClaimGraph, joint EntityOfConcern, effective ReferenceScheme, and ClaimScope;
-- actual-PFR assertion with polarity and PFR reference only when C.22.PFR independently establishes the occurrence;
+- actual-PFR assertion with its polarity. Refer to an occurrence only when independently established under C.22.PFR.
 - anticipated-condition, forecast, scenario, or counterfactual claim with assumptions and horizon;
 - method-availability or solvability claim with admitted method set, evidence qualification, constraints, and intended use;
 - primary viewpoint or an explicitly recovered system-role-kind, assignment, relation-participation, responsibility, or other direct concern as claim qualification, never as card or PFR identity;
@@ -200,7 +200,7 @@ The checklist protects a completed or reviewed card from overread; the writing o
 |---|---|
 | C.2.1 identity | The card has one ClaimGraph, one independently identified joint EntityOfConcern, and one effective ReferenceScheme. Unrelated PFRs or other concerns force ClaimGraph/card split. |
 | Claim-family separation | Actual-PFR assertion polarity, reliance result, anticipated-condition claim, and method-availability or solvability claim remain distinct. |
-| PFR boundary | Any affirmative actual-PFR assertion names an occurrence independently established by C.22.PFR. A card, signal, label, viewpoint, evidence item, method, or negative assertion creates or ends none. |
+| PFR boundary | Establish whether the relation obtained at the stated time. For episode identity apply C.22.PFR. Recording or denying a problem or proposing a repair does not by itself change the condition. |
 | Core usability | The card states signal, ClaimScope, claim family, not-wish reason, improvement check or acceptance probe when needed, and next use. |
 | `P2W-ready` reason | `P2W-ready` appears only with an improvement check or acceptance probe and one named downstream use; it is problem-side readiness only. |
 | Field budget | Conditional content appears only when current; absence and admitted `unknown` remain distinct. |

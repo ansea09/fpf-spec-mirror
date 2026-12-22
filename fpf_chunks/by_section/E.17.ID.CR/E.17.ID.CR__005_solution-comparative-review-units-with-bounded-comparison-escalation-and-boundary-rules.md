@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:4"
 section_title: "Solution - comparative review units with bounded comparison, escalation, and boundary rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__005_solution-comparative-review-units-with-bounded-comparison-escalation-and-boundary-rules.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:4 — Solution - comparative review units with bounded comparison, escalation, and boundary rules"
-line_start: 121269
-line_end: 121586
+line_start: 121006
+line_end: 121323
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -67,9 +67,9 @@ For a claim about the subject, preserve its applicable comparison rule and evide
 
 **Publish for the receiving use.** Keep the sources, comparison basis, supported contrast and conditions needed to interpret it recoverable. Use an adjacent pair of passages, a paragraph or a table according to what the reader needs to inspect together. If the wording, arrangement or intended use could reasonably be taken as a stronger claim, state the limit on that stronger claim and the condition for reopening it. Apply the relevant neighboring Method when that stronger claim is requested.
 
-**Worked construction.** A release brief asks whether a rollback plan can establish restoration within eight minutes at production load L. Note A states a ten-minute upper bound at L. Note B reports one six-minute rollback in staging at 0.2L. The reviewer first locates these passages and recovers the different status of the numbers: A gives a bound under the relevant load; B gives one observation under a smaller load. The shared question is the supported production restoration bound, not which displayed number is smaller.
+**Worked construction.** A release brief asks whether a rollback plan can establish restoration within eight minutes at production load L. Note A states a ten-minute upper bound at L. Note B reports one six-minute rollback in staging at 0.2L. The reviewer first locates these passages and recovers the different status of the numbers: A claims a bound under the relevant load; B gives one observation under a smaller load. The shared question is the supported production restoration bound, not which displayed number is smaller.
 
-The resulting note can say: “A establishes an upper bound of ten minutes at L; B reports six minutes once at 0.2L. Neither statement establishes the required eight-minute production bound. A may have a tighter supported bound; B needs support for a bound at L. These notes do not establish which rollback is faster in production.”
+The resulting note can say: “A states an upper bound of ten minutes at L; B reports six minutes once at 0.2L. Neither statement establishes the required eight-minute production bound. A may have a tighter supported bound; B needs support for a bound at L. These notes do not establish which rollback is faster in production.”
 
 The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Select further testing only if the available support cannot answer the receiving question and that answer is still needed.
 
@@ -79,7 +79,7 @@ If B instead says nothing about restoration time, the result is a source-coverag
 
 In plain working terms, this pattern is for a review unit that says something like:
 - `this option write-up foregrounds integration pressure more than that one`;
-- `these two available source epistemes or source publications are useful together, but they are not yet equivalent`;
+- `these two available source epistemes or source publications are useful together, but their equivalence remains open`;
 - `this dashboard view helps triage one contrastive question, but it is not yet a release decision or a root-cause claim`;
 - `this research synthesis foregrounds uncertainty more than that one, but it is not yet a method choice`;
 - `this program brief foregrounds continuity risk more than that one, but it is not yet a funding decision`.
@@ -143,7 +143,7 @@ Use this discipline only when all of the following hold:
 1. the reviewed source episteme or source publication is already pinned or otherwise reviewable;
 2. the review unit adds one bounded comparative or interpretive lift, or a small set of bounded contrast rows with row-level comparison criteria;
 3. the case is still answering a bounded contrastive question rather than selecting an action;
-4. the shared review frame stays preserved, and compared alternatives remain distinct unless an explicit bridge or substitution source supplies equivalence, substitution, or another named relation between them;
+4. the shared review frame stays preserved, and compared alternatives retain their identities. Name and justify any equivalence, substitution or other relation separately;
 5. the main question is not already better described as same-entity viewing, an F.9.1 stance note about an existing bounded-use claim, or explanation-face use discipline.
 
 If any of those fail, handle the current work under the neighboring FPF pattern and project-side FPF kind and reference named by value that govern it.
@@ -200,7 +200,7 @@ The working card may appear inline or in the immediate review context. Retain a 
 Use these questions as the ordinary recovery reference for the near-top working-fit check:
 - if rows 1-4 are still unstable because one local head word or qualifier has to carry too much of the meaning, stop and repair the wording through `E.17.AUD.LHR` (`Local Head Restoration`) before continuing to build the comparative review unit here;
 - if the applicable content in rows 3-7 cannot stay stable because the same review unit still has unstable reviewed-source, comparative-move identification, or outside-work boundary after a local wording repair, apply `E.17.AUD.OOTD` (`PublicationUnit Primary-Subject Discipline`);
-- if the applicable rows stay recoverable over one pinned source slice or source pair, one preserved shared review frame, distinct alternatives where present, and one bounded contrast or small row set, `ComparativeReviewUnit` remains the primary governing pattern.
+- if the applicable rows stay recoverable over the pinned sources, one preserved shared review frame, distinct alternatives where present, and one bounded contrast or small row set, `ComparativeReviewUnit` remains the primary governing pattern.
 
 The nearest stay-here worked slices for this pattern are `E.17.ID.CR:5.4.5` through `E.17.ID.CR:5.4.6.b`.
 The nearest stop-and-reopen worked slice is `E.17.ID.CR:5.4.6.c`.
@@ -244,7 +244,7 @@ When the fuller declaration is warranted, make at least these fields recoverable
 The `sameEntityComparisonClass` value is a special case for comparisons where the compared sources describe the same entity; it does not assert semantic identity. When the unit compares distinct alternatives, use `sharedFrameDistinctAlternativeClass` plus distinct alternative refs. Equivalence or substitution requires its applicable direct relation. When that use depends on correspondence between local senses from different semantic contexts, also establish the F.9 Bridge and its required bounded-use claim.
 `readerFitComparativeClass` by itself does not create an interpretation claim. When bounded correspondence wording implies a cross-context Bridge, first apply F.9. The `boundedUseClaimRef` must resolve a claim whose `EntityOfConcern` is the `bridgeOccurrenceRef`, and its proposed use, direction, correspondence rule, tolerated loss, and polarity must match this comparative unit.
 
-A positive proposed use requires affirmative polarity; when A.10 or B.3 is triggered, current reliance must support that use. A degraded reliance result narrows the use. Negative, abstaining, reopened, evidence-needed, blocked, or mismatched results stop this bridge-mediated use.
+A positive proposed use requires affirmative polarity; when A.10 or B.3 is triggered, current reliance must support that use. After a downgrade retain only the use still supported. Negative, abstaining, reopened, evidence-needed, blocked, or mismatched results stop this bridge-mediated use.
 
 The pattern that directly constrains the proposed comparison decides authorization, and evidence of the comparative-review Work says whether it occurred.
 
@@ -284,8 +284,8 @@ The bounded comparison is the interpretive lift carried by that review unit.
 
 The minimum typed lens is a compact record of:
 - source references and source relation;
-- one declared source-relation class;
-- one declared comparison criterion and added-claim policy;
+- the class of each source relation at issue;
+- the comparison criteria for each contrast and the added-claim policy;
 - one bounded-use boundary, one overread-risk line, and one `worldContactPolicy` that remains subordinate to the pattern governing a gate or adjudication claim; `A.21` governs a named gate decision under its applicable profile, while `A.20` applies only to a named internal-constraint check in a transformation-flow case;
 - the relevant prompt, ontology, and authority boundary triggers;
 - and which neighboring pattern still governs the base case when this remains a mixed overlay.
@@ -308,15 +308,15 @@ If the reader cannot tell what the comparison establishes, return to the receivi
 This section is the compact governing-rule summary for `ComparativeReviewUnit` inside the Core. Use the fuller solution, boundary table, worked slices, and relations section here only when you need the wording of a clause, the full field set, or the full reopen conditions.
 
 1. **Preserve the shared review frame.**
-   Keep the reviewed source episteme or source publication set, source references, declared comparison criterion, and distinct alternative identities visible. State `contrastiveQuestion` when the review depends on it.
+   Keep the reviewed source episteme or source publication set, source references, criteria for each comparison, and distinct alternative identities visible. State `contrastiveQuestion` when the review depends on it.
 2. **Keep the lift bounded and comparative.**
-   The review unit can add one bounded comparative or asymmetry-bearing lift. It stops when that lift starts carrying a stronger crossed claim.
+   For each contrast align the claims and their conditions and derive what follows under the shared question (§4.1.1). Retain every source or criterion the inference needs.
 3. **Name the crossed claim instead of repeating exclusions.**
    When the case stops being bounded comparison, name the claim that crossed the boundary and apply the pattern that governs it; use `E.17.ID.CR:4.5` to identify the relevant boundary.
 4. **Keep neighboring-pattern authority explicit.**
    Bridge-mediated comparison requires a `bridgeOccurrenceRef` and a tuple-matched `boundedUseClaimRef` whose `EntityOfConcern` is that Bridge.
 
-   Positive use requires affirmative polarity and, when A.10 or B.3 is triggered, current reliance for that use. Degraded reliance narrows the use; a negative, abstaining, reopened, evidence-needed, blocked, or mismatched result stops it.
+   Positive use requires affirmative polarity and, when A.10 or B.3 is triggered, current reliance for that use. After a downgrade retain only the use still supported. A negative, abstaining, reopened, evidence-needed, blocked, or mismatched result stops it.
 
    A Card and F.9.1 stance note remain optional and separate. Authorization and evidence that comparative-review Work occurred remain with their own patterns and records.
 5. **Keep reader-fit bounded.**
@@ -335,7 +335,7 @@ For a fuller reading of a mixed case, read the applicable neighboring pattern wi
 | the comparison wording is now making a relation-precision claim between compared items | `A.6.P` |
 | the comparison wording is now making sameness, equivalence, alignment, mapping, substitution, or a cross-context Bridge claim | `A.6.9` recovers the concrete predicate and its subject pattern. Use F.9 for an actual cross-context semantic correspondence and its bounded-use claim; F.9.1 supplies only an optional stance note about that claim. |
 | the note is primarily a reduced-use source-pinned rendering with narrower-use, blocked downstream use, and source-bearing reopen discipline | `A.6.3.CSC Controlled Semantic Coarsening` |
-| one review unit already keeps the same primary entity of concern, one bounded comparison, and one outside-work boundary stable | `ComparativeReviewUnit` within `InterpretationDiscipline` |
+| one review unit already keeps the subjects, shared comparison question, supported contrasts and limits of use stable | `ComparativeReviewUnit` within `InterpretationDiscipline` |
 | the same unit still has unstable reviewed-source, comparative-move identification, or outside-work boundary after local repair | `E.17.AUD.OOTD` (`PublicationUnit Primary-Subject Discipline`) |
 | the task is to govern explanation use on existing faces | `E.17.EFP` |
 | the comparison raises an explanatory question with rival explanations still open | `B.5.2.0` or `B.5.2` |
@@ -343,13 +343,13 @@ For a fuller reading of a mixed case, read the applicable neighboring pattern wi
 | the unit is now used to choose among already available actions, probes, or method options, or to publish the resulting decision record | `C.11` |
 | the unit is now being used for execution, gate, or adjudication consequence | `A.15` for System-Role–Method–Work alignment, `A.15.1` for dated `U.Work`, and `A.21` for a named gate decision under its applicable profile; `A.20` only for a named internal-constraint check in a transformation-flow case; adjudication stays with its defining policy or pattern |
 
-For first-minute use, the following four boundaries summarize the rows around the comparison case. Use them with the near-top working-fit check and the ordinary working card:
+For a quick decision:
 - pressured local lexical head -> `E.17.AUD.LHR` (`Local Head Restoration`);
-- stable same-object comparative review unit -> stay with `ComparativeReviewUnit`;
+- stable comparison under a shared question -> stay with `ComparativeReviewUnit`;
 - same unit still unstable after local repair -> `E.17.AUD.OOTD` (`PublicationUnit Primary-Subject Discipline`);
 - any stronger crossed claim already primary -> the governing pattern for that claim is primary.
 
-If the comparison unit is already carrying neighboring work, use the boundary rows first and then read `E.17.ID.CR:5.4.7` through `E.17.ID.CR:5.4.10` as the nearest worked boundary examples.
+If the boundary rows leave the choice unclear, consult the relevant case in `E.17.ID.CR:5.4.7` through `E.17.ID.CR:5.4.10`.
 
 #### E.17.ID.CR:4.5.a - Ordinary working order
 

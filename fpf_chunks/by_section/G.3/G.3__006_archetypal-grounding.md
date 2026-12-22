@@ -6,12 +6,12 @@ section_id: "G.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:5 — Archetypal Grounding"
-line_start: 143152
-line_end: 143183
+line_start: 142881
+line_end: 142912
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -62,19 +62,19 @@ keywords:
 
 **AG‑1 — ML fairness auditing.** To compare deployed classifiers, first distinguish the fairness characteristic to be measured from the audit observations and from the later decision about an acceptable gap.
 *System:* deployed classifiers evaluated across cohorts in a CG‑Frame that makes abstention or deferral explicit.
-*CHR authoring:* publish `DemographicParityGap` and `EqualizedOddsGap` as Characteristics with:
+*CHR authoring:* For two groups define which binary decision is observed and how deferrals count. For `DemographicParityGap` take the absolute difference in positive decision rates. For `EqualizedOddsGap` here compare those rates within each binary reference class and take the larger absolute difference. Even equal class-specific rates can yield different overall rates when the mix of classes differs across groups and the positive rates differ between classes. Publish both definitions with:
 
 * explicit ReferencePlane, with deployment population and sampling regime recorded separately as scope and protocol conditions,
 * `ObservableOf` (audit protocol + uncertainty model + window),
-* interval scale (bounded; zero semantics explicit),
-* missingness semantics (cohort sparsity and label noise are typed),
+* the common scale of absolute differences in proportions (zero for equality of the compared rates, at most one, multiply by 100 for percentage points),
+* separate treatment of small groups (uncertainty), empty cells (rate undefined) and unreliable reference labels (assess misclassification),
 * legality surfaces and guard surfaces that forbid illicit cohort mixing and require explicit proof hooks for aggregation across cohorts.
 
 *Downstream:* CAL acceptance binds thresholds and failure behavior; selector remains set‑returning under partial orders and may treat “defer/abstain” as a first‑class outcome (tri‑state semantics pinned through `G.Core`).
 
 **AG‑2 — Clinical diagnostics.**
 
-An analyst wants to compare the observed sensitivity in two evaluation cohorts that use the same reference classification and inclusion rule. In cohort A, the system flagged 45 of the 50 reference-positive cases. The report for B says it flagged 30 reference-positive cases and omits the total number of reference-positive cases. The analyst can report A's observed sensitivity as 90% and B's count as 30. If B had at most 33 reference-positive cases, its sensitivity was higher than A's. If it had 34 or more, A's was higher. A bound that puts B on either side of that split settles the ranking. For specificity the comparison uses the reference-negative cases.
+An analyst wants to compare the observed sensitivity in two evaluation cohorts that use the same reference classification and inclusion rule. In cohort A, the system flagged 45 of the 50 reference-positive cases. The report for B says it flagged 30 reference-positive cases and omits the total number of reference-positive cases. The analyst can report A's observed sensitivity as 90% and B's count as 30. For B’s reference-positive total `n ≥ 30`, `30/n > 45/50` exactly when `n < 33⅓`. B leads up to 33, A from 34 on. A bound that puts B on either side of that split settles the ranking. For specificity the comparison uses the reference-negative cases.
 *System:* diagnostic pipelines compared in a CG‑Frame as datasets and protocols evolve.
 *CHR authoring:* publish `Sensitivity` and `Specificity` as ratio‑scale, dimensionless Characteristics on `[0,1]`, with:
 
@@ -86,7 +86,7 @@ An analyst wants to compare the observed sensitivity in two evaluation cohorts t
 
 **AG‑3 — Quality‑Diversity / Illumination (MAP-Elites/CMA-ME lineage).**
 
-A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. For the composer, count the two phrases in the same rhythmic-density cell. An editor matching cuts to musical events can use 120 and 240 onsets per minute when playback speed is fixed.
+A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. The phrases agree on this coordinate. Other descriptors can put them in different archive cells. An editor can use the onset rate to estimate how many cuts a minute might allow. To synchronize them, recover the event times.
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
 *CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
 

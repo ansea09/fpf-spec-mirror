@@ -6,12 +6,12 @@ section_id: "C.41.OF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:4 — Solution"
-line_start: 98828
-line_end: 98867
+line_start: 98610
+line_end: 98649
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -27,7 +27,7 @@ A.15.8.MS supplies methodological material and support across tasks; A.3.1.MI su
 
 Trace the work around a consequential question. Before which action is the answer useful? When is the subject observable? Is there a natural pause, handover or decision point? Who can supply the answer, and who can use it? [FPF A.15.11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a1511---make-methods-noticeable-in-work) helps make an applicable Method noticeable at a work occasion; ask which cue can lead to a useful attainable action.
 
-Choose an interaction mode for the question. In **read-do**, the aid prompts an action and its check during performance. In **do-confirm**, a capable performer first does familiar work and then confirms selected conditions. A mixed arrangement can fit different questions.
+Choose an interaction mode for the question. In **read-do**, the aid prompts an action and its check during performance. In **do-confirm**, a capable performer first does familiar work and then confirms selected conditions. Work back from the last useful intervention. Allow for obtaining the answer, communicating it and acting on it. Evidence that will disappear may need recording now for later judgement. If the action itself would close the last chance to intervene, resolve the question before acting. Different questions may need different modes.
 
 Identify work that must remain viable while the aid is used. Arrange attention, timing and capable contributions so reading or recording does not defeat that work. During a live exercise, one facilitator might sustain participants' activity while another person investigates a display fault; otherwise pausing the exercise may be the useful choice. Include interruption and a short time window in the trial when those conditions matter.
 

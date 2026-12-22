@@ -6,12 +6,12 @@ section_id: "A.6.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.5/A.6.5__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.5 — Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline"
   - "A.6.5:4 — Solution"
-line_start: 25760
-line_end: 25925
+line_start: 25726
+line_end: 25891
 dependencies:
   - "A.15.3"
   - "A.6.0"
@@ -60,7 +60,7 @@ refMode := ByValue | RefKind
 
 **SlotKind** is the declaration-local kind by which one `RelationSignature` distinguishes one relation-participant meaning. `HolderSystemSlot` and `AssignedSystemRoleKindSlot` are different SlotKinds inside the `InspectionShiftAssignment` declaration even when a receiving assertion designates the holder by reference and the assigned system-role kind by value. A receiving semantic field is covered by an explicit declaration against one SlotSpec. An external or independently named representation field keeps its source name and requires an explicit correspondence to the declared SlotSpec; use C.29 when that correspondence is part of a declared mathematical-lens use. Neither route makes the field a SlotSpec or the designation an actual participant. A mathematical operand or numbered argument belongs to its mathematical representation, not to the relation declaration.
 
-**ValueKind** is the world-side kind admitted for an entity designated under the declared participant meaning. Recover it from the accepted declaration that defines that kind. The declaration may settle a durable U-kind, a current C.3 kind, a Concept-Set entry, or an imported sort whose bridge states the corresponding FPF kind. If one proposed ValueKind hides several kinds for which the predicate has different meaning, recover their common kind or split the relation kind. A prose list of alternatives does neither.
+**ValueKind** is the world-side kind admitted for an entity designated under the declared participant meaning. Recover it from the accepted declaration that defines that kind. The declaration may settle a durable U-kind, a current C.3 kind, a Concept-Set entry, or an imported sort whose bridge states the corresponding FPF kind. Within one SlotSpec use a common ValueKind only where the participant meaning and predicate stay the same. Separate different predicates. Two slots can admit the same kind for different participants. A shared supertype alone cannot settle that choice.
 
 **RefKind** is the kind of reference used when a named-use assertion or relation-occurrence description episteme carries a relation-participant designation by reference. A system applying the declared resolution Method obtains a referent of the declared ValueKind; resolution alone does not establish participation. `U.EntityRef`, `U.HolonRef`, and `U.EpistemeRef` are examples only where their RefKind declarations and admission predicates apply. `SelectedStructureReference` uses the bounded declaration and resolution criterion in A.22:4.9. The shorthand `byRef` is usable in a compact local sketch only when the RefKind is declared next to that sketch; it is not a complete `refMode` by itself.
 
@@ -96,7 +96,7 @@ A6.5-S5 DirectPredicateDefinition:
 
 A6.5-S6 NoHiddenUnion:
   one ValueKind does not hide participant kinds for which the direct
-  predicate has different semantics. Recover one common ValueKind or split the relation kind.
+  predicate has different semantics. Split the relation kind if those meanings differ.
 
 A6.5-S7 RepresentationBoundary:
   a representation or publication form does not become the

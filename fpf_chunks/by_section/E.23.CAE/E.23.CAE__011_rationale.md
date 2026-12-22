@@ -6,12 +6,12 @@ section_id: "E.23.CAE:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:10 — Rationale"
-line_start: 129303
-line_end: 129308
+line_start: 129025
+line_end: 129030
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -26,7 +26,7 @@ keywords:
 
 ### E.23.CAE:10 - Rationale
 
-A capability claim is bounded by holder, Work family, envelope, measures, evidence, and currentness. One failed occurrence does not rewrite that claim automatically. A controlled return to a qualified condition can cheaply distinguish global change from availability under at least one condition, while separate applicability, access, adaptation, and enactment observations prevent a later-stage failure from being projected backward.
+A capability claim is bounded by holder, Work family, envelope, measures, evidence, and currentness. One failed occurrence does not rewrite that claim automatically. A return to the reference condition can establish availability there. Compare earlier and current performance in the affected part of the envelope. Separate applicability, access, adaptation and enactment so a later failure is not attributed to an earlier step.
 
 The method stays transdisciplinary only by refusing a common hidden mechanism. The minimum result these different cases share is an account of the observations, the disposition, any surviving rival, the limits, and candidate routes.
 

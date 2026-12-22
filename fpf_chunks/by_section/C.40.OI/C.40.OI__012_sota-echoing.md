@@ -6,12 +6,12 @@ section_id: "C.40.OI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:11 — SoTA-Echoing"
-line_start: 95960
-line_end: 95973
+line_start: 95742
+line_end: 95755
 dependencies:
   - "A.15.9"
   - "B.5.PI"

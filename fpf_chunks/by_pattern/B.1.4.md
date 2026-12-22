@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.4.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
-line_start: 44890
-line_end: 45169
+line_start: 44844
+line_end: 45123
 dependencies:
   - "A.1.1"
   - "A.14"
@@ -301,7 +301,7 @@ The gap test in §2.1 uses two established results. A history up to a decision c
 
 For a fixed count, the proof of [Amarilli et al., Lemma 21](https://pierre.senellart.com/publications/amarilli2019computing.pdf#page=12) uses the same property of prefixes closed under predecessors. The two sets of marks suffice for one count. For several counts, §2.1 adapts [precedence constraints and earliest deadlines](https://people.cs.pitt.edu/~melhem/courses/3530/L1.pdf#page=5) to one position per report. The exchange argument establishes feasibility for these position intervals.
 
-Revisit the rule when the question, input identities, time reference, relations or law of combination change. The examples establish conditional results, without comparing the empirical effectiveness of notations.
+Revisit the rule when the question, input identities, time reference, relations or law of combination change. The derivations give conditional results. The examples show how to identify the events, orders and windows. Empirical comparisons of notations require their own evidence.
 
 ### B.1.4:9 - Relations
 

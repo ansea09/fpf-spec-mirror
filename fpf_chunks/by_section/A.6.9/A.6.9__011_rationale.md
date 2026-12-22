@@ -6,12 +6,12 @@ section_id: "A.6.9:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:10 — Rationale"
-line_start: 27288
-line_end: 27295
+line_start: 27258
+line_end: 27265
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -61,5 +61,5 @@ Cross-context sameness wording is not one predicate. A.6.9 first restores the qu
 
 For that branch, cells and a relation-only profile make correspondence falsifiable. A separate C.2.1 claim makes the proposed use equally explicit without reidentifying the Bridge. A.10 or B.3 can reopen reliance without changing either object. Authorization and the actual receiving object remain visible rather than hiding inside *suitable*, *aligned*, or *mapped*.
 
-The repair sequence is therefore: **name the action and route the object; for a remaining semantic-correspondence question, test F.9; for a proposed use of an obtaining Bridge, state the use claim and check reliance when someone will rely on it; recover permission or performance only when claimed.**
+**What can I do with the match?** Identify the action and its objects. Use F.9 for semantic correspondence across contexts. Judge each proposed use of an obtaining Bridge separately and check reliance for it. Check permission when required or claimed, performance when claimed.
 

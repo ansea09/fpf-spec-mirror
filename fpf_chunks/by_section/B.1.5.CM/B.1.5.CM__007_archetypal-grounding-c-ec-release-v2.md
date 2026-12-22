@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:5"
 section_title: "Archetypal Grounding — C-EC-Release-v2"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__007_archetypal-grounding-c-ec-release-v2.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:5 — Archetypal Grounding — C-EC-Release-v2"
-line_start: 46089
-line_end: 46147
+line_start: 46043
+line_end: 46085
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -25,7 +25,7 @@ keywords:
 
 The EC-417 project proposes `C-EC-Release-v2` as a whole for safety-relevant release coordination.
 
-Under A, the team waits for signed supplier evidence before integrating the software. Under B2, it integrates from a versioned provisional edition, reconciles it with signed evidence before safety closure, and assigns most preparation of the changes between the editions to the supplier-configuration role to keep the safety engineer within the peak limit. [C.32.MWA.PP §5.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp53---possible-future-alternatives-a-b-and-b2) gives the timing and capacity comparison. A can be selected only before integration; recovery R is used when closure fails after early B2 integration.
+A waits for signed evidence before integration. B2 integrates from a versioned provisional edition, then compares it with the signed one. Assigning most preparation to the supplier can bring the safety engineer’s work within the peak limit ([C.32.MWA.PP §5.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp53---possible-future-alternatives-a-b-and-b2)).
 
 The proposed account states:
 
@@ -35,8 +35,8 @@ The proposed account states:
 | situation family | internal or supplier-originated hardware/software changes with versioned provisional or signed pinout evidence |
 | invariant | provisional evidence may support reversible early integration, but signed evidence and repeated checks are required before safety closure and release authorization |
 | participants | identified `M-HW-Verify`, `M-SW-Integrate`, `M-Supplier-Approve`, and `M-Release-Authorize`; candidate reconciliation accounts remain separate |
-| permitted variation | pre-entry A when signed evidence or B2 entry conditions differ; B2 for bounded early integration; post-entry recovery R after a failed B2 closure |
-| bounds and stops | confidentiality, human authority, `D-8` safety peak at or below `0.40`, signed evidence before closure, and reversibility until `D-1` |
+| permitted variation | A only before integration. After early integration under B2, enter R if signed evidence is missing at the agreed `D-8` checkpoint. With the signature present but comparison or verification incomplete, withhold release and check feasibility and authority for any rescheduling. No R on that ground. |
+| bounds and stops | confidentiality, human authority, at most `3.20 h` of safety-engineer work for this release per day (40% of eight hours), including verification and rework, signed evidence before closure and rollback within one hour until `D-1` |
 | reidentification | preserve the intended result, invariant, participant-status boundary, evidence-version guard, authority, and A/B2/R branch meanings |
 
 The four participant Methods are identified, but the proposed whole is not. Their co-use and the proposed order do not establish that they are Method parts. The relation sets therefore remain proposed:
@@ -48,29 +48,13 @@ The four participant Methods are identified, but the proposed whole is not. Thei
 - PLM, rig, and provider-access conditions; and
 - description correspondences from evidence version through integration bundle and verification result.
 
-For this selected trial, B.1.5.CM returns a prospective candidate account with a WorkPlan covering at most three B2 releases. The whole and relation claims remain proposed.
+**What makes the proposal testable?** The WorkPlan covers up to three trials. Assignments, permission and authority for EC-417 cover only their stated uses and windows. Recheck coverage for each later release. At `D-21` the safety reviewer judges the entry evidence before the release decider chooses the branch. A stop before entry leaves no trial to count. Each use of an AI suggestion requires a fresh human review, even reuse in R. [The full EC-417 application, §16.9.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1695---5-build-the-repertoire-and-criteria-without-preselecting-an-architecture) distinguishes the grant, the dated decision, the exercise and its evidence.
 
-At each proposed release's `D-21` entry checkpoint, `SafetyReviewer-17` accepts or rejects the entry evidence under `ASG-SafetyReview-17` and `AUTH-SafetyEvidence-17`; `ReleaseDecider-17` then decides branch entry under `ASG-ReleaseDecision-17` and `AUTH-ReleaseDecision-17`. The filled entry case identifies these decisions as `W-SafetyEvidenceDecision-17` and `W-ReleaseDecision-17`.
+**What if integration has already happened?** The team cannot go back to A. Withhold release on entering R and preserve the evidence and integration history. Work back from `D0` to check whether comparison, affected verification and fresh safety and release decisions can still fit. Count actual work and what remains on each day. Check any further board and rollback under FPF.Reference §16.9.8. Record whether the team retained, reversed or repeated integration. End R and AI support by `D0`. If closure is unresolved, withhold release and seek the authorized next slot. For later non-AI work apply FPF.Reference §16.9.5, including separate occurrence grounds and a new WorkPlan where coordination needs one.
 
-For closure or recovery, the two decision-makers use the evidence then available to decide safety-evidence acceptance and release, withhold, or next-slot disposition under the applicable assignments and authorities. Each performed later or repeated decision is a distinct dated Work occurrence with its inputs and result. Neither decision or authority relation substitutes for the other.
+**What failed?** Stop immediately on a breach of confidentiality, assignment, permission or authority. Reject a late AI action or an unsupported claim of later Work. Apply the series rule separately. Count an entered B2 trial once for a capacity failure, a supplier-pinout/integration-bundle mismatch failure or entry into R. Keep every reason. A successful recovery can save the release and still leave a failed trial.
 
-In B2, `TraceReviewer-17` accepts or rejects each AI trace suggestion used by the release branch under `ASG-TraceReview-17` and `PERM-TraceAcceptReject-17`. [The full EC-417 application, §16.9.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1695---5-build-the-repertoire-and-criteria-without-preselecting-an-architecture) records the one permission grant and the dated Work `W-TraceAcceptReject-17-01` that returns acceptance in the filled case. The separate relation `PEX-TraceAcceptReject-17-01` connects that dated Work to the permission it exercised. `EV-PEX-TraceAcceptReject-17-01` supplies evidence about this exercise.
-
-Each additional used suggestion requires its own dated decision Work and result, confirmation that the permission applies at that time, and its own Work-to-permission exercise relation.
-
-If signed evidence is missing at the `D-8` closure checkpoint, withhold release and enter recovery R. In R, preserve the performed-integration record and evidence history. Repeat the evidence comparison and affected verification when evidence arrives by `D0` while the existing evidence and reversibility guards still hold. Record whether early integration is retained, rolled back, or repeated, and the added burden. If closure remains unresolved at `D0`, the release result is withhold/next-slot and this R occurrence ends as a failed B2 trial.
-
-`ASG-TraceReview-17` and `PERM-TraceAcceptReject-17` end at `D0`; continuing safety or release relations extend neither. This trial provides no post-`D0` AI-supported continuation and asserts no later Work or recovery WorkPlan. Unresolved R may motivate separate later planning.
-
-When later non-AI recovery needs coordination, the project may create a new `A.15.2` WorkPlan; `A.15.2` does not require planning before every otherwise valid later Work. Planned or unplanned Work would still need its separate qualification/currentness, readiness, assignment, permission/authority, and `A.15.1` occurrence as applicable. These stops preserve all earlier Work and evidence history. A is only a pre-entry alternative.
-
-Acceptance observations include whether each trial respects confidentiality and authority, remains at or below the `D-8` capacity bound, preserves evidence/version correspondence, and reaches a release or recovery result by `D0`. An attempted post-`D0` AI-supported continuation, or an assertion of later Work without a separately admitted `A.15.1` dated Work occurrence, is a stop and failed trial observation.
-
-The withhold/next-slot result preserves earlier Work and may motivate later planning. Those observations may support, narrow, split, or reject the account. They do not by themselves identify the whole; `A.3.1` remains the identity owner.
-
-For this series, a release counts once as a failed trial if it has a capacity or supplier-pinout/integration-bundle mismatch failure or enters R, even if recovery later succeeds; keep all failure reasons.
-
-After two distinct failed trials, `ReleaseDecider-17`, within `AUTH-ReleaseDecision-17`, returns B2 for revision or rejects further use. That disposition retains the separate safety decision and grants no authority to revise the account. The immediate confidentiality, assignment, permission and authority stops still apply to the first breach. The existing decision covers at most three trials; a further release needs a new applicable decision.
+After two distinct failed trials the authorized response is to return B2 for revision or reject further use. Check the mandate for that decision across releases (FPF.Reference §16.9.8). It grants no authority to revise or to accept safety evidence. To revise, establish which proposed connection failed. Identifying the whole Method remains a separate question (A.3.1).
 
 #### B.1.5.CM:5.1 - Finish a Design Comparison Before a Trial Is Available
 

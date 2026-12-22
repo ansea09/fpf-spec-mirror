@@ -6,12 +6,12 @@ section_id: "A.3.3:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:11 — SoTA-Echoing"
-line_start: 13573
-line_end: 13598
+line_start: 13550
+line_end: 13575
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 | Available description | What it answers | Added effort and limit |
 | --- | --- | --- |
-| One present total | Bounds the next total between one quarter and one half of the present total. | Needs only the present total when that interval settles the question; it cannot select one exact next value under unequal retention. |
+| One present total | Bounds the next total between one quarter and one half of the present total. | Needs only the present total when that interval settles the question; it gives zero exactly at zero. For a positive total, different possible mixtures yield different next totals. |
 | The two component masses | Determines the next state and total directly. | Requires observing or otherwise establishing the composition. |
 | Two consecutive exact totals | Recovers the two masses, then predicts by the derived second-order recurrence. | Replaces a composition observation with a second timed reading; noisy readings require an error account. |
 

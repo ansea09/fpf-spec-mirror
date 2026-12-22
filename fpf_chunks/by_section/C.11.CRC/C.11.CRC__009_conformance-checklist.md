@@ -6,12 +6,12 @@ section_id: "C.11.CRC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:7 — Conformance Checklist"
-line_start: 61327
-line_end: 61340
+line_start: 61220
+line_end: 61233
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -54,5 +54,5 @@ keywords:
 8. Are evidence, uncertainty, sensitivity/robustness, transfer limits, and unsupported overreads visible?
 9. Is each derivative, sensitivity, shadow-price, functional-variation, variational-inference, or evolutionary-variation result used only for its question?
 10. Does the output remain a comparison claim returned to its named use, with `C.11` retaining any `ChoiceResult` sought under that calculus?
-11. Is the smallest reopen condition stated?
+11. What changes could reopen the comparison? What range does the conclusion cover?
 

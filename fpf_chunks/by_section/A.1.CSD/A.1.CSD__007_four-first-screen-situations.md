@@ -6,12 +6,12 @@ section_id: "A.1.CSD:5"
 section_title: "Four First-Screen Situations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__007_four-first-screen-situations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:5 — Four First-Screen Situations"
-line_start: 4472
-line_end: 4513
+line_start: 4457
+line_end: 4498
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -41,9 +41,9 @@ keywords:
 | Working situation | First action | First useful result or stop |
 | --- | --- | --- |
 | A flood-pump modernization may shift load, maintenance demand, downstream flow, and failure exposure. | To decide whether both pumps may run together, follow their discharge pipes to the shared channel. Compare their combined discharge at the proposed operating point with the channel’s capacity. If it would overflow, the engineer can rule out that setting. | Return an additional consequence claim naming the affected System and possible change when that claim changes a design constraint or monitoring condition. Finish if the current account already supports the configuration decision. If a missing relation blocks the next needed claim, stop that branch and name the exact missing relation. |
-| An on-call and platform arrangement is being reorganized. | Follow the proposed transfer of night calls to the receiving team’s roster. If its sole technician is already committed to an on-site job throughout the promised response window, keep the existing cover until someone can take those calls in time. | Keep workload, capability, service, and organization consequences separate; return the missing bearer or relation to the organization-change Method. |
-| A public appointment service is being redesigned through facilitated inquiry. | Applicants tell the design team that they reach the office by the morning bus. Compare its scheduled arrival with the proposed in-person confirmation window. If the bus arrives after the window closes, offer a later window or another way to confirm. | Return descriptive bearer claims to the facilitated inquiry; route participation, concern, and authority questions to their direct practice. |
-| A nutrient pulse in a bioreactor may change living and engineered Systems. | Trace supported feed and effluent relations separately from modal biological and operating paths, and recover actual whole/part facts. | Return the separate consequence claims and current limit; select spatial sampling, pressure observation, or effluent measurement only when their individual and combined contribution warrants the programme. |
+| An on-call and platform arrangement is being reorganized. | Follow the proposed transfer of night calls to the receiving team’s roster. Can its sole technician respond in time while committed to an on-site job? If that fails, can the existing cover still meet the obligation? Return the feasible options or the gap to the scheduling team. | Keep workload, capability, service, and organization consequences separate; return the missing bearer or relation to the organization-change Method. |
+| A public appointment service is being redesigned through facilitated inquiry. | Applicants tell the design team that they reach the office by the morning bus. Can they get from the bus to the desk and complete confirmation in the proposed window? If access, timing or capacity rules that out, seek a later window or another way to confirm. | Return descriptive bearer claims to the facilitated inquiry; route participation, concern, and authority questions to their direct practice. |
+| A nutrient pulse in a bioreactor may change living and engineered Systems. | Trace supported feed and effluent relations separately from modal biological and operating paths, and recover actual whole/part facts. | Return the separate consequence claims and current limit; choose spatial sampling, pressure observation or effluent measurement by what they contribute together to a feasible, worthwhile programme (§4.1 step 10). |
 
 The same discovery action changes all four situations. Their domain Methods, quantities, evidence rules, and decisions remain different.
 
@@ -70,7 +70,7 @@ The account keeps bacterial, biofilm, reactor, and treatment-train characteristi
 
 Its discovery residual names an observed unattached aggregate outside `BiofilmPatch-BP3`. Current evidence supports treating the observed members as a collection; whether that collection also forms a whole/System remains `unknown` because assembly, persistence, and the kind-specific A.1 facts are unsupported. The aggregate's whole identity does not alter this receiving decision in the case, so it remains an explicit unknown.
 
-If later reliance needs that identity, the relevant A.1/C.13 evidence would concern stable assembly, persistence, and behavior of the whole across observations; acquiring it still needs a worthwhile receiving contribution. Recover those facts before classifying it; only supported failure of a required A.1 component or condition warrants a negative System result.
+If later reliance needs that identity, the relevant A.1/C.13 evidence would concern stable assembly, persistence, and behavior of the whole across observations; acquiring it still needs a worthwhile receiving contribution. Establish all A.1 conditions for positive recognition. A decisive incompatibility suffices to reject that reading.
 
 The current pulse remains available while the larger pulse's consequences are modal. For the inquiry choice, suppose the domain investigation supplies these attainable contributions and full efforts, including preparation, any required trial operation, observation, and individual interpretation: spatial sampling can distinguish local exposure within 48 hours for one staff-hour; a pressure trace can qualify the transfer constraint for one hour; and an effluent observation can address downstream load for one and a half hours. Those answers could change the admissible pulse comparison. A two-hour imaging series would not discriminate the growth response in this window. These are illustrative planning premises, not biological thresholds or observed effects.
 

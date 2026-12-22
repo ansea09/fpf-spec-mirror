@@ -6,12 +6,12 @@ section_id: "C.36:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:4 — Solution"
-line_start: 87861
-line_end: 88070
+line_start: 87630
+line_end: 87839
 dependencies:
   - "A.1"
   - "A.10"
@@ -78,19 +78,19 @@ Answers may follow changing recommendations. Keep help that belongs to the pract
 
 **What comparison does this practice exclude?** *What did we learn to reproduce? → Which earlier choice made it possible? → What else did that choice settle? → Where can we vary one feature alone? → How can we obtain that comparison? → What should we now produce, select and pass on?*
 
-Borrow a way to vary one contribution. Compare accounts (A.6.3.RT.OE §4.1.1). If they presuppose different achievements, revisit the synthesis ([C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices)).
+Borrow a way to vary one contribution. Compare accounts (A.6.3.RT.OE §4.1.1). Revisit the synthesis if its explanation merges achievements practitioners can distinguish or fails to show how either can be obtained ([C.39.SMS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39sms---build-and-revise-a-methodological-synthesis-across-schools-and-practices)).
 
 A class records pitch changes in semitones. Who supplied the starting pitch? Vary it within range while keeping the steps. Then vary the tune while keeping the start. What can singers now discern (variation theory, §11)? One version per sequence of steps precludes the first contrast in that collection (C.40 §4.2). A teacher can create it by transposing.
 
-Who still needs to find the starting pitch? A teacher might sound it. Remove that cue and habit may supply the customary pitch. Remove the cue and change the intended start. What else would suffice (C.40.OD §4.9)?
+Who still needs to find the starting pitch? A teacher might sound it. Remove that cue and habit may supply the customary pitch. For a different intended start, can the singer recover it from the preceding chord and the score without the teacher’s cue? If no permitted source distinguishes the intended starts, the exercise cannot establish this ability (C.40.OD §4.9).
 
 Who noticed the difference, who devised the comparison and who could produce it? Trace the choice while open (A.15.11 §4.3). Did learners invent the move, learn it or devise it together? Show how you noticed the choice of starting pitch. Let them find another dependence before you choose examples. Revisit when access or participants change.
 
 **Which comparison next?** Link versions shown equal on one feature. If disconnected groups can differ, compare across them directly or through a reference. A disagreement settles it. Each confirmation joins two groups. Connecting $k>0$ groups takes $k−1$ such links if available. Count singletons and any added reference. Can participants make them (C.36.RP §4.6)? Matching pitch then matching rhythm establishes neither throughout. Even on one feature, approximate agreement may fail to carry.
 
-For a population comparison, weight each source by its share in the later practice when that share has grounds. Ask how much the population average would move by that reweighting alone. Compare this with what the recipients actually achieved on the same basis (C.40 §4.2.5). A group can supply most of the demonstrations and contribute little to the practices participants adopt. If one participant supplies a variation and another makes it recognizable, preserve both contributions and their connection. A division of credit may be unavailable even when the joint dependence is clear.
+For comparable population averages, weight each source by its share in the later practice when the full allocation has grounds. For partial attribution use the unassigned term in C.40 §4.2.5. Ask how much the population average would move by that reweighting alone. Compare this with what the recipients actually achieved on the same basis (C.40 §4.2.5). A group can supply most of the demonstrations and contribute little to the practices participants adopt. If one participant supplies a variation and another makes it recognizable, preserve both contributions and their connection. A division of credit may be unavailable even when the joint dependence is clear.
 
-**At which scale did the balance shift?** For a characteristic averaged over individuals, put each predecessor in one group. Give each group its share of contributions to the next generation, keeping the old proportions within that group. Then use the actual contribution shares of its members. The two changes of the mean add up to the reweighting in C.40 §4.2.5. A variant can gain weight within each contributing group and lose overall if the groups where it was common contribute less. Before intervening, investigate what changed at each scale. For an ability that belongs to a working combination, compare the combinations themselves.
+**At which scale did the balance shift?** With fully allocated contributions and a characteristic averaged over individuals, put each predecessor in one group. Give each group its share of contributions to the next generation, keeping the old proportions within that group. Then use the actual contribution shares of its members. The two changes of the mean add up to the reweighting in C.40 §4.2.5. A variant can gain weight within each contributing group and lose overall if the groups where it was common contribute less. Before intervening, investigate what changed at each scale. For an ability that belongs to a working combination, compare the combinations themselves.
 
 **How can a joint practice survive a change of participants?** *What do we want to keep doing together? What makes our actions fit? Which parts do people acquire together, which separately? Who can now work with whom? What could go wrong when they combine what they learned? How could they recognize and correct the mismatch in time? What will the next participants inherit from that change?*
 
@@ -110,7 +110,7 @@ Can newcomers learn, signal and renew the convention in time (C.36.RP §4.6)? Fo
 
 Suppose an ensemble admits only rotations of the rhythm in C.36.RP §5.2. Every rotation also fits “any three onsets in eight pulses”. No number of accepted rotations separates the rules. Allow one onset to move independently. In the rotation `0,2,5` move 5 to 4. Clap both. The cyclic gaps change from `2,3,3` to `2,2,4`. Rotation preserves the gaps up to cyclic shift.
 
-Which rule do players use? Give each the same changed phrase with its onsets marked. Ask whether to admit it and why. Only the broader rule admits it. To test whether players can hear the change, compare performances without the marks. To infer a change in criteria, establish the earlier choice on comparable grounds. To teach the distinction, keep the rejected phrase and let learners invent another test.
+Which rule do players use? Give each the same changed phrase with its onsets marked. Ask whether to admit it and why. Of the two proposed rules, only the broader one admits it. A third rule requiring three onsets with no adjacent pair also admits it. Try `0,2,3` to separate those two. To test whether players can hear the change, compare performances without the marks. To infer a change in criteria, establish the earlier choice on comparable grounds. To teach the distinction, keep a phrase one rule accepts and another rejects and let learners invent another test.
 
 **How widespread is the practice?** Specify who counts as a user and when. Count plays as events. Count distinct recipients for reach and distinct users for uptake. Date both use and confirmation. For a sample justify representation and report uncertainty relevant to the decision. Growth alone may raise the count without raising the proportion. Compare opportunity and use among continuing members.
 
@@ -157,7 +157,7 @@ A stylistic similarity alone does not establish that an audience recognizes or l
 
 Who would do what differently? Could access or presentation change what participants try? Which relation could you alter? Why might someone still decline?
 
-**Which examples should we pass on?** A review explains when to seek new sources (C.39.SMS §5.1). Will the next author explain that choice?
+**Which examples should we pass on?** A reviewer explains when to seek new sources. A reader can follow such a choice in C.39.SMS §5.1. Will the next author explain that choice?
 
 Each author gets one randomly assigned example and reviews new material. With probability `x` the example explains the choice. Authors explain it with probability `a` after such an example and `b` otherwise. The overall probability is `xa + (1−x)b`. At fixed rates, changing `x` to `x′` changes it by `(x′−x)(a−b)`. Increasing `x` raises that probability exactly when `a > b`.
 
@@ -167,9 +167,9 @@ Each author gets one randomly assigned example and reviews new material. With pr
 
 Authors may explain the choice while a specialist does the searching. To study independent action, vary whether new sources are needed. With comparable access, observe before prompting who decides to seek them and who does it. Estimate the two rates again for that outcome (E.23.CDI §4.2.2).
 
-For explanations, draw each next example uniformly from the new reviews. While the original rates suffice (A.3.3), each step multiplies the difference between two expected shares by `a−b`. For `|a−b| < 1` the initial effect fades even if the practice stays common. Can examples change what authors learn to ask (C.40.OD §4.9)? Compare responses to one question and across the questions they choose.
+For explanations, draw each next example uniformly from the new reviews. If the same conditional rates hold at each step (A.3.3), each step multiplies the difference between two expected shares by `a−b`. For `|a−b| < 1` the initial effect fades even if the practice stays common. Can examples change what authors learn to ask (C.40.OD §4.9)? Compare responses to one question and across the questions they choose.
 
-No mix exceeds the better rate. In evolutionary search with one parent per offspring compare the frequencies of a trait among offspring of parents with and without it. Observe them before selection (C.40 §4.2.5). To exceed the bound change a rate, perhaps through the variation operator or how authors learn.
+At fixed rates no mixture raises the expected share above `max(a,b)`. An observed class can exceed it. In evolutionary search with one parent per offspring compare the frequencies of a trait among offspring of parents with and without it. Observe them before selection (C.40 §4.2.5). To raise the expected share above this bound, change a rate, perhaps through the variation operator or how authors learn.
 
 Compare work and repertoires with and without the change. Who can sustain it, at what cost? Distinguish shared conditions from collaboration (§4). A coordinator choosing partners can deprive participants of chances to learn how. Let successors try with grounds and feedback.
 
@@ -216,7 +216,7 @@ When the card is used in a project, `ProjectWorkOccurrenceRef` identifies the co
 
 A proposal omits Work and attribution fields. `PerformedInterventionWorkRef` names admitted Work (§1.4). For precise attribution, `PerformedInterventionWorkAttributionRefs` and the assignment fields refer to the same obtaining A.13 assignment. A local system-role kind and a classification judgment remain separately optional. Assignment establishes no classification, Work, capability, functioning, authority or responsibility.
 
-**Responsibility and change.** A positive responsibility claim needs an admitted domain predicate through `TargetedRelation` or `EffectClaimOrRelationRefs`. Otherwise return A.6.RCD's `missing-governor`. `ActualTransformationRefs` may cite only changes independently identified under A.3.4.
+**Responsibility and change.** A positive responsibility claim needs an admitted domain predicate through `TargetedRelation` or `EffectClaimOrRelationRefs`. Use A.6.RCD’s `missing-governor` only if there is no applicable predicate. If a required fact is unknown, leave the claim open. `ActualTransformationRefs` may cite only changes independently identified under A.3.4.
 
 **Flow representation.** `TransformationFlowStructureRef` may cite an E.18 transformation-flow structure selected under A.22. Membership or adjacency in that structure proves neither actual change nor a Work-to-change link.
 

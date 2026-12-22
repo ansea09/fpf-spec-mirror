@@ -6,12 +6,12 @@ section_id: "A.16.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:4 — Solution"
-line_start: 36851
-line_end: 36977
+line_start: 36798
+line_end: 36924
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -51,7 +51,7 @@ Start with the later question. Which edition supplied the claim? Where did the g
 
 #### A.16.0:4.0a - Identify the account and its expression
 
-1. **Apply the history threshold.** Keep the local A.16 publication content when it answers the receiving question. Use the fuller account only when branch, loss, lineage or the history of responsibility changes what the recipient can establish.
+1. **Apply the history threshold.** Keep the local A.16 publication content when it answers the receiving question. Use the fuller account when a shorter account would hide a change of branch, rule, lineage or responsibility or lose evidence that matters to the recipient.
 2. **Identify the account's subject.** For a source-centred history, name the source episteme as EntityOfConcern and state the relevant edition and relation claims in the account's ClaimGraph. For a relation-centred account, identify the independently obtaining relation it concerns. A negative or unresolved lineage claim remains about an independently identified source or other subject; it creates no relation occurrence.
 3. **Recover the relevant history claims.** Distinguish the source editions, position claims, actual lineage, moves, losses and next use needed here. Use their direct rules below. Distinguish an unknown link from a no-successor result supported by an applicable negative criterion or complete closure basis. Neither result establishes continuity.
 4. **Choose an adequate expression.** The `LanguageStateMoveTrajectory` form can express that account. Under E.24.PUB, publication form is a relation-defined participant meaning over an independently identified entity; using the form admits no subtype or second account individual. Recover its expression relation, carrier and any availability occurrence only when the receiving claim needs those distinctions.
@@ -91,7 +91,7 @@ Reuse a local `A.16` note or an existing version history when it already answers
 
 Use the `LanguageStateMoveTrajectory` account form when at least one of the following changes the receiving use:
 
-- derivation, supersession, fork, merge, or retirement structure;
+- derivation, supersession, forks, merges, retirement or a change of the applicable pattern or rule,
 - multi-step loss notes or reopen conditions that would be hidden by a compressed move note;
 - a question about who held responsibility that depends on the sequence of earlier moves or editions;
 - bridge or viewpoint entry that depends on upstream route, loss, or lineage structure.
@@ -105,7 +105,7 @@ The `LanguageStateMoveTrajectory` account form records the `A.16` move family: `
 
 Not every account uses every move. Forward movement, retreat, reframing, and explicit retirement belong to one family defined in `A.16` when that history is worth publishing.
 
-`A.16` defines the detailed move guards. `A.16.0` records the moves and their satisfied guards; it does not replace them.
+For each move, show how the evidence meets the applicable conditions in `A.16`. Record what happened even where a condition failed or remains open. Withhold reliance on the move in either case.
 
 #### A.16.0:4.5 - Seam publication and face discipline
 A trajectory account may refer to seam publication forms that remain upstream of endpoint admission. Examples include:
@@ -167,5 +167,5 @@ A trajectory may later cross a viewpoint or context boundary. When that happens:
 - viewpoint reuse remains with `E.17.1`;
 - endpoint-local semantics remain in the rules defined or tested by the named endpoint patterns; publication availability remains a separate `E.24.PUB` relation.
 
-`A.16.0` only makes those entry points explicit. It establishes no current reliance, authorization, or receiving use. When those questions are live, apply triggered `A.10` or `B.3` for reliance, the pattern that directly constrains the receiving action for authorization, and evidence of the receiving Work or publication for occurrence. No bundled record is required when those questions are not live.
+`A.16.0` only makes those entry points explicit. It establishes no current reliance, authorization, or receiving use. When those questions are live, apply `A.10` for evidence reliance and `B.3` for any assurance claim, the pattern that directly constrains the receiving action for authorization, and evidence of the receiving Work or publication for occurrence. No bundled record is required when those questions are not live.
 

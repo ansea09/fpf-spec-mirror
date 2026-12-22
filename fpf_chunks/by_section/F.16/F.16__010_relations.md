@@ -6,12 +6,12 @@ section_id: "F.16:9"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__010_relations.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:9 — Relations"
-line_start: 138114
-line_end: 138126
+line_start: 137841
+line_end: 137853
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,11 +53,11 @@ keywords:
 **Builds on:**
 
 - Use **F.1** for the exact source cut and **F.0.1** and **F.17** for each local claim or durable address needed by the case.
-- Use **F.7** only for a readable comparison surface and **F.9** only for relations that obtain between exact local meanings, together with the separate bounded-use claim.
+- Use **F.7** to aid comparison and **F.9** to test the proposed correspondence. Explain separately what use the result warrants.
 - Use **E.10.D1** to replace vague *context* wording with the source, scheme, scope, model use, working situation, comparison basis, or other value that changes the case.
 - Use **F.10** for status claims and their windows. Use each direct subject rule for the worked checks; add **F.15** only for the example's finite naming slice.
 
-**Coordinates with:** A.2 with C.3 for a local system-role kind, A.2.1 for an assignment, F.4 only for a separately needed kind description, and F.6 only for precise performed-Work attribution; A.10 for evidence use; B.3 only when an actual named assurance claim is current; and the direct Part C pattern for every illustrated subject and relation.
+**Coordinates with:** A.2 with C.3 for a local system-role kind, A.2.1 for an assignment, F.4 only for a separately needed kind description, and F.6 only for precise performed-Work attribution; A.10 for evidence use; B.3 only when an actual named assurance claim is current; and the applicable subject patterns.
 
-**Constrains:** A cross-domain example may use this canvas or a faithful reduction. It names claim and gain first, actual values and relations next, and optional aids last. It never treats a lexical cell, table row, page layout, or generic Bridge as proof.
+**Constrains:** Preserve the question, grounds, actual subjects and gain in a shorter account. When an independent choice matters, keep it open for the reader’s attempt.
 

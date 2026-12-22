@@ -6,12 +6,12 @@ section_id: "G.11:4"
 section_title: "Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__006_solution-rscr-driven-refresh-as-a-p2w-scoped-orchestration-kit.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:4 — Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
-line_start: 146846
-line_end: 147134
+line_start: 146577
+line_end: 146865
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -71,7 +71,7 @@ GCoreLinkageManifest := ⟨
   CorePinsRequired := {
     RSCRTriggerKindId,
     RSCRTriggerAliasId?,
-    scope: PathSliceId[] | PatternScopeId,
+    scope: PathSliceId[] | PatternScopeId, // per trigger; carry both forms on separate triggers where needed
     payloadPins{…},
 
     RefreshPlanId?,
@@ -96,7 +96,7 @@ Expand the profiles, sets and pin sets in the manifest under the `G.Core` expans
 Use the following artifacts for refresh planning and reporting. `RefreshPlanId` is required on a plan and `RefreshReportId` on a report. The linkage manifest applies to the triggers and actions that occur; retaining applicable support creates no trigger, plan or report merely to fill their pins.
 
 1. **`RefreshQueue` (conceptual queue).**
-   A queue of refresh candidates keyed by affected scope (`PathSliceId` refs preferred where graph-expressed; `PatternScopeId` permitted). One candidate may cover several dependent slices.
+   Key candidates by the actual dependencies (§4.3.2). One can cover several paths, uses outside the graph, or both.
    Ordering, prioritization and batching use declared policies; every queue item carries canonical trigger kind ids.
 
 2. **`RefreshPlan@Context` (one `U.WorkPlan`).**
@@ -104,7 +104,7 @@ Use the following artifacts for refresh planning and reporting. `RefreshPlanId` 
 
    * `RefreshPlanId` (UTS-published id; editioned)
    * `EntityOfConcernRef` and `ReferencePlane` pins (by ref; no implicit widening)
-   * `TargetScope := PathSliceId[] | PatternScopeId[]`
+   * `TargetScope := (PathSliceId | PatternScopeId)[]`
    * `PlannedTriggers := RSCRTrigger[]` (canonical trigger kind ids, scope, and payload pins)
    * `PlannedActions := RefreshAction[]` (each action delegates to a subject pattern)
    * `RequiredPins`: exact affected source and result editions, policy pins and scope for replayability; UTS pins for public identities used; graph Path pins when the selected scope is graph-expressed or an independently applicable receiving contract requires them.
@@ -167,7 +167,7 @@ Consume RSCR triggers from:
 * freshness and decay events (`B.3.4`),
 * evidence, bridge, policy, edition, relied-on base-definition, named-substrate-edition, or derivation-applicability edits (from the respective subject patterns' publication faces, forms, or units).
 
-Normalize each ingested signal into an `RSCRTrigger` with its canonical id, scope and payload pins; retain an alias label when used.
+Identify the changes behind each signal. Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
 
 **4.3.2 Scope closure over the actual dependencies.**
 Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
@@ -182,9 +182,9 @@ Repeated citations to one basis do not make it independent support. G.6 provides
 
 Graph reachability alone establishes no dependence. Keep an unresolved branch explicit and continue independently resolved branches.
 
-For a nongraph result, name the exact source, receiving result/use and dependency under `PatternScopeId`. Use `PathSliceId` when the scope is graph-expressed or independently required by the receiving contract.
+For a nongraph use, identify the source, receiving use and dependency under `PatternScopeId`. Supply `PathSliceId` where graph-expressed or independently required. When a result combines both, keep both contributions in scope.
 
-This closure states which conclusions need reconsideration; it neither performs their subject judgement nor commits every affected use to a rerun.
+Reconsider the dependent conclusions. Some may still hold. If a required check can run only on a larger unit, justify that execution scope separately and evaluate any new evidence before reusing the conclusions it affects.
 
 Apply the subject rules with available evidence. An affected branch may retain the same supported conclusion, acquire a narrower use, need refresh or require suspension; an independent result remains reusable on its own qualified basis.
 
@@ -249,7 +249,7 @@ Discipline-specific refresh strategies and generator-specific wiring use `GPatte
 
 * `RSCRTriggerKindId[]` (canonical ids recorded on triggers)
 * `RSCRTriggerAliasId?` (e.g., `G.11:T0…T7` as labels only)
-* `scope: PathSliceId[] | PatternScopeId`
+* `scope: PathSliceId[] | PatternScopeId` per trigger. Combine them in `TargetScope` where both apply.
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent, RSCRTriggerKindId.CrossingBundleEdit, RSCRTriggerKindId.PenaltyPolicyEdit, RSCRTriggerKindId.EvidenceSurfaceEdit}`
 
@@ -271,7 +271,7 @@ Discipline-specific refresh strategies and generator-specific wiring use `GPatte
 
 * The receiving claim/use and the changed premise or applicable review condition, with source references where published.
 * `FreshnessWindowDeclRef?`, `DecayPolicyIdRef?` or `EpistemicDebtBudgetRef?` only when the adopted window, deterioration model or planning measure is used. Their source supplies the meaning; no default expiry or debt budget is required.
-* The affected dependent claims and uses, expressed as `PatternScopeId` for nongraph scope or `PathSliceId[]` for graph scope. Retain graph pins when an independently applicable profile requires them; carrier age alone does not select every use of that carrier.
+* Scope under §4.3.2, retaining every required path and any nongraph dependencies. Carrier age alone leaves the affected uses open.
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.FreshnessOrDecayEvent, RSCRTriggerKindId.EvidenceSurfaceEdit, RSCRTriggerKindId.BaselineBindingEdit}`
 

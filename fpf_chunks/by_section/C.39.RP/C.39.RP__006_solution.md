@@ -6,12 +6,12 @@ section_id: "C.39.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:4 — Solution"
-line_start: 92608
-line_end: 92648
+line_start: 92389
+line_end: 92429
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -32,7 +32,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
 #### C.39.RP:4.1 - Pattern-Use Unfolding
 
-1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. State what would make an entry relevant.
+1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. Work back from the decision. Which contributions are needed together and which can replace one another? Follow each route to the methods and other means that could supply them. This gives a test for relevance. Mark a missing method as a gap.
 2. **Search the contributing source lines.** Search the problem-owning practice for Methods, accounts, variants, evidence, and current operating constraints. When constructing, adapting or reusing ways of working is unresolved, include primary Method Engineering sources for the relevant construction and source-organization contribution. A sufficient domain repertoire needs no additional literature pass solely because its subject is a Method.
 
    Record source editions or dates and the claim-bearing passages or artifacts used.
@@ -43,7 +43,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
    Use a broader `G.2` SoTA pack only when the use needs refreshable multi-source synthesis rather than a small question-relative source set.
 7. **Expose missing positions.** List absent alternatives, unknown editions, unsupported ancestry, missing evidence, unresolved family status, and contributions whose source meaning cannot yet be recovered. Say which next use each gap blocks or merely weakens.
-8. **Return the bounded repertoire.** Make the subjects, source contributions, relations, applicable conditions and any gaps available for the named use. Reuse an adequate existing account; publish a separate record when later receivers need one. For a choice among the named entries, their relevant differences and status may suffice. For a complete repertoire, recover its membership rule and establish that every eligible way is included at the granularity the recipient ordered. For an exclusion, establish that the item falls outside the membership rule. Grounds for preferring one eligible way to another support a recommendation and leave both in a complete list. A record of the ways found can serve a bounded review while completeness remains open.
+8. **Return the bounded repertoire.** Make the subjects, source contributions, relations, applicable conditions and any gaps available for the named use. Reuse an adequate existing account; publish a separate record when later receivers need one. For a choice among the named entries, their relevant differences and status may suffice. For completeness, state the membership rule and which variants count separately. Reconcile the entries with an independent exhaustive source or show that the routes cover all permitted choices and account for each. For an exclusion, establish that the item falls outside the membership rule. Grounds for preferring one eligible way to another support a recommendation and leave both in a complete list. A record of the ways found can serve a bounded review while completeness remains open.
 
 #### C.39.RP:4.2 - Record the Result
 

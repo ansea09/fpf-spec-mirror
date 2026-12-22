@@ -6,12 +6,12 @@ section_id: "A.6.B:5"
 section_title: "Quadrant specifications"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__007_quadrant-specifications.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:5 — Quadrant specifications"
-line_start: 16335
-line_end: 16460
+line_start: 16312
+line_end: 16437
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -100,7 +100,7 @@ EntityOfConcern need not itself be a description and may be Work.
 
 #### A.6.B:5.2 — Quadrant A: Admissibility & Gates
 
-**Intent.** Specify when a named action or application is admissible under its governing rule: for example, runtime entry predicates, validity gates, and applicability checks that require context or execution environment. An `A-*` predicate may consume a separately established result as one input, but it does not create or settle that result. If the sentence uses permission wording, choose its job with the branch in §8.4.1.
+**Intent.** Specify when a named action or application is admissible under its governing rule: for example, runtime entry predicates, validity gates, and applicability checks that require context or execution environment. An `A-*` predicate may consume a separately established result as one input, but it does not create or settle that result. If the sentence uses permission wording, choose its job with the branch in §4.5.
 
 **Applicability and admissibility.** Signature `Applicability` scopes intended use and bounded context; a mechanism's runtime entry predicates belong in `U.Mechanism.AdmissibilityConditions` as `A-*`. If prose says “clients must satisfy the applicability”, first recover whether it means the declared scope or an entry condition. State the generic `D-*` prescription, or the independently instituted individual duty, separately and reference the condition it requires. Classify that condition as `A-*` only when it is an entry predicate.
 
@@ -125,7 +125,7 @@ Keep that predicate distinct from the episteme carrying the claim.
 
 #### A.6.B:5.3 — Quadrant D: Deontics & Commitments
 
-**Intent.** State one atomic deontic claim. A generic prescription states what one policy or other normative episteme requires; it does not create an individual duty bearer or commitment occurrence. A claim that one actual System or separately governed party has that duty instead cites one separately obtaining A.2.8 `U.Commitment`. When a sentence sounds permissive, use §8.4.1; only its **Grant or norm** row enters D. Writing the `D-*` sentence alone neither institutes a relation nor establishes compliance.
+**Intent.** State one atomic deontic claim. A generic prescription states what one policy or other normative episteme requires; it does not create an individual duty bearer or commitment occurrence. A claim that one actual System or separately governed party has that duty instead cites one separately obtaining A.2.8 `U.Commitment`. When a sentence sounds permissive, use §4.5; only its **Grant or norm** row enters D. Writing the `D-*` sentence alone neither institutes a relation nor establishes compliance.
 
 **Adjudication.** For a generic prescription, inspect the normative source, its applicable rule content, scope, and current edition. For an individual duty, apply A.2.8 to the separately obtaining commitment and its actual basis. The wording alone establishes neither obtaining nor compliance.
 
@@ -133,12 +133,12 @@ Keep that predicate distinct from the episteme carrying the claim.
 
 An individual-duty D claim names the actual bearer and `U.Commitment`; a system-role kind or assignment may be a rule ground but is neither bearer nor duty.
 
-A responsibility claim uses an admitted domain responsibility predicate and its actual participants, or returns its missing governor. A permissive-looking word does not by itself select D; use §8.4.1 for the grant route.
+A responsibility claim uses an admitted domain responsibility predicate and its actual participants, or returns its missing governor. A permissive-looking word does not by itself select D; use §4.5 for the grounds of a permission.
 
 Examples:
 
-* Generic: “`APIEntryPolicy-v4` requires covered clients to satisfy `A-…`.” No individual commitment is asserted.
-* Individual: “Actual bearer `ClientIntegrator-A` has commitment `COM-17` to satisfy `A-…`.”
+* Generic: “`APIEntryPolicy-v4` requires covered clients to include `X` in every request (`A-…`).” No individual commitment is asserted.
+* Individual: “Actual bearer `ClientIntegrator-A` has commitment `COM-17` to include `X` in every request (`A-…`).”
 
 **Canonical assertion (recommended; lintable).** Use a `CommitmentAssertion` only when an individual-duty claim must be reused or audited. It concerns one separately obtaining `U.Commitment` and makes explicit:
 
@@ -161,7 +161,7 @@ The assertion states and supports a claim about the relation. Fields, publicatio
 * A `D-*` statement **MUST NOT** give a referenced `L-*` or `A-*` predicate a different meaning. It **MUST** reference that predicate by ID or canonical location when its meaning depends on it; a faithful explanation may accompany the reference.
 * A `D-*` statement **MUST NOT** represent a duty, commitment, or grant as a law or assert that writing the claim alone makes it obtain.
 
-**A.7 EntityOfConcern binding.** A generic `D-*` claim episteme concerns the normative rule content it states. An individual `D-*` claim concerns the duty, commitment, or grant named by its content and does not substitute for that object. When permission wording is live, the branch in §8.4.1 names the subject pattern and the obtaining or non-obtaining test.
+**A.7 EntityOfConcern binding.** A generic `D-*` claim episteme concerns the normative rule content it states. An individual `D-*` claim concerns the duty, commitment, or permission named by its content and does not substitute for that object. When permission wording is live, the branch in §4.5 names the subject pattern and the obtaining or non-obtaining test.
 
 **Required references.**
 
@@ -180,7 +180,7 @@ The assertion states and supports a claim about the relation. Fields, publicatio
 2. the participants, work or evaluation occurrence, scope/window, comparison frame, and other conditions required by that predicate; and
 3. the evidence or source-use relation when the receiving use needs that support; identify the supporting carrier only when carrier identity matters to that use. A carrier may support the claim but does not create the work, effect, or finding.
 
-When permission wording is current, use the branch in §8.4.1 for the occurrence or finding, its failure test, predicate, and subject-pattern locator; do not repeat that subject-question catalogue here.
+When permission wording is current, use the branch in §4.5 for the occurrence or finding, its failure test, predicate, and subject-pattern locator; do not repeat that subject-question catalogue here.
 
 **Prohibitions.**
 

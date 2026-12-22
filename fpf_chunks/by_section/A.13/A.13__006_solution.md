@@ -6,12 +6,12 @@ section_id: "A.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:4 — Solution"
-line_start: 30813
-line_end: 30886
+line_start: 30787
+line_end: 30860
 dependencies:
   - "A.10"
   - "A.12"
@@ -96,7 +96,7 @@ For a task-family comparison described as low-human-overlap, use C.22:5.2.1 to s
 
 #### A.13:4.4 - The Agency Grade (Didactic Layer)
 
-Engineers and managers can use the **Agency Grade** as a **non-normative, didactic** summary of a profile. The scale runs from 0 to 4; an assurance use that consumes agency characteristics needs their supported values, not this summary.
+Engineers and managers can use the **Agency Grade** as a **non-normative, didactic** summary of a profile. The five sketches can overlap. For an actual label use a local rule that distinguishes the grades being assigned. For assurance use the supported characteristic values.
 
 | Grade | Label | Illustrative agency-characteristic profile | Archetypal Example |
 | :--- | :--- | :--- | :--- |

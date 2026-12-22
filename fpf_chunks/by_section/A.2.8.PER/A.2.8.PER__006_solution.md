@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:4 — Solution"
-line_start: 9369
-line_end: 9577
+line_start: 9348
+line_end: 9556
 dependencies:
   - "A.10"
   - "A.13"
@@ -43,9 +43,9 @@ Use the object warranted by the current claim:
 - `GrantedPermissionRelation@Context` is an enduring strong permission instituted by the act or combination of acts an exact policy requires. An entitlement conferred directly by a standing rule can be established from that rule and the case facts without a claim about a separate grant.
 - `PermissionExerciseRelation@Context` connects actual dated work to one obtaining grant occurrence when action and beneficiary eligibility match.
 - `NonViolationFinding@Context` is a frame-relative episteme about actual work that instantiates no applicable prohibition in the checked frame.
-- `PermissionNormConflictFinding@Context` is an episteme exposing an incompatible current grant and prohibition or commitment over matching content, scope, and window.
+- `PermissionNormConflictFinding@Context` is an episteme exposing an incompatible current grant and prohibition or commitment on the part of the action, scope and window where their effects conflict.
 
-For an entitlement conferred directly by a standing rule, establish the applicable rule and the case facts. If the question concerns exercise, check who acted and whether the actual action met its conditions. When another applicable norm gives an incompatible answer, apply the governing precedence rule or an authorized resolution. Where neither settles the conflict, the answer for that use remains open. The grant-specific declarations below concern a permission instituted by an act. A finding of non-prohibition does not institute a grant. A grant alone leaves its exercise open. To establish a violation, identify the norm the action breached.
+For an entitlement conferred directly by a standing rule, establish the applicable rule and the case facts. Check each required entitlement. For actual conduct, establish who did what and whether it met the terms. When another applicable norm gives an incompatible answer, apply the governing precedence rule or the authorized decision or combination it requires. A settlement can forbid the action. Where neither settles the conflict, the answer for that use remains open. The grant-specific declarations below concern a permission instituted by an act. A finding of non-prohibition does not institute a grant. A grant alone leaves its exercise open. To establish a violation, identify the norm the action breached.
 
 #### A.2.8.PER:4.2 - Use the closed beneficiary reference family
 
@@ -97,7 +97,7 @@ NonViolationFinding@Context <: U.Episteme
   evaluationWorkRef?: WorkRef             # when the account asserts this dated evaluation Work
 ```
 
-`nonProhibited` and `nonViolating` are admissible only when the named frame is current and explicitly sufficiently complete for the intended use. Otherwise the finding is `unresolved`. Neither finding institutes permission or proves absence outside its frame.
+For `nonProhibited`, establish that no applicable prohibition bars this use. For `nonViolating`, establish that the Work breached none. Each needs a frame that is current and sufficiently complete for the stated purpose. If coverage is uncertain, the absence finding is `unresolved`. A controlling prohibition can still settle the action. Report an established prohibition or breach under the governing norm. Neither absence finding grants permission.
 
 Every `ClaimAddress` in this pattern means the reusable `C.2.1 ClaimAddress`: an exact episteme-edition reference plus an intrinsic claim identity declared by that edition's ClaimGraph. A heading, row number, file location, or printed token is insufficient.
 
@@ -221,7 +221,7 @@ Create the finding only when the grant and current prohibition or commitment con
 
 An unresolved finding may omit `governingPrecedencePolicyRef` when no governing precedence policy has been identified. Keep the disposition unresolved and retain the missing input and what would reopen the question. A settled finding identifies the governing policy and the applicable rule or independently grounded decision result. For a proposed action, `blockedWorkOrRelianceRef` identifies the action or its WorkPlan under the applicable subject rule; it does not designate a future Work occurrence.
 
-Resolve the conflict through exactly one of two branches:
+For a conflict involving a grant, distinguish two ways to settle it.
 
 1. **The current policy already decides.** `applicablePrecedenceRuleAddress` cites the policy claim whose stated conditions match this beneficiary, action, scope, and window. Set `settledByApplicableRule` only when that rule itself selects which claim governs the blocked use.
 2. **A decision is required.** Recover the decision or combination that the policy empowers to settle this conflict. Establish the deciding participants, their actual decision Work, and the capacities and mandates needed for each contribution. One authorised body may make one decision. Where distinct approvals are jointly required, establish each and their combination on the disputed use. The grounded result of the required Work must select the grant or the conflicting norm for the stated scope and window.

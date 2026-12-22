@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.4.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
-line_start: 107701
-line_end: 107767
+line_start: 107483
+line_end: 107549
 dependencies:
   - "E.3"
   - "E.5"
@@ -56,7 +56,7 @@ In mechanical inspection, the gauge reads 20.01 mm on an identified shaft. For t
 
 In archival description, the receiving question might be which date the accession register gives for a photograph. A verified link from the photograph's identifier to its register entry and a legible entry giving the date settle that question. Dating the exposure itself requires grounds for interpreting the entry as a reliable record of the exposure date. An accession date can be entirely correct and still answer a different question. These two disciplines support the same conditional principle. Whether either team saves time by reusing checks is a further empirical question.
 
-A reader who can follow the inspection example may still need help recognizing which archival date matters. Explain the receiving criterion in the archivist's vocabulary. The distinction between what the record establishes and what the next decision requires survives that change of wording.
+**Bias-Annotation for this recommendation.** Evidence receives emphasis because the decision concerns what carries over. The diameter can be settled while release authority and the cost of reusing the check remain open. Trace the physical assembly or the record and its subject. Someone familiar with inspection may still need the archivist’s distinction between accession and exposure.
 
 ### E.5.4:6 - Conformance Checklist
 

@@ -6,12 +6,12 @@ section_id: "A.1.STM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:4 — Solution"
-line_start: 4697
-line_end: 4855
+line_start: 4682
+line_end: 4840
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -174,7 +174,7 @@ When the connected account changes a provision decision, carry the result to the
 
 Keep other project inquiries connected through their shared subjects and assumptions. A choice of creation Method affects capability and resource needs; an operational proposal can expose a capacity limit; a strategic change can reopen which result is worth obtaining. These inquiries do not all have the same purpose or one mandatory ordering. Carry a changed answer to the other inquiry only when it changes a premise used there. The result is one mutually intelligible account, not identical documents or one person deciding every question.
 
-For the decision now being made, stop when the necessary answers and their relevant joint conditions are supported, or when the unresolved condition and its consequence are explicit. Make the resulting reasoning available in the project's ordinary prose, drawing or table: what changed in the proposal, why, and what each affected participant, including yourself, needs to do next. When working on one creator-to-result connection, show how it reaches the common SoI; extend the inquiry only as far as the current decision needs. Preserve accepted local results whose grounds still hold. Continued project reasoning, later operation and further development can open new questions without making every completed local result unfinished.
+For the present decision, stop when the answers and their joint conditions warrant it. Where a dependency remains unresolved, stop only the claim that needs it and explain the consequence. Make the resulting reasoning available in the project's ordinary prose, drawing or table: what changed in the proposal, why, and what each affected participant, including yourself, needs to do next. When working on one creator-to-result connection, show how it reaches the common SoI; extend the inquiry only as far as the current decision needs. Preserve accepted local results whose grounds still hold. Continued project reasoning, later operation and further development can open new questions without making every completed local result unfinished.
 
 #### A.1.STM:4.4 - Locate the first unsupported dependency
 
@@ -185,10 +185,10 @@ Use this narrower mode when the shared SoI and intended-use basis is already suf
 2. **Place supported answers and the current scope.** Keep the answers already available, their grounds and the conditions for using them together. Distinguish a prospective hypothesis from a fact and make an important unknown or disagreement visible. An ordinary explanation or existing project note is enough. Use the conditional network branch in section 3 only when that stronger claim is needed; the network is not project Work.
 
    **If the receiving question is whether a local case can be closed,** identify the exact subject or claim, the references and facts on which the answer depends, and the rule that determines closure. Apply any requirement in that rule for evidence from use. The resulting answer may settle the entire commission. When the question also concerns a subsequent use, explain what the closure establishes for it. Use evidence of the actual operation for a question about what happened, and establish the conditions still needed for a proposed use. A.15.6 supplies any technical reference form this inquiry needs. A design inquiry can end with a supported proposal or a next inquiry.
-3. **Find the first unsupported dependency.** Work backward from the answer needed now to the missing, stale, disputed or unsupported answer that prevents the next justified move. *First* means first on that logical dependency, not earliest in the calendar.
+3. **Find the first unsupported dependency.** Work backward from the answer needed now to the missing, stale, disputed or unsupported answer that prevents the next justified move. *First* refers to that dependency. Other branches may need their own inquiry.
 4. **Use the subject pattern.** Obtain the missing answer through the Method whose `Use this when` fits the question. Retain the answer with its conditions, or the named stop.
 5. **Return what the next use needs.** Reconsider the affected combination using the returned answer. Individual answers can suffice. Select an E.18.NET network only with its independently identified members, obtaining relations, constraints, use frame and complete endpoint bindings. Select another A.22 structure only when one named use needs their organization and all four identity discriminators pass. Otherwise retain the direct plurality or Plain provisional map.
-6. **Follow the consequence and revise.** For a proposal, test whether the answers could be used together under their stated assumptions. As work and use occur, follow the actual Work, production, identity, change and participation claims through their subject patterns, including each relevant builder branch. Bind evidence to the claim it supports. A missing direct link blocks the claim that needs it; preserve independent results and reopen the smallest affected earlier answer.
+6. **Follow the consequence and revise.** For a proposal, test whether the answers could be used together under their stated assumptions. As work and use occur, follow the actual Work, production, identity, change and participation claims through their subject patterns, including each relevant builder branch. Bind evidence to the claim it supports. From a missing or changed premise follow every conclusion that depends on it. Keep those with independent support. Return to the smallest earlier answer that needs revision.
 
 Four orders remain separate throughout: the order used to teach the map; the logical dependency read backward; planned or actual Work order; and the subject relations that obtain. One ordering establishes none of the others.
 

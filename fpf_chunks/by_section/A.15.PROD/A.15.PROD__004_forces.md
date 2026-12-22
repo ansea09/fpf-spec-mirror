@@ -6,12 +6,12 @@ section_id: "A.15.PROD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:3 — Forces"
-line_start: 36019
-line_end: 36031
+line_start: 35966
+line_end: 35978
 dependencies:
   - "A.1"
   - "A.10"
@@ -41,7 +41,7 @@ keywords:
 | --- | --- |
 | Familiar production language vs claim identity | One sentence often carries work participation, entity inception, completion, and later acceptance at once. |
 | Narrow work vs containing work | A finishing occurrence may be production work for one bounded use and a proper part of a larger production occurrence for another. |
-| Product-class identity before the entity exists | Entity-inception recovery remains blocked unless the identity-specification episteme and either a named applicability predicate or a filled local claim apply it to the candidate basis, subject context, and inception boundary before inception; no surrogate future entity is introduced. |
+| Product-class identity before the entity exists | Establish that the identity rule applied to the candidate basis and context at the claimed boundary. You can make this judgement later. No surrogate future entity is needed. |
 | Actual work effects vs observation | Logs, deltas, pictures, and first observations may support a claim; named predicates and obtaining facts establish the Work-to-change or change-to-identity links. |
 | Work composition vs transformation composition | A.15.1 may ground composite work while no accepted transformation-composition governor exists. |
 | First existence vs completion | Identity and completion may coincide, but neither criterion entails the other. |

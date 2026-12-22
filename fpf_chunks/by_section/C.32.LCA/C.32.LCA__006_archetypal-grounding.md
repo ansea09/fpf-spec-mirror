@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 82797
-line_end: 82882
+line_start: 82564
+line_end: 82649
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -69,11 +69,11 @@ A choice between the governor and joint redesign also needs the response, cost a
 | Contribution | Upper duration and its conditions |
 | --- | --- |
 | Detect a material content change | 20 minutes, including the wait for the scheduled check and the checking work |
-| Deliver the complete change to the editor | 5 minutes through an available channel |
+| Dispatch and deliver the complete change to the editor | 5 minutes through an available channel |
 | Decide and send the approved file | 10 minutes, including waiting; the editor is available and the change is within the editor's authority |
-| Print and install | 25 minutes; material, access and the allocated performer are available |
+| Receive the approved file, print and install | 25 minutes from dispatch, including transfer and all waits. The channel, material, access and installer are available. |
 
-These contributions are serial. For a change at 15:00, the full bounds put detection and dispatch to the editor by 15:20, receipt by 15:25, approval and dispatch for installation by 15:35, and physical installation by 16:00. A later change can still succeed when some operations finish earlier. The hour-long bound alone leaves that case open.
+These contributions are serial. For a change at 15:00, the full bounds put detection by 15:20, receipt by 15:25, approval and dispatch for installation by 15:35, and physical installation by 16:00. A later change can still succeed when some operations finish earlier. The hour-long bound alone leaves that case open.
 
 The useful state includes the current content, its approval status, the required materials and the availability of the people and means. “The file was sent” does not distinguish an approved file from an unapproved proposal, or a delivered message from one awaiting a decision.
 
@@ -93,11 +93,11 @@ The timing implication is mathematical under its premises. The premises about pe
 
 The same hour-long bound can cover another panel presented on its own if the path from the content change to physical installation includes all its work and waiting, with the same upper bounds, authority and available capacity. An added wait for material to set can break the bound even if the four operations take the same time. A promise to confirm completion needs a bound through confirmation. To promise two installations with overlapping windows, account for the shared editor and printer across both. One approval can serve both panels only when it covers both and arrives in time for each. Place the shared work and the remaining work on the joint schedule.
 
-**Example of testing a proposed division of decisions.** Return to one panel. Two authorized print shops receive the approved file. Exactly one must accept the order by 15:35 and that shop must print and install the panel by 16:00. A ready shop can do this in 25 minutes. A shop that is unavailable cannot meet the deadline. At least one will be ready. Either may be the only one ready, and both may be ready. They decide simultaneously, each knowing only its own readiness.
+**Example of testing a proposed division of decisions.** Replace the last stage for one panel. Dispatch early enough for two authorized shops to receive the file and decide by 15:35. Exactly one must accept by then and install the panel by 16:00. A ready shop can print and install within 25 minutes of acceptance. An unavailable shop cannot meet the 16:00 deadline. At least one will be ready. Either may be the only one ready, or both may be ready. They decide simultaneously, each knowing only its own readiness.
 
 If the only aim were a single acceptance, the first shop could always accept and the second always decline. To guarantee installation as well, each shop has to accept when it alone is ready. When both are ready, each sees exactly what it would see if it alone were ready. Both would accept. No pair of rules based only on these separate observations can ensure that exactly one shop accepts and can deliver on time. An authorized coordinator who learns both shops’ readiness and can assign the work in time could choose one ready shop.
 
-Try giving the first shop priority. It accepts if ready, declines otherwise and sends its binding decision to the second. The second accepts if and only if it receives an explicit refusal in time. In that case the second must be ready because at least one shop is ready. This works if readiness holds and the second can act on the message by 15:35. Silence could conceal an acceptance. If the exchange including the second shop’s decision adds five minutes to the serial work, allow 65 minutes in all. The latest content change covered by the new bound moves from 15:00 to 14:55.
+Try giving the first shop priority. It accepts if ready, declines otherwise and sends its binding decision to the second. The second accepts if and only if it receives an explicit refusal in time. In that case the second must be ready because at least one shop is ready. This works if readiness holds and the second can act on the message by 15:35. Silence could conceal an acceptance. If delivery to both shops and this exchange through the second decision take up to five minutes after dispatch, allow 65 minutes in all. The latest content change covered by the new bound moves from 15:00 to 14:55.
 
 To secure the deadline the shops need to coordinate their choices. In this arrangement the first shop’s binding decision gives the second shop all the extra information it needs. Compare the cost and timing of that exchange with sending both reports to a coordinator and waiting for an assignment.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 65510
-line_end: 65958
+line_start: 65412
+line_end: 65846
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -66,13 +66,13 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 #### C.19:0.1 - What goes wrong if missed
 
 - scalarized top-1 picks are mislabeled as "the frontier", so it becomes unclear whether the result names one lens-ranked winner or the admissible live set
-- exploration continues without one named pool, one named governing lens, or one explicit next treatment
+- exploration continues without identifying which lines to retain, on what grounds and at what cost
 - local option choice, pool policy, enactment planning, selector-result declaration, and publication availability collapse into one blurred result
 
 #### C.19:0.2 - What this buys
 
-- one explicit pool-governance result for exploration, graduation, narrowing, and sunset treatment
-- one explicit link from lens or policy state to the next pool-side treatment
+- a treatment for each affected part together with grounds for adopting them jointly
+- a way to decide when to revisit each treatment
 - one repeatable way to preserve heterogeneity and frontier discipline without forcing inadmissible totalization
 
 #### C.19:0.3 - First-minute questions
@@ -87,7 +87,7 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 
 For loop-engineering practice, use this first output only when the question is pool policy over live candidates such as loops, harnesses, workflows, method families, or framework seeds. A `C.19` record may say that the pool should widen, keep its frontier, narrow to an internal subset, or sunset a line under a declared lens. If the question leaves pool policy, retain the established result or qualified open question and use the handoff in `C.19:4.4`.
 
-When a treatment is supported, state the live pool, governing policy, treatment and the event that would justify changing it. A sufficient ordinary explanation can complete that result. To record it for reuse, use `governingLens` and one `currentTreatment` token from the closed set `widen | keep_frontier | narrow_to_subset | sunset_line`. When a missing fact or commitment can change the treatment, report what is established and identify what would settle the choice. Use `nextQuestionPatternLocator` from `C.19:4.4` when another question has become current.
+Which lines would you start, keep active, retain for later use or retire? State what changes under the governing policy, why the commitments fit together and what could prompt reconsideration. Ordinary prose can suffice. A reusable `PoolPolicyResult` records one treatment for the identified part (§4.1). Use `nextQuestionPatternLocator` under §4.4 when the question changes.
 
 A claim-bearing account of the pool treatment is an episteme under `C.2.1`; identify its EntityOfConcern and claim content when that identity matters. An existing adequate account can supply it.
 
@@ -194,10 +194,10 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
 **Pool-policy pass (per `rebalance_period`).**
 1) Identify the live pool. Read any C.18 archive/front account on which the treatment depends and retain its replay boundary; front or archive recomputation remains a C.18 question.
 2) Recover the governing lens and the continuation basis; use §4.0 when that basis still needs construction. Record the policy values used, such as `explore_share`, emitter-profile preference, `wild_bet_quota`, or an admitted heterogeneity constraint.
-3) Apply the conditions for the proposed treatment. For exploitation or a wider supported use, apply eligibility and `graduationConditionRef`, citing the bounded B.3 result when assurance is needed. For exploration or retention, assess the continuation basis and the whole pool's competing commitments. Return the supported `currentTreatment` from `widen | keep_frontier | narrow_to_subset | sunset_line` and state whether a retained line warrants active probing or only lower-burden retention. If a needed premise is unresolved, retain the supported account and identify the dependent treatment judgement that remains open.
+3) For exploitation or wider use check eligibility and `graduationConditionRef`, with the bounded B.3 result when required. For exploration or retention compare the gains from continuing against the work displaced. Decide whether to pay for active probing, keep a line available more cheaply or retire it. If the grounds leave this open, identify the missing premise.
 4) If that judgement requires fresh candidates, a changed emitter mix or temperature, archive insertion, or front recomputation, set `nextQuestionPatternLocator = C.18` and pass on only the applicable policy values (emitter profile, quota or constraint) and the reason for the request. For fresh candidates, see §4.4 for how to obtain them and establish what the generator did.
 5) If carrying out the treatment requires dated implementation, planning, staffing, or budget use, pass the policy record to the A.15 family; the policy record itself grants none of them.
-6) State the supported conclusion or the dependent question left open. When a reusable account of a settled treatment is needed, use `PoolPolicyResult` with `livePool`, `governingLens`, `currentTreatment`, `changeTrigger`, and the inputs required by the next subject pattern. A qualified open question is not recorded as a settled treatment.
+6) State how membership and commitments change. Replacing a line can retire one and admit another. Confirm that the decisions can hold together under the policy and shared limits. For reuse record each supported treatment on the affected part separately, with its grounds and condition for reconsideration. Keep unresolved choices open.
 
 **Named lenses (policy‑level)**
 The following **lens profiles** are **illustrative heuristics, not norms**. Practitioners MAY reuse or modify them.
@@ -206,7 +206,7 @@ The following **lens profiles** are **illustrative heuristics, not norms**. Prac
 - **Spike‑first** — pick highest **Use‑Value** subject to `ConstraintFit=pass` and a small **Cost‑to‑Probe** cap.
 - **Safety‑first** — minimize **SafetyRisk** subject to `Use‑Value ≥ θ` and `ConstraintFit=pass`.
 - **Platform‑option** — maximize **Option‑Value** under probe cost bounds.
-- **Pilot-then-scale** — optimize **Use-Value** on the declared pilot scope. Set `currentTreatment = widen` only when `assuranceResultRef` cites the exact B.3 assurance result whose supported scope includes the proposed wider pool, and `changeTrigger` names the satisfied assurance condition and that newly supported scope; otherwise keep the pilot scope.
+- **Pilot-then-scale** — optimize **Use-Value** in the pilot. Widen use only with the assurance required by this lens. Cite the B.3 result covering the wider use and state what would call it back into question. If assurance falls short, judge the continuation of the pilot separately.
 - **Heterogeneity-first (illustrative profile).** Use only when the applicable policy already admits a heterogeneity constraint or sampler policy. The applicable policy may declare a `FamilyCoverage` or `MinInterFamilyDistance` gate, a family or subfamily quota, or a diversity-promoting sampler. Use that policy's thresholds, quotas and sampler rules, and record only the policy values and IDs used.
 
 **Conformance (lens recording).** A pool-policy record that uses a lens **MUST** record its **lens id**. Include `emitterPolicyRef` when the current treatment uses that profile.
@@ -222,23 +222,9 @@ That result should state:
 - the live pool, frontier, or family scope under governance;
 - the governing lens id or policy state;
 - `currentTreatment`, chosen from `widen | keep_frontier | narrow_to_subset | sunset_line`;
-- the event or threshold that would justify changing that treatment next.
+- `changeTrigger`, identifying what would prompt reconsideration. For an assurance-dependent extension identify the condition met and the supported scope, then what could change them.
 
-A result may therefore state, for example:
-
-- `livePool = frontier_F`
-- `governingLens = barbell_policy_v2`
-- `currentTreatment = keep_frontier`
-- `changeTrigger = graduation_condition_v3 is satisfied for one retained line`
-
-or, for one narrower family region:
-
-- `livePool = family_region_beta`
-- `governingLens = heterogeneity_first`
-- `currentTreatment = narrow_to_subset`
-- `changeTrigger = quota satisfaction plus a compatible cited C.17 Novelty coordinate result clearing novelty_floor_policy_v2`
-
-Both examples identify the pool, policy, treatment and change trigger; their different scopes require different continuation grounds.
+For `keep_frontier`, an exploratory line might next qualify under `graduation_condition_v3`. For `narrow_to_subset`, ask what could bring an excluded member back. A change in quota together with a C.17 result meeting `novelty_floor_policy_v2` could do so under a policy requiring both. Check the particular grounds for each commitment (§4.3a).
 
 #### C.19:4.2 - Closure rule over the live pool
 
@@ -356,7 +342,7 @@ When one internal retained subset is already explicit and the next question is t
 livePool = retained_subset_{option_B, option_C}
 governingLens = selection_preparation_policy_v2
 currentTreatment = narrow_to_subset
-changeTrigger = eligibility, comparison basis, or retention burden changes for option_B or option_C
+changeTrigger = a change in eligibility, comparisons or retention burden could alter the subset, including by restoring an excluded option
 nextQuestionPatternLocator = G.5 because selector-facing result declaration is now current
 whyNotLocalChoice = the next use needs declaration of the retained set, not a choice among its members
 ```
@@ -427,12 +413,12 @@ Keep partial orders unless the applicable policy justifies scalarization. Apply 
 - **C19-7 (pattern-change boundary).** A project-local choice or revision of an `EmitterPolicy`, `DescriptorMap`, `DistanceDef`, sampler, quota, or `δ_family` threshold stays under C.19 and the decision or result that consumes it; it does not invoke E.15 merely because a profile changed. When the definition is changed in an existing FPF pattern edition, use E.15 to compare the exact predecessor and candidate, classify the effect, and repair dependent consumers. Compare materially plausible candidate definitions when the question requires it. Use C.18 for their generation/archive account, C.40 for missing construction and C.19 only when their live-pool policy is the question. No default heterogeneity quota or sampler is defined here. Keep the policy and card ids in the existing decision, change, or SCR result that needs them; create no separate authoring trace.
 
 - **C19-8** When a heterogeneity-first profile is used, provenance **MUST** name each admitted heterogeneity constraint and its governing policy id. If a family or subfamily quota applies, record the exact quota vector and family-definition id; if sampling applies, record the sampler class, seed when relevant, and sampler-policy id.
-- **C19-9** A `PoolPolicyResult` **MUST** identify `livePool`, `governingLens`, `changeTrigger`, and exactly one `currentTreatment` token from `widen | keep_frontier | narrow_to_subset | sunset_line`; `lens` and space-separated treatment spellings are not alternate record fields or values.
+- **C19-9** A `PoolPolicyResult` **MUST** identify `livePool`, `governingLens`, `changeTrigger`, and exactly one `currentTreatment` token from `widen | keep_frontier | narrow_to_subset | sunset_line` for the identified part. Check how different treatments of one pool fit together. `lens` and space-separated treatment spellings are not alternate record fields or values.
 - **C19-10** If the question under repair is local option choice, an enactment-facing plan, selector-facing result declaration, or publication availability, `C.19` **MUST** name the applicable pattern rather than restate it: `C.11`, the applicable A.15 pattern (`C.24` only for tool or service call planning after the action is fixed), `G.5`, `E.17`, or `E.24.PUB`.
 - **C19-11** If goal- or task-space expansion, autotelic pressure, or capability-discovery support is used, the record **MUST** cite `goalSpaceExpansionPolicyRef` only when one independently declared policy governs the treatment; retain each supporting result or claim under its native direct-owner reference, kind, identity, claim episteme when applicable, and subject-pattern locator; add `a10RelianceRef` when the needed evidence or source basis requires a replayable A.10 account; and use `competenceModelRef` only for one exact model episteme. None of these inputs becomes a generic signal or cue, default dominance coordinate, probe choice, or selector result merely by supporting the treatment; any dominance promotion still requires the explicit lens or policy rule and provenance required above.
 - **C19-12** If exploration collects data for a causal claim, learns or evaluates a causal policy, or treats counterfactual replay as support, `PoolPolicyResult.causalUseSpec?` **MUST** carry the target rung, claim kind, available support-component refs, supported use, unsupported use, and the C.28 support-result ref when one is consumed.
 - **C19-13** A pool-policy record for live loop-engineering candidates—for example, loops, agent harnesses, workflows, or DPF seeds—names the pool, governing lens, current treatment, and change trigger. Follow the pool-policy pass and `C.19:4.4`. For fresh candidates or a change in emitter mix or temperature, keep the policy request available for the `C.18` account and distinguish it from the actual run of the generation Method. Archive work and front recomputation also use `C.18`. Improvement, declaration or publication, choice, Work and refresh each retain their own rules.
-- **C19-15** Graduation, scaling, or widening an already supported use **MUST** cite its direct `graduationConditionRef`. If that judgement relies on assurance, `assuranceResultRef?` cites the exact B.3 result and `changeTrigger` names the satisfied condition and bounded supported scope. Widening exploration, continuing a line, retaining it without new probing, or sunsetting it **MUST** follow the stated continuation basis, including its contribution, feasible commitments and opportunity cost. Failure to graduate alone supplies neither a retirement decision nor a reason for indefinite continuation. A policy threshold or label does not create an assurance result.
+- **C19-15** Graduation, scaling, or widening an already supported use **MUST** cite its direct `graduationConditionRef`. If that judgement relies on assurance, `assuranceResultRef?` cites the exact B.3 result and `changeTrigger` distinguishes the condition met and its supported scope from the reason to reconsider. Widening exploration, continuing a line, retaining it without new probing, or sunsetting it **MUST** follow the stated continuation basis, including its contribution, feasible commitments and opportunity cost. Failure to graduate alone supplies neither a retirement decision nor a reason for indefinite continuation. A policy threshold or label does not create an assurance result.
 
 
 

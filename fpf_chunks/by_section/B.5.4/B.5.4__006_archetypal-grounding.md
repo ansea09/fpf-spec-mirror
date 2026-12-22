@@ -6,12 +6,12 @@ section_id: "B.5.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:5 — Archetypal Grounding"
-line_start: 54051
-line_end: 54074
+line_start: 53989
+line_end: 54012
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -40,7 +40,7 @@ If A and C also need the same observer throughout and the observer can attend on
 
 **Would a second fixture let A and B run together?** Return to the original graph. Yes, if the fixture was their only conflict and both tests can use the new arrangement. Suppose instead an observer has to supervise A and B one at a time. C needs no observer. We would have drawn exactly the same graph. Now the second fixture leaves AB in place.
 
-What must we learn while we can still inspect the laboratory? Each cause is a failed condition for sharing a slot. If any one cause can go, mark the edge with its sole cause or “several”. For up to `k` removals in any combination with no other effects, apply [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). At `k + 1` distinct causes mark “survives”. With fewer, keep the complete set. The edge disappears exactly when all its causes go. To distinguish two such sets remove the smaller, or either in a tie.
+What must we learn while we can still inspect the laboratory? Each cause is a failed condition for sharing a slot. If any one cause can be removed independently without other effects, mark the edge with its sole cause or “several”. For up to `k` removals in any combination with no other effects, apply [C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2). At `k + 1` distinct causes mark “survives”. With fewer, keep the complete set. The edge disappears exactly when all its causes go. To distinguish two such sets remove the smaller, or either in a tie.
 
 **Where does the graph fail?** Now let the only constraint be one 5 A supply. Each test draws 2 A. Every pair fits. The empty graph misses the overload when all three run. Keep the currents and the capacity constraint for each slot.
 

@@ -6,12 +6,12 @@ section_id: "A.16.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:5 — Archetypal Grounding"
-line_start: 37377
-line_end: 37383
+line_start: 37324
+line_end: 37330
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -38,5 +38,5 @@ Backoff is admissible when the current publication form over-commits. Retirement
 
 **System case.** On a rollback cue, a practitioner may reopen a prior decision path instead of pretending the original operationalization still holds, or retire one branch once a better-supported successor line has taken over.
 
-**Episteme case.** When new observations undermine a formalized hypothesis, the investigator can return to a cue pack or change the framing. Use the governing pattern for any separate precision repair (§4.1).
+**Episteme case.** Keep a warranted refutation. Can the inquiry continue with a rival hypothesis? Reframe it if the question itself relied on the rejected premise. If only the cue remains grounded, return to the cue pack (§18.2). For a separate precision repair see §4.1.
 

@@ -6,12 +6,12 @@ section_id: "E.10:12"
 section_title: "Archetypal grounding: three examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__014_archetypal-grounding-three-examples-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:12 — Archetypal grounding: three examples (informative)"
-line_start: 111980
-line_end: 112023
+line_start: 111734
+line_end: 111777
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ These examples show the repaired claim first. Open the exact Work, attribution, 
 
 **Source sentence:** “The surgical **process** is scheduled at 08:00; the SOP approves the incision and the **service** documents recovery.” For this constructed case, the planning material identifies Patient_221, IncisionMethod, the 08:00 PlanItem and its reservations; the applicable policy supplies the approval and gate conditions. An approval record identifies ApprovalSpeechActWork-221 performed by QAApprovalSystem, and the service means the ward team.
 
-**Repair, taking `service` here to mean the ward team:** “Schedule `Incision_221` in `OR_Case_221_WorkPlan` for 08:00, using `IncisionMethod`. `SOP_OR_v4` states the incision-readiness constraint. `QAApprovalSystem` performs the approval; record its speech-act content. Separately recover the applicable A.21 profile and required check results. Its `GateDecisionResult` states whether and under which conditions the planned run may proceed. The ward team records `Patient_221`'s recovery in `RecoveryRecord_221`.”
+**Repair for this reading.** “`OR_Case_221_WorkPlan` schedules `Incision_221` for 08:00 using `IncisionMethod`. `SOP_OR_v4` states the readiness constraint. The approval record identifies `QAApprovalSystem` as the performer of `ApprovalSpeechActWork-221`. Permission to proceed depends on the `GateDecisionResult` under the applicable A.21 profile and required checks. The ward team records `Patient_221`’s recovery in `RecoveryRecord_221`.”
 
 **Formal plan membership.** `OR_Case_221_WorkPlan` is used as `U.WorkPlan` only after A.15.2 membership is established: its already identified present EntityOfConcern is `Patient_221`, its horizon is the bounded surgical-planning interval, and its `PlanItem`, `Incision_221`, substantively coordinates the intended surgeon classification and assignment conditions, operating-room resource reservation, planned start of 08:00, the `U.Method` `IncisionMethod`, and the incision-readiness target.
 
@@ -98,7 +98,7 @@ Treat source string `WeldingCellContext` as a quoted recovery cue. If it changes
 
 Admit each Work occurrence through A.13 and A.15.1; add F.6 only for a current assignment-bound attribution. Treat `sCG-Spec_ci_bot#DeployerRole:CD_v7` as a source expression and recover `CD_v7` separately. Use `DeployerSystemRole` or `TransformerSystemRole` only when the classification changes the claim.
 
-**Separate source claims.** If the source also specifies durability and availability targets as a storage promise, recover them in `ObjectStoragePromiseContent`. If it supplies an access-method description, identify that separate episteme as `S3_API_Spec_vX` and preserve the method it describes.
+**Separate source claims.** If the source also specifies durability and availability targets as a storage promise, recover them in `ObjectStoragePromiseContent`. If it supplies an access-method description, identify that episteme and the method it describes. Use `S3_API_Spec_vX` only if the description qualifies under E.10.D2.
 
 If the source supplies only an intended cycle time, preserve that intended bound rather than assert a measured run duration. If it does not identify a performer, approval basis or particular occurrence, retain the supported statement and leave that dependent claim unresolved.
 

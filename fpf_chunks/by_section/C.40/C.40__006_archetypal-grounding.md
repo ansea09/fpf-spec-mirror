@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 94451
-line_end: 94783
+line_start: 94233
+line_end: 94565
 dependencies:
   - "C.11"
   - "C.18"
@@ -205,17 +205,17 @@ Finally, the receiving requirement becomes at most five misses on this batch. Al
 
 #### C.40:5.11 - An editable rule acquires an exception, then a proposed improvement fails
 
-A workshop is constructing a rule that sends small jobs either to quick preparation or to manual setup. In this finite constructed case, job size n is one of 1, 2, 3 or 4, and a special-material flag is observable before the choice. The practitioner states that special-material jobs require manual setup. Ordinary jobs of sizes 1 and 2 are known to work with quick preparation; sizes 3 and 4 currently use manual setup. The task is to preserve those conditions while making an affordable rule, not to infer workshop performance from a model's confidence.
+A workshop is constructing a rule that sends small jobs either to quick preparation or to manual setup. In this finite constructed case, job size n is one of 1, 2, 3 or 4, and a special-material flag is observable before the choice. The workshop requires manual setup for special material. For ordinary jobs, preserve the existing routes unless a change is approved. Find an affordable rule.
 
-An existing program supplies four ordinary-job outputs. Searching the five threshold rules `quick if n <= t, otherwise manual`, for t in {0,1,2,3,4}, gives zero disagreement at t=2. That establishes agreement on the four supplied cases. The rule has no way to express the special-material exception. A high imitation score cannot recover it.
+The existing program sends ordinary jobs of sizes 1 and 2 to quick preparation and the rest to manual setup. Among `quick if n ≤ t, otherwise manual` rules only `t = 2` reproduces both sides of the boundary with an integer threshold. No size threshold distinguishes materials.
 
-The practitioner supplies the missing condition. The representation is extended to inspect the flag, and the execution rule becomes: first, if special material, return manual; otherwise apply the size threshold. This first condition is protected from the threshold search. Enumerating the eight admitted size/flag combinations confirms the required routing: four special-material cases return manual; the four ordinary cases keep their earlier actions. The construction now implements the stated exception. Successful routing does not establish the quality of the resulting workshop work.
+Inspect the flag first. For special material always return manual. For ordinary work keep the threshold of 2. The first branch protects the exception when the threshold changes. The second preserves the four ordinary assignments at 2. Correct routing leaves the quality of the work to be established.
 
 For readability, suppose the ordinary quick condition was written `n <= 2 AND n <= 3`. Removing its second clause preserves behavior for the stated integer domain because the first implies the second. Removing the special-material guard merely because no special jobs appeared in the original four examples would be a different change. Its first counterexample is a special-material job of size 1.
 
 The practitioner next proposes increasing the threshold to 3 to save setup effort. It changes one of the eight outputs: an ordinary size-3 job now takes quick preparation. The workshop compares permitted actual attempts on that case, retaining the previous rule. In the stipulated trial, quick preparation yields an unacceptable finish; manual setup meets the existing requirement. The proposal is rejected and t=2 retained. This observation does not require changing the already-correct special-material guard or treating the human suggestion as a verified target. If a different material later permits quick preparation, that new observation can reopen its own case.
 
-Finally, remove the flag from the later input while retaining the special-material requirement. The formerly successful rule is no longer executable as specified. Obtain the flag before routing, use an adequate permitted fallback such as manual setup when it is available, or return the missing input. Further fitting of thresholds cannot distinguish jobs whose inputs have been made identical. The affordable answer may be this small procedure; no neural network or population search is required.
+Now remove the flag. Size alone forces identical treatment of small jobs that require different routes. Restore the distinction before routing or report that loss. Manual setup for all jobs is an alternative only if the workshop permits changing ordinary routes and the revised service and cost requirements are met. More training on size alone cannot restore the distinction.
 
 #### C.40:5.12 - Several participants continue a sound without inventing one shared preference
 
@@ -243,7 +243,7 @@ Change the circumstances once more: c may change only by one unit per step, and 
 
 #### C.40:5.14 - Preserve both a rendered notice and its next edit
 
-A service desk makes notices from one editable template and a table of place names and opening times. Staff need to correct the time everywhere while keeping the name specific to each notice. The current generator substitutes each table row into the shared template. Its useful changes are a shared wording edit and an edit to one place's data; rendering then shows the receiving notice.
+A service desk makes notices from one editable template and a table of place names and opening times. Staff need to correct the shared wording everywhere while keeping each place’s name and hours local. The current generator substitutes each table row into the shared template. Its useful changes are a shared wording edit and an edit to one place's data; rendering then shows the receiving notice.
 
 One place now needs an extra instruction. First construct a conditional slot in the template, supplied by an optional instruction in that place's row, and render both that row and an ordinary row. The empty slot preserves the earlier notices; the populated slot exposes the needed exception. Examine line wrapping and the instruction's meaning in the rendered notice. A correspondence between fields alone does not establish a usable result.
 

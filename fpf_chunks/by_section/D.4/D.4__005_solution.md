@@ -6,12 +6,12 @@ section_id: "D.4:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:2 — Solution"
-line_start: 102203
-line_end: 102283
+line_start: 101985
+line_end: 102065
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -50,7 +50,7 @@ Use the same reasoning when the option is advice, publication, a technical chang
 
 **Whose decision settles what?** For a decision on behalf of a group, establish which procedure gives it force, whose work or rights it covers and who can carry it out. If an option leaves someone exposed to harm, identify who bears it and how the proposal would protect them. Ask who can authorize proceeding with the remaining exposure. Before recording acceptance, find out what that party decided and on what terms. A standing decision can cover a class of cases. Check whether it covers this exposure, these parties and this use. A decision on behalf of a group can coexist with dissent. Record dissent when it matters, and establish individual consent separately where the action depends on it.
 
-If the recipient wants a standing rule, examine the cases it would permit. A change in exposure, access, authority or available means can reverse the comparison. Where the same premises support the recommendation throughout the proposed use, the existing reasoning can cover those cases.
+For a standing rule, examine whom it would serve, turn away or keep waiting. Could it prevent every improper disclosure yet deny someone a service they are owed? If exceptions protect those users, establish who will recognise them in time. A change in exposure, access, authority or available means can reverse the comparison. Where the same premises support the recommendation throughout the proposed use, the existing reasoning can cover those cases.
 
 #### D.4:2.2 - Retain the decision basis when the work needs it
 

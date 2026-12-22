@@ -6,12 +6,12 @@ section_id: "C.29.PO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:4 — Solution"
-line_start: 76339
-line_end: 76506
+line_start: 76206
+line_end: 76373
 dependencies:
   - "A.18"
   - "A.19"
@@ -176,7 +176,7 @@ Suppose each function is allocated to one deployment tier, and for every declare
 
 For a discussion among engineers, combine the name from the discipline with the transdisciplinary role in the same sentence. “The engine is the system we design, the fuel pump is one of its subsystems, and the engine in turn is a subsystem of the aircraft.” A colleague can now reconstruct the whole, the intermediate whole and the part. “Three systems of different sizes” would also fit three unrelated machines. “At three scales” identifies the engineer’s choice of reach when followed by the actual participants and their relationships. The roles can change when the question changes. A request to a storekeeper who already knows the installation may need only the pump identification.
 
-**Read the explanation back.** Give a colleague the passage and ask them to point to the whole structure, the range covered, the position and the thing under discussion. Move a function to another device or replace a model while keeping its subject. Which statements must change? Try a pair on different branches and a caption read alone. Keep one short name if these moves are unambiguous. Give back the qualifier or the linking verb where two readings would lead to different actions.
+**Read the explanation back.** If ambiguity persists, ask a colleague to point to the whole structure, the range covered, the position and the thing under discussion. Move a function to another device or replace a model while keeping its subject. Which statements must change? Try a pair on different branches and a caption read alone. Keep one short name if these moves are unambiguous. Give back the qualifier or the linking verb where two readings would lead to different actions.
 
 ##### C.29.PO:4.3.2 - Follow a design through several orders
 

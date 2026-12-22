@@ -6,12 +6,12 @@ section_id: "E.8:4"
 section_title: "Solution — One template, enriched by style principles"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__006_solution-one-template-enriched-by-style-principles.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:4 — Solution — One template, enriched by style principles"
-line_start: 108126
-line_end: 108862
+line_start: 107896
+line_end: 108614
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -83,8 +83,8 @@ Authors **MAY** add sections. Prefer expressing them as subsections under the ne
 1. **Problem frame**
 2. **Problem**
 3. **Forces**
-4. **Solution** (Develop the answer to the working question through to the result promised in the Problem frame. For a Method, explain how the practitioner recognizes the conditions that change the work, makes the choices it calls for, connects the contributions and establishes when the work is complete. For a definition, distinction or relation, develop the grounds and consequences the promised judgement requires.)
-5. **Archetypal Grounding** (E.7; show how the practitioner can answer the commissioned question or perform the promised work in a fitting passage, case, comparison or boundary of use)
+4. **Solution** (Develop the answer to the working question through to the result promised in the Problem frame. For a Method, explain why the Method works across its claimed range and how the practitioner recognizes the conditions that change the work, makes the choices it calls for, connects the contributions and establishes when the work is complete. For a definition, distinction or relation, develop the grounds and consequences the promised judgement requires.)
+5. **Archetypal Grounding** (E.7. Let the reader see that judgement made in the work itself. Give the application here or identify the choice, the grounds and a direct return to the passage where they are worked out.)
 6. **Bias‑Annotation**
 7. **Conformance Checklist**
 8. **Common Anti‑Patterns and How to Avoid Them** (grounded misuse, text-invited misreading, or a decision-relevant non-use boundary under `CC-SG.11`)
@@ -238,7 +238,7 @@ Physical line count, file size, section count, inventory rows, and the author's 
 
 Earlier-edition and candidate-only uses remain different bases, and both may be present in one revision. Compare that exact earlier edition with the candidate edition. An earlier-edition use keeps its earlier-edition basis and one of the four classifications above. A candidate-only use keeps its exact accepted basis. Do not classify a candidate-only use as an earlier-edition use or invent history for it.
 
-Treat a selected use as required when its loss changes action or boundary, and as optional when it demonstrates breadth only. Backward compatibility alone is not improvement, and a candidate-only promise is not improvement until the text supports its executable use.
+Treat a selected use as required when its loss changes a warranted judgement, its grounds, recognition, action, result or boundary, and as optional when it demonstrates breadth only. Backward compatibility alone is not improvement, and a candidate-only promise is not improvement until the text supports its executable use.
 
 Use desk replay by default and escalate to a cold reader, AI-agent, or observed-work check only when ambiguity or consequence justifies it. If later independent review needs a recoverable note, use the smallest existing authoring source. Do not create a card, score, universal schema, or one written row per idea.
 
@@ -252,7 +252,7 @@ This rendering tests whether a reader can begin. Read the developed Solution to 
 
 Explanatory rows may fade as competence or task demand permits, but an independently action-changing condition or boundary may not. An explanation retained for reuse can concern the actual subject, question or proposed continuations before CGUS qualification. Use C.2.1 when its episteme identity matters. A demonstrative slice about a qualified CGUS is a separate episteme under A.22.CGUS, whose use depends on that qualification.
 
-Put a subject-side check immediately before the continuation it changes, and keep authoring, review, quality, and release checks outside the subject Solution.
+Put the check where it changes the practitioner’s next step. Include authoring, review or release checks in the Solution when that is the practitioner’s work.
 
 **Resolve authoring lists with `F.19`.** When a list can change pattern use, apply the same connected `F.19` reading used for prose. `E.8` keeps only the authoring effect. Make clear which working question or operation the passage serves when the reader first needs it. A case can open the reasoning. If the reader must devise an answer, keep that choice open and show how the material bears on it. Declare a normative closed set as closed under its governing rule. Signal examples as non-exhaustive when a plausible reader could mistake them for a classification. Do not let a noun series or catalogue replace the `Solution`.
 
@@ -262,15 +262,15 @@ Do not add a second enumeration taxonomy or a per-member result form. `E.10` may
 
 Use this when deciding whether a proposed contribution deserves a separate treatment. Compare it with what the intended practitioner can already work out from their usual information and with an available method or reference that answers the same working question. State the intended reader, use, and scope. Apply both contributions at comparable effort and find the first difference in what the reader notices or decides, does, needs or checks, obtains, or uses as a stop, return, or retry.
 
-Read the candidate from the situation in which its intended practitioner needs help. What can that practitioner already settle without it? Work through the same difficulty with the nearest existing account. If the candidate supplies a consequential operation, show where it changes the reasoning. If the existing account already does the work, merge any useful remainder there and keep a usable reference. A term, notation or shared convention may belong in a reference entry. Apply the same comparison to a worked example before expanding it.
+Read the candidate from the situation in which its intended practitioner needs help. What can that practitioner already settle without it? Work through the same difficulty with the nearest existing account. If the candidate supplies a consequential operation, show where it changes the reasoning. If the existing account serves the full range of required uses at acceptable effort, merge any useful remainder there and keep a usable reference. A term, notation or shared convention may belong in a reference entry. Apply the same comparison to a worked example before expanding it.
 
 If the two contributions address different situations, state that boundary before deciding their relation.
 
-Developing a Method often involves methodological synthesis: selecting, adapting and connecting available operations and their conditions. C.39:4 develops that general work, including explanation for later use and selective change, without requiring framework authorship.
+Developing a Method can involve selecting, adapting and connecting operations (C.39:4). To synthesise methods across schools, establish their common objects, relations, operations and vocabulary. Use C.39.SMS §4 to derive the schools’ achievements from that shared account.
 
 A working account of the relevant objects and relations can develop with it; use F.0.2 for semantic synthesis across source ontologies and A.7.1 for a consequential ontological repair. E.4.CM applies the general way to a framework's connected Methods and their public explanation.
 
-The authored pattern is an episteme about the Method and its use. Its content includes the reasons, conditions and relations needed to understand and adapt the way. The canonical template organizes that content rather than supplying missing operations.
+A Method pattern describes a Method and its use. Its content includes the reasons, conditions and relations needed to understand and adapt the way. The canonical template organizes that content rather than supplying missing operations.
 
 For a proposed composite Method, compare the whole's organization and explanation as well as its constituent operations. Apply the same use comparison to an account of independent Methods: compare the explained result uses, shared conditions and returns without assuming one composite. Existing operations do not by themselves supply selection, joining, coordination, adaptation or return rules. C.39:4.3–4.6 develops those connections. E.4.CM adds their framework-authoring treatment. A supplier list or an expert's private successful reconstruction does not establish that the public explanation is sufficient.
 
@@ -344,7 +344,7 @@ Finish with the chosen title and its truthful discovery cue. Keep the PatternID 
 | S-11 | Narrative Flow | Foreground the governing practitioner claim or action and let the section read as a continuous explanation. Apply `F.19` when coordination, catalogues, or modifiers create bullet soup or delay that message. |
 | S-12 | Full claims over tags | Use a clause when a list item carries a claim or action. Labels, values, and locally complete steps need no artificial subject-and-verb expansion. Item count and sentence count are not verdicts. Use the `F.19` contribution and list tests. |
 | S-13 | SoTA-Echo structure | Name the practice question, selected best-known line, serious alternative or default, defect overcome, exact pattern mutation, source roles and limits, and reopen condition. Assign roles from answer-changing content, not authority, prevalence, freshness, or praise. An official source may be the best-known line if its answer wins. Lineage-only and identity/currentness-only material stays outside. |
-| S-14 | Didactic-content sufficiency | New and substantially revised patterns carry enough didactic content to be teachable without nearby project notes. |
+| S-14 | Didactic-content sufficiency | Can the intended reader use the contribution and recover the grounds for the choice from the publication and its accessible sources? |
 | S-15 | Ground an account of change | Identify what bears the changed property and show what establishes the change under the relevant conditions. For a change to a publication, select evidence for the property in question. Compare the relevant passages when the reader must recover a change of wording, meaning or argument. |
 | S-16 | Ordinary vs FPF-governed wording realism | Keep ordinary use light, and make heavier review records explicit only for disputed, high-risk, or higher-impact cases. |
 | S-17 | Self-contained monolith prose | A merged pattern must explain itself inside the monolith. Planning shorthand and review-context dependencies are not admissible in pattern prose. |
@@ -388,7 +388,7 @@ It carries the heavier FPF-governed material that makes the pattern reviewable a
 - declaration blocks and typed fields when those are part of the pattern's declared conformance or boundary claim;
 - representation ontology, EntityOfConcern discipline, or primary-EntityOfConcern discipline;
 - any minimal modeling or mathematical lens that keeps the primary `EntityOfConcern`, relation record, or claim record stable;
-- guidance or check material, invariants, admissibility, and stop or neighbouring-pattern conditions;
+- further grounds for checks, invariants, admissibility, stops and transfers. Keep conditions that change the current action with that action.
 - `SoTA-Echoing` when it carries explanatory work;
 - and the review hooks that let a broader or more consequential interpretation or use be checked.
 
@@ -455,23 +455,23 @@ Read on through the promised outcome and any necessary returns. Preserve indepen
 **Worked authoring repair.** The date-conversion case in §4.2.1.2 develops the missing source-to-order selection and then constructs the expression that makes it usable. The converter can perform its operation once the applicable source supplies the order; ambiguous characters alone supply no such interpretation. The case preserves both correct conversions and the changed-source stop while comparing the forms that carry this connection.
 
 
-**Divide a method account from pedagogical companions by the work each supplies.** A pattern can state a Method adequately for competent readers while a pedagogical companion provides the fuller teaching needed by a less prepared audience. Completeness is relative to the declared use and the sources that supply it; it does not require every beginner explanation in the pattern body.
+**How much teaching belongs in a pattern?** A practitioner consulting a pattern needs the method and enough explanation to use it with the stated preparation. A learner may also need a course to acquire that preparation. Give each reader a way to start from their own question.
 
 The pattern's contribution still includes its problem and frame, forces, operative distinctions and connections, conditions, grounds for important choices, and criteria and limits of the result. Keep or directly supply the worked and changed-condition reasoning that the declared use needs. A title list or imperative sequence is insufficient when a competent reader must invent why its steps connect.
 
 A competent author of instruction should be able to reconstruct what must be learned and preserved from this method account and its named accessible suppliers. State relevant prerequisites rather than presupposing an unspecified “smart reader”. A reader may know the domain but not the framework, or know the framework but lack the subject skill. Competence in the subject Method also does not automatically supply competence in teaching it.
 
-A companion may explain prerequisites, add analogies and more examples, arrange a progression of tasks, provide practice and feedback, and gradually remove assistance. It can also supply extensive derivations and worked applications to which the pattern returns where needed. Distinguish these additions from the subject Method's essential rules.
+A companion may explain prerequisites, add analogies, extensive derivations and further applications, organise practice and feedback, and gradually remove help. Keep the operation and grounds needed for Core use available in Core.
 
 A new pedagogical Method is content in its own right, not merely a different publication form of the subject pattern. E.11.PFP:4.4 selects a support publication unit or a separately identified product when that boundary matters. Different audiences need not receive independent authoritative copies of the subject Method.
 
-To choose the division, follow the work this audience must be able to do. If the promised use includes adaptation, examine what must still hold or be reconsidered when a consequential condition changes. Identify the missing competence or explanation and decide whether the repair supplies a subject-method connection, a learning activity, or a better presentation of an existing explanation.
+**Test the division at the point of use.** Set aside the teaching sequence, keeping directly accessible arguments. Starting from the practitioner’s question, can someone with the stated preparation recognise the method, make the open choice and justify it? Where adaptation is promised, change a condition within scope. Can they find what to revise?
 
-Place the missing subject-method connection with its Method owner or the public source that supplies it. Give audience-specific learning activities and their pedagogical grounds to the companion. Repair presentation where the content already exists.
+Restore a missing connection to the Method or its public supplier. Keep the reasoning accessible even if it runs through one case. Where it is present but hard to reach, change the entry. Give a separate learning activity and its teaching rationale to the companion.
 
-Keep an action-changing condition visible at the point where a user needs it. The route to a fuller explanation must be usable within the declared support arrangement. A companion that has not been written or cannot be obtained leaves that audience's promised learning unsupported.
+Try the shorter route on the same use and preparation (steps 1–5 above). If it loses nothing the practitioner needs, prefer it when the saving warrants the change. Check a joint cut as a whole. Two individually dispensable passages can carry the only two explanations of one choice (E.11.DSG:4.4). Recheck what a learner can still obtain. An unavailable companion cannot support the audience that depends on it.
 
-When the division is uncertain, ask a suitably prepared reader who lacks the author's private context to construct a small piece of instruction for a named audience from only the published method account and its declared suppliers.
+When judging whether the account also suffices to design instruction, ask a suitably prepared reader who lacks the author's private context to construct a small piece of instruction for a named audience from only the published method account and its declared suppliers.
 
 Judge the instruction the reader actually constructs against the work promised to the learner. For an explanation, can the learner recover the conclusion and what warrants it? For practice in choosing a method, where will the learner make that choice, from which materials, and on what grounds can it be judged? A worked case belongs when it supplies part of the promised understanding or practice. Trace a consequential instruction to its subject-method grounds, an explicit pedagogical choice or a remaining gap.
 
@@ -483,7 +483,7 @@ This construction probe establishes only what that reader could recover and desi
 
 **For human and AI readers.** Different readers may need different amounts of explanation for the same operation; the same reader may need more when adapting it.
 
-For an AI use, distinguish all available publication content from the material actually supplied or reachable during the invocation, including the tools needed to obtain it. A successful reconstruction qualifies that use under those conditions. It does not show that another model, another context budget or an unassisted human can do the same. A human-learning result does not by itself establish an AI context-management effect.
+For an AI use, distinguish all available publication content from the material actually supplied or reachable during the invocation, including the tools needed to obtain it. Identify what the text supplied and what the agent contributed. A successful reconstruction shows what that agent did with that help. It does not show that another model, another context budget or an unassisted human can do the same. A human-learning result does not by itself establish an AI context-management effect.
 
 **Authoring examples.** A portfolio-comparison pattern can keep its general Method concise by naming the common application that supplies the alternatives, complete small calculation and changed-condition cases. The shared application must contain that work.
 
@@ -560,7 +560,7 @@ If a row is later exported alone or South material enters the session, that cont
 
 In a different change, South starts using mixed orders and supplies no row-level interpretation. Preserve North's results and the earlier qualified South results. Mark the ambiguous new South row as unresolved; neither a fuller form nor running the converter twice chooses its meaning.
 
-Obtain trustworthy row-order information or correctly matched converted dates before relying on that result. The unknown blocks that conversion, not every other row.
+For that row obtain trustworthy information about the order or a verified date. Where at least one interpretation fits and all that fit give the same date, the date can be settled even if a separate request for the source order remains open.
 
 **Apply the construction to the pattern's own arrangement.** Keep the selection operation and its use-changing conditions in Solution. Keep the small comparison with the instruction that interprets it; a distant collection of unexplained forms would make the reader reconstruct the missing connection.
 
@@ -570,23 +570,21 @@ The raw/result prototype, the source-qualified comparison and the reduced single
 
 ###### E.8:4.2.1.3 - Choose examples by the explanation they make usable
 
-Recover the question from the commission before assessing the answer the author has in hand. If the reader needs to explain why a practice repeatedly produces an outcome, locating one occurrence can supply evidence. The explanation must relate the practice to the conditions under which that outcome would recur or change. Apply that distinction to the question entrusted to the author, the question the text actually teaches and the work a separately issued assignment leaves to its recipient. Determine the content owed from the subject, declared scope and receiving work. Include the relations, grounds, alternatives and conditions needed for that work; do not let the circumstances of a convenient example decide which of them to explain. Let the purpose of the publication guide the reader’s first encounter with each new question. In a transdisciplinary explanation, introduce the difficulty in terms that let readers recognize it in their own work. Show how to resolve it and what the result warrants. A case can open the explanation when readers can already tell what it is meant to show and can follow that inference as the case unfolds. A report commissioned about a particular case can begin with the case itself.
+Recover the question from the commission before assessing the answer the author has in hand. If the reader needs to explain why a practice repeatedly produces an outcome, locating one occurrence can supply evidence. The explanation must relate the practice to the conditions under which that outcome would recur or change. Apply that distinction to the question entrusted to the author, the question the text actually teaches and the work a separately issued assignment leaves to its recipient. Determine the content owed from the subject, declared scope and receiving work. Put the decision and what warrants it in reach of someone who comes back for the method. Use [E.7 §4](https://fpf.tools/E.7:4) to decide which steps need grounding. A case can open the explanation when readers can already tell what it is meant to show.
 
 Choose the check that fits the reader's promised use. To isolate an inference from a constituent to a whole, compare the two at a fixed level of model abstraction where that comparison is meaningful. Could the statement about the constituent hold while the whole fails to do what the text promises? To isolate the reach of a rule across instances, compare like structural scopes and vary the permitted circumstances. When the question requires models at different levels of abstraction as well as several scales or kinds of holon, identify which distinctions the models of the parts preserve and which dependencies the conclusion about the whole requires. Separate models can allow each part to take either of two states while leaving open whether the parts may take the same state together. A conclusion about their joint behaviour needs that missing relation, or grounds that the answer holds for every permitted combination. C.39.SA:4 helps select the scopes, C.39.WA:4.2 deals with relations across composition scales, and C.37.MM:4.1.1 connects the models for that decision.
 
-When a case opens a transdisciplinary explanation, introduce enough of the situation to make the difficulty recognizable. Turn explicitly from what happened here to the question a reader could encounter elsewhere. Give the general method the space its choices, grounds and conclusion require. A long case can be valuable as a worked application once the reader knows that question. A short generalization attached to the end cannot supply reasoning the reader never saw. Can the facts available to the practitioner, or the result they would observe, arise from different relations, decisions or methods within the commissioned range? Compare admissible accounts. If the practitioner needs different explanations or choices, show how to distinguish the cases on the available grounds. When those grounds leave several accounts possible, explain what can still be concluded. Where the available facts already settle the question, show why. Organize the Solution so that the grounds are available when the practitioner needs them. One case can carry the whole argument when its grounds cover that range.
+**Could the illustration be sound while the advice fails?** Work back from the practitioner's choice to what they can know and do at that point. Try to justify the advice across the range it claims, including its stopping condition. If in doubt, keep the facts in view and vary a circumstance left open. Could the same observations come from different relations or methods? If the choice changes, show how to tell them apart or what can still be decided. Restore a missing condition at the choice and follow it to the next use (C.39.GA). A derivation inside one case can suffice. Publish a challenge used in review when it helps the reader understand or make that judgement.
 
-A case can alert the author to a gap. Establish the missing relation in the subject and recover the general argument (C.39.GA). Then decide how to teach it.
-
-When the promised capability is to choose and connect ranges, recover the choice still open to the learner after they received the commission and any help available before they decided. The heading, diagram or table may already identify the holon kinds, the whole and constituents, the level of model abstraction or the link that settles the decision. Credit the reader for the choices their own work supports. Give them the commission and usable information with the promised choices open when testing independent construction. Explain positively how to make those choices and use their connections under C.37.MM:4.1.1. Vary the particular circumstances while keeping the author’s argument available, including a general derivation within a single illustration. Can the reader recover how to choose the ranges, connect them for the same decision and establish where that method works? Evidence of performance on that assignment can then be judged at the reach it actually covers.
+When the promised capability is to choose and connect ranges, establish which choices the heading, diagram or table has already made. Which kinds of holon, constituents and wholes, levels of abstraction and links did the learner still have to select? Explain how to choose those ranges and connect their contributions to the same decision (C.37.MM:4.1.1). When testing independent construction, leave those choices open and judge the work at the reach the evidence supports.
 
 When the reader is learning to model a domain, say what the reader must do with the domain's own types. For a transdisciplinary principle, explain which distinction applies to those types, how to recognize the relation and what inference it warrants. For a domain principle, supply the field's own rule and its conditions. If the intended result is a way of working, explain how to select or construct the next operation, what it produces, and which dependent choices to revisit when its grounds change. A single publication may teach all of these. On unfamiliar material, ask the reader to select, relate or revise the local types and use them to reach a result in the recipient's terms. A worked case makes that reasoning inspectable. C.39.WA:4.3 distinguishes the relations used in such inferences.
 
-Try the worked passage from the practitioner’s position. Using the language of their work, can they identify which actual item they treat as which kind of thing and use that distinction to make the decision in the same argument? Read it aloud when testing a spoken explanation. “I’m choosing the duty pump as a subsystem of our cooling station. The user needs 10 m³/h at the outlet. At this duty 2 m³/h returns through the bypass, and those are the only discharge branches. I therefore need a pump that supplies 12 m³/h at the required head and fits the station’s connections.” A pump’s serial number can answer a stores clerk. An explanation for an engineer learning the rule makes explicit why the system boundary changes what to ask. E.7:5 gives a worked change of register. If the argument also crosses composition scales, name the wholes involved and establish what carries from one to the other.
+Try the worked passage in the language of the practitioner. Which actual thing plays which part, and how does that change the decision? Read it aloud when testing spoken use. For example, “I’m choosing the duty pump as a subsystem of our cooling station. The user needs 10 m³/h at the outlet. At this duty 2 m³/h returns through the bypass. Those are the only branches, with steady flow, no losses and volumes on the same basis. I need a pump that supplies 12 m³/h at the required head and fits the station’s connections.” E.7:5 gives a worked change of register.
 
-If a sustained course of reading is meant to teach that judgement, return to it in the main explanations when the work changes. An early chapter can treat the pump as a candidate for a specified duty. A later chapter can ask whether a pump’s test can be used to accept delivery at a station outlet. Trace what the test measured and whether a bypass diverts any of the measured discharge before it reaches the outlet. Why look for a bypass at all? Start from where delivery is promised, then work back to the point the test measured. Trace where the measured flow can go between those two points. A return branch matters because some of that flow can reach a different destination. The same reasoning directs a reader investigating a published attendance total to ask which counted visits reached the advertised session when an entrance serves several sessions. The installation or attendance arrangements determine what further evidence is needed in each case. Follow the judgement beyond the first worked example and into the conclusion it supports in the later chapter. When learners are also asked to make such a choice, distinguish what the text has demonstrated from what they decide on their own.
+A guide can return to that judgement later. Could a pump test establish delivery at the outlet? Work back from the promised point to the measurement. Where else could the flow go between them? The same question about an attendance total leads the reader from the advertised session back to an entrance serving several sessions. Local arrangements determine what evidence is needed. Credit learners for the links they find themselves.
 
-Use E.7:4.1 for the inference at each explanatory turn. When the rule asks for a law of composition, identify the subject-matter rule in the argument and use it to obtain the needed result from these constituents. An engineer can then challenge the assumption that makes addition, taking the longer of two durations, or another rule appropriate. Follow that same correspondence into a later explanation in which it changes a choice. If the author names general categories in the introduction and uses only field examples thereafter, the middle of the guide still leaves that reasoning for the reader to construct. C.39.SA:4.3.1 works one decision across equipment, its test method and the work recorded.
+Use E.7:4.1 when the reasoning changes scale. Which arrangement of the parts warrants adding durations, taking the longer duration or applying a different rule? Follow the connection wherever a later conclusion depends on it. C.39.SA:4.3.1 works one decision across equipment, its test method and the work recorded.
 
 When an author uses a case to test an independent choice, identify the choice the prompt leaves open, the sources and help available at that point, and what the learner actually supplied. A problem statement in a brief can support a test of evaluating that formulation. To test formulating the problem, use work in which the learner still had to frame it. An earlier working record can supply that evidence. Apply the same test when the task is to construct a disciplinary model. Inspect which unit, identity criterion, correspondence or decision rule was already given. A worked answer can show how the learner applied it. For independent construction, establish which model choices the learner made and whether the resulting model serves the assigned use. When the learner must also justify those choices, examine the grounds they supplied. If a completed form could be copied, check the result itself and keep attribution open until there is evidence of the learner's work. E.23.CDI:4.2.1 guides the separate decision about how a holder can acquire and demonstrate a capability under its working conditions.
 
@@ -598,33 +596,15 @@ Make the common claim, its scope and its grounds available in the explanation. I
 
 If the text calls the example a stricter model, compare the two models for the same inquiry under B.5.MR.
 
-**What helps whom?** To develop a method, derive the choices, operations and limits from the subject. What makes each result usable at the next choice? To teach it, locate the step that readers may find hard to follow. Choose [an example to help those readers](https://fpf.tools/E.7:4.1) recognise a distinction, reconstruct an operation or see why a limit matters. Can they follow that step already? A direct explanation may suffice.
+**What helps whom?** The method helps the practitioner make and justify the choice. Locate the step a reader may find hard to follow. Use [E.7 §4.1](https://fpf.tools/E.7:4.1) to show what the illustration helps that reader understand and what the passage also establishes as proof, evidence or refutation. If you shorten the passage, preserve that reasoning. A clear step needs no further illustration.
 
-When the same passage also supplies evidence or a proof, identify exactly what warrants the claim. A single counterexample within the domain can refute a universal claim. A single application can illustrate how to proceed. The rule for choosing how to proceed in other circumstances still needs grounds covering those circumstances.
+**Choose meaningful variety.** Which differences in objects, relations, evidence or purposes change the work? Changing numbers in a derivation leaves open how to explain a cause from uncertain evidence or recommend a course under competing purposes. Show what holds across the applications and what changes on subject grounds.
 
-Archetypal Grounding remains a content function of a canonical pattern; it is not a requirement to insert an example into every paragraph, slide or section derived from that pattern.
+To teach a distinction, vary what could mislead a learner while preserving the grounds. Then vary what should change the judgement. A learner can discriminate before stating a complete rule. For further instruction see HCD.5:4.2.1 and HCD.6.1:4.2.2.
 
-**Choose meaningful variety from the promised subject.** Recover the differences in objects, relations, conditions, available grounds and receiving work that the account must handle. Select cases that make those differences intelligible, including ordinary applications as well as contrasts and limits.
+**When to change the case.** Continue it when the earlier choice determines what is still available. For example, one strength test can destroy the only specimen. To explain what two analyses can share, distinguish that specimen from a record of its dimensions. Both analyses can use the record if it applies to the material and conditions each concerns. If a new question needs other objects or a relation the case cannot show faithfully, change the case or give the reasoning directly.
 
-A numerical derivation, a causal explanation with uncertain evidence and a recommendation under competing purposes can require different explanatory moves. Changing numbers within a derivation does not supply the other two.
-
-Readers may need several cases to recognise the same operation in different settings. Explain what remains common and what changes for a subject-specific reason.
-
-For human learning, HCD.5:4.2.1 and HCD.6.1:4.2.2 connect explanations with a distribution of qualified encounters and focused contrasts. Use that contribution when a learner must recognize or use a family that one pair cannot expose. A demonstrated distinction can be available before a complete verbal rule; preserve its qualified examples and conditions instead of inventing a formula. The framework author's obligation is to make the claimed commonality and its basis usable, including the limits of what has been explained.
-
-**Decide whether to continue the same case.** Continuity can make an earlier result, a changing state or the consequences of a choice available to the next operation. It can also avoid reintroducing circumstances the reader already understands. Retain that benefit when the case still shows the relations now needed.
-
-At each consequential transition, return to the subject being explained: which operation or principle is this instance making usable? If a new question needs different objects, a competing method or a condition the case cannot represent faithfully, change the case, juxtapose a contrasting one or use a direct explanation.
-
-Keep the general reasoning connected while examples change. Retain the varied cases needed for that account; shorten incidental story development when it displaces the next required connection.
-
-**Check the account at its promised scope.** Compare what the explanation lets the intended reader recover with what the subject and receiving work require. The reader should be able to explain the governing relation, its grounds and conditions, and use it across the material variations included in the promise. Choose those variations from the subject, not only from what is easy to change inside the chosen setting.
-
-Inspect the correspondence back to the Method or principle being taught as well as the correctness of the example's domain result. Supply a missing general operation, explanation or accessible supplier; add or revise cases when the required correspondence or variation remains hard to recover. Use F.19's evidence and coverage conditions for a reader-recovery conclusion.
-
-Two reservations against one inventory show why a later decision can depend on the result of an earlier one. If the first reservation uses the last available unit, the second cannot be promised from that stock. When the purpose changes to explaining what two methods can share, follow the relevant resource instead. A paper specimen destroyed in the first strength test is unavailable for the second. Its recorded dimensions can inform both analyses if the record applies to the specimens and conditions each analysis concerns.
-
-The first example earns its place because the changed state determines what the second reservation can promise. The second brings out a different question: what remains available after use? Select the account that makes the required relation recoverable. For a reader who can already follow the algebraic derivation above, that derivation can complete the explanation of weighting.
+**Check the promised use.** Can the reader get from the rule to the work and return with a justified decision under the material variations in scope? Vary the work, including differences inconvenient for the author’s chosen setting. Restore a missing operation or its available source. Revise the demonstration when a correspondence remains obscure. Use F.19's evidence and coverage conditions for a claim about what readers recover.
 
 ##### E.8:4.2.2 - Package-form and neighboring-pattern reference discipline
 
@@ -779,6 +759,8 @@ Use this pattern when boundary-facing language - API, protocol, SLO/SLA, complia
 If missed, runtime behavior, governance, and evidence are treated as one undifferentiated promise.
 
 Do not use this pattern merely because the text mentions an API or boundary description. For an unstable cue, keep the passage or observation that prompted the concern. Use B.5.EA when the participant cannot yet express the distinction needed to continue; use A.16.1 when preserving the cue itself is the first useful publication.
+
+Could the report be delivered while the service fails? Where they can come apart, separate the service commitment from the evidence claim.
 
 First admissible action-guiding result: one `A.6.B`-governed atomic claim set or one Claim Register whose claim/use questions are explicit enough for a reader to inspect using the pattern content that defines or constrains the claim, or a named project-side FPF kind and reference.
 ```

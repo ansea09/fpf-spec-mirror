@@ -6,12 +6,12 @@ section_id: "A.6.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.5/A.6.5__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.5 — Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline"
   - "A.6.5:5 — Archetypal Grounding"
-line_start: 25926
-line_end: 25972
+line_start: 25892
+line_end: 25938
 dependencies:
   - "A.15.3"
   - "A.6.0"
@@ -61,10 +61,10 @@ When a direct relation among an episteme and other entities is current, its defi
 
 #### A.6.5:5.4 - Relation-dependent result wording
 
-After machining, the machined component can remain the same physical entity in a changed state. It does not acquire a special result kind. Start with one question: **did this same component continue through the change, or did a new entity begin?**
+**Whose identity matters?** A component can continue through machining while a new assembly begins. Check each identity separately.
 
 1. **Same component continued.** Name that component, the characteristic that changed, and the machining transformation. Use the pattern that defines that characteristic and A.3.4 for the bounded change. The component's identity continues; calling it the work's “result” adds no kind, participant meaning, or relation.
-2. **A new entity began.** Use this branch only when a current definition supplies an admitted identity-inception predicate and identity rule and the current Work and change facts satisfy them. If no such definition exists, return one missing identity-inception result naming the candidate entity, relevant work and change facts, required inception predicate, and receiving use. Do not infer a generic work-result relation.
+2. **A new entity began.** Locate the first boundary at which the applicable identity rule and inception predicate hold. To attribute inception to Work, connect the contributing changes to that first satisfaction (A.15.PROD §§4.3–4.5). If the rule is missing, identify the candidate entity, missing predicate, receiving use and relevant state or change facts. Keep any supported local result (§4.7 of A.15.PROD).
 3. **The sentence names another relation.** Rewrite it with its one verb and participants before declaring slots. For example, `Component_C was delivered to AssemblyCell_2` selects one candidate delivery claim about that item and receiver, not a `result` kind. Recover that direct relation's definition and any additional participant meanings it requires; if that definition cannot be recovered, return a missing-relation result. Handle an evaluation or acceptance sentence separately when that is the wording rather than listing possible pattern families.
 
 Only the direct relation selected by one of those sentences receives a compatible `RelationSignature`, and only when reusable typed use is current. Its assertion episteme records that relation; A.6.5 neither invents a broad result participant nor turns the domain choice into a catalogue.

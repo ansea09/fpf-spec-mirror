@@ -6,12 +6,12 @@ section_id: "A.2.6:19"
 section_title: "Annexes (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__020_annexes-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:19 — Annexes (informative)"
-line_start: 8285
-line_end: 8332
+line_start: 8262
+line_end: 8311
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -70,12 +70,14 @@ The specification does not mandate a concrete serialization.
 
 ```python
 def evaluate_membership(scope, target_slice, interpretation_basis):
-    required = scope.required_inputs(target_slice)
-    if not interpretation_basis.resolves_all(required):
+    known = interpretation_basis.resolved_values_for(scope, target_slice)
+    remaining = scope.predicate.simplify(target_slice, known)
+    if remaining.is_constant():
+        return TRUE if remaining.value else FALSE
+    if remaining.needs_missing_resolution():
         return UNKNOWN
-    resolved_inputs = interpretation_basis.resolve(required)
-    return TRUE if scope.predicate(target_slice, resolved_inputs) else FALSE
+    raise IncompleteEvaluation
 ```
 
-`required_inputs` identifies the selector resolutions and any translation inputs needed by this scope predicate under the bound `interpretationBasis`. `resolves_all` requires resolved values, not merely available keys or selector tokens; a present but unresolved rig token therefore yields `UNKNOWN`. The full slice remains bound as `targetSlice`; only the needed resolutions are supplied to predicate evaluation. `UNKNOWN` belongs to the evaluation result because a required input is unavailable. The underlying membership predicate remains bivalent for an exact, fully interpreted scope and slice.
+Bind all three arguments first (§6.0). Resolve selector designations and translation inputs under that basis. Simplify with the predicate’s decision rules for this scope and the values obtained. A constant result here means the rules settle the truth value. For a conjunction, one failed requirement returns `FALSE` and joint satisfaction returns `TRUE`. Use any established dependencies too. Use this sketch where the rules can decide the residual conditions or identify which missing resolutions still prevent a decision. Failure to complete a calculation is no membership result. In §11.1 the unresolved rig token matters at 140 °C. At 160 °C temperature alone excludes the slice. The evaluation does not alter the slice or the bivalent membership predicate.
 

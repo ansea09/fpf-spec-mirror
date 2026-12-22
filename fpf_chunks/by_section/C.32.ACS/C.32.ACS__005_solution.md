@@ -6,12 +6,12 @@ section_id: "C.32.ACS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:4 — Solution"
-line_start: 83821
-line_end: 83889
+line_start: 83588
+line_end: 83656
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -67,7 +67,7 @@ Work in this order:
 2. Use C.32.HCS when a family starting point is needed. Directly recoverable project pressure or adequate existing criteria can supply the starting point. Source catalogues supply possible heads whose project bindings need examination.
 3. Build draft project criteria rows. There may be dozens of draft rows when broad scanning is needed, but each row must have a possible bearer, use reason, and pattern for the next question.
 4. For each source or starter head, decide whether it is one architecture characteristic, one C.25 Q-Bundle, one Q-Bundle slot, or only source vocabulary.
-5. Narrow the optimization-indicator core. Three to five rows is an attention heuristic. More rows require a use reason, such as a regulated trade-off study or a multi-team decision. Preserve every applicable non-compensable constraint and necessary guardrail; the small core does not limit their number.
+5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. Three to five indicators can be a starting point for discussion.
 6. Classify remaining admitted rows as `monitoredGuardrail` or `contextOnly`. A guardrail protects a binding condition or guards against a loss caused by optimizing another row; a context-only row helps interpretation but does not drive optimization now.
 7. Bind each admitted row to its bearer or selected structure, scale form, applicable polarity, current reading or no-reading reason and receiving use. Examine material proxy risk and protect the characteristics or constraints it could compromise. Add a source-return condition when returning to omitted source detail can change that use.
 8. Reference `C.32.ACE` only after the row exists and an eval program is needed for current characterization, candidate comparison, monitoring, or preparing inputs for `A.19.SelectorMechanism`.
@@ -75,7 +75,7 @@ Work in this order:
 
 #### C.32.ACS:4.3 - Row use classes
 
-Use `optimizationIndicator` only when the row can responsibly guide architecture changes now. A project normally carries only three to five such rows.
+Use `optimizationIndicator` when the quantity guides a proposed change or distinguishes eligible alternatives under the current preference (§4, step 5).
 
 Use `monitoredGuardrail` when the row protects a binding condition or guards against a loss caused by optimizing another row. Guardrails can have readings and eval results, but they do not define the cycle's optimization direction.
 
@@ -85,7 +85,7 @@ Use `contextOnly` when the row helps interpretation but should not drive improve
 
 **Stop condition.** Stop C.32.ACS when the criteria needed for the receiving question have their use class, bearer or selected structure, scale form, relevant scope and conditions, material proxy risk and protected losses, plus any ACE, Q-Bundle or source-return contribution that the use needs. A precise unresolved draft can finish a question about what remains missing; it cannot stand in for a usable criterion.
 
-**Lowering condition.** Remove optimization use when a row no longer guides the next change or its material proxy risk is uncontrolled. Classify it as a guardrail or context only when it can support that use; otherwise retain the unresolved question and stop reliance on it. A missing scale or other binding can remain in a draft for repair. Keep a term as source vocabulary only when its project concern or use cannot be recovered. Use C.32.HCS for a missing family starting point and C.25 for a composite quality; measurement, evaluation, comparison and decision uses retain their own conditions.
+**Lowering condition.** Remove optimization use when the quantity neither guides a change nor distinguishes eligible alternatives under the current preference. Also stop relying on it for optimization if a material proxy risk remains uncontrolled. Classify it as a guardrail or context only when it can support that use; otherwise retain the unresolved question and stop reliance on it. A missing scale or other binding can remain in a draft for repair. Keep a term as source vocabulary only when its project concern or use cannot be recovered. Use C.32.HCS for a missing family starting point and C.25 for a composite quality; measurement, evaluation, comparison and decision uses retain their own conditions.
 
 #### C.32.ACS:4.4 - Improvement-cycle use
 
@@ -105,9 +105,9 @@ ArchitectureCharacteristicImprovementRow@Project:
   useClass:
   currentArchitectureReadingRefOrQualitativeState:
   evalResultRefs?:
-  intendedArchitectureChangeDirection:
+  intendedArchitectureChangeDirection?: where this row guides a change
   candidateSelectedStructureChangeRefs?:
-  expectedGain:
+  expectedGain?: for a proposed improvement
   protectedLosses:
   observedReadingAfterChange?:
   nextSynthesisTrigger?:

@@ -6,12 +6,12 @@ section_id: "E.15:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:3 — Forces"
-line_start: 118038
-line_end: 118048
+line_start: 117795
+line_end: 117805
 dependencies:
   - "C.18"
   - "C.19"
@@ -37,7 +37,7 @@ keywords:
 | Fast repair vs continuity | A local correction should stay cheap, while material predecessor functions and dependent uses must not disappear. |
 | Exact comparison vs semantic change | A textual diff locates changed words; it does not decide whether an idea, action, or result changed. |
 | Reuse vs reverification | Unaffected results should be reused, but only after the dependency that made them unaffected is understood. |
-| One good repair vs useful alternatives | Extra candidates help when there are plausible repairs to choose among. They add unnecessary work when one bounded non-dominated repair is already understood. |
+| One good repair vs useful alternatives | Compare plausible alternatives when a trade-off could change the choice. A single non-dominated repair can still face a serious rival. |
 | Precision vs working language | Ontological repair may need sharper distinctions, but the resulting whole pattern must remain readable and usable in a project. |
 | Stable history vs current use | Old editions remain exact historical sources, while current reliance must name the edition it uses. |
 

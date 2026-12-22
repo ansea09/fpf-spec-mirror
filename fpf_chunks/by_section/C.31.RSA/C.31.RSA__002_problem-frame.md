@@ -6,12 +6,12 @@ section_id: "C.31.RSA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:1 — Problem frame"
-line_start: 81093
-line_end: 81142
+line_start: 80876
+line_end: 80925
 dependencies:
   - "A.10"
   - "A.19"
@@ -72,7 +72,7 @@ ReusableStructureTriage:
   stopCondition:
 ```
 
-Use a fuller accounting description when the receiving question needs its structure references and accounting rule. Ordinary use stops when the practitioner knows where reusable structure lives, where bespoke residue grows, what can be refactored and what remains a bounded exception. Retaining or sharing that answer need not create another form.
+Use a fuller accounting description when the receiving question needs its structure references and accounting rule. Stop when the practitioner can answer the question asked. Locating a reusable part may suffice. For a proposed refactoring, identify the local work that would remain. Retaining or sharing that answer need not create another form.
 
 What goes wrong if C.31.RSA is missed:
 

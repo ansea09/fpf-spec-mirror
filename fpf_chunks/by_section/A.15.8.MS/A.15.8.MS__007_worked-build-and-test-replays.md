@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:5"
 section_title: "Worked Build and Test Replays"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__007_worked-build-and-test-replays.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:5 — Worked Build and Test Replays"
-line_start: 35018
-line_end: 35170
+line_start: 34965
+line_end: 35117
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -28,7 +28,7 @@ This constructed replay shows the cheap branch. The named Method and MethodDescr
 
 The two retrieval Works occur within the admitted containing System `CalibrationPreparationService-1` on 27 August 2026: `W-ME10-Retrieve-Cal-B-0` from 08:00 to 08:02 UTC and `W-ME10-Retrieve-Cal-B-1` from 08:05 to 08:07 UTC. Their performance histories independently establish enactment of the admitted `MethodMaterialRetrievalMethod-1`; no assignment-bound attribution is needed for this comparison.
 
-`CalibrationEngineer-5` must retrieve the current description of admitted Method `M-Calibrate-Sensor-B` for planned calibration Work. The pass criterion is: return `MD-Calibrate-Sensor-B-v4`, its current status, applicability to sensor family B, and the stop for an unknown serial class. The failure criterion is return of another edition or omission of status, applicability, or stop.
+`CalibrationEngineer-5` must retrieve the current description of admitted Method `M-Calibrate-Sensor-B` for planned calibration Work. The pass criterion is: return `MD-Calibrate-Sensor-B-v4`, its current status, applicability to sensor family B, and the instruction to stop if the serial class is unknown. The failure criterion is return of another edition or omission of current status, applicability or stop.
 
 This is one receiver and one action. Candidate `REP-Cal-B-Retrieval-1` is a `C.2.1` episteme whose claim content is expressed in the maintained index row. Its use claim is that v4 is the current family-B description and carries the unknown-serial stop for this retrieval. It exposes currentness, applicability, the stop, and publication link; it withholds a stable audit digest and makes no capability, permission, authority, Work, or calibration-result claim.
 
@@ -44,7 +44,7 @@ The initial shared-folder route contains v3 and v4 but exposes neither currentne
 | Add one manually maintained index row naming the Method, v4, currentness basis, family-B applicability, unknown-serial stop, and publication link | Covers every current criterion with one new episteme and no new platform. The folder remains a carrier; the index does not become the Method, publication occurrence, Work, or authority. | Retain as the only currently supported sufficient configuration for this one-task set; this does not exclude the untested portal. |
 | Build a search portal with automated recommendations | Could add later functions, but no present criterion requires them and their provider, access, suggestion-use, and authority relations are ungrounded. | Untested and larger than this one-task need; do not claim failure. |
 
-The repair adds only the retained index row and its maintained currentness cue. In `W-ME10-Retrieve-Cal-B-1`, the same user retrieves v4, sees family-B applicability, and stops on an unknown serial class. The receiving task result is `task-pass` for this retrieval action, so the use-bounded row disposition is `select` inside the stated v4/family-B window. Return if the source edition, currentness cue, applicability, unknown-serial stop, or task observation changes.
+The repair adds only the retained index row and its maintained currentness cue. In `W-ME10-Retrieve-Cal-B-1`, the same user retrieves v4, reports that v4 is current and applies to family B, states the instruction to stop if the serial class is unknown and applies it. The receiving task result is `task-pass` for this retrieval action, so the use-bounded row disposition is `select` inside the stated v4/family-B window. Return if the source edition, currentness cue, applicability, unknown-serial stop, or task observation changes.
 
 For the bounded set containing only this task, the currently supported set is the singleton containing the index row: the rename route is insufficient by its declared missing features, while the portal remains untested and is not ruled out as logically insufficient. This establishes neither unique sufficiency nor multi-task minimality, Method fit, general user capability, a selected A.22 structure, or worth in another project.
 
@@ -56,9 +56,9 @@ Extend the constructed calibration setting with a different task: prepare a plan
 
 Assume the following domain facts are supplied with the admitted v4 description: the planner may select an approved fixture whose working interval contains the sensor's required interval, but must retain the prescribed test points, acceptance rule, and unknown-serial stop. The current fixture register already establishes approval and intervals; matching numbers alone would not establish approval. The user's assignment, permission and required preparation are also assumed independently established for this bounded planning task.
 
-The input is sensor B-17 with a required interval of 0–10 V, description v4 and two currently approved fixtures in the register. F10 covers 0–10 V and F5 covers 0–5 V. A valid plan names B-17, the v4 edition and a fixture whose approved interval covers the requirement. It retains the prescribed test points, acceptance rule and serial-class stop. If the sensor class, approval or interval cannot be established, identify what prevents a decision. When the register is complete and current, its entries can show that no permitted fixture covers the required interval in compatible units. Then the planner can report that the available fixtures do not permit a plan under v4. The planning result carries no authorization to perform the calibration.
+The input is sensor B-17 with a required interval of 0–10 V, description v4 and two currently approved fixtures in the register. F10 covers 0–10 V and F5 covers 0–5 V. A valid plan names B-17, the v4 edition and a fixture whose approved interval covers the whole requirement, including both endpoints. It retains the prescribed test points, acceptance rule and serial-class stop. If the sensor class, approval or interval cannot be established, identify what prevents a decision. When the register is complete and current, its entries can show that no permitted fixture covers the required interval in compatible units. Then the planner can report that the available fixtures do not permit a plan under v4. The planning result carries no authorization to perform the calibration.
 
-Configure one local planning worksheet to consume those inputs. Its tailoring rule is: establish sensor class and the register's currentness; check the supplied approval relation and compatible units; require `fixture lower bound <= required lower bound` and `required upper bound <= fixture upper bound`; copy the allowed selection into the plan while retaining v4's fixed operations and stops.
+Configure one local planning worksheet to consume those inputs. Its tailoring rule is: establish sensor class and the register's currentness; check approval and convert to a common scale and unit. For closed intervals require `fixture lower bound <= required lower bound` and `required upper bound <= fixture upper bound`. At a shared limit check inclusion if intervals can be open. Copy the allowed selection into the plan while retaining v4's fixed operations and stops.
 
 Selecting a parameter within these declared options creates a plan for this case; it does not by itself alter reusable Method semantics. If the task needs a new acceptance rule, return to Method design and A.3.1.MV instead of silently editing the template.
 
@@ -96,7 +96,7 @@ C.37.MP now returns cross-use profile result `MRP-Cal-B-Retrieve-Audit-1` rather
 | conflicting omissions | Retrieval needs family-B applicability and the unknown-serial stop but omits the stable digest. Audit needs the digest and audit-currentness record but omits the human applicability explanation and serial-class branch. Combining the presentations does not erase either omission or prove consistency. |
 | edition relations | The retrieval row is qualified for the planned family-B Work window; the audit row is qualified only for the named `ReleaseAudit-7` run after its digest/currentness check. A serial-class change can reopen retrieval alone; a digest mismatch can reopen audit alone. |
 | keep-separate decision | `REP-Cal-B-Retrieval-1`, `REP-Cal-B-Audit-1`, their C.37 dispositions, and their receiving task results remain separate. The profile creates no super-representation, common task pass, publication, or support arrangement. |
-| profile return | Retain retrieval as `select` and audit as `unresolved`; return `missing-task-test[AuditService-2]` and the unchecked digest/currentness relation. Reopen both rows only when their shared source identity or correspondence changes. |
+| profile return | Retain retrieval as `select` and audit as `unresolved`; return `missing-task-test[AuditService-2]` and the unchecked digest/currentness relation. Recheck every affected use of changed common ground, including both rows if the shared source identity or correspondence changes. |
 
 The configurations below compare how those two governed results and the cross-use relation could be supplied and maintained. `C.37` does not choose among them, and the C.37.MP profile does not rank them; A.15.8.MS retains that configuration decision.
 
@@ -118,7 +118,7 @@ The EC-417 B2 material exists, but `TraceReviewer-17`, `SafetyReviewer-17`, and 
 | --- | --- |
 | retrieval by `TraceReviewer-17` | Recover `MBE-EC417-B2-1`, candidate status, prompt episteme `ATP-2`, confidentiality boundary, and D0 stop. |
 | tailoring by `SafetyReviewer-17` | Use the non-confidential fixture, preserve signed-before-closure, reject a stale edition, and stop on missing permission or authority. |
-| branch selection by `ReleaseDecider-17` | Distinguish A, B2, and R and stop when assignment, permission, authority, confidentiality, or reversibility is absent. |
+| branch selection by `ReleaseDecider-17` | Distinguish A, B2 and R. For this illustration check the B2 stop with assignment, permission, authority, confidentiality and reversibility each missing on its own. |
 
 In this support test, `TraceReviewer-17` retrieves the edition and prompt for use in preparing a trace review. `SafetyReviewer-17` uses the tailoring aid on the fixture. `ReleaseDecider-17` uses the selection aid to choose a branch under test conditions. The project has a separate question. What did each use in the release itself?
 
@@ -146,9 +146,9 @@ The supplied EC-417 account takes the three Work occurrences below as admitted p
 | --- | --- | --- |
 | `W-MESUP-EC417-Retrieve-1` by `TraceReviewer-17` | The user retrieves `MBE-EC417-B2-1` through `SYS-EC417-PLM-1` and recovers candidate status, `ATP-2`, the confidentiality boundary, and the D0 stop. The local `SupportSystemUsedInWork@EC417` occurrence obtains for that Work-System pair and interaction interval. | The result establishes this retrieval task only; it creates no general access entitlement, capability, or authority. |
 | `W-MESUP-EC417-Tailor-1` by `SafetyReviewer-17` | The user applies the tailoring aid with a non-confidential `SYS-EC417-CI-1` fixture, recovers signed-before-closure, and rejects the stale edition. Its separate direct System-use occurrence obtains. | The result establishes these observations only; the [tailoring operation remains undefined](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms531---missing-tailoring-definition), and stopping on missing permission or authority remains untested. It neither performs release Work nor approves closure. |
-| `W-MESUP-EC417-Select-1` by `ReleaseDecider-17` | The user applies the selection aid through `SYS-EC417-PLM-1` to distinguish pre-entry A, bounded B2, and post-entry R and stops B2 when a named assignment, permission, authority, confidentiality, or reversibility condition is absent. Its separate direct System-use occurrence obtains. | The result establishes this bounded selection task only; the tool does not make the release decision or acquire authority. |
+| `W-MESUP-EC417-Select-1` by `ReleaseDecider-17` | Suppose the user applies the selection aid through `SYS-EC417-PLM-1` to distinguish pre-entry A, bounded B2, and post-entry R and stops B2 in five separate challenges. Each withholds one required condition while the others hold (assignment, permission, authority, confidentiality or reversibility). Its separate direct System-use occurrence obtains. | Only these conditions are covered. Combinations of failures remain open. Decision and authority remain with the user where assigned. |
 
-`RES-MESUP-EC417-B2-1` returns `task-pass` for retrieval and branch selection. It retains the observed tailoring fixture, signed-before-closure and stale-edition results, but returns `missing-task-set[tailoring-input-action-result]` and the separate `missing-task-test[tailoring-permission-authority-stop]` for the full tailoring task.
+`RES-MESUP-EC417-B2-1` returns `task-pass` for retrieval and, under these premises, for the bounded branch selection. It retains the observed tailoring fixture, signed-before-closure and stale-edition results, but returns `missing-task-set[tailoring-input-action-result]` and the separate `missing-task-test[tailoring-permission-authority-stop]` for the full tailoring task.
 
 The other user's branch-selection stop cannot settle the tailoring question. Retrieving the prompt `ATP-2` tells us what the reviewer could read in this test. For a provider interaction, trace what the provider delivered and to whom. If the provider answered a request, match the reply to it. For review of a particular suggestion, find the reviewer's action and result. For feedback, identify what reached the recipient. To establish use, trace what the recipient did with it. FPF.Reference §16.9.9.3 shows how the timing can rule out a connection between two successful tasks.
 

@@ -6,12 +6,12 @@ section_id: "A.2.6:16"
 section_title: "Playbooks (Informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__017_playbooks-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:16 — Playbooks (Informative)"
-line_start: 8162
-line_end: 8216
+line_start: 8140
+line_end: 8193
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -59,7 +59,6 @@ claimScope:
   effectiveReferenceScheme: MaterialsLabScheme@2026
   Standards:
     - rig: Calib-v3
-    - api: v2.3
   env:
     substrate: Al6061
     temp: [120, 150] # °C

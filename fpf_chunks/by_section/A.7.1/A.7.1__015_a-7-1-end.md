@@ -6,12 +6,12 @@ section_id: "A.7.1:End"
 section_title: "A.7.1:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__015_a-7-1-end.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:End — A.7.1:End"
-line_start: 28478
-line_end: 28479
+line_start: 28448
+line_end: 28449
 dependencies:
   - "A.11"
   - "A.7"

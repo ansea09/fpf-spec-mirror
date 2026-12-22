@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 18093
-line_end: 18410
+line_start: 18059
+line_end: 18376
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -329,7 +329,7 @@ Changing the PrincipleFrame's own citation or dependency claim changes its claim
 
 Apply C.2.1 first. Every `U.Episteme` is identified by its complete interpreted claim content (`ClaimGraph`), one EntityOfConcern, and its effective interpretation rules (`ReferenceScheme`). Changing any member of this mandatory triple identifies another episteme. That episteme is a `U.Signature` only when it independently satisfies A.6.0 membership. A changed discriminator, `SignatureId`, or `signatureRef.edition` value does not by itself establish signature membership or historical continuity.
 
-A change to `imports` or `provides` changes the consumer signature's identity only when it changes that signature's own claim content. A changed provider or provider edition can instead leave the consumer episteme unchanged while requiring the named dependency or source-use assertion, resolution result, replay result, or currentness judgment to be reconsidered.
+Apply all three tests to a change in `imports` or `provides`. A new provider edition can change the interpretation of unchanged wording. If the consumer episteme is unchanged, recheck only the affected dependencies, source uses, resolution, replay or currentness claims.
 
 A changed later use does not change the signature unless the change alters one of its C.2.1 identity discriminators. For example, a new mechanism realization remains a new realization, and a new publication layout remains a new publication form.
 

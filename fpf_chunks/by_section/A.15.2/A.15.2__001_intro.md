@@ -6,12 +6,12 @@ section_id: "A.15.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:intro — Intro"
-line_start: 32431
-line_end: 32460
+line_start: 32407
+line_end: 32436
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,11 +73,11 @@ keywords:
 
 1. Establish what must be supplied over the horizon, to whom and by when. Identify the existing subject the plan concerns, whether it is an asset to be serviced, a service System or another present entity. Work back from each result to what someone will have to do, including any handoff that makes it usable. An available result may already supply a needed contribution.
 2. Choose PlanItems at the points where someone needs to allocate a performer, reserve a resource or coordinate a dependency. For each, state the intended performance, Method or Method family, window or entry condition, and intended performer System or local system-role-kind condition.
-3. Establish how the intended performances can fit together under their common constraints. One feasible allocation can settle an order to make a schedule. If the plan promises service across choices left to others, establish a workable response to each allowed combination using the information and authority available when a choice must be made. State the extent of the coordination actually justified.
+3. Establish how the intended performances can fit together under their common constraints. One feasible allocation can settle an order to make a schedule. If the plan promises service across choices left to others, work out how the performers can respond to all allowed combinations. At each decision they need one feasible, authorised response across the situations they cannot yet distinguish. State the extent of the coordination actually justified.
 
 **Filled ordinary example.** A plan about existing `Lathe-7`, interpreted under `FabMaintenanceScheme-E2`, can set horizon `2026-07-27`, item `inspect-spindle`, method `SpindleInspectionMethod-E2`, window `08:00–09:00`, intended performer System `MaintenanceTech-4` with local kind `MaintenanceTechnicianSystemRole`, a one-hour machine reservation, dependency `lockout complete`, and baseline `normal vibration`. The team can coordinate the rota and reservation for that day from this content and stop before selecting a later fulfilment or variance comparison. If lockout will not be complete by 08:00, the planners defer that item or revise its window and reservation.
 
-**Detailed authoring and later comparison.** Use §4.1–4.4 to settle plan identity, item content and organization. Open §4.5 only when a receiving question asks whether an independently identified Work occurrence fulfilled or deviated from a plan item. Choose the smallest A.6.RCD result that this comparison needs.
+**Detailed authoring and later comparison.** Use §4.1–4.4 to settle plan identity, item content and organization. Use §4.5 for fulfilment or variance, including whether any performance or permitted combination qualified by the deadline. Choose the smallest A.6.RCD result that this comparison needs.
 
 **Stop condition.** Stop once a system can coordinate the intended work at the needed granularity. Assess any separate claim introduced at step 3 under its governing pattern, while retaining a WorkPlan whose intended-work content meets §4.1. If no pattern states the predicate needed for a later fulfilment, variance, or occurrence-facing relation, stop only that stronger use; the plan and any local comparison whose predicate and supporting facts can be stated remain usable.
 

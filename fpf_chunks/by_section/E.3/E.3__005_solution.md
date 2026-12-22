@@ -6,12 +6,12 @@ section_id: "E.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:4 — Solution"
-line_start: 103158
-line_end: 103199
+line_start: 102940
+line_end: 102981
 dependencies:
   - "E.1"
   - "E.2"
@@ -69,7 +69,7 @@ Apply the priority to the disputed choice and retain the other obligations. Seve
 
 When the case would need an exception, use only an exception the governing terms authorize for these circumstances. If the mandate does not cover the conflict, keep the affected action on hold. To change a rule or priority for future cases, obtain the decision of the body or bodies empowered to change it. Record the rationale, affected scope, Pillar Impact Analysis and edge effects of an FPF change under E.9. For an exception governed by the FPF policy in §6, its DRR, rationale and expiry are required. An organization’s own policy sets the terms for exceptions within its authority. An earlier ruling governs a later case only when the governing terms give it that reach.
 
- **Graph Rule** — The precedence graph MUST be acyclic; any new edge that would form a cycle is **rejected**.
+**Graph Rule.** The precedence graph MUST be acyclic. Reject a proposed explicit edge that would create a cycle among governing priorities. Apply defaults only within those priorities. Check them together. If several default edges would jointly complete a cycle, retain the governing priorities and hold the choices the defaults leave unresolved. The order in which you read the defaults cannot settle that conflict.
 
 A release-schedule rule classified as Gov takes priority over a conflicting performance-tuning preference classified as Prag when the ranks and applicable explicit priorities leave the choice to the class order.
 

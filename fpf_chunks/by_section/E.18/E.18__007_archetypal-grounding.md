@@ -6,12 +6,12 @@ section_id: "E.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:6 — Archetypal Grounding"
-line_start: 123419
-line_end: 123496
+line_start: 123134
+line_end: 123211
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -68,7 +68,7 @@ OperationalGate G17 separately applies GP1 to J17's check result and the indepen
 
 C requires exact source-result identity, complete arity, both calibration-dependent branches, their joint basis and separation of check results from gate decision. F asks which results of episode 17 support current launch reliance and which uses must reopen when that basis changes; it stops a stronger continuation at unresolved participants, relations or incomplete join input.
 
-beta(pA)=A17 and beta(pJ)=J17. rho(qA-source)=bA-source and rho(qA-result)=rA17. rA17 is also an argument of J17, so its participant node and result-binding relation node are identified as specified in 5.1. The complete source-use walk is pM17 → qM-result=p-rM17 → qA-source → pA17 → qA-result=p-rA17 → qJ=pJ. Each step follows the corresponding application, sourceResult or leftResult incidence. At qJ retain rB17, JP1, the controller and returnedValue as well. The path shows actual source use; A17 and B17 may run in parallel.
+beta(pA)=A17 and beta(pJ)=J17. rho(qA-source)=bA-source and rho(qA-result)=rA17. rA17 is also an argument of J17, so its participant node and result-binding relation node are identified as specified in 5.1. The complete source-use walk is pM17 → qM-result=p-rM17 → qA-source → pA17 → qA-result=p-rA17 → qJ=pJ. Each step follows the corresponding application, sourceResult or leftResult incidence. At qJ retain rB17, JP1, the controller and returnedValue as well. The path shows actual source use; it imposes no order between A17 and B17. Concurrent execution also requires compatible timing and available resources.
 
 For a concrete cut at J, choose the entry boundary `{p-rA17, p-rB17, p-JP1, p-controller}` and exit boundary `{qJ=pJ}`. The path family contains exactly the four one-incidence paths from those entries to qJ under j17's argument/application meanings. The cut kJ consists of its leftResult, rightResult, joinRule and controller incidences. It intersects each named path. Preserve the full qJ, including its returnedValue incidence, even though that incidence is not in this cut. A cut valuation may return the role-indexed tuple <left:rA17, right:rB17, rule:JP1, controller:the identified controller>; it is not a count of independent measurements.
 
@@ -76,7 +76,7 @@ nu0 reports the historical returns on their connection positions and has a separ
 
 ConstrainTo at qA-result applies the named current-region rule. CalibrateTo cites C3 for the identified measurement claim. CiteEvidence retains the measurement evidence and the claim it supports. AttributeTo cites the actual result/argument chain supporting the provenance claim. The four annotations preserve sigma3 and the historical occurrences; an ordinary sentence can carry them when no durable replay record is needed.
 
-**Change the shared basis and complete the join.** Suppose independently grounded C4 applies to the same raw sample and window with 1.1 A/count, and the currentness rule now requires C4 for continued use. First nu1 can reassess reliance on the unchanged S17: its historical return is still (40 A,true), while both dependent uses and their joint result require reconsideration. Preserve historicalCalibration:C3; change currentCalibration to C4 with its from/to account and required GateCrossing. Establish a changed L when the corrected current is obtained. These use changes do not rewrite bA-cal or bB-cal.
+**Change the shared basis and complete the join.** Suppose independently grounded C4 applies to the same raw sample and window with 1.1 A/count, and the currentness rule now requires C4 for continued use. First nu1 can reassess reliance on the unchanged S17: its historical return is still (40 A,true), while both dependent uses and their joint result require reconsideration. Preserve historicalCalibration:C3; change currentCalibration to C4 with its from/to account and, here, a GateCrossing under the stipulated calibration-change profile. Establish a changed L when the corrected current is obtained. These use changes do not rewrite bA-cal or bB-cal.
 
 The actual dependence closure contains A, B, J, the consuming gate use and dependent publication faces. It excludes new acquisition of the unchanged raw sample and rerunning independently supported Q17.
 
@@ -86,7 +86,7 @@ Mixed rA18/rB17 with known different calibration editions yields false under JP1
 
 A useful short note is enough for immediate coordination:
 
-> C4 now governs current reliance on sample M17. Reconsider both current checks and their JP1/GP1 decision; retain the raw sample and independent qualification. The corrected current is 44 A: the work region admits it, but the 43 A limit does not. Retain the old episode's results and cite the new application/result bindings for the recalculation.
+> C4 now governs current reliance on sample M17. Reconsider both current checks and their JP1/GP1 decision; retain the raw sample and independent qualification. The corrected current is 44 A: the work region admits it, but the 43 A limit does not. Retain the old episode's results and if recalculation is performed, cite its new application and result bindings.
 
 For replay, retain the exact source/result bindings, C3/C4, rules, application extents, both refreshed results, joint decision and affected faces. The note and record report the grounds; they do not create the occurrences.
 
@@ -101,11 +101,11 @@ A new uncertainty or suitability valuation may preserve S; substituting a select
 
 *Supply chain.* To decide whether a delivered lot can enter stock, follow that lot from receipt to its applicable incoming-inspection condition. Identify what arrived, what was checked and which result the receiving decision uses. Receipt is dated `U.Work`; the receipt record can help identify the lot. An inspection made after delivery can inform a later supplier choice if its findings apply to the supplies then being compared. To explain the choice for the order already placed, look for the information available when that choice was made. If revised quality data change a comparison or plan, follow their actual uses and update the affected publication faces.
 
-When an incoming lot moves from the supplier-receipt position to the internal-QC position and its locality binding changes, record the crossing with `CrossingRef`, the A.2.6 locality fact, the rule that permits the change, and the A.21 gate. If the two labels also use different local senses, identify their F.17 cells and test the F.9 Bridge, the C.2.1 bounded-use claim, and current reliance separately.
+Suppose the receipt profile requires a gate for transfer to internal QC. When an incoming lot moves from the supplier-receipt position to the internal-QC position and its locality binding changes, record the crossing with `CrossingRef`, the A.2.6 locality fact, the rule that permits the change, and the A.21 gate. If the two labels also use different local senses, identify their F.17 cells and test the F.9 Bridge, the C.2.1 bounded-use claim, and current reliance separately.
 
 A penalty appears only when a current policy is cited through `PolicyIdRef`, the policy applies, its rule supports the penalty, and any separately needed authority relation and participants are established. Comparators remain pinned to the named `CG-Spec` value and edition.
 
-*Neural-net functional structure.* Loci: `U.Signature(profile=FormalSubstrate)` declaration (typed tensor-operation declaration) -> mechanism (combinator algebra) -> UNM (dataset normalization; **TransportRegistry^Phi**) -> selection (architecture and hyperparameter set; Pareto set over accuracy@ratio and FLOPs@ratio) <-> planning (compute budget horizon) -> Work (training-run occurrences admitted under `U.Work`; any Delta is stated in a separate record) -> refresh (parity inserts; covering the actual dependency closure in 5.13). Faces pin **DescriptorMapRef.edition** and **DistanceDefRef.edition** when QD telemetry values are shown; illumination remains **report-only telemetry** by default.
+*Neural-net functional structure.* Loci: `U.Signature(profile=FormalSubstrate)` declaration (typed tensor-operation declaration) -> mechanism (combinator algebra) -> UNM (dataset normalization; **TransportRegistry^Phi**) -> selection (architecture and hyperparameter set; Pareto set over accuracy@ratio and FLOPs@ratio) <-> planning (compute budget horizon) -> Work (training-run occurrences admitted under `U.Work`; any Delta is stated in a separate record) -> refresh (parity inserts; covering the actual dependency closure in 5.13). Faces pin **DescriptorMapRef.edition** and **DistanceDefRef.edition** when QD telemetry values are shown; illumination remains **report-only telemetry** by default. Changing the normalization of test data reopens the dependent scores and Pareto comparison. Retraining need not follow if training was independent of those data and scores.
 
 *Developed product, then application - network case.* Development, later application, and further use keep separately identified TFS values when they have their own identified objects, Work occurrences, local position bindings, `DesignRunTag` boundaries, and change boundaries. A tool may be made, then used to make a chair, then the chair may be used while a person writes a text. Apply `E.18.NET` to select those TFS members and cite each exact production, use, participation, or other cross-member relation with its defining predicate and occurrence rule. The cross-member claim uses that direct occurrence, not an internal connection position from one member. If its required predicate or occurrence rule is absent, return `missing-governor`.
 
@@ -113,5 +113,5 @@ A penalty appears only when a current policy is cited through `PolicyIdRef`, the
 
 E.18 defines each member's internal structure; its 5.13 refresh rule covers every dependent use through the needed PathSlices. A reader-facing *role* label remains ordinary wording until E.10.ROLE recovers its meaning; neither that label nor a feedback arrow makes the members one TFS or supplies the cross-member relation.
 
-**Cross-pattern boundary slice (QD archive).** A QD selector returns an archive. Under `E.18`, the selector occurrence and returned archive may occupy positions on one `PathSlice`; the archive is returned by the selector relation, not by the slice, and remains a set or archive rather than a hidden scalar. Under `A.20`, an archive insertion or update step may have exact constraint-validity results and a complete required-set summary; no acceptance is inferred. Under `A.21`, a comparability gate or `LaunchGate` publishes a decision only when its gate relation consumes the declared independent check results. Under `E.20`, a newly introduced selector-mechanism definition remains the meaning locus. These are four identified loci, not one prescribed work order.
+**Cross-pattern boundary slice (QD archive).** A QD selector returns an archive. Under `E.18`, the selector occurrence and returned archive may occupy positions on one `PathSlice`; the archive is returned by the selector relation, not by the slice, and remains a set or archive rather than a hidden scalar. Under `A.20`, an archive insertion or update step may have exact constraint-validity results and a complete required-set summary; no acceptance is inferred. Under `A.21`, a comparability gate or `LaunchGate` uses the profile to account for the declared checks, including missing results, and gives a decision and consequences only as far as warranted. Under `E.20`, a newly introduced selector-mechanism definition remains the meaning locus. These are four identified loci, not one prescribed work order.
 

@@ -6,12 +6,12 @@ section_id: "B.1.3:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:5 — Archetypal grounding"
-line_start: 44755
-line_end: 44808
+line_start: 44709
+line_end: 44762
 dependencies:
   - "A.1"
   - "A.10"
@@ -53,7 +53,7 @@ This is an evidence-composition case, not a clinical recommendation. The receivi
 * **Contrary-result case:** a credible `E₂` result conflicts with `E₁` in an overlapping subgroup. Keep the disagreement. Different baseline severity is a possible explanation only to the extent supported by the sources. Narrow or qualify the guidance claim; do not average the conflict away or call it an uninformative study.
 * **Completion:** return the bounded guidance statement with its distinct supporting contributions, contrary result, scope, and unresolved interpretation. No common quantitative model has been supplied, so no aggregate R is returned. Whether another study is feasible and worth its total burden is a separate C.11/C.19.2 decision, not a condition for completing this synthesis.
 
-**Completion of the case.** Use the following invented findings only to illustrate the synthesis. `P` is the trial's enrolled acute low-back-pain cohort; `S` is its identified high-baseline-severity subgroup. `E₁` reports lower pain at six weeks with intervention X than with its comparator, both in P and in S. `E₂` estimates the same six-week contrast for the same target subgroup from a separate observational cohort. In this constructed case, its reported uncertainty interval excludes the range of benefit supported for S by `E₁`. The two reported estimates therefore pull in different directions for that target. The designs and enrolled people differ, and the sources have not resolved confounding or another explanation of the difference. `E₃` supplies a mechanism compatible with benefit but no clinical effect estimate. No common quantitative support model is available.
+**Completion of the case.** Use the following invented findings only to illustrate the synthesis. `P` is the trial's enrolled acute low-back-pain cohort; `S` is its identified high-baseline-severity subgroup. `E₁` reports lower pain at six weeks with intervention X than with its comparator, both in P and in S. Suppose the authors of `E₂` use a separate observational cohort to estimate that six-week contrast for S. The comparison assumes their transfer to S is warranted. In this constructed case, its reported uncertainty interval excludes the range of benefit supported for S by `E₁`. The estimates disagree on the size of the effect in S. Both could still indicate benefit. The designs and enrolled people differ, and the sources have not resolved confounding or another explanation of the difference. `E₃` supplies a mechanism compatible with benefit but no clinical effect estimate. No common quantitative support model is available.
 
 The resulting guidance statement is: “The trial supports lower recorded pain at six weeks for X versus its comparator in P. The trial and the observational estimate disagree about the size of the six-week contrast for the target subgroup S. Report the two subgroup estimates with their respective designs. As a possible explanation of benefit, the mechanistic model E₃ shows how the effect could occur while leaving its size and the conflicting subgroup findings unresolved.” The source-contribution account retains all three contributions.
 

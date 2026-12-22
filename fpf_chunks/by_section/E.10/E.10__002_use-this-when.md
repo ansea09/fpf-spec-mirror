@@ -6,12 +6,12 @@ section_id: "E.10:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:0 — Use this when"
-line_start: 110390
-line_end: 111155
+line_start: 110142
+line_end: 110907
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ Use `E.10` when a word, head, or short phrase in FPF-governed text still hides i
 
 **What this buys.** `E.10` supplies cheap cues and the shortest exact route to an existing FPF rule. It does not turn ordinary prose into a lexical record or make every candidate word open an ontology exercise.
 
-**First useful move.** Read the complete natural span with `F.19`. Identify the work the reader needs to do with these words. When ordinary wording conveys the intended claim and leaves that work possible, keep or repair it and stop. Use the cue surface below only to locate an unresolved FPF wording use; then open the smallest applicable lexical or subject pattern.
+**First useful move.** Read the complete natural span with `F.19`. Identify the work the reader needs to do with these words. When ordinary wording conveys the intended claim and leaves that work possible, keep it or repair it and check its use (§0.4). Use the cue surface below only to locate an unresolved FPF wording use; then open the smallest applicable lexical or subject pattern.
 
 **Not this pattern when.** Use `F.19` for general plain-language repair, missing operands, predicate compatibility, grounded contrasts, referents, coordination, list load, and information order. Use the subject pattern directly when the object and the rule or operation needed from it are already clear. For non-FPF source prose, use `C.2.P` source-expression unpacking mode and borrow an `E.10` cue only when preparing a possible FPF use.
 
@@ -75,7 +75,7 @@ A cue is neither a ban nor a verdict. Its absence is not semantic clearance, and
 #### E.10:0.0a - One-screen cue and route
 
 1. Read the complete sentence, row or passage with the request it answers. What must the reader identify, explain, decide or do? What in the text is an example, a fixed condition or a choice still entrusted to the reader?
-2. Apply the connected `F.19` reading. If ordinary meaning settles the issue, write the repaired text and reread the changed sentence with only its meaning-dependent neighbors.
+2. Apply `F.19`. If ordinary meaning settles the issue, repair the wording locally and reread through the instruction or conclusion that uses it (§0.4).
 3. If an FPF wording question remains, name that one question: head or kind, register, morphology, durable name, direct relation and participant, reusable declaration, claim or report, representation, source or publication use, or another exact governed object.
 4. Use the applicable subject pattern directly when the object and claim are already recoverable. Use the detailed `E.10` rows only for the selected lexical question. Open `E.10.ARCH` when the distinction among a world-side fact, reusable declaration, claim or report, and representation is unresolved.
 5. Try the replacement in the reader’s work. For a claim about composition, what whole does the word pick out and which relation to its parts matters? For a comparison of models, which alternatives must the reader distinguish for the same question? Use C.39.SA:4 if the range still needs choosing. Use F.19:4.3.1.1 to return a result about another subject, scale or model to the original task. State a conclusion common to the supported readings when it settles the request, and identify any difference that still matters.
@@ -150,11 +150,11 @@ Use a detailed row only when its distinction changes the repair. Otherwise write
 
 ##### E.10:0.2b.1 - `requirement` and `required` recovery
 
-Treat `requirement` and `required` as cues, not as a shared engineering kind or durable suffix. Read the complete span through `F.19`; when an ordinary sentence can state the condition or action directly, repair it and stop.
+Treat `requirement` and `required` as cues, not as a shared engineering kind or durable suffix. Read the complete span through `F.19`; when an ordinary sentence can state the condition or action directly, repair it and follow the change to the conclusion or instruction that uses it (§0.4).
 
 **Before the design is chosen, ask what the recipient is trying to do.** A request tells you what someone asked for. A need can emerge from observing the work even when nobody asked for a change. Discuss the intended use with the participants in their own terms. Form a hypothesis about the contribution a system could make and a separate one about how to provide it. What observation would lead you to revise either? Describe a situation of use with an observable outcome. When the context or the design changes, revisit the affected predictions and checks. A proposed feature can turn out to be unnecessary. An agreed condition of acceptance remains applicable on the terms of the agreement. Identify the source and scope of a binding rule or commitment under A.6.B and A.2.8.
 
-When the wording still carries an FPF-governed claim, recover the bearer, the exact claim or relation kind, the governing pattern when its identity changes use, and the practical consequence. Write that construction directly and reread the changed sentence. The result is the repaired text or a blocker, not a separate record.
+When the wording still carries an FPF-governed claim, recover the bearer, the exact claim or relation kind, the governing pattern when its identity changes use, and the practical consequence. Write it directly, follow it to its use (§0.4) and identify any remaining obstacle there.
 
 | Current claim behind the wording | Recovery and practical consequence |
 | --- | --- |
@@ -163,10 +163,10 @@ When the wording still carries an FPF-governed claim, recover the bearer, the ex
 | A participant asks for a change, the work reveals a need, or the team proposes a design. | Distinguish the request, the outcome sought in use and the hypothesis about how to obtain it. Check the hypothesis against that use. Revise the appropriate design or scenario when it fails. |
 | A subject structure, value, or use must remain inside a stated engineering boundary. | The constraint claim under the pattern that defines it; the constraint blocks or admits the named use and does not create a commitment without an accountable subject and authority relation. |
 | A public pattern-use template says which candidate-basis positions must have current fillers. | E.11 `CandidatePatternUseBasisCompletenessCondition@FPFReadme`; it describes positive completeness and does not order a participant to fill a form. |
-| One candidate pattern use can precede another only because the first candidate's result is its basis. | E.11.PUR precedence with `prerequisiteResult` and the prerequisite candidate's exact `PatternUseResultExpectation@Context`; no duplicate result-kind field is created. |
+| A candidate pattern use requires specific content. On stated grounds another use has been chosen to supply it. | E.11.PUR precedence. Give the rule, content and grounds for choosing this supplier, with `prerequisiteResult` and the prerequisite candidate's exact `PatternUseResultExpectation@Context`; no duplicate result-kind field is created. |
 | One transformation-flow position depends on another. | E.18.3 `basisDependency` with its exact supporting relation; dependency is not obligation. |
 | An improvement loop cannot continue until missing information positions become sufficient. | E.23 `holdUntilInformationBasisSufficient` with non-empty unfilled-position descriptions and one sufficiency condition. |
-| A framework-authoring dependency is absent or not current for the next use. | E.4.DPF separates availability from relevance; only a missing dependency carries an acquisition-condition description, and only `missing + currentForNextAuthoringUse` blocks the next authoring use. |
+| A framework-authoring dependency is absent or not current for the next use. | E.4.DPF separates availability from relevance. Describe how to obtain a missing dependency. If needed now, its absence blocks the use. With `relevanceUnsettled`, establish whether this choice needs it before relying on its absence being harmless. |
 | A candidate framework organization must cover declared relation families for a stated use. | One E.4.DPF constraint claim node with covered family ref-kind pairs, admitted-use description, and coverage-criterion description; any WorkPlan acceptance target remains separate basis. |
 
 Name admission precedes slot verification. `CandidatePatternUseBasisRelation@Context` is admissible because the head exposes the basis relation and its two sides; `CandidatePatternUseBinding` is not repaired by kind-correct fields because `Binding` hides that subject relation. Likewise, `BoundaryConditionKindSlot` names a slot whose values classify boundary conditions; `BoundaryRoleSlot` would falsely suggest a role value. Apply F.18 only when a durable name is being minted.
@@ -203,7 +203,7 @@ Classify the sentence first.
 | a local table or paragraph topic with no claim-bearing episteme, C.2.1 participant, current declaration, or reference use | `topic`, `subject`, or direct noun |
 | a project-side episteme, publication, record, carrier, or activity under work | project episteme, view, or publication named by value, independently established evidence-use relation under its direct rule, with A.10 when its source-to-use account needs recovery or replay, typed evidence record, `A.20` constraint or adjudication decision record, A.21 `GateDecisionResult`, an optional A.21 `DecisionLog`, `B.3` assurance or engineering-justification record, typed status record whose FPF status pattern is named, `A.2.8 U.Commitment`, exact `A.2.8.PER` permission result, `C.11 ChoiceResult`, `C.11` decision record, `A.6.A` action invitation, one `A.15.1` dated Work occurrence admitted under `U.Work`, a separate episteme about that occurrence, `A.15.2 U.WorkPlan`, `U.Method`, `U.MethodDescription`, carrier relation, or front-end relation |
 
-Use the selected row only when the EntityOfConcern distinction changes the sentence. State the recovered participant, publication-unit use, review target, or ordinary topic directly; preserve any claim-bearing episteme, declaration, representation, source wording, and reader use that remains current. The ordinary result is the repaired sentence or a blocker, followed by the local `F.19` reread.
+Use the selected row only when the EntityOfConcern distinction changes the sentence. State the recovered participant, publication-unit use, review target, or ordinary topic directly; preserve any claim-bearing episteme, declaration, representation, source wording, and reader use that remains current. The ordinary result is the repaired sentence or a blocker, followed by the `F.19` reread through the dependent decision (§0.4).
 
 ##### E.10:0.2c.2 - publication-unit wording that implies authoring or interpretation work
 
@@ -290,9 +290,9 @@ Common repair examples:
 
 | Problem wording | Recovery needed |
 |---|---|
-| `target version` in improvement prose | `ObjectVersionUnderImprovement` or `ObjectVersionUnderQualityEvaluation`, unless `target` is quoted source wording |
+| `target version` in improvement prose | Name the version evaluated, the one under improvement or the intended release. Preserve quoted wording as such. |
 | `pattern carrier` | `FPF pattern publication form` when the pattern is the publication form; file carrier or rendering only when the system-side bearer is being claimed |
-| `object evaluation` when the evaluated kind is known | object-under-improvement evaluation name, such as `PatternQualityQBundle`, `DRRDecisionAdequacyEvaluationCharacteristicSpace`, `FPFPillarAdequacyEvaluationCharacteristicSpace`, or declared local evaluation |
+| `object evaluation` when the evaluated kind is known | Name the assessment and its subject. For a pattern distinguish `E.21`’s characteristic space from a particular evaluation’s `PatternQualityQBundle` payload. |
 | `thing`, `object`, `target`, `artifact`, or `material` as final head | FPF kind named by value, project-side FPF kind, or blocker |
 
 Do not publish "source and target" if the selected relation needs the actual FPF kind.
@@ -484,7 +484,7 @@ For FPF-facing wording that carries a claim being made, direct relation, admissi
 Do not write `authority-bearing FPF pattern`, `authority-bearing FPF row`, `FPF row named by value`, `selected FPF pattern, record, or relation`, `governing FPF relation`, or `required project record or action` as final fields.
 
 When one of these union-fields appears, make the A.6.P choice explicit:
-- if the sentence is making a relation claim, recover the `RelationKind` and actual participants, with the qualifiers, scope, time, viewpoint and admissibility target required by the direct relation or receiving use, then state that claim with those participants and its supported polarity or unresolved status; distinguish one relation occurrence only for a named receiving use; add a reusable `RelationSignature` and A.6.5 `SlotSpec` values only when declaration is current; and keep any claim-bearing row or field as an assertion episteme, participant designation, or representation under its direct pattern and explicit correspondence as its own assertion or representation rather than as the relation itself;
+- for a relation claim, recover the `RelationKind`, the entities designated, qualifiers, scope, time, viewpoint and admissibility target the direct rule or the use requires. Is the relation reported, required, proposed, denied or established? Establish participation when asserting it obtains. Keep missing information explicit. Distinguish an occurrence only for a use that needs one. Give a reusable `RelationSignature` and A.6.5 `SlotSpec` values only for a declaration. Identify how a row or field expresses the assertion, designates a participant or represents the relation under its own rule and correspondence.
 - if the sentence is not making one relation claim, unpack the wording and claim under repair into an FPF-side kind, reference, or relation named by value and one project-side FPF kind with its reference, or state that no project-side FPF kind is triggered;
 - if the same unpacking recurs across cases with one stable recovery shape, record a light A.6.P specialization candidate rather than minting a vocabulary-wide replacement field.
 
@@ -507,16 +507,16 @@ When a series is needed and its FPF meaning remains unresolved, distinguish the 
 
 If it declares reusable relation shapes, name each `RelationSignature` and A.6.5 `SlotSpec` value and do not infer that any relation obtains. If it is a tuple or other representation, name the representation elements, represented objects, and explicit correspondences under its applicable rule, using C.29 when mathematical-lens use is current; if the same material is also a reusable relation declaration, name its `RelationSignature` and A.6.5 `SlotSpec` values separately.
 
-If none fits, leave the ontology or architecture question blocking instead of making the list a new kind. Even when one case fits, keep only members whose distinction changes the receiving use.
+If none fits, establish what is missing. Seek missing facts from their source. When the participants and needed relation claim are clear but no existing rule or admitted local claim suffices, use `A.6.RCD`. Keep only distinctions needed for the receiving use.
 
 ##### E.10:0.2c.18 - `strong`, `stronger`, `weak`, `weaker`, `support`
 
 Use strength wording only when the sentence makes the comparison dimension clear. Examples of more precise wording:
 
-- `stronger claim` -> wider claim scope, higher evidence-basis threshold, gate or admission threshold, claim requiring world-contact evidence or authority relation, authority claim, or named evidence-support class;
-- `weaker claim` -> narrower claim scope, lower evidence-support class, bounded admissible act, work, or claim, `source-loss mode` under `A.6.3.CSC` when a source-to-rendering loss is being claimed, coarsened rendering, or explicit abstain or reopen condition;
+- For the content of a claim, would establishing one establish the other under the same assumptions? Check both directions. A guarantee over more conditions may entail the earlier guarantee without the converse.
+- For the evidence, specify the support class, need for world contact or authority, or threshold for admission. Raising the threshold can leave the claim unchanged.
 
-A named scale, evidence class, threshold, or `CharacteristicSpace` supplies the comparison when that is the dimension used.
+When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a decision, state what the evidence permits or when to abstain or reopen.
 
 Treat `support` as a cue to write the concrete subject, predicate, object, and use. If that sentence states a clear direct relation, use the pattern that defines or constrains it. If the predicate or a participant remains unclear, use `A.6.P`; if both are clear and no current pattern supplies the rule, use `A.6.RCD`. Use `A.6.6` when the claim concerns basedness.
 
@@ -586,11 +586,11 @@ Do not perform a global string replacement. Use search only to locate candidates
 
 ##### E.10:0.2c.23 - `case`, `scenario`, `example`, `pilot`, `anti-case`
 
-Use `F.19` to decide whether the text needs several cases, whether each changes recognition or action, and whether an illustrative series could plausibly be mistaken for a complete classification. Usually give the proposition first. When starting from a case, show the reader what decision or distinction it illustrates in time to interpret it, then bring its contribution back to the question. Mark an illustrative series as open where needed. An argument within one case may cover the full range. If the reader must choose a case or construct the explanation, show what guides that choice.
+Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. When starting from a case, make the question clear in time to interpret it and return to it. If a list could pass for a complete classification, justify its coverage or mark it as open. A single argument can cover the range. When readers must choose a case or construct the explanation, show how.
 
 If the word also carries an exact FPF use, name that use directly—for example a project situation, worked example, pilot, negative control, evidence case, comparison case, or source example—and apply its subject pattern. Do not reproduce this menu in the repaired prose.
 
-A case may illustrate or test a pattern. It becomes evidence, a decision basis, a source basis, or another governed object only through the relation and rule that establish that use, not through the label `case`.
+When a case also supplies a premise, evidence, source, test or counterexample, retain what warrants that use even if the recommended action stays the same.
 
 ##### E.10:0.2c.24 - `basis`, `context`, `scope`, `frame`
 
@@ -756,8 +756,8 @@ Split:
 - qualitative judgment with no scale.
 
 `metric` can hide whether the sentence means a scale, value, or indicator.
-If the text says a quality improved, name what changed: characteristic, scale, observed value, threshold, decision consequence, or admissible act, work, or claim.
-If "quality improved" refers to an FPF pattern version, name whether the change affects an `E.21` coordinate floor or declared coordinate target, status payload, stop condition, bounded non-use, or how `E.21` or another named quality pattern is applied.
+If the text says a quality improved, establish what changed in the subject under comparable conditions. A different scale, judgement or threshold alone can alter the reported result.
+For an FPF pattern, what can practitioners now recover or do better? Identify the affected `E.21` coordinate, bounded non-use, decision or condition for stopping. Report changes in the assessment itself separately.
 
 ##### E.10:0.2c.33 - `slot`, `field`, `row`, `label`, `badge`, `mark`, `cue`
 
@@ -797,7 +797,7 @@ If the declared scope is the whole document or corpus, representative examples d
 
 | What remains after `F.19` | Disposition |
 | --- | --- |
-| Ordinary meaning is clear | Repair locally, reread the changed sentence, and stop. |
+| Ordinary meaning is clear | Repair locally and reread through the dependent instruction or conclusion (§0.4). |
 | One lexical, register, morphology, or token question remains | Use only the applicable detailed E.10 rule. |
 | A governed relation, kind, source use, declaration, report, representation, state, characteristic, or durable name remains unclear | Use the exact route in `E.10:0.2a`; return the selected pattern's concrete result to the sentence. |
 | Meaning cannot yet be recovered | Leave the wording quote-only or source-only where appropriate, or state the blocker. |

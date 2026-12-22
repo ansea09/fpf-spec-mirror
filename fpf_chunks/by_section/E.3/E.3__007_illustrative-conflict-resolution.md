@@ -6,12 +6,12 @@ section_id: "E.3:6"
 section_title: "Illustrative Conflict Resolution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__007_illustrative-conflict-resolution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:6 — Illustrative Conflict Resolution"
-line_start: 103209
-line_end: 103275
+line_start: 102991
+line_end: 103057
 dependencies:
   - "E.1"
   - "E.2"
@@ -94,7 +94,7 @@ For a tool-using agent, which actions may it choose, within what budget, and who
 
 **Profile promotion / demotion triggers.**
 * **Promotion.** Use the active profile’s required performance and assurance evidence for the actions and conditions it covers, including stability within the declared tolerances and budget for ≥ **N_policy** runs. Establish what the proposed profile would newly permit, which commitments and controls must hold together and what evidence covers those uses. Promotion requires its A.21 GateDecision. A supporting scale claim uses the usable-response comparison under E.2 BLP-1c. All independently required profile checks apply.
-* **Restriction and reassessment.** Demote the profile when its declared risk or budget ceiling is breached, assurance drops below a required floor, or a significant **heuristic‑debt** item expires without replacement. A policy change calls for reassessing the affected permissions. Retain, restrict or extend them as the new terms, authority and grounds warrant. Publish a demotion as a profile-change and permission result with the applicable policy, budgets and effective window. E.18 governs a structural crossing when its conditions obtain.
+* **Restriction and reassessment.** Suspend affected execution on a breach of the risk or budget ceiling, assurance below a required floor, or expiry of significant **heuristic‑debt** without replacement. To demote, establish which permissions an authorised replacement restricts and which safeguards it retains. If none suffices, keep execution suspended, including at L0. Reassess permissions when policy changes. Publish changes with the applicable policy, budgets, permission result and effective window. Apply E.18 to a structural crossing.
 
 **Profile-change cases.** A local budget revision from twenty to thirty minutes with unchanged meanings requires the authorized profile/policy change and its permission result; absent a selected TFS transition, it has no GateCrossing. If the profile label remains L2, the original twenty-minute permission cannot authorize execution at minute twenty-five. Apply the authorized new ceiling, required checks and effective window before continuing; otherwise stop at the old ceiling. A case that changes a CtxState binding between two positions in an independently selected TFS also satisfies E.18’s crossing obligations. Leaving a sandbox with unchanged F.17 senses needs the declared authorization and oversight, but supplies no semantic Bridge. Stop/resume, signer and budget duties remain applicable in each case under its profile.
 

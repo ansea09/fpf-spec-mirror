@@ -6,12 +6,12 @@ section_id: "C.39.RP:5"
 section_title: "Archetypal Grounding — EC-417 Release-Evidence Repertoire"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__007_archetypal-grounding-ec-417-release-evidence-repertoire.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:5 — Archetypal Grounding — EC-417 Release-Evidence Repertoire"
-line_start: 92649
-line_end: 92688
+line_start: 92430
+line_end: 92469
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.39.RP:5 - Archetypal Grounding — EC-417 Release-Evidence Repertoire
 
-The EC-417 project must compare ways of coordinating evidence for a controller release. How should the team find the methods that belong in its repertoire? Start from the result the release decision consumes. Follow one decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
+The EC-417 project must compare ways of coordinating evidence for a controller release. Trace the release decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
 
 The resulting relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for this release. The identifiers and editions below are local scenario records.
 
@@ -44,7 +44,7 @@ If a new export or edition changes only their layout while the relied-on claims,
 
 If `FI-4.8` instead loses coverage for a changed controller or toolchain, or a permission or qualification window ends, reopen or suspend that affected use even before the planned review date.
 
-Keeping the old edition identified does not authorize continued reliance on defeated premises. Reconsider only the affected source-use row, preserve the earlier claim for its supported conditions, and keep the needed limitation with the result for later receivers.
+Revise the affected entry. Which checks, qualifications and release decisions used that coverage? Follow the change to them ([C.39 §4.6](https://fpf.tools/C.39:4.6)). Keep the earlier claim with its original conditions.
 
 The existing project-local locator `LG-EC417-ReleaseMethods` contains only the four identified Methods for the bounded release comparison. Its criterion is contribution of a verification, integration, supplier-approval, or authorization result to EC-417.
 

@@ -6,12 +6,12 @@ section_id: "A.2.3:4"
 section_title: "Solution - Define U.PromiseContent as the promise-content episteme"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__006_solution-define-u-promisecontent-as-the-promise-content-episteme.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:4 — Solution - Define U.PromiseContent as the promise-content episteme"
-line_start: 6295
-line_end: 6511
+line_start: 6281
+line_end: 6489
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -87,7 +87,7 @@ U.PromiseContent : U.Episteme {
 * There is no generic `modelUseStructureRef` field. When an independently selected `BoundedModelUseStructure` changes one model-local receiving interpretation, the receiving assertion or use designates that structure separately; the structure neither identifies the promise content nor becomes an optional participant of `PromiseContentUse`. A structure-dependent relation species would require its own direct pattern, mandatory structure participant, stronger predicate, and occurrence-identity rule.
 * An internal delivery method remains `U.Method`. An already identified episteme is a `U.MethodDescription` only when its exact `EntityOfConcern` resolves to that Method and at least one claim says how that Method is done. A promise-content or acceptance claim may cite that episteme for one named use; Method-selection work, performed work, and `PromiseContentUse` remain separately governed.
 
-##### A.2.3:4.1.1 - OutcomeSpec - promised Work, post-work result, or both?
+##### A.2.3:4.1.1 - OutcomeSpec - promised Work, a state at an agreed time, or both?
 
 A promise can require Work, a state at an agreed time, or both. The required state may already hold. If the promise links it to particular Work, evaluate that connection as well. The promise-facing `OutcomeSpec` below specifies what to check. A.7 distinguishes this specification from an occurrence of Work, the referent and its state, the counting rule and the evidence.
 
@@ -194,14 +194,14 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
 * **Before delivery work:**
   The promise-content episteme declares its effective `ReferenceScheme`, named `U.ClaimScope`, promised outcome specification, access specification when current, and acceptance specification. A.2.2 states the provider System's qualified ability. A separate capability-fit predicate compares that claim's work conditions and attained bounds with the conditions and thresholds selected for the planned delivery work, including any threshold stated by the chosen method description.
 
-  Method-selection work may yield a C.11 `ChoiceResult`; `enactsMethod` obtains between the later delivery-work occurrence and the selected `U.Method`. A relied-on episteme is a `U.MethodDescription` only when it meets A.3.2 membership, and the promise-content or acceptance claim may cite it for the named use.
+  Method-selection work may yield a C.11 `ChoiceResult`. A relied-on episteme is a `U.MethodDescription` only when it meets A.3.2 membership, and the promise-content or acceptance claim may cite it for the named use.
 
 * **Run‑time:**
   For request or visit Work, establish who acted and for whom. Use A.13 to identify the acting System `S` and A.15.1 to establish the occurrence independently. For example, a dispatcher may request a repair on behalf of the customer entitled to it. If the claim is that the consumer made the request (`requestWork`) under `consumerRA`, check `performedUnderAssignment(requestWork, consumerRA)` under F.6. If a representative made it, check any attribution against that representative’s assignment. Establish any required authority to act for the consumer.
 
-  For delivery, identify the System `S` that performed the work under examination (A.13) and establish `deliveryWork` independently under A.15.1. When attributing that Work to `providerRA`, use F.6 to check `performedUnderAssignment(deliveryWork, providerRA)` against the same assignment used by A.13, including the match of `S` to `providerRA.HolderSystemSlot`. If a provider engaged another party, check which contribution the promise requires of the provider itself. Trace how the other party’s work contributed to the delivery (B.1.5.EW).
+  For delivery, identify the System `S` that performed the work under examination (A.13) and establish `deliveryWork` independently under A.15.1. Establish which `U.Method` the delivery actually followed (`enactsMethod`). When attributing that Work to `providerRA`, use F.6 to check `performedUnderAssignment(deliveryWork, providerRA)` against the same assignment used by A.13, including the match of `S` to `providerRA.HolderSystemSlot`. If a provider engaged another party, check which contribution the promise requires of the provider itself. Trace how the other party’s work contributed to the delivery (B.1.5.EW).
 
-  When the criterion requires a particular evaluation or the claim concerns how it was performed, use A.13 to identify the actual evaluator and let A.15.1 admit the dated occurrence before saying that it enacts the Method selected by `acceptanceSpec`. Add F.6 only if the current use must also state under which assignment the evaluation was performed. Cite the optional MethodDescription only when the evaluation claim depends on that edition. The actual evaluation-operation application carries its argument bindings and result value. When another use needs a durable verdict episteme, C.2.1 governs that episteme and A.15.PROD governs any current identity-inception claim. For a quantity of accepted service, apply §4.1.2 to the unit named by the agreement.
+  When the criterion requires a particular evaluation or the claim concerns how it was performed, use A.13 to identify the actual evaluator and A.15.1 to establish the dated occurrence. Check whether the evaluator used the Method selected by `acceptanceSpec`. Add F.6 only if the current use must also state under which assignment the evaluation was performed. Cite the optional MethodDescription only when the evaluation claim depends on that edition. The actual evaluation-operation application carries its argument bindings and result value. When another use needs a durable verdict episteme, C.2.1 governs that episteme and A.15.PROD governs any current identity-inception claim. For a quantity of accepted service, apply §4.1.2 to the unit named by the agreement.
 
   For a period or population judgement, start from its criterion. For example, if a staffed desk was promised throughout a shift with no requests, establish from the records whether the authorised desk and staff were actually available throughout the agreed hours. A complete record of zero requests establishes that request count. Readiness needs evidence about the service. For a response-rate threshold, use the eligible requests and the agreed treatment of an empty population (§8.2). A sufficient bound can settle the threshold. To accept all the service promised for the period, apply the other applicable conditions too. A verdict episteme can carry the resulting assertion. When an obtaining `U.Commitment` has this `U.PromiseContent` among its referents, the assertion concerns content also referred to by the obligation. The evaluation result, any verdict episteme and the commitment each keep their own identity.
 
@@ -211,11 +211,7 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
 
 #### A.2.3:4.4 - Didactic card: Relations around one service-delivery evaluation
 
-> **Didactic (non-normative).** To decide whether the recipient got what was promised, find the applicable acceptance clause. What outcome does it cover, where and when must it hold, and what evidence would settle it? Use the diagram to trace the relations that matter for that answer. If the agreement calls for a separate evaluation, find who performed it and what result it produced. Promise content and an access description remain epistemes; an individual commitment and a system-role assignment remain relations; delivery and evaluation remain work occurrences; evidence remains in its A.10 relations. When order matters, describe semantic method order in `U.MethodDescription`, intended dated order in `U.WorkPlan`, and transformation dependencies in the relevant `TransformationFlowStructure`.
->
-> `U.PromiseContent` states the promise. An A.2.8 `U.Commitment` relation may refer to that content; its duty-bearer position is filled by one System or separately identified party. The provider-assignment species defines holder and assigned-kind meanings. Delivery and evaluation follow the §4.3 route: A.13 identifies who performed the Work, and A.15.1 admits the dated occurrence independently. The diagram shows an F.6 edge only when this case also needs the exact assignment under which that Work was performed. Evidence relations support selected delivery-work facts and post-work states. The evaluation operation carries its result binding, while C.2.1 identifies any verdict episteme and A.15.PROD states any identity-inception claim.
->
-> This informative diagram is a publication-side representation, not new ontology.
+> **One delivery under review.** The diagram shows an evaluation of Work against the promise used for that delivery. Find the acceptance clause. What must hold, for whom and when? Follow only the relations needed to answer that question. Here the reviewer also needs attribution to a provider assignment. An agreement may instead require evidence of a state at a given time (§8.1).
 ```mermaid
 flowchart LR
   SC["Promise content<br/>(U.PromiseContent episteme)"]
@@ -229,6 +225,7 @@ flowchart LR
 
   C -->|"refers to"| SC
   %% The actual duty-bearer position of the commitment is filled directly; no universal commitment-to-assignment relation is asserted.
+  W -->|"PromiseContentUse during the established interval"| SC
   W -->|"performedUnderAssignment"| RA
   EW -->|"evaluates selected facts about"| W
   EW -->|"criteria from"| SC
@@ -236,14 +233,9 @@ flowchart LR
   ER -->|"states"| R
   EV -->|"A.10 evidence relation supports verdict assertion in"| ER
 ```
-**Reading guide.**
-* The **promise content** is the consumer-facing outcome and acceptance statement.
-* In the A.2.8 **commitment relation**, the actual duty-bearer position is filled directly and the referents position contains the promise-content clause. The exact constitutive rule and its required instituting basis must obtain before that individual relation is asserted.
-* The **provider system-role assignment** is an occurrence of a declared assignment species. The species defines the holder, assigned-kind, and any other identity-bearing participant meanings; the occurrence identifies the provider System, its assigned local kind, and any other participant values.
+**How to read the arrows.** Establish use of the edition and performance under the assignment separately (§4.3). The evaluator may later compare the same delivery with another edition. That changes the comparison and leaves the original use intact. For a claim about the assignment, distinguish the holder, assigned kind and any other participants from what qualifies the assertion about them (its scope, slice, rule edition, window or operating conditions). Use §6 to identify them and the duty bearer.
 
-  The assertion has exact claim content, EntityOfConcern, and effective ReferenceScheme; its ClaimScope, selected slice, normative-frame edition, qualification window, or operating condition is stated separately when it changes interpretation or validity. None is a world-side assignment participant.
-* A.6.P:4.11a recovers the concrete referent or relation denoted by *service* wording. It adds no service-situation participant: provider assignment, access description, access-point system, delivery system, delivery method, promise content, and work occurrence remain distinct and keep their own kinds. Use A.10 for the evidence relations.
-* **Delivery Work** is what happened. Follow the §4.3 performer-and-Work route, and add the separate F.6 assignment check only if this use must also say exactly under which assignment the Work was performed. Exact affected referents, pre-work and post-work states, and any actual-change, production, delivery, or acceptance relations remain separately identified. Evidence-use relations support assertions about those facts. Evaluation Work follows the same route before its selected evaluation Method, application result, and any verdict episteme are stated separately.
+An order in a method description, dates in a WorkPlan and dependencies in a TransformationFlowStructure answer different questions. Find the actual evaluation, its result and any verdict issued from the corresponding records. For a claim about when the verdict first came into existence use A.15.PROD.
 
 **Litmus rule (addressability).**
 If the current claim is about invocation, connection, visitation, restart, or scaling, first use A.6.P:4.11a to recover the process, deployed component, endpoint, application, host, cluster, desk, or other bearer. That cue establishes neither `U.System` nor a whole delivery-system boundary. Apply A.1 or A.1.SCR only when the repaired claim depends on systemhood; after recognition, call the entity a **service access point** or **service delivery system** only when that boundary claim is current. Otherwise keep the bearer and keep promise content separate.

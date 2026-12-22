@@ -6,12 +6,12 @@ section_id: "A.16:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:3 — Forces"
-line_start: 36595
-line_end: 36605
+line_start: 36542
+line_end: 36552
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -62,7 +62,7 @@ keywords:
 | **Coordination vs duplication** | Coordinate moves over the declared language-state chart without recreating `A.19`, endpoint patterns, or `E.18`. |
 | **Local sufficiency vs history visibility** | Use sufficient local content while preserving richer history when it changes a later decision. |
 | **Early capture vs endpoint discipline** | Preserve low-articulation content without claiming that an endpoint test has passed. |
-| **Continuity vs identity change** | Keep a form-only publication of one episteme distinct from the first typed preservation and from a content-changing successor episteme. |
+| **Continuity vs identity change** | Keep reuse or republication of one edition distinct from the first typed preservation and from a content-changing successor episteme. |
 | **Advance vs retreat** | Support formalize and operationalize together with reopen, sketch-backoff, respecify, and retire. |
 | **Plain use vs assurance detail** | Keep the practitioner path short while exposing Work, publication, or authority relations when they are current. |
 

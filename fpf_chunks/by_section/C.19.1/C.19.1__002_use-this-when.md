@@ -6,12 +6,12 @@ section_id: "C.19.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:0 — Use This When"
-line_start: 65969
-line_end: 65998
+line_start: 65857
+line_end: 65886
 dependencies:
   - "A.0"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 ### C.19.1:0 - Use This When
 Use `C.19.1` when a current choice or policy makes a scale claim or invokes a declared generality preference: a narrower special-purpose approach is preferred over a general alternative, or a general approach is preferred because its measured performance is expected to improve across a declared scale window. For search, learning, planning, and agent substrates, the empirical Bitter Lesson can supply the motivating line. For a module relation, platform, organization design, evidence-bearing episteme or work arrangement, or selected structure, state that the move is a local analogy or policy rather than an empirical Bitter-Lesson result.
 
-The pattern governs only that scale-based comparison, preference, or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. If the project is using a bounded specialization and makes no scale advantage or durable generality claim, keep the use local under the bearer's direct pattern and stop here.
+The pattern governs only that scale-based comparison, preference, or waiver. It neither proves architecture adequacy nor turns a bearer label into a holon kind. For a bounded specialization, stop here under the direct pattern only when use requires neither a scale conclusion nor departure from an applicable generality preference.
 
 When comparing a general adaptive loop with a specialized cycle or direct repair for an `E.23` use, use `C.19.1` only if the decision relies on scale advantage or a declared generality policy. The `E.23` loop still names the object under improvement, evaluation, cost and risk account, protected trade-offs, and stop or switch condition.
 
@@ -55,7 +55,7 @@ A team treats "more agentic", "more automated", "more specialized", or "works on
 
 #### C.19.1:0.2 - What This Buys
 
-The practitioner gets a cheap first probe before an expensive audit. It distinguishes a supported scale comparison, a declared local analogy or policy, a bounded use with no scale claim yet, and a high-stakes claim that justifies a fuller `Scale-Audit`. When comparison proceeds, task family, scale window, parity, uncertainty, cost, safety, and waiver remain explicit.
+Before an expensive audit identify what scaling is supposed to improve, what an existing comparison establishes and whether a local policy governs the choice. These questions can arise together.
 
 #### C.19.1:0.3 - Not This Pattern When
 
@@ -63,11 +63,11 @@ Apply the pattern that defines and tests the current question: `C.30` or `C.32` 
 
 #### C.19.1:0.4 - First Output
 
-First examine the scale claim and its available basis before selecting a `Scale-Audit`. This cheap scale-claim probe may use an existing adequate account; it does not by itself require a new experiment or note. Identify the two candidates and their direct patterns, task family or receiving use, proposed scale predicate, objective vector, comparison basis, feasible evidence, safety boundary and stakes. Return one of four results:
+What scale claim could affect which use? Start with available grounds. For a comparison recover the candidates, direct patterns, task family, scale predicate, objectives, comparison basis, feasible evidence, safety boundary and stakes. Name any missing condition. Distinguish conclusions that apply together. What is supported, what policy applies and how much investigation is warranted?
 
 - `no scale claim yet`: no supported scale claim is available. State whether no such claim is needed or which claimed basis remains unresolved. A bounded use may proceed under its direct pattern only if it needs no missing scale conclusion or override of a declared preference; this result supplies neither preference nor waiver;
 - `local analogy or policy`: for an analogy, identify the bearer family, the proposed transfer and its grounds. For a local selection policy, identify the actual candidates, the policy edition and the condition under which it decides their use. This can include a policy governing two computational methods.
-- `bounded scale comparison`: state the smallest parity and uncertainty method adequate for this use;
+- `bounded scale comparison`: give the parity and uncertainty treatment sufficient for this use and the extent already established.
 - `full Scale-Audit selected`: state why the claim, stakes, feasible evidence, and receiving use justify the added work.
 
 A `BLP-waiver` is needed only when a declared generality preference would otherwise decide the use.

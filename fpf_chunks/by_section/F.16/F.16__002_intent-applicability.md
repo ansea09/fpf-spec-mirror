@@ -6,12 +6,12 @@ section_id: "F.16:1"
 section_title: "Intent & applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__002_intent-applicability.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:1 — Intent & applicability"
-line_start: 137950
-line_end: 137961
+line_start: 137677
+line_end: 137688
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 **Intent.** Choose and develop a worked example that teaches a particular inference or way of working. The reader can see what the practitioner knew at the start, how the practitioner found what mattered and which part of the reasoning can be used again. For a decision about one case, make the grounds of that decision accessible.
 
-Optional lexical cells and comparison tables help navigation only when they reduce reader effort.
+An optional table can make comparison easier. A test of semantic correspondence under F.9 needs exact local meanings on both sides even without a table.
 
 **Use this when.** A pattern needs a compact example that crosses disciplines, source schemes, design-time and run-time boundaries, or several relation families and prose alone would hide the hand-offs.
 

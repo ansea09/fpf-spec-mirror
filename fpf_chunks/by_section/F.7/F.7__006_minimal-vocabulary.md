@@ -6,12 +6,12 @@ section_id: "F.7:5"
 section_title: "Minimal vocabulary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__006_minimal-vocabulary.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:5 — Minimal vocabulary"
-line_start: 134354
-line_end: 134363
+line_start: 134080
+line_end: 134089
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -39,7 +39,7 @@ keywords:
 
 ### F.7:5 - Minimal vocabulary
 
-* **Local entry** — an exact LocalSenseClaim or optional F.17 SchemeSenseCell, with its source and edition and effective scheme.
+* **Local entry** — the exact LocalSenseClaim, source, edition and effective scheme. Use an F.17 SchemeSenseCell for F.9 or for durable addressing.
 * **Obtaining relation** — a relation already supported under its direct pattern; it is not inferred from co-placement.
 * **Direction** — which participant is source and which is target when the relation is asymmetric.
 * **Loss or limit** — what the relation or receiving use does not preserve.

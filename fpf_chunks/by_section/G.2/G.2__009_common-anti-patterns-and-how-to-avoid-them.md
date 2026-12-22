@@ -6,12 +6,12 @@ section_id: "G.2:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 142709
-line_end: 142730
+line_start: 142438
+line_end: 142459
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -65,8 +65,8 @@ keywords:
   **Do instead:** pin harvesting policy/profile ids and treat changes as RSCR‑relevant.
 
 * **AP‑G2‑4: Unanchored pedagogy.**
-  **Avoid:** micro‑examples without carriers (they become folklore).
-  **Do instead:** bind micro‑examples to A.10 anchors and declare `entityOfConcern`.
+  **Avoid:** asking a reader to accept the general claim on the strength of a worked answer.
+  **Do instead:** identify its `EntityOfConcern`, show what supports the claim and which inference the illustration helps the reader follow. Cite the evidence carrier or A.10 path.
 
 * **AP‑G2‑5: Atlas by default.**
   **Avoid:** writing as if every tradition comparison or NQD/OEE note needs `TraditionAtlasView`, or as if atlas wording renames the palette itself.

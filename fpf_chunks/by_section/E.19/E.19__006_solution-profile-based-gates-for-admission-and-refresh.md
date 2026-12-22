@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 125811
-line_end: 126364
+line_start: 125519
+line_end: 126072
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -428,12 +428,12 @@ Selected evidence modes may include:
    projection-vs-governing-entry ambiguity, while keeping retrieved companion material,
    source faithfulness, stale echoes, and post-rationalized citation-like material distinct
    from the applicable direct pattern body?
-   Retrieval returns the governing entry or intended projection cue before one
-   stale echo, and answer-to-governing-entry faithfulness remains intact.
+   Within the reader’s retrieval budget, can they reach and use the governing entry?
+   Check whether stale material displaces it or overrides its answer. Check the answer against that entry.
    When thin echoes are used, check that they carry a governing-entry reference.
 
 5. **PCP-ENTRY-E5 — companion-or-projection function parity check**
-   Check that the governing entry or applicable projection function is unique. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
+   For each distinct claim and use, locate the governing entry and the intended function of each projection. An ambiguous query can legitimately lead to several entries. Check which question each answers. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
 
 6. **PCP-ENTRY-E6 — observed failure or query-log capture**
    Under the conditions in which the misretrieval, wrong-pattern loop or repeated query miss was observed, does the repair remove the failure?
@@ -536,7 +536,7 @@ Formatting, typo, link, citation, or exact-reference corrections remain mechanic
 | --- | --- |
 | `preserved` | The situation, action, result, and any action-changing boundary carried by the prior use remain semantically available; every material changed wording group retains its head-and-modifier extension, modal force, admitted valid cases, valid rule-defined exclusions, and no-greater-decoding-burden condition. The declared use remains admissible and replayable from the pinned editions. |
 | `improved` | The required old use and every required changed-wording boundary remain preserved, and the same bounded comparison also demonstrates an action, result, boundary, affordability, or interpretation-burden gain. |
-| `transferred` | A discoverable handoff reaches one named neighboring pattern whose Solution carries the needed action guidance and exposes its result. A bare pattern ID or unreachable action is `regressed`. |
+| `transferred` | A discoverable handoff leads through the named neighboring pattern or combination to the needed action and its result. A bare pattern ID or unreachable action is `regressed`. |
 | `intentionally retired` | An accepted decision drops a harmful or false old action and supplies the corrected positive action or boundary as the recoverability endpoint. |
 | `regressed` | A required action, result, risk disclosure, cheap exit, or usable handoff is absent; or changed wording changes modal force, widens or narrows admitted referents or actions without an accepted basis, alters a rule-defined applicability boundary, or makes the reader decode more unstated ontology. Repair or an explicit retirement decision is required. |
 

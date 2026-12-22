@@ -6,12 +6,12 @@ section_id: "C.32.ACS:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__011_rationale.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:10 — Rationale"
-line_start: 83956
-line_end: 83961
+line_start: 83723
+line_end: 83728
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,5 +51,5 @@ keywords:
 
 Architecture optimization is meaningful only after the criteria are named. ACS supplies a project criteria set that can guide synthesis, residual reduction and repeated improvement.
 
-The pattern stays holonic by allowing starter heads to recur across holon families while requiring bearer and scale rebinding. It stays action-facing by limiting optimization indicators and keeping non-optimized criteria rows as guardrails.
+The pattern stays holonic by allowing starter heads to recur across holon families while requiring bearer and scale rebinding. Select indicators for the choices at hand. Retain guardrails and the information needed for interpretation.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.19.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
-line_start: 125739
-line_end: 126550
+line_start: 125447
+line_end: 126258
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -499,12 +499,12 @@ Selected evidence modes may include:
    projection-vs-governing-entry ambiguity, while keeping retrieved companion material,
    source faithfulness, stale echoes, and post-rationalized citation-like material distinct
    from the applicable direct pattern body?
-   Retrieval returns the governing entry or intended projection cue before one
-   stale echo, and answer-to-governing-entry faithfulness remains intact.
+   Within the reader’s retrieval budget, can they reach and use the governing entry?
+   Check whether stale material displaces it or overrides its answer. Check the answer against that entry.
    When thin echoes are used, check that they carry a governing-entry reference.
 
 5. **PCP-ENTRY-E5 — companion-or-projection function parity check**
-   Check that the governing entry or applicable projection function is unique. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
+   For each distinct claim and use, locate the governing entry and the intended function of each projection. An ambiguous query can legitimately lead to several entries. Check which question each answers. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
 
 6. **PCP-ENTRY-E6 — observed failure or query-log capture**
    Under the conditions in which the misretrieval, wrong-pattern loop or repeated query miss was observed, does the repair remove the failure?
@@ -607,7 +607,7 @@ Formatting, typo, link, citation, or exact-reference corrections remain mechanic
 | --- | --- |
 | `preserved` | The situation, action, result, and any action-changing boundary carried by the prior use remain semantically available; every material changed wording group retains its head-and-modifier extension, modal force, admitted valid cases, valid rule-defined exclusions, and no-greater-decoding-burden condition. The declared use remains admissible and replayable from the pinned editions. |
 | `improved` | The required old use and every required changed-wording boundary remain preserved, and the same bounded comparison also demonstrates an action, result, boundary, affordability, or interpretation-burden gain. |
-| `transferred` | A discoverable handoff reaches one named neighboring pattern whose Solution carries the needed action guidance and exposes its result. A bare pattern ID or unreachable action is `regressed`. |
+| `transferred` | A discoverable handoff leads through the named neighboring pattern or combination to the needed action and its result. A bare pattern ID or unreachable action is `regressed`. |
 | `intentionally retired` | An accepted decision drops a harmful or false old action and supplies the corrected positive action or boundary as the recoverability endpoint. |
 | `regressed` | A required action, result, risk disclosure, cheap exit, or usable handoff is absent; or changed wording changes modal force, widens or narrows admitted referents or actions without an accepted basis, alters a rule-defined applicability boundary, or makes the reader decode more unstated ontology. Repair or an explicit retirement decision is required. |
 
@@ -669,15 +669,15 @@ The situations in section 0.2 help a reviewer recognize which questions to selec
 
 E.21:5.0 supplies the complete compact pattern `EX.1@source-pin-1`. It asks the user to record a source edition, the rule used and its effect on a decision, then concludes: "Reopen the decision whenever the source publishes any new edition." The present E.19 question is a bounded refresh review of that last instruction, read with the whole quoted pattern. The relying use is to keep a decision connected to its source grounds.
 
-The reviewer selects PCP-BASE and PCP-REFRESH. The edition-change instruction can repeatedly create work and can determine which decisions receive attention. The reviewer therefore examines the trigger condition. The small scope permits inspect-repair-verify within the reviewer's authority.
+For this rehearsal on a quotation the reviewer selects PCP-BASE and PCP-REFRESH. The trigger determines which decisions receive attention. In a live normative pattern also check the practical consequences under PCP-PRAG and the changed obligation under PCP-NORM. Here the reviewer can test the repair directly.
 
-The reviewer compares the trigger with the reliance described earlier in the pattern. In one constructed new edition the title changes while the used rule, applicability and limitations remain the same. The instruction reopens a decision whose stated ground is unchanged. In another edition the relied-on maximum inspection interval becomes shorter, affecting the chosen interval. Here reconsideration is needed. The difference identifies the defect: publication of an edition is being used in place of a material change to the decision's basis.
+The reviewer compares the trigger with the reliance described earlier in the pattern. In one constructed new edition the title changes while the used rule, applicability and limitations remain the same. The instruction reopens a decision whose stated ground is unchanged. In another edition the relied-on maximum inspection interval falls below the chosen interval. Here reconsideration is needed. The difference identifies the defect: publication of an edition is being used in place of a material change to the decision's basis.
 
 The reviewer replaces the last instruction with:
 
-> When a source changes, compare the used rule, its applicability and its stated limitations. Reopen the relying decision where that comparison changes its grounds. Retain decisions whose grounds remain applicable. If the used rule or edition cannot be recovered, apply the existing stop-and-retrieve instruction before relying on it.
+> When a source changes, compare the used rule, its applicability and its stated limitations. Where a change bears on the decision, recheck it. Retain it if still justified. If the used rule or edition cannot be recovered, apply the existing stop-and-retrieve instruction before relying on it.
 
-Focused verification applies the two changes to the revised instruction. The title change now calls for preserving the recovery route while retaining the decision. The shortened interval sends the affected decision back for reconsideration. The source-identity and stop-and-retrieve contributions remain intact. The review can close this bounded refresh question with the repaired instruction and that comparison. E.21's evaluation of the deliberately defective quoted edition remains an evaluation of its original text.
+Keep the source traceable after a title change. Neither that change nor a new limit confined to another equipment class calls for reopening this schedule. With the other requirements still met, recheck a lower applicable limit. Retain a compliant interval and revise one that now exceeds it. The source-identity and stop-and-retrieve contributions remain intact. The review can close this bounded refresh question with the repaired instruction and that comparison. E.21's evaluation of the deliberately defective quoted edition remains an evaluation of its original text.
 
 #### E.19:5.2 - Keep a pattern-quality conclusion within its authority
 
@@ -780,7 +780,7 @@ These risks can arise when reviewing any FPF pattern or cluster.
 
 ### E.19:10 - Rationale
 
-Patterns are both **teaching publications** and **normative guidance publications**. A specification that grows without explicit quality gates can become a patchwork: locally good, globally inconsistent. A profile-based gate combines a short common baseline with depth selected for the live risk and pattern kind.
+Patterns guide practitioners and explain the choices their use requires. A separate learning goal can call for a pedagogical companion (E.8:4.2.1.1). A collection of locally sound instructions can still be inconsistent as a whole. A common baseline with depth selected for the live risk and pattern kind helps detect those conflicts.
 
 The baseline profile protects cross-pattern comparability and editorial sanity. Risk-selected profiles keep depth where it matters: norms, SoTA claims, cross-context reuse, terminology changes, staleness refresh, and reader fit. A pattern that is admissible in package terms but speaks to the wrong reader is still a review defect.
 

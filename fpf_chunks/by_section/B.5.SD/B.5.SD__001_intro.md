@@ -6,12 +6,12 @@ section_id: "B.5.SD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:intro — Intro"
-line_start: 54368
-line_end: 54373
+line_start: 54306
+line_end: 54311
 dependencies:
   - "A.3.1"
   - "B.5.RA"

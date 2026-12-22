@@ -6,12 +6,12 @@ section_id: "G.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:4 — Solution"
-line_start: 141851
-line_end: 142175
+line_start: 141580
+line_end: 141904
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -112,7 +112,7 @@ GCoreLinkageManifest := ⟨
 **Core artefact:** `CGFrameReadyGeneratorKit := ⟨M1, M2, M3, M4, M5, M6⟩`, where each `Mi` is a **card** with an explicit I/O surface and stable identifiers.
 `CGKitId` identifies the versioned **kit manifest** (`CG‑Kit@CG‑Frame`) that lists the six card ids and the minimal wiring pins needed to treat the chassis as a reusable unit (this is **not** a shipping pack; shipping remains governed by `G.10`).
 
-Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, what the generator has to propose, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. Decide which facts the kit can fix for its whole scope and which must be supplied afresh, including any choice left to the local user. Could two allowed jobs supply the same inputs to the kit yet require different outcomes? Find the difference in the jobs, carry it through the relevant card and show where the selector uses it. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
+Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. Decide which facts the kit can fix for its whole scope and which must be supplied afresh, including any choice left to the local user. Could two allowed jobs supply the same inputs to the kit yet require different outcomes? Find the difference in the jobs, carry it through the relevant card and show where the selector uses it. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
 
 The chassis inventories the cards and their connections so readers can view them together. The specifications it cites define CN, CG, CHR, CAL and selection semantics.
 
@@ -159,7 +159,7 @@ M2 binds the harvested set to the chassis. When a use relies on coverage, cite G
 **Governs (kit surface):**
 
 * `VariantPoolId` bound to `CG‑FrameContext`
-* source, applicable edition and grounds for including each candidate in the pool. For a candidate generated for this pool, also retain the actual emitter, `EmitterPolicyRef` and applicable method or generator references. For an imported proposal, distinguish its origin, where known, from the work of selecting it for this pool. Attribute a choice to a particular participant on evidence of that participant’s contribution.
+* source, applicable edition and grounds for including each candidate in the pool. For a candidate generated for this pool, also retain the actual emitter, `EmitterPolicyRef` and applicable method or generator references. To replay a selection retain the exact pool or enough to regenerate it, including inputs and consequential random choices. For an imported proposal, distinguish its origin, where known, from the work of selecting it for this pool. Attribute a choice to a particular participant on evidence of that participant’s contribution.
 * optional, per‑candidate **assurance preview pointers** (e.g., `PathSliceId?` and/or `SCRId?` when early assurance is recorded) and optional **QD/Open‑Ended scaffolding stubs** (only when introduced by explicit `GPatternExtension` blocks)
 
 **Guardrails (via G.Core):**
@@ -174,7 +174,7 @@ The M3 core MUST remain a method‑agnostic inventory.
 
 ##### G.1:4.2.4 - M4 — Shortlist (selector output)
 
-Use this branch of M4 when the recipient needs a shortlist. A completed selection may yield an empty shortlist when the established candidate set contains no member meeting the inclusion rule. That result differs from abstaining because the grounds for selection are missing. One or several candidates may also qualify. Pin `ShortlistId` when the delivered shortlist is independently identified. For another selector outcome or a declaration for joint use, use the M4 conditions in G.1:4.2.
+Use this branch of M4 when the recipient needs a shortlist. A completed selection may return an empty shortlist under its criteria. If the entry gates exclude all candidates or a condition for running selection fails or remains unknown, return the reason for abstention with no selection result (G.5). One or several candidates may also qualify. Pin `ShortlistId` when the delivered shortlist is independently identified. For another selector outcome or a declaration for joint use, use the M4 conditions in G.1:4.2.
 
 
 
@@ -214,7 +214,7 @@ M6 prepares *refresh‑readiness metadata* and wiring stubs; it does not define 
 | ------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | M1     | CG‑Frame brief + `entityOfConcern` + `CNSpecRef/CGSpecRef` (edition‑pinned) | `CG‑FrameContext` + context pins                                                       |
 | M2     | discovery inputs + inclusion criteria *(via G.2)*                           | `SoTA_SetId` (+ provenance anchors; optional UTS stubs/rows)                           |
-| M3 | `SoTA_SetId`, local constraints, sources of imported candidates and emitter policy pins for generated candidates *(via Extensions)* | `VariantPoolId` with candidate provenance and, where applicable, method payload via Extensions |
+| M3 | `SoTA_SetId`, local constraints, sources of imported candidates and generating methods, inputs and policy pins for generated candidates *(via Extensions)* | `VariantPoolId` with candidate provenance and, where applicable, method payload via Extensions |
 | M4 | The applicable pool and eligibility rules for selection, or established members and their inclusion basis for a declaration | G.5 outcome in its own kind with the applicable references. Include `ShortlistId` for an identified shortlist. |
 | M5 | References to the result actually obtained and to the applicable CHR/CAL/LOG bundles and UTS names | `CGFrameLibraryId` for the published bindings. |
 | M6     | telemetry inputs + applicable freshness/decay policy pins + RSCR tests                 | `CGKitId` + `RefreshReadinessCardId` (wiring to `G.11`; no orchestration governance)    |
@@ -261,11 +261,11 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 **RequiredPins/EditionPins/PolicyPins (minimum):**
 
-* `ShortlistId`
-* `SCRId` *(selector audit reference under G.5; its record carries assurance only when an actual named assurance claim is current under B.3)*
+* `ShortlistId` for an identified shortlist. On abstention preserve the reason in the audit instead.
+* `SCRId` for a G.5 audit. Include assurance only for a named assurance claim under B.3.
 * `DRRId?` *(only when a decision‑rationale artefact is minted)*
-* `TaskSignatureRef?` *(only for task‑templated selection)*
-* `AcceptanceClauseId[]` *(as referenced from `G.4` outputs)*
+* for `G.5-3 Select`, the exact `TaskSignatureRef`, candidate row refs and effective S3 inputs for replay (G.5 §4.2)
+* for that selection with G.4 gates, the matching `TaskMapRef` and its clause references. For an already established set use `G.5-6` with its own inclusion basis.
 * any explicit selector policy pins *(policy‑id/ref; defined by the governing pattern)* when not defaulted (the omitted default cites its governing definition through `G.Core.DefaultGoverningDefinitionIndex`)
 
 **Notes (wiring‑only).** M4 binds its output to the `G.5` selector/dispatcher kernel.
@@ -310,7 +310,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
 
-**Notes (wiring‑only):** QD/QD‑adjacent algorithm families and their parameterisations belong to `C.18 and C.19`; `G.1` only fixes the pins needed to make the VariantPool and Shortlist reproducible.
+**Notes (wiring only).** Use `C.18` and `C.19` for QD methods. Recover the actual candidates and grounds for the shortlist. Repeating generation itself requires the operative inputs and choices, including any dependence on order.
 
 
 
@@ -325,7 +325,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 **⊑/⊑⁺:** `∅`
 **RequiredPins/EditionPins/PolicyPins (minimum):**
 
-* `GeneratorFamilyId[]`
+* `GeneratorFamilyId[]`, with exact `GeneratorFamilyRowRef[]` for G.5 selection
 * `TransferRulesRef.edition` *(mandatory when Open‑Ended is enabled)*
 * `EnvironmentValidityRegionRef?`
 * `CoEvoCouplerRef[]?`
@@ -333,7 +333,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 **RSCRTriggerKindIds:** `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
 
-**Notes (wiring‑only).** The extension enables declared sets of `{Environment, MethodFamily}` pairs. It should cite/align with the selector-side wiring in `G.5:Ext.OpenEndedFamilyWiring`.
+**Notes (wiring‑only).** Open-ended selection concerns `{environment, method}` pairs. Bind each environment to the method actually supported there. Preserve the family rows (`G.5:Ext.OpenEndedFamilyWiring`).
 
 
 

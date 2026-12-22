@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:5 — Archetypal Grounding"
-line_start: 10978
-line_end: 11011
+line_start: 10955
+line_end: 10988
 dependencies:
   - "A.10"
   - "A.13"
@@ -38,7 +38,7 @@ An analyst applying the recovery Method distinguishes two possible reusable ways
 
 A fifth occurrence is held out. A reversal when the vibration cue is present still fits both accounts while the fixed-order account's exception condition is unknown. If the cue-responsive account requires reversal under those conditions, keeping the fixed order would challenge it. Before using a reversal to reject the fixed-order account, recover its proposed exception condition and whether it obtained. Until a supported comparison separates them, both remain candidates; neither trace nor account is a MethodDescription.
 
-If that held-out occurrence and the remaining evidence support the cue-responsive account while the fixed-order rival no longer fits, recovery can return one candidate account ready for the `A.3.1` identity test.
+If the evidence covers the possible ways of acting in these inspections and leaves one at the required grain, take it to the `A.3.1` identity test. Otherwise report any exclusions and what remains open.
 
 **In this example, who chose the order?** Suppose a dispatch service receives the vibration reading and sends an ordered list of checks. A technician who always takes the first remaining check could produce the same reversals as one who chooses from the reading. Look for a visit where the list and the reading called for different orders. Recover the displayed list, the reading and what the technician did first. Could the technician see the reading by then? If a display sorted the list again, the order sent by the service may tell you too little. Where the service also selects which pumps to inspect, start from the pumps due for inspection. A pump omitted from every list may never appear in the visit records.
 
@@ -46,9 +46,9 @@ For a replacement, ask whether the new service must supply the order or only mak
 
 #### A.3.1.MR:5.2 - Process-mining case
 
-Which records belong to one inspection? Start with the occurrence whose order you want to reconstruct. If a pump was inspected twice, grouping by pump alone can splice the end of one visit to the beginning of the next. The team therefore names its event-data preparation Method: select inspection start and completion events from the source files, name activities under the plant vocabulary, correlate records by pump and maintenance visit, and collapse duplicate sensor bursts under a stated rule. It cites the selected configuration because that configuration affects the result. Dated preparation Work on the named files produces an event-log episteme about the selected event-data collection.
+Which checks belong to one inspection? Grouping by pump alone can splice two visits. The team reconstructs one inspection per pump and visit after verifying that limit. For repeat inspections within a visit they also need a way to distinguish the occurrences. Their event-data preparation Method correlates the inspection boundaries and check events on this basis, interprets activities in the plant vocabulary and merges duplicate sensor bursts under a stated rule. Dated preparation Work produces the event log for the selected files, window and configuration.
 
-If the correlation key, configuration, or source window cannot be recovered, the result is that limitation—not a raw-fact log. A separately named discovery Method returns a behavioural-model episteme with observed variants. Candidate-Method recovery then adds the two candidate reusable-way accounts, the gap concerning the tactile check absent from the video, the record-only branch, and the fifth-occurrence question.
+Verify the source window, correlation key and preparation settings (§4.2). Can you still see the order of the checks after grouping and merging? If you cannot establish it, withhold the dependent inference and report what was lost. With that order preserved, the discovery Method returns a behavioural model of the observed variants. Use §5.1 to recover the rival explanations, the gap concerning the tactile check and the question for the fifth inspection. A sequence alone may warrant only the record in §5.3.
 
 #### A.3.1.MR:5.3 - Record-only lowering
 

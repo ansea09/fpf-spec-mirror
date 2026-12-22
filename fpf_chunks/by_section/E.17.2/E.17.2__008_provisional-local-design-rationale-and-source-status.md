@@ -6,12 +6,12 @@ section_id: "E.17.2:7"
 section_title: "Provisional local design rationale and source status"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__008_provisional-local-design-rationale-and-source-status.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:7 — Provisional local design rationale and source status"
-line_start: 119910
-line_end: 119936
+line_start: 119669
+line_end: 119695
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -44,13 +44,13 @@ The template uses four positions to keep this family small and makes no claim to
 
 | Omitted candidate family | Current local disposition |
 |---|---|
-| information/data | Orthogonal when data meaning, schema, information flow, or information lifecycle is the primary action-changing concern; author another local family rather than treating module-interface as data semantics. |
+| information/data | Orthogonal when data meaning, schema, information flow, or information lifecycle is the primary action-changing concern; consider another local family for recurring reuse rather than treating module-interface as data semantics. |
 | safety/assurance | Orthogonal when hazard, safety, evidence, confidence, or reliance is current; use the applicable safety pattern, A.10 for evidence, and B.3 only when a named assurance claim for that use is current, and author a separate viewpoint family if recurring. Ordinary failure and recovery remain procedural without a universal assurance burden. |
 | mission/context | Often ordinary target, use, or scope claims; author another family when mission or environment becomes a recurring independent comparison and selection concern. |
 | deployment/operational | May use procedural, module-interface, and allocation positions together; author another family when deployment topology or operational environment changes a distinct recurring action. |
 | business/usage/publication | Keep service, promise, stakeholder-use, and publication questions under their direct patterns; author another family only when their recurring concern cannot be represented without changing the TEVB positions. |
 
-**Source status.** ISO 42010 is historical vocabulary lineage only. Function–behaviour–structure language is also lineage and a recognition aid, not evidence for this four-position cut. Query or projection production uses C.2.1 to identify the candidate episteme and A.6.3 to state its construction. That construction supplies no external basis for choosing the viewpoints.
+**Source status.** ISO 42010 is historical vocabulary lineage only. Function–behaviour–structure language is also lineage and a recognition aid, not evidence for this four-position cut. Query or projection production uses C.2.1 to identify the candidate episteme and, for a viewing construction preserving the subject, A.6.3 to state its construction. Use A.6.4 for retargeting. That construction supplies no external basis for choosing the viewpoints.
 
 Responsibility/allocation is retained because it changes the practical question and avoids a recurrent function/actor collapse.
 

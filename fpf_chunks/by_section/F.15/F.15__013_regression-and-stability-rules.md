@@ -6,12 +6,12 @@ section_id: "F.15:11"
 section_title: "Regression and stability rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__013_regression-and-stability-rules.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:11 — Regression and stability rules"
-line_start: 137685
-line_end: 137743
+line_start: 137411
+line_end: 137469
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -62,7 +62,7 @@ The RSCR family compares exact earlier and later refs for each changed member an
 #### F.15:11.1 - Schemes, versions, and known confusions
 
 **RSCR-F15-E1 (Exact before/after and no silent replacement).**
-For each changed member, resolve exact `@t0` and `@t1` refs and versions. A changed effective ReferenceScheme changes interpretation-bearing content; an unchanged label or shared designator does not prove continuity. State the exact identity, continuity, split, retirement, or replacement claim and cite the rule that defines or tests it.
+Resolve the exact states at `@t0` and `@t1`. For a split or merger cite all relevant members on each side. For additions and removals use the versioned scope that establishes absence on the missing side. An incomplete listing can leave that absence open. State the continuity or change claimed and the rule deciding it. A changed effective ReferenceScheme changes interpretation-bearing content even when the label stays.
 
 **RSCR-F15-E2 (Known confusion check).**
 For each prior confusion, blocked use, and nearest counterexample affected by the change, recheck it or explicitly retire it. A new edition does not erase an old trap.
@@ -112,5 +112,5 @@ Preserve, retire, or restate each exact incompatibility, monotonic kind order, r
 #### F.15:11.7 - Public naming, publication, and currentness
 
 **RSCR-F15-E13 (Public name continuity).**
-F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness are rechecked only when their exact refs or receiving use changed. A local rename, row edition, or upload does not prove public-name continuity or publication.
+F.13/F.18 record the exact selected-expression lineage and NameCard change; F.17 separately records the later row episteme and admitted use. E.24.PUB publication occurrence/form/carrier and G.11 currentness need a fresh check when the grounds can have changed, including expiry with unchanged refs. A local rename, row edition, or upload does not prove public-name continuity or publication.
 

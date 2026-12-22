@@ -6,12 +6,12 @@ section_id: "F.0.1:4"
 section_title: "Solution — recover locally, strengthen only for use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__005_solution-recover-locally-strengthen-only-for-use.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:4 — Solution — recover locally, strengthen only for use"
-line_start: 131493
-line_end: 131556
+line_start: 131219
+line_end: 131282
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -36,8 +36,8 @@ keywords:
 1. **Name the question.** What does the reader need to understand or do, and what would reading this expression differently change? The question may concern the wording itself or something the passage describes.
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
-4. **State the meaning plainly.** Say what the expression denotes or claims in that passage. A supported reading supplied by another participant can answer the question. For a commissioned independent interpretation, establish what the reader inferred from the passage and what was already supplied in glosses, translation or other help. Preserve the source's distinction between a description and an occurrence.
-5. **Return the meaning to the question.** If the reader asked what the expression means here, give the source-backed reading. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
+4. **Test the readings.** For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
+5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, carry them to the decision or name what would distinguish them. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.
 
@@ -51,7 +51,7 @@ When a source fixes a designed-versus-performed distinction or another time stan
 
 #### F.0.1:4.3 - Relate different local meanings only when the relation is current
 
-A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. Then use F.9 when a receiving use needs an actual relation between the two F.17 cells.
+A shared label, close paraphrase, common superclass, table row, embedding score, or family membership does not establish identity or another relation. First recover each source-local meaning separately. A change of wording alone can concern designation. Compare the interpreted claims even within one source. Use F.9 for a proposed correspondence between two F.17 cells.
 
 The F.9 result states which two cells are related, what kind of relation obtains, how its endpoints are oriented, and what relation profile makes it true. When a receiving use is current, state a separate C.2.1 claim: what action is proposed, in which direction, under which correspondence rule, how much loss it tolerates, and whether the Bridge is suitable for that use. Changing this use claim does not change the Bridge. Neither the relation nor the claim by itself permits translation, substitution, or row membership, establishes reliance or authorization, or shows that the action occurred. A chain alone does not establish a direct relation between its endpoints.
 

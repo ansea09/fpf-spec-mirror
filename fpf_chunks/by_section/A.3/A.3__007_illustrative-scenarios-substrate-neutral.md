@@ -6,12 +6,12 @@ section_id: "A.3:6"
 section_title: "Illustrative scenarios (substrate‑neutral)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3/A.3__007_illustrative-scenarios-substrate-neutral.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
   - "A.3:6 — Illustrative scenarios (substrate‑neutral)"
-line_start: 10205
-line_end: 10227
+line_start: 10182
+line_end: 10204
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -40,7 +40,7 @@ The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted 
 
 **Example of a choice hidden by a successful check.** Suppose the server returned the same checked proof twice. In the first run a developer supplied the step that completed the proof. In the second the server generated several candidate steps, tried them and retained the same one. Compare the submissions and the record of attempts. A record starting at the successful check could be identical in both runs. Even a complete record of the steps tried can leave open who chose the rule for generating them.
 
-**What would a replacement have to do in this example?** Ask what will arrive with the request. A server that can only check a supplied proof could do the first job. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
+**What would a replacement have to do in this example?** Ask what will arrive with the request. A checker alone could do the first job if it receives the whole proof, including that step. Otherwise someone must supply the rest. For the second, establish how the server or another participant will obtain a suitable step in time. A test that supplies the step leaves that capability untested.
 
 **For your own trial**, give the replacement the inputs it will have in use. Leave it the choices you need it to make (A.3.1.WT §4.1).
 

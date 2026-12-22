@@ -6,12 +6,12 @@ section_id: "A.15.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:4 — Solution"
-line_start: 35516
-line_end: 35573
+line_start: 35463
+line_end: 35520
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -43,7 +43,7 @@ Preserve the contributions that are at risk:
 
 - the result being sought and the current question;
 - the method or instruction that governs the unfinished operation, including a condition easily forgotten;
-- the last established result and what remains tentative or unfinished;
+- the last established result, tentative findings and unfinished work, including any earlier gaps revealed by comparing results with the work owed;
 - the material needed to continue, and where it can be obtained; and
 - the next useful operation or open choice, together with a cue that will bring the work back when appropriate.
 
@@ -51,7 +51,7 @@ Use the working material. A comment beside a calculation may suffice. Can the pe
 
 Arrange a cue the performer will encounter on reopening, at the relevant event or through an agreed reminder. Noticing the occasion, recalling the intention and knowing whether it was fulfilled can fail separately, even without a pause (A.15.8 §4.2.1).
 
-**What if the expected reply never arrives?** Can you safely switch if the supplier may already have acted? For an authorized fallback, work back from the deadline `D`. Allow `a` units of time from starting the check through switching to the fallback and `b` more to complete it. Start the check by `D − a − b`. This suffices if the allowances cover the two successive intervals including delays. If the full sum can be needed at every later start, none of those starts guarantees completion. A clock cue can prompt that check. Silence alone leaves the supplier's actions unknown. If an event can pass between checks, will you still detect it and act in time? [C.44 §4.5](https://fpf.tools/C.44:4.5) gives both time limits.
+**What if the expected reply never arrives?** Can you safely switch if the supplier may already have acted or could still act later? For an authorized fallback, work back from the deadline `D`. Allow `a` units of time from starting the check through switching to the fallback and `b` more to complete it. Start the check by `D − a − b`. This suffices if the allowances cover the two successive intervals including delays. If the full sum can be needed at every later start, none of those starts guarantees completion. A clock cue can prompt that check. Silence alone leaves the supplier's actions unknown. If an event can pass between checks, will you still detect it and act in time? [C.44 §4.5](https://fpf.tools/C.44:4.5) gives both time limits.
 
 When possible pause where you can distinguish completed from unfinished work. Some boundaries are easier to recover than others. Never delay a necessary interruption to complete a record.
 
@@ -61,9 +61,9 @@ Recover the purpose and ask whether it still applies. Open the working material,
 
 > We need this result. Here is the open question and the rule for proceeding. We established this much. This part is still pending.
 
-Recover a decisive link from its source. Redo a small calculation, reconstruct an argument (B.5.RA) or construction (B.5.RC), ask for help or return to the last reliable point. Repeat the whole task only if no smaller safe operation can recover what you need under the applicable rules.
+Recover a decisive link from its source. Redo a small calculation, reconstruct an argument (B.5.RA) or construction (B.5.RC), ask for help or return to the last reliable point. Check earlier gaps before resuming from the last result. Repeat the whole task only if no smaller safe operation can recover what you need under the applicable rules.
 
-An intention, a choice and its execution support different claims. Repeating a step can supply a result now. Check the effects first, especially for irreversible actions. If it matters whether anyone acted earlier, who did so, when or under whose authority, obtain evidence about that occurrence.
+An intention, a choice and its execution support different claims. Repeating a step can supply a result now. Where duplication matters, rule out effects already produced or still possible from any earlier or concurrent attempt, or ensure at most one effect across all attempts. Check completion separately. If it matters whether anyone acted earlier, who did so, when or under whose authority, obtain evidence about that occurrence.
 
 #### A.15.10:4.4 - Restore the conditions needed now
 
@@ -79,7 +79,7 @@ Update the result in its usual place. Correct or retire a cue that could mislead
 
 #### A.15.10:4.6 - Transfer the contribution to another performer
 
-Supply the purpose, governing method, results, unfinished work, relevant conditions and access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
+Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
 
 **Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
 

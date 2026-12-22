@@ -6,12 +6,12 @@ section_id: "C.30.ASV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:1 — Problem frame"
-line_start: 78544
-line_end: 78588
+line_start: 78376
+line_end: 78395
 dependencies:
   - "A.1"
   - "A.10"
@@ -65,40 +65,15 @@ keywords:
 
 ### C.30.ASV:1 - Problem frame
 
-Use this pattern when you have a structural description of one selected architecture-relevant `U.Structure` and need to decide whether that same description is also a `U.View` under one viewpoint.
+Use this pattern to decide what a structural description must distinguish for an architecture decision, or to establish whether a description of one selected architecture-relevant `U.Structure` is a `U.View` under a particular viewpoint.
 
 Name the described holon or `ArchitectureRelation` when known and the structures whose relations matter to the audience. A question about information lost in a diagram can end with the consequential omission. A grounded dependency map can answer an architecture question even if its author is unknown. To assess a designer’s own work, recover which relations were supplied by the brief or the extraction tool and which the designer selected, discovered or justified. To establish that the description conforms to a particular viewpoint, apply its coverage and omission rules under §4.1 and report the outcome.
 
 For example: “The failover diagram describes runtime-interaction and control structures, but it hides the failover relation. Recover that relation before relying on the diagram to decide whether failover works.” This is a usable triage result. An adequate sentence can be retained, compared, or handed on. Use `ArchitectureStructureKindTriage@Project` when its fields help that work.
 
-```text
-ArchitectureStructureKindTriage@Project:
-  projectWorkOccurrenceRef?: U.EntityRef constrained to U.Work
-  architectureStructuralViewProjectUseRelationRef?: U.RelationRef, only when a named pattern defines this project-use relation and the occurrence obtains
-  architectureClaimRef?: U.EpistemeRef constrained to ArchitectureClaim
-  architectureRelationOccurrenceRef?: ArchitectureRelationRef
-  describedHolonRef?: U.HolonRef
-  candidateViewEpistemeRef?: U.EpistemeRef
-  exactViewpointRef?: U.ViewpointRef
-  viewpointConformanceRelationRef?: EpistemeViewpointConformanceRelationRef
-  claimScope?: U.ClaimScope, byValue
-  effectiveReferenceScheme?: EpistemeInterpretationScheme, byValue
-  modelUseStructureRef?: SelectedStructureReference
-  candidateStructureKindRefs: FinSet(ArchitectureStructureKindRef)
-  smallestUsefulStructureKindRefs: FinSet(ArchitectureStructureKindRef)
-  selectedStructureRefs?: FinSet(SelectedStructureReference)
-  claimPatternRefs?: FinSet(PatternRef), if another claim is being made
-  admissibleArchitectureMove:
-  stopCondition:
-```
+**What change of arrangement could change the answer or its grounds?** Follow the effect through the structures involved (§§4.2–4.3). A module view may locate the component to isolate. To check continuity of supply, compare what can reach the user through the remaining paths and reserves with demand throughout isolation. Include the time to switch. Stop when the remaining uncertainty cannot affect the answer, or name the missing relation and limit the use. Keep one sentence or use the fields in §4.3.
 
-`@Project` is a compatibility and retrieval cue for a project-side use record. It supplies no project identity, authority, context, viewpoint, parthood, or Work occurrence.
-
-When one actual project matters to this triage, `projectWorkOccurrenceRef` identifies the composite `U.Work` recovered under `A.15.6`. Include `architectureStructuralViewProjectUseRelationRef` only when a named pattern defines the relation by which this use concerns that Work and an occurrence of the relation obtains. A Work reference alone does not establish project locality. If locality matters but that relation is not yet defined, use A.6.RCD before filling the field; otherwise omit both project-local fields.
-
-`claimPatternRefs` points only to patterns that define or test separate claims; it does not identify a pattern-application occurrence.
-
-Start with `C.30` when the architecture relation, selected structure, or architecture claim is unclear. Use C.30.ASV only when a structural description over selected architecture-relevant structure changes the next architecture use. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
+Identify the selected structure through A.22. Start with `C.30` for the architecture relation or claim. Use C.30.ASV only when a structural description over selected architecture-relevant structure changes the next architecture use. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
 
 What goes wrong if C.30.ASV is missed: one favored diagram, module view, TEVB viewpoint, generated relation graph, control sketch, or neural-network block diagram is treated as the architecture, selected structure, `U.View`, or proof without naming the description episteme, selected structure kind, viewpoint-conformance occurrence, hidden or lost structure, correspondence, and next architecture use.
 

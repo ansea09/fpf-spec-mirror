@@ -6,12 +6,12 @@ section_id: "G.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:4 — Solution"
-line_start: 143876
-line_end: 144323
+line_start: 143609
+line_end: 144058
 dependencies:
   - "C.11"
   - "C.18"
@@ -62,7 +62,7 @@ keywords:
 **GCoreLinkageManifest (normative).**
 For the operation in use, expand the applicable profile and set ids by union with its explicit deltas (per `G.Core:4.2.1`). The activation conditions below select those ids before expansion; `Nil‑elision` does not waive an activated obligation. `Select` retains its exact task, row editions and DRR/SCR-addressable audit result. `DeclareSetResult` instead consumes its exact result family, identified members, inclusion basis, ordering and named use where required; it acquires no TaskSignature, Method or registry row merely by declaring that set.
 
-Select profile activation before expanding the G.Core sets. RegisterFamily always retains S1's immutable row edition, exact admitted members, grouping criterion and applicable eligibility/comparison basis. A project-local row without a CG-Frame activates neither AuthoringBase nor AuthoringMinimal; it still satisfies those S1 obligations. Intentional public registration adds EligibilityStandardRef, AssuranceProfileRef and UTS obligations even when no CG gate is in use. When a real CG-Frame registry or Select use is current, both authoring sets apply in full; omitting their required CN/CG pins is a failure, not nil-elision.
+Select profile activation before expanding the G.Core sets. RegisterFamily always retains S1's immutable row edition, exact admitted members, grouping criterion and applicable eligibility/comparison basis. A project-local row without a CG-Frame activates neither AuthoringBase nor AuthoringMinimal; it still satisfies those S1 obligations. For a MethodFamily, intentional public registration adds EligibilityStandardRef, AssuranceProfileRef and UTS obligations even without a CG gate. Public generator rows follow S1′. When a real CG-Frame registry or Select use is current, both authoring sets apply in full; omitting their required CN/CG pins is a failure, not nil-elision.
 
 For crossing-aware selection, `CorePinsRequired` below lists the crossing pins individually. Each conditional pin is mandatory when its stated condition holds. When consuming `G.7` calibration records or a named `B.3` assurance account, retain all pins, editions, and evidence required by that account, including `CC‑G7‑SCRLinkage‑1` for cited calibration evidence.
 
@@ -151,14 +151,14 @@ C.22 constitutes the `TaskSignature` episteme and defines its edition rule. G.5 
 
 When this selector uses G.4 CAL gates, it also consumes one exact `TaskMapRef`. Resolve that immutable map edition, require its `taskSignatureRef` to equal the C.22 `TaskSignatureRef` supplied to this selector, and follow its exact `CALCharterRef` and edition-bearing clause, operator, flow, and evidence-profile refs. The map carries references, not a duplicate TaskSignature or clause thresholds. If no G.4 gate is current, omit `TaskMapRef`; an ordinary selector does not need a CAL pack merely to return a truthful bounded result.
 
-For the G.4 safety example, G.5 receives `TaskSignatureRef=SafetyPortfolioTaskSignature-E4` and `TaskMapRef=<SafetySelectionMap, E3>`. The map resolves `CALCharterRef=<SafetyCALCharter, E2>` and the cited gate declarations. A different signature ref or an unresolved charter or component blocks only that gated selector use.
+For the G.4 safety example, G.5 receives `TaskSignatureRef=SafetyPortfolioTaskSignature-E4` and `TaskMapRef=<SafetySelectionMap, E4>`. The map resolves `CALCharterRef=<SafetyCALCharter, E2>` and the cited gate declarations. A different signature ref or an unresolved charter or component blocks only that gated selector use.
 
 **S3 — `Selection kernel boundary` (run‑time; policy‑governed).**
 A notation‑independent selector that:
 
-* consumes `TaskSignatureRef`, exact method- or generator-family row refs, pinned spec refs, and an exact matching `TaskMapRef` only when G.4 CAL gates are current,
+* consumes `TaskSignatureRef`, exact method- or generator-family row refs, pinned CN/CG editions, evidence, comparator inputs and effective criteria, and an exact matching `TaskMapRef` only when G.4 CAL gates are current,
 * applies the declared eligibility conditions and any assurance gates required for this use (tri-state),
-* computes an admissible (possibly partial) order,
+* recovers enough comparisons for the requested choice and preserves any ordering they justify,
 * returns an outcome under §4.4b over exact candidates admitted by its method- or generator-family rules, preserving the declared ordering and `PortfolioMode` (per `DefaultId.PortfolioMode` and explicit overrides). The kernel's `JointUseSet` branch is limited to admitted Methods; non-Method joint inclusion uses `DeclareSetResult` under CC-G5.46,
 * emits audit records with pins addressable by DRR and SCR records.
 
@@ -170,7 +170,7 @@ For every `MethodFamilyRowRef` consumed here, resolve the exact immutable row ed
 
 When a selector consumes an organization among Methods, cite an exact `SelectedStructureRef` only after A.22 has independently identified the `U.Structure` from exact constituents, exact already-obtaining relation occurrences, applied constraints, and one named use frame. G.5 neither supplies those discriminators nor selects the Structure by listing it. If the organization instead constitutes one composite Method, consume the exact A.3.1 Method only after B.1.5 has qualified that candidate from its independent parts and whole-forming basis.
 
-S3 states reusable selector behavior. A completed admitted selection establishes the A.6.1 `Select` application, its effective argument bindings and the A.19 `SelectionSlot` binding for the set returned by value. The eligibility evaluation has its own application and guard result; on abstain no Select act proceeds. Keep the actual eligibility and comparison grounds recoverable.
+**Can selection proceed?** Apply the gates to each candidate. A triage rule may retain just those with positive findings. If the task requires a comparison with a candidate whose eligibility remains open, excluding it changes the task (G.11 §5). Establish authority for a reduced use and cover all comparisons it still requires. Evaluate `SelectEligibility` on the actual proposal under A.19.SelectorMechanism. Its `abstain` blocks `Select`. On `degrade` retain the permitted restrictions. Recover each A.6.1 application separately with its effective arguments and result, including `SelectionSlot` for a returned set.
 
 When the account asserts dated selection `U.Work`, or the receiving contract requires that identity, establish the Work under A.15.1 from its performance history, enacted Method, temporal extent and containing-System relation. Identify under A.13 each System credited at the scale of the claim. The commission’s decision can be established from its dated proceedings while authorship of a particular proposal remains open. Apply F.6 when the receiving use requires attributing a contribution under its obtaining assignment.
 
@@ -224,10 +224,10 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **G.5-1 RegisterFamily** | declared local or public registry-identity contract; continuing MethodFamilyId and new immutable row edition; nonempty exact admitted A.3.1 MethodRef[]; obtaining grouping relation or explicit grouping criterion; eligibility/comparison basis; selection-changing source, policy and CHR/CAL/CN/CG pins as applicable; public-continuation fields when selected | One immutable MethodFamilyRowRef = <MethodFamilyId, rowEdition>, resolving the members, grouping, eligibility/comparison basis and applicable pins. Public registration additionally fixes EligibilityStandardRef, AssuranceProfileRef and UTSRowId under S1/CC-G5.6. A local row retains conditional assurance expectations without requiring a public UTS entry. Neither branch creates Methods or grouping facts. |
 | **G.5-2 RegisterGeneratorFamily** | declared local or public registry-identity contract; continuing GeneratorFamilyId and immutable row edition; nonempty exact generator refs under their subject patterns; grouping basis; GeneratorSignatureRef; applicable eligibility/comparison, source and policy pins, including TransferRulesRef.edition when required | One immutable GeneratorFamilyRowRef = <GeneratorFamilyId, rowEdition>, resolving those members, basis, signature and applicable pins. Intentional public registration additionally meets S1′/CC-G5.6 naming, continuity and UTS requirements. Local reuse retains the same replayable member/basis core; neither branch creates generator identity or membership. |
-| **G.5-3 Select**                  | `TaskSignatureRef`; exact matching `TaskMapRef` when G.4 CAL gates are current; exact `MethodFamilyRowRef[]` and/or `GeneratorFamilyRowRef[]` for the candidate rows in scope; each immutable method row resolves non-empty exact A.3.1 `MethodRef[]` under S1, and each generator row resolves non-empty exact generator refs under their subject patterns and its signature under S1′; every row resolves its grouping basis and selection-changing pins; pinned `CNSpecRef` and `CGSpecRef` editions; policy refs if any; sufficient audit basis refs, with `PathId` or `PathSliceId` only for actual graph citations or an independently applicable gate or shipping contract | For admitted selection: the actual `CandidateSet` return, its result binding and the declared selector outcome, with `PortfolioMode`, exact row/map refs and sufficient DRR/SCR basis pins. For abstention: `AbstainOutcome` with the failed or unknown condition and no SelectionSlot binding. An actual empty-set return retains its criteria and scope; a justified further inquiry or action may supply an `ActionHint` or `EscalationOutcome`. |
+| **G.5-3 Select**                  | `TaskSignatureRef`; exact matching `TaskMapRef` when G.4 CAL gates are current; exact `MethodFamilyRowRef[]` and/or `GeneratorFamilyRowRef[]` for the candidate rows in scope; each immutable method row resolves non-empty exact A.3.1 `MethodRef[]` under S1, and each generator row resolves non-empty exact generator refs under their subject patterns and its signature under S1′; every row resolves its grouping basis and selection-changing pins; pinned `CNSpecRef` and `CGSpecRef` editions; effective criteria, applicable policies, evidence and comparison inputs; sufficient audit basis refs, with `PathId` or `PathSliceId` only for actual graph citations or an independently applicable gate or shipping contract | For admitted selection: the actual `CandidateSet` return, its result binding and the declared selector outcome and next use, with `PortfolioMode`, exact row/map refs and sufficient DRR/SCR basis pins. For abstention: `AbstainOutcome` with the failed or unknown condition and no SelectionSlot binding. An actual empty-set return retains its criteria and scope; a justified further inquiry or action may supply an `ActionHint` or `EscalationOutcome`. |
 | **G.5-4 Compose**                 | `CandidateSet`, composition template refs, pinned admissibility constraints                                                                                       | Composite strategy template (template-level; admissibility-checked; pinned)                                                                                                                                                                                      |
 | **G.5-5 Telemetry**               | run outcomes, citations, and policy or edition pins                                                                                                               | refresh cues (typed RSCR causes and payload pins), parity deltas (if parity harness is in use), telemetry pins (selector-side; orchestration governing definition is `G.11`)                                                                                              |
-| **G.5-6 DeclareSetResult**        | one exact `SetResultFamily`; exact already identified `memberRef[]`; `namedUse` for `JointUseSet`; ordering; inclusion or selection conditions; and sufficient `basisPins` to the already current choice, pool treatment, accepted decision, or other governed inclusion basis | one `SelectorOutcome` with `SelectorOutcomeKind = SetResultOutcome` and the exact membership form required by that family. For `JointUseSet`, it emits keyed unique `memberEntries`, `ordering = unordered`, the named use, inclusion conditions, and basis pins without a method-family row or `Select` pass. |
+| **G.5-6 DeclareSetResult**        | one exact `SetResultFamily`; exact already identified `memberRef[]`; `namedUse` for `JointUseSet`; ordering; next use; inclusion or selection conditions; and sufficient `basisPins` to the already current choice, pool treatment, accepted decision, or other governed inclusion basis | one `SelectorOutcome` with `SelectorOutcomeKind = SetResultOutcome` and the exact membership form required by that family. For `JointUseSet`, it emits keyed unique `memberEntries`, `ordering = unordered`, the named use, inclusion conditions, and basis pins without a method-family row or `Select` pass. |
 
 `RegisterFamily` and `RegisterGeneratorFamily` produce only the local or public registry row selected under S1 or S1′, respectively. They create neither member identities nor independently governed membership facts. `Select` may address candidates through those rows only after their exact members resolve under the applicable method- or generator-family rule and their grouping bases resolve; its returned candidate or selected-set value does not retroactively ground a row member.
 
@@ -239,12 +239,12 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 
 - A catalyst-search team is choosing among three method families for the same declared `TaskSignature` and `C.22.1` adaptation signature.
 - For each of the first two families the team tests a research setup using the member it would choose for each task. The setups start below the common threshold, with comparable prior exposure, the same check schedule and budget, and the same assistance available in testing and in the intended work. By the first scheduled check, the first setup passes and the second still falls short. The second passes at a later check. On the adjacent tasks the second setup performs better under the same test conditions.
-- The project values both passing the early check and performance on those adjacent tasks. Each of the two eligible alternatives has an established advantage on one of these criteria. The selector returns them as an unordered `Shortlist` and records the trade-off in the DRR and SCR. For the third family the evidence falls short of `MinimalEvidence` and the selector abstains. To credit the original training for performance on adjacent tasks, use the transfer comparison in C.22.1:8.
-- If the project also needs to identify the dated selection Work and its precise performer, A.13 first recovers `CatalystSelectorSystem-17 : U.System` for exact action `CatalystFamilySelectionAction-17`. `CatalystSelectorBoundary-17` contains the deployed selector runtime, its effective policy state, and its registry/evidence interfaces; it excludes the method-family rows, `TaskMap`, result records, assignment, and containing team System. The action applies the effective selector to the three candidate families and returns the retained set. Its scope is `CatalystFamilySelectionClaimScope-17`, its working situation is `CatalystSearchSelectionSituation-17`, and its window is `2026-07-30T10:00:00Z` through `2026-07-30T10:08:00Z`. `CatalystSelectionAdmissibilityNorm-17` directs the selector to exclude candidates that fail `MinimalEvidence`, preserve admissible non-dominated alternatives, and abstain rather than manufacture a scalar winner. Relevant conditions include the exact `CatalystTaskSignature-17`, current row and map editions, eligibility evidence, comparison policy, and adaptation-signature values.
-- A.2 declares local agential kind `CatalystMethodSelectorSystemRole`. Its membership criterion requires the stable work-facing contribution of method-family selection and goal-directed, condition-sensitive regulation under `CatalystSelectionAdmissibilityNorm-17`: the holder must apply the current gates, preserve the admissible set-return semantics, and abstain or escalate when no candidate qualifies. `CatalystSelectorDecisionTrace-17` shows `CatalystSelectorSystem-17` excluding the third family for failed `MinimalEvidence`, retaining the first two as non-dominated, and emitting no scalar winner. The trace and boundary/runtime records support the criterion facts under A.2's membership rule; A.10 makes that source-to-use account recoverable. The case independently classifies `CatalystSelectorSystem-17` under `CatalystMethodSelectorSystemRole`; neither the assignment nor the candidate Work supplies the classification. No Grade, autonomy result, characteristic profile, or stronger assurance claim is consumed.
-- The same A.13 core uses `CatalystSelectorAssignment`, a directly declared species under `U.SystemRoleAssignment`. The species declares holder, assigned-kind, and task-signature participant meanings and the assignment predicate. `CatalystSelectorAssignment-17` obtains with `CatalystSelectorSystem-17`, `CatalystMethodSelectorSystemRole`, and `CatalystTaskSignature-17` as its exact participant values; its maximal uninterrupted predicate-true interval covers the stated scope, situation, and window.
-- Only after that core is established does A.15.1 independently admit `CatalystSelectionWork-17 : U.Work` from the exact selection-action history, enacted `CatalystFamilySelectionMethod`, temporal extent, and obtaining containing-System relation to independently admitted `CatalystSearchTeamSystem`. Actual application `CatalystSelectApplication-17` separately carries its effective candidate, criteria, and A.19 `SelectionSlot` bindings. The assignment is part of the A.13 basis for admitting this Work. Admission does not depend on the F.6 attribution.
-- Because this account states that the Work was performed under `CatalystSelectorAssignment-17`, F.6 afterward establishes `performedUnderAssignment(CatalystSelectionWork-17, CatalystSelectorAssignment-17)` through that same obtaining A.13 assignment. The direct case fact links the exact pair, holder equality holds, and the assignment interval covers the Work. A different overlapping assignment held by the same System would not establish this attribution. A short result may omit the assignment identifier only after every fact consumed by the attribution remains recoverable.
+- The first two pass the gates. The third fails `MinimalEvidence`. The project values passing the first scheduled check and higher performance on adjacent tasks. Under Pareto dominance each eligible family gains on one criterion and loses on the other. This triage keeps both in an unordered `Shortlist`. Record the trade-off in the DRR and SCR. For attribution of transfer to training see C.22.1:8.
+- **Who made that selection?** For `CatalystFamilySelectionAction-17`, A.13 identifies `CatalystSelectorSystem-17 : U.System`. `CatalystSelectorBoundary-17` includes the deployed runtime, effective policy state and registry/evidence interfaces. The rows, `TaskMap`, result records, assignment and containing team are outside. The system applied the selector to the three families in `CatalystFamilySelectionClaimScope-17`, `CatalystSearchSelectionSituation-17`, 2026-07-30 from 10:00 to 10:08 UTC. Recover `CatalystTaskSignature-17`, row and map editions, evidence, comparison policy and adaptation signature.
+- A.2 membership in the local agential kind `CatalystMethodSelectorSystemRole` requires stable family selection regulated under `CatalystSelectionAdmissibilityNorm-17`. Apply current gates, retain eligible non-dominated alternatives and abstain or escalate when none qualify. `CatalystSelectorDecisionTrace-17` records the exclusion, retained pair and absence of a scalar winner. Boundary and runtime records establish how the selector responds as conditions change. Together they ground the system’s classification independently of the assignment or Work (A.10).
+- `CatalystSelectorAssignment` is a direct species of `U.SystemRoleAssignment` with a predicate relating holder, assigned kind and task signature. For the three values above, `CatalystSelectorAssignment-17` holds throughout the stated scope, situation and window within its maximal uninterrupted interval.
+- With that performer established, A.15.1 admits `CatalystSelectionWork-17 : U.Work` from the action history, enacted `CatalystFamilySelectionMethod`, time extent and containing relation to the independently identified `CatalystSearchTeamSystem`. Recover the candidate, criteria and A.19 `SelectionSlot` bindings of `CatalystSelectApplication-17` separately.
+- For F.6 attribution, the selection record directly links this Work to that assignment. The holder matches and the assignment covers the Work. Another assignment covering the same period for this holder would need its own link.
 - A persisted shortlist assertion is a separate C.2.1 episteme; its DRR or SCR references do not by themselves prove the exclusion facts, warrant the result, authorize downstream action, or make that episteme available to an audience.
 
 - When one upstream `C.19` pass has already narrowed the live pool to one internal retained subset over registered families, `G.5-6 DeclareSetResult` may declare that result as one `Shortlist` with one `ShortlistId` and explicit basis pins only when selector-facing result declaration is now the question. Until that declaration occurs, the internal retained subset is not yet one G.5 shortlist result.
@@ -281,9 +281,9 @@ Exact content, claims about a member's use or contribution, and direct relations
 
 For framework use, `memberRef` may name an exact already identified edition under its existing identity rules. Do not populate `MethodRef`, create a registry row, or classify that edition as a Method merely to emit the result.
 
-Every outcome states its `SelectorOutcomeKind`, public result kind when applicable, members, keyed entries, handoff content, or blocking condition, ordering, and sufficient basis pins. A handoff also states its next downstream use boundary.
+Every outcome identifies its kind and basis, any applicable public label, its ordering and its `nextUse`. Record `none` when there is no next use. Preserve a relevant partial order with the comparisons that support it. A display sequence supplies no further ordering.
 
-A compact retained-alternative result may look like:
+A retained-alternative result, abbreviated here by omitting the exact task and selection conditions:
 
 ```text
 SelectorOutcome(
@@ -311,10 +311,11 @@ SelectorOutcome(
   ],
   ordering = unordered,
   inclusionConditions = [all_three_editions_required_for_cohort_review],
-  basisPins = [choice_result_12, edition_basis_7]
+  basisPins = [choice_result_12, edition_basis_7],
+  nextUse = cohort_review
 )
 ```
-Close with `Shortlist` or `RankedShortlist` when the result retains alternatives. Close with `JointUseSet` only when every member is included for the named use and that membership is established for every entry key. Close with a handoff, abstain, or escalation outcome when that is the actual result. A complete `G.5` result states its basis and ordering status and supplies the fields its kind requires. For a set, these include its family, retained members or keyed joint-use entries, and the named use for joint inclusion. For a handoff, abstention or escalation, give the corresponding handoff content or blocking condition.
+Use §4.4c to check the applicable fields. The cohort cannot drop a member in the way a recipient can narrow a shortlist.
 
 #### G.5:4.4bb - Public labels over archive, front, and style source sets
 
@@ -350,15 +351,16 @@ Use the outcome definitions in §4.4b and fill only the applicable fields:
 | Field | When and what to state |
 | --- | --- |
 | `selectorOutcomeKind` | Every result: the admitted set, handoff, abstain or escalation kind. |
-| `setResultFamily`, `members` | For retained alternatives: the admitted shortlist family and exact surviving refs; preserve a justified order for `RankedShortlist`. |
+| `setResultFamily`, `members` | For retained alternatives: the admitted shortlist family and exact surviving refs; preserve a justified order for `RankedShortlist`. For a selected method set state the exact task and selection or inclusion conditions (CC-G5.12). |
 | `setResultFamily`, `namedUse`, `memberEntries`, `inclusionConditions` | For joint inclusion: `JointUseSet` and its §4.4b keyed membership declaration. |
 | `handoffKind`, `handoffContent` | For a handoff: `SpecialistHandoff` or another admitted narrowed handoff and the content the next receiver needs. |
 | `blockingPins` | For abstain or escalation: the actual blocking conditions. |
-| `ordering` | Ranked, unordered or not applicable, as the outcome permits. |
+| `ordering` | Unordered, ordered (include the justified comparisons even when partial), or inapplicable. |
 | `basisPins`, `nextUse` | The supporting basis and next use boundary; `none` when there is no next use. |
-| `publicId` | Only when stable public identity is needed; `ShortlistId` is specific to a shortlist. |
+| `PortfolioMode`, S3 audit refs | For selection, state the effective mode and preserve the inputs and grounds for replay (CC-G5.2, CC-G5.23). |
+| `publicId` | Only for stable public identity. `ShortlistId` is specific to a shortlist. |
 
-The pump result in §0.5 and the joint-use declaration in §4.4b show complete filled forms. A missing required value leaves the result incomplete.
+For complete set declarations see §0.5 and §4.4b. Actual selection also requires S3.
 
 #### G.5:4.4ca - Derived tradition-view result stays derived over one declared palette
 
@@ -368,7 +370,7 @@ When the source is `TraditionFront` or `TraditionArchive`, keep its base `SoTAPa
 
 | Receiving situation | Complete result and changed action |
 | --- | --- |
-| The two pump Methods in §0.5 survive, with no admitted ordering. | Emit its unordered `Shortlist`; the receiver still has a choice to make. |
+| The pump decision in §0.5 retains both Methods, with no admitted ordering. | Emit its unordered `Shortlist`; the receiver still has a choice to make. |
 | A declared comparator orders family_B before family_A for the specialist handoff. | Emit a `RankedShortlist` with `[family_B, family_A]`, the comparator and supporting basis pins, and the handoff use. A request for an order alone supplies no comparator. |
 | The cohort decision includes `FPF@C`, `Domain@D` and `Local@L` together. | Emit the §4.4b `JointUseSet` with all three editions and the conditions under which the cohort is to use them. |
 | Required selection grounds are missing, or the established gates exclude every candidate. | Emit `AbstainOutcome` with the respective unknown or failed condition and its basis. Use `EscalationOutcome` only for a justified further inquiry or action. If an admitted Select application instead returns an empty set under its declared criteria, preserve that actual result and explain its scope. |
@@ -455,7 +457,7 @@ The following extensions apply only when their corresponding mode is active. The
 * `RSCRTriggerKindIds`: `{RSCRTriggerKindId.EditionPinChange, RSCRTriggerKindId.PolicyPinChange, RSCRTriggerKindId.TelemetryDelta, RSCRTriggerKindId.FreshnessOrDecayEvent}`
 * `Notes (extension discipline; semantics cited):`
 
-  * This block enables declared sets of `{Environment, MethodFamily}` pairs without redefining generator semantics in G.5.
+  * Open-ended selection concerns `{environment, method}` pairs (C.22, C.23 R7). Evidence for one member in an environment may leave the others unqualified.
   * Examples referenced through G.2 family cards include POET-class and other open-ended or co-evolutionary regimes whose transfer policies and validity gates must be edition-pinned.
 
 

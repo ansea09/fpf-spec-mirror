@@ -6,12 +6,12 @@ section_id: "E.10.ROLE:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ROLE/E.10.ROLE__007_archetypal-grounding-worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
   - "E.10.ROLE:5 — Archetypal Grounding — Worked Slices"
-line_start: 113716
-line_end: 113745
+line_start: 113470
+line_end: 113499
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -59,7 +59,7 @@ Only when provider Work is current, recover every precise performer's A.13 core 
 
 A passive test article may independently pass A.1 and be classified under `TestArticleSystemRole`. If an assignment claim matters, name its declared assignment species before identifying an occurrence. Neither classification nor assignment makes the article an agent or performer.
 
-The source claim is `TestArticle-7 participates passively in TestWork-9 during TestInterval-9`; its intended participant order is article, Work, then applicability interval. No current pattern supplies a direct passive-participation predicate with those participants, applicability, and occurrence identity, so the current result is the A.6.RCD `missing-governor` for that exact attempted claim.
+The source says `TestArticle-7 participates passively in TestWork-9 during TestInterval-9`. The test record may already establish which article was tested, in what work and when. That answers which article was tested. To assert passive participation also establish what part the article actually played and what made that participation passive. Suppose the reader must also distinguish separate occurrences of passive participation. If neither a direct predicate nor the established relations supply that identity, return A.6.RCD’s `missing-governor` for the missing distinction.
 
-Any tester or test-rig Work first reuses every precise performer's A.13 core and is independently admitted under A.15.1; add F.6 only when the tester account also needs precise assignment-bound attribution. A short projection may omit an unused assignment identifier, but it keeps the article, Work, interval, and missing relation recoverable.
+Any tester or test-rig Work first reuses every precise performer's A.13 core and is independently admitted under A.15.1; add F.6 only when the tester account also needs precise assignment-bound attribution. A short projection may omit an unused assignment identifier, but it keeps the article, Work, interval and any remaining gap recoverable.
 

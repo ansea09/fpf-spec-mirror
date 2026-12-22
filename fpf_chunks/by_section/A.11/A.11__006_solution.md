@@ -6,12 +6,12 @@ section_id: "A.11:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2 — Solution"
-line_start: 30049
-line_end: 30089
+line_start: 30021
+line_end: 30063
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -27,11 +27,13 @@ keywords:
 
 ### A.11:2 - Solution
 
-Begin with the best existing governed expression for the use at issue. If it preserves every distinction and supports every action that use requires, explain how the recipient can use it. That can settle whether the proposed addition is needed for this purpose. A positive parsimony finding requires all four tests below for the same candidate, use and facts. Identify the material loss, what discriminates the candidate from overlapping values, the claim or action it would make admissible and its nearest excluded case. Apply all four tests as well when a complete assessment is commissioned. For admission of a proposed addition, take the finding to E.24/E.24.UK or the subject-kind governor.
+Work back from the decision to the distinctions the expression must carry. Use the strongest applicable combination of existing terms and rules you can justify. Show how to use it. If it suffices, stop unless a complete assessment is required. If it fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+
+For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 
 | Gate | Test question | Pass condition |
 | --- | --- | --- |
-| Composition | What is the best existing governed expression for this receiving claim or use? | Pass only when that expression loses a stated claim, boundary, or admissible use. |
+| Composition | What necessary claim, boundary or admissible use would be lost? | Establish why the loss persists across applicable compositions. If coverage is incomplete, limit the finding to the alternatives ruled out. |
 | Non-redundancy | How far does the candidate overlap an existing governed value or relation, and what discriminates the remainder? | Pass only when the bounded remainder changes an admissible claim for the same use. |
 | Action-facing contribution | Which claim or action becomes admissible because this addition exists? | Pass only when that contribution reaches the named use rather than supplying naming comfort or source prestige. |
 | Boundary | What is the one-sentence inclusion test, and which nearest case is excluded? | Pass only when both cases can be distinguished from stated facts without private author intent. |
@@ -45,7 +47,7 @@ ParsimonyAdmissionRecord:
   E24FamilySettlementDecisionRef: E.24:4.0a shared decision when one is current
   ReceivingClaimOrUse:
   CurrentFactsRef:
-  ExistingExpressionAttempt: best existing governed expression for that claim or use
+  ExistingExpressionAttempt: best supported attempt for that use, grounds and range covered
   MaterialLossIfComposed: lost claim, boundary, or admissible use
   OverlapWithExistingValues: extent plus discriminator
   ActionFacingContribution: newly admissible claim or action

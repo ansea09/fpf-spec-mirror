@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:5"
 section_title: "Archetypal Grounding (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__007_archetypal-grounding-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:5 — Archetypal Grounding (informative)"
-line_start: 41123
-line_end: 41157
+line_start: 41071
+line_end: 41105
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -28,7 +28,7 @@ keywords:
 
 Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-Who chose the policy, and who applied it? Before passing on just the projection, try changing an omitted value. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
+Who chose the policy, and who applied it? Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 
@@ -47,7 +47,7 @@ A research lead wants indicators for model robustness under distribution shift (
 
 * The declared characteristic-space basis includes many candidate metrics (accuracy slices, calibration, subgroup error, OOD detection quality).
 * The indicator choice policy is “invariance-driven”: prefer indicators whose meanings remain applicable across the selected environments; deprioritize proxies with an established environment-sensitive interpretation. For example, a constructed policy retains subgroup-error positions only when the subgroup definition, target label and error criterion match the intended comparison in each environment.
-* UINDM returns the positions resolved by that policy. An action-changing unresolved match yields no selection. Once the positions are resolved, insufficient evidence follows the declared degrade/abstain rule. Keeping the same error definition does not establish stable model performance under distribution shift; the later evaluation needs the values and evidence for that claim.
+* UINDM returns the positions resolved by that policy. An unresolved choice between different position sets yields no selection. Once the positions are resolved, insufficient evidence follows the declared degrade/abstain rule. Keeping the same error definition does not establish stable model performance under distribution shift; the later evaluation needs the values and evidence for that claim.
 
 #### A.19.UINDM:5.4 - One Characteristic at two Scale positions
 

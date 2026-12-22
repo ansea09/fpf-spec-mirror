@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SA.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
-line_start: 91509
-line_end: 91699
+line_start: 91290
+line_end: 91480
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -96,7 +96,7 @@ One design lets either desk send a ticket to either printer. For two orders the 
 
 **Back to the design.** Ask what each part of the system can do on its own and which means the parts can share. Count the time and work of coordination. Which participants can obtain the information they need in time to act? C.32:4 develops alternative configurations. When the choice depends on how methods, their performance and their support fit together, C.32.MWA:4 connects those structures.
 
-Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. A comparison of two designs requires a criterion that can tell them apart and evidence about each. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4.
+Distinguish the range of **uses** from the range of **designs**. One design with an argument covering every promised use can settle a request for a feasible design. When comparing designs, use the required properties. They may offer the same service. Preferring one needs grounds for a difference that matters. To claim that no design can meet the promise, or that one is best among all admissible designs, account for the other permitted arrangements or give a bound that covers them. For the choice between actual candidates, compare their consequences under C.32.PAD:4.
 
 #### C.39.SA:4.3 - Write a claim that travels from a pattern to a case
 
@@ -172,7 +172,7 @@ The **composition rule for elapsed time** depends on the schedule. Add the durat
 
 A branch manager has to tell a customer how many crates can be issued at one branch today. The cooperative could own the same total with the crates ready at that branch, at another branch, reserved, or on a vehicle. Preserve location, reservations and availability at the promised time. A reliable count of available stock at that branch can suffice. If a transfer will be needed before collection, follow the relevant transfer work and the stock it makes available. Both inquiries concern the same cooperative. Its ownership question and the branch’s issue question select different composition ranges and model distinctions.
 
-**When you teach the choice.** A guide that supplies both counts can show how to use them. If it promises to teach how to design the explanation for the next order, the reader needs the step the author took first. Identify who owns the stock when ownership is asked about, where and when it must be usable when issue is asked about, and who may choose the means. From that commission derive which totals may be combined, which differences the recipient must retain and what grounds would be sufficient. Comparing the questions helps readers see why the boundary moves. For the ownership count, check who owns each crate. For issue, check which crates can be made available at the specified place and time.
+**When you teach the choice.** A guide that supplies both counts can show how to use them. If it promises to teach how to design the explanation for the next order, the reader needs the step the author took first. Identify who owns the stock when ownership is asked about, where and when it must be usable when issue is asked about, and who may choose the means. From that commission derive which totals may be combined, which differences the recipient must retain and what grounds would be sufficient. Comparing the questions helps readers see why the boundary moves. An adequate total can settle either question without identifying a single crate.
 
 ### C.39.SA:6 - Bias-Annotation
 

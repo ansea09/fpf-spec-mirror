@@ -6,12 +6,12 @@ section_id: "C.11.MV:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__009_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:7 — Conformance Checklist"
-line_start: 62044
-line_end: 62058
+line_start: 61940
+line_end: 61954
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -25,7 +25,7 @@ keywords:
 ### C.11.MV:7 - Conformance Checklist
 
 - [ ] One decision receiver, Method or candidate subject, receiving practice, domain result, action, and qualification window are named.
-- [ ] The alternative set contains only current feasible courses and includes status quo, stop, or next-slot Work when material.
+- [ ] Distinguish feasible courses, conditional proposals and exclusions. Include the status quo, stopping or the next slot when material.
 - [ ] Admission and candidate status are preserved for every Method-related alternative.
 - [ ] Consequences, burdens and their bearers, applicable Characteristic values, required participants and relations, and evidence strength remain distinct in the comparison basis.
 - [ ] Qualification, observations, estimates and structural or domain judgement retain their sources, applicable conditions and limits; stronger observed, fit, transfer and causal claims have the evidence they require.

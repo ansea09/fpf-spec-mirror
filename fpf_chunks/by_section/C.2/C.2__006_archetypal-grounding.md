@@ -6,12 +6,12 @@ section_id: "C.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:5 — Archetypal Grounding"
-line_start: 54664
-line_end: 54679
+line_start: 54602
+line_end: 54617
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,11 +46,11 @@ keywords:
 
 **System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. Can it keep the cells within the specified temperature range during fast charge? “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The installed flow path and operating conditions govern how much of that flow reaches the cells, and the heat-flow model connects heat removal to cell temperature over the fast-charge operating envelope. A validated bound for these conditions could settle the question directly. The model describes the pack. When the installed loop operates, coolant carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
 
-**Which reports will the next team need?** Suppose five reports establish the bound directly for particular charging settings. The next team can retrieve only the ones we keep. They will be told which report, if any, has been withdrawn. They must then present one valid report for whichever setting is requested.
+**Which reports will the next team need?** Suppose five reports establish the bound directly for particular charging settings. The next team can retrieve only the ones we keep. Initially at most one report can be withdrawn. The team learns of any withdrawal before choosing. They must then present one valid report for whichever setting is requested.
 
 * A covers low and medium. B covers medium and high. C, D and E cover low, high and medium respectively.
 * Low forces us to keep A and C. High requires B and D. At medium A and B already give two choices. We can omit E ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)).
-* Now allow a calibration fault invalidating A and B together as an alternative to a single withdrawal. Keep E too. It could be the only valid report for medium. The argument from installed flow could still settle the temperature question. A request for the report still needs the report.
+* Now allow a calibration fault invalidating A and B together as an alternative to a single withdrawal. The team still learns which reports became invalid. Keep E too. It could be the only valid report for medium. The argument from installed flow could still settle the temperature question. A request for the report still needs the report. If the same fault could hide the loss, first find a report known to hold across the possibilities the team cannot distinguish (C.40.OP §4.4.1).
 
 **Now suppose the next team can still check a calibration.** They have kept A through D. C and D are confirmed. A and B each depend on approval of the same calibration. No further withdrawals are possible. The team must say whether it holds a valid report for a setting to be named later and supply one if so. Low and high are covered. Only medium needs a check. One verdict on that calibration settles both reports. If A and B instead depend on separate calibrations and all outcomes are possible, either approval suffices but one refusal leaves the other decisive. Secure both answers if you have to ask in advance. A confirmed E would save both inquiries (C.29.1 §4.4.2). A new trial could support the temperature claim. Check whether the recipient may accept a new report.
 

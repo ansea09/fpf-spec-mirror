@@ -6,12 +6,12 @@ section_id: "F.16:17"
 section_title: "Didactic checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__018_didactic-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:17 — Didactic checklist"
-line_start: 138227
-line_end: 138239
+line_start: 137954
+line_end: 137966
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,9 +54,9 @@ keywords:
 * One bounded worked claim and receiving use?
 * If the reader must find the relevant objects in an unfamiliar field, what in the original question directs their first search? Which inputs and choices can change between applications, and why does the operation still work where transfer is claimed? If several parts or pages supply the answer, what holds their results together across the stated range?
 * Which words in the worked inference identify each decisive object by the kind or relation that matters? What would a different assignment change?
-* Defining or testing pattern named for every substantive relation, with direct measurement checked before any proxy?
+* Grounds for the decisive relations and direct measurement checked before any proxy?
 * Exact sources and editions and evidence where material?
-* F.17 cell or F.7 table only if it lowers reading cost?
+* Exact cells resolved where required? Does the table help?
 * If the example tests a relation between local meanings with different interpretation bases, does it distinguish the F.9 test result from any asserted Bridge?
 * Evaluation Work, application result, declared scale, status family, optional verdict episteme, window, population, agency, loss, and uncertainty visible where they change the answer?
 * Plain language retained after ontological repair?

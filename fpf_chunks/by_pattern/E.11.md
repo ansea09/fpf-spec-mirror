@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 114443
-line_end: 115224
+line_start: 114198
+line_end: 114979
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -146,7 +146,7 @@ The card is the publication unit. Its practical-use guidance is what it tells th
 
 When a Card or mantra is useful because it keeps material dependencies among several independently reusable recurring problem–move–result contributions in attention, return to the candidate-recognition move in `E.4.DPF:4` before treating the Card as only an access front. Its form is a cue for that comparison, not proof of framework scale or product membership. When no live framework question remains, continue choosing or maintaining the entry form under the tests below.
 
-Start with the reader’s question about their own work. The displayed entries illustrate how the pattern language can help. An entry about a familiar activity can still answer a different question. Compare the result its method would supply with what this reader needs to decide, explain or do. Establish whose work the question concerns. Where the answer depends on composition, which parts and which whole does it concern? Where it depends on the model, which differences could change the answer or its grounds? Use C.39.QR:4.1 when a change in the question is hard to see. If the entry supplies just one needed contribution, take that result back to the original question. A general argument within one example can already settle it. Give a direct locator when the reader needs a known section. During open exploration, an example may help the reader form a question for the first time. When both uses matter to discoverability, show at least one ordinary example of cheap direct help and a few cards that demonstrate extended cross-pattern use. Return unmatched questions to the index, a guide, search, or a small plausible set of direct patterns. Apply F.19:4.4 when a catalogue or coverage-boundary reading needs an explicit correction. Do not turn every useful topic, pattern, or reader-entry set into a public example merely to prove breadth.
+Start with the reader’s question about their own work. The displayed entries illustrate how the pattern language can help. An entry about a familiar activity can still answer a different question. Compare the result its method would supply with what this reader needs to decide, explain or do. Establish whose work the question concerns. Where the answer depends on composition, which parts and which whole does it concern? Where it depends on the model, which differences could change the answer or its grounds? Use C.39.QR:4.1 when a change in the question is hard to see. If the entry supplies just one needed contribution, take that result back to the original question. A general argument within one example can already settle it. Give a direct locator when the reader needs a known section. During open exploration, an example may help the reader form a question for the first time. Where readers need both direct help and a way to connect contributions, show how to find each. Use a card only where repeating its mantra helps recover that connection. Return unmatched questions to the index, a guide, search, or a small plausible set of direct patterns. Apply F.19:4.4 when a catalogue or coverage-boundary reading needs an explicit correction. Do not turn every useful topic, pattern, or reader-entry set into a public example merely to prove breadth.
 
 The following comparison selects a Practical-Use Card for an entry; it does not select which subject reasoning the language preserves. A long mantra and its developed account can explain the language's architecture even when an ordinary entry is sufficient. Use E.11.PFP:4.7.2 to publish that connected explanation and its overview without forcing it into a card.
 
@@ -170,7 +170,7 @@ A card mantra keeps the reasoning from the recognizable difficulty to a more dis
 
 The mantra remains Plain, repeatable action or judgement wording. It does not replace a direct pattern's `Solution`, create Work, or establish a CGUS structure.
 
-An optional same-key expansion explains only the branch choice or result support that the compact card cannot omit truthfully; an ordinary walkthrough remains an explanation, and a demonstrative slice still requires independent `A.22.CGUS` admission. `E.11.PFP` defines the required visible field and heading grammar rather than this section.
+Keep the conditions for the first choice on the card. If a later decision needs the same-key expansion, tell readers when to open it and what to defer until then. A walkthrough can explain the reasoning. A demonstrative slice requires independent `A.22.CGUS` admission. See `E.11.PFP` for visible fields and headings.
 
 When an entry must show how one pattern use may lead to another, name the starting cue, direct pattern or plausible set, first result or blocker, each condition that makes another pattern use current, and the stop or return. Do not imply that those references prescribe a workflow. For recurring multi-pattern use that needs mnemonic continuity, use a Plain mantra as above.
 
@@ -256,12 +256,12 @@ Keep the entry short enough to consult in the work. Give the situation, the dist
 
   `Context Mapping` remains a `U.Method`; any cross-context structure needs its own A.22 selection; and a scheme, scope, viewpoint, conforming view, representation, or diagram remains a different object. Stop at the direct relation or selected organization.
 
-  Use `E.17.0` only when the actual question is whether an exact episteme conforms to a viewpoint and is thereby a view. A bounded-context phrase creates no holon, subsystem, team, structure, relation, viewpoint, view, or representation.
+  Use `E.17.0` to choose or develop a viewpoint or to check whether a particular episteme conforms and counts as a view. The phrase *bounded context* alone establishes none of these results.
 - **Problem-side material may describe a concern without identifying an actual Problem.** Open `C.22.PFR` only when the claim may concern one obtaining `ProblematicForRelation`: an exact actual-condition occurrence and exact problem-criterion-applicability occurrence whose selected input is actually adverse. Keep that occurrence distinct from the predicate, applicability occurrence, assessment or evaluation, assertion and reliance, `ProblemCard`, forecast or modal concern, and current-solvability or continuation claim.
 
   The smallest result is an ordinary actual-problem sentence naming condition and value, criterion, entity and use, and applicability window, or an honest non-PFR classification or blocker when the condition, applicability, adverse input, or required PFR rule is missing. Stop as soon as the later use can distinguish actuality from problem-side claim material.
 
-  Use `C.22.2` when the useful object is a reviewable problem-side card or formulation rather than the world-side relation. One `ProblemCard` may describe no actual PFR; selecting or discovering a method changes only the current solvability or continuation claim, not PFR participants, obtaining, identity, or the adverse condition.
+  Use `C.22.2` for a reviewable problem formulation. A `ProblemCard` can describe a relation that does not obtain. Finding a method can change solvability. If unavailability was itself the adverse condition, reassess it. Establish the participants, identity and whether the PFR obtains on their own grounds.
 
 - **The present work succeeds, but another useful continuation may be possible.** The framework Readme's `WORK-OPPORTUNITY` entry connects bounded exploration, needed method contributions and the worth of advice. Begin with the available material or action; a changed constraint is not required. Select `C.40`, `C.39` or `C.11.DUA` by the contribution the decision needs. A supported possibility can settle a request for an idea. For a decision about the proposed change, apply that finding to its value, burden and outstanding conditions. Continuing the present work without a new recommendation is a normal outcome.
 
@@ -384,7 +384,7 @@ Read each published entry first in the form the public will see. A passing ordin
 
 For a selected card, also compare the same truthful entry without its mantra. The card passes only when repeating the mantra materially improves repeated or extended use under the test in `E.11:4.1`.
 
-On a first reading, ask the reader to put the formula in their own words, name the first useful result or blocker, follow `Start with` to the direct pattern and any conditioned next use, and recover the optional expansion by its key. Check later return under the conditions specified for the card. The direct pattern remains authoritative.
+Observe the first choice. If testing unprompted return, observe it after the intended delay or interruption **before** asking for a paraphrase or rehearsing navigation. Otherwise match rehearsal in both conditions and qualify the result. Can readers explain the dependency, find the first result or blocker, follow `Start with` and recover any needed expansion by key? Check against the direct pattern.
 
 A short slogan that loses a choice-changing distinction fails, and a form-valid card that provides no mnemonic gain returns to ordinary-entry or locator form.
 
@@ -562,7 +562,7 @@ Compare the plausible entries against the fact: what would each help you obtain 
 
 When the comparison points to a promising direct pattern, open its `Solution` and check the inputs and boundary stated in that pattern. If that body changes your understanding of the question, revise only the affected comparison and keep earlier useful reading.
 
-Stop entry comparison when the direct body gives a justified starting point, no remaining plausible entry can change the choice, or a concrete missing basis prevents it. Continue with `E.11.PUA` to use one selected pattern. If inspected candidate uses still require applicability, recommendation, coordination or ordering, use `E.11.PUR`; presenting an example first has settled none of those judgements.
+For lookup, finding the requested body can suffice. To start work, check its inputs, conditions and first result (`E.11.PUA`). To recommend or combine uses, settle the choices and order that matter (`E.11.PUR`). Stop when the requested choice is justified or name the missing grounds that block it.
 
 For publication, expand an ambiguity only when compact guidance cannot resolve it truthfully. A serious consequence of a wrong choice, repeated misclassification, difficult retrieval or a materially new comparison can justify a worked case. Show the choice-changing fact and its consequence in ordinary language, retain the direct-pattern boundary, and make the relevant example findable from the working question. Readers use that explanation without becoming its authors or completing a comparison form.
 
@@ -578,7 +578,7 @@ Recheck the smallest affected entry slice when its recognizable situation, quest
 
 A team says, "Our diagram no longer explains the system." `ARCHITECTURE` and `WORKING-DOCUMENTS` both look plausible. The first card can return an architecture question, candidate set, or selected-structure result. The second can return the smallest description-use, representation, publication, or other working-document result for a named reader use.
 
-The team compares those first results and sees that the selected structure itself is unsettled. It starts with `ARCHITECTURE`. No comparison account is needed because the comparison is local and reversible.
+Would an accurate rendering of the agreed connections suffice? Here the team still has to establish which connections explain the behaviour. Start with `ARCHITECTURE`. The local, reversible comparison needs no separate account.
 
 #### E.11:5.2 - A later safety review needs comparison history
 
@@ -608,7 +608,7 @@ The visible navigation measure improved while the intended value worsened. Keep 
 
 #### E.11:5.6 - Discharge a duplicate first-entry row by function
 
-Suppose a compact row combines architecture and diagrams, evidence, dashboard use, and alternative comparison. Do not keep it as another public example merely to display topic coverage. Put architecture design or review in `ARCHITECTURE`; put description, view, dashboard, and rendering use in `WORKING-DOCUMENTS` and the direct E.17/C.30.AD patterns; put costly evidence or commitment questions in `OPTION-COMPARISON` and their direct A.10/B.3/A.21 patterns; put useful search phrases in the ToC or retrieval.
+If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
 Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate after every useful function has a matching home.
 
@@ -652,7 +652,7 @@ If comparison or aggregation is not yet admissible, inspect `G.0`, `A.19.CN` and
 
 Use [C.40 to generate variants](https://fpf.tools/C.40:4.1). Use C.18 to [record what ran](https://fpf.tools/C.18:4.3) and [keep an archive or update a front](https://fpf.tools/C.18:4.4). To [continue, retain or drop a line](https://fpf.tools/C.19:4) use C.19. If the grounds for that choice are missing, [develop them](https://fpf.tools/C.19:4.0).
 
-**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. A gain in learning speed could change which parents to retain.
+**When would the shortlist itself miss the point?** A developer asks for the best evolutionary algorithm because gains vanish between generations. [What carries over?](https://fpf.tools/C.40:4.2.5) For example, in neuroevolution a selected network can start a lineage without passing on its trained weights. Compare descendants at the start and again after equal training. To assess learning speed, compare progress from comparable starts. For the cost of reaching a target, keep the actual starting advantage and record the training used, including failures to reach the target within budget.
 
 Use `G.5-6 DeclareSetResult` when already identified members and a current choice, pool treatment or other inclusion basis need a selector-facing set declaration. `G.5-3 Select` applies when selection among its admitted Method or generator candidates is itself needed. `E.24.PUB` separately makes a declared result available.
 
@@ -702,7 +702,7 @@ Ask whether publication, choice, deployment, assurance, audit, benchmarking or m
 
 Open `C.28` when the required support concerns an effect, intervention success, counterfactual comparison, causal fairness, policy optimality, causal evidence, off-policy/causal-RL evaluation or causal method superiority. Its `Solution` recovers the causal-use question, causality-ladder rung, claim kind, estimand, identification, counterfactual sampling realizability and support components, then distinguishes supported from unsupported use.
 
-A cheap downgrade sentence can be enough; a `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
+A narrower claim can suffice if the decision needs no stronger support. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
 
 If only a measured value is at issue, use `C.16`; if rate, trend or temporal adequacy is at issue, use `C.27`. If the question is method, work or work-plan structure, use `A.15` and `A.3.2`; a sampling procedure, intervention recipe or target-trial phrase does not supply causal support by itself. Split a boundary duty or agreement with `A.6`. Use `C.26` for residual QL modeling only when an exact contextual-model obstruction still changes inference or action after the ordinary subject assertion and predicate are in place.
 
@@ -737,17 +737,17 @@ Return to causal support if the estimand, causal rung, identification, realizabi
 | `E11-9` | Plain architectural explanation and local recognition | The architectural reference gives ordinary engineering meaning before strict FPF terms and explains cross-pattern ideas without becoming an index; each pattern's `Problem frame` keeps its own local recognition and first action. |
 | `E11-10` | Thin projection and direct authority | ToC pattern rows expose the framework's declared retrieval fields, including a recognizable working-question cue, without copying a first move, result, or boundary mini-method. `E.11.PFP` defines the exact index fields and form grammar. ToC, query phrases, compact locators, and retrieval remain finding aids. A selected card carries practical-use guidance; every substantive claim returns to the direct pattern whose content defines, constrains, or tests it. |
 | `E11-11` | Representative public examples | The reader can judge the entry against the question they brought under §4.1 and §4.4.1. Every displayed example names a concrete need, imaginable result or blocker, and choice-changing direct-pattern distinction. When both uses matter, the set shows cheap direct help and extended cross-pattern help and returns unmatched questions to the index, guide, search, or direct patterns. Any additional coverage correction follows F.19:4.4; an actual product-coverage claim needs its own basis. |
-| `E11-12` | Smallest change reach | When a direct result or boundary changes, repair the smallest affected entry plus determinate README, architectural-reference, ToC, example, relation, and true-consumer wording; unrelated publication units remain unchanged. |
+| `E11-12` | Smallest change reach | When a result, its grounds, access or applicability changes, repair the smallest affected entry plus determinate README, architectural-reference, ToC, example, relation, and true-consumer wording; unrelated publication units remain unchanged. |
 | `E11-13` | Architectural-reference entry and direct-use bypass | A question about a framework, Suite or Library whole can use its E.11.DSG architectural reference with full source returns; a known sufficient contribution remains directly usable. A Suite entry distinguishes its C.20-grounded constituent subdisciplines from outside suppliers. It does not invent disciplinary membership or imply that a MethodDescription is already an obtained result. |
 | `E11-14` | Honest card selection and distinct objects | Each declared card passes the same-content-without-mantra comparison, and at least one plausible direct entry is checked against the same test. Every card retains a real cross-pattern dependency; local reminders remain outside card selection. Card unit, published guidance, semantic key, selected form, optional expansion, direct pattern, ordinary walkthrough, and independently admitted CGUS demonstration remain distinct. |
-| `E11-15` | Cross-pattern mnemonic carry-through and same-key return | After one read, a cold reader can repeat the selected card's longer dependency in their own words, name the first result or blocker, identify the checks and returns that change continuation, reach the direct patterns, and recover the one optional same-key expansion. Form conformance alone does not satisfy this check. |
+| `E11-15` | Cross-pattern mnemonic and same-key return | The intended reader can explain the dependency, find the first result or blocker, follow consequential checks and returns, reach the direct patterns and recover any needed expansion. Compare the same truthful entry with and without its mantra under §§4.1 and 4.4.1, accounting for prior rehearsal. |
 
 
 ### E.11:8 - Common Anti-Patterns and How to Avoid Them
 
 | Misuse | Why it fails | Repair |
 | --- | --- | --- |
-| Pattern list as guidance | IDs do not show the recognizable situation, first useful result or blocker, choice-changing distinction, or return. | Publish those ordinary values and point to the direct pattern; add an exact expansion only when the prose cannot remain truthful without it. |
+| Pattern list as guidance | IDs do not show the recognizable situation, first useful result or blocker, choice-changing distinction, or return. | Publish those ordinary values and point to the direct pattern; keep first-choice conditions visible and signal when a later choice needs expansion. |
 | Internal vocabulary as the front door | The entry starts with PatternIDs, FPF kinds, or quality and conformance terms before the reader can recognize the work. | Put the ordinary working situation and first useful result first, then add only the precision the branch uses. |
 | Ungrounded public value | The entry promises broad help but shows no concrete result or blocker and no direct-pattern distinction that changes the next action. | Name the need, imaginable first result or blocker, direct pattern, and ordinary boundary. |
 | Card unit, guidance, key, and form collapsed | A heading, semantic key, six fields, or mantra is treated as proof that a card unit was honestly selected or that the form is the guidance or direct pattern. | Apply the mnemonic-gain test, keep the four claims separate, and return substantive authority to the direct pattern. |

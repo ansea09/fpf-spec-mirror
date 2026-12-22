@@ -6,12 +6,12 @@ section_id: "G.6:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:1 — Problem Frame"
-line_start: 144527
-line_end: 144542
+line_start: 144262
+line_end: 144277
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -69,7 +69,7 @@ Use this pattern when a later user must cite, replay, audit or refresh a chain o
 
 **What this buys.** A downstream user can cite one path and recover its supporting facts, their qualifications and the direct relations that connect them. A changed premise can be traced to every dependent path within the established coverage.
 
-**When to use a different pattern.** If the required fact or relation has not been established, use its subject pattern in §4.1 first. If only one local source-to-use statement is needed, stay in A.10.
+**When to use a different pattern.** If the required fact or relation has not been established, use its subject pattern in §4.1 first. Use A.10 alone for a local source-to-use account that needs no addressable chain.
 
 Here `path` means a path in a descriptive provenance graph, not an action route.
 

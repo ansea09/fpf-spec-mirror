@@ -6,12 +6,12 @@ section_id: "F.7:14"
 section_title: "Migration notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__015_migration-notes.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:14 — Migration notes"
-line_start: 134512
-line_end: 134520
+line_start: 134238
+line_end: 134246
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -40,7 +40,7 @@ keywords:
 ### F.7:14 - Migration notes
 
 1. **Relation changes.** Update the exact relation cell and re-evaluate only the receiving-use conclusions that depended on it.
-2. **New source.** Do not auto-expand rows; add it only if it changes the stated comparison.
+2. **New source.** Check its contribution to the comparison, including with other new material.
 3. **Local claim splits.** Replace the old entry with the relevant child claim or split the comparison.
 4. **Use widens.** Re-evaluate the new use directly; a former row label grants no promotion.
 5. **Designation changes.** Update F.5 wording without changing source-local entries or relations.

@@ -6,12 +6,12 @@ section_id: "E.17:5"
 section_title: "Solution — the MVPK Kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__006_solution-the-mvpk-kit.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:5 — Solution — the MVPK Kit"
-line_start: 120044
-line_end: 120419
+line_start: 119803
+line_end: 120156
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -22,6 +22,7 @@ dependencies:
   - "A.6.3"
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
+  - "A.6.4"
   - "A.6.9"
   - "A.7"
   - "B.3"
@@ -48,7 +49,7 @@ keywords:
 
 #### E.17:5.0 - Publication-scope and face-profile binding (normative)
 
-* **Ordinary selection.** Start with the current source account, intended reader/use, and the smallest publication-form set needed now. A single form is a valid result. Adding another form requires another current reader/use or a material distinction that the first form cannot carry safely.
+* **Ordinary selection.** Check how readers can consult the source account. One expression can serve several readers. One reader may need both a printable field sheet and an interactive model. Try reusing a form or dropping a duplicate while preserving the required uses. To claim the fewest forms, show why no smaller feasible set serves them.
 * **Bounded use before exact scope.** Alongside each selected publication form, state the separate bounded-use declaration in ordinary prose. Identify the applicable `U.PublicationScope` under A.2.6 when scope identity must travel across publication, comparison, exchange, dispute, or reliance. The scope establishes neither `U.View` membership nor permission, evidence, work, assurance, or release, and it encodes neither the selected source, viewpoint, publication-form profile, Publication Characteristics, nor carrier.
 * **Resolve before authoring.** Reuse an existing viewpoint when its concerns and rules fit the reader/use. Author a new reusable viewpoint, or create a project-local family declaration under E.17.1, only when the current need cannot be served truthfully by an existing viewpoint or a simple bounded publication face. E.17.0 tests viewpoint conformance. Use E.17.1 to identify the catalogue edition, ordinary family designator, local declaration claim block, and needed `U.ViewpointRef` subset.
 * **Optional profile.** A formal MVPK profile fixes the publication-form designators, any declared partial order, Publication Characteristics and pins, and any cross-context or reference-plane constraints. These fields apply only to the optional formal or load-bearing branch, not to the ordinary first result.
@@ -59,13 +60,13 @@ keywords:
 * **View** (`U.View`): the same C.2.1 episteme individual for which `EpistemeViewpointConformanceRelation(E,P)` obtains under E.17.0 for the `U.Viewpoint` episteme `P`. A publication-form label, `viewpointRef`, direct authoring, A.6.3 construction, or publication occurrence does not establish that membership. An ordinary publication form exposes its current source reference and separate reader/use declaration; add `publicationViewpointRef`, conformance relation, scope, occurrence, carrier, or pins only when those identities change publication or reliance.
 * **Publication vs expression vs bearing vs presentation vs rendering vs representation (guard):**
     * **Publication occurrence** = the E.24.PUB relation among E, audience declaration A, bounded-use declaration U, expression X and independently identified carrier C. Recover their identities when availability, recurrence, exchange or reliance depends on them. Preparing an ordinary face can stop with its useful expression; source construction and viewpoint conformance retain their own predicates.
-    * **Expression** = `PublicationExpressionRelation(E,X,U)`: X conveys the required claims of E for U. A selected reusable form F constrains X through `PublicationFormConformanceRelation(X,F)`. `PublicationFormExpressionRelation(E,F,U)` states that an adequate X conforming to F exists. That three-participant occurrence can continue when the witness X changes.
+    * **Expression** X. In `PublicationExpressionRelation(E,X,U)`, X conveys the required claims of E for U. A selected reusable form F constrains X through `PublicationFormConformanceRelation(X,F)`. `PublicationFormExpressionRelation(E,F,U)` states that an adequate X conforming to F exists. That three-participant occurrence can continue when the witness X changes.
     * **Carrier bearing** = `PublicationExpressionBearingRelation(C,X)`: an actual state or realization of independently identified C yields X. `PublicationFormBearingRelation(C,F)` states that C bears an X conforming to F. Form-mediated availability requires the same X to witness expression, bearing and conformance.
     * **Presentation** = the order, grouping and emphasis arranged for a recipient in an expression. In a source-preserving MVPK publication, these choices must preserve the required source claims and their qualifications. A different arrangement can change X while preserving E.
     * **Rendering** produces or displays an expression through a carrier. Name the rendered construction when comparing X and the system-performed Work when its production matters. Its decoding, layout or graphical choices can affect recoverability and need the preservation test for the selected use.
     * **Representation** relates an independently identified construction to its subject through a recoverable correspondence. A.6.3.RT and A.6.3.RT.OE govern constructing and using that expression; C.29 supplies the mathematical-lens branch. The correspondence and intended operation determine what can be returned to the represented subject.
 * **Architecture-description mapping note.** An architecture **viewpoint** maps to one `U.Viewpoint` episteme. `PublicationVPId` or `EngineeringVPId` designates it and a `U.ViewpointRef` resolves it. An architecture **view** maps to one episteme that passes E.17.0 conformance. An MVPK face is the separate publication form through which that episteme may be exposed for a separately declared bounded use and, when material, in an exact publication occurrence.
-* **Publication work.** A service can prepare and deliver a face as one Work, several Systems can contribute to that Work, and further parties can use its results in separate Works. Where attribution matters, use A.13 for the actual contributing Systems at the claimed scale and A.15.1 for each relevant Work, its Method, time and containing System. Apply F.6 to a particular performer's contribution and its own obtaining assignment when the claim needs that attribution. Missing F.6 alone leaves independently admitted Work intact. Identify the carrier relation when the claim or downstream use depends on it.
+* **Publication work.** A System providing a service can prepare and deliver a face as one Work, several Systems can contribute to that Work, and further parties can use its results in separate Works. Where attribution matters, use A.13 for the actual contributing Systems at the claimed scale and A.15.1 for each relevant Work, its Method, time and containing System. Apply F.6 to a particular performer's contribution and its own obtaining assignment when the claim needs that attribution. Missing F.6 alone leaves independently admitted Work intact. Identify the carrier relation when the claim or downstream use depends on it.
 * **Viewpoint (`U.Viewpoint`)** - a claim-bearing episteme edition recognized under E.17.0's dependent-kind rule. Resolve an existing viewpoint when it already states the relevant concerns and conformance rules. Author a new reusable viewpoint, or create an E.17.1 local family declaration inside an identified catalogue episteme edition, only when the current reader/use cannot be served truthfully without that separate result. The declaration packages `U.ViewpointRef` values. The declaration is not another bundle entity. `PublicationVPId` designates the viewpoint episteme. `U.ViewpointRef` resolves it.
 * **Explanation-use profile values.** An existing publication form can be paired with a bounded explanation-use profile value such as `SourcePinnedExplanation`, `SourceLinkedExplanationReconstruction`, `DidacticRetelling`, or `SpeculativeRetelling`. The profile value is neither the form nor a new face, explanation, or carrier-rendering kind. Pins, provenance references, and no-new-A.6.B-boundary-claims discipline apply only when the source, transformation, or receiving use makes them material.
 
@@ -125,7 +126,7 @@ A dashboard tile, generated explanation, card face, credential view, or carrier 
 
 If its source uses *role or status* without making one of those claims clear, treat that phrase as unresolved recognition wording and route it through `E.10.ROLE`. Then use the recovered direct pattern or say which governing rule is missing.
 
-**Source-exposure rule.** A publication-facing unit or its carrier exposes a project-side object only when that object and its direct relation are recoverable. Appearance or production history alone establishes neither. If a `SpeechAct`, `GateDecision`, evidence path, credential or status source, `U.Work` occurrence, `U.Episteme`, or publication occurrence is recoverable, rely on that object and relation. Otherwise use the face only for orientation or source-finding.
+**Source-exposure rule.** A publication-facing unit or its carrier exposes a project-side object only when that object and its direct relation are recoverable. Appearance or production history alone establishes neither. If a `SpeechAct`, `GateDecision`, evidence path, credential or status source, `U.Work` occurrence, `U.Episteme`, or publication occurrence is recoverable, check what its content, scope and grounds warrant. Otherwise withhold the dependent use. Orientation or source-finding can remain available.
 
 #### E.17:5.1b - Shared source-relation and bounded-use vocabulary
 
@@ -136,7 +137,7 @@ Use this vocabulary when a publication face, rendering, generated text, comparis
 | `source-pointer-only` | The publication-facing unit points to a possible source but does not show that the source is available, was used, or makes the claim recoverable. |
 | `source-relation-unknown` | The publication-facing unit does not yet show whether the needed source relation exists or makes the local claim recoverable. This blocks the downstream use until checked. It does not show that the underlying world claim is false. |
 | `source-relation-not-needed` | No operative work, reliance, evidence, gate, assurance, bridge, source-dispute, release, or durable-naming claim is present for this publication-facing unit. Orientation, learning, source-finding, review, or planning preparation can proceed without inventing a source relation. |
-| `source-not-recoverable-here` | The needed source relation can exist elsewhere, but it is not recoverable from this publication-facing unit or its stated source refs. Treat the unit as orientation or source-finding only, or reopen the source-bearing side. |
+| `source-not-recoverable-here` | The needed source relation can exist elsewhere, but it is not recoverable from this publication-facing unit or its stated source refs. Reopen the source for that claim. Keep supported uses, including source-finding. |
 | `source-relation-absent` | The needed source relation is known absent from the current publication-facing unit and available source set for the stated use. Block that use; do not infer that the underlying world claim is false merely from this absence. |
 | `source-available` | The cited source can be recovered or inspected for the current use. Availability does not establish that the rendering used the source correctly. |
 | `source-retrieved` | The cited source has been recovered for the current check. Retrieval does not show that it was used correctly or makes the local claim recoverable. |
@@ -152,7 +153,7 @@ Use this vocabulary when a publication face, rendering, generated text, comparis
 | `added-linkage` | The publication-facing unit adds a causal, explanatory, bridge, comparison, work, evidence, gate, or authority relation not already carried by the source relation. |
 | `independent-verification-present` | The result or evidence basis of an independent check of the local claim is recoverable under the pattern that defines or tests that result, together with the outcome, applicable qualifications, and named bounded use. One example is an `A.20` `ConstraintValidityResult` with `evaluationState=evaluated` and `outcome=satisfied` for a named applicable constraint, subject, case, and evaluation window, with its witness. An existing qualifying result suffices. Source availability alone does not establish verification. |
 | `admissible-for-this-use` | The face is usable for the named bounded purpose only. Wider work, evidence, decision, bridge, gate, release, or assurance use requires the separate object and relation that carry that claim. |
-| `downstream-use-forbidden` | The publication-facing unit is not used for the named downstream claim or effect because the needed source relation is absent, source-loss-declared, contradicted, or outside scope. |
+| `downstream-use-forbidden` | The publication-facing unit is not used for the named downstream claim or effect when a loss, contradiction, omission or scope limit defeats that particular use. |
 | `reopen-trigger-present` | A stated change, dispute, use escalation, source update, context shift, missing source relation, or contradiction requires return to the source-bearing side or recheck of the concrete claim, predicate, definition, constraint, or downstream record. Add assertion or ClaimGraph identity only when that identity is material. |
 
 Patterns can use shorter local field names such as `sourceRelationStatus`, `explanationSourceStatus`, or `representationValidityStatus` when the local object is clear. Comparative patterns split source-relation status from comparative-relation status instead of using one overloaded field. The local field remains interpretable through the vocabulary above, and the bounded use is named beside it when downstream reliance could change.
@@ -181,7 +182,7 @@ When a publication-facing unit, publication face, rendering, narrower-use render
 
 **Mixed-case precedence.** When several publication-use patterns appear possible, repair the smallest unstable interpretation that changes the current bounded use before applying a neighboring pattern whose claim or effect is present:
 
-1. If one local head is the only unstable part, apply `E.17.AUD.LHR` or `C.2.P` and stop when the repaired sentence names the local kind, relation, and bounded use.
+1. If one local head is the only unstable part, apply `E.17.AUD.LHR` or `C.2.P` to restore the local kind, relation and bounded use. Then answer any remaining question about the claim.
 2. If the bounded `PublicationUnit` or the interpretation of its primary subject is unstable, apply `E.17.AUD` or `E.17.AUD.OOTD` before using `E.17.ID.CR` or `E.17.EFP`. Use `EntityOfConcern(E)` for that subject only when the unit carries one identified claim-bearing episteme `E` and both name the same entity.
 3. If the unit is stable and the present problem is comparison overread, apply `E.17.ID.CR`; use `F.9`, `C.11`, `A.20`, or `A.21` only for an equivalence, recommendation, selection, decision, gate, or release claim.
 4. If the unit is stable and the present problem is explanation overread, apply `E.17.EFP`; use `A.10`, `B.3`, `A.20`, `A.21`, or `A.15.4` only for an evidence, engineering-justification, gate, release, work, or reliance claim.
@@ -207,7 +208,7 @@ When a publication-facing unit, publication face, rendering, narrower-use render
 
 **Gate-display boundary.** A dashboard tile, status view, or release screen exposes a gate decision only when the `GateDecisionResult` is recoverable with its decision subject, bounded action, profile application, check-application references, decision, action consequence, scope, window, and recheck condition under A.21.
 
-Add evidence, currentness, replay, or audit references only when the applicable rule or receiving use requires them. Without the required result and basis, the display remains orientation or source-finding only. Color, label, layout, or proximity establishes neither gate passage, release permission, nor performed Work.
+Add evidence, currentness, replay, or audit references only when the applicable rule or receiving use requires them. Withhold only conclusions that lack their required grounds. Color, label, layout, or proximity establishes neither gate passage, release permission, nor performed Work.
 
 #### E.17:5.1e - Local review fields are not FPF kinds
 
@@ -225,11 +226,7 @@ Use the FPF pattern that defines, constrains, or tests the claim being made or e
 
 **Visual cue claim pressure.** Layout, order, color, prominence, icon, grouping, and proximity can imply evidence, readiness, preference, equivalence, approval, or verification. Green can suggest readiness, top position can imply preference, and grouping can imply equivalence. Proximity to evidence can suggest an evidence relation, a badge can suggest approval, and a lock or checkmark can suggest verification. If that implication would change the next action, recover the evidence, assurance, gate, decision, recommendation, bridge, approval, or other record or relation that carries it, or redesign the face so the unsupported overread is no longer invited.
 
-**Extraction survival.** When a `PublicationUnit` is excerpted, quoted, screenshotted, summarized, copied into a tutorial, retold by a generator, or moved to a slide, it keeps only the claims, source pins, boundary line, references named by value, and bounded use carried in that extracted unit.
-
-Any use that depended on hidden neighboring context is lost unless that context is carried by source pins, a boundary line, or a reference named by value.
-
-A dashboard screenshot does not carry the underlying gate record, a quoted comparison row does not carry the full comparator or sorting relation unless that relation is included or referenced, a copied explanation paragraph does not carry source pins unless pins remain recoverable, and a pattern excerpt does not carry the whole pattern boundary unless the excerpt states or cites it.
+**Extraction survival.** Read the excerpt, screenshot, translation or retelling on its own. What can the recipient recover at the point of use? A screenshot may show a whole gate decision or just a colour. A quoted row may omit the comparison rule. A paragraph may lose a source or a boundary of use. Restore what the judgement requires in the extract or through references the reader can follow with the time and permissions available. Recheck the judgement there.
 
 **No-extra-pattern case.** If a publication-facing unit has bounded use only for ordinary orientation, learning, source-finding, review, comparison, or planning preparation, and no operative work or reliance, evidence, gate, assurance, bridge, source-dispute, or release claim is present, keep the existing publication source relation and proceed with ordinary use.
 
@@ -245,7 +242,7 @@ Green status color without `GateDecisionRef`, reviewed-looking wording without a
 
 **Publication-face snapshot and refresh identity.** A face can keep the same layout, name, or carrier while its source pins, data window, source-relation status, currentness, `EditionId`, or bounded use changes. Visual sameness is not source, evidence, or use-boundary sameness.
 
-Beyond orientation, identify the face edition or snapshot, the source pins or data window that still carry the claim, and any changed bounded use. If those cannot be recovered, use the face only for orientation/source-finding or reissue it from the source under E.17 and the concrete downstream rule that the new use needs.
+Beyond orientation, identify the face edition or snapshot, the source pins or data window that still carry the claim, and any changed bounded use. If a basis is missing, retain independently supported uses and reissue the face as needed from the source under E.17 and the concrete downstream rule that the new use needs.
 
 **Claim-level source relation only.** Do not assign one whole-unit source-relation status unless every operative claim in that publication-facing unit has the same source relation named by value for the same use and unsupported downstream uses are explicit.
 
@@ -263,7 +260,7 @@ If any of those values is current, cite its typed project-side reference and dir
 
 For source-maintenance responsibility or status-register authority, establish the applicable rule or decision and the facts that make it apply to this holder and scope. A rule may attach a duty or authority to an obtaining assignment. Classification has its own grounds. Block only the unsupported effect and keep any reduced bounded use available.
 
-**Measure and display overread.** Before relying on a displayed number, score, percentage, color, rank, confidence, similarity, or status, recover the claim and its source. Retain the characteristic or criterion, scale, scope, window, aggregation rule, calibration, or evidence basis only where the applicable pattern requires it or it changes the value's interpretation. A status or ordinal judgment does not become a measurement by display. If the basis required for the intended use is missing, keep only the supported orientation or source-finding use.
+**Measure and display overread.** Before relying on a displayed number, score, percentage, color, rank, confidence, similarity, or status, recover the claim and its source. Retain the characteristic or criterion, scale, scope, window, aggregation rule, calibration, or evidence basis only where the applicable pattern requires it or it changes the value's interpretation. A status or ordinal judgment does not become a measurement by display. If the basis required for the intended use is missing, keep any other use that has sufficient grounds.
 
 Use A.10 when the relied-on source-to-use account is implicit or must remain replayable, B.3 for a named assurance claim, A.20/A.21 for a constraint or gate claim, and F.9 only for a separately claimed Bridge or its bounded use. F.9.1 may add a stance note about an already constituted claim.
 
@@ -277,40 +274,22 @@ Use A.10 when the relied-on source-to-use account is implicit or must remain rep
 
 **Comparison exposes conflict; it does not adjudicate it.** A comparison note can expose contradiction, asymmetry, different foregrounding, or residue. It does not select an option, approve release, pass a gate, or create bridge or substitution relation unless the corresponding `C.11`, `A.20`/`A.21`, `F.9`, or other decision relation carries that result.
 
-**Same publication-facing unit, multiple interpretations.** A green release dashboard can serve as an MVPK face for source-finding, expose an `A.10` evidence/provenance path with a G.11 currentness result when those sources are recoverable, or display an `A.21` gate decision when its result is recoverable. The face remains distinct from those results; without the required sources, its release cue is unsupported.
-
-A generated comparative explanation can be an `E.17.EFP` explanation-use case, an `E.17.ID.CR` comparison case, an `A.6.3.CR` generated-summary case, or source-finding only. It is never all of those under one shared evidence-relation class or bounded-use value by fluency alone.
+**Same unit, different uses.** A green tile can locate a source, expose an `A.10` evidence path and `G.11` currentness result or report an `A.21` decision. A generated comparison may also explain a difference (`E.17.EFP`), summarise earlier work (`A.6.3.CR`) or simply point to it. Establish each use separately.
 
 **Archetypal publication-use cases.** Use examples like these to recognize publication uses:
 
-- **Green dashboard tile.** A tile says `Model ready`. Treat the tile as the `PublicationUnit` when that tile carries the present release overread. Recover the A.21 gate result and the source basis required by its profile application before using the tile as gate passage. A release claim also needs its own decision or authority basis. Without those, retain source-finding and status orientation only. Green color or placement supplies neither result.
+- **Green dashboard tile.** A tile says `Model ready`. Treat the tile as the `PublicationUnit` when that tile carries the present release overread. To report the displayed text alone no gate analysis is needed. For gate passage recover the A.21 gate result and the source basis required by its profile application. A release claim also needs its own decision or authority basis. Without those, retain only conclusions supported independently. Green color or placement supplies neither result.
 - **Generated explanation with source links.** A generated text explains a method and cites sources. The explanation rendering is not source replacement. For an operative claim, rely on a link only when it pins that claim. Retain the subject grounds required by any Work or reliance claim; use `A.10` when its source-to-use account is implicit or must remain replayable. If the required grounds are absent, keep the rendering as reader help. If the rendering is deliberately reduced-use, use `A.6.3.CSC`.
-- **Comparison table.** A table compares two methods and places one first. Ordering is not selection. The comparator or sorting relation, source references, shared review frame, and unsupported downstream claim remain visible. Choice or decision needs `C.11`; equivalence or a Bridge needs F.9, while F.9.1 may add only an optional stance note about an established bounded-use claim.
+- **Comparison table.** A table compares two methods and places one first. Recover the ordering rule, sources and shared comparison frame. A decision reported beside the ranking needs its own grounds (`C.11`). Without them use the table for the supported comparison. Use F.9 if the comparison needs a semantic correspondence. Establish equivalence only when needed and on its own grounds. F.9.1 may add a stance note about an established bounded use.
 - **Unrecovered source wording.** A draft uses source-object wording, undeclared interpretive-view shorthand, or generic unit wording without naming the FPF kind. Recover the FPF kind and relation positions instead of minting source-relation pseudo-kinds or undeclared interpretive-view pseudo-kinds. Use `PublicationUnit` only when a bounded reader-inspected unit inside a publication is present; otherwise use the episteme, view, publication, carrier relation, section of a named non-pattern FPF publication form whose reader-help function and reference are recoverable, `A.6.P` relation claim, or typed project-side FPF kind and reference named by value.
 - **Translated tutorial.** A translated tutorial can improve reader access to an FPF pattern. It is a derivative rendering, not the original source. Operative claims need source mapping for reliance, translated heads can need `E.17.AUD.LHR` or `C.2.P`, and `F.18` is present only when durable naming, UTS, Core-facing, or cross-context naming work is intended.
 
-**What the neighbouring patterns prevent.** Use the examples below to see which claims the publication can support and which need another basis.
+**What else does the reader need?** If the conclusion is unsupported, keep only the uses that still have grounds. A reader can locate a proposed release even when its approval is open, or inspect a comparison without a selection. Follow the references below for questions still open.
 
-**Blocked overread with useful publication use remaining.**
-
-- A comparison table appears to select option B. Block the selection interpretation when no `C.11` `ChoiceResult`, decision record, or visible selection relation exists. Useful publication use remains: use the table as a bounded comparison under `E.17.ID.CR`, or apply `C.11` when selection is intended.
-- A green dashboard tile appears to permit release. Block that interpretation when the gate result, its applicable profile and required check results, or the release decision or authority basis is not recoverable. Useful publication use remains: source-finding and status orientation, followed by inspection of the missing source when release is intended.
-- A generated explanation appears to establish a causal relation. Withhold that conclusion when its required causal grounds are absent or insufficient. Use `C.28` to establish the causal claim; use `A.10` when its source-to-use account is implicit or must remain replayable, and `B.3` for a named assurance claim. Retain any supported explanation or source-finding use.
-
-- `C.2.P` prevents the wrong object from being treated as source, the wrong relation from being treated as source relation, and a loose phrase from being treated as an FPF kind.
-- `E.17.AUD` and `E.17.AUD.OOTD` prevent action on a publication unit whose primary subject, carried publication move, or outside boundary shifted silently.
-- `E.17.ID.CR` prevents a comparison unit from being used as decision, equivalence, bridge, evidence, or release source relation.
-- `E.17.EFP` prevents fluent explanation from laundering unsupported claims into reliance, assurance, gate, or evidence use.
-- `E.17` MVPK prevents a readable publication face from being treated as evidence, gate, work, authority, or release source relation by display quality.
-- `F.18` prevents a local name from becoming global identity without context, kind, lineage, and bridge or cross-context naming relation.
-
-**Anti-escalation examples.** Do not apply a neighboring pattern when the unit makes none of the claims that pattern governs:
-
-- Do not apply `F.18` when a one-off local phrase repair restores the local kind, relation, and bounded use without minting a durable reusable name.
-- Do not apply `A.10` when the publication-facing unit is not being used for reliance, evidence, provenance, currentness, or claim-bound evidence relation.
-- Do not apply `A.21` when a dashboard tile is merely status orientation and no `GateDecisionRef` or gate profile is present.
-- Do not apply `F.9` when a comparison does not claim sameness, substitution, bridge relation, or cross-context equivalence.
-- Do not apply `E.17.EFP` when the text is only a same-entity rewrite or representation change under `A.6.3.CR` or `A.6.3.RT`.
+- To recover a misnamed source or relation use `C.2.P`. A local wording repair can suffice. `F.18` handles durable or shared names.
+- When an extract changes the subject, intended use or boundary of a claim, recover them under `E.17.AUD` and `E.17.AUD.OOTD`. For a change of expression alone use `A.6.3.CR` or `A.6.3.RT`.
+- For a comparison check `E.17.ID.CR`. A separate selection, correspondence, evidence or release claim requires its own grounds. Use `F.9` for the relevant cross-context relation.
+- For an explanation check `E.17.EFP`. If the new connection is causal, use `C.28` to establish it. Apply `B.3` for a named assurance claim. The readability of an MVPK face settles none of these questions.
 
 **Concrete reopen trigger.** Name the condition and the nearest source-bearing side or the concrete definition, constraint, test, decision, evidence, work, or authority relation to revisit. A vague `reopen if needed` does not preserve the source relation.
 
@@ -327,7 +306,7 @@ A cross-context semantic claim separately retains its F.17 endpoint senses, F.9 
 **Publication-face naming discipline.**
 
 * The only `publication-face kind` values are **publication face/form** and **interop publication form**.
-* Concrete face designators end in **...View**, **...Card**, or **...Lane** only within this family; the suffix does not establish kind membership.
+* Concrete face designators end in **...View**, **...Card**, or **...Lane** only within this family; `-Lite` marks a profile of that form. Neither suffix establishes kind membership.
 * `PlainView` is a face designator, not a `U.View` claim. Use `U.View` only for an episteme that passes E.17.0 conformance.
 * `AssuranceLane` can expose evidence bindings or pins, but it is not an assurance claim, evidence-sufficiency result, confidence verdict, gate, or release permission.
 * **carrier**, **bearer**, and **holder** retain their exact carrier or relation meanings and do not name a view or publication entity.
@@ -335,8 +314,8 @@ A cross-context semantic claim separately retains its F.17 endpoint senses, F.9 
 
 **Profiles select only needed faces.**
 
-* **MVPK-Min:** one selected face, normally a `PlainView` or `TechCard-Lite`, for one current reader/use. No assurance or interoperability face is implied.
-* **MVPK-Lite:** the minimum two or more faces needed by current readers; add `AssuranceLane-Lite` only for an evidence-facing use and `InteropCard` only for an identified external consumer.
+* **MVPK-Min:** one selected face, normally a `PlainView` or `TechCard-Lite`, for one or more compatible uses. No assurance or interoperability face is implied.
+* **MVPK-Lite:** two or more faces serving distinct needs; add `AssuranceLane-Lite` only for an evidence-facing use and `InteropCard` only for an identified external consumer.
 * **MVPK-SetReady:** add the faces and pins required for replayable or external interchange; concrete exchange formats remain outside Part E.
 * **MVPK-Max:** use all four designators only when all four reader/use obligations are current. It is not the default completeness target.
 * A *-Lite* face removes only optional fields and retains every claim. Enrichment adds fields or pins without retracting, widening, or strengthening the source claim.
@@ -377,7 +356,7 @@ If a current use depends on organization among selected forms or among separatel
 
 **Intent.** Make publication-time numeric, comparison, evidence-reference, and crossing claims explicit and auditable without minting another public kind or importing geometric metaphors. Do not use “axis” as a generic name for a profile field. This is an optional formal branch. An ordinary publication form retains only the source pins needed to interpret claims used from it.
 
-**Reuse existing value definitions.** A measured aspect is an admitted `U.Characteristic` with its membership predicate and Scale. A product of characteristic slots is an admitted `U.CharacteristicSpace`.
+**Reuse existing definitions.** Identify the measured Characteristic, its membership criterion and Scale. For several coordinates, identify the space from its ordered basis and the structure used on it (A.19:5.1.1.1).
 
 A publication-profile field, abbreviated locally as a **PC field**, is only a field in the selected E.17 formal profile: it points to one of those admitted values or to another value or relation whose meaning is already defined. A PC field is not a `U.` kind, characteristic, evidence relation, comparator, bridge, or viewpoint by being present.
 
@@ -386,7 +365,7 @@ A publication-profile field, abbreviated locally as a **PC field**, is only a fi
 * **PC.Number** — a displayed numeric or comparable value of a `U.Characteristic`; name the characteristic reference and its unit, scale, reference plane, and edition when they affect interpretation.
 * **PC.EvidenceBinding** — a reference to an existing A.10 evidence path, evidence carrier relation, F.9 Bridge occurrence or description, or optional F.9 `CL` note; the field supplies no evidence, relation truth, or use permission.
 * **PC.ComparatorSetRef** — a reference to the comparator family used by a declared partial order.
-* **PC.CharacteristicSpaceRef?** — an optional reference to an admitted `U.CharacteristicSpace` when the claim is interpreted in that space.
+* **PC.CharacteristicSpaceRef?** — an optional reference to the exact space under A.19 when the claim is interpreted in that space.
 
 These are local field names, not members of a catalogue of public kinds. A formal profile may declare another local field only by naming the admitted value or existing reference it carries, the predicate or relation that gives it meaning, the consuming publication use, and any required pins.
 
@@ -399,14 +378,14 @@ These are local field names, not members of a catalogue of public kinds. A forma
 * **E17-PC-5 (Edition pinning).** Fields that rely on maps, distances, spaces, set semantics or transfer rules pin the applicable editions. Revalidate an affected use when a relied-on meaning or condition may have changed; reissue when that result or an applicable publication requirement calls for it. Preserve supported historical and unaffected uses.
 * **E17-PC-6 (Viewpoint conditionality).** The separate bounded-use declaration says why each field is present. Resolve `publicationViewpointRef` only when the selected episteme is claimed as a `U.View` or the formal operation depends on that viewpoint. `PromoteFace[s->t]` may reindex or annotate a form; it adds and widens no claim.
 
-**Publication-form responsibilities when this profile is selected.** `PlainView` may show **PC.Number** only when the characteristic and material pins resolve; otherwise use qualitative wording. `TechCard` may add **PC.ComparatorSetRef** or **PC.CharacteristicSpaceRef?** only for a declared ordering or characteristic use. `AssuranceLane` may carry **PC.EvidenceBinding** only as a pointer to the evidence or policy relation. `InteropCard` remains notation-neutral and points to the references needed by the external consumer.
+**Publication-form responsibilities when this profile is selected.** `PlainView` may show **PC.Number** only when the characteristic and material pins resolve; otherwise omit the unsupported number. Use qualitative wording only when independently supported and sufficient. `TechCard` may add **PC.ComparatorSetRef** or **PC.CharacteristicSpaceRef?** only for a declared ordering or characteristic use. `AssuranceLane` may carry **PC.EvidenceBinding** only as a pointer to the evidence or policy relation. `InteropCard` remains notation-neutral and points to the references needed by the external consumer.
 
 **Extending the profile.** Give a new local field a plain and technical label, the value or reference it carries, the predicate or relation that gives it meaning and establishes membership or applicability, the identity-relevant edition, pinning rule, and one named consuming use. If the work instead needs a new public ValueKind, return that as a separate kind-settlement and product decision; E.17 does not admit it by declaring a field.
 
 **Adding or changing invariants.**
 
 1. Put a new invariant in the CG-Spec or other specification-use source that defines it; supply the test there.
-2. Version any affected `U.CharacteristicSpace`, comparator, map, distance, or transfer rule; publish an explicit correspondence relation when semantics change and never mutate slots in place.
+2. Version any affected characteristic space, comparator, map, distance or transfer rule. Where meanings change, give the correspondence that supports reuse or leave the affected transfer open. Never mutate slots in place.
 3. Update an `A.21` gate check only when a gate consumes the invariant. Publication conformance can warn or block only according to the selected profile and bounded use. It does not create an operational gate.
 4. State the edition-change and Lean-profile downgrade behavior that the concrete consuming use needs.
 
@@ -415,7 +394,7 @@ These are local field names, not members of a catalogue of public kinds. A forma
 *Quick author steps:*
 
 1. **Name source and reader/use.** Point to the current source account and say what this reader must understand or do.
-2. **Choose the minimum face set.** Start with one face; add another only when a different reader/use needs different detail or form. Copy no claim that the source does not carry, and state material omissions.
+2. **Choose how to publish.** Can one expression serve the intended uses? If it leaves one unsupported, change the expression or supply a separate one where needed. Retain only source-backed claims and state material omissions.
 3. **Try the reader's intended use.** If the reader must explain how the practice works, follow the relation and its grounds through the face. If the reader must choose a method or arrangement, recover what the source gives them for making that choice. When several readers must act together, check that their faces concern compatible conditions and retain the dependency their work requires. If the reader needs to locate the source, a usable return to it can finish the task. If the reader must decide or act, follow that decision using the face and what the reader can access with the necessary permission and time. Carry a missing condition from the source onto the face, or provide a usable return to it. Stop when the declared use is served. Add viewpoint, scope, occurrence, pin, bridge, evidence, gate or assurance records only where their identities matter.
 
 For the optional morphism profile, declare `F_face`, pin numeric or comparable content once, and establish the composition or promotion claim at its stated extent under §6. A *-Lite* face may omit optional fields and retains the strength and scope of the source claims.

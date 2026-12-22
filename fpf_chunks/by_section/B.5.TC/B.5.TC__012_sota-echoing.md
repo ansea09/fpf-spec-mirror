@@ -6,12 +6,12 @@ section_id: "B.5.TC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__012_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:11 — SoTA-Echoing"
-line_start: 52582
-line_end: 52595
+line_start: 52520
+line_end: 52533
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -37,5 +37,5 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-This pattern combines these constructive contributions into a common comparison method.
+Give rival accounts the corresponding inputs for the disputed inference. For complementary contributions establish which premises hold together and derive the result they make available.
 

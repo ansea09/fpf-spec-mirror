@@ -6,12 +6,12 @@ section_id: "E.10.INT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:5 — Archetypal Grounding"
-line_start: 112452
-line_end: 112481
+line_start: 112206
+line_end: 112235
 dependencies:
   - "C.11"
   - "C.16"
@@ -29,11 +29,11 @@ keywords:
 
 #### E.10.INT:5.1 - An informative controller query
 
-A controller must choose an input that gives output 5. It has two equally plausible candidate relations, `y=x` and `y=-x`, and can first query input 0 or input 1. “Choose the more surprising query” leaves the criterion unclear.
+A controller must choose an input that gives output 5. The relation is either `y=x` or `y=-x`, equally plausible, and stays fixed through trial and command. The controller can first query input 0 or input 1. “Choose the more surprising query” leaves the criterion unclear.
 
-At input 0 both candidates return 0. At input 1 they return 1 and -1 respectively. The second query distinguishes the candidates: after observing 1, command 5; after observing -1, command -5. The recovered instruction is “query input 1 to distinguish the relations, then choose the command.”
+At input 0 both candidates return 0. At input 1 they return 1 and -1 respectively. If the signed response arrives before the decision, command 5 after observing 1 and -5 after observing -1. Magnitude alone cannot distinguish the relations with either query.
 
-A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Querying input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
+A separate fair coin produces an outcome with one bit of surprisal, but its outcome is independent of which relation holds. Observing the signed response to input 1 yields one bit of information about that relation under the stated equal prior. Tossing the coin yields none. If the controller is already given the relation, it can select the command immediately.
 
 The example constructs an information-seeking policy. Whether a particular controller can execute it is a further capability question.
 

@@ -6,12 +6,12 @@ section_id: "A.15.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.3/A.15.3__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
   - "A.15.3:5 — Archetypal Grounding"
-line_start: 32925
-line_end: 32991
+line_start: 32903
+line_end: 32968
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -55,7 +55,7 @@ With that declaration available, the typed row points to its `HolderSystemSlot` 
 
 #### A.15.3:5.2 - Planned argument and expected result against A.6.1
 
-A team plans a recognition test. **Both rows below are conditional.** If the criterion, construction facts, reidentification rule, interpretation basis and required fastening fact are available at evaluation and establish satisfaction, the team intends to use Pump #37 as `candidate` and expects `true`. `Pump37-Classification-Plan-E1_Ref` identifies the WorkPlan, `HolonRecognitionMechanism-E1_Ref` the A.6.1:5.7 mechanism episteme and `Pump37-ExpectedTrue-Conditions-E1_Ref` the separate condition claims.
+A team intends to test Pump #37. **Only the expected result is conditional.** The team expects `true` if the criterion, construction facts, reidentification rule, interpretation basis and required fastening fact are available at evaluation and establish satisfaction. `Pump37-Classification-Plan-E1_Ref` identifies the WorkPlan, `HolonRecognitionMechanism-E1_Ref` the A.6.1:5.7 mechanism episteme and `Pump37-ExpectedTrue-Conditions-E1_Ref` the separate conditions.
 
 The WorkPlan concerns Pump #37, already identified as a `U.Entity`. Under `PumpMaintenanceEvaluationScheme-E1` the team plans `HolonRecognitionEvaluation@FPF` for 10:00–10:15 UTC on 2026-07-21 with intended performer `RecognitionEvaluator_A`. The later application has its own grounds.
 
@@ -75,7 +75,6 @@ SlotFillingsPlanItem:
       targetMemberFamily: OperationArgumentDeclaration
       memberDefinitionPattern: A.6.1
       plannedValueOrDesignation: Pump_37_Ref
-      planningConditions: Pump37-ExpectedTrue-Conditions-E1_Ref
       declarationEditionPin: HolonRecognitionMechanism-E1
     - rowDesignator: expected-recognition-true
       targetDeclarationRef: HolonRecognitionMechanism-E1_Ref
@@ -90,9 +89,9 @@ SlotFillingsPlanItem:
 
 In that operation declaration, `candidate` accepts exactly one `U.Entity` through a `U.EntityRef`; `recognitionJudgment` returns exactly one carried-by-value member of `RecognitionJudgmentValue = {true, false, unknown}`. The rows cite those rules instead of redeclaring them.
 
-Later, `Pump37RecognitionApplication-2026-07-21T100000Z` binds Pump #37 as `candidate`. The required fastening fact is unavailable during evaluation, so the application returns `unknown` (A.6.1:5.7). **What can the team conclude?** The application used the named pump. Under these conditions neither row applied, so these rows alone supply no effective choice to compare with either binding. Preserve the plan and report the failed condition and both bindings in a separate local assertion (A.6.RCD disposition 2).
+Later, `Pump37RecognitionApplication-2026-07-21T100000Z` binds Pump #37 as `candidate`. The required fastening fact is unavailable during evaluation, so the application returns `unknown` (A.6.1:5.7). The argument matches because plan and binding designate the same entity, Pump #37. The expectation does not apply. Record the two bindings and the failed condition separately from the plan (A.6.RCD disposition 2).
 
-Suppose instead the team always wants Pump #37 tested. Omit `planningConditions` on the candidate row alone when making that plan. Compare the entity designated by the plan with the one bound in the application. Both are Pump #37. To settle the classification, recover the fastening facts for the relevant time and apply A.1. Use C.2.1 for a separate result episteme when needed. Evidence and assurance keep their own grounds.
+Making the input depend on this evaluation would leave the team unable to choose which pump to test. A prior independent check could govern a conditional input. To settle the classification recover the fastening facts for the relevant time and apply A.1. Use C.2.1 for a separate result episteme when needed. Evidence and assurance keep their own grounds.
 
 #### A.15.3:5.3 - Hardware-acceptance pseudo-slots rejected
 
@@ -104,5 +103,5 @@ Open A.15.3 only when an A.6.1 declaration, a `RelationSignature` SlotSpec, or a
 
 A selector or archive plan may need to preserve a comparator, descriptor definition, distance definition, evidence policy, or another edition-sensitive choice. A suite description, archive card, or generated view does not make those labels declaration members.
 
-If a cited declaration exposes an A.6.1 argument or result, a `RelationSignature` SlotSpec, or another member whose defining pattern supplies its meaning, actual-use predicate, and cardinality, record one A.15.3 row per chosen member and pin only editions that affect the plan. Otherwise keep the choice as ordinary A.15.2 content or return `missing-governor` for typed reuse. The later application, dated work, archive or selection result, evidence path, publication, and variance remain separate; a card used as a view conveys the selected plan rather than establishing additional planning claims.
+If a cited declaration exposes an A.6.1 argument or result, a `RelationSignature` SlotSpec, or another member whose defining pattern supplies its meaning, actual-use predicate, and cardinality, record an A.15.3 row for each planned filling, including alternatives for one member and pin only editions that affect the plan. Otherwise keep the choice as ordinary A.15.2 content or return `missing-governor` for typed reuse. The later application, dated work, archive or selection result, evidence path, publication, and variance remain separate; a card used as a view conveys the selected plan rather than establishing additional planning claims.
 

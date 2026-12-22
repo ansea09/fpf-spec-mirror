@@ -6,12 +6,12 @@ section_id: "F.9:18"
 section_title: "Didactic distillation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__020_didactic-distillation.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:18 — Didactic distillation"
-line_start: 135522
-line_end: 135533
+line_start: 135248
+line_end: 135259
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,8 +61,8 @@ Choose the inquiry from the recipient’s question, then use the steps that it r
 
 1. What conclusion depends on a correspondence between meanings? Select the two exact senses that bear on it.
 2. State the proposed correspondence or difference and test it. Report whether the Bridge obtains, is ruled out or remains unresolved.
-3. If the recipient proposes using the Bridge, state the action, direction, rule and tolerated loss that still allow their conclusion. Give the judgement its supported polarity.
-4. Check whether current evidence or assurance supports relying on that claim; recover authorization separately if needed.
+3. If the recipient proposes using the Bridge, state the action, direction, rule and tolerated loss that still allow their conclusion. Distinguish disproved suitability from a judgement still open.
+4. For reliance on a judgement, check the current evidence or assurance. Establish any required authorization separately.
 5. If the use happened, identify the actual object and apply the relevant pattern to the claim about it. Make a card only when reuse is worth the maintenance.
 
 A question about two meanings can finish with their relation. For a proposed use, follow what the correspondence preserves to the recipient’s conclusion. An account of what actually happened requires evidence about that occurrence.

@@ -6,12 +6,12 @@ section_id: "A.15.10:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__004_forces.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:3 — Forces"
-line_start: 35505
-line_end: 35515
+line_start: 35452
+line_end: 35462
 dependencies:
   - "A.15"
   - "A.15.5"

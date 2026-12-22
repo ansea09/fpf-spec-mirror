@@ -6,12 +6,12 @@ section_id: "B.4.1:15"
 section_title: "Migration and worked continuation boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__016_migration-and-worked-continuation-boundaries.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:15 — Migration and worked continuation boundaries"
-line_start: 49320
-line_end: 49349
+line_start: 49258
+line_end: 49287
 dependencies:
   - "A.15"
   - "A.16"
@@ -61,5 +61,5 @@ For a selected further question or task, continue under the subject pattern when
 - a request, an inferred need, a proposal or a clause whose force matters to the choice: use E.10:0.2b.1 to recover the claim, A.6.B for its force and A.2.8 for an individual commitment;
 - or an alignment question involving Method, WorkPlan, or Work: `A.15`; use `A.3.1`, `A.15.2`, or `A.15.1` when only the Method, WorkPlan, or dated Work is in question.
 
-`ActionInvitationRoute` names the route to this wording-recovery use; it does not require an invitation occurrence. A.6.A can return an open question without settling its answer. If the selected next-use entry conditions cannot be established, keep that proposed use unresolved and retain the supported route account.
+`ActionInvitationRoute` lets the recipient pursue the action question. If the wording is still ambiguous and §15.4 applies, use A.6.A to recover the supported claim or question. An intervention needs its own grounds and authority. The route alone establishes neither those grounds nor an invitation occurrence. Leave a proposed use open if its entry conditions are unresolved.
 

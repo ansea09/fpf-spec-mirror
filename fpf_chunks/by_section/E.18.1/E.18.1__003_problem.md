@@ -6,12 +6,12 @@ section_id: "E.18.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__003_problem.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:2 — Problem"
-line_start: 123781
-line_end: 123790
+line_start: 123496
+line_end: 123505
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -56,9 +56,9 @@ keywords:
 
 An accepted problem-side distinction becomes useful when it is ready to guide downstream work or work-planning use. The accepted problem card may expose an invariant, mathematical lens, unresolved *functional role* cue, mechanism-position candidate, method candidate family, planning constraint, result cue, or changed measurement assumption.
 
-Route unresolved role wording through E.10.ROLE before it affects a continuation; the recovered local system-role kind, classification, assignment occurrence, direct participation or functioning relation, ordinary non-use, or missing governor remains with its own pattern. Without P2W, the team either reduces the accepted problem-side distinction to "we have a solution" or scatters it across several related FPF patterns before preserving it.
+Route unresolved role wording through E.10.ROLE before it affects a continuation; the recovered local system-role kind, classification, assignment occurrence, direct participation or functioning relation, ordinary non-use, or missing governor remains with its own pattern. A team can lose the distinction when it reduces the accepted problem-side distinction to "we have a solution" or scatters it across related patterns.
 
-First say which accepted claim must affect which decision or use. Then write one ordinary relation-specific question, name its participants, apply the pattern that answers it, and keep that pattern's result or stop. Add a compact note only when the reasoning must be recoverable for a recipient or for later use.
+Which decisions depend on the distinction? Identify the participants in each question and the answers the decisions need. A supported refusal can answer a question. A missing fact can leave it open.
 
-P2W succeeds when the accepted claim, receiving use, concrete question, applicable pattern contribution, and result remain inspectable without turning their use-specific connection into a relation kind or treating a note, diagram, plan, trace, or publication as the subject entity or as proof that work occurred.
+P2W succeeds when the accepted claim, receiving use, concrete question, contributions used, and result remain inspectable without turning their use-specific connection into a relation kind or treating a note, diagram, plan, trace, or publication as the subject entity or as proof that work occurred.
 

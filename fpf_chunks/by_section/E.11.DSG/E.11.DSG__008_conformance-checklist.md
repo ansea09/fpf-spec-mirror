@@ -6,12 +6,12 @@ section_id: "E.11.DSG:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:7 — Conformance Checklist"
-line_start: 117080
-line_end: 117096
+line_start: 116835
+line_end: 116851
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -45,8 +45,8 @@ keywords:
 | `CC-DSG.6` Sufficiency and stronger claims | A sufficient combination meets the result and its criterion inside the stated candidate boundary. A deletion test settles that deletion. Minimality under inclusion covers every proper subset, by comparison or argument. A smallest-size claim covers the other eligible combinations as well. Retain a demonstrated sufficient result and state any open condition when it affects the choice. |
 | `CC-DSG.7` Change and return honesty | A changed supplying contribution reopens the affected answer. Moves and splits return to complete current explanations without losing required Methods or importing public migration history. Unsupported composition claims are corrected. Unavailability limits the claimed route or coverage without erasing the discipline or forbidding a sufficient direct DPF use. |
 | `CC-DSG.8` Derivative boundary | Expression, translation or other derivative, an established edition-continuity relation, language-specific product, and carrier are distinguished by their actual identity, source, scheme, reader-use, and maintenance facts. |
-| `CC-DSG.9` Plain-language whole passage | The complete changed passage can be read by an engineer or manager without reconstructing ontology notation; exact triples and relation terms appear only where they change identification or a stronger claim. |
-| `CC-DSG.10` Current problem-led entry fit | Each problem-led entry starts from a real working question, supports necessary branches or honest stops, links out distracting detail, and reflects the intended readers' information need, presentation, availability, and any separately established maintenance fact that changes use. |
+| `CC-DSG.9` Plain-language whole passage | The complete changed passage can be read by its intended readers without reconstructing ontology notation; exact triples and relation terms appear only where they change identification or a stronger claim. |
+| `CC-DSG.10` Current problem-led entry fit | Each problem-led entry starts from a real working question, supports necessary branches or justified stops, lets a prepared reader consult the grounds without working through a lesson, and reflects the intended readers' information need, presentation, availability, and any separately established maintenance fact that changes use. |
 | `CC-DSG.11` Addressable complete answers | Every substantive heading has a unit-local stable section address and is reachable through the contents. Heading levels and addresses agree with the actual answer containment. Complete returns include the selected section and its children; necessary surrounding explanation remains reachable. Earlier saved returns still resolve or have a declared replacement. |
 | `CC-DSG.12` Public architecture retained | The account's author, intended user, explained language and reader action are recoverable. The account explains operative decisions, connections, shared conditions, alternatives and source grounds so that users can understand its usefulness and apply its contributions without internal development records. An informed challenge is an additional use of that understanding, not a shift to normative framework-development instructions. Required content does not impose one section template. An included or returned architectural pattern serves the language's users and retains its full E.8 body and explicit owner. The account identifies the language it explains and its constituents and preserves direct pattern entry. Embedded or separate carriage does not by itself create a product series or disciplinary membership. |
 

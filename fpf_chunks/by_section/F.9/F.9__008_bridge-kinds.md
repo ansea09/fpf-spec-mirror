@@ -6,12 +6,12 @@ section_id: "F.9:6"
 section_title: "Bridge kinds"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__008_bridge-kinds.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:6 — Bridge kinds"
-line_start: 135172
-line_end: 135194
+line_start: 134898
+line_end: 134920
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,10 +64,10 @@ A Bridge kind classifies the direct semantic relation tested by a profile. It sa
 1. **Equivalence** - the endpoint senses have the same extension and relevant intension under the stated relation condition. The relation is symmetric. A later use still names its direction, rule, and tolerance.
 2. **Narrower-than** - the source sense is properly included in the receiving sense. The relation is asymmetric.
 3. **Broader-than** - the source sense properly includes the receiving sense. The relation is asymmetric.
-4. **Partial-overlap** - the senses have a non-empty intersection, while each has cases excluded by the other. The relation is symmetric.
+4. **Partial-overlap** - in the same comparison population establish a case meeting both meanings and a case exclusive to each side. The relation is symmetric.
 5. **Disjoint** - the senses have no common admissible case under the stated readings. The relation is symmetric.
 
-For inclusion, a narrower-to-broader proposed use is usually easier to justify than the reverse, but neither direction follows from the relation alone. State and warrant the bounded-use claim for a proposed broader-to-narrower use separately. If it needs narrower endpoint meanings to succeed, refine the cells and test the resulting Bridge. A reverse use can also be ruled out on the existing Bridge.
+For inclusion use §4.2 to check which finding can travel. Reversing direction may preserve a different finding. If narrower meanings are required, refine the cells and test the resulting Bridge.
 
 #### F.9:6.2 - Cross-family relation kinds
 

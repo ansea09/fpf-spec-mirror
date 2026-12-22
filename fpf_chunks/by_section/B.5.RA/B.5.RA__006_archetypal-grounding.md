@@ -6,12 +6,12 @@ section_id: "B.5.RA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:5 — Archetypal Grounding"
-line_start: 51348
-line_end: 51478
+line_start: 51286
+line_end: 51416
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -82,11 +82,11 @@ R1 and R2 are separate grounds, but they share S. R2 is not merely another repor
 
 **Question the ground.** A colleague asks, ‘Did Dana assess this adapter, or just the projector's ordinary input?’ Dana replies that her message was shorthand: she knows P and L but had assumed that D was compatible. This answer removes the claimed coverage of her assessment. Mark the objection at R1's asserted scope and its use for C. The resulting conclusion is not ‘the slides cannot display’. R2 supplies the observed result for P/L/D. If that rehearsal is an adequate technical basis for this modest use and S holds, the organizer can use C on R2 alone. The map records why losing one reason need not lose the conclusion.
 
-**Revise after a common condition changes.** Before the seminar, D is replaced by D2. B.5.RR follows the changed configuration through both uses of S. The rehearsal remains evidence about D, and Dana's statement supplies no assessment of D2. C for the new setup is unresolved. Testing the new setup, restoring D, or obtaining an applicable technical account can close that gap. Repeating the old positive reports cannot.
+**Revise after a common condition changes.** Before the seminar, D is replaced by D2. B.5.RR follows the changed configuration through both uses of S. The rehearsal remains evidence about D, and Dana's statement supplies no assessment of D2. C for the new setup is unresolved. Test the new setup or obtain an applicable technical account. If restoring D, check whether the earlier grounds still apply. Repeating the old reports cannot establish compatibility with D2.
 
 Suppose a test with D2 then shows that the current PDF is not displayed under the intended settings, after the operator checks the connections and follows the equipment's setup instructions. This is a new opposing observation for that tested setup. The organizer can report that the attempted display failed and return to technical diagnosis; the observation alone does not identify which component caused the failure.
 
-**Decide whether another test is needed.** If the organizer may rely on a successful rehearsal of the current PDF and unchanged setup, the observed rehearsal meets that condition. If the seminar requires a fresh test after an adapter change, replacing D made such a test due. The failed trial with D2 supplies its outcome. To display the slides, the organizer can now restore the earlier configuration if still available and permitted, or arrange a working alternative.
+**Decide whether another test is needed.** If the organizer may rely on a successful rehearsal of the current PDF and unchanged setup, the observed rehearsal meets that condition. If the seminar requires a fresh test after an adapter change, replacing D made such a test due. The failed trial with D2 supplies its outcome. To display the slides, the organizer can now restore the earlier configuration if still available and permitted, or arrange a working alternative. A return to D also changes the adapter and triggers the same test requirement where it applies.
 
 Choosing between venues is a further decision. Even a working projector could be needed for another booked session. If the organizer must also choose the venue, compare the available arrangements, their consequences and costs through PSDA.5/.6/.8. The decision about needing another test can stand on its own.
 
@@ -102,7 +102,7 @@ A first sketch that puts “the hall is free” and “we can rehearse” into t
 
 Ask the organizer what was meant. Suppose the reply is: “I meant unbooked for our Friday rehearsal. Noor told me there was a free slot. I was explaining last week's cancellation, which we all already know about.” This supports the availability reading and identifies the “because” sentence as an explanation of the accepted cancellation. Keep that explanation as context; it supplies no evidence that the hall is available this Friday. The reply does not establish the slot's duration or the relative cost.
 
-**Extract the claims without filling the gaps.** The organizer's proposed conditional is: if the school hall is available for the required Friday session, the group can complete that rehearsal there. Noor is reported to have said there is a free slot. Managing the bookings gives a reason to treat her as able to know the booking entries, not as an expert on every condition of a rehearsal. Recovering her statement's scope is necessary before using it for the three-hour claim.
+**Extract the claims without filling the gaps.** To justify the full rehearsal we need a stronger conditional than the message clearly supplies. If the hall is unbooked for the required Friday session, can the group complete all three hours there? Noor is reported to have said there is a free slot. Managing the bookings gives a reason to treat her as able to know the booking entries, not as an expert on every condition of a rehearsal. Recovering her statement's scope is necessary before using it for the three-hour claim.
 
 The sentence about waste suggests a practical choice: avoid paying for an alternative when an adequate option exists and the payment buys no relevant advantage. It does not mention past investment or abandoning an earlier undertaking. A sunk-costs scheme therefore adds the wrong premise. The question is which present and future differences make the studio expense unnecessary.
 
@@ -114,7 +114,7 @@ A provisional structure makes the missing intermediate result and grounds visibl
     A: a Friday slot is available (its hours remain unconfirmed)
 
 {A with the hours required by the group;
- the organizer's conditional about completing the rehearsal}
+ the stronger conditional about completing the rehearsal, if supported}
     --conditional application-->
     F: the group can complete the required rehearsal in the hall
 
@@ -126,7 +126,7 @@ A provisional structure makes the missing intermediate result and grounds visibl
     --practical inference--> C: use the hall for this rehearsal
 ```
 
-A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the organizer's conditional. D is an exposed need for evidence, not a fact extracted from “waste”. The practical argument remains conditional on it and on the other requirements in F. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
+A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the stronger conditional. D is an exposed need for evidence, not a fact extracted from “waste”. The practical argument remains conditional on it and on the other requirements in F. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
 
 **Use the structure to ask the next question.** The availability claim affects every later step, so ask Noor for the interval before making a booking. She replies: “The hall is unbooked from 18:00 to 20:00; another group has it after that.” The actors need 18:00 to 21:00 for the complete run. Preserve Noor's narrower claim; do not revise it into a false claim that the hall is occupied all evening. Replace A's uncertain scope with the two-hour interval. That interval does not supply the required three-hour premise, so the route to F and C fails for the intended session. It is unnecessary to settle the cost comparison to reach this result.
 

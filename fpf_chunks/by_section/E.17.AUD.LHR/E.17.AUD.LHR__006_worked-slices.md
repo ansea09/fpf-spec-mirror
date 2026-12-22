@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__006_worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:5 — Worked slices"
-line_start: 122373
-line_end: 122492
+line_start: 122100
+line_end: 122207
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,15 +49,9 @@ A note says:
 Two sentences later it says:
 `The review should therefore assign rollout responsibility to platform.`
 
-Local repair first:
-- overloaded local lexical head = `review`;
-- restored lexical-head kind = review publication unit;
-- active local reading = boundary review, not responsibility assignment;
-- primary entity/relation = the release boundary as made visible in this review unit;
-- carried move = make one boundary visible;
-- outside work = responsibility assignment.
+Suppose the author confirms that `review` names this note. It can show the release boundary. Even a precise boundary can be consistent with several parties taking charge of rollout.
 
-If the request was to report the service boundary, the note can end with that boundary. If the same commission also calls for assigning responsibility, identify who can make the assignment and how the boundary bears on that choice. The authorized assignment has its own grounds. For a proposal to change the agreed scope, follow the applicable agreement. It may entrust the change to a service or require several parties to agree.
+If the request was to report the release boundary for the service, the note can end with that boundary. If the same commission also calls for assigning responsibility, identify who can make the assignment and how the boundary bears on that choice. The authorized assignment has its own grounds. For a proposal to change the agreed scope, follow the applicable agreement. It may entrust the change to a service or require several parties to agree.
 
 #### E.17.AUD.LHR:5.2 - A published text is mistaken for the policy it describes
 
@@ -66,17 +60,11 @@ A paragraph says:
 
 The intended claim is that this published text describes the policy.
 
-Local repair:
-- overloaded local lexical head = `text`;
-- restored lexical-head kind = publication expression;
-- active local reading = this expression of a policy description;
-- primary entity/relation = the described policy;
-- carried move = describe the policy rather than claim authority for it;
-- outside work = approval, rollout, release, gate, policy, assurance, or adjudication status.
+The intended subject is the policy. `Text` names the expression through which readers learn about it. Approving the policy, giving it effect and arranging rollout each require their own grounds.
 
 **Repaired sentence.** `This published text describes the policy.`
 
-This is the ordinary stay-local case. One repaired local lexical head keeps later sentences from borrowing authority from the wrong local reading without forcing publication-unit stabilization.
+The repair changes the predicate too. Calling the text ‘published’ alone would still identify it with the policy.
 
 **Recovery reading.** Stay in `E.17.AUD.LHR`: the local lexical head now identifies the intended expression, the same local unit no longer shifts, and no neighboring reading has become primary.
 
@@ -115,7 +103,7 @@ Local repair:
 
 Recover the declared safety criterion and source-backed contrast through `E.17.ID.CR`. If either is missing, leave the contrast unresolved and return to its sources; the repaired head alone establishes no comparison result. Suppose the review concerns guarding an accessible stretch of moving belt. Read what each design specifies for that stretch. If the first drawing specifies a fixed guard and the second specifies an open belt there, the repaired sentence can give the contrast directly:
 
-`Design A specifies a fixed guard over the accessible stretch of belt. Design B leaves that stretch exposed.`
+`Design A specifies a fixed guard over the accessible stretch of belt. Design B specifies that stretch unguarded.`
 
 **Recovery reading.** Finish the local repair here. Use `E.17.ID.CR` for the remaining bounded contrast over the now-stable unit.
 
@@ -129,7 +117,7 @@ After one sentence, the same unit starts talking as if it were:
 - the decision object;
 - and the rollout work that follows if approval is recorded.
 
-First identify what the entry actually contains. The word `document` can be replaced by `release note` on the quoted sentence alone. Its heading leaves open whether the entry gives a reviewer’s recommendation, an authorized outcome, or both. If all the reader needs is the note about the release question, the local repair can finish there.
+Changing `document` to `release note` leaves the claim that it records a decision. The heading alone does not establish that. If the reader needs only to locate the discussion, write ‘This release note concerns the proposed release of the candidate.’
 
 If the entry attributes “defer until the seal test passes” to the authorized release owner and the provenance confirms that decision for this candidate, the editor can report the deferral. If the reviewer only recommended deferral, report the recommendation. An entry that contains both can identify the reasoning and the decision. If the distinction matters and the source leaves it open, state which outcome remains unknown and what would settle it.
 
@@ -151,7 +139,7 @@ Local repair can still clarify the current sentence:
 - carried move = capture the rollback state visible on the current evidence slice;
 - outside work = any new approval, adjudication, or widened authority step.
 
-The new bulletin can change the answer to the same question about the current rollback state. Keep the restored meaning of `note` and update the finding if the evidence warrants it. When the question concerns the earlier snapshot, the earlier finding may still answer it.
+The new bulletin can change the answer to the same question about the current rollback state. Keep the restored meaning of `note` and update the finding if the evidence warrants it. Keep what was known at the earlier date. Reassess the state at that date if the bulletin bears on it.
 
 **Recovery reading.** Establish which state and date the reader needs. Open a new approval or a wider review question when the commission or an applicable rule calls for that work. The change in evidence by itself grants no authority to approve.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
-line_start: 72257
-line_end: 73038
+line_start: 72153
+line_end: 72934
 dependencies:
   - "A.10"
   - "A.15"
@@ -299,7 +299,7 @@ Its identity and reference follow C.2.1. A receiving decision consumes it under 
 
 #### C.28:4.3 - Common causal-validity screen
 
-Run only the questions relevant to the current claim. A live threat either points to an existing specialist field/result or lowers the support result; it does not trigger a mandatory dossier.
+Which threat could overturn this answer? Use an existing specialist result where it settles the question. Until the concern is resolved, restrict the conclusion it affects. A referral alone leaves it open.
 
 ```text
 CommonCausalThreatScreen:
@@ -345,7 +345,7 @@ CausalIdentificationResult:
 
 An `identified` label without an identifying expression or derivation is incomplete. A `bounded` result cites the bound. A `nonidentified` result exposes the obstruction or failure witness. Identification is neither a numerical estimate nor direct physical sampling.
 
-**Replayable identified case.** For `treatment_effect_in_population_P`, `AdjustmentSet_Z` is justified as blocking the relevant back-door paths. `backdoor_adjustment_derivation_7` states the identifying expression in ordinary terms: compare treated and untreated outcomes within each Z group, then average those differences using the target population's Z distribution. The result cites the data regime, assumptions, expression, and the confounding or overlap change that would reopen it.
+**Adjustment for the population effect.** For `treatment_effect_in_population_P` suppose the measured pre-treatment variables `AdjustmentSet_Z` meet the back-door criterion ([C.28.CM §4.4](https://fpf.tools/C.28.CM:4.4)). Match treatments and outcomes to the target and check support for both treatments wherever the target has weight. Within each Z group, justify why the outcomes actually observed under each treatment after selection represent what the entire target group would average under that treatment. For discrete Z take the treated minus untreated mean in each such group and weight the differences by the target shares. In `backdoor_adjustment_derivation_7` retain the data regime, grounds and changes in confounding or overlap that reopen this result. Random assignment with full follow-up under the design conditions can instead support a comparison by assignment. Selective receipt can undo comparability by treatment received.
 
 **Replayable nonidentified case.** In a constructed binary treatment/outcome example, the observed law is `P(X=0,Y=0)=0.5` and `P(X=1,Y=1)=0.5`. Two models allowed by the stated assumptions reproduce that same law:
 
@@ -456,7 +456,7 @@ CausalEstimateResult:
   unsupportedUse
 ```
 
-At least one identification or explicit design-based basis is required before the estimate supports a causal use. Orthogonal scores, nuisance models, and cross-fitting belong in `methodSpecificDetailRefs` only when a [DML Method](https://academic.oup.com/ectj/article/21/1/C1/5056401) is selected. `estimationConsistencyResultRef` points to the consistency result defined by the selected estimation Method or its direct evaluation pattern.
+At least one identification or explicit design-based basis is required before the estimate supports a causal use. Use `methodSpecificDetailRefs` for the choices the estimator relies on, such as the orthogonal score, nuisance models and cross-fitting in a [DML Method](https://academic.oup.com/ectj/article/21/1/C1/5056401). `estimationConsistencyResultRef` points to the consistency result defined by the selected estimation Method or its direct evaluation pattern.
 
 **Counterfactual fairness.** Before D.5 uses a counterfactual-fairness support result, its C.28 components cite the identification result and the extra assumptions needed to connect the available data to that counterfactual question. When the fairness conclusion depends on an estimate, they also cite the estimate and its `estimationConsistencyResultRef`. Without those conditions, return `bounded` or `unsupported`; more data, even an unlimited amount of the same data, does not repair missing counterfactual identification or an inconsistent estimator. Associative or interventional fairness claims use their own rung and do not inherit this stronger branch by label.
 
@@ -489,7 +489,7 @@ CausalTransportabilityResult:
 
 Identify every endpoint dimension that differs in the current claim. Population, domain, environment, data-generating regime, and semantic scheme answer different questions. A shared label does not establish transportability; a semantic Bridge is added only when its F.9 relation independently obtains.
 
-**Off-policy evaluation.**
+**Off-policy evaluation.** Follow the new policy from the target starting conditions. Can the logs support its actions at the histories it could reach? At each choice check comparability, support for the proposed actions, their effect on the next observations and transfer to the target. Where coverage ends, use a justified model, give bounds or leave that part open.
 
 ```text
 OffPolicyCausalEvaluationResult:
@@ -529,7 +529,7 @@ CausalVariableRepresentationRecord:
 
 When the outcome is an aggregate, establish how its constituents contribute to the outcome the question asks about. When the intervention itself is specified on an aggregate, establish which changes to its constituents count as implementing it. Follow the permitted implementations to the requested outcome under the retained mechanisms. If their answers differ, identify the intended implementation, justify the distribution over implementations, or give the supported range. If every permitted implementation meets the required threshold, that bound can answer the question. State the interventions and queries for which the representation preserves the required conclusion.
 
-**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. The record therefore supports the one-step policy comparison only; a new hospital, sensor scheme, intervention family, or long-horizon claim reopens it.
+**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. Use the representation for that first query. Performance under a policy still needs identification and evidence for the target. Recheck preservation for a new hospital, sensor scheme or intervention family.
 
 #### C.28:4.7 - Graph and calculus names
 
@@ -605,8 +605,8 @@ Additional evidence is worth planning only when it can change a material causal 
 
 - `supported`: the named causal statement or evidential reliance is supported under the stated limits;
 - `bounded`: only the narrower statement or reliance is supported;
-- `unsupported`: the claimed causal statement or reliance is not supported;
-- `undecided`: the available work does not establish a causal conclusion.
+- `unsupported`: an established gap or conflict defeats the proposed justification. This can leave the effect itself open.
+- `undecided`: whether the grounds suffice is still open. State what remains to be settled.
 
 For `undecided`, consider seeking evidence, abstaining or using a non-causal result. Apply the receiving decision conditions separately within the supported limits. Even “report association only” leaves the decision to publish, choose or deploy to the recipient.
 
@@ -621,9 +621,9 @@ In causal order let `X°` be the action the ordinary mechanism would select at t
 | `naturalBehaviorPolicy` | The ordinary mechanism | Follow it → 0, 1 |
 | `interventionalPolicy` | Replace it with `X = g(Z)`, possibly randomized | Always use 0 → 0, 0 |
 | `counterfactualPolicy` | May observe X° and use `X = g(Z, X°)` | Reverse it (`1 - X°`) → 1, 0 |
-| `mixedPolicy` | A specified combination of natural and interventional choices | Toss an independent fair coin to follow or always use 0 |
+| `mixedPolicy` | Both the natural and interventional alternatives are available | May follow the ordinary choice or use a specified replacement |
 
-Here `mixedPolicy` refers to the available-class union in Definition 2.8. The wider counterfactual family includes rules that ignore X° and the identity. For a specific rule give the simpler classification if it holds throughout the scope. Preserve the components and selection law of an actual mixture, dependence on X° even in selecting a component, and any restrictions on a family.
+The union in Definition 2.8 specifies available alternatives. For an actual mixture give the components, when each choice is made and the law of selection. An independent fair coin might choose between following and always using 0. Choosing **by the value** of X° can require the wider counterfactual family, which also contains the identity and rules ignoring X°. Give the simplest adequate classification and any further restrictions.
 
 ##### C.28:4.10.1 - What would reversing every choice achieve?
 
@@ -680,7 +680,7 @@ Return to the proposed change. Can the dispatcher obtain the original proposal i
 | --- | --- | --- |
 | missing causal model or materially different mechanism account | `C.28.CM` | causal question and required support; returns explicit models with conditional consequences |
 | measurement or metric | `C.16` | causal support only when the measure is used causally |
-| temporal trend or rate | `C.27` | causal support only when time order is used as cause evidence |
+| temporal trend or rate | `C.27` | Use C.28 for attribution or the effect of a change on the rate, whatever the proposed grounds. |
 | evidence path and provenance | `A.10` | support-result and component refs |
 | assurance | `B.3` | one possible basis for a separate bounded assurance result |
 | local choice | `C.11` | question, support result, and policy class when needed |
@@ -717,7 +717,7 @@ When only wording inside one publication unit is unclear, use the publication an
 | “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
 | “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
 | “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
-| “The trial was randomized, therefore the estimate is valid.” | Check interference, attrition, measurement, adherence and analysis. |
+| “The trial was randomized, therefore the estimate is valid.” | What was assigned? Check the intended contrast, interference, attrition, measurement, adherence and analysis (§4.4). |
 | “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
 | “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
 | “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
@@ -755,7 +755,7 @@ Recover the question, support components, live threats, supported statement, uns
 4. A downstream decision uses the causal-support result within its stated limits and checks its remaining conditions under the receiving pattern, as required by :4.9.
 5. An identified result cites an expression or derivation; a bounded result cites a bound; a nonidentified result cites an obstruction or witness.
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
-7. The common threat screen routes every live ordinary threat or lowers the result; it is not a mandatory dossier.
+7. Resolve each relevant threat from available grounds or restrict the affected conclusion (§4.3).
 8. Non-causal simulator reporting and simulation-supported causal use take different routes at first entry.
 9. A counterfactual sampling feasibility result gives its decision Method, any derivation, and the required construction or obstruction. For `unclear` state the gap. `realizable` alone claims no Work or data. Keep quantity bounds under identification.
 10. Using performed counterfactual sampling as evidence requires independently admitted dated Work and the resulting data through A.10. Losing the data can leave evidence that the run took place.

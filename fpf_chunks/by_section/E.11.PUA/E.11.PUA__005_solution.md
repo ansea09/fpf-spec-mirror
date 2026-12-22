@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 115271
-line_end: 115746
+line_start: 115026
+line_end: 115501
 dependencies:
   - "A.13"
   - "A.15"
@@ -65,7 +65,7 @@ Open these distinctions only when candidate retention, selection, result declara
 Before making any pattern-use record, ask what the recipient needs to decide, explain or do. What can this use of the pattern establish for that work? Stop when the commissioned result is available. If this result is one premise, carry it back to the outstanding question.
 
 1. **Recognize the working situation.** Name the subject or relation in ordinary domain language and ask the current practical question. State an exact kind now only when a nearby kind difference can change the pattern or result.
-2. **Establish why this pattern fits.** Use an adequate understanding of the selected edition, its Solution and the conditions under which it applies. If the title is all you know, read the problem and Solution. Inspect the forces, consequences, limits or a neighbouring pattern where they could change the choice. Carry out a separately commissioned reading or comparison.
+2. **Establish why this pattern fits.** Check the selected edition’s Solution. Can its premises hold together for this subject and use? What establishes them here? If the title is all you know, read the problem and Solution. Inspect the forces, consequences, limits or a neighbouring pattern where they could change the choice. Carry out a separately commissioned reading or comparison.
 3. **Say what useful result would answer the question.** Name the entity, obtaining relation, honest interim entity, or blocker plainly enough to distinguish it from a plan, description, recommendation, work occurrence, or nearby value. Name the Method, plan, dated Work, Transformation, evaluation, decision, or later-use object relative to which it is a result only when the phrase depends on that object. Add an exact kind, predicate, pattern locator, `ClaimGraph`, or category-correct basis only when ambiguity or replay makes it necessary.
 4. **Use the pattern's `Solution`.** The agent follows the guidance under its stated conditions. Name a system-role classification or assignment only when that claim matters; it necessarily matters for a precise Agent or actual-Work performer claim because A.13 requires both in the performer core.
 
@@ -83,11 +83,11 @@ Before making any pattern-use record, ask what the recipient needs to decide, ex
 6. **Use the contribution in the originating work.** If the commission is to perform the work, carry out or arrange the remaining contributions within the assignment. If it is to explain the Method, give the connected explanation the practitioner needs to recognize the relevant conditions, choose a way forward and reach the promised result. When a case supplies a choice or premise, explain how the practitioner can obtain it in their own situation. A request for the pattern text itself calls for its full body in the requested form. Keep a durable expectation, basis, result, flow, provenance or boundary episteme only when later reliance needs it.
 7. **Decide what is complete.** Finish when the result meets the originating request. An opening move, one application or a diagnosis can meet a request made for that purpose. For a broader commission, use the result to continue the work that depends on it. If a dependency is genuinely blocked, say what was established, what still depends on it and which fact, access or decision would allow the work to proceed. Continue independent work that can still be done. A completed use with no receiving use needs no receiver.
 
-An exact blocker can answer the current question. When reporting a subject or interim result, distinguish three cases. A new entity or relation occurrence becomes current under its own rule and basis; use the applicable A.15.PROD branch only when a production-work, Work-attributed first-constitution or completion claim is current.
+An exact blocker can answer the question. Identify **what changed**. A system can persist while its state changes. Establish the new state, transition, entity or relation under its own rule. Use A.15.PROD for claims of production Work, first constitution by Work or completion.
 
-A pre-existing entity remains unchanged while a grounding finding becomes adequate for this use.
+A different result is better grounding for a claim about something already present. The grounding can change without a change in the subject.
 
-Or the expected subject result remains absent while an honest interim result and return condition become explicit.
+If the expected result is absent, give the interim result and condition for return. If occurrence is unknown, say what would settle it.
 
 ##### E.11.PUA:4.1.1 - Read a reference by the contribution needed here
 
@@ -316,13 +316,13 @@ Candidate rationale has one candidate subject. The `ClaimGraph` located at `E.11
 
 ##### E.11.PUA:4.4.2 - Joint-success candidate and its premises
 
-A candidate proposes using A.9 to compute the probability that both named components succeed, with marginals 0.9 and 0.8. The expected product 0.72 is supported by A.9's joint-success case only when the independence premise and the model's applicability to these events hold.
+In A.9’s joint-success case, a candidate proposes multiplying the probabilities 0.9 and 0.8. What warrants that choice?
 
 | Case basis | Claim about this candidate |
 | --- | --- |
 | Independence and applicable marginals are established for the named events and window. | The product-law basis supports the expectation. Applying the law is still the subject operation; the candidate claim is not its delivered result. |
-| Dependence is established, for example P(B given A)=0.7 rather than P(B)=0.8. | That fact defeats this independence-based product expectation. Recover the applicable joint model; do not keep 0.72 by citing the same pattern. |
-| The dependence information is missing. | This stated basis remains unresolved. Name the missing premise instead of asserting either independence or its negation. |
+| Every failure of the first component is also a failure of the second. | Success of the second then implies success of both. Their joint probability is 0.8, ruling out the proposed product. |
+| Only the marginals are known. | Joint success ranges from 0.7 (disjoint failures) to 0.8 (nested failures). A.9 establishes both limits. The product 0.72 needs further grounds. |
 
 PUR can use those claims in its existing fit/applicability judgement without requiring a fused basis relation. Spelling an A.9 reference differently while resolving the same source does not change the support's referent.
 
@@ -400,7 +400,7 @@ PatternUseReceivingUseDispositionFinding@Context <: U.Episteme:
 
 In the `realized` state, the later object, kind, direct-basis kind, and basis ref are present; the intended positions are absent. The same branch rule separates a direct relation or A.6.1 pattern locator from the A.6.RCD derivation locator and the direct pattern locators for the local claim's base predicates. The claim graph exposes the exact participants and facts.
 
-In `intendedNotYetRealized`, the intended claim, object kind, description, and condition are present together and all realized positions are absent; an intention is not an obtaining-use relation. A stop without a later use has no disposition finding.
+In `intendedNotYetRealized`, give the intention, object kind, description and condition together. Leave realized positions empty. Where realization is unknown, keep any intention and seek the missing evidence before assigning either state. A stop without a later use needs no disposition finding.
 
 When ordinary language says that a result from one TFS is used as an input, tool, context, or constraint in another, treat those words only as cues. Name the exact result-bearing position and exact receiving position—one `FlowPositionRef` for each—plus the direct relation occurrence connecting their participants and its applicable predicate, and keep the result's kind unchanged.
 
@@ -444,7 +444,7 @@ Use this test when the declared teaching, rehearsal, or evaluation use is to est
 
 Inspect what the exercise supplied. When a tutor names the pattern or the form gives its decisive question, the participant can still demonstrate application and preparation of a continuation. Credit independent selection when the choice was open and the participant made it. Earlier attributable work can supply that evidence. To entrust the complete job to the participant, establish that they can take their own choice through application to a handover the recipient can use. For instance, a decision log can show which pattern they selected and why, while the matching work and handover show what they did with that choice. A prior selection in one job and execution after a tutor supplied the question in another leave that connection open.
 
-Its row count is a test condition, not a general rule for pattern use. The test does not require or assert a wider CGUS.
+Select work that admits the required branch or return, a determinable first result state and a consequential unknown elsewhere. Follow the handover under a changed condition. Can a recipient choose how to resume, explain why and see what remains open? The row count belongs to this exercise alone. No wider CGUS is required.
 
 ```text
 PatternUsePracticeContinuationDescription@Context <: U.Episteme:
@@ -492,7 +492,7 @@ The selected basis claim concerns that same candidate; the candidate names the s
 
 The practice descriptions remain ordinary PUA epistemes whether or not a wider CGUS qualifies. When `demonstrativeSliceRef` is present, that post-qualification slice shows the existing descriptions in its declared display order; it does not create wrapper rows, replace or retype the descriptions, or change the candidate, subject result, or continuable work position.
 
-`SelectedFirstResultGroundingStateValue` is `newlyCurrentSubjectResult | preExistingWithGrounding | expectedSubjectResultAbsent`. Exactly one state branch is filled:
+`SelectedFirstResultGroundingStateValue` is `newlyCurrentSubjectResult | preExistingWithGrounding | expectedSubjectResultAbsent`. If a plan exists but nobody can establish whether the part has been made, keep the plan and identify the `missingInformation` (§4.6). Defer the state choice until the question is settled. A complete exercise fills exactly one branch:
 
 - For `newlyCurrentSubjectResult`, fill `newlyCurrentSubjectResultClosureFindingRef` and leave the other state positions absent. The closure separates the rule under which the result exists or the relation obtains from the basis that makes it this use's result. A relation occurrence may first obtain through its direct predicate; an evaluation or decision becomes current under its own rule; an actual non-agentive change remains under A.3.4. Cite the applicable A.15.PROD branch for a current production-work, inception or completion claim. A Work-attributed first-existence claim requires the exact dated Work, actual changes and applicable identity rule; completion remains a separate claim.
 - For `preExistingWithGrounding`, fill both `preExistingResultGroundingFindingRef` and `preExistingGroundingResultClosureFindingRef` and leave the other state positions absent. The grounding finding names the already-existing entity, its paired grounding relation occurrences, and the exact pattern content that defines or constrains each relation. Its separate closure uses another category-correct basis to make that finding the exercise's result; a subject-grounding occurrence alone does not. Cite A.15.PROD only if exact dated Work first constituted the finding episteme. The exercise does not produce the pre-existing entity.

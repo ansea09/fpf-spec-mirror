@@ -6,12 +6,12 @@ section_id: "E.17.1:11"
 section_title: "Source status, local rationale, and reopen condition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__012_source-status-local-rationale-and-reopen-condition.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:11 — Source status, local rationale, and reopen condition"
-line_start: 119347
-line_end: 119356
+line_start: 119104
+line_end: 119113
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -41,7 +41,7 @@ ISO 42010 is retained only as historical vocabulary lineage for the words *view*
 
 This design has a local FPF rationale. The problem is repeated use of the same E.17.0 viewpoint episteme editions. Users need to resolve references, preserve source catalogue and omission provenance, and avoid reidentifying P or turning a family label into membership.
 
-One C.2.1 catalogue ClaimGraph with local declaration claim blocks is the least additional object that answers those actions while reusing C.2.1 identity, E.17.0 membership, C.13 collection, F.9 comparison, and E.24.PUB publication boundaries.
+One C.2.1 catalogue ClaimGraph with local declaration claim blocks can serve those uses while reusing C.2.1 identity, E.17.0 membership, C.13 collection, F.9 comparison, and E.24.PUB publication boundaries.
 
 Reopen the local architecture if a current source or exercised project catalogue demonstrates a simpler way to preserve reference resolution, P identity, subsets, omissions, provenance, and cross-context comparison without losing any of those practitioner actions, or if project replay shows that one catalogue ClaimGraph with local declarations adds apparatus without changing a practitioner action. Until then, describe this as provisional local design, not source-established SoTA.
 

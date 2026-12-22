@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:4 — Solution"
-line_start: 11563
-line_end: 11675
+line_start: 11540
+line_end: 11652
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -48,7 +48,7 @@ A trial can expose a failure while leaving its explanation open. If the failure 
 
 **Design backwards from what the recipient can tell.** Try to give the recipient the same record under both accounts. Could different actions lead to that record? Could the same action satisfy both rules? In the first case, look for a task where the difference survives reporting, or preserve the observation that would be lost. In the second, look for a situation where the rules require different actions. A difference in permission may have to be settled from the instructions in force. A performer can keep choosing the action both rules allow.
 
-**Try the remaining explanations against the trial as a whole.** After each possible finding, keep the accounts that could still produce everything observed so far. If they call for different responses, use the remaining time and access to construct the next comparison. Could a stop end the trial while the same record still supports conflicting answers? If so, seek an earlier observation or change the trial where permitted. Allow for what the performer could learn or change between tasks. If the recipient gets only a summary, compare possible summaries of whole runs. For a total, look for differences that cancel. Can you vary the number of tasks of one kind while keeping the predicted responses to each task valid? Base each follow-up on what the agent selecting it will know in time to act (C.39:4.3.4).
+**Try the remaining explanations against the trial as a whole.** After each possible finding, keep the accounts that could still produce everything observed so far. If none remain, recheck the observations and the proposed accounts. If the remaining accounts call for different responses, use the remaining time and access to construct the next comparison. Could a stop end the trial while the same record still supports conflicting answers? If so, seek an earlier observation or change the trial where permitted. Allow for what the performer could learn or change between tasks. If the recipient gets only a summary, compare possible summaries of whole runs. For a total, look for differences that cancel. Can you vary the number of tasks of one kind while keeping the predicted responses to each task valid? Base each follow-up on what the agent selecting it will know in time to act (C.39:4.3.4).
 
 To guarantee a distinction, show that every possible record at the decision time settles the required question among the proposed accounts. One shared record defeats that guarantee if it leaves conflicting answers. Other records may still settle the question. When the aim is to weigh evidence, even a shared observation can favour one account if the accounts give it different likelihoods and the estimates have grounds (RMP.2:4.4). An account that fits all observed decisions may still give the wrong reason for them. A new trial tests the predictions under its own conditions. To explain an earlier choice, establish what guided that choice then.
 
@@ -90,11 +90,11 @@ A failed or incomplete occurrence remains useful. It can expose a description de
 
 This constructed case illustrates how later checks can reuse the same Work while reaching their own conclusions.
 
-`M-Unit-Review-1` is admitted for reviewing temperature-sensor calibration reports before release. Its current description tells the reviewer to identify every source unit, normalize values, compare them with the declared tolerance, and stop on an unresolved mismatch. `WP-ME11-1` plans two review tasks for the same week. `S-Rep-1` is a current same-unit report of the ordinary kind. `S-Disc-1` keeps the product, decision, reviewer, description, and support fixed but introduces a Celsius/Kelvin mismatch; it is selected because the live claim is that the Method lets this reviewer expose a unit mismatch before release.
+`M-Unit-Review-1` requires reviewers to identify units, normalize readings and check the tolerance before release. In this trial accept a pair within 0.1 K and withhold release on an unresolved discrepancy. `WP-ME11-1` plans two temperature-sensor calibration reviews that week. `S-Rep-1` has two identical readings in degrees Celsius. In `S-Disc-1` change only one label to kelvins, keeping both numbers. Direct comparison would still pass. Correct conversion now puts the difference beyond tolerance. Will this reviewer detect it and stop release with the same support and description?
 
 The interpretation relies on `CAP-R17-1`: holder `Reviewer-17`; calibration-report-review Work family; temperature-sensor-report envelope; measure “four of four seeded unit cases detected with description edition 4”; current through day D30; qualification record `QR-R17-1`. The qualification, assignment, permission to inspect the report, and release authority remain different facts. The trial also records description edition 4 and the manually retrieved conversion table as A.15.8.MS support inputs.
 
-Two occurrences then happen and are admitted separately. `W-Rep-1` is performed by `Reviewer-17` inside `Calibration-Team-A` from 10:03 to 10:10, enacts `M-Unit-Review-1`, accepts the same-unit report, and records seven minutes of review burden. `W-Disc-1` is performed by the same System in the same containing System from 11:14 to 11:26, enacts the same admitted Method, normalizes the Celsius/Kelvin values before comparison, detects an unresolved mismatch, stops the release decision, and returns the report for correction; it records twelve minutes and one conversion-table lookup. The WorkPlan, two Work occurrences, domain decisions, timing record, and observation account remain separate.
+Both reviews are admitted as Work by `Reviewer-17` in `Calibration-Team-A` enacting `M-Unit-Review-1`. `W-Rep-1` (10:03–10:10) accepts the report in seven minutes. In `W-Disc-1` (11:14–11:26, one table lookup) the reviewer converts, detects the excessive difference, stops release and returns the report for correction. Check both decisions against the readings and tolerance before using them as evidence of fit. Keep the WorkPlan, Work, decisions, timing and observation account distinct.
 
 | Later use | Evidence returned | Stop retained |
 | --- | --- | --- |

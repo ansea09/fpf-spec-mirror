@@ -6,12 +6,12 @@ section_id: "G.Core:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:5 — Archetypal grounding"
-line_start: 141293
-line_end: 141303
+line_start: 141020
+line_end: 141030
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -41,5 +41,5 @@ A Part G pattern can present a short normative Core linkage section alongside it
 `G.11` uses trigger tokens `T0…T7`. `G.Core` keeps them as aliases and maps them to canonical trigger kinds (e.g., `TelemetryDelta`, `EditionPinChange`, `CrossingBundleEdit`). This makes RSCR reason codes consistent across patterns and avoids re-explaining trigger semantics in every pattern.
 
 **Where is the applicable default defined?**
-If several patterns imply a default for `PortfolioMode`, the Default Governing Definition Index points to the governing definition, `CC‑G5.23`. Other patterns, including bundle and log patterns, must leave the definition there and cite or delegate to it. A separate local wording could change how their readers interpret the default.
+When selecting portfolios, first check for overrides allowed by the task or policy. Use `CC‑G5.23` for the default retention mode and `CC‑G5.28` for the separate default on dominance. Keeping a candidate in an archive leaves its role in a dominance comparison open. Cite the governing definition wherever another pattern needs the default.
 

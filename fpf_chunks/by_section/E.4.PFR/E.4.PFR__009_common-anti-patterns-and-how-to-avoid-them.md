@@ -6,12 +6,12 @@ section_id: "E.4.PFR:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 106849
-line_end: 106864
+line_start: 106631
+line_end: 106646
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -39,9 +39,12 @@ dependencies:
   - "E.4.PFAD"
   - "E.5.3"
   - "E.9"
+  - "F.0.2"
+  - "F.1"
   - "F.18"
   - "G.11"
   - "G.2"
+  - "G.3"
   - "G.5"
 keywords:
 ---

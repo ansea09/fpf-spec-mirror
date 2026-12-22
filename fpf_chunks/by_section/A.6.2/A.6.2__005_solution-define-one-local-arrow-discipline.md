@@ -6,12 +6,12 @@ section_id: "A.6.2:4"
 section_title: "Solution — define one local arrow discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__005_solution-define-one-local-arrow-discipline.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:4 — Solution — define one local arrow discipline"
-line_start: 19295
-line_end: 19489
+line_start: 19261
+line_end: 19455
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -79,7 +79,7 @@ Applicability   = selected formal substrate, admitted endpoint kinds, and arrow-
 * `U.Episteme` — the domain and codomain values.
 * `EpMorphism` — the local formal type of arrows in the selected substrate.
 * `EntityOfConcernChangeMode = {preserve, retarget}` — a local two-value classification of one arrow, derived from its resolved endpoint EntitiesOfConcern rather than a durable U-kind or a `U.Characteristic`.
-* `Ep` — the selected category whose objects are the admitted epistemes and whose arrows are the admitted `EpMorphism` values. Call it a category only when it contains the required identities and is closed under every declared composition.
+* `Ep` — category of admitted epistemes and `EpMorphism` arrows where identities and all matching composites exist and the unit and associativity laws hold (P3).
 * `EoCBase` — the endpoint-only thin category used to compare EntityOfConcern identity. Its objects are the independently resolved EntitiesOfConcern represented in the substrate. Between every ordered pair of admitted objects `A,B` it has one formal endpoint arrow `u_{A,B}`; `u_{A,A}` is the identity, and composition follows endpoints. These arrows are not independently meaningful domain or world-side relations.
 * `dom(f)` and `cod(f)` — the endpoint epistemes; `id_X` and `compose(g,f)` — the declared identity and composition operations.
 * `α : Ep -> EoCBase` — the declared mapping on objects and arrows. `α(X)` is X's EntityOfConcern after `entityOfConcernRef(X)` resolves it. For `f : X -> Y`, `α(f)` is the unique endpoint arrow `u_{α(X),α(Y)}`. It deliberately forgets f's arrow rule; different Ep arrows with the same endpoint EntitiesOfConcern therefore have the same image.
@@ -163,7 +163,7 @@ An ordinary time-to-frequency representation of the same signal instead routes t
 
 ##### A.6.2:4.3.4 - P3 — Category structure and EntityOfConcern mapping
 
-Use this law only after the selected FormalSubstrate declares both categories and the mapping below. `Ep` has admitted epistemes as objects and admitted EFEM arrows as arrows. It is a category only when it contains the required identities and every composite of admitted arrows with a matching middle episteme. If that closure is absent, keep the individual arrows and do not claim this category or functor.
+Use this law when the selected FormalSubstrate declares both categories and the mapping below. In `Ep`, check closure on identities and every matching pair, then the unit and associativity equations below. Where any of these remain unestablished, keep the individual arrows without claiming this category or functor.
 
 `EoCBase` is the endpoint-only thin category over the resolved EntitiesOfConcern represented in the substrate. For every admitted pair `A,B`, it contains one formal arrow `u_{A,B}`. Its only endomorphism at A is `u_{A,A}=id_A`, and `compose(u_{B,C},u_{A,B})=u_{A,C}`. This formal arrow records only endpoint identity or difference; it is not an F.9 Bridge, a domain relation, or a claim that any world-side relation obtains.
 
@@ -175,7 +175,7 @@ On objects, `α(X)` is the EntityOfConcern resolved through `entityOfConcernRef(
 
 Thus a preserve-mode arrow maps to the base identity even when f is not an identity arrow in Ep, while a retarget-mode arrow maps to the unique formal arrow between its different endpoint entities. `α` intentionally forgets the rule that distinguishes two Ep arrows with the same endpoint entities.
 
-**Practitioner check.** Point to X, Y, and f; resolve both EntitiesOfConcern; and identify the resulting endpoint arrow. For a proposed composition, point to the middle episteme and the admitted composite, then check P0-P2 for that composite. If the family lacks a required identity or composite, use its individual arrows without claiming the category or functor. No extra proof or record is required unless the receiving use calls for one.
+**Practitioner check.** Point to X, Y, and f; resolve both EntitiesOfConcern; and identify the resulting endpoint arrow. For a proposed composition, point to the middle episteme and the admitted composite, then check P0-P2 for that composite. For the family apply the laws below.
 
 1. **Identities.** For each admitted episteme X, Ep contains `id_X : X -> X`. For every `f : X -> Y`:
 
@@ -209,7 +209,7 @@ The common EFEM model treats `f : X -> Y` as one arrow with endpoints, an arrow 
 
 A concrete substrate may add an evaluation operation only after declaring its argument kind, result kind, and relation to these arrows; that extra operation is not part of the common EFEM laws.
 
-No universal idempotence follows. A normalization or another endomorphism `f : X -> X` may separately claim a repeat law such as `compose(f,f) ≃ f` only when composition is defined on the declared domain, `≃` is the substrate's stated equivalence, and a working fixture or proof supplies the witness. This mathematical repeat claim is not evidence that an operation was executed twice.
+No universal idempotence follows. A normalization or another endomorphism `f : X -> X` may separately claim a repeat law such as `compose(f,f) ≃ f` only when composition is defined on the declared domain, `≃` is the substrate's stated equivalence, and the equation holds. A fixture covers the arrows it tests. For a family, show coverage or prove the law for an arbitrary admitted member. The law supplies no evidence of execution.
 
 ##### A.6.2:4.3.6 - P5 — Formal domain and separate use conditions
 

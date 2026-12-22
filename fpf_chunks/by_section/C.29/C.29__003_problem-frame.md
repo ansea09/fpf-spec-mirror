@@ -6,12 +6,12 @@ section_id: "C.29:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__003_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:1 — Problem frame"
-line_start: 73517
-line_end: 73544
+line_start: 73413
+line_end: 73440
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,11 +72,11 @@ Ask what the correspondence preserves, omits or introduces, which operations it 
 
 #### C.29:1.1 - First-minute working situation
 
-A production manager sees waiting work but cannot tell whether an extra station would help. The first task is to distinguish an arrival restriction, a service bottleneck and a batching effect. The candidate queue has to make at least one of those distinctions calculable or observable. The discovery cues in :4.2b help choose an object; they are not a required tour of mathematical families.
+A production manager sees waiting work. Which change might help? Check arrivals, service, batching and storage. Speeding a station changes a service time (§4.4). Adding one can also change routing and which jobs can proceed together. Choose a model that represents the change under consideration (§4.2b).
 
 #### C.29:1.2 - Minimum scenario and anti-case set
 
-**Positive scenario.** In :4.4's two-station queue, the departure recurrence distinguishes a five-minute latency reduction from a change in sustained output. The next observation focuses on the slower station. Changed service time or finite-buffer blocking withdraws the affected calculation; actual capacity reliance requires checking the model against the line.
+**Positive scenario.** In :4.4's two-station queue, the departure recurrence distinguishes a five-minute latency reduction from a change in sustained output. For sustained output investigate the slower station. Changed service time or finite-buffer blocking withdraws the affected calculation; actual capacity reliance requires checking the model against the line.
 
 **Anti-case.** “The organization is a quantum system” supplies no mathematical object, correspondence or derived consequence. Keep a local metaphor when it helps orientation, or construct the needed model and its use boundary through C.29; apply C.26 when a residual contextual-model obstruction warrants that branch.
 

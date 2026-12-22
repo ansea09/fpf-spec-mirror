@@ -6,12 +6,12 @@ section_id: "E.10.D1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D1/E.10.D1__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
   - "E.10.D1:4 — Solution"
-line_start: 113881
-line_end: 113926
+line_start: 113635
+line_end: 113681
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -75,7 +75,8 @@ Name the meaning, the grounds for this use and what they allow the reader to do.
 
 ```text
 This phrase uses “context” to mean [identified value, relation, scope, scheme, situation, or use].
-[PatternID] [defines, constrains, tests, or supplies the method for] that content.
+[PatternID] [defines, constrains, tests, or supplies a method for] that content.
+[These facts satisfy or defeat the conditions. This question remains open if the missing facts could change the answer.]
 Therefore the reader [takes this action or stops].
 ```
 

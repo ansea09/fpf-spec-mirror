@@ -6,12 +6,12 @@ section_id: "E.8:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:0 — Use this when"
-line_start: 107991
-line_end: 108092
+line_start: 107761
+line_end: 107862
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -92,7 +92,7 @@ When the durable governed object matters, use its exact published designation un
 
 For any other claim, recover the relation under its governing pattern. State what cited content contributes and use `E.10.MOVE` when the current relation remains unclear.
 
-**Cheap stop.** When the reader can recover the situation, first useful operation, payoff, boundary and assurance condition, the opening may be complete. Follow the remaining explanation far enough to establish that it supplies the work the reader was commissioned to do, including any choice left to that reader. A short direct answer can complete a short commission. Use conformance material to verify that guidance. Do not let it replace the guidance.
+**Cheap stop.** When the reader can recover the situation, first useful operation, payoff, boundary and assurance condition, the opening may be complete. Follow the explanation through the work the reader came to do. Where the task entrusts a choice to the reader, can they find how to make it even if the opening gave the answer? A short direct answer can complete a short commission. Use conformance material to verify that guidance. Do not let it replace the guidance.
 
 **FPF-governed wording extension.** Add heavier assurance, conformance, SoTA, or relation material only when it changes correctness or use: it repairs a false claim, stabilizes the primary `EntityOfConcern`, supplies a missing concrete contribution, grounds a practical payoff, or states an action-changing boundary.
 
@@ -115,7 +115,7 @@ A Part E pattern may govern FPF authoring, review, evaluation, entry, or publica
 
 Keep their objects and evidence distinct even when an applicable flow relation connects drafting, review, publication, use, and later refresh. A publication may guide or constrain later Work. Assert the actual Work and its evidence only through the patterns that admit those claims.
 
-**Maturity rule.** Section completeness is not pattern maturity. A pattern matures when its `Problem frame`, `Solution`, worked cases, boundaries, source/SoTA use, relations, consequences, and conformance checks all point to the same usable action guidance for the declared reader and use.
+**Maturity rule.** Section completeness is not pattern maturity. A pattern matures when its `Problem frame`, `Solution`, `Archetypal Grounding`, boundaries, source/SoTA use, relations, consequences, and conformance checks all point to the same usable action guidance for the declared reader and use.
 
 If the reader still needs the DRR, source notes, campaign handoff, or author memory to know what to do, the pattern is not mature for that use.
 

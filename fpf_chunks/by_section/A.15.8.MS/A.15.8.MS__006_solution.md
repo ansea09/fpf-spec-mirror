@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:4 — Solution"
-line_start: 34940
-line_end: 35017
+line_start: 34887
+line_end: 34964
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -53,7 +53,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
 
    When comparison is needed, a small reversible case may use an ordinary comparison row if yes/no coverage and burden make the order clear. When comparison is multi-criteria, partial, evidence-gated, or otherwise non-trivial, use `A.19.CPM` and, when selection is required, `A.19.SelectorMechanism`; preserve incomparability, `degrade`, `abstain`, and a selected set.
 
-   Claim one smallest sufficient route only when it covers every mandatory criterion, violates no stop, and the declared comparison and selection basis supports a singleton. If that comparative claim remains unsupported, retain the alternatives and missing priority or evidence, or split the arrangement by a stated task, user, confidentiality, authority, or maintenance boundary.
+   **Is it smallest?** State how to compare size and which configurations are eligible. A smallest sufficient arrangement is no larger than any other eligible sufficient one. A matching lower bound proves this. Several arrangements can tie. Under a partial order, ruling out smaller ones establishes only minimality if an incomparable one remains. Preserve open comparisons or split by task, user, confidentiality, authority or maintenance boundary.
 7. **Configure the arrangement selected for use or testing.** Configure the functions and conditions needed by the declared tasks: retrieval and selection aids, status and provenance cues, tailoring rules, tool or automation behavior, provider and decision boundaries, feedback receiving use, and stops as applicable. Choosing a candidate for bounded testing is not an A.22 structure selection and does not erase other retained candidates.
 8. **Add a curated Method Base only when needed.** Identify the project or namespace, collection purpose, current entry-disposition rule, admitted entry kinds, return conditions, edition policy, and continuity. Apply the collection’s membership rule. If admission requires an act by a curator, establish that act, its authority and the resulting membership under the applicable predicate. A standing rule can authorize the curator directly. Establish an instituted grant, operation application or result binding when the governing declaration requires it. Publication in the designated collection can itself admit an entry when the rule gives it that effect. A record can also attest that the admission conditions were met. Finding a copy elsewhere establishes membership only if the collection rule or other evidence supports that inference.
 9. **Select an A.22 structure only when organization changes the action.** Establish its four identity discriminators for the named use: independently identified constituents, the selected obtaining relation occurrences, constraints as applied, and the selection-use frame. Apply A.22's tests to an unresolved required value and return its qualified result or gap; retain the proposal where that basis does not support a selected-structure claim.
@@ -69,7 +69,7 @@ For missing tasks, comparison grounds or task evidence return `missing-task-set`
     **What can the next user change?** If a rejected option might become eligible, recover what ruled it out. Change that condition. Can the successor obtain or generate the option, check it under the revised conditions and use the result before the deadline? Try without the retiring supplier. If the successor must continue development, can they revise how options are generated and checked, then test both changes together? A saved rejection can explain the old choice even when the successor lacks a generator, permission to change a check or access to a required trial.
 
     For separate or combined disruptions use A.15.8. For example, two editing teams each have a local adviser and can each need a separate consultation for the same half-hour. The one qualified, authorized standby adviser is free then and learns of a call in time. Either local absence alone is covered. If both advisers can be absent and both teams call, the standby owes an hour in half an hour. That bound settles the question even if both separate trials passed. Use records or a trial where needed. Admit distinct test Work when you claim it occurred.
-12. **Repair, recompare, and rerun only the affected position.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Rerun the same criterion. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.
+12. **Repair, recompare, and recheck the affected uses.** Change the material, System, relation, constraint, access condition, assignment, permission, authority, capability input, edition fact, provider boundary, feedback path, or user step that defeated a criterion. Preserve unaffected collection, proposal, candidate, and task facts. Recheck each affected use against its own criteria, including uses of shared support. If the bounded task set, candidate universe, criteria, scope, evidence status, or window changes, make a new comparison or selection use rather than reusing the prior minimum.
 13. **Return the bounded result and any needed continuation.** Report the applicable per-task evidence status, supported configuration, retained candidate set, split boundary, failed task, changed position, rerun result, or named missing premise. When a receiving use needs a continuation, state what the result supports—for example, a representative Method trial, a description or representation correction, a collection or user-task repair, or later capability development. Reopen only the affected task, configuration comparison, or result.
 
 #### A.15.8.MS:4.2 - Record the Result
@@ -89,12 +89,12 @@ Use the following positions when they are needed to compare configurations or re
 | optional structure | The four A.22 identity discriminators and the judgement they support for the named use, or a proposal with any required unresolved value qualified under A.22. Add the selection-performance basis only for a claimed dated selection Work. |
 | observations and needed tests | Coverage of the materially different mandatory tasks and decision-changing conditions, using rules, bounds, existing observations or needed new probes as the claim requires. A new probe has pass and failure criteria and conditions selected before performance; earlier observations are assessed against the current criteria at their actual coverage. When a configuration or recovery question remains, use A.15.8 to design for the required support or assess the Work or WorkPlan at issue. |
 | observed performance | The user action, direct System interaction, observation, task result, evidence status and gap. Each claimed dated Work has its own A.13 and independent A.15.1 basis; add F.6 only for needed assignment-bound attribution. |
-| repair and rerun | Failed criterion, smallest changed position, preserved facts, rerun result, and any new comparison required by a changed task set or basis. |
+| repair and rerun | Failed criterion, change made, preserved facts, results for affected uses, and any new comparison required by a changed task set or basis. |
 | return | The supported configuration, retained candidates, split boundary, bounded task result, defect or missing priority/test, with material limits and any next use or reconsideration condition needed by the receiver. |
 
 #### A.15.8.MS:4.3 - What Changes in Practice
 
 Teams stop measuring progress by uploaded files, platform features, or one locally successful task. They can show which named uses a configuration covers, which are untested or incompatible, why one route is supported or several remain, and which edition, relation, condition, permission, authority, capability input, or Work result must change.
 
-The same discipline makes automation safer. A user System or provider may be human or non-human and may retrieve, compare, or propose; performed Work, consumed output, permission, authority, capability, evidence status, and result remain visible and separately testable.
+The same discipline can reveal risks in automation. A user System or provider may be human or non-human and may retrieve, compare, or propose; performed Work, consumed output, permission, authority, capability, evidence status, and result remain visible and separately testable.
 

@@ -6,12 +6,12 @@ section_id: "C.30.AD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:4 — Solution"
-line_start: 77377
-line_end: 77617
+line_start: 77227
+line_end: 77467
 dependencies:
   - "A.1"
   - "A.10"
@@ -134,8 +134,8 @@ Minimum conformance for a retained `ArchitectureDescriptionUseAccount`:
 - the account resolves to one architecture-description episteme and exposes its exact ClaimGraph, one EntityOfConcern, and effective `ReferenceScheme`;
 - actual architecture-relation references identify independently obtaining `ArchitectureRelation` occurrences; required, desired, expected, candidate, unresolved, or negative architecture content stays claim content;
 - `selectedStructureRefs` names the architecture-relevant structures being described, and `structureKindRefs` classifies those selected structures;
-- any cited `ArchitectureStructuralView` is the same description episteme admitted as `U.View` only by a separately obtaining E.17.0 conformance relation to one viewpoint episteme;
-- cross-view composition uses explicit description-set use claims, correspondence claims, or independently obtaining relations; source use names source-to-use paths; a source-return condition appears only when stronger use requires return to a named source or exact defining or constraining ClaimGraph;
+- an `ArchitectureStructuralView` is a `U.View` by E.17.0 conformance to one viewpoint. The description itself can qualify only if the selected structure is its one EntityOfConcern. Connect a distinct view through a supported correspondence or description-set use (C.30.ASV).
+- before combining views establish the correspondence (§4.3). Identify any description-set use claim, correspondence claim or independently obtaining relation relied on. For source use name the source-to-use paths. State when to return if stronger reliance requires the named source or exact defining or constraining ClaimGraph.
 - representation and publication fields identify their own objects and occurrences; they do not establish the description, architecture, selected structure, view membership, empirical grounding, or truth;
 - `admissibleUse` states what the description supports. Include `nonAdmissibleUse?` when a supported limit changes the receiving use.
 
@@ -233,7 +233,7 @@ C.2.1 constitution:
 
 #### C.30.AD:4.4 - Freshness and currentness boundary
 
-Use a freshness claim only when the architecture description's admissible use depends on source edition, structure edition, model version, deployment state, or an external condition. Keep this bounded claim distinct from any publication-currentness relation:
+Use a freshness claim only when the architecture description's admissible use depends on source edition, structure edition, model version, deployment state, or an external condition. Compare the configuration and sources at the time in question with what the use requires. Revise affected claims and correspondences or narrow reliance. Keep this bounded claim distinct from any publication-currentness relation:
 
 ```text
 ArchitectureDescriptionFreshnessClaim content:
@@ -280,7 +280,7 @@ ArchitectureDescriptionSpecificationUseAccount@Project:
 
 ```
 
-This account describes how an existing description or publication is used as a specification. Its claim-bearing content can constitute an episteme under C.2.1; the record form alone establishes neither that identity nor the described use. `claimPatternRefs` cites patterns that define or constrain separate claims. When project locality matters, name the composite `U.Work` and the obtaining project-use relation under its defining pattern. If that relation is needed but undefined, return `missing-governor`; otherwise omit the project fields. Claimed Methods, MethodDescriptions and performed Work retain their own admission grounds.
+This account describes how an existing description or publication is used as a specification. Its claim-bearing content can constitute an episteme under C.2.1; the record form alone establishes neither that identity nor the described use. `claimPatternRefs` cites patterns that define or constrain separate claims. Apply §0 to project locality, including when the definition or the grounds for the particular use are missing. Claimed Methods, MethodDescriptions and performed Work retain their own admission grounds.
 
 If specification use is also claimed to be a pattern-use recommendation, work-entry readiness, evidence, assurance, gate passage, performed work, work authorization, decision, causal use, or release authorization, use the pattern that defines or tests that other claim. C.30.AD governs only the description-use boundary.
 

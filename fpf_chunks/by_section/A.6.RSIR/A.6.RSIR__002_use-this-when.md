@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__002_use-this-when.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:0 — Use This When"
-line_start: 24009
-line_end: 24028
+line_start: 23975
+line_end: 23994
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,7 +67,7 @@ RSIR recovers the object, direct relation and participant meaning, actual partic
 
 The intended reader is an FPF practitioner, author or reviewer repairing an engineering phrase so that its next user can recover the object, rule and action it concerns.
 
-**First useful move.** Recover the project concern first, then recover the EntityOfConcern or claim kind. As soon as the applicable definition, constraint, or test is clear, apply that rule and stop the RSIR repair. Keep a reduced-use source label only when no governed value is being asserted.
+**First useful move.** What does the project need to decide? Identify what would make each necessary claim true. Where readings call for different tests, separate them and apply the relevant rule to each. A label can remain shorthand where no governed value is asserted.
 
 **What goes wrong if missed.** The same word is used for differently defined objects without saying which claim is meant. For example, `interface` may denote an API description, reusable signature, functional port, compatibility claim, or module-boundary relation. Bare *role* may point to a system-role kind, one assignment, direct-relation participation, a declaration-local `SlotKind`, a representation position, use of an episteme, another object, or ordinary wording. A later reader then cannot recover which relation obtains, which participant is meant, which declaration is current, whether an operation application binds an actual value, or which representation correspondence is intended.
 

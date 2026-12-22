@@ -6,12 +6,12 @@ section_id: "C.40.JF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:4 — Solution"
-line_start: 96974
-line_end: 97042
+line_start: 96756
+line_end: 96824
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -71,7 +71,7 @@ Write the result at the smallest affected scope.
 
 | What the qualification establishes | Useful return |
 | --- | --- |
-| A compatible route or an applicable existence argument supports the transitions and their joint limits for this subject, configuration, use, and horizon | State bounded reachability, the supporting conditions, residual uncertainty, and the event that would reopen it. |
+| A compatible route or an applicable existence argument supports the transitions and their joint limits for this subject, configuration, use, and horizon | State the reach and conditions. For a guarantee show how one rule works on timely information (§4.1, C.40.OP §4.4.1). Retain uncertainty and the reason to reopen. |
 | A material premise is missing but the candidate is specified well enough to qualify | Retain a conditional opportunity; name the claim withheld, supplying practice, and result that could support or defeat it. |
 | A qualified constraint defeats the proposed transition or combination | Reject that route for the stated use, or construct a revised candidate; retain independently supported alternatives. |
 | The starting condition, finite change, or jointly necessary conditions are too unclear to test | Return an unresolved candidate and the missing description or evidence, without asserting reachability or impossibility. |

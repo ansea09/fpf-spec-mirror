@@ -6,12 +6,12 @@ section_id: "A.15.4:3.1"
 section_title: "Archetypal Grounding - Worked Dashboard And Approval Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__006_archetypal-grounding-worked-dashboard-and-approval-examples.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3.1 — Archetypal Grounding - Worked Dashboard And Approval Examples"
-line_start: 33307
-line_end: 33388
+line_start: 33284
+line_end: 33335
 dependencies:
   - "A.10"
   - "A.13"
@@ -58,7 +58,7 @@ keywords:
 
 At 09:20 UTC on 2026-05-08, a green tile for `Release-2026.05.08-prod` points to an unavailable gate decision. The immediate question is whether the release gate passed; the engineer uses the tile for source finding and withholds that claim. The source now yields `GateDecision-May08-prod`: `pass` for that release in production during 09:00–10:00 UTC, under the applicable GateProfile, with its required evidence and currentness basis. Matching the release, environment and window supports gate-passage reliance. It establishes neither deployment nor any separate permission or readiness prerequisite. A later superseding `block` decision reopens this reliance and the decisions depending on it. The repair exposes the decision reference, scope and window on the tile, so the next receiver can follow that decision directly.
 
-Use the §3.5 rows to check the recovered decision for this release. Resolve the current A.21 result directly or via `DecisionLogRef`. Match the profile version and check the required replay or freshness pins. Under A.10 check the dashboard query, publication-carrier integrity, evidence references, time, window, freshness field and revocation relation or record in the verifier's and user's contexts. Could a stale display or copied status explain the tile?
+Use the §3.5 rows to check the recovered decision for this release. Resolve the current A.21 result directly or via `DecisionLogRef`. Match the profile version and check the required replay or freshness pins. If relying on the tile, also use A.10 to check the dashboard query, publication-carrier integrity, evidence references, time, window, freshness field and revocation relation or record in the verifier's and user's contexts. Could a stale display or copied status explain the tile?
 
 What else must the engineer answer? For flow constraint validity recover the A.20 result and its `witnessOrReason`. For a separate assurance claim use B.3 with the target, evidence, limits and reopening condition. For readiness use A.15.5. For deployment use the performed Work row and, if the assignment matters, F.6. The tile's color alone establishes none of these claims. Approval, permission, compliance and rollback success each need their own grounds.
 
@@ -70,22 +70,7 @@ Credential-status and system-role-assignment-state green-tile case:
 
 For a register-backed credential or assignment-state response, identify the entry episteme and its publication separately from the status assertion or `SystemRoleAssignmentStateRelation`. Apply the named register rule to determine which claim the entry supports, with the issuer/holder binding, relying situation, freshness and window it requires. Recover authorized entry-producing Work only when that rule or the current claim consumes it. Test the direct status relation or finding and its evidence under the selected §3 rule. A response's presence alone supplies no further Work, gate, permission or evaluation result.
 
-Situation viewpoint prompts:
-
-| Viewpoint or repair concern | Prompt |
-| --- | --- |
-| Acting practitioner | What can I safely do next without turning the encountered episteme or episteme publication into unsupported work or reliance justification? |
-| Release engineer | Which gate decision is current, and does this question also require a separately established deployment Work or other prerequisite? |
-| Source, gate, evidence, or assignment-record contact | Which source-currentness value, assignment-state relation or assertion, credential-status value, decision ref, or evidence relation needs exposure? Which direct source, publication, register, communication, access, or contact fact supports that request? For an allocation or duty to repair, apply §3.4 to its distinct predicate and case facts. |
-| Audit or peer-review viewpoint | Which prerequisite, object, and test in the §3 lookup must be recoverable? If permission or authority is current, which rows or direct governing rules answer the independently required claims? |
-| Boundary claimant | Is the operative claim clear? If wording still hides its predicate or governed value after F.19, use A.6 or A.6.B to recover it. |
-| Manager | Is repeated ambiguity prerequisite-lookup or source-relation repair work rather than another manual check for the acting practitioner? |
-| LLM user or tool user | Which required claim or result does the explanation help recover, and what basis does the proposed use require? Use A.10 when that evidence/provenance account must remain replayable. |
-| Security or compliance source contact | Which revocation relation, currentness relation, proof, credential-status record, system-role-assignment-state assertion, source-relation order, or supersession relation needs exposure, and which direct source, register, communication, access, or contact fact supports asking for it? For a repair allocation or duty, use §3.4 to recover that claim's rule and grounds and distinguish missing information from a failed test. |
-| Model or data documentation steward | Which intended use, evaluation condition, version, window, limitation, and evidence relation bound the model or data documentation? |
-| Assurance viewpoint | Which named claim has a `B.3` assurance claim, with what assurance tuple, evidence relation, limitations, and reopen condition? |
-
-Use the prerequisite lookup in §3.5 once the direct question is clear; return to A.15.4 only if an appearance still hides that question or its basis.
+**Who can settle the question?** The acting practitioner and the reviewer can go straight to the [prerequisite they need](https://fpf.tools/A.15.4:3.5). A release engineer might need both the gate decision and proof of deployment. The contact who can expose a decision, register entry, revocation, assignment state or evidence need not have any duty to repair it (§3.4). If several users have to reconstruct the same connection, a manager can have it exposed at the source (§3.5).
 
 For a state label intended to guide action, expose the source reference and the scope, time and currentness needed by that action. For example: `Gate decision: pass; GateDecisionRef; release; environment; window`. Add a denied overread only when it is locally plausible and changes the use; F.19 governs that wording decision.
 
@@ -109,28 +94,13 @@ Contestability and redress relation: when an authority-looking case affects assi
 
 A claim that a System has a duty to conduct later review or repair needs that duty's bearer, predicate and instituting basis; allocation and permission remain separate claims under §3.4. An unresolved duty limits that assertion, while a challenge can continue under its own established conditions.
 
-Lintable overread cues:
+**Which words or displays invite a wrong inference?** Read the full claim first (F.19). A search can locate these cues. Use §3.5 to test the claim the decision actually needs.
 
-| Lint signal | Required relation or result named by value |
+| Cue | What could still change the decision? |
 | --- | --- |
-| Ambiguous `approved`, `authorized`, `allowed`, `recommended` or `guaranteed` wording | First read the full claim under F.19. If its governed meaning remains unclear, use A.6/A.6.B; route a permission or authority question through the branch above. A word alone selects no object. |
-| Dashboard tile, credential-status color, system-role-assignment-state color, or release tile used as release evidence or gate passage | For a gate-passage claim, recover the A.21 `GateDecisionResult`; for another release claim, recover the result under its own governing pattern. Use A.10 when the needed evidence/currentness account must remain replayable. A displayed assignment-state label may express an assertion; evaluate that assertion's state claim under A.2.5. |
-| Register screenshot or entry used as status, permission, assignment or gate evidence | Recover the entry and publication, applicable register rule, direct object or finding, and required evidence/currentness. Identify any entry-producing, exercised or evaluation Work only when the rule or occurrence claim requires it, then apply A.13/A.15.1 and conditional F.6. A register entry may support the rule's exact claim; its presence alone establishes neither actual exercise nor non-violation. |
-| Generated explanation uses `authorized`, `approved`, or similar wording | Recover the claim and its governing rule. Use E.17.EFP when explanation-class ambiguity changes the use, and A.10 when a replayable evidence/provenance account is needed. For each required permission or authority claim, apply the matching row above or its direct governing rule. |
-| Model card, datasheet, label, or note cited as readiness, safety, compliance, or release confidence | Recover the direct readiness, safety, compliance, or release claim and its criterion, intended-use match, evidence, and limits. Use A.15.5 for work-entry readiness, A.21 for a gate decision, and B.3 only for an independently current named assurance claim. |
-| Provenance or attestation label cited as truth, safety, release, permission, or authority | Require the bounded `A.10` provenance/process-trace claim plus the applicable pattern and test for the relied-on truth, safety, release, permission, or authority claim. For the last two, use the single branch above; the label is not its result. |
-| Evidence, assurance, gate, or work-occurrence words without the relation or result that carries that claim or effect | Recover the independently established support relation through A.10, the separately named B.3 assurance claim, A.21 gate decision, or A.15.1 work-occurrence account as required by the attempted use. |
-
-Stress cases for practice:
-
-| Case | Expected A.15.4 disposition |
-| --- | --- |
-| Green release dashboard tile with no `GateDecisionRef`. | Source-finding only; recover the `A.21` `GateDecisionResult`, directly or through a decision log that cites it, plus `A.10` evidence before gate-passage reliance. |
-| Copied approval from last month. | Treat the copy as a source-finding cue. Recover each permission or authority claim consumed by the intended use under the matching row above or its direct governing rule, with the currentness and evidence basis it requires. |
-| Register-backed credential badge screenshot after revocation. | Recover the entry, publication, status rule, direct status and required evidence/currentness/revocation basis. Add entry-producing Work only when the rule consumes it. A valid revocation blocks reliance even while the old entry remains visible. |
-| Register entry says `grant exercised; no violation`, but matching actual Work is unavailable. | Keep those claims unresolved. Recover the acted-on Work under A.13/A.15.1, the exercise predicate and the sufficiently complete current checked frame. A separate evaluation Work is needed only when that occurrence is claimed; it then needs its own basis. Add F.6 only for consumed attribution. Entry presence establishes neither result. |
-| Generated explanation says `authorized by policy`. | Recover the claim and its governing rule. Use E.17.EFP when explanation-class ambiguity changes the use, and A.10 when a replayable evidence/provenance account is needed. For each required permission or authority claim, apply the matching row above or its direct governing rule. |
-| Boundary wording says `guaranteed approved for production`. | Split the sentence through `A.6` or `A.6.B`; use `A.6.C` for agreement-like or promise-bearing content and the single permission/authority branch above only for the permission or authority claim that remains. |
-| Dashboard says green while decision log says blocked. | Treat as conflicting source relations; name source-relation order, the decision or rule establishing that order, freshness policy, and supersession rule before the work claim or reliance claim is used. |
-| CRISPR lab dashboard says the guide edit is ready. | Treat the dashboard as orientation or source-finding until the protocol publication or protocol record, approval record or gate record, exact direct system-role-assignment occurrence when assignment identity matters, evidence relation, current lab context record, and `U.WorkPlan` for the intended edit are recoverable. Recover capability, authority, responsibility, permission, and Work attribution separately when current. If the question is full-kit or work-entry readiness for the intended edit, use `A.15.5`; the readiness tile still does not create biological-intervention authorization, deontic permission, safety, or performed Work. |
+| “Guaranteed”, “approved”, “allowed”, “recommended” or “authorised by policy”, even in a generated explanation | Resolve any remaining ambiguity under A.6 or A.6.B. Use A.6.C for an agreement or promise. Check any permission or authority separately. If the kind of explanation matters use E.17.EFP. |
+| The tile is green but the decision log says `block` | Establish which source governs, its freshness and the supersession rule. Without the A.21 result and its A.10 support, withhold the gate-passage claim. |
+| Last month’s approval, an old badge or a register screenshot | A valid revocation may have taken effect while the old entry remains visible. Check the approval’s current effect and scope at its source (§3.5). For a badge or register entry apply the status and revocation rules. |
+| “Grant exercised, no violation” with no recoverable performance | Keep both claims open. The exercise test and the check against a sufficiently complete, current frame need the actual Work. An evaluation occurrence needs its own grounds when claimed. Use F.6 for attribution under an assignment. |
+| Provenance or attestation label, model card, datasheet or readiness display | Match intended use, version, evaluation conditions, window, limits and evidence. A.10 can establish the provenance account. Test the claim about truth, readiness (A.15.5), safety, compliance, release or permission separately. For assurance use B.3. See §3.2 for several simultaneous prerequisites. |
 

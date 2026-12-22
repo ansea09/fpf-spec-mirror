@@ -6,12 +6,12 @@ section_id: "E.17.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:4 — Solution"
-line_start: 118612
-line_end: 119025
+line_start: 118369
+line_end: 118782
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -56,7 +56,7 @@ Recover a diagram element or graph node under the chosen representation and its 
 
 P has one C.2.1 EntityOfConcern. In the ordinary self-contained branch it is the exact independently admitted durable or local target kind whose membership criterion P uses. For a local kind, recover which candidates it can classify, what intended members must satisfy, what separates relevant non-members, and when a changed declaration still describes the same kind. A practice or source boundary helps find and compare that membership rule; it does not decide kind identity.
 
-Only when separately versioned convention components and their organization change a named reuse, comparison, or maintenance action is P instead about the selected `S_viewpoint : U.Structure`. Neither branch introduces a new public kind or organization record.
+In a new viewpoint use the selected `S_viewpoint : U.Structure` as subject only under §4.6.2. Neither branch introduces a new public kind or organization record.
 
 **Existing-P route.** Resolve one current `U.ViewpointRef` to P and inspect P's fixed target criterion, admitted kinds, concern coverage, semantic-form, completeness, consistency, and omission rules. Do not reconstruct P's constituent collection or authoring history merely to use the already admitted edition.
 
@@ -65,7 +65,7 @@ Only when separately versioned convention components and their organization chan
 1. Identify the candidate episteme E under C.2.1.
 2. Resolve the existing viewpoint edition P and its fixed rules.
 3. Apply the five-condition test in §4.4 to fixed `<E,P>`.
-4. State exactly one readable result: positive, negative with the failed fixed rule, or unresolved with the missing identity or interpretation.
+4. If either identity is missing, say which. For an identified pair, report conformance, the failed rule or what still prevents a verdict.
 5. Stop unless a named receiving use triggers exact occurrence designation, warrant, new-viewpoint authoring, evaluation, selection, construction history, multi-view organization, or publication detail.
 
 #### E.17.0:4.4 - Test the direct conformance relation and state the result
@@ -89,11 +89,11 @@ T is recovered from E, not guessed from a use qualifier, topic, P, label, refere
 
 Changing P's target criterion, admitted target kind or cited membership rule, any exact `KindSignature` edition or `U.ContextSlice` named as a separate test input, admitted-kind claims, or conformance rules changes P.
 
-State the result immediately after the five tests:
+First establish the identities of E and P. Report one result:
 
 - **positive:** all five conditions hold, so the pair-determined positive relation occurrence obtains and the same E is a `U.View` relative to P;
-- **negative:** at least one evaluable fixed condition fails; name that condition, do not mint a negative relation occurrence, and do not claim `U.View` membership through P;
-- **unresolved:** missing or ambiguous E identity, P identity, kind criterion, local sense, or interpretation prevents evaluation; name that missing condition and claim neither positive nor negative conformance.
+- **negative:** for that pair one established failure suffices even if another test remains open; name that condition, do not mint a negative relation occurrence, and do not claim `U.View` membership through P;
+- **unresolved:** the pair is unclear, or no failure is established and a required test cannot be settled. Identify the missing identity, kind criterion, local sense, interpretation or evidence.
 
 **Ordinary stopping rule.** Stop with that readable result when the next work needs neither an exact occurrence designator nor warrant. Add an occurrence designator, assertion episteme, evaluation episteme or local result value, evidence path, work record, or decision-use episteme only for the named receiving need. A readable assertion is distinct from occurrence identity.
 
@@ -155,7 +155,7 @@ If E's claim content, EntityOfConcern, or effective scheme changes, C.2.1 identi
 
 #### E.17.0:4.6 - Author or revise a reusable viewpoint only when existing P cannot serve
 
-New-viewpoint authoring has two branches. Use one self-contained viewpoint episteme P by default. Open the convention-structure branch only when separately versioned convention components and their organization change reuse, comparison, maintenance, or another named action independently of P's fixed conformance claims.
+When authoring, use one self-contained viewpoint episteme P by default. Use the test in §4.6.2 for a convention structure. Continue to use an adequate existing P without reissuing it.
 
 **Two viewpoint-authoring tasks.**
 
@@ -212,7 +212,7 @@ For this branch:
 
 In this branch, changed P claim content, S, or effective scheme identifies another P edition. S is not `U.Viewpoint`; P is the claim-bearing individual. No viewpoint record, wrapper, organization object, context entity, bundle position, package ID, publication grouping, or parent `U.Signature` grants membership.
 
-When the action-changing trigger disappears, use or author self-contained P rather than preserving C/Q/S as ceremonial structure.
+Reuse an adequate admitted P even after the need to manage C/Q/S separately ends. If authoring anew, use the self-contained form unless that need arises again.
 
 ##### E.17.0:4.6.3 - Keep explicit evaluation values optional
 
@@ -223,7 +223,7 @@ The fixed `E17ViewpointSemanticsSlice@FPFEdition` selects the exact FPF and E.17
 | `KS.ViewpointConformanceValue.E17`, carrying `KindSignature(ViewpointConformanceValue@E17)` | the two values designated `conforms` and `doesNotConform` | an actual conformance evaluation, on its own or within other Work, supplies this value and a named A.21 gate or C.11 comparison/selection decision consumes it |
 | `KS.ViewpointOrganizationSatisfactionValue.E17`, carrying `KindSignature(ViewpointOrganizationSatisfactionValue@E17)` | the two values designated `satisfiesOrganization` and `doesNotSatisfyOrganization` | an actual candidate-structure evaluation, on its own or within other Work, supplies this value and a named C.11 comparison or selection decision consumes it |
 
-The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. The kinds have no `SubkindOf`, and definedness fails closed. Incomplete evidence or interpretation leaves the optional evaluation unsupported or undefined; it supplies neither a negative result nor a third `unknown` member.
+The four values remain distinct from their designators. Each KindSignature declaration states its admitted value domain and exact-equality predicate with a fixed interpretation under C.2.3. That predicate determines membership. The kinds have no `SubkindOf`, and definedness fails closed. When the available evidence settles neither result, leave the optional evaluation unsupported or undefined. There is no third `unknown` member.
 
 Omit both local values from P, direct relation obtaining, and—when the structured branch is active—Q_org and structure identity unless the named consumer needs one. Without such a consumer, state the direct conformance judgment or the structured branch's Q_org constraint judgment.
 
@@ -335,7 +335,7 @@ Designation, citation, graph location, co-membership, scheme compatibility, vers
 
 ##### E.17.0:4.7.3 - Keep empirical and formal evaluation local
 
-For an empirical conclusion, establish which observations, test conditions and interpretation support the dependency claim. An applicable earlier result may answer the question. A request for a fresh replay still calls for that performance. When reporting a test as performed, identify its actual Work and enacted Method. A service may perform the whole test, or several Systems may contribute to one test under a joint arrangement. If different tests support the conclusion, identify what each established and why their results together warrant it. The following is the single-performer case:
+For an empirical conclusion, establish which observations, test conditions and interpretation support the dependency claim. An applicable earlier result may answer the question. A request for a fresh replay still calls for that performance. When reporting a test as performed, identify its actual Work and enacted Method. The System providing a service may perform the whole test, or several Systems may contribute to one test under a joint arrangement. If different tests support the conclusion, identify what each established and why their results together warrant it. The following is the single-performer case:
 
 - `H_dependencyEvaluator : U.System` under A.1 as performer;
 - `RA_dependencyEvaluator : DependencyEvaluationWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with `H_dependencyEvaluator` in `HolderSystemSlot`, declaration-local assigned-kind domain `DependencyEvaluatorSystemRoleKindDomain`, and `DependencyEvaluatorSystemRole` as RA's assigned-kind value admitted by that domain; the value, assignment, holder System, and Work remain distinct, and neither the value nor assignment acts;

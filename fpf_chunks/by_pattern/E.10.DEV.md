@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.DEV.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
-line_start: 112545
-line_end: 112775
+line_start: 112299
+line_end: 112529
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -169,13 +169,13 @@ For the separate organization-change claim, identify the organization and the ch
 
 Source wording: `The population evolved as the archive improved.`
 
-Split the claims. Recover the population relations the claim relies on—for example, membership, generation or lineage, variation, selection or retention, environment, or distribution—and their evidence under the applicable domain account. Keep a sufficient supported population claim; return only a definition, relation or evidential premise still missing for the receiving use.
+Does “as” mean during the same interval or because the archive changed? The second reading also needs evidence of that influence. Recover the population relations the claim relies on—for example, membership, generation or lineage, variation, selection or retention, environment, or distribution—and their evidence under the applicable domain account. Keep a sufficient supported population claim; return only a definition, relation or evidential premise still missing for the receiving use.
 
 Archive or front improvement uses the relevant `C.17`–`C.19` contribution. Establish any additionally claimed reproduction or population relation under its own domain rules.
 
 #### E.10.DEV:5.5 - Model and plan postures
 
-For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. Preserve each claim's predicted or proposed posture. Any claim that actual development occurred needs the applicable direct owner's evidence.
+For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. For “rapid”, specify the change, interval and comparison in each account. Any claim that actual development occurred needs the applicable direct owner's evidence.
 
 #### E.10.DEV:5.6 - Development trajectory
 

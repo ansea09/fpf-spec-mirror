@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 51815
-line_end: 51896
+line_start: 51753
+line_end: 51834
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -80,7 +80,7 @@ When the question is causal and the proposed mechanisms need to be expressed as 
 
 Who supplied the model? Follow a consequential relation back through the calculation. Which participants did you select, which did the tool already group together, and whose rule linked them? Recover where the rule was chosen, built into the tool and actually used. Who can now change it? When adapting another model by analogy, check the correspondence again after changing the relation.
 
-Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. If two classes of formal objects permit different extensions, their counts must remain distinguishable until the extension is performed.
+Keep coupled choices compatible. If liquid leaving a closed vessel increases the space occupied by trapped gas, a pressure calculation must use that changed space. Keep extension classes separate when pooling them would change the requested count, the next update or the choices to offer.
 
 Use an expression that lets you carry out the next inference: an annotated sketch, a table of permitted operations, equations or a computational construction. When a physical surrogate is used as the model, establish which results of observing or testing its material behavior can inform the original situation. C.29 helps construct and use a mathematical representation, including when no mathematical object has been selected. A.6.3.RT helps when the expression prevents the operation.
 

@@ -6,12 +6,12 @@ section_id: "B.1.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:4 — Solution"
-line_start: 45234
-line_end: 45430
+line_start: 45188
+line_end: 45384
 dependencies:
   - "A.1"
   - "A.15"
@@ -138,7 +138,7 @@ Then use A.6.RCD. Reuse an existing direct predicate when one already governs th
 
 Keep definition, signature, kind, and edition distinct. A predicate-definition episteme may independently satisfy ordinary A.6.0 `U.Signature` membership. It is not a `RelationSignature`; that specialization opens only for an admitted relation kind.
 
-Changed predicate-definition or signature content identifies another episteme under C.2.1. Treat and connect the two epistemes as editions through `EpistemeEditionRelation` only when C.2.1's historical-continuation test passes: source use and the continuation rule identify which claim, EntityOfConcern, and scheme features must be preserved or may deliberately change, and the facts satisfy that rule. Revision or supersession Work, Method, provenance, and change facts are evidence for this test; no label establishes continuity. Otherwise the later episteme is a non-continuing replacement.
+Changed predicate-definition or signature content identifies another episteme under C.2.1. Treat and connect the two epistemes as editions through `EpistemeEditionRelation` only when C.2.1's historical-continuation test passes: source use and the continuation rule identify which claim, EntityOfConcern, and scheme features must be preserved or may deliberately change, and the facts satisfy that rule. Revision or supersession Work, Method, provenance, and change facts are evidence for this test; no label establishes continuity. A failed continuity test makes the replacement non-continuing. Missing grounds leave continuity open.
 
 The changed content triggers review of dependent claims; it does not by itself prove another relation kind or relation occurrence. If a relation kind is independently admitted, its pattern or declaration defines applicability and occurrence identity, while case facts establish obtaining, continuation, or cessation where relevant.
 
@@ -192,7 +192,7 @@ An existing account can suffice. Check that it covers the described Method and e
 
 B.1.5 evaluates and grounds the composite-method qualification of a `U.Method` already identified under A.3.1. A separately constituted `U.MethodDescription` may state that composition claim. Neither object creates performed Work.
 
-One dated `U.Work` occurrence enacts one `U.Method` only when the A.15.1 method-enactment relation obtains. Recover each performer through A.13; A.15.1 then independently identifies the Work, time, containing System, and enacted Method.
+A dated `U.Work` occurrence can enact several Methods. Recover each performer through A.13. Establish the Work, time and containing System under A.15.1 and the `enactsMethod` relation for each Method claimed. For each, state the extent or performed part it covers.
 
 F.6 enters only when the Method-enactment account also consumes assignment-bound attribution through the same obtaining A.13 assignment; missing or failed F.6 alone leaves independently grounded Work and enactment intact. If the same finding invalidates a premise consumed by A.13 or A.15.1 admission, recheck that premise and its dependent conclusions while preserving independently grounded history and relations.
 
@@ -221,7 +221,7 @@ B.1.5 has three common use positions, but they are positions in use, not U-kinds
 - **Planning or description-side use.** To plan enactment, recover the Methods, `methodPartOf` facts, other whole-forming claims at their A.6.RCD dispositions, needed order and joins, interface boundary, invariants, and commitments for the whole. A resulting `U.WorkPlan` uses A.15.2 and may cite the MethodDescription edition on which it relies. Identify dated planning Work under A.13 and A.15.1 only when that occurrence is asserted; planning and its product remain separate from Method identity.
 - **Performed-work use.** Apply §4.5 to the Work as a whole, including its performer, `enactsMethod` relation and any assignment attribution the claim uses. A.13 already requires a covering A.2.1 assignment.
 
-  Check capability fit or admission only when the work-entry decision consumes those claims; then check preconditions, order conformance, and exposed or forwarded interactions through their subject patterns. State resource use, evidence, and results only through their obtaining relations. None becomes part of the method.
+  For entry, check capability fit and admission as required. To assess how the work was performed, check the relevant preconditions, order and exposed or forwarded interactions under their own rules. Ground resource use, evidence and results separately. None becomes a method part.
 - **Assurance use.** Identify cutset submethods, fragile typed joins, adapter points, mapping congruence or CL-sensitive edges, and the envelope or scope in which the composite method is expected to hold. B.3 and related assurance patterns evaluate those hooks; B.1.5 only makes them visible.
 
 Useful invariants remain:

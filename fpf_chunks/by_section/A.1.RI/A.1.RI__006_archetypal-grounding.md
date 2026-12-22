@@ -6,12 +6,12 @@ section_id: "A.1.RI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:5 — Archetypal Grounding"
-line_start: 3425
-line_end: 3465
+line_start: 3410
+line_end: 3450
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -30,7 +30,7 @@ keywords:
 
 #### A.1.RI:5.1 - Associate two moving objects and retain an unresolved alternative
 
-Consider two persistent point objects with independent motion on one axis; their paths may cross. Each object is observed once at each end of a one-second interval. Positions are assumed known in one common frame. Initially A is at 0 cm and B at 10 cm. Later R is at 1 cm and S at 9 cm.
+Consider two persistent point objects with independent motion on one axis; their paths may cross. At each end of a one-second interval assume one distinct detection per object and no extras. Positions are assumed known in one common frame. Initially A is at 0 cm and B at 10 cm. Later R is at 1 cm and S at 9 cm.
 
 The motion account limits speed to 2 cm/s. Construct the complete associations:
 
@@ -43,7 +43,7 @@ Under these premises, R observes the continuing A and S the continuing B. A's di
 
 Now allow speed up to 10 cm/s. Both associations have admissible straight paths. The observations leave A's displacement as either +1 or +9 cm; choosing the shorter path adds a preference absent from the speed-bound premise.
 
-Suppose the next question is instead the mean position of these two objects. It was 5 cm and is still 5 cm under both associations. That calculation can proceed without another observation. If a following action must address A individually, look for a discriminator that matters to that action or use an explicitly permitted provisional association.
+Suppose the next question is instead the mean position of these two objects. It was 5 cm and is still 5 cm under both associations. That calculation can proceed without another observation. If a later action must address A, could an available service reach A under either association? Where the choice depends on identity, obtain a discriminator in time or use a provisional association only where the task permits the risk.
 
 If the motion premise changes again to a bound below 1 cm/s, neither complete association fits. Reconsider the bound or the observation account before asserting an identification.
 
@@ -55,7 +55,7 @@ The admissible pairs are A-R, B-R and B-S. B's nearest detection is R. Assigning
 
 Now increase the displacement limit to 3 cm. This admits A-S. Changing the proposed match for A from R to S frees R for B, so B-R can now occur in a complete association. Nothing about the distance from B to R has changed. If you had saved every former complete association, you would still have to recover whether B-R was individually possible.
 
-**Back to the Method.** When two lists each cover the same objects exactly once and all further restrictions concern individual pairs, you can use the reassignment argument in C.32.MWA.PP §4.7.1. Treat each earlier observation as a job and each later one as a slot. A successful reassignment shows that another identification fits. To establish what happened, you still need grounds to exclude the competing accounts. If objects interact or detections can be missed or repeated, include those conditions when reconstructing the alternatives.
+**Back to the Method.** When each list has one distinct detection per object in the same population and no extras and all further restrictions concern individual pairs, you can use the reassignment argument in C.32.MWA.PP §4.7.1. Treat each earlier observation as a job and each later one as a slot. A successful reassignment shows that another identification fits. To establish what happened, you still need grounds to exclude the competing accounts. If objects interact or detections can be missed or repeated, include those conditions when reconstructing the alternatives.
 
 #### A.1.RI:5.3 - Separate a process run from a reused number
 

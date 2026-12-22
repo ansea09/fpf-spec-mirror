@@ -6,12 +6,12 @@ section_id: "C.29.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:1 — Problem frame"
-line_start: 74511
-line_end: 74526
+line_start: 74374
+line_end: 74389
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

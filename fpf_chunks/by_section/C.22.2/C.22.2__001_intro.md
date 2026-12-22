@@ -6,12 +6,12 @@ section_id: "C.22.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__001_intro.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:intro — Intro"
-line_start: 68122
-line_end: 68145
+line_start: 68012
+line_end: 68035
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,11 +72,11 @@ keywords:
 
 A composite or component `U.Work` under A.15.6 may be referenced by a claim or receiving use; it neither constitutes the card nor identifies the Problem.
 
-**Claim-family, actuality, and solvability boundary.** A card may carry several claims only while their ClaimGraph has that one joint EntityOfConcern. An actual-problem assertion states affirmative or negative polarity for the exact `ProblematicForRelation` obtaining predicate. An affirmative assertion may designate an independently established occurrence only when both participants and its adverse episode are established under C.22.PFR; negative polarity creates, ends, erases, or reidentifies no occurrence.
+**Claim-family, actuality, and solvability boundary.** A card may carry several claims only while their ClaimGraph has that one joint EntityOfConcern. An actual-problem assertion states affirmative or negative polarity for the exact `ProblematicForRelation` obtaining predicate. Establish whether the relation obtained at the stated time (C.22.PFR §4.3). To identify the episode, establish the two participants and the continuity needed to distinguish the occurrence. Its end can still be open. Denial changes no occurrence.
 
 Judge support under the assertion's direct subject rule. A.2.4 governs a question about an episteme's evidence-use or status-use relation, A.10 supplies a replayable evidence, provenance or bounded-reliance account when needed, and B.3 applies only when a named assurance claim is made. G.11 separately governs assertion-edition currentness.
 
 Forecast, scenario, counterfactual, and anticipated-condition claims retain their assumptions, horizon, and direct governor and do not assert a current PFR.
 
-A method-availability or solvability claim concerns the admitted method set, evidence, constraints, and intended use; selecting a method changes that claim, not an independently obtaining PFR. Only non-adversity or cessation of the actual-condition or criterion-applicability participant can end its maximal continuous adverse episode; missing, stale, refuted, or absent evidence cannot.
+A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If the requirement is readiness to act, check whether obtaining the method itself restores readiness (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
 

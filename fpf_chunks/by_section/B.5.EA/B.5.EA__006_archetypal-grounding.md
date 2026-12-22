@@ -6,12 +6,12 @@ section_id: "B.5.EA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:5 — Archetypal Grounding"
-line_start: 49884
-line_end: 49925
+line_start: 49822
+line_end: 49863
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -57,7 +57,7 @@ The colleague asks which change in the work occurs at that point and can inspect
 
 #### B.5.EA:5.4 - A clearer help form misses the concern
 
-A reader objects to guidance that begins “when you notice a difficulty, ask for help”. The listener offers a more visible help form. The reader rejects this but cannot name a better method. The available exchange permits one test: would the proposed form change the situation of a worker who regards the result as ordinary and never seeks help? It would not.
+A reader objects to guidance that begins “when you notice a difficulty, ask for help”. The listener offers a more visible help form. The reader rejects this but cannot name a better method. Suppose the form makes help easier to reach without changing recognition. Would the proposed form change the situation of a worker who regards the result as ordinary and never seeks help? It would not. A form that prompts recognition needs a different appraisal.
 
 The listener preserves that difference and examines how the work could first become a question, using B.5.PI. If the reader can only point to the passage and cannot continue, the passage and unresolved concern can remain as an early cue in the existing conversation. A polished paraphrase does not close the concern, and a new explanation is not yet established merely because the first one failed.
 

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:5 — Archetypal Grounding"
-line_start: 21449
-line_end: 21554
+line_start: 21415
+line_end: 21520
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -62,7 +62,7 @@ Under the same convention, it permits A followed by B or C on its own. The lette
 
 Retain the first grouping when A is a common prerequisite. For example, if A establishes the coordinate reference used by either subsequent construction, the second grouping permits a construction without that reference. The repair changes grouping; it requires no new vocabulary or new domain Method.
 
-If the original work instead permits C independently, the second expression is appropriate. The source work determines that choice.
+Use the second grouping when A followed by B and C alone are the complete alternatives. If A followed by C must also remain possible, include that path too.
 
 #### A.6.3.RT.OE:5.3 - Coordinate a phrase with a recurring hand cycle
 

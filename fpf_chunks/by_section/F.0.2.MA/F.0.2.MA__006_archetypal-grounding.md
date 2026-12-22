@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:5 — Archetypal Grounding"
-line_start: 132039
-line_end: 132067
+line_start: 131765
+line_end: 131793
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -40,11 +40,11 @@ The engineer's allocation is:
 | Contribution | Allocation and practical reason |
 | --- | --- |
 | Recheck a relied-on claim against its prior basis | Reuse A.3.1.CC. The sources do not require another general coherence Method. |
-| Reuse the earlier review for a display-only change | Carry it as a conditional use of that result: the relied-on claims, question and qualification window must still match. H's shorthand does not erase L's limit. |
+| Reuse the earlier review after a change of display | Match the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
 | Shortening the warning | Retain W's rival accounts and the missing comparison. Do not create an admitted “shortcut Method” from one reported occurrence. |
 | Layout instructions for the handbook's publishing tool | Keep them in H. They do not belong in the reusable Method claim. |
 
-The first useful result is the conditional reuse answer. A description author can state the condition and the return to A.3.1.CC.
+A description author can now decide which findings carry over and what to recheck with A.3.1.CC. If the warning omits a necessary condition, check what the reader can still conclude and whether the warning now asserts more.
 
 #### F.0.2.MA:5.2 - A changed source does not erase a former result
 

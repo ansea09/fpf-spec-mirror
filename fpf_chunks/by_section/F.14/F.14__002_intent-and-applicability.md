@@ -6,12 +6,12 @@ section_id: "F.14:1"
 section_title: "Intent and applicability"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__002_intent-and-applicability.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:1 — Intent and applicability"
-line_start: 137107
-line_end: 137134
+line_start: 136833
+line_end: 136860
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -56,7 +56,7 @@ keywords:
 
 If no such value or relation is independently recoverable, keep the expression local or keep it with the exact assertion that recovers its subject or value; do not pass a value-less expression to F.8 or manufacture an object so that the name has something to denote.
 
-F.8 receives only an unresolved naming disposition for an already recovered value-or-relation and proposed-use pair, with its exact kind and direct pattern.
+For a single expression, F.8 uses this judgement on the recovered subject and proposed use. Settle any outstanding choice there.
 
 **Intent.** Keep system-role-facing, role-like, and status-like vocabularies small without losing real distinctions. F.14 reviews candidate expressions and name families. It defines no system-role kind, status, assignment, sense, card, row, Bridge, or publication. Use it to decide whether a simpler naming choice suffices.
 
@@ -68,7 +68,7 @@ F.8 receives only an unresolved naming disposition for an already recovered valu
 
 **What this buys.** A smaller vocabulary with stronger type separation and a way to stop early. Use no durable name, an existing designation, an alias, or a local expression whenever one suffices. Otherwise use the smallest justified durable naming object.
 
-**Not this pattern when.** Use F.8 to make the final naming disposition for one candidate expression only after its governed value or relation, exact kind, direct pattern, and proposed use have been recovered; F.14 supplies the preceding anti-explosion stop rather than a second decision record.
+**For one naming decision**, use F.8 with the recovered value or relation, kind, governing pattern and proposed use. Carry this sufficiency judgement into it. Revisit it if the need changes.
 
 Assignment claims go to A.2.1. For a claim about performed Work, identify its A.13 performer at the claimed scale and its dated occurrence under A.15.1. A specific contribution under an assignment requires an F.6 link for that contributor's Work and obtaining assignment. Status, evidence, authorization, publication, and other relation claims require exact predicates in their direct patterns.
 

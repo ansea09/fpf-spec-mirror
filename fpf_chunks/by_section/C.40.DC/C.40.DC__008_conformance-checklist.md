@@ -6,12 +6,12 @@ section_id: "C.40.DC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__008_conformance-checklist.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:7 — Conformance Checklist"
-line_start: 96868
-line_end: 96883
+line_start: 96650
+line_end: 96665
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -35,7 +35,7 @@ A conforming direction/support account:
 6. **MUST** preserve result, resource, affected-System/distributional, and protected coordinate families for finite comparison, with each coordinate's declared scale and polarity under a common comparison basis.
 7. **MUST** state transition burden, reversibility, and supported or conditional option effects; a later compared step must use its own starting configuration.
 8. **MUST** keep unknown support and ruled-out support different and return the missing owner-qualified result before asserting realizability or joint reachability.
-9. **MUST NOT** claim Pareto improvement when any coordinate in the complete set worsens or its necessary qualification is absent.
+9. **MUST** show that the change is at least as good on every required coordinate and better on at least one before claiming a Pareto improvement.
 10. **MUST** distinguish a direction or path from a recommendation, choice, programme, Guide, performed Work, or observed effect.
 11. **SHOULD** retain a baseline, smaller repair, or no-change alternative when it answers the inquiry, and stop when the next missing result belongs elsewhere.
 

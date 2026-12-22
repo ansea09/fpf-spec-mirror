@@ -6,12 +6,12 @@ section_id: "A.15.4:3"
 section_title: "Solution - Work-Relevant Appearance-Based Reliance Repair"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__005_solution-work-relevant-appearance-based-reliance-repair.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3 — Solution - Work-Relevant Appearance-Based Reliance Repair"
-line_start: 33169
-line_end: 33306
+line_start: 33146
+line_end: 33283
 dependencies:
   - "A.10"
   - "A.13"
@@ -59,7 +59,7 @@ keywords:
 #### A.15.4:3.3 - Core stress-case rule
 
 
-**Ordinary local note.** The opening sentence or six-line note can stop at the first missing prerequisite when its result is a bounded stop or source-finding continuation. A decision to proceed must still satisfy all prerequisites required for that use.
+**Ordinary local note.** The opening sentence or six-line note can stop at the first missing prerequisite for source finding or to withhold reliance on that route. Another sufficient basis can still warrant the action.
 
 Treat an irreversible use or one with external impact as high-impact. For several prerequisites, a high-impact use, audit, handoff, or later reliance, keep each prerequisite separately recoverable together with the allowed use, blocked overread, and recovery or stop condition. Use a sufficient note, accessible source account, or worksheet selected for comparison or inspection.
 
@@ -91,7 +91,7 @@ Name the record or relation that authorizes, forbids, records, or supports the r
 
 Name the attempted use, recover each required object and apply its governing predicate. Keep episteme, publication and display distinct when those differences affect access or reliance. Follow a record's reference and inspect the content needed for obtaining, applicability, currentness and evidence. Cite the defining ClaimGraph when its identity changes the use; an ordinary pattern citation is otherwise sufficient.
 
-**Positive repaired disposition.** After recovering every prerequisite consumed by the attempted use, confirm that each satisfies its own criterion, applicability, currentness and required evidence or source relation. Reuse unchanged applicable results. A permission/norm conflict retains its separate A.2.8.PER disposition: an unresolved or norm-selecting result blocks the affected use without cancelling an independently obtaining grant. State the next supported action; a failed prerequisite blocks only the use depending on it.
+**Positive repaired disposition.** Recover one complete basis the rule allows for this use. Confirm that its prerequisites hold together and each satisfies its own criterion, applicability, currentness and required evidence or source relation. Reuse unchanged applicable results. A permission/norm conflict retains its separate A.2.8.PER disposition: an unresolved or norm-selecting result blocks the affected use without cancelling an independently obtaining grant. State the next supported action; a failed prerequisite blocks only the use depending on it.
 
 Reliance dispositions after prerequisite recovery:
 
@@ -181,9 +181,9 @@ Quick dispositions:
 | Release dashboard tile | Rely on the tile for gate passage only if it exposes the current A.21 result with `decisionValue=pass`, directly or through the log, for this release or work target, environment, scope, window, profile and version, with current A.10 support. Otherwise use the tile for display or source finding. Open B.3 for a separate assurance claim. |
 | Copied review summary or approval | Follow the copy to the current source. Apply the rows above for each claim you need, including any permission, gate decision, performed Work, attribution and evidence. |
 | A predecessor marked a trial “checked” | Which version ran, with which inputs, against which requirement? Does this order accept the earlier result or require a separate performance (A.15.1:12)? A recorded response may still answer a revised question even when the new assignment calls for a fresh run. For a new run check the applicable entry conditions, including any required readiness verdict (A.15.5) and permission for the proposed performer. |
-| Delegation chain with forwarded approval | Each link names delegator, delegatee, delegated operation or work class, affected work target, affected resource, affected claim, scope, window, the delegation record or relation permitting delegation, subdelegation allowance if any, revocation relation, currentness relation, and evidence relation. A forwarded approval is not delegated authority by copy alone. |
+| Delegation chain with forwarded approval | Each link names delegator, delegatee, delegated operation or work class, affected work target, affected resource, affected claim, scope, window, the delegation record or relation permitting delegation, subdelegation allowance if any, revocation relation, currentness relation, and evidence relation. Test authority to delegate at each handover and the chain’s effect now. A forwarded copy alone cannot settle either. |
 | System-role-assignment, revocation, assignment-state, or credential-status display | Resolve an assignment claim to both its occurrence and declared `U.SystemRoleAssignment` species. Resolve the other claims to the assignment-state relation, state-changing speech act, context-state record, credential proof or credential-status result, or gate decision with freshness field, revocation relation, or revocation record; visual display cannot defeat a higher-priority revocation or supersession relation. |
-| Conflicting source relations | Do not resolve by color, visual salience, copied wording, or apparent recency. Name source-relation order, the decision or rule establishing that order, freshness policy, and supersession rule; the work claim, reliance claim, or effect is contested until resolved, while source-finding and bounded reversible probes remain available. |
+| Conflicting source relations | Do not resolve by color, visual salience, copied wording, or apparent recency. Name source-relation order, the decision or rule establishing that order, freshness policy, and supersession rule; keep the affected claim or effect contested until resolved. Source finding or a bounded reversible probe needs its own grounds (§3.3). |
 | Register-backed credential status | Identify the entry episteme, publication and rule giving the register authority for this claim. Test the needed status, assignment, grant, exercise or finding with its evidence, currentness and revocation conditions. Apply the performed Work row to any claimed checking or other Work. The entry alone establishes neither exercise nor non-violation. |
 | Rollback command-like cue | Treat the display as a cue; use A.6.A when action-invitation wording leaves its intended claim unclear. Recover any command, authorization, performed-work or result claim independently under the pattern that defines or tests it. |
 | Generated explanation says "authorized" | Use the explanation only to find source publications, claim-bound source relations, or required relations and results. If permission or authority is the live claim, route through the single branch above. The explanation itself supplies none of that branch's objects and proves neither gate passage nor performed work. |

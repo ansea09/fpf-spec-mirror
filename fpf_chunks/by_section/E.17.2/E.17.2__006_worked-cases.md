@@ -6,12 +6,12 @@ section_id: "E.17.2:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__006_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:5 — Worked cases"
-line_start: 119834
-line_end: 119894
+line_start: 119593
+line_end: 119653
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -37,12 +37,12 @@ The cases below assume one hypothetical project has already constituted `L_local
 
 The plant `Plant_X : U.System` is the EntityOfConcern of four separately identified epistemes.
 
-- E1 states transformations, capabilities, material-flow effects, and functional boundaries. `r_functional` resolves `P_functional`; E1 conforms to that P and is a functional `U.View`.
+- `r_functional` resolves `P_functional`. Suppose it admits plant descriptions and requires the capabilities, transformations and flow between functional boundaries with the output conditions there, separately from the choice of modules. E1, a description of `Plant_X`, identifies what the plant can process, the transformations, the boundary output conditions and how their outputs feed the next inputs, independently of how the equipment is divided into modules. Under these rules E1 conforms to `P_functional` and is a functional `U.View`.
 - E2 states claims about admitted method `PlantOperation`, A.19.SPR operational-state structure `PlantRunState`, and E.18 transformation-flow structure `PlantRunFlow`. Its order, failure, and recovery claims designate the transition conditions and flow relations in those structures. It conforms to `P_procedural`. It is not a method description because its EntityOfConcern is the plant. No safety-bearing claim or named reliance is present in this case, so no safety-analysis, A.10, or B.3 branch is opened.
 - E3 states that `PumpUnit-3` counts as local kind `CoolingCirculatorSystemRole` in the plant slice through a separate C.3.2 judgment over the candidate, kind, `KindSignature` edition, and slice. That claim needs no assignment. E3 separately states any obtaining assignments, capabilities, transformations, and governed responsibility structures that are current. It conforms to `P_allocation`. Neither E3 nor `P_allocation` makes the classification criterion true or creates an assignment or responsibility relation.
 - E4 states constituent equipment holons, dependency structure, pipes, interfaces, substitutability, and change policy. It conforms to `P_module`. E4 remains separate from the diagram rendering in which it is published.
 
-The four conformance occurrences make E1-E4 views. Their shared holon and common local declaration do not establish any cross-view realization or consistency relation. Those claims are tested separately.
+Take conformance of E2 through E4 as given here. The four conformance occurrences make E1-E4 views. Their shared holon and common local declaration do not establish any cross-view realization or consistency relation. Those claims are tested separately.
 
 #### E.17.2:5.2 - Query output missing a required concern
 
@@ -70,7 +70,7 @@ A responsibility-diagram episteme E concerns System H. Local reference `r_alloca
 
 **Diagram cue.** One box names `MaintainerSystemRole@Plant`. That spelling can help locate the plant-side definition. By itself it establishes neither a local system-role kind, an assigned-kind domain, a C.3.2 judgment, nor an assignment.
 
-**Classification-only claim.** If a current claim says `PumpUnit-3` counts as `CoolingCirculatorSystemRole` for `CoolingCirculatorKindSignature-2` and `PlantSlice-7`, recover `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2. No assignment is required.
+**Classification-only claim.** Apply the criterion in `CoolingCirculatorKindSignature-2` to `PumpUnit-3` for `PlantSlice-7`. Report `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2 only if the pump meets that criterion. A label such as ‘spare’ can leave its present operation open. No assignment is required.
 
 **Assignment claim.** If a separate claim says admitted System S holds an assignment, first recover the local kind (here `MaintainerSystemRole`) through C.3 and declare the assigned-kind domain (here `PlantMaintenanceSystemRoleKindDomain`). The diagram cue identifies neither. Then recover `RA : MaintenanceWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with S in `HolderSystemSlot`, `PlantMaintenanceSystemRoleKindDomain` as the declaration-local assigned-kind domain, and `MaintainerSystemRole` as RA's assigned-kind value.
 

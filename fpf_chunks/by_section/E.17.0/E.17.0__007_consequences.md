@@ -6,12 +6,12 @@ section_id: "E.17.0:6"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__007_consequences.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:6 — Consequences"
-line_start: 119060
-line_end: 119071
+line_start: 118817
+line_end: 118828
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -36,7 +36,7 @@ keywords:
 |---|---|
 | Directly authored and derived views share one stable membership rule. | A contested view claim requires inspection of one exact viewpoint edition and its fixed rules. |
 | One episteme can serve several viewpoints without duplicated view individuals. | Current-use selection must be kept separate from conformance. |
-| Viewpoint catalogues package references without redefining viewpoint identity. | A self-contained new P must state its complete fixed test; the C/Q/S branch is justified only when separately versioned convention organization changes a named reuse, comparison, or maintenance action. |
+| Viewpoint catalogues package references without redefining viewpoint identity. | A self-contained new P must state its complete fixed test; use §4.6.2 for the C/Q/S decision. |
 | Multi-view structures and correspondences become inspectable. | A package or graph cannot substitute for collection, structure, or direct-relation recovery. |
 | Publication and rendering can evolve independently of view identity. | Publication users must name the exact occurrence, form, and carrier when those distinctions affect work. |
 

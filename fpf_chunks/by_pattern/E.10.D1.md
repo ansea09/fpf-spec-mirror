@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D1.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
-line_start: 113847
-line_end: 114023
+line_start: 113601
+line_end: 113778
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -108,7 +108,8 @@ Name the meaning, the grounds for this use and what they allow the reader to do.
 
 ```text
 This phrase uses “context” to mean [identified value, relation, scope, scheme, situation, or use].
-[PatternID] [defines, constrains, tests, or supplies the method for] that content.
+[PatternID] [defines, constrains, tests, or supplies a method for] that content.
+[These facts satisfy or defeat the conditions. This question remains open if the missing facts could change the answer.]
 Therefore the reader [takes this action or stops].
 ```
 
@@ -120,7 +121,7 @@ The bracketed words are prompts, not a public schema. Delete them in the final p
 
 If the source-local meaning were still unclear, the author would apply `F.0.1` first. `F.1`, `F.9`, and `F.0.2` remain closed unless source selection, a cross-local relation, or comparison of several source ontologies becomes a live question.
 
-**Model-use decision.** A change note says, “The controller change stays inside the press-control context.” If the decision asks only whether `PressControlModel-5` applies to `Press-3` within the stated claim scope, the engineer states that `ModelApplicabilityRelation` and stops.
+**Model-use decision.** A note says, “The controller change stays inside the press-control context.” Does `PressControlModel-5` still apply to `Press-3`? Compare the changed configuration and intended use with the model’s applicability conditions. A change beyond a required operating limit defeats applicability. When the changed setting is unknown and could straddle the limit, leave the decision open. State the supported `ModelApplicabilityRelation` where the conditions hold.
 
 If release review depends jointly on model applicability, actual assigned-Work use, fixed-content coherence, applied constraints, and one selection-use frame, the engineer selects their A.1.1 `BoundedModelUseStructure`. The word *context* does not decide between those branches.
 
@@ -164,7 +165,7 @@ A use of `E.10.D1` conforms when it meets these conditions.
 | Automatic bounded-context structure | The phrase *bounded context* selects A.1.1 even when one direct relation answers the decision. | Begin with applicability, actual use, or coherence and stop at the first sufficient result. |
 | Context map as relation truth | A diagram or table is treated as an obtaining Bridge, `ArchitectureRelation`, or model-use crossing. | Recover the represented objects, correspondence, and direct relation under their subject patterns. Use an `ArchitectureClaim` when architecture remains negative, unresolved, candidate, or expected. |
 | Blanket word ban | Every occurrence of *context* or *anchor* is deleted, including precise source terms and established designations. | Preserve the defined source or subject-pattern use; rewrite only wording that hides content needed by the FPF claim. |
-| Bare pattern citation | The sentence cites a PatternID but still leaves the boundary unexplained. | State whether the cited pattern defines, constrains, tests, or supplies a method for the recovered content. |
+| Bare pattern citation | The sentence cites a PatternID but still leaves the boundary unexplained. | Show how the applicable conditions bear on the facts and what follows for the reader. |
 
 ### E.10.D1:9 - Consequences
 

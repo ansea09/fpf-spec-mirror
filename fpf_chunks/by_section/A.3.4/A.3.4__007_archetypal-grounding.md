@@ -6,12 +6,12 @@ section_id: "A.3.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__007_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:5 — Archetypal Grounding"
-line_start: 14668
-line_end: 14717
+line_start: 14645
+line_end: 14694
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 #### A.3.4:5.1 - Physical system change
 
-A nuclear-plant team says that a revised operating method stabilized a temperature profile after a thermal-power change. **Result:** `CoolingLoopTransformation-7` is identified from the continuing cooling loop, stabilization interval, operating conditions, and before/during/after temperature facts. The method is `U.Method`; the control-law model is an episteme; measurements and the safety decision use their own patterns. This short case names no dated adjustment `U.Work` occurrence or work-to-change predicate, so it makes no such connection. If that claim is later needed, name both participants and apply `4.2.4`.
+Did revising the operating method stabilise the loop’s temperature profile? Section 4.2 establishes `CoolingLoopTransformation-7`. To attribute the effect to the revision, recover the Work enacting the revised method, connect it to the change (§4.2.4) and justify the comparison with use of the previous method (A.3.4.P §4.4.1, C.28). The observed change alone leaves that question open. A safety decision needs its own grounds.
 
 #### A.3.4:5.2 - Biological editing
 
@@ -68,7 +68,7 @@ At this resolution the case asserts neither finer transformation parts nor partl
 
 #### A.3.4:5.3 - Specification repair
 
-A safety specification is revised so that an emergency-stop boundary no longer permits two incompatible readings. **First result:** `EmergencyStopSpec-E1` and `EmergencyStopSpec-E2` are different C.2.1 epistemes because their claim content differs. `EpistemeEditionRelation(EmergencyStopSpec-E1, EmergencyStopSpec-E2)` may relate them when its historical-continuation predicate holds; neither is one continuing changed episteme.
+If only the wording of an emergency-stop limit is ambiguous, a clearer expression can convey the same claim. Suppose instead that the approved specification changes the response required at the limit. The change in claim content distinguishes `EmergencyStopSpec-E2` from `EmergencyStopSpec-E1` under C.2.1. Relate them by `EpistemeEditionRelation` where its historical-continuation predicate holds.
 
 A.3.4 may instead identify a change of `EmergencyStopSpec-Carrier-17 : U.Entity` if its physical or digital domain identifies the same carrier across the editing interval and the before/during/after expression-bearing facts under `E.24.PUB` plus the carrier-continuity rule are present. If the carrier identity, facts, or rule are missing, no carrier transformation follows.
 
@@ -100,5 +100,5 @@ The mounting transformation changes the frame-to-pump and frame-to-motor attachm
 
 No current FPF relation in this case says that the mounting, wiring, fluid-connection, and configuration changes compose one transformation. Keep all four changes and stop before a part or whole-transformation claim. The result from `4.2.1` is `missing transformation-composition governor`; a proposed local compound claim also lacks an admitted derivation substrate.
 
-A claim that the four changes form one compound transformation still needs the composition rule in §4.2.1. To decide whether PumpSkid 7 now exists as an assembled unit, use the product’s own identity rule. If it requires the specified mounts, terminal connections and sealed flanges to be in place together, inspect those connections on the same assembly. Their condition can settle the unit’s identity even while the composition of the four changes is open. A dated completion, commissioning or acceptance claim uses the conditions for that further result.
+To decide whether PumpSkid 7 now exists as an assembled unit, use the product’s own identity rule. If, with the parts identified, it suffices for the specified mounts, terminal connections and sealed flanges to be in place together, inspect those connections together on that assembly. Their condition can settle the unit’s identity even while the composition of the four changes is open. A dated completion, commissioning or acceptance claim uses the conditions for that further result.
 

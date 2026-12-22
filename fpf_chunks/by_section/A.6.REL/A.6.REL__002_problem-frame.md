@@ -6,12 +6,12 @@ section_id: "A.6.REL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__002_problem-frame.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:1 — Problem frame"
-line_start: 17567
-line_end: 17586
+line_start: 17533
+line_end: 17552
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -33,7 +33,7 @@ keywords:
 
 **Working concern and viewpoint.** Keep the direct assertion readable. Use the subject pattern’s identity rule when the distinction between occurrences matters. An occurrence, its description, designation and representation each have their own identity.
 
-**Use this when.** You need to say whether a relation holds, whether it held on enough distinct occasions or which occurrence a later claim concerns. A current report may need only a direct assertion. To cite one occurrence, compare it with another or use it as a participant or argument, you must be able to distinguish it. This can matter even for the first known occurrence.
+**Use this when.** You need to say whether a relation holds, whether it held on enough distinct occasions or which occurrence a later claim concerns. A current report may need only a direct assertion. For two reports, test whether their references must coincide (§4). To cite one occurrence or use it as a participant or argument, distinguish it. This can matter even for the first known occurrence.
 
 **First useful move.** Name the relation and its participants. Check the facts or constituting history against the subject pattern’s conditions for the relation to hold. If the supported sentence suffices, stop. If it matters how many occurrences there were or which one it was, use the same pattern’s identity rule as in §4.2.
 

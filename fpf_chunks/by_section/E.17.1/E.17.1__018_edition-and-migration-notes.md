@@ -6,12 +6,12 @@ section_id: "E.17.1:17"
 section_title: "Edition and Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__018_edition-and-migration-notes.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:17 — Edition and Migration Notes"
-line_start: 119519
-line_end: 119541
+line_start: 119278
+line_end: 119300
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -39,15 +39,15 @@ keywords:
 
 #### E.17.1:17.1 - Rename vs semantic change
 
-A lexical rename that leaves viewpoint meaning and membership unchanged may be treated as a naming-layer migration. A change in membership, concern, admissibility, or member semantics requires another catalogue edition carrying the revised or new family declaration.
+Renaming an external alias can leave L unchanged. Changing a family designator in `G_L`, the effective scheme or the collection changes L. Issue the revised declaration under the applicable edition rule when membership, concerns, admissibility or member meanings change.
 
 #### E.17.1:17.2 - Migration from local `Sigma` lists
 
-Legacy `MultiViewDescribing` uses often publish only one local list of viewpoints. Migration should proceed by:
+For a legacy `MultiViewDescribing` list, migrate the groupings worth reusing:
 
-1. identifying recurring families across several such local lists,
-2. publishing those families as explicit bundles,
-3. then rewriting the local families to import the new ordinary family designator and declare any subset selection.
+1. Identify the recurring viewpoints and recover their selection grounds and exceptions.
+2. To constitute a family, establish every member’s admitted viewpoint edition, their collection and the catalogue declaration.
+3. On import resolve the referenced editions you need. Name any omitted positions in a partial import. Keep earlier references resolvable and preserve exceptions and selection grounds.
 
 This sequence preserves provenance and avoids pretending that the reusable family had always existed.
 

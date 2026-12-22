@@ -6,12 +6,12 @@ section_id: "B.1.3:4"
 section_title: "Solution — Terms, operator family, invariant Standard, core rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__005_solution-terms-operator-family-invariant-standard-core-rules.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:4 — Solution — Terms, operator family, invariant Standard, core rules"
-line_start: 44598
-line_end: 44754
+line_start: 44552
+line_end: 44708
 dependencies:
   - "A.1"
   - "A.10"
@@ -194,5 +194,5 @@ When computing **Γ_epist^{compile,S}(E_synth)**, retain the fixed rules `S` and
 2. Do this for every receiving group. If all pass, any loss of support in the receiving account entails a loss in the original. Every withdrawal that empties a receiving group takes a whole original group with it. This is B.1.1 §4.4 applied to lists sufficient for **loss**. Reverse the comparison to catch unwarranted gains.
 3. The smallest group exposing a difference in either direction gives the fewest withdrawals needed to separate the accounts. Any difference requires emptying at least one such group. If each record has one source and any set of whole sources can withdraw, use sets of sources in place of sets of records (§5.3). For linked withdrawals ask whether the restriction permits losing the entire receiving group while keeping at least one record from each original group. One feasible withdrawal proves a loss. To exclude that direction rule it out for every receiving group. A smallest single group need no longer give the minimum withdrawal.
 
-Compare groups directly even when the number of ways to support the claim is large (C.39.SMS §4.4). If you have a complete list of **alternative arguments** instead, try each argument with just its premises available. Can the recipient still make the inference? Check the reverse for equivalence. Keep the mappings and grounds from rules 1–3 above. Agreement on sufficiency alone leaves open whether the recipient can find the surviving argument, change a rule or obtain a fresh observation.
+Compare groups directly even when many different arguments can support the claim (C.39.SMS §4.4). Given a complete list of **alternative arguments**, can the recipient still infer the conclusion on the premises of each alone? This test suffices when those combinations are allowed and further evidence cannot defeat support in either account. Otherwise compare conclusions on allowed combinations, including counterevidence. Check both directions for equivalence and preserve the mappings and grounds above. The recipient may still need a way to find a surviving argument, revise a rule or get a fresh observation.
 

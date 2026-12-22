@@ -6,12 +6,12 @@ section_id: "E.18.3:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__007_archetypal-grounding-worked-slices.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:5 — Archetypal Grounding — Worked Slices"
-line_start: 124960
-line_end: 125152
+line_start: 124668
+line_end: 124860
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ keywords:
 
 **Ordinary first use — heat-treatment card.** A practitioner reviewing the flow card for `GearBlank@Lot-14` marks “soak complete” and “quench candidate,” writes “quench remains an admissible continuation only when the measured soak state is within the allowed range,” and asks whether the card may show that continuation or which fact or constraint is missing.
 
-If the measured-state fact or range rule is unavailable, the useful result is a provisional explanation naming that gap. The team may use it to correct or discuss the card and stop; it authorizes no Work and asserts no C.2.1 episteme, A.22 structure, E.18 position, applied constraint claim, E.18 guard event, or relation occurrence. Continue to formal recovery only when the named use depends on the organization's identity and qualification as an E.18.3 structure.
+A state outside the range rules out quenching. A state inside clears this condition. Check any further requirements before marking the continuation enabled. If the range test remains unresolved, another exclusion may still settle the decision. Otherwise name the missing fact or rule. The explanation can suffice to correct the card. It grants no permission to act. Establish structure identity and qualification only if the question requires them.
 
 **Candidate-set replay entry.** When the team must determine whether the proposed candidate-set repair organization qualifies as an E.18.3 structure, name one proposed selected-structure use, `CandidateSetComparisonBasis@Review-2026-07` and its kind, then describe candidate `ReferenceEditionChangePosition` and `ComparisonRecalculationPosition` plus the proposed dependency `ComparisonDependsOnAdmittedEdition`.
 
@@ -55,7 +55,7 @@ This account keeps a comparison based on a stale edition from appearing current.
 
 **Recursive build-the-builder demonstration.** After a network and its E.18.3 mappings are established, a slice follows one finite member path to an established leaf position. The network mapping points to the same included `CGUSLocusBinding`, and every cross-member row cites a relation-reference episteme with matching participant positions and bindings. The leaf path slice and tag stay in its member-local row. Before those facts are recovered, the graph remains an explanation rather than a network-aware slice.
 
-**Complete compact high-reliance case — edition-current comparison basis.** This replayable comparison has two potential continuations: recalculate with the admitted edition, or stop and replace the edition. The objects and occurrences named below have already been identified.
+**Extract from a qualified structure — edition currency for comparison.** The two candidate names below stand for previously established rows with their constraining occurrences and conditions. For this window suppose admission and absence of deprecation together settle currency for this particular comparison. All other prerequisites for recalculation or replacement hold. The rules permit recalculation on a current result and permit and require replacement exactly on a failed or explicitly unknown result.
 
 ```text
 selectedCGUSRef: EditionComparisonUnfolding@Review-2026-08
@@ -142,7 +142,7 @@ reconsiderationCondition: re-evaluate both candidates when the edition or curren
 
 The structure has two potential candidates; the present window enables recalculation and disables replacement, with no unknown or error result. The currentness claim remains a condition claim with a test, applicability, inputs, and facts; it is not inserted into `relationReferenceEpistemeRefs[]`.
 
-If those facts disappear, the recalculation candidate becomes unknown and the replacement candidate is judged under its own condition; the topology and structure do not change merely because the enabled set does.
+If the test returns `unknown`, withhold recalculation and enable replacement under the stated rule. If the report itself is missing, stop recalculation, recover the report or establish the rule for a missing report. Do not infer that the test returned `unknown`. Neither change in available evidence alone changes the topology.
 
 **Partial candidate-set recovery display.** The larger four-position account below shows a broader teaching slice with several values still unresolved. Use it to recover those values before claiming conformance:
 
@@ -200,11 +200,11 @@ The unresolved position refs and bindings, the full ClaimContents and current ba
 
 After those values and the omission and reconsideration conditions are recoverable, the demonstration ref may name a separate episteme about the same selected structure. Use C.33 for the omission account when carrier loss affects a declared architecture use.
 
-**Local edition-relation repair.** After `ReferencePublicationEdition@v2` is admitted, use `G.11` to record the edition change; `ComparisonDependsOnAdmittedEdition` still references v1. Keep independently unchanged constituents, positions, path and path-slice identifiers, preserved structures, and reconsideration conditions.
+**Local edition-relation repair.** `ComparisonDependsOnAdmittedEdition` still refers to v1. Record the admission of `ReferencePublicationEdition@v2` under `G.11`. Which edition does the comparison actually rely on?
 
-Re-evaluate the relation under its predicate definition and current facts, replace the selected occurrence only if the v2 predicate obtains, and then re-evaluate `EditionAdmissionGuard` as an applied constraint claim under its test and current facts. Reopen the A.19.CPM comparison use only if its basis changed, C.18 only if the comparison result changed, and C.32.PAD only if that retained-set change affects the current decision.
+Establish that dependence under its predicate and current facts before substituting a v2 occurrence. Reapply `EditionAdmissionGuard`. Follow changed grounds as well as changed answers through all dependent uses, including the A.19.CPM comparison, C.18 retained set and C.32.PAD decision. A new admissibility rule can require reassessment even where every score stays the same.
 
-If the selected occurrence changes, the A.22 relation discriminator changes and the selected structure must be reidentified; mere publication wording or a new relation-reference episteme does not do so.
+If the selected occurrence changes, the A.22 relation discriminator changes and the selected structure must be reidentified. Rebuild references that include the former identity and recheck their bindings. Keep independent positions and uses where their grounds hold. New wording or a new reference to the same occurrence leaves that discriminator unchanged.
 
 **Connected-box proxy failure.** A team reports that every flow-card box is connected and adds low-value edges until path coverage reaches its target. The relation count rises, condition labels no longer distinguish applied claims, E.18 guard events, and actual relation occurrences, stale dependencies remain unrepaired, and unsupported neighboring connections increase.
 
@@ -222,11 +222,11 @@ Furnace loading and quenching must pass the applicable A.15 plan or dated-Work t
 
 A planning commission may end with a recommendation. Where proceeding requires the affected person's agreement or a designated professional's judgement, establish that contribution under the applicable rule. An existing agreement or assessment may suffice within its scope. The selected route by itself establishes neither contribution. For permission, evidence sufficiency, a MethodDescription, a gate or an actual intervention, use the applicable clinical DPF and the corresponding definitions, facts and tests.
 
-**Formal flow-expression boundary.** A team expresses the candidate-set repair use as a directed graph or DCR model to ask whether `DecisionRepairPosition` is reachable after `EditionAdmissionGuard`. The expression may preserve the dependency topology and a condition label plus the queried path, but it does not decide whether that condition is an applied claim, an E.18 guard event, or an independently defined relation occurrence.
+**Formal flow-expression boundary.** A team expresses the candidate-set repair use as a directed graph or DCR model to ask whether `DecisionRepairPosition` is reachable after `EditionAdmissionGuard`. The expression may preserve the dependency topology, a label and the path. Establish separately which claim or relation governs the path and how a reported guard event bears on it.
 
 It also loses neighboring claims already shown to obtain, their concrete contributions, description omissions (including C.33 omissions for a declared architecture use), and currentness semantics unless those are separately mapped.
 
-Use `E.18.2` for the mathematical description and `C.29` for its declared use, preserved/lost structure, and stop. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
+For a description of the TFS or network use `E.18.2`. For a model of the CGUS itself assess its use, preserved and lost structure under `C.29`. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
 
 **Reference-currentness repair.** A one-TFS path slice may depend on an admitted publication edition, a `G.2` source-use relation, a source pack or a telemetry window. E.18:5.13 supplies the complete dependency closure, addressed through all needed PathSlices. G.11 supplies the tests for source currentness, decay, edition shift, deprecation, reship and no-change claims.
 

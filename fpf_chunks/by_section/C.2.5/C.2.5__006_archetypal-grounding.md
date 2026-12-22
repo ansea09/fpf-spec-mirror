@@ -6,12 +6,12 @@ section_id: "C.2.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:5 — Archetypal Grounding"
-line_start: 57664
-line_end: 57670
+line_start: 57602
+line_end: 57608
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,7 +36,7 @@ keywords:
 ### C.2.5:5 - Archetypal Grounding
 Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
+An incident procedure can authorize rollback on a particular alarm while the cause is still open. Authorization can leave the choice open. Now suppose the incident note records the team's choice to roll back under that rule, open to routine reconsideration (`CD3`). Execution still requires access and the previous configuration. The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
 A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 

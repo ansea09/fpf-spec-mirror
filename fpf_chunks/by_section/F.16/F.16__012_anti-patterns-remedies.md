@@ -6,12 +6,12 @@ section_id: "F.16:11"
 section_title: "Anti-patterns & remedies"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__012_anti-patterns-remedies.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:11 — Anti-patterns & remedies"
-line_start: 138131
-line_end: 138146
+line_start: 137858
+line_end: 137873
 dependencies:
   - "A.10"
   - "A.15"
@@ -61,6 +61,6 @@ keywords:
 | **AP-7** | Design-time and run-time blur | A design description is narrated as Work. | Plan and occurrence collapse. | Use F.11, A.3, and A.15 and state the actual relation. |
 | **AP-8** | Edition haze | Source name lacks the edition that controls meaning. | The example cannot be replayed. | Name the source, edition, and relevant passage. |
 | **AP-9** | Evidence silence | The result appears without observations, source claims, or reliance basis. | Confidence cannot be assessed. | Show evidence use and consequential limits; add a non-use boundary only when F.19 requires the grounded correction. |
-| **AP-10** | Ontologist’s shorthand | Predicate notation replaces an ordinary explanation. | Precision becomes inaccessible to the cold reader. | Lead with plain language; retain compact notation when it clarifies a needed relation or calculation without replacing the explanation. |
+| **AP-10** | Unfamiliar notation | The reader must reconstruct a proof to tell what to do. | The example presupposes a method it should teach. | Start from a choice the practitioner recognizes. A familiar formula can lead. Show what its terms mean and how to act on the result. |
 | **AP-11** | The author has already chosen | The reader first meets the very evidence or model they were meant to learn to select. | Repeating the rest of the work bypasses the choice. | Start before that choice. Use the question to derive what information matters and show how the practitioner finds it. |
 

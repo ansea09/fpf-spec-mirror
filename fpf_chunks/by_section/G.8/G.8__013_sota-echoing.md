@@ -6,12 +6,12 @@ section_id: "G.8:12"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__013_sota-echoing.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:12 — SoTA-Echoing"
-line_start: 145741
-line_end: 145751
+line_start: 145473
+line_end: 145478
 dependencies:
   - "A.10"
   - "A.21"
@@ -44,12 +44,7 @@ keywords:
 
 ### G.8:12 - SoTA-Echoing
 
-These examples illustrate how applications connect decision rules, acceptance thresholds, provenance and set-valued outputs under their respective governing rules:
-
-* **Set-valued selection** retains alternatives when multi-objective or uncertainty conditions do not justify one scalar winner.
-* **Quality-Diversity and archive-based evaluation** retain the descriptor, distance and archive-policy editions their evaluation uses, so a telemetry change can be interpreted against that basis. An archive kept solely to preserve evidence needs no QD pins.
-* **Open-endedness / curriculum generation** use explicit transfer rules and applicable degrade branches, with telemetry available to refresh orchestration.
-* **Reproducible publication** keeps identifiers, editions, policies and traces recoverable for a later application or audit.
+What should accompany a decision so that another buyer can reconsider it? A verdict alone may leave open whether two tests concerned the same handle (§6). Retain the linked findings (§§4.4–4.5) when that distinction can change admission. This costs more than keeping the verdict alone. Compare any cheaper record that preserves the required decision. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
 
 
 

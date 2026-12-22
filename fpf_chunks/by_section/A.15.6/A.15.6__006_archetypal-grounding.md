@@ -6,12 +6,12 @@ section_id: "A.15.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:5 — Archetypal Grounding"
-line_start: 34114
-line_end: 34165
+line_start: 34061
+line_end: 34112
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -51,7 +51,7 @@ The performance history shows the composite following `PumpUpgradeMethod-E7`. Un
 
 The diagnosis, bearing-replacement, controller-production-and-installation and qualification Works are independently admitted. Their assembly and performance facts, together with admission of the composite, support four obtaining Work-part relations. F.6 is checked separately when precise assignment-bound attribution through the same assignments is needed. A common timestamp or project label supplies no Work parthood.
 
-The five project qualifications add only what this use needs. A local C.2.1 claim may record that the admitted composite Work fulfilled the intended-performance designation under the stated policy; the claim uses that local rule. `MaintenanceTeam-4` and `ControllerAssemblyCell-2` remain the performer Systems, with identities distinct from the project Work. A failed pump-qualification test may leave actual project Work while the intended result remains unachieved.
+The order ends the undertaking on recording the final qualification result, pass or fail. Here that occurred at 16:00 UTC on 23 July. Under the local rule, the accepted order and its execution record identify this undertaking as the planned upgrade even if qualification fails. This supports a local C.2.1 claim about which plan the team acted on. `MaintenanceTeam-4` and `ControllerAssemblyCell-2` remain the performer Systems, with identities distinct from the project Work. A failed pump-qualification test may leave actual project Work while the intended result remains unachieved.
 
 Apply section 4.1a to the project system-of-interest. The operator, controller supplier and maintenance organization have agreed the upgrade work and responsibilities, forming the extended enterprise for this alteration. Their plan and upgrade decision designate the already existing `PumpUnit-3`; direct Work-to-pump and Work-to-change facts separately say how the pump matters. Classification under a local `SystemOfInterestSystemRole` and any assignment occurrence require their own tests. A proposed controller remains plan content until its identity rule first holds; production completion, later operation, classification, and assignment are separate claims.
 
@@ -65,7 +65,7 @@ Expected and actual results remain apart. A vibration target in the plan is inte
 
 Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has ended. Even with the same crew and pump, the run is later Work (§4.6). The controller production and pump test also have distinct transformation-flow structures. Select an E.18.NET network with its own A.22 identity when their connection matters and the cross-boundary relations hold.
 
-**Receiving decisions.** A cost question requires the resource-use facts and accounting rule in addition to Work parthood; this case supplies no cost ledger, so the total remains open. To improve diagnosis across upgrades, the team compares outcomes of independently grounded `BearingDiagnosisMethod-4` enactments under the same diagnosis criterion. To decide whether PumpUnit-3 may return to service, it applies the pump case's acceptance and release conditions. If the final vibration test fails, that last use remains blocked while the performed upgrade and diagnosis observations remain available. Repair is planned from the failed condition; the failure does not erase earlier Work or establish a new Work-part relation.
+**Receiving decisions.** A cost question requires the resource-use facts and accounting rule in addition to Work parthood; this case supplies no cost ledger, so the total remains open. To improve diagnosis across upgrades, the team compares outcomes of independently grounded `BearingDiagnosisMethod-4` enactments under the same diagnosis criterion. To decide whether PumpUnit-3 may return to service, it applies the pump case's acceptance and release conditions. Here a pass in the final vibration test is required for release. If it fails, that last use remains blocked while the performed upgrade and diagnosis observations remain available. Repair is planned from the failed condition; the failure does not erase earlier Work or establish a new Work-part relation.
 
 **Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 

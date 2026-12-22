@@ -6,12 +6,12 @@ section_id: "C.3.A:7"
 section_title: "Decision trees (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__008_decision-trees-informative.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:7 — Decision trees (informative)"
-line_start: 60185
-line_end: 60212
+line_start: 60123
+line_end: 60150
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -35,7 +35,7 @@ keywords:
 
 **D1 — Admit a quantified claim.**
 
-Apply §4.1. Is every receiving case covered, in the direction the claim needs? Check Scope and time, then R, freshness and policy. For individual use take D2 instead.
+For a universal rule, establish that every receiving case falls under it. For other quantifiers establish the needed inference (§4.1). Check Scope, time, R, freshness and policy. For individual use take D2.
 
 **D2 — Apply the claim to a candidate.**
 

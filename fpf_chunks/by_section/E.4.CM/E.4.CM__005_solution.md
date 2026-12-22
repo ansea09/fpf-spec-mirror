@@ -6,12 +6,12 @@ section_id: "E.4.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:4 — Solution"
-line_start: 103765
-line_end: 104058
+line_start: 103547
+line_end: 103840
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -75,7 +75,7 @@ If an exact answer seems out of reach, derive what the premises do entail. Could
 
 C.39:4.3.1 supplies the general distinctions among result use, continuation, Method composition, enactment, variation, refinement, replacement and cross-domain use. C.30.ASV:4.5a helps choose the relations needed for the reader's question. Develop their account for that question; an FPF or DPF publication does not require one universal view set.
 
-Choose the composition scales and levels of model abstraction for the reader's decision with C.39.SA:4. Which operations form the Method? Which performances made up this job? Which premises support its conclusion? A system performs the Work, the Work can enact the Method, and a report can describe it. Trace the parts and the enclosing whole for each kind that matters. For each model ask which possible arrangements it must distinguish. A limit on total hours bounds the hours of each constituent job when all hours are nonnegative. To infer a result for the whole from its parts, establish how the parts combine. A rule can apply to every part while their interaction changes the result of the whole. To use a schedule and an authorisation together, establish that both cover the agreed work and time, or give the grounds for carrying a conclusion across the difference. C.37.MM:4.1.1 supplies that joint use, and B.5.MR:4.2 supplies the comparison when strict concretisation of one model is claimed.
+Choose the composition scales and levels of model abstraction for the reader's decision with C.39.SA:4. Which operations form the Method? Which performances made up this job? Which premises support its conclusion? A system performs the Work, the Work can enact the Method, and a report can describe it. Trace the parts and the enclosing whole for each kind that matters. For each model ask which possible arrangements it must distinguish. A limit on total hours bounds the hours of each constituent job when the total includes each on the same basis with nonnegative contributions. Elapsed hours need not bound person-hours. To infer a result for the whole from its parts, establish how the parts combine. A rule can apply to every part while their interaction changes the result of the whole. To use a schedule and an authorisation together, establish that both cover the agreed work and time, or give the grounds for carrying a conclusion across the difference. C.37.MM:4.1.1 supplies that joint use, and B.5.MR:4.2 supplies the comparison when strict concretisation of one model is claimed.
 
 For example, an author connecting recording preparation to analysis must explain how a corrected recording obtains its interval qualification and how the analysis uses that result. Three marker offsets alone do not justify the interval, and a correction number alone is not an edited recording. The public account must expose the independent interval basis and editing operation or state which of them is missing. C.39:5.2–5.3 develops both the missing-way case and the qualified conditional connection.
 
@@ -188,7 +188,7 @@ This account develops the connections among the existing recovery, allocation, d
 
 **Inputs and applicability.** Start with a named receiving practice and use, inspectable source contributions, their roles and limits, and the relevant current FPF/DPF supply. Recover the source's connected explanation before selecting its Method contributions.
 
-**When the source methods leave the subject open**, [recover the schools’ objects and operations](https://fpf.tools/C.39.SMS:4.2), then [derive the shared argument](https://fpf.tools/C.39.SMS:4.3). Show what each field supplies and how a change travels through the methods that depend on it. [Make the connection usable from the field question](https://fpf.tools/E.11:4.5.1), then test what the published account replaces (§4.4).
+**To explain the achievements of several schools together**, [recover the schools’ objects and operations](https://fpf.tools/C.39.SMS:4.2), then [derive the shared argument](https://fpf.tools/C.39.SMS:4.3). Show what each field supplies and how a change travels through the methods that depend on it. [Make the connection usable from the field question](https://fpf.tools/E.11:4.5.1), then test what the published account replaces (§4.4).
 
 **To synthesise methods of synthesis, apply [C.39 §4.3.3](https://fpf.tools/C.39:4.3.3) to the work of synthesis authors.** For instance, interfield theorizing helps an author propose a relation between two aspects of a phenomenon and derive a question about their connection. In *best fit* framework synthesis, findings that fall outside an initial model can change its categories and their relationships. Taken together, these moves give a framework author something to do when a sound recommendation disappears from a proposed general method. Treat the lost recommendation as a clue to a dependence that the shared explanation leaves out. If more than one revision could recover the recommendation, derive an action on which they disagree and compare their grounds. A direct explanation of the loss can already determine which revision is needed. Put the resulting rule in the pattern whose users need it across cases, and return the specialist technique and its conditions to the field method. Leave competing accounts available when the source material cannot distinguish them. The [account in FPF.Reference:16.8.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference1682---production-and-situated-use-are-different-contributions) follows the change of method in a published study. [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) · [Carroll and colleagues, *“Best fit” framework synthesis: refining the method*](https://doi.org/10.1186/1471-2288-13-37)
 

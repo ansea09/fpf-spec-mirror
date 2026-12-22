@@ -6,12 +6,12 @@ section_id: "E.17.0:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__006_worked-cases.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:5 — Worked cases"
-line_start: 119026
-line_end: 119059
+line_start: 118783
+line_end: 118816
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -34,9 +34,9 @@ keywords:
 
 #### E.17.0:5.1 - Directly authored architecture view
 
-Architecture episteme E concerns system T. Maintainability viewpoint episteme P concerns its selected viewpoint-convention structure and states the target-kind, concern, admitted-kind, coverage, and semantic-form rules. E satisfies those fixed rules, so `EpistemeViewpointConformanceRelation(E,P)` obtains and the same E is a `U.View`. No source episteme or A.6.3 viewing is required.
+A maintenance team must find which valve isolates pump P17 on skid S2. A list of valve names leaves the connections open. For skid systems the team adopts viewpoint P, which admits equipment descriptions and requires a keyed table linking every service isolator to the equipment it isolates.
 
-For example, a maintenance team defines P for equipment on skid S2. P requires a keyed table linking every service isolator to the equipment it isolates. The team can use table M as a maintenance view of S2 because M uses the required isolator keys, covers every isolator in the specified scope and links each key to the equipment it isolates. A query that returns every valve name but omits the equipment links cannot answer which valve isolates pump P17. Conformance to P settles what the account shows. To rely on a particular connection on the delivered skid, use evidence for the installed configuration.
+The directly authored equipment description M (episteme E) concerns S2, a skid system. Its table uses the required keys and gives the equipment links for every service isolator in scope. Under these rules `EpistemeViewpointConformanceRelation(E,P)` obtains. M itself is a maintenance `U.View`, without a source episteme or A.6.3 viewing. Look up P17 in the equipment links. Report V4 alone if that complete table lists P17 under V4 and no other service isolator. To rely on the connection on the delivered skid, check evidence for the installed configuration.
 
 #### E.17.0:5.2 - Query output that is not yet a view
 

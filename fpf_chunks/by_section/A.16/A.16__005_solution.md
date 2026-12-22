@@ -6,12 +6,12 @@ section_id: "A.16:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:4 — Solution"
-line_start: 36606
-line_end: 36702
+line_start: 36553
+line_end: 36649
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -95,21 +95,21 @@ A summarized chain may omit repeated unchanged fields, but it must leave every m
 Do not use “move between publication forms” as a shortcut across these three cases:
 
 1. **First typed preservation.** A precursor cue, trace, contrast, or witness may have no source episteme or source publication form. Name the precursor and the first typed preservation form. C.2.1 governs the identity of the first claim-bearing episteme when one is admitted.
-2. **Same episteme edition, another form.** When EntityOfConcern, ClaimGraph content, and effective reference scheme remain the same, one episteme edition may be issued in another form or on another carrier. Name the episteme and source and target forms only when they matter. `E.24.PUB` governs each claimed availability occurrence; neither form nor occurrence creates a successor episteme.
+2. **Same edition.** When EntityOfConcern, ClaimGraph content, and effective reference scheme remain the same, use the same edition, unchanged or in another form or on another carrier. State any change of use separately. Name the episteme and source and target forms only when they matter. `E.24.PUB` governs each claimed availability occurrence; neither form nor occurrence creates a successor episteme.
 3. **Content-changing successor.** When a C.2.1 discriminator changes, identify a separate target episteme. Name the source and target epistemes, the changed discriminator, what content is preserved, changed, and lost, and the lineage relation only when its predicate obtains. A repeated label, form, carrier, or move name proves no continuity. Use `A.16.0` only if the multi-step or branching history is load-bearing.
 
 The same discipline applies to project records through their own identity patterns. `E.24.PUB` says that an already identified episteme was made available for a bounded use; it says neither that content changed nor that an endpoint test passed.
 
 #### A.16:4.4 - Minimum content for a move
 
-**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, preserve access to the difference or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
+**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, retain enough to recover the answer or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
 
 In the publication or a short note make the following recoverable to the extent needed for that use.
 
 | Field | Minimum content |
 | --- | --- |
 | Current item | precursor cue or source episteme/project record; source form only when one exists and matters |
-| Identity case | first typed preservation, same edition in another form, or content-changing successor |
+| Identity case | first typed preservation, same edition with or without a new form, or content-changing successor |
 | Move and guard | one move from §4.1 and the changed facet or route condition that justifies it |
 | Target | target episteme/project record when identified, typed target publication form, and the concrete object or claim that the downstream pattern defines, constrains, or tests; name the `ClaimGraph` carrying that rule only when its identity or edition changes the use |
 | Preservation | witnesses or anchors retained; for a successor episteme, content preserved, changed, and lost plus any lineage relation |

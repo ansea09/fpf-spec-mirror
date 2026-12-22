@@ -6,12 +6,12 @@ section_id: "A.6.6:4"
 section_title: "Solution - State the direct relation, then add only what the receiving use needs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__005_solution-state-the-direct-relation-then-add-only-what-the-receiving-use-needs.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:4 — Solution - State the direct relation, then add only what the receiving use needs"
-line_start: 26156
-line_end: 26329
+line_start: 26122
+line_end: 26295
 dependencies:
   - "A.10"
   - "A.14"
@@ -45,9 +45,9 @@ keywords:
 
 Name the thing whose interpretation or use is at issue, what it depends on, and the specific relation between them. To decide whether the relation holds, apply its own rule to those participants. For a calibration claim, for example, the proposed assertion might be:
 
-> `Thermocouple channel TC-17 is calibrated to standard ITS-90 for rig R3.`
+> `Thermocouple channel TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3.`
 
-Here the channel designated by `TC-17` and the standard designated by `ITS-90` are the two participants. Test the `calibratedTo` claim for the stated rig under the applicable calibration rule. If the task only asks whether that calibration relation obtains for this rig, the sentence and predicate result are complete. Do not create a declaration record, witness set, edition, or assurance package merely because those fields could be written down.
+The channel and the reference standard `CalStd-2025-09` are the participants. ITS-90 names the temperature scale. Test `calibratedTo` under the rule for that rig. For a question about the scale alone, establish the calibration on that scale. Stop when the direct result answers the question.
 
 Add a qualifier only when it changes the direct assertion or a named receiving use:
 
@@ -121,7 +121,7 @@ A basis-family analysis is a separate, optional C.2.1 episteme opened only for a
 
 #### A.6.6:4.4.1 - Perspective and voice
 
-State the relation in the shortest ordinary sentence that keeps both participants and direction recoverable: `TC-17 is calibrated to ITS-90` is valid. Functional or arrow notation may be added when it helps a formal receiver; it is not the default. Base-view wording is also valid when it preserves the same relation and direction. Do not turn `B validates X` into an inverse relation unless that inverse is independently defined.
+State both participants and direction. For calibration against a named standard, retain `TC-17 was calibrated against CalStd-2025-09`. Add notation where useful. Wording from the base side can preserve the direction. Any inverse relation needs its own definition.
 
 #### A.6.6:4.5 - Lexical discipline
 
@@ -208,7 +208,7 @@ If the sentence is not basedness, use the matching ontology:
 | a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
 | a condition enables work | identify the condition and the action it makes possible |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
-| a file, section, packet, or companion helps a reader | E.17, E.11, or ordinary orientation |
+| a file, section, packet or companion helps a reader | Name the step the reader needs to understand and what the passage shows. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
 | a source, model, diagram, or view describes something | A.7, C.2.1, E.17, and the direct describing or source-use relation |
 
 Do not create `SupportRelation`, `SupportBasis`, `SupportRecord`, `validatedBy`, or `verifiedBy` as a fallback. Work, a result episteme, its carrier, provenance, evidence use, and later reliance remain separate.

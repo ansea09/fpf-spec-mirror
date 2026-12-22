@@ -6,12 +6,12 @@ section_id: "F.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__006_archetypal-grounding.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:5 — Archetypal Grounding"
-line_start: 132534
-line_end: 132661
+line_start: 132260
+line_end: 132387
 dependencies:
   - "A.10"
   - "A.7"
@@ -52,7 +52,7 @@ A service log records an interruption. To decide whether service fell short of t
 
 #### F.1:5.2 - Minimal worked source cut
 
-The project brief already identifies this receiving question: **Can one contribution use “process” for both a workflow description and a performed occurrence?** The exact question, not the note or source list, is the `SourceCutNote`'s EntityOfConcern. The project names its effective ReferenceScheme **Workflow and occurrence source cut, August 2026**; that scheme fixes the three editions below and the ordinary-English role statements. The intended use stays in the ClaimGraph.
+The project brief already identifies this receiving question: **Can one contribution use “process” for both a workflow description and a performed occurrence?** The exact question, not the note or source list, is the `SourceCutNote`'s EntityOfConcern. The project names its effective ReferenceScheme **Workflow and occurrence source cut, August 2026**; that scheme fixes the editions and uses below and the ordinary-English role statements. The intended use stays in the ClaimGraph.
 
 ```text
 Receiving use: decide which subjects the later pattern must keep distinct.
@@ -60,7 +60,7 @@ Receiving use: decide which subjects the later pattern must keep distinct.
 Retain:
 - OMG BPMN 2.0.2 (January 2014), §10.1: its workflow-structure claim changes the design-description side.
 - W3C PROV-O Recommendation (30 April 2013), §3.1: its Activity claim supplies the performed-occurrence contrast.
-- W3C SOSA/SSN Recommendation (19 October 2017), §4.3.2.2: Observation supplies an action-changing counterexample—an act that follows a Procedure and yields a Result, not a workflow graph.
+- Add W3C SOSA/SSN (19 October 2017), §4.3.2.2, only if the use also needs to distinguish the act of observation, its Procedure and its Result.
 
 Exclude for now:
 - thermodynamic-process literature: no inspected claim changes this stated use.
@@ -156,7 +156,7 @@ The catalogue points to a note about equipment labels. Reading it reveals that a
 
 The equipment register explains how current identifiers distinguish the pumps. Further guides found through different terms give more identification examples, but leave the preparation-state question unanswered. A reference in the register gives a route to H-2. The next search opens its completion condition in section 5, with the definition of the reported state and interval. The new contribution is that condition, not merely a new document.
 
-The reader now returns R-4:2 for the equipment-identification basis and H-2:5 for the condition on reporting completed preparation. These supply the current requirement question. Use those passages to examine the proposed handover. If the receiver has no way to distinguish the two pumps on shift, repeating the same label in a course will leave that problem open. A guide that maps an observable difference or a fixed location to the correct pump can itself supply the missing information. Distinct identifiers at the pumps or working access to a register that resolves the difference can also help. If the identifiers are available and the task is for staff to learn to use them, R-4 and H-2 show what the training material must let them distinguish. Complete any search for suitable material that the reader separately commissioned. If the available operations do not explain how to produce the required handover, use C.39 to develop the missing connection, with those passages as inputs.
+R-4:2 gives the equipment identification rule and H-2:5 the condition for reporting completed preparation. Can the receiver distinguish the pumps on shift? Repeating a shared label leaves that question open. A guide can connect a visible difference or a fixed location to the right pump. Unique labels or a usable register might already supply that distinction. Where staff must learn to use them, R-4 and H-2 give requirements for the materials. Now recover the materials and evidence about errors with and without their use under comparable working conditions. Without that evidence keep the original question open. Use C.39 if the work itself still lacks a way to produce the required handover.
 
 If the procedure is inaccessible, return the inspected identification passage and the missing preparation-condition source. More identification guides do not close that gap. If both passages were already known and sufficient, open them directly. No additional route or SourceCutNote is needed for that use.
 

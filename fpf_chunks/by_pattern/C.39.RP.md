@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 92553
-line_end: 92752
+line_start: 92334
+line_end: 92533
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -86,7 +86,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
 #### C.39.RP:4.1 - Pattern-Use Unfolding
 
-1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. State what would make an entry relevant.
+1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. Work back from the decision. Which contributions are needed together and which can replace one another? Follow each route to the methods and other means that could supply them. This gives a test for relevance. Mark a missing method as a gap.
 2. **Search the contributing source lines.** Search the problem-owning practice for Methods, accounts, variants, evidence, and current operating constraints. When constructing, adapting or reusing ways of working is unresolved, include primary Method Engineering sources for the relevant construction and source-organization contribution. A sufficient domain repertoire needs no additional literature pass solely because its subject is a Method.
 
    Record source editions or dates and the claim-bearing passages or artifacts used.
@@ -97,7 +97,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
    Use a broader `G.2` SoTA pack only when the use needs refreshable multi-source synthesis rather than a small question-relative source set.
 7. **Expose missing positions.** List absent alternatives, unknown editions, unsupported ancestry, missing evidence, unresolved family status, and contributions whose source meaning cannot yet be recovered. Say which next use each gap blocks or merely weakens.
-8. **Return the bounded repertoire.** Make the subjects, source contributions, relations, applicable conditions and any gaps available for the named use. Reuse an adequate existing account; publish a separate record when later receivers need one. For a choice among the named entries, their relevant differences and status may suffice. For a complete repertoire, recover its membership rule and establish that every eligible way is included at the granularity the recipient ordered. For an exclusion, establish that the item falls outside the membership rule. Grounds for preferring one eligible way to another support a recommendation and leave both in a complete list. A record of the ways found can serve a bounded review while completeness remains open.
+8. **Return the bounded repertoire.** Make the subjects, source contributions, relations, applicable conditions and any gaps available for the named use. Reuse an adequate existing account; publish a separate record when later receivers need one. For a choice among the named entries, their relevant differences and status may suffice. For completeness, state the membership rule and which variants count separately. Reconcile the entries with an independent exhaustive source or show that the routes cover all permitted choices and account for each. For an exclusion, establish that the item falls outside the membership rule. Grounds for preferring one eligible way to another support a recommendation and leave both in a complete list. A record of the ways found can serve a bounded review while completeness remains open.
 
 #### C.39.RP:4.2 - Record the Result
 
@@ -119,7 +119,7 @@ Teams stop searching a repository as though every file were a reusable Method. T
 
 ### C.39.RP:5 - Archetypal Grounding — EC-417 Release-Evidence Repertoire
 
-The EC-417 project must compare ways of coordinating evidence for a controller release. How should the team find the methods that belong in its repertoire? Start from the result the release decision consumes. Follow one decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
+The EC-417 project must compare ways of coordinating evidence for a controller release. Trace the release decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
 
 The resulting relevance criterion is narrow: an entry must contribute to verification, integration, supplier evidence, release authority, or evidence reconciliation for this release. The identifiers and editions below are local scenario records.
 
@@ -139,7 +139,7 @@ If a new export or edition changes only their layout while the relied-on claims,
 
 If `FI-4.8` instead loses coverage for a changed controller or toolchain, or a permission or qualification window ends, reopen or suspend that affected use even before the planned review date.
 
-Keeping the old edition identified does not authorize continued reliance on defeated premises. Reconsider only the affected source-use row, preserve the earlier claim for its supported conditions, and keep the needed limitation with the result for later receivers.
+Revise the affected entry. Which checks, qualifications and release decisions used that coverage? Follow the change to them ([C.39 §4.6](https://fpf.tools/C.39:4.6)). Keep the earlier claim with its original conditions.
 
 The existing project-local locator `LG-EC417-ReleaseMethods` contains only the four identified Methods for the bounded release comparison. Its criterion is contribution of a verification, integration, supplier-approval, or authorization result to EC-417.
 

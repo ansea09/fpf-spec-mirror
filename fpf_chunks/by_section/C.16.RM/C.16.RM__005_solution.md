@@ -6,12 +6,12 @@ section_id: "C.16.RM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:4 — Solution"
-line_start: 63222
-line_end: 63302
+line_start: 63118
+line_end: 63198
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -58,7 +58,7 @@ Suspect a computational fault? Derive what the calculation should return. Compar
 
 #### C.16.RM:4.3 - Compare changes by their predicted contribution
 
-For each available repair, change the corresponding part of the relation and determine what would become knowable. An added parameter can represent a missing effect while introducing an unknown that one reading cannot determine. A physical change can remove the effect or make its influence small enough to bound.
+Compare feasible changes on the **same target**. Revise the relation for each change. What would it let us determine and what evidence could it erase? A new parameter can represent a missing effect yet remain unknown. A physical change can remove that effect or reduce it enough to bound it.
 
 A difference measurement is useful when the target changes between two observations in a known way while the influences being cancelled remain sufficiently stable. A larger input resistance is useful when the loading relation shows how much it reduces the consequential error. Repeating an unchanged observation needs its own error or dynamics account to support a narrower conclusion.
 
@@ -68,7 +68,7 @@ The needed conclusion sets the reach of diagnosis. Replacing a defective assembl
 
 **What will be lost when we put things right?** Work back from the intended use. Could two different original states leave identical evidence after the change? Include surviving traces elsewhere. [What would even a perfect later observation fail to distinguish](https://fpf.tools/C.28.CM:4.6.1)? Look for an unchanged reference, an earlier reading or a comparison still possible with both arrangements. Check [which changes still permit an answer](https://fpf.tools/C.16.IR:4.2). To explain why an indication changed, include effects on both subject and instrument.
 
-**What must we keep now?** Separate the contribution about to disappear from whatever we can still establish later. For each possible later finding, what does the recipient need to know about that contribution? Can the first observer tell, and can the recipient get the record in time?
+**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Group early readings requiring the same answer for every later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
 
 For example, did at least seven of ten parts arrive clean? Eight are about to be washed. The other two are sealed in another container until later. Suppose we can inspect the first eight now. Only our message about them will survive. The last two will stay as received. Every combination is possible. Send just [how many clean parts we still need](https://fpf.tools/C.29.1:4.4).
 
@@ -79,7 +79,7 @@ For example, did at least seven of ten parts arrive clean? Eight are about to be
 | 6 | Need at least one |
 | 7–8 | Already enough |
 
-Send one message. To see why we need four possibilities, take any two rows. The smaller number of clean parts still needed, possibly zero, gives opposite answers. Stop at seven clean or four dirty. Even after six clean and one dirty we need the eighth inspection. A shorter record can still take as much work to obtain.
+Four messages suffice. For two different rows the smaller achievable number of clean parts still needed gives opposite answers. Stop at seven clean or four dirty. After six clean and one dirty we still need the eighth inspection. A shorter record can take just as much work to obtain.
 
 If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
@@ -99,7 +99,7 @@ A planned change supports a conditional result. Once performed, use the resultin
 
 Choose a comparison capable of exposing the defect. For computation check the same mathematical input independently. For an omitted influence use a reference condition, intervention or existing contrast. Hold other influences fixed or account for them. For an arrangement change establish what actually happened to the subject and the instrument.
 
-Interpret the result with the revised relation and propagate consequential uncertainty (C.16.IR). A closer match can still leave competing answers. For a range claim include the critical boundary or change of behaviour. Which cases does this settle? If too little is resolved, revisit the remaining influence, narrow the claim, change the use by agreement or stop.
+Recalculate under the revised relation with its consequential uncertainty (C.16.IR). A closer match can still leave rival answers. For a range claim cover the intervals as well as any critical boundaries. A monotonicity argument may let endpoints settle an interval. Where the result remains open, revisit the influence, narrow the claim, change the use by agreement or stop.
 
 #### C.16.RM:4.6 - Return the usable result
 

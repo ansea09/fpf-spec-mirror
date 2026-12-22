@@ -6,12 +6,12 @@ section_id: "E.17.AUD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__005_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:4 — Solution"
-line_start: 121972
-line_end: 122086
+line_start: 121699
+line_end: 121813
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -53,17 +53,17 @@ Use the terms above only when their distinctions change the repair choice.
 
 #### E.17.AUD:4.1 - Minimum admissible interpretation
 
-A locally admissible interpretation keeps four entries available for inspection by value:
+Check whether the reader can recover:
 - one publication unit under review;
 - the primary subject, or the subjects whose relation matters to the reading;
 - the move about that subject, or the moves whose connection the reader needs for one question;
-- one outside boundary to work, work planning, decision, gate, or reliance claim, with one light boundary type when that distinction matters: neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation.
+- what remains to be done or established beyond this passage, including any related pattern application, downstream decision, effect or continuing engineering work.
 
 If the publication unit changes any of those four without saying so, its interpretation has shifted, however polished the sentences look.
 
 #### E.17.AUD:4.2 - Publication-unit stability vs whole-unit requirement
 **Ordinary result.** Choose one of the following responses.
-- `stable for current use`: the four-part interpretation is explicit enough and none of the neighboring questions named above is live;
+- `stable for current use` when this reading settles the interpretation the reader needs,
 - `local lexical-head repair`: apply `E.17.AUD.LHR` to the overloaded head;
 - `whole-unit stabilization`: apply `E.17.AUD.OOTD` to the unit;
 - `bounded comparison`: if the unit is stable, apply `E.17.ID.CR`;
@@ -73,7 +73,7 @@ Leave the narrower whole-unit check to `PublicationUnit Primary-Subject Discipli
 
 #### E.17.AUD:4.3 - Inherited dynamic frame
 
-When the unit describes a lineage or move, use `C.2.2a` or `A.16.0` for that subject and inspect how the unit expresses it.
+For a language-state chart or an account of moves between language states use `C.2.2a` or `A.16.0` respectively. For other moves use the method for the subject described. Inspect how the unit conveys the relevant changes.
 
 #### E.17.AUD:4.4 - Kind and boundary
 
@@ -120,7 +120,7 @@ When a wider repair needs these distinctions, use the seven questions to recover
 - If row 5 shows that readers cannot follow the subjects and moves the unit connects or the boundary with work, planning, decision, gate or reliance, apply `PublicationUnit Primary-Subject Discipline`.
 - If the publication unit is stable enough and its move is bounded comparison over available source publications, apply `E.17.ID.CR ComparativeReviewUnit`.
 - If the main problem is explanation classification over an existing face, apply the neighboring explanation pattern.
-- If claim content, representation, coarsening, or the primary EntityOfConcern changes, apply the relevant `A.6.3` or `A.6.4` pattern before checking a later publication form here.
+- Check a change of expression, claim content or deliberate coarsening under the applicable `A.6.3` pattern. For retargeting to another EntityOfConcern apply `A.6.4`.
 - If wording alone suggests approval, repair the unit to say what its source warrants. If an authorized decision exists, identify its issuer, scope and outcome. When a required decision is outstanding, tell the intended recipient what remains open and who can decide it. Refer the choice and grounds through an authorized route when the commission or a standing duty requires referral. Check which act the governing rule makes decisive. An authorized publication can constitute the decision itself or bring an earlier decision into effect. Establish the issuer, act and form required for the particular claim.
 - If the active problem concerns publication form, bridge or hypothesis work, or another downstream action, apply its direct pattern and identify the project object or record the work needs.
 
@@ -129,13 +129,13 @@ When a wider repair needs these distinctions, use the seven questions to recover
 Treat ordinary labels such as `note`, `memo`, `sheet`, `table`, `screen`, `review`, and `status` as clues to presentation form. A label alone does not establish the kind of publication unit.
 
 Working rule:
-- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head first through `Local Head Restoration`;
+- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then reread through the next judgement;
 - if the local lexical head does not explain the instability, keep the publication unit stable in the whole-unit stabilization pattern. Adding another qualifier could hide the shift in interpretation;
 - cleaner or more formal wording cannot make an inadmissible downstream claim, effect, or comparison source relation admissible.
 
 #### E.17.AUD:4.8 - Keep a needed model or rationale visible
 
-If the primary subject or the carried publication move depends on a modeling substrate or rationale, publish that substrate or rationale briefly in the unit or move the case to a fuller publication form or neighboring pattern that can carry it. When the interpretation depends on a formal model or rationale, wording repair alone is insufficient.
+If the reading depends on a model or rationale, provide its needed part here or direct the reader to a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
 
 #### E.17.AUD:4.9 - Keep stronger claims separate
 

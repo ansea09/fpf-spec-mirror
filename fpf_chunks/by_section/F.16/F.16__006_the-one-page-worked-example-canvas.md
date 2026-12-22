@@ -6,12 +6,12 @@ section_id: "F.16:5"
 section_title: "The one-page Worked-Example Canvas"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__006_the-one-page-worked-example-canvas.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:5 — The one-page Worked-Example Canvas"
-line_start: 138005
-line_end: 138034
+line_start: 137732
+line_end: 137761
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,13 +58,13 @@ keywords:
 
 3. **Actual subjects.** Show the practitioner using the general concepts to identify the objects of the case. In the archive, “the second transcription depends on the first as its source for this spelling” names both the documents and the relation that affects the judgement. If readers need an intermediate professional concept, show how they use it. An editor checks the provenance of a transcription by finding out which document the copyist read. Keep the claim about the letter distinct from the claim about a copy.
 
-4. **Direct pattern route.** Beside each substantive claim, cite the pattern that defines, constrains, or tests the value or relation used by the claim. This prevents one vague word or generic Bridge from taking over several relation families.
+4. **Direct grounds.** At a disputed step show how to find and apply the rule that settles it. Cite the relevant pattern where one governs. Mark assumptions you supply and give evidence for claims about actual events.
 
-5. **Exact source basis.** Cite the source and edition and, where local wording matters, the expression, claim, and effective scheme. Add an F.17 cell only if the exact local meaning needs a stable address for this use.
+5. **Exact source basis.** Cite the source and edition. Resolve wording that affects the answer under its effective scheme. For an F.9 test identify both F.17 cells by value or by a reference resolving to that value.
 
 6. **Obtaining relations.** Name the participants and state how they are related, including the orientation of a directed relation. Identify the inference the reader can draw in the intended direction of use. Show what supports that inference and which information, if lost in a transfer, could change the receiving action. Use F.9 when the example tests a proposed relation between local meanings with different interpretation bases. Assert a Bridge only if its predicate holds.
 
-   Use the defining or testing pattern for MethodDescription membership, enactment, performed Work, measurement, evidence, fulfilment, kind, assignment, publication, transformation, and any load-bearing indicator relation. Use C.16.P to recover the proposed indicator relation. If no rule defines or tests it, return A.6.RCD `missing-governor`. When a rule exists, state what the case evidence supports under it.
+   Use the applicable patterns for membership, enactment, Work, measurement, evidence, fulfilment, kind, assignment, publication and transformation. Test direct measurement before treating a reading as an indicator. Use C.16.P for a distinct indicator. If its rule is missing, return A.6.RCD `missing-governor` for the dependent inference. Preserve direct measurements and established bounds.
 
 7. **Evidence, result, and limits.** Show the independently established direct relations by which observations or sources support the claim. A.10 describes that path and classifies reliance on it for the bounded use; check that the cited evidence supports this claim under the rule used to judge it.
 

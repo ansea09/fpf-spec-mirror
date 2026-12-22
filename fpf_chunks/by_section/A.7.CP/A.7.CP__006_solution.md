@@ -6,12 +6,12 @@ section_id: "A.7.CP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.CP/A.7.CP__006_solution.md"
-commit_sha: "50938fb9bf4983689185df854daf4c2a14510a82"
+commit_sha: "5da65e6986f79fc64e5fa4a797f26996c0a24ac1"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
   - "A.7.CP:4 — Solution"
-line_start: 28765
-line_end: 28856
+line_start: 28735
+line_end: 28826
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -100,7 +100,7 @@ The relation obtains during the maximal continuous interval in which the named w
 
 `reasoningUseScope` appears only when this premise use is narrower than or otherwise differs from the receiving result's declared claim scope; `modelUseStructureRef` appears only when an independently selected `BoundedModelUseStructure` changes interpretation. Source currentness, evidence, publication, work method, and the receiving result's own governance remain with their subject patterns.
 
-One occurrence is identified by the basis-claim edition and ID, reasoning-work occurrence, receiving-result edition, posture, optional narrower use scope, and maximal continuous reliance interval. If one Work uses the same basis claim for two independent results, record two relation occurrences that share the Work participant but name different receiving results; do not duplicate the Work. An actual change to any of these identity values identifies a different or later result-specific occurrence. Correcting a later assertion about the same historical use does not itself change that occurrence.
+One occurrence is identified by the basis-claim edition and ID, reasoning-work occurrence, receiving-result edition, posture, any distinct scope of that reliance, and maximal continuous reliance interval. If one Work uses the same basis claim for two independent results, record two relation occurrences that share the Work participant but name different receiving results; do not duplicate the Work. An actual change to any of these identity values identifies a different or later result-specific occurrence. Correcting a later assertion about the same historical use does not itself change that occurrence.
 
 #### A.7.CP:4.3 - Keep posture and transition explicit
 
@@ -112,8 +112,8 @@ The same claim can have different postures in different Work or for different re
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
 2. For each receiving result, cite only the compact IDs that are load-bearing.
-3. Record one relation occurrence per basis claim, receiving result, posture, and continuous reliance interval; reuse the same work reference across independent results.
-4. Name a narrower `U.ClaimScope` or selected `BoundedModelUseStructure` only when it changes this premise use.
+3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
+4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
 6. Stop when every load-bearing receiving result points to its premise-use occurrences. Do not inspect unused compact entries.
 
