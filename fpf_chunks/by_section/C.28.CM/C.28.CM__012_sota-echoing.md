@@ -6,12 +6,12 @@ section_id: "C.28.CM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:11 — SoTA-Echoing"
-line_start: 73184
-line_end: 73198
+line_start: 73192
+line_end: 73206
 dependencies:
   - "A.15.9"
   - "B.5.2"

@@ -6,12 +6,12 @@ section_id: "C.3.2:17"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__019_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:17 — SoTA-Echoing"
-line_start: 59355
-line_end: 59358
+line_start: 59346
+line_end: 59349
 dependencies:
   - "A.14"
   - "A.2.6"

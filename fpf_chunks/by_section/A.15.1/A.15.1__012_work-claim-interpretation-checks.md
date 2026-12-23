@@ -6,12 +6,12 @@ section_id: "A.15.1:10"
 section_title: "Work-claim interpretation checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__012_work-claim-interpretation-checks.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:10 — Work-claim interpretation checks"
-line_start: 32315
-line_end: 32324
+line_start: 32316
+line_end: 32325
 dependencies:
   - "A.1"
   - "A.10"

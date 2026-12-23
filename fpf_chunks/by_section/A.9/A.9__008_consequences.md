@@ -6,12 +6,12 @@ section_id: "A.9:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__008_consequences.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:7 — Consequences"
-line_start: 29153
-line_end: 29158
+line_start: 29154
+line_end: 29159
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"

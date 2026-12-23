@@ -6,12 +6,12 @@ section_id: "C.2.3:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__008_conformance-checklist.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:7 — Conformance Checklist"
-line_start: 56835
-line_end: 56852
+line_start: 56826
+line_end: 56843
 dependencies:
   - "A.16"
   - "A.18"

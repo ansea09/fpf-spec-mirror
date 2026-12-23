@@ -6,12 +6,12 @@ section_id: "C.41:0"
 section_title: "Use and combine the checklist Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__002_use-and-combine-the-checklist-methods.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:0 — Use and combine the checklist Methods"
-line_start: 98225
-line_end: 98291
+line_start: 98522
+line_end: 98576
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,9 +25,9 @@ keywords:
 
 ### C.41:0 - Use and combine the checklist Methods
 
-#### C.41:0.1 - Choose the missing contribution
+#### C.41:0.1 - How do I design a checklist?
 
-Skilled work can fail through a small omission, a forgotten conversation or an answer that outlives its grounds. More documentation can make that worse when it hides the question, interrupts useful work or rewards reassuring entries. Checklist practice concerns the design and use of a limited attention aid within that wider work. It does not supply all professional knowledge, prove the usefulness of its described characteristics, or establish a whole result from constituent passes.
+What could go wrong even in skilled work? [Which question would expose it in time](https://fpf.tools/C.41:4.2)? If unclear, compare a usable result with one that lacks something essential. Who can still act on the answer? A checklist directs attention. Excess paperwork can hide the question, interrupt work or reward reassuring entries.
 
 | Difficulty now | Needed contribution | Method |
 | --- | --- | --- |
@@ -38,55 +38,43 @@ Skilled work can fail through a small omission, a forgotten conversation or an a
 | Local passes do not settle a shared result. | Reconcile claims and the whole's additional conditions. | C.41.SR |
 | A criterion or checker may miss the consequential difference. | Qualify the actual interpretation and checking means. | C.41.QC |
 
-This family offers six Methods. **Selection** establishes which questions are worth carrying. **Construction** preserves those questions in a reusable template. **Fitting** arranges a usable occasion and access to truthful answers. **Use** obtains answers and informs action. **Reconciliation** connects local answers with the shared result. **Qualification** tests whether proposed criteria and checking means distinguish what matters.
-
-Choose the Method whose inputs are available and whose result you need. Selection starts from a working problem and descriptions of the result; construction needs selected questions; fitting needs a template and a work arrangement. To use the checklist, interpret its questions for the subject and occasion. Reconcile local answers when participants rely on them together; qualify a criterion or checking means when its grounds are uncertain. An existing adequate result can supply any of these inputs.
-
-A direct skilled question, conversation or observation can finish a simple use without a maintained list. The two connected cases in [C.41:5.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c4151---from-a-recurring-omission-to-a-useful-aid) and [C.41.SR:5.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41sr51---shared-work-with-uncertain-criteria-and-changed-premises) show conditional combinations, not six compulsory phases.
+Start where help is missing. For a new form choose the questions first. For existing questions recover their meaning and arrange access to the grounds for answering them. [One recurring omission](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c4151---from-a-recurring-omission-to-a-useful-aid) and [shared work with uncertain criteria](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41sr51---shared-work-with-uncertain-criteria-and-changed-premises) illustrate different combinations. A direct question, observation or conversation may suffice.
 
 #### C.41:0.2 - Subjects, descriptions and useful characteristics
 
-What does a positive checklist answer establish? Compare the work result with the characteristic the question actually tests. To infer that the result will serve its user, establish why that characteristic matters for the intended use. For example, a seminar team can verify that all twenty cards with wording v2 were assembled for delivery. Readability and usefulness in the exercise require their own grounds. What to change depends on which check exposed the difficulty.
+**What does a positive answer establish?** Identify the subject, the description and its [use as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. Human or technical agents may check. A file may specify twenty cards with wording v2. The packer reports what the set contains. The facilitator needs readable cards that work for the exercise. Which of these conditions does the answer actually establish? Why does it matter in use?
 
-When the result differs from its description, establish which description governs the delivery and what the user plans to do with the result. A mismatch can call for a change to the item, its description or the planned use. Which changes are available depends on the agreements in force and who can amend them. Where legislation applies, identify the relevant provision and the cases it covers.
+A criterion gives an answer its meaning. “All twenty are present” and “the wording matches v2” call for different grounds. Observe directly, use a competent result or obtain a reasoned judgement. A blank field or a plausible entry alone settles neither.
 
-A criterion here is the condition or distinction used to interpret an answer. “All twenty described cards are present” and “The wording matches v2” are examples. Their grounds and useful coverage remain open to examination. Some questions use direct observation; others consume an already competent result or a reasoned judgement. Neither a blank field nor a plausible answer supplies missing evidence.
-
-This follows the distinction between a subject, an episteme about it and a selected use of that episteme in [FPF E.10.D2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e10d2---entityofconcern-description-episteme-and-specification-use-discipline). A template describes questions for reuse; a filled record describes answers from a use. Human and technical agents can carry out the checks. For example, a file describes the cards. The facilitator uses the cards in an exercise. The packer inspects the set and reports what it contains.
+Which description governs delivery? What use is intended? A mismatch can call for changing the item, the description or the use. Check who may amend the agreement and which legal provisions apply.
 
 #### C.41:0.3 - Change, simultaneous work and the whole result
 
-Checklist questions select conditions within structures of transformations and structures of states of their subjects. The questions need not form a ladder. Wording can change while a set remains assembled; handling a replacement can defeat an earlier count; two preparations can proceed at once. A table, diagram or graph may represent useful relations, but its layout does not determine the states or transformations.
+**What could invalidate another answer?** Trace [states](https://fpf.tools/A.3.3:4) and [transformations](https://fpf.tools/A.3.4:4). Wording can change in an assembled set. Replacing a card may upset the count. Preparations can overlap. A [view of the structure](https://fpf.tools/A.22:4) can help locate dependencies. Row order alone establishes none. A context state in E.18 concerns bindings and locality. Identify the state of the actual subject too.
 
-During a workshop preparation, testing a projected example can contribute both to checking the display and to preparing the session. The whole matters at that moment: a technically sharp image of an obsolete example does not serve the exercise. The [FPF B.1.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b15---gamma_method---order-sensitive-method-composition-and-work-enactment) Method relations and [A.15.10](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a1510---resume-work) changed-premise relations help identify what the combined work consumes. A supplied projector enables this work; its availability alone does not establish a performed part of the session preparation.
+**What must work together?** Projecting an example can test the display and prepare the session. Sharp projection of obsolete material defeats that combination. The projector enables the test. What work was actually done? [Trace what the methods share](https://fpf.tools/B.1.5:4) and [revisit changed premises](https://fpf.tools/A.15.10:4).
 
-A missing intermediate ability can stop the combination. Someone able to count cards may lack the judgement needed to select instructional examples. The next contribution is then help with the examples, not another count. Three people may also need the same room at incompatible times. Keeping a shared operating account helps make that conflict recoverable across participants. Selecting a feasible resource arrangement is additional coordination work; filling three lists cannot resolve it.
-
-For a fuller account of change and subject states, return to [FPF A.3.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a33---udynamics-state-space-and-transition-law-episteme), [A.3.4](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a34---utransformation-actual-bounded-change-under-conditions) and [A.22](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a22---structure-and-structural-views). These foundations help describe the structures used here; a constructive composition of transformations needs its own justified account. Context-state descriptions in E.18 concern the bindings and locality they describe, rather than every state of a checklist subject.
+Justify how the changes combine. Counting cards supplies no missing judgement about instructional examples. Get help with that choice. If three people need the same room at incompatible times, a shared account can reveal the conflict. Someone still has to arrange feasible use.
 
 #### C.41:0.4 - Choosing and combining the Methods
 
-For a recurring omission, select a useful question set with C.41, express it with C.41.TF and arrange first use with C.41.OF. C.41.UA then produces answers when the checklist is used. Compare the contribution and burden, reusing an adequate comparison or using [C.11.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11mv---compare-the-worth-of-a-method-option) when that result is still needed. Use [A.3.1.MI](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mi---introduce-a-method-into-practice-and-decide-what-to-keep-or-change) when introduction and later use must inform a change. The result can be a clearer question, a different occasion, new support, or retirement of the aid.
+For a recurring omission, choose questions, prepare the template, arrange first use and obtain answers (§0.1). [Compare the gain with the burden](https://fpf.tools/C.11.MV:4). [Use experience](https://fpf.tools/A.3.1.MI:4) to change the wording, occasion or support, or retire the aid.
 
-For shared work with uncertain criteria, use C.41.QC to challenge those criteria and checking means. C.41 retains the useful coverage; C.41.TF and C.41.OF give participants workable local views. C.41.UA supplies local answers. C.41.SR tests their combined use, locates gaps and reopens affected reliance when premises change. Several Methods can be active within the same larger performance; an earlier result is needed only where another action consumes it.
-
-One centralized checklist can be sufficient when everyone has the relevant access and it adds little burden. Separate local lists can be sufficient when their uses are independent. Where participants rely on one another, this family keeps the useful local arrangements and connects only the shared claims that affect work. The cost is maintaining those connections. Use the simpler arrangement when it gives the same practical result.
+For shared work qualify uncertain checks. One list can suffice with common access and little burden. Independent users may prefer local lists. Where participants rely on one another, reconcile the shared claims, test the joint result and revisit conclusions after change. Work can overlap until one step needs another's result. Prefer the simpler adequate arrangement, allowing for upkeep of the connections.
 
 #### C.41:0.5 - Judging use and learning from it
 
-Across this family, ask whether the important work questions are covered, their meanings survive the chosen forms, the intended participants can answer when the work calls for it, the answers have adequate grounds, shared conclusions follow from the contributions supplied, and uncertain criteria have been challenged. Inherit adequate answers from prior use; revisit the part changed by new evidence or conditions. Each pattern's Conformance Checklist makes its own contribution inspectable.
+Recognise the need from §0.1. For assurance, what warrants the coverage (§4.2)? Trace a suspected omission through interpretation, access to evidence, answers and action. Could it pass? Qualify doubtful criteria and check joint use. Reuse sound results, reopening what changed. Each Method has a Conformance Checklist.
 
-Recognition begins with the ordinary situations in §0.1 and the Problem frames. Assurance comes from examining the questions, observations, mappings, counterexamples and consequences in the later sections.
+**What does a filled checklist establish?** Rely on it for the delivery when answers and grounds meet the acceptance conditions. A record may model one delivery (L0), its template a local routine (L1). When using question selection (L3) to design a disciplinary model (L2), explain which conditions in the field matter and how the questions reveal them. A record can carry those grounds.
 
-**What does a filled checklist establish?** Read the existing answers and their grounds before asking for another check. If they meet the acceptance conditions for this delivery, the recipient can act on them. A completed checklist can express a model of one delivery (L0). Its template may embody the team's model of a repeatable local check (L1). When the commission is to develop a disciplinary model of what to check (L2) using the transdisciplinary model of question selection here (L3), show which conditions of the discipline's work matter to the decision and how the chosen questions reveal them. A filled form can also carry that reasoning if its author records the design choice. When the assignment is to use an approved question set, the performer can take it as given. To credit the performer with applying the checklist, establish what they interpreted, checked or decided. A supplied measurement can support the performer's own judgement about whether this delivery meets the limit. Credit source selection when the performer made that choice. To credit them with selecting the questions, identify which choices the brief, form or helper supplied and which the performer made and justified. An earlier selection or a change the performer made to the form can supply that evidence.
+**Who judged what?** With an approved list and supplied reading, a performer may judge compliance. To credit selection of sources or questions, recover the design or revision, including what the brief, form or helper supplied. To judge those choices recover the reasons.
 
-The constructed examples here illustrate reasoning and possible use. They do not report measured effectiveness. Human-use studies and AI evaluation studies inform the Methods under the limits in [C.41:11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c4111---sota-echoing) and the supplying patterns' SoTA-Echoing sections. Practical adoption depends on capabilities, access, working conditions and the result the intended users need.
-
-The arrangement favors visible, discussable omissions. It can underrepresent tacit expertise, unusual events and concerns that people cannot safely voice. Keep open inquiry alongside the selected questions. Watch for time displaced from the work, repeated uninterpretable answers, prefilled records and harmful reliance on a narrow pass. Use those observations to change or remove the aid.
+Constructed illustrations explain use. For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Adoption depends on capability, access, working conditions and need. Keep inquiry open to tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
 
 #### C.41:0.6 - What the checklist account preserves and where to return
 
-Checklist tables compress questions, answer meanings and their relation to the work. To interpret or adapt a table, recover the domain knowledge, subject states and work descriptions on which its questions depend. To explain its adoption or effects, examine the wider working conditions. Return to the criterion's domain source when a judgement exceeds the question set; to the named FPF patterns for stronger ontology or structure claims; to the supplying Core Method-development patterns or DPF for capability development, operations or administration.
+To adapt a table recover what it compressed about the work, subject states and answer meanings. Seek grounds beyond its coverage in the field. For stronger claims on types and structure use the indicated FPF patterns, for capability, operations or administration the relevant Core Methods or DPF. Examine working conditions to explain effects.
 
 The source line combines the supplied Methodology manuscript's checklist practice (R7, chapter 5 and its Method, qualification and change context) and Systems Management manuscript's coordination practice (R10, operational and administration passages), Gawande's historical account of professional checklist use, later human outcome and documentation studies, and current primary work on AI criteria and checking arrangements. Their useful contributions converge on situated questions with accessible grounds. Their differences survive: a human conversation, an executable test and a model judgement supply different observations and burdens. The shared language connects these contributions without treating one as a universal substitute for the others.
 

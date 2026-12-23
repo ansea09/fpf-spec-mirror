@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 35750
-line_end: 35813
+line_start: 35745
+line_end: 35808
 dependencies:
   - "A.15"
   - "A.15.7"

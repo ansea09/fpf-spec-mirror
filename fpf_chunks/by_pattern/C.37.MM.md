@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 88841
-line_end: 88966
+line_start: 88849
+line_end: 88982
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -85,17 +85,25 @@ To **act**, check means, capability and authority. A role assignment needs a sys
 
 Trace a changed observation, edition or interpretation to the conclusions and actions that use it. Reestablish the affected answers under the relevant conditions, obtaining a new check when needed or commissioned. Identify earlier evidence by edition. Return the consequences to the recipient and inform others as required.
 
-**What can we change separately?** Work back from each requested result. Which other results must hold? Which merely display consequences we can recompute? Find one attainable revision satisfying all requirements or locate the conflict or open dependence. Reread the models. Can the successor make the changes together? Retain independent observations.
+**What can we change separately?** Work back from each requested result. What must hold elsewhere? Which consequences can we recompute? [Find one change](https://fpf.tools/C.39.RO:4.3) that meets the requirements together or locate the conflict or open dependence. Reread the models. Can the successor make the changes? Keep independent observations.
 
-**Can we try different settings in any order?** A setting is what we choose in one view. Which other choices in the source must survive? Separate the record of our trials from the model we intend to restore ([C.39 §4.3.4.3](https://fpf.tools/C.39:4.3.4.3)).
+**Can we try different settings in any order?** A setting is a choice in one view. Decide what belongs to the source model we promise to restore. Keep the [history of trials](https://fpf.tools/C.39:4.3.4.3) separately.
 
-Suppose an editor must produce one definite model for any setting from any admitted model. Reading back must give the chosen setting. Selecting the current setting must leave the model alone. Two successive selections must leave exactly what selecting the last one directly would have left. Then we can build the editor around **one reference setting**.
+Suppose an editor must give one definite model for any setting from any admitted model. Reading back must give the chosen setting. Selecting the current setting must do nothing. Two selections must leave exactly what choosing just the last would have left.
 
-Select the reference setting. Keep the model you obtain. Selecting your old setting now gives you back your model, since selecting it directly would have changed nothing. Conversely, starting at the reference, choosing your setting and returning leaves that reference model intact. So the two moves pair the models one to one.
+**Choose a reference setting.** Switch a model to it and keep the resulting partner. Switching back must restore the original since choosing its old setting directly changes nothing. The same holds starting at the reference. So the models at each setting pair one to one with the reference models. Fewer models at one setting in a finite design? Retain a dormant choice, restrict changes or [branch](https://fpf.tools/C.40:4.7).
 
-To build the editor, devise such pairings for each setting, pairing each reference model with itself. Switch via the same reference model each time. This gives all three properties. Preserve meanings and check that you can compute the matches. In [bidirectional programming](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8), the setting is the view and its partner at the reference represents the constant complement.
+To build the editor, devise such pairings. Pair each reference model with itself. Switch by keeping the same partner. This gives all three properties. The partner represents the [constant complement](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8).
 
-So if one setting admits fewer models than another in a finite design, the promise fails. Can you retain a dormant choice, limit the changes or [start another branch](https://fpf.tools/C.40:4.7)? When revising the model should itself depend on what we learnt along the way, decide which history to keep.
+**Several independently editable choices.** Suppose we want these properties for each of finitely many choices. An edit must leave the other settings alone. Can we make the edits in either order and get the same **source**, including what the views hide?
+
+1. Can we [combine the settings freely](https://fpf.tools/C.31:4.1.1)? If so, take one complete list as reference. Seek pairings between the models at each list and the models at the reference list, as above.
+2. For lists differing at one choice, can we move **both ways** between models with the same partner by a permitted edit of just that choice? Find pairings that work together on all these links. In a finite design start a group at each reference model. Extend each group to take one model per list. Reject a placement that breaks a link or reuses a model. Reconsider earlier placements if stuck. Account for every model. If an editor for one choice is fixed, keep each model together with all the models that editor takes it to. Any two orders forced to end at different models for the same list defeat independence.
+3. Use the matching edit. Reselecting a setting must allow leaving the model unchanged. Every edit keeps the partner, so order cannot matter. The reference is a way to find the matches. No intermediate visit to it is required.
+
+**Why must this work if any such editor exists?** Exchange adjacent edits to different choices until edits to each choice come together. Keep only its last edit. Supply the current setting for untouched choices. Thus any sequence ending at the same list from the same model has the same effect. The single-setting argument applies to the entire list and gives exactly the required pairings. For an existing editor, checking the individual laws and each pair in both orders from every admitted model therefore covers arbitrary finite sequences.
+
+Check meanings, access and the cost of finding and carrying out the edits. Where earlier trials should change the next model, decide what learning to keep. [Reconsider the promise of independence](https://fpf.tools/C.39.SMS:4.6).
 
 **Which differences are already settled?** On a common additive scale, link quantities by their known exact differences. Link a known value to zero. Add differences along a path, subtracting in reverse. The intermediate values cancel. If paths disagree, revisit the measurements and the identification of the quantities. With consistent differences and unrestricted shifts, a path settles the difference between its ends. Without a path, shift a whole connected group free of zero to change it while keeping the recorded differences. One known value per group suffices to recover all values.
 
@@ -133,7 +141,7 @@ The needed method concerns the relations required by the receiving use. C.13 gov
 
 ### C.37.MM:11 - SoTA-Echoing
 
-Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks whether an update took effect. Partial requests leave some values free. Restoring one link can undo an earlier choice. Section 4.4 derives which changes are jointly possible and reopens that question when a convention or purpose changes.
+Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change.
 
 [Singer](https://web.math.princeton.edu/~amits/publications/angular_synchronization.pdf#page=1) gives a path argument for exact angular differences. There the values wrap around. In §4.4 differences add on a line.
 

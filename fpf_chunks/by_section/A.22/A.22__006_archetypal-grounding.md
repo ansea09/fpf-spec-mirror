@@ -6,12 +6,12 @@ section_id: "A.22:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:5 — Archetypal Grounding"
-line_start: 43428
-line_end: 43435
+line_start: 43423
+line_end: 43430
 dependencies:
   - "A.1"
   - "A.1.1"

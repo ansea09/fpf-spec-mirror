@@ -6,12 +6,12 @@ section_id: "C.39.RP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__009_conformance-checklist.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:7 — Conformance Checklist"
-line_start: 92567
-line_end: 92578
+line_start: 92827
+line_end: 92838
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -31,6 +31,6 @@ keywords:
 - [ ] Established family relations, project-local groupings, variant claims, and lineage relations are recorded separately.
 - [ ] Every lineage claim names both subjects, the relation, and the supporting source without implying causation, superiority, or composition.
 - [ ] Publication/artifact edition and current project reliance are distinguishable. A new date alone neither defeats nor renews support; changed evidence, applicability and time boundaries govern the receiving use.
-- [ ] Missing alternatives, provenance, relations, editions, evidence, or source meanings remain visible.
+- [ ] [Missing alternatives](https://fpf.tools/Library.Reference:7.3.3), provenance, relations, editions, evidence or source meanings remain visible.
 - [ ] The result supports the assigned use of the repertoire. A claim to list every eligible way has grounds for coverage.
 

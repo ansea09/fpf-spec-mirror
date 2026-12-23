@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.18.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
-line_start: 64768
-line_end: 65278
+line_start: 64759
+line_end: 65270
 dependencies:
   - "A.15"
   - "A.19"
@@ -195,11 +195,11 @@ For this example's current question, the field names `C.30` as the next applicab
 
 #### C.18:4.3 - Generation And Downstream-Use Record
 
-For generated variants such as prompts and harnesses, identify what ran and what it produced. Keep the descriptors, retention grounds and lineage behind any archive or front claim. To establish improvement, evaluate it. Use `E.23` only when changing and reassessing one retained object version over repeated passes under its declared evaluation, `G.9` for parity and `G.5` to declare a selected set.
+For variants such as prompts or harnesses, what ran and what did it produce? Keep descriptors, retention grounds and lineage for archive or front claims. When a change in sampling is requested, compare the decision and its grounds (C.19 §4.4) with the settings used. A pending request differs from an empty run. Even identical variants can come from different sampling temperatures.
 
-Use `C.40` to find or develop usable material and examine the variation. `C.40.CD` develops problems and ways to solve them together through application. A generation record preserves what ran. If the gains of an evolutionary algorithm disappear between runs, [trace which parts of the winner the next run actually uses](https://fpf.tools/C.40:4.2.5). The answer can change what you retain. To obtain variants, run the generator or perform the Method another way.
+**What could I still make with a discarded variant?** It may have lost or never competed. Which edit does it suggest? Recover the parent and operator needed. [Could I make that edit with what would remain](https://fpf.tools/C.40:4.7) if I let the variant go? To explain a past decision, recover what competed. For insertion into an archive cell, which offspring reached it, who held it then and which comparison applied? For selection as a parent, which entries could actually be drawn? A displaced incumbent may already have offspring. [What follows from winners alone?](https://fpf.tools/C.40:4.8.4)
 
-When a change in sampling is requested, compare what the pool decision called for and why (C.19 §4.4) with the settings actually used. For example, the old and new sampling temperatures can yield the same variants. Establish the temperature used on this run. Distinguish a pending request from a run yielding nothing.
+Use C.40 to find material and vary it, C.40.CD to develop problems and solutions together. If gains disappear between runs, [trace what carries over](https://fpf.tools/C.40:4.2.5). To obtain variants run the generator or perform the method another way. Establish improvement by evaluation. Use E.23 for repeated change and reassessment of one retained object under its declared evaluation, G.9 for parity and G.5 for declaring a selected set.
 
 ```text
 OpenEndedVariantGenerationRecord@Project:
@@ -511,6 +511,7 @@ The cited editions contribute different parts of archive and front practice. Ret
 
 | Source and scope | Contribution | Use boundary |
 | --- | --- | --- |
+| [Sfikas, Liapis and Yannakakis](https://arxiv.org/abs/2104.08781) and [Calamita et al.](https://arxiv.org/abs/2611.06522) | The first use offspring survival in parent selection. In the second study a predictor of retention gave no gain when used to bias parent sampling. | Recover the actual sampling policy (§4.3). Persistence alone cannot establish the value of an edit to another lineage. |
 | [Dowson, Gandibleux and Kof, *MultiObjectiveAlgorithms.jl*, §1.1](https://optimization-online.org/wp-content/uploads/2025/07/MOAjuly2025.pdf) | Separates efficient decisions, their nondominated objective images and representative decisions for those images. | State which of these the receiving use requires and the eligible domain of the claim. |
 | [Tamby and Vanderpooten, *Enumeration of the Nondominated Set of Multiobjective Discrete Optimization Problems*](https://doi.org/10.1287/ijoc.2020.0953) | Rules out regions that could otherwise contain further nondominated points. | A valid exclusion argument can establish completeness without individually testing every candidate. |
 | [Papadias et al., *Progressive Skyline Computation in Database Systems*](https://home.cse.ust.hk/~raywong/comp5331/References/ProgressiveSkylineComputationInDatabaseSystems.pdf), §§3.4 and 4.6 | Incremental maintenance after withdrawal and the skyband of points dominated by at most *k* others. | Section 4.4.1 derives what a developer can keep for bounded withdrawals. A bound on suppliers lost need not bound the number of candidates lost by the same amount. |

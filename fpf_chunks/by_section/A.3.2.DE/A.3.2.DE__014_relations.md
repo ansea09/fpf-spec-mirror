@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__014_relations.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:12 — Relations"
-line_start: 13221
-line_end: 13228
+line_start: 13222
+line_end: 13229
 dependencies:
   - "A.3.2"
   - "C.37"

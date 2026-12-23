@@ -6,12 +6,12 @@ section_id: "B.5.RR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__005_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:4 — Solution"
-line_start: 51550
-line_end: 51621
+line_start: 51535
+line_end: 51608
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -61,7 +61,7 @@ Work backward from a changed result too. A quantity held fixed in the old deriva
 
 **Which grounds do I need now?** For a decision on today's premises, derive the conclusion from the facts that still hold. Keep one supporting argument. On withdrawal of a premise, reuse independent results and derive the affected part afresh, including alternative rules. A cycle among affected conclusions needs surviving grounds. For a finite set of positive rules on a fixed finite stock of facts, mark each newly supported fact once and update the counts of missing premises (C.39.SMS:4.4).
 
-If the recipient actually needs **all minimal sets of sufficient premises**, check the output size first. With one independent choice between two sources at each of `n` required steps there are `2ⁿ` minimal sets. Keeping the rules can let the recipient reconsider a case without receiving all these lists. Which changes must they handle after losing access to you?
+**Do we need every minimal set of sufficient premises?** With a fresh pair of interchangeable sources at each of `n` independent required steps there are `2ⁿ` sets (1,024 for ten steps). Keeping the pairs and the rule can cost less than listing the sets. What must the recipient reconsider without you?
 
 Fix the question, the rules and the facts that will hold throughout the comparison. List the premises that could vary, including ones you might acquire later. Work with a finite collection of claims and rules. Each rule gives a sufficient inference when all its premises hold together. Adding a premise must leave earlier inferences valid. Where a rule may cease to apply, include its applicability as a premise if you can establish that separately in each case.
 
@@ -77,7 +77,9 @@ Each new set comes from a grounded argument. A cycle alone contributes nothing. 
 
 A fault tree can miss a failure of choice. If the fault indicator fails, [can the operator still select a working repair in time?](https://fpf.tools/C.40.OP:4.4.1) Decide [which tests can replace a record](https://fpf.tools/Library.Reference:1.1.7) from the use of the evidence. Check shared resources. For actual reliance trace the argument used at the time. If new facts can defeat an inference, resolve the conflict under the applicable rule (§4.3).
 
-Listing sets can cost more than repeating the inference. For example, if each of ten requirements has its own two independent alternatives, there are 1,024 minimal sets. Keeping the ten pairs and the rule that requires all ten lets you check a new case directly. Use the list when comparing the alternatives themselves earns that effort.
+**Which premises could matter together?** Suppose we can retain any selection. When would we need two particular premises? Retain just a minimal sufficient set containing both. Withhold either and the argument fails. Could either replace the other? Take a minimal loss containing both and keep everything outside it. Restoring either now suffices. The same pair can play both roles on different grounds.
+
+Why does this find every such pair? Where both are needed, trim the sufficient grounds until nothing else can go. Both stay. A guarantee may need both in reserve even if we use just one after learning more. Where either alone restores support, return as much as possible while support still fails. The loss left is minimal and still includes both. **After dropping one premise, what became indispensable?** Take one surviving argument. A newly indispensable premise must occur in it. For each premise we could previously spare, can we still conclude without it by any route? If not, losing both defeats the conclusion. This is exactly a minimal loss of two. After several withdrawals look for larger losses too. [How can I make the difference matter?](https://fpf.tools/C.40:4.6.1)
 
 #### B.5.RR:4.4 - Choose the result the present reasoning supports
 

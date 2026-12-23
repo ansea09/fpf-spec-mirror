@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__014_relations.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:12 — Relations"
-line_start: 11738
-line_end: 11745
+line_start: 11739
+line_end: 11746
 dependencies:
   - "A.10"
   - "A.15.1"

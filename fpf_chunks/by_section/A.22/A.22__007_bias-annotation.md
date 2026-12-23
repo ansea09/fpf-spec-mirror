@@ -6,12 +6,12 @@ section_id: "A.22:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__007_bias-annotation.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:6 — Bias-Annotation"
-line_start: 43436
-line_end: 43446
+line_start: 43431
+line_end: 43441
 dependencies:
   - "A.1"
   - "A.1.1"

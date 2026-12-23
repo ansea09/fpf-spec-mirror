@@ -6,12 +6,12 @@ section_id: "C.39.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__006_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:4 — Solution"
-line_start: 92476
-line_end: 92516
+line_start: 92736
+line_end: 92776
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -32,7 +32,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
 #### C.39.RP:4.1 - Pattern-Use Unfolding
 
-1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. Work back from the decision. Which contributions are needed together and which can replace one another? Follow each route to the methods and other means that could supply them. This gives a test for relevance. Mark a missing method as a gap.
+1. **Bind the repertoire use.** Name the focus, result, decision, situations and what a comparison or proposal must inspect. Work back to contributions and their suppliers. [Which have to meet? Which could replace one another?](https://fpf.tools/B.5.RR:4.3.1) Where all entries rely on the same means, look for work that succeeds without it. Follow even a discarded proposal to [what it can supply](https://fpf.tools/Library.Reference:7.3.3). Mark gaps.
 2. **Search the contributing source lines.** Search the problem-owning practice for Methods, accounts, variants, evidence, and current operating constraints. When constructing, adapting or reusing ways of working is unresolved, include primary Method Engineering sources for the relevant construction and source-organization contribution. A sufficient domain repertoire needs no additional literature pass solely because its subject is a Method.
 
    Record source editions or dates and the claim-bearing passages or artifacts used.

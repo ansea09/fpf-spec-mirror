@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:5 — Archetypal Grounding"
-line_start: 50795
-line_end: 50853
+line_start: 50780
+line_end: 50838
 dependencies:
   - "A.15.9"
   - "A.3.3"

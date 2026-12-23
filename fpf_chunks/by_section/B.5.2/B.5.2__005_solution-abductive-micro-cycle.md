@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 53178
-line_end: 53249
+line_start: 53165
+line_end: 53236
 dependencies:
   - "A.10"
   - "A.16"
@@ -42,9 +42,9 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
 
-To construct a candidate, work back from the unexplained contrast. What relation could produce both the observed outcome under one condition and the comparison outcome under the other? Hold the proposed factor fixed and look for another way to obtain the contrast. It might arise from an interaction among components, from how the observation was made, or from an assumption in the account. In a theoretical inquiry, trace apparently incompatible results to their assumptions and vary one that could change what each result says. Keep a candidate when you can show what would follow from it for the prompt.
+**Where would a rival explanation come from?** Work back from the contrast. What could produce the observed outcome under one condition and the comparison outcome under the other? Hold that factor fixed. Could an interaction, the way we observed, or an assumption produce the contrast instead? For an apparent theoretical conflict, recover each result’s premises. Vary one that could change what follows.
 
-The loop is iterable. A selected prime hypothesis may later be replaced, narrowed, or reopened if deduction, probe work, or evidence reveals a better rival.
+What do even my rivals assume? Can I explain the contrast without that assumption? Could the [choice of evidence](https://fpf.tools/Library.Reference:9.3.2.2.1) account for the agreement? If so, model the observer’s choice too. Would I still expect the contrast with material selected another way? Keep a candidate when I can show what follows for the prompt. A rival strengthened by deduction, evidence or a probe may lead me to replace, narrow or reopen the prime hypothesis (§14.3).
 
 #### B.5.2:4.3 - Entry discipline via `U.AbductivePrompt`
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 97260
-line_end: 97496
+line_start: 97557
+line_end: 97793
 dependencies:
   - "A.10"
   - "A.10.1"

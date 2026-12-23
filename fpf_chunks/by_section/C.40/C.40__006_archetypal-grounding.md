@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 94278
-line_end: 94610
+line_start: 94580
+line_end: 94910
 dependencies:
   - "C.11"
   - "C.18"
@@ -99,13 +99,11 @@ Prepare four challenges. Each contains the valid link below and a second link wi
 
 These are exact results of the stipulated parsing operations on the eight inputs, not measurements on a production manual. Rejecting every link scores only one on each challenge; the valid/invalid pair prevents that shortcut from looking successful.
 
-Suppose Space is being developed from A while Hash is being developed from B. Both incumbents score one. Inspecting Hash explains B's failure: decoding first creates a `#` inside the filename, and splitting there changes the target. The programmer constructs C by moving the split before the single decoding operation. Hash now scores two. Test C directly on Space; it also scores two and can replace A there without another independent repair. That target test, not the Hash result, supports the replacement.
+On Hash, B decodes first, creating a separator inside the filename. Split before decoding once to obtain C. Its score rises from one to two. On Space, where A also scores one, test C directly. Its two correct decisions justify that transfer. Another Plain would add no needed distinction. Keep it only for worthwhile regression use.
 
-A proposed new Plain challenge is already solved and adds no needed distinction, so keep it only if its regression use is worthwhile. Percent is also solved by C. That success can remove it from active repair, but deleting the case altogether would lose a useful distinction: the plausible repeated-normalization variation D fails on it. Retain Percent when such a variation is a live possibility.
+**Build the missing pair (§4.6).** A, B and C give Space and Percent the same scores (1, 2, 2). What does Percent alone require of C here? Stop after one decoding even when the result still contains an escape. Let D decode again. To expose D, encode a literal escape in the filename. Neither a passing C on Percent nor a passing D on Space reveals the fault. Together, D and Percent do. A solved challenge and an inferior candidate can each make the other informative.
 
-The response profiles also explain how the comparison basis changes. Under A, B and C, Space and Percent both have profile `(1, 2, 2)`. That profile alone cannot distinguish them. Including D changes their profiles to `(1, 2, 2, 2)` and `(1, 2, 2, 1)`. The tasks did not change; the set of tried operations did. Recompute that comparison and retain the difference where it affects further development. Surface novelty such as another filename would not necessarily reveal this distinction.
-
-Now suppose one shared checker C must handle all four challenges, and a proposed change produces D. Retaining C as a specialist elsewhere does not make the changed common checker adequate. Rerun the common checker on the retained tasks: Percent falls from two correct decisions to one while the other three stay at two. That exact counterexample establishes a regression without a noisy-rate estimate. Return Percent to the repair inputs, restore single decoding and rerun the four challenges before replacing the common checker. If restoring it prevents a required new use, identify that conflict and construct another operation instead of alternating two inadequate releases. This demonstrates the shared-candidate return for a software repair; it does not demonstrate learning dynamics or an effective training mixture.
+If one checker must serve all four tasks, D loses a decision on Percent and gains none elsewhere. Keeping C as a separate specialist cannot justify replacing it. Restore single decoding and recheck all four. If another use needs two passes, find how to recognise it or change the design. This counterexample settles regression here. It gives no training schedule.
 
 For this small grammar, the order of operations in C implements the specified rule. Keep checks that distinguish plausible changes or protect a required use. A population of parsers and an automatic task generator would add burden without supplying a missing answer. The construction nevertheless explains what a larger search would have to connect: independently assessable tasks, informative variation, local repair, target-tested reuse and reconsideration of retained challenges. If the catalogue becomes incomplete, a larger search over these same binary answers supplies no missing target fact; return that information condition through C.40.CD. If the grammar changes, reconsider the affected rules and challenges while preserving results within the original scope.
 

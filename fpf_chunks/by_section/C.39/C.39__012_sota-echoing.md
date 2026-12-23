@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 90140
-line_end: 90198
+line_start: 90189
+line_end: 90249
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -46,9 +46,11 @@ For the choice of operations in §4.3.4, [Dijkstra, *Guarded commands*, §§3.3�
 
 [Van Roy, §2.3](https://webperso.info.ucl.ac.be/~pvr/VanRoyChapter.pdf#page=8) uses changes spread throughout a program as a clue to a missing language concept. [Lubin et al., *Program Sketching with Live Bidirectional Evaluation*, §§2–4](https://arxiv.org/pdf/1911.00583#page=4) use a partly evaluated program and expected results on given inputs to derive constraints on the unfinished parts for the branch being explored. **Adapt** both inquiries in §4.3.4. What work do you repeat when you revise one choice? What can you derive while it is still open? The argument for an operation on the subject depends on how the subject behaves.
 
+[Omar et al.](https://arxiv.org/abs/1805.00155) evaluate around holes in an unfinished program, retaining the context of each use. In §4.3.4.5 ask what can proceed and what must wait. For a fixed expression across jobs apply [Burris and Sankappanavar, II.10.3(c)](https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf#page=77) to columns with operations acting row by row. Realising the expression and meeting a work allowance require separate grounds.
+
 For §4.3.4, [first-order syntactic anti-unification, §3.1](https://ijcai.org/proceedings/2023/0736.pdf#page=3) recovers a common term. [Antoy and Hanus on sharing](https://www.informatik.uni-kiel.de/~mh/publications/papers/CACM10.pdf#page=4) show why using a value twice can differ from repeating the expression. Adapt [Felleisen’s macro expressibility, §3](https://doi.org/10.1016/0167-6423%2891%2990036-W) to ask whether local expansion suffices. The receiving practice determines which effects must survive. [Quipper §4.3.1](https://arxiv.org/pdf/1304.3390#page=5) distinguishes circuit generation and execution.
 
-[Ballantyne et al., *Multi-stage Relational Programming* (2025)](https://doi.org/10.1145/3729314) specialise interpreters while parts of the interpreted program are still unknown. [Kirsh](https://adrenaline.ucsd.edu/kirsh/Articles/Interaction/thinkingexternalrepresentations.pdf) examines how rearranging representations opens up inferences. **Adapt** the question of what can be done while a contribution is missing. In §4.3.4 the result can be a new operation. We need separate grounds for what someone discovers while acting or writing.
+[Ballantyne et al.](https://doi.org/10.1145/3729314) specialise interpreters with parts of the program unknown. [Adettu, Banik and Zhao](https://doi.org/10.1016/j.cola.2026.101427) explain the gains and limits of partial evaluation. [Kirsh](https://adrenaline.ucsd.edu/kirsh/Articles/Interaction/thinkingexternalrepresentations.pdf) asks what rearranging representations makes possible. **Adapt** in §4.3.4.4. Preparing an operation can spare later search. Establish separately what the agent discovers and learns in doing it.
 
 [Larkin and Simon](https://doi.org/10.1111/j.1551-6708.1987.tb00863.x) explain how layout changes search and recognition. [Hutchins](https://cse.buffalo.edu/~rapaport/575/F01/hutchins95.pdf) follows memory across participants and instruments. [DreamCoder](https://arxiv.org/pdf/2006.08381#page=5) develops both the repertoire of operations and the search for programs. In a [2026 preprint on visual construction](https://arxiv.org/pdf/2605.09985#page=9), choices of reusable parts were consistent with anticipating future use. Apply these distinctions when comparing ways of thinking. A shorter expression for past work alone cannot tell us what a practitioner will devise next.
 

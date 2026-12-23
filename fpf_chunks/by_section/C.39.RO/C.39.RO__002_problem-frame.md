@@ -6,12 +6,12 @@ section_id: "C.39.RO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__002_problem-frame.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:1 — Problem frame"
-line_start: 91574
-line_end: 91585
+line_start: 91870
+line_end: 91879
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,13 +26,11 @@ keywords:
 
 ### C.39.RO:1 - Problem frame
 
-Use this pattern when a worked way of obtaining a result should become available for changed inputs, another case or combination with other operations, and its reusable part is unclear. A correction works for three timing markers but its numbers have been copied into the next recording. A partition has been found for one set of conflicts, while the next project has different participants. A physical action succeeds once, while the conditions for repeating it remain implicit.
+Use this when a construction that worked once must serve a changed use or supply a step in another operation. You may be [correcting the result](https://fpf.tools/C.39.RO:4.3) on every run, regrouping activities when conflicts change, or trying to repeat a physical action that worked once. What could you build into the way you make it?
 
-The subject is the obtaining operation being developed: what it takes, what it does, what it returns and the conditions under which that result follows. Start from a construction whose useful steps can be recovered. B.5.RC and B.5.RA help when those steps or their reasons are missing.
+**First move.** Change one input you expect to vary. Which choice would you make differently? What led you to it? On a new recording the timing offsets can change. You can still centre the smallest and largest offsets.
 
-**First useful move.** Choose one foreseeable change of input. Identify which values belonged to the earlier case and which relations made its construction work. For a timing correction, the offsets can change while the operation remains “center the smallest and largest offsets.”
+Develop just the missing operation. Give the next practitioner its inputs, how to obtain the result and when to rely on it. Choose a usable formula, procedure, diagram or demonstration. Use an adequate operation as it stands.
 
-The result is an operation that another use can instantiate, together with its meaningful inputs, result and application conditions. A formula, procedure, diagram or demonstrated action can express the needed contribution. Select the expression that the receiving practitioner can use.
-
-Use an existing adequate operation. Develop only the part whose reuse is missing. When the question is what happened in several observed performances, A.3.1.MR supplies Method recovery. When a formal U.Method or MethodDescription claim is needed, A.3.1 and A.3.2 govern that claim after the obtaining operation has been made clear.
+Recover missing steps or reasons with B.5.RC and B.5.RA. For a method inferred from observed performances see A.3.1.MR. For formal U.Method and MethodDescription claims see A.3.1 and A.3.2 once the operation is clear.
 

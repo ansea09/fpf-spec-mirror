@@ -6,12 +6,12 @@ section_id: "B.5.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:11 — SoTA-Echoing"
-line_start: 53289
-line_end: 53292
+line_start: 53276
+line_end: 53281
 dependencies:
   - "A.10"
   - "A.16"
@@ -26,6 +26,8 @@ keywords:
 ---
 
 ### B.5.2:11 - SoTA-Echoing
+
+[Yu and Zenker’s distinction between abduction and inference to the best explanation](https://doi.org/10.1007/s10503-017-9443-9) matters in §4.2. Changing which observations we seek can suggest another explanation. Comparing rivals still takes its own grounds.
 
 [Heirung and Mesbah](https://doi.org/10.1016/j.arcontrol.2019.03.002) distinguish separating possible outputs in active fault diagnosis from controlling the probability of an error. [Niu, Shen and Yong](https://doi.org/10.1016/j.automatica.2026.113067) design inputs for uncertain affine models using information that arrives during the experiment. The bound in §4.4 follows here from the fixed offset and the admitted errors. It also shows when adapting the settings cannot help with a guarantee.
 

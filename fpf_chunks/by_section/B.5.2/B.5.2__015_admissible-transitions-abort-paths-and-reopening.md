@@ -6,12 +6,12 @@ section_id: "B.5.2:14"
 section_title: "Admissible Transitions, Abort Paths, and Reopening"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__015_admissible-transitions-abort-paths-and-reopening.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:14 — Admissible Transitions, Abort Paths, and Reopening"
-line_start: 53323
-line_end: 53350
+line_start: 53312
+line_end: 53339
 dependencies:
   - "A.10"
   - "A.16"
@@ -44,9 +44,9 @@ Not every abductive run should end in a prime hypothesis. Three non-selection ou
 
 #### B.5.2:14.3 - Reopening and rival reinstatement
 
-On reopening, name the prior prime hypothesis and the new evidence, changed scope or contradiction that prompted review. Which rival returns or enters? Has the ranking changed, the account of the question, or the question itself? A changed question needs its own entry grounds (`B.5.2.0:4.2.1–4.2.2`).
+Name the prior prime hypothesis and what prompted review. New evidence, changed scope or a contradiction? Which rival returns or enters? Did the ranking, the account of the question or the question change? A new question needs entry grounds (B.5.2.0:4.2.1–4.2.2).
 
-**What if the rival is missing?** Did a filter exclude it, or did an observation contradict it? For a known entrant, trace the first exclusion if the records allow it (C.40:4.2.1). Reconsider the grounds. If it was never proposed, try constructing it (§4.2). If you can express it but the search missed it, try a directed change. If the form itself rules it out, change the representation (C.40:4.11).
+**Missing rival?** Recover what [reached comparison](https://fpf.tools/C.40:4.8.4). If a rival was proposed, trace its first exclusion where possible (C.40:4.2.1). Did it fail a filter or contradict an observation? Reconsider the grounds. To introduce a rival try §4.2. Direct the search if it missed an expressible alternative. Change the representation if it precludes one (C.40:4.11).
 
 
 #### B.5.2:14.4 - Scope discipline during iteration

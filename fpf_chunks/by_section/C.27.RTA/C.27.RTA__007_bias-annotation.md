@@ -6,12 +6,12 @@ section_id: "C.27.RTA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__007_bias-annotation.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:6 — Bias-Annotation"
-line_start: 72117
-line_end: 72120
+line_start: 72125
+line_end: 72128
 dependencies:
   - "A.1.STM"
   - "A.15.8"

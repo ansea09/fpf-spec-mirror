@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 100739
-line_end: 100966
+line_start: 101022
+line_end: 101253
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -99,25 +99,25 @@ Return the missing contribution in terms a provider can act on: “relate this i
 
 #### C.36.RP:4.3 - Choose how the method will remain obtainable
 
-**Who needs to do what?** Keep the capability where later use needs it. An engineer who must spot a faulty interpretation needs that understanding. A specialist or AI can supply the algebra.
+**Who needs to do what?** An engineer who must spot a mistaken interpretation needs that understanding. A specialist or AI can supply the algebra. For each intended use trace who needs the construction, its inputs, a reason for a decisive step, a model they can run or an adaptation they can follow. Can we meet these needs together? A single handover may suffice.
 
-What can we keep? Do we need a contributor, practice, training, a tool or a change of method? Can we retire a superseded way? Compare applicable alternatives (C.11). If we need to invent one, use C.40.
-
-Retain the means of use. These may include a readable construction with its inputs and conditions, an explanation of a decisive step, an executable model, an example of adaptation or access to a performer. For several promises follow each through people, tools and handovers. Can we meet them together? One handover can also be judged on its own terms.
-
-When the method changes, make the new operations and conditions recoverable. Keep older variants needed for use, comparison or recovery. Restoring access can leave the method unchanged.
+Compare restoring access, retaining a contributor, teaching, changing the tool or method and retirement (C.11). Invent another option (C.40) if needed. Keep new operations and their conditions recoverable. Retain earlier variants where use, comparison or recovery depends on them.
 
 #### C.36.RP:4.4 - Arrange the selected acquisition or transfer
 
-**What must the receiver recover?** To run a procedure, recognise when to start and how to interpret the result. To adapt it, recover the dependency (B.5.RC/RA). To develop it, change an assumption or invent an operation.
+**Can a successor change the method?** For use, recognise when to start and interpret the result. For adaptation, recover dependencies (B.5.RC/RA). For invention, find what the explanation leaves open. Can the successor [devise a comparison](https://fpf.tools/C.40:4.6), locate the first need for a different contribution and [change how proposals are made or selected](https://fpf.tools/Library.Reference:9.1.1.1)? What warrants the change?
 
-**When a sign disappears with a partner**, ask what the partner noticed and what they did to make it visible. Could a record supply that difference? If the response depended on the learner’s next move, [vary the reply](https://fpf.tools/Library.Reference:7.3.3.1). Teach how to elicit and interpret it, arrange responsive help or change the joint method. A demonstration can teach a comparison while [choosing it for the learner](https://fpf.tools/Library.Reference:9.3.2.2).
+**Try the translation while we can still act.** Where two revisions call for different work, can the successor tell which is needed, express it and carry it out before committing? Start from the means they will have. What can they still notice and vary?
 
-Use the field’s methods of explanation and acquisition (C.2.8). People can practise with feedback. For AI agents distinguish training, configuration and help during use. Secure consent, means and access for contributions supplied by tools or specialists. Keep independent contributions available.
+* If the distinction vanished in translation, restore it (C.2.8). Translation can suffice when the recipient can already do the rest.
+* If they can act on a cue, find what would let them recognise the occasion. Practise that choice before the cue on new work. A teacher who selected the revealing pair has made one choice [for the learner](https://fpf.tools/Library.Reference:9.3.2.2).
+* If even a prepared performer has no way to observe or intervene in time, arrange earlier access, change the performer or tool, or redesign the work. If the performer must act alone and still cannot make the distinction after training, what must they become able to sense, remember or do? When the missing sign depended on what a partner did in reply, [can a record replace that exchange](https://fpf.tools/Library.Reference:7.3.3.1)?
+
+For AI agents distinguish training, configuration and help during use. Secure consent, access and the means of using tools and specialist help. Keep independent sources of a contribution available where the handover relies on them.
 
 #### C.36.RP:4.5 - Apply the method and use the resulting difference
 
-Delivery and access can complete a handover before first use. For implementation have the recipient interpret and apply the method. Trace which contributions they used. For spread and persistence in a population see C.36. Change a device, goal or resource when adaptation matters. If an expert supplied the missing step, can the recipient reconstruct it after departure? Restore access, interpretation, skill or the operation itself. Preserve what still works.
+Delivery and access can complete a handover of material. For implementation trace what the recipient interpreted, did and used (C.36). After a change of device, goal or help, restore the missing contribution (§4.4). If recipients must teach, can they change what help the next group receives, or only choose material within an arrangement someone else maintains?
 
 #### C.36.RP:4.6 - Keep the means of renewal available
 
@@ -127,16 +127,22 @@ Delivery and access can complete a handover before first use. For implementation
 
 Two groups can sustain each other yet each need the other to start. Suppose more partners only help. In a group still using the old practice, could anyone switch first even if everyone outside joined? If nobody could, no individual start is possible even with universal adoption outside. Change what makes joining possible or worthwhile, or arrange a joint start.
 
-**Whom should we teach first?** Draw the possible transfers in a finite network. Suppose each learner can then teach along any outgoing arrow, retains the skill and can make the transfers in turn. Group participants who can reach one another, including singletons. Check that a demonstration really enables the learner to teach. Each group without an incoming arrow needs a teacher or learner already able to start it. One start per such group suffices. Follow incoming arrows backwards between groups. A cycle would already form one group, so we reach a starting group. To teach in time, work forwards from those starts. Can each new teacher learn before the next teaching opportunity closes? Can they reach all the learners they must teach? If those opportunities conflict, more starts or a different arrangement may be needed.
+**Whom should we teach first?** Suppose each learner retains the skill and can teach along any outgoing arrow in a finite network. Verify that last ability. Group participants who can reach one another, including singletons. Each group without an incoming arrow needs a start inside. One per such group suffices when transfers can proceed in turn. Follow incoming arrows backwards between groups. A cycle would form one group, so we reach a starting group. Work forward to check deadlines. Missed or competing opportunities can require extra starts or a different arrangement.
 
-**What if several contributions must meet?** For a finite repertoire of compatible contributions, use closure (C.39.SMS §4.4) to find what can start. Suppose adding one never disables another and individually available contributions can all be obtained together. With $X$ in hand let $B(X)$ give all possible additions with initial help, including joint starts, and $R(X)$ all we can renew under ordinary conditions.
+**Which contributions must meet?** In a finite repertoire suppose extra contributions never hinder us and attainable contributions stay usable together. Include joint ways of making them.
 
-* Retain gains. Repeat $X ↦ X ∪ B(X)$ until stable. A first step beyond this set would already have been available.
-* Keep what participants learnt, withdraw temporary help and repeat $X ↦ X ∩ R(X)$ from those reached. Every set they can renew together survives each removal since extra contributions cannot hurt. At stability the survivors meet one another’s needs, giving the largest renewable set among those introduced.
+* [Find a start](https://fpf.tools/B.1.1:4.4). From what we have, add everything obtainable with initial help, including joint starts. Repeat to stability. Include ordinary operations available during preparation.
+* **Can we keep going?** Remove temporary help. Strike out each contribution we cannot renew from what remains. Repeat to stability. Every jointly renewable set within our reach survives, since extra contributions cannot hurt. The survivors now meet one another’s needs. This gives the largest renewable set among those introduced.
 
-Each strict step adds or removes at least one contribution. With explicit rules revisit only those affected. A single feasible start and renewal can suffice. For adoption, establish how participants respond. If two groups need the same tutor at once, test joint access for both initial learning and renewal (C.30.ILC §4) before relying on either calculation.
+Each change adds or removes a contribution. Revisit affected rules. One feasible start and renewal can suffice. If withdrawal opens new ways to learn, include their effects before judging renewal. If two groups need one tutor at once, check [joint access](https://fpf.tools/C.30.ILC:4) at startup and later. Establish actual adoption separately.
 
-**When today's learners must also teach.** A skill can outlive the means to teach or revise it. A teacher who compared rivals may pass on only the winner. [What can successors learn from the teacher’s own successes](https://fpf.tools/E.23.CDI:4.2.2)? A recording can preserve the contrast for newcomers after the last teacher leaves.
+**When learners must teach.** A recording may let the second group recognise a contrast. If the teacher [showed only the winner](https://fpf.tools/E.23.CDI:4.2.2), can they obtain fresh material, produce a rival, vary both, interpret a reply and change what they offer?
+
+**Let the first group withdraw.** What must the third group discover? Have the second group find where they themselves could skip that discovery. From what let them skip it, [design a job that needs it](https://fpf.tools/C.40:4.6.1). Now take the third group’s point of view. Can we still finish with what we have? What can we skip that our teachers could not? Can we devise our own comparison before a hint? Who can [give us the means](https://fpf.tools/C.39:4.3.4.5), including freedom to explore unfinished proposals, without [giving the choice away](https://fpf.tools/C.44:4.6)? Observe who noticed the occasion, devised the comparison and used it. Can the new teachers do the same for others?
+
+**Choosing help?** Hold the first handover fixed. Compare similar newcomers receiving different offers the second group can prepare. Two traditions always passing on their own material leave this open.
+
+**Preparing teachers?** Match experience *before* preparation, work, learners’ starting capabilities and outside help. Let teachers invent what to offer. Identical lessons can erase that gain. If the whole effect travels through the material, count it only once.
 
 Suppose we need to keep the practice going through successive handovers. Can we keep the ability to pass it on as well as to use it? For a finite account, distinguish the situations that change how participants can work or pass on the practice. Include the available variants, people, records, time and means to replenish them. Where several people must contribute, follow the whole arrangement.
 
@@ -232,11 +238,9 @@ The accepted trade-off is the time and support needed to make a missing operatio
 
 #### C.36.RP:11.2 - What should remain available before its later use is known?
 
-**Adapt:** keep a promising method with the means of trying a worthwhile variation, as in §§4.1 and 4.6. The serious alternative is to retain only methods needed by currently specified work. That alternative protects time and attention when continuity of a stable activity is the task. For exploration, it can discard the very operation from which a new question could be developed.
+**Adapt** [Stanley and Lehman’s stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) (§§4.1, 4.6). Keeping only methods with a known use protects attention in stable work but can lose the means to develop a question. [Enhanced POET §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf) combines relative difficulty, novelty and transfer in computational environments. Retain a promising variation when its attainable gain warrants the cost to present work (C.18, C.19, C.40). Revisit when feasibility or cost changes or a cheaper means appears.
 
-Stanley and Lehman's [2015 stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) supplies this challenge to selecting solely by a known destination. [Enhanced POET (2020), §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf), supplies a computational construction in which difficulty relative to available agents, novelty and transfer work together. Its experimental environments support that combination under their conditions; they do not determine how a laboratory or ensemble should teach and retain its methods.
-
-With a fixed retention and practice budget, preserving the possibility of variation consumes resources that could support present work. Accept that trade-off where an attainable continuation is worth trying; §4.6 uses C.40 to develop it and C.18/C.19 for the relevant archive and live-pool choices. Retain an earlier variant when continued use, comparison or recovery needs it (§4.3). Reconsider retention when the variation becomes unattainable, its means become too costly, or another arrangement supports the useful continuation with less burden.
+**Who maintains the transfer?** [Saral et al. (2026), experiments 1 and 2](https://academic.oup.com/pnasnexus/article/5/4/pgag090/8541945) found improvement even in the pure transmission condition. The experimenters arranged for the last two configurations and their payoffs to reach the next participant. In §4.5 separate improvement within such an arrangement from the ability to renew or redesign it. In [Perez & Derex (2026), Fig. 2c](https://doi.org/10.1098/rspb.2026.0619) each branch passed the same kind of material twice. The mixed histories in §4.6 are a proposed comparison.
 
 [Morris, *Contagion*, §5](https://snap.stanford.edu/class/cs224w-readings/morris98contagion.pdf#page=13) explains how ties can sustain a choice. Section 4.6 asks who could move first and uses [Acharya et al., Theorem 14](https://arxiv.org/pdf/1001.4213#page=5) on reachability. A contact only counts if it supports the required transfer. DTM.4 §5.3 shows what an adoption claim would require beyond a reason to change.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:5 — Archetypal Grounding"
-line_start: 91522
-line_end: 91529
+line_start: 91818
+line_end: 91825
 dependencies:
   - "B.1"
   - "B.5.MR"

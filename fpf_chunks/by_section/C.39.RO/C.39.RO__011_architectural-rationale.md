@@ -6,12 +6,12 @@ section_id: "C.39.RO:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__011_architectural-rationale.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:10 — Architectural Rationale"
-line_start: 91795
-line_end: 91804
+line_start: 92065
+line_end: 92070
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,11 +26,7 @@ keywords:
 
 ### C.39.RO:10 - Architectural Rationale
 
-Case recovery and reusable-operation construction have different results. Recovery makes an existing construction available; this Method changes how it can be instantiated or combined. Stating the receiving variation prevents expansion into a general library-design task.
+Recovery tells us how it was done. A reusable operation lets us do it with changes. Parameterising exposes a choice, composing connects contributions and replacement restores a needed step. The receiving work determines what can travel together. Extreme offsets bound residuals on any recording’s markers. A workshop organiser can group compatible activities without preserving their order. An editor needs consecutive groups. A dispenser operator needs grounds for steady flow.
 
-Meaningful inputs and conditions hold the proposed scope together. Parameterization exposes variation, composition connects available contributions, and replacement repairs a constituent that no longer serves the use. Their subject arguments explain why the resulting operation works.
-
-From the extreme offsets a developer can derive a bound for any recording’s markers. The workshop organiser can group compatible activities freely. The recording editor needs consecutive groups of markers. The dispenser operator needs grounds for assuming a steady flow. Each transfer depends on what the mathematical construction preserves for the receiving operation.
-
-An operation can be described in different forms. Its use depends on recoverable meaning and available performance, while formal Method and description classifications are governed by their own patterns.
+Whatever the expression, recover what it means and who can perform it. For formal classifications see §1.
 

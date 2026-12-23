@@ -6,12 +6,12 @@ section_id: "C.39.RO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__003_problem.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:2 — Problem"
-line_start: 91586
-line_end: 91591
+line_start: 91880
+line_end: 91883
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,7 +26,5 @@ keywords:
 
 ### C.39.RO:2 - Problem
 
-A successful case mixes reusable relations with its values, available resources and incidental choices. Copying the whole case can fail when any of those particulars changes. Replacing all its nouns with variables can fail as well: the result may have depended on a fixed geometry, an allowed operation or a physical condition that the generalized description has erased.
-
-The practitioner needs to expose what another use may vary while retaining how the result is obtained. This work can also reveal a useful limit: the generalized operation may return an obstruction or an unattainable tolerance for some inputs.
+Copying the correction keeps the answer for the old recording. Making every number variable can lose a fixed geometry, a permission or a physical condition the construction needs. How can I tell what to vary, how to vary it and when the same construction can tell me only why my target is out of reach?
 

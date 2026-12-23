@@ -6,12 +6,12 @@ section_id: "C.44:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__008_conformance-checklist.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:7 — Conformance Checklist"
-line_start: 100511
-line_end: 100519
+line_start: 100794
+line_end: 100802
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

@@ -6,12 +6,12 @@ section_id: "C.39.RO:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__007_bias-annotation.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:6 — Bias-Annotation"
-line_start: 91760
-line_end: 91765
+line_start: 92034
+line_end: 92037
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,7 +26,5 @@ keywords:
 
 ### C.39.RO:6 - Bias-Annotation
 
-Under E.3's five Principle-Taxonomy lenses (Gov, Arch, Epist, Prag and Did), this Method favors constructions whose steps and conditions can be recovered. Its mathematical and programming examples show how to recover those steps and conditions. Skilled bodily or collective practice may need demonstrations, observation or other descriptions to expose the same operational dependencies.
-
-People and computational agents can contribute different parts of this work: recovering a case, deriving a relation, testing an implementation or supplying a physical condition. Their division of work follows the operations and available capability.
+Under E.3’s Gov, Arch, Epist, Prag and Did lenses, this Method favours recoverable steps and conditions. A mathematical or programming illustration can help a reader follow one step. Skilled bodily or collective work may need observation, demonstration or another account. Divide recovery, derivation, implementation trials and provision of physical grounds among people and computational agents by what each can do.
 

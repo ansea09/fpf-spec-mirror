@@ -6,12 +6,12 @@ section_id: "A.7.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.2/A.7.2__001_intro.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.7.2 — FPF Ontology-Premise Reconciliation"
   - "A.7.2:intro — Intro"
-line_start: 28450
-line_end: 28455
+line_start: 28451
+line_end: 28456
 dependencies:
   - "A.10"
   - "A.7.1"

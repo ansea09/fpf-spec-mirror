@@ -6,12 +6,12 @@ section_id: "A.15.10:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__002_problem-frame.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:1 — Problem frame"
-line_start: 35438
-line_end: 35445
+line_start: 35439
+line_end: 35446
 dependencies:
   - "A.15"
   - "A.15.5"

@@ -6,12 +6,12 @@ section_id: "E.23.CDI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__005_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:4 — Solution"
-line_start: 128582
-line_end: 128707
+line_start: 128869
+line_end: 128994
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -63,15 +63,13 @@ Use this branch when deciding how a holder will acquire or obtain a contribution
 
 A methodologist may reconstruct and criticise the method, an author describe it and a performer enact it. One agent may do all three. Seek a missing explanation from its source or author. Where the operation itself is missing, [find or develop it](https://fpf.tools/C.39:4.3.4) before diagnosing a learner’s difficulty.
 
-**What part of the help can the holder learn to provide?** Work back through a useful reply. Did the helper select the relevant source, pose a question or notice an occasion to ask? Take a choice the holder needs. Let them practise making it. Keep the means of doing the work. To learn to select a source, they need access to the collection and a reason to prefer one source over another. Handing over just the right page settles the selection. Withdrawing access defeats it.
+**What part of the help can the holder learn to provide?** Who noticed the need, chose a source and drew the inference? To practise choosing a source, keep access to the collection and a reason to prefer one. Opening the right page settles the choice. Removing the collection defeats it.
 
-Ask the holder to predict where the old choice would mislead. Have them find or build that contrast and try their way on both sides. Compare with what actually happens and let them revise it. If they can compare but miss the need, draw attention just to the occasion. Then have them [devise their own cue](https://fpf.tools/C.39:4.3.4). If they can do both, let them try from the ordinary start. To establish earlier ability, seek an attempt before help. To see what they can do now, use fresh work.
+**Where should help stop?** [Prepare the work](https://fpf.tools/C.39:4.3.4.4) up to the choice. Vary what should change it. If the preparations look alike to the holder, what else can they consult? If [the offer reveals the answer](https://fpf.tools/C.44:4.6), let the holder prepare that part. Could supplying what follows give them more chances to choose? Would they still see what calls for revision?
 
-**Which tasks will still be possible after the same preparation?** Where an option can first be lost, try one move across the situations the holder could still confuse. After each possible outcome, can the holder recognise the task, switch and finish with the remaining help? Try waiting too, including late signals (C.27.RTA:4.4).
+**When do I offer help?** Leave time for a first attempt and for using the reply. [Can I tell when both are possible?](https://fpf.tools/C.27.RTA:4.4) Let the holder find where the familiar choice could mislead, devise a contrast and try both ways. Compare the results with the prediction. What, if anything, needs revising? If they can compare but miss the occasion, cue just that and let them [devise another cue](https://fpf.tools/Library.Reference:9.4.6). Observe fresh work from the usual start for present ability. To judge ability before help, seek an earlier attempt.
 
-For example, a technician can take just one course to qualify for Friday. Only Monday’s covers both possible jobs. Each Thursday course qualifies them for one. If the job is announced on Wednesday they can wait and choose the right course. If they may learn it only on Friday, waiting past Monday loses the guarantee.
-
-One plan must cover the promised range ([C.39 §4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). Compare earlier notice, learning a common operation, keeping a source available with a cue to reopen it (A.6.3.CSC:4.5.1) and arranging a service. If even an informed holder cannot do the work, change the means or the offer.
+**What must be learnt together?** Where an option can first be lost, can the holder take one first step that works in every situation they cannot yet tell apart? After each possible outcome, can they recognise the task, switch and finish with the help left? Try waiting too (C.27.RTA:4.4). When must the holder start learning an indispensable operation? Count only opportunities they can recognise and use. Compare earlier notice, a common operation and calling for help in time. With enough notice, compare separate preparations ([C.39 §4.3.4.1](https://fpf.tools/C.39:4.3.4.1)). If knowledge alone cannot secure the result, change the means or the offer.
 
 **Compare attainable arrangements.** Count preparation, practice, feedback and displaced work. Who will choose the next move?
 
@@ -81,19 +79,17 @@ One plan must cover the promised range ([C.39 §4.3.4.1](https://fpf.tools/C.39:
 | Adaptive sequence | The next example or task depends on the attempt. | Who chooses from which feedback and when do they stop? Include observing and choosing. Could a fixed sequence do as well for less? |
 | Provision or reconfiguration | A tool, rule, specialist or division of work fills the gap. | Can we sustain it? Installation can change an equipped holder’s capability. A service can supply the result. What has the holder learnt? |
 
-**Connect help to later work.** What must the next attempt receive and produce, and for whom? Keep permitted tools and cooperation. Protect service by rehearsing separately or retaining qualified provision until the replacement works. Resolve conflicts over time, workload or acceptance with those responsible.
+Keep permitted tools and cooperation. Rehearse separately or retain qualified provision until replacement works. Resolve conflicts over time, workload or acceptance with those responsible.
 
-**What does feedback warrant?** Progress on an exercise or batch can guide the next offer. If work still fails, do the material and feedback reveal the missing relation? If another contribution suffers, revise against the whole result and protected conditions. A control Method may approximate well enough. Develop a better estimator only where it matters.
-
-Give the supported contribution, proposed change, expected effect and next check. Separate assisted success, independent use, retention and transfer. Compare before and after (§4.3) for acquisition and attribution. Explain human learning, computational training and organisational coordination in their own terms.
+Use feedback to choose the next intervention. Does it reveal the missing relation? Is another contribution suffering? Improve estimation only where it affects the choice. State the change, expected effect and next check. Separate assisted success, independent use, retention and transfer. Compare before and after (§4.3). Explain human learning, computational training and organisational coordination in their own terms.
 
 ##### E.23.CDI:4.2.2 - Did practice help the holder learn from the next source?
 
-Should we teach the operation, change the explanation or provide help? On unfamiliar material distinguish recovering the rule (C.2.8 §4.4), noticing when it applies unaided and carrying it out. For an AI agent distinguish its own search, a supplied passage and a supplied choice. Match access to memory, tools and help.
+**Should I change training, explanation or help?** On unfamiliar work, can the holder recover the rule (C.2.8 §4.4), recognise when it applies and use it? Match access to tools, memory and help. For AI agents distinguish search by the agent, a supplied passage and a supplied choice.
 
-**What must I learn before I can ask?** Could the same notes support my choice yet leave a rival undecided (C.39.SMS §4.3.1)? What prompts me to check? Who can still tell? If details stay in a source, a reminder inside it cannot prompt me to open it unless I can see the reminder first. Can I spot the need, obtain help and detect a plausible error in the reply? A cue naming the missing fact lets me practise finding it. To see whether I notice the gap myself, leave that cue out on a fresh task. Silence leaves open what I noticed, remembered and could do (C.44 §4).
+**What must I learn before I can ask?** Which rival do my notes leave open (C.39.SMS §4.3.1)? Who can tell? A reminder hidden inside a closed source cannot prompt me to open it. Can I spot the need, obtain help and detect an error? A cue can teach retrieval. To observe recognition, leave the cue out on fresh work. Silence alone leaves noticing, recall and ability open (C.44 §4).
 
-**Can practice favour a wrong rule?** What else fits every demonstration? Find a feasible change on which the rules disagree. For example, two judges always receive identical answers. One generation or two? Either fits a generator that always repeats itself. Now let it vary. To compare judgements keep one answer and its evidence. To study variation, run the generator afresh on the same question. Teach why. Leave the next choice open (C.39 §4.3.4).
+**Can practice favour a wrong rule?** What else fits every demonstration? [Find a feasible change on which the rules disagree](https://fpf.tools/C.40:4.6). Repeated runs of a generator can look like one answer shared by two judges. What if the output varies? To compare judges keep one answer and its evidence. To study variation run the generator afresh on the same question. Teach why. Leave the next choice open (C.39 §4.3.4).
 
 **When will examples suffice?** In [preference-based teaching](https://proceedings.mlr.press/v49/gao16.pdf#page=2) a learner prefers some rules to others. Suppose the learner has finitely many rules in a fixed strict partial order. A rule *fits* when it agrees with every demonstration as the learner interprets it. Any fitting rule with no preferred fitting rival can win. A fixed ranking gives the first rule that fits. Prior learning can put a wrong rule first even as both explanations get shorter (C.39.SMS §4.4).
 
@@ -118,9 +114,13 @@ Take the largest selection that fits $h$ **and lacks that support**, $M = E_h \s
 
 **When can more examples only help?** Suppose every possible winner of the first lesson is sound. If further demonstrations fit every sound rule, those winners remain. Each other original survivor still loses to one of them by transitivity and finiteness. So a sound choice stays secure.
 
-If a combination cannot occur, a failure needs a feasible witness. If a needed contrast is missing, find or construct it. Or explain what makes **either** choice sound. Can the learner now reject the poor rule? If a demonstration changes the repertoire, interpretation or preference, follow that change. For an unknown learner, seek a plausible rival and a difference the learner could notice. Check the next use.
+**What if only certain lessons are possible?** Can the required items occur together in any allowed lesson? The unrestricted guarantee still suffices for these lessons. To show an exclusion necessary we need an allowed lesson exposing the loss. The largest lesson fitting a poor rule may be forbidden.
 
-**What did practice contribute?** Even without knowing how learners choose, compare one outcome with (+) and without (−) access to the rule on otherwise equivalent facts. Write `g(a,+)` and `g(a,−)` for the rates after practising the operation on other material (`a = 1`) or comparable alternative practice (`a = 0`). For a causal comparison randomise practice and access independently where appropriate. Include those who failed to learn and prevent answers spreading across conditions. If withholding the rule puts work at risk use a separate exercise.
+For an exact answer take the allowed lessons containing the required items. Each needs a fitting rule. Each unsuitable rule that fits must lose to a preferred rule fitting **that lesson**. Otherwise it could win. Judge suitability with the support the lesson leaves. Different lessons can have different winners. If teaching changes ability, interpretation or preference, reconsider the rivals. With an unknown learner try a plausible rival and an observable difference. Check the next use.
+
+**What did practice contribute?** Two preparations can look alike until learners get a chance to learn something more. What could they now work out from a new source? Let it supply the missing premise and leave the inference open. To test finding the source, leave that choice open too.
+
+Compare the same outcome with (+) and without (−) access to a rule on otherwise equivalent facts. Write `g(a,+)` and `g(a,−)` for the rates after practising the operation on other material (`a = 1`) or comparable alternative practice (`a = 0`). For causal inference randomise practice and access independently where appropriate, include unsuccessful learners and prevent leakage. Use a separate exercise if withdrawal puts work at risk.
 
 `J = [g(1,+) − g(1,−)] − [g(0,+) − g(0,−)]`
 

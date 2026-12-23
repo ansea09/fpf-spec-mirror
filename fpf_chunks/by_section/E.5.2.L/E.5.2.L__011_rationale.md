@@ -6,12 +6,12 @@ section_id: "E.5.2.L:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__011_rationale.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:10 — Rationale"
-line_start: 107437
-line_end: 107440
+line_start: 107724
+line_end: 107727
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

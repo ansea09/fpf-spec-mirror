@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.UNM.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
-line_start: 40462
-line_end: 40919
+line_start: 40457
+line_end: 40914
 dependencies:
 keywords:
   - "CV→NCV"

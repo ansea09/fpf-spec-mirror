@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.1.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
-line_start: 44098
-line_end: 44295
+line_start: 44093
+line_end: 44294
 dependencies:
   - "A.1"
   - "A.10"
@@ -137,14 +137,18 @@ Apply a graph test only where its correspondence holds. Adjacency alone establis
 
 **What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
 
-**For reusable inputs**, try this calculation. Fix finitely many items and operations for the comparison. Suppose an authorized performer can always deliver the stated output given all the inputs of an operation. Results stay available together. Extra items cannot interfere. Include a distinct version or source wherever it changes usability.
+**What can we build from here?** Take finitely many reusable inputs, products and operations. Include versions and origins that affect use. Given the inputs together, an authorised performer can always make the product. Results stay available together and extra items cannot interfere.
 
-1. Mark what the successor can use at the start. Whenever all inputs of an operation are marked, mark its output. Record which operation and earlier marks justify each new mark. Stop at the goal or when no more marks follow. For a large list, start each count at the number of inputs to one operation. On the first mark of any item, including a starting item, subtract one for each operation needing it. An operation is usable as soon as its count is zero.
-2. Follow the marks back to recover a construction. To rule one out, run to a standstill with all permitted operations for that start. If a construction produced an unmarked item, the first such item would have all its inputs marked. The procedure would have marked it too. A cycle alone supplies no first result.
+1. Mark what the intended maker can use at the start. When all inputs of an operation are marked, mark its product. Keep the first justification for each mark. If one construction suffices, stop at the goal and follow the marks back. For a large collection count missing inputs per operation. Process each first mark once, including initial ones. With lists of uses, one visit per input occurrence suffices. Mark products of operations with no inputs at the outset.
+2. To rule out a construction, include all permitted operations and continue until nothing new follows. Any first missing product in a construction would have had all its inputs marked. A cycle alone gives no first product.
 
 **Can we preserve every construction's result?** Suppose a future job can supply exactly the inputs of any old operation and request even an intermediate result. Use the same meanings for inputs and outputs. Treat a standing supply as an operation with no inputs. Write `N(I)` for everything the successor can obtain from its standing supply and inputs `I`. For each old operation `I → y`, test `y ∈ N(I)`. A failure with all permitted ways considered gives a lost job. Success on every operation suffices. In any old construction substitute the new ways in the order the old results became available.
 
 For a narrower job, start with its actual inputs and ask for the required outputs. A successor might bypass a lost intermediate. To choose what to keep for several possible jobs, see C.18 §4.4.3. If inputs are consumed, choices conflict or time matters, check the combined work under those limits (C.40.JF §§4.3–4.4).
+
+**What could get us started?** Suppose we can obtain extra inputs once and keep them. Mark everything we can make unaided. Still short of the goal? Start with the goal and collect a group of missing products. For every way to make a member, include at least one missing input. Repeat for newly included inputs. Include things with no maker if needed. We must supply something in that group. Otherwise what could we make first?
+
+Consider **all** groups of missing items that contain a required product and in which every way to make a member needs a member as input. Supplying at least one member of each group suffices. Otherwise all the items still missing at a standstill form a group we missed. For independently available extra inputs, try adding one obtainable member of the group just found. Mark again. Branch over alternatives at each impasse. Every sufficient provision must enter that group, so we can find one if any works. Stop a branch at success or when entry is impossible. Search can be exponential. [Combine sufficient sets](https://fpf.tools/B.5.RR:4.3.1) when several products share inputs. [What if the very way of making things must change?](https://fpf.tools/C.39:4.3.4.4)
 
 **Which alternatives must we compare?** Sometimes we already know the sufficient combinations. Think of several lists of inputs. The supply suffices exactly when it includes every item on at least one list. How can we replace the lists without ruling out any supply that used to suffice?
 

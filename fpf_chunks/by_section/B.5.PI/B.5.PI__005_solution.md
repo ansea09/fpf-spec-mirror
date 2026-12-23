@@ -6,12 +6,12 @@ section_id: "B.5.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__005_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:4 — Solution"
-line_start: 54121
-line_end: 54200
+line_start: 54110
+line_end: 54189
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,27 +27,29 @@ keywords:
 
 ### B.5.PI:4 - Solution
 
-**At an ordinary work occasion, recover the use and what it takes; compare; keep what the account misses; form a question or retain the cue; obtain a worthwhile next contribution; return to the whole work.** These moves form one connected method. Enter where a contribution is missing, return when a comparison changes the question, and stop when the receiving use is settled. The links below supply operations, not an obligatory chain of pattern applications.
+**Where will the result be used? → What had to happen for that to work? → What could my way of looking miss? → Which question would change what we do? → Who can supply the next contribution? → How will we use it?** Start where the difficulty arises. Keep a cue when the question eludes you. Stop when the intended use is settled.
 
 #### B.5.PI:4.1 - Give the work an occasion to become a question
 
-Select a bounded occasion for inquiry before anyone has to report trouble. At a handover, ask the producer to show what the recipient needed and how they obtained it, including useful work omitted from the official account. In preparing a handover, trace the intended result into its next use. A drawing or description can let you locate a question that would change the proposed work.
+**Where would I get a reason to look?** Pick a consequential choice. Before the answer, what would I take for granted? Try carrying the result into its next use. What might someone have to add, undo or decide afresh? Ask the recipient to show you. You can try this alone, even on a drawing.
 
-Choose an occasion with some prospect of a useful comparison: a consequential decision, a result passed to another performer, a recurrent activity whose effort is poorly understood, or an available contrasting case. A small agreed sample can expose something that reviewing only failures would miss. Do not require every occurrence to undergo this examination. Keep the immediate work and its constraints in view.
+**Could I go on being wrong without finding out?** Imagine I had misunderstood what was wanted. What else might I set out to achieve? Work from each aim to the first thing I would do differently. Now follow my usual actions. Whom would I ask? What would I never see? If both aims fit everything I would encounter, even perfect work along that route can leave the mistake undiscovered.
 
-Choose the occasion in light of what you have been asked to find. One handover can yield a worthwhile question when you are free to explore. For a question about why a difficulty recurs in the practice, follow the work that produced the result and what happened when others received it. The same visible outcome might arise from a fixed constraint, a choice by the producer or a recipient's adjustment. Look for something that distinguishes these explanations, such as the information available before a choice or how the result was used. A rule covering all the relevant work can explain a recurring dependency. Its use on a particular occasion and the frequency of an outcome call for grounds about that work.
+**Change how the evidence reaches you.** Finish the thought “I can skip that source because …”. What change could defeat the reason? Look where it would have an effect, perhaps in another participant’s use of the result. Or try the operation that the usual reading rules out. What would you expect to see under each reading? If useful evidence is already there, arrange to see it. If the difference would arise only in response, [make that exchange possible](https://fpf.tools/Library.Reference:7.3.3.1). Under which reading would a trace have been made, kept and found in this search? Only then can its absence rule that reading out.
 
-A performer may adopt this as a habit; a teacher, team or tool maintainer may make it available through A.15.11. For example, an existing handover conversation can include “Show what the recipient can do with this, and what you had to add to make that possible.” This question does not anticipate a specific error. A publication alone does not establish the habit or supply the conversation. If a result, its use or an attentive participant is unavailable, identify which comparison or conclusion needs that access. Use what the occasion already establishes, or preserve the cue when that is all it supports.
+**Before anyone suspects trouble**, look where a choice closes off a source of evidence. Compare a proposal we kept with one we rejected. How could we learn what the rejected proposal could do? An agreed sample drawn before selection can reveal a question. [Give the work an occasion](https://fpf.tools/A.15.11:4.3) suited to the cost and consequence. Then return to the work.
+
+**Why does this keep happening?** Trace a handover through both sides. What did the producer decide? What did the recipient repair? Was either move forced? A standing constraint can explain a recurring dependency. Establish separately when it applied and how often the repair occurred.
 
 #### B.5.PI:4.2 - Compare before deciding what is wrong
 
-Connect the intended use with an accessible episode. Try using the result, ask its recipient to demonstrate the use, compare an available prediction with what occurred, or work through a nearby case whose consequence can be established. Include the adjustments that made a successful outcome possible. Keep observations, memories and constructed cases distinct.
+Try the intended use (§4.1), compare prediction with outcome or work through a nearby case. Include what made success possible. Keep observations, memories and constructed cases distinct.
 
-Ask what makes an apparent difference acceptable or inevitable. “This always happens” states frequency; it does not establish adequacy. “The procedure was followed” supports conformance; it does not establish that the procedure answered the receiving question. Conversely, unfamiliarity does not make a result defective. A symbol that looks like a numerical answer may be an agreed status marker; an adjustment may preserve a necessary constraint.
+Was the difference acceptable or inevitable? Frequent occurrence or compliance with a procedure leaves fitness for use open. Something unfamiliar can be quite in order. A number can mark a status. An adjustment can protect a constraint.
 
-Use subject knowledge to interpret the comparison. When that knowledge is missing, the question may concern what the result means or which conditions justify its use. Do not invent the missing observation or explanation. If the available account explains the difference and supports the intended use, continue the work without creating a problem.
+What does it mean here? Which conditions warrant its use? Seek missing grounds in the field. When the account explains the difference and supports the use, carry on.
 
-An **anomaly** is a difference relative to an account, expectation, comparison class or intended use that merits consideration. Make that reference clear when it affects the next move. Statistical rarity, a breached requirement, a felt mismatch and an unused possibility are different reasons to look. **Problematization** develops or questions what is taken for granted so that a consequential question becomes possible. It can change the comparison itself: something previously normal can become questionable under a better account. Anomaly detection therefore need not be completed before problematization starts.
+An **anomaly** is a difference worth investigating. Compared with what? An expectation, similar work or a requirement may suggest different questions. **Problematization** can begin even earlier. Challenge the grounds for taking something for granted (§4.1). The new comparison can make an unused possibility visible where everything looked normal.
 
 ##### B.5.PI:4.2.1 - Use a mantra to look for an unrecognized problem
 
@@ -97,11 +99,9 @@ If no worthwhile improvement is available, retain the adaptation where continuat
 
 #### B.5.PI:4.6 - Keep the opening usable while the whole work continues
 
-After use, examine whether this occasion brought something consequential into consideration and whether the result justified its burden. Change an unhelpful question, move a disruptive occasion, obtain a missing response, or remove a ritual that produces only ticks. Passing an execution checklist can support selected claims; it does not close concerns outside those claims. A known-condition checklist is designed through A.15.11, while the present method keeps a way to question what that list leaves unexamined.
+Could someone use the answer? A worker denied access to outcomes cannot inspect them. If raising a concern draws a penalty, change the conditions of joint work. Consider a pause, replay or another observer where a question could interrupt a bodily action or cost a choice.
 
-Make it possible to respond. A worker with no access to receiving outcomes cannot inspect them. A request that nobody can answer does not supply assistance. When raising a concern is punished, changing the conditions of joint work may be necessary; asking for greater personal vigilance does not repair those conditions. Choose support the participants can use when the question arises. Weigh what the observer would supply against the effort of observing, asking and following up. A continuing arrangement can be worthwhile when the need recurs.
+What did the occasion bring to light? What did it cost to notice and act? Move a disruptive question, replace one nobody could answer or drop a ritual. Use [C.41](https://fpf.tools/C.41:4.2) for known checks. Keep a way to find what they omit.
 
-One action can produce a result, keep it usable and help its performer learn. To decide whether an inquiry forms part of the prescribed Method, inspect its construction rule under B.1.5. To explain what the worker actually did during this job, identify the action and its contribution under B.1.5.EW. A separate claim that the worker can repeat the inquiry under other conditions needs evidence of that capability.
-
-In a time-critical or bodily action, a pause, later replay or another participant's observation may preserve the whole better than an added question during execution. Human learning and changes to an AI system's access, instructions or training require their respective methods. An answer obtained with supplied guidance is not evidence of later independent recognition.
+A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? Could the performer initiate another [without that prompt](https://fpf.tools/C.39.RQ:4.1.1)? An agent might need other access or guidance. Establish changes in human skill or in an AI system’s behaviour on the work in question.
 

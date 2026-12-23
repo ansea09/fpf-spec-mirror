@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__001_intro.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:intro — Intro"
-line_start: 13017
-line_end: 13021
+line_start: 13018
+line_end: 13022
 dependencies:
   - "A.3.2"
   - "C.37"

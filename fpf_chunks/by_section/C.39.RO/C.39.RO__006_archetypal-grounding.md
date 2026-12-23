@@ -6,12 +6,12 @@ section_id: "C.39.RO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:5 — Archetypal Grounding"
-line_start: 91697
-line_end: 91759
+line_start: 91975
+line_end: 92033
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -77,13 +77,9 @@ Suppose we expect one new conflict. We have yet to learn which, and the recipien
 
 #### C.39.RO:5.3 - Retain a physical condition when reusing a dispensing operation
 
-A dispenser supplied 50 millilitres during a 2.5-second open interval. A proposed reusable operation would dispense a requested volume V by opening for V/20 seconds.
+A dispenser delivered 50 millilitres in 2.5 seconds. Should we change all its opening times? That observation alone says what happened once. Suppose instead we have grounds for steady flow of 20 millilitres per second, allowing for opening and closing. For a request of 80 millilitres, open for 4 seconds.
 
-A subject model can justify that operation under a constant flow of 20 millilitres per second over the chosen interval, with the opening and closing effects already accounted for. Under that model, a request for 80 millilitres gives 4 seconds.
+At a new steady rate of 10 that would deliver 40. Doubling the time for the next attempt repairs the setting and spoils the old one if applied there too. Work back from the volume to the choice of duration (§4.3). Use the rate of the setup as an input. At steady positive rate q deliver V by opening for V/q seconds, here 8. Obtain the rate in time to set the duration.
 
-Suppose the receiving setup instead has a stated constant flow of 10 millilitres per second. Keeping the old four-second action would supply 40 millilitres. Exposing flow q as an input repairs the construction to duration V/q, for positive q under the stated constant-flow conditions; 80 millilitres then takes 8 seconds.
-
-When flow changes during discharge, V/q with an unqualified constant no longer supplies the volume-duration relation. C.16.MR can construct the measurement relation, and A.3.3.TR can supply the changing-state account. The useful outcome here may be the identified missing relation and continued use of the earlier operation where its original conditions hold.
-
-The numerical cases instantiate supplied models. The single 50-millilitre observation supports that observed outcome; a repeatability claim for the real apparatus needs its corresponding physical basis.
+These predictions need physical grounds for reuse. When flow varies during discharge, retain the steady rule where it applies and develop the missing relation elsewhere (C.16.MR for measurement, A.3.3.TR for changing state).
 

@@ -6,12 +6,12 @@ section_id: "B.5.MR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:11 — SoTA-Echoing"
-line_start: 52118
-line_end: 52123
+line_start: 52105
+line_end: 52110
 dependencies:
   - "B.1"
   - "B.5.FM"

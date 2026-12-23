@@ -6,12 +6,12 @@ section_id: "C.32.LCA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 82689
-line_end: 82700
+line_start: 82697
+line_end: 82708
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"

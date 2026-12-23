@@ -6,12 +6,12 @@ section_id: "C.39.RO:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__004_forces.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:3 — Forces"
-line_start: 91592
-line_end: 91602
+line_start: 91884
+line_end: 91894
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -28,10 +28,10 @@ keywords:
 
 | Force | Tension |
 | --- | --- |
-| Reuse | A useful operation should accommodate the intended variations while retaining the conditions that made the construction work. |
-| Construction cost | Exposing one needed reusable step can be worthwhile when building a whole library would add little to the receiving use. |
-| Explanation | A short expression is easy to carry, but the next practitioner needs the meaning of its inputs and result. |
-| Justification | A derived conditional result and an empirical expectation support different uses and further inquiries. |
-| Composition | An output can feed another operation only when its meaning and conditions meet that operation's input needs. |
-| Development | A changed case can improve the operation or expose a new question, while unaffected uses remain available. |
+| Reuse | Expose what can vary. Keep what makes the operation work. |
+| Cost | One missing step may justify development before a whole library would. |
+| Explanation | Short expressions travel easily. What must the recipient know to use one? |
+| Grounds | A deduction and an empirical expectation warrant different uses. |
+| Composition | A result must meet the next operation’s conditions and mean what it needs. |
+| Revision | A failure can change the operation or the question and leave other uses intact. |
 

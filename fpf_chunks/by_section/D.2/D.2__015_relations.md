@@ -6,12 +6,12 @@ section_id: "D.2:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__015_relations.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:11 — Relations"
-line_start: 101718
-line_end: 101726
+line_start: 102005
+line_end: 102013
 dependencies:
   - "A.1"
   - "A.15"

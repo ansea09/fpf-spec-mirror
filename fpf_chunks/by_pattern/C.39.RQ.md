@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RQ.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
-line_start: 92621
-line_end: 92882
+line_start: 92881
+line_end: 93149
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -101,7 +101,14 @@ One score for “fit” can reward a clear description when nobody can do the wo
 
 ##### C.39.RQ:4.1.1 - What do the tests specify?
 
-**Specify by tests.** Before choosing a design, rehearse acceptance with the user. What will we present? What can the performer know and do, with what help? Which responses would serve the use? What would the examiner see? Agree on what passes, what fails and what remains undecided. Include any required process or provenance. A test can be the first expression of a requirement. Agreement on acceptance still needs a reason to expect the intended benefit.
+**Specify by tests.** A test can be our first statement of what to build. Before choosing a design, rehearse acceptance with the user. What would we present? What could the performer know and do, with what help? Which responses would serve the user? What would the examiner see? Include required process and provenance. Agree on what passes, fails or remains undecided and why passing would matter in use.
+
+**Who sees the test, and when?** In a [Gherkin](https://cucumber.io/docs/gherkin/reference/) acceptance scenario, *Given* sets the context, *When* the event and *Then* the expected outcome. Read the scenario as the performer. What have the words or the occasion already supplied? Read it as the examiner. Could following those cues pass for work the performer must initiate?
+
+* For [checklist](https://fpf.tools/C.41:4.2) use, include the intended help. To establish unaided recognition, preserve a first choice before revealing what to look for. If the record omits when the hint arrived, seek that evidence or limit the claim. If intervention cannot wait, examine independence on other work.
+* To specify a [methodological synthesis](https://fpf.tools/C.39.SMS:4.4), ask what another author should be able to derive and revise across schools. Leave the schools’ answers in place for a moment and withdraw the proposed connection. What becomes harder to derive or change? If nothing does, did someone restore the connection, use other grounds or simply repeat the answers? To test revision, change a premise in one school. Which methods need revising? Which stand on other grounds?
+
+**What did the author discover?** To test invention, leave the connection itself for the author to find. Recover how they got it before any suggestion. To test whether they would [notice a reason to look](https://fpf.tools/B.5.PI:4.1), observe even earlier, before pointing out that anything needs reconsidering.
 
 **Build from the tests.** Try to meet all required tests with one design. Take a rule that repeats its response to the same signal. Include in the signal everything the performer can use, even a cue that the work is under test. For each signal start with the available responses. Keep those that pass all tests presenting that signal. Separate responses that fail a test from those still awaiting a verdict. When evidence is lacking, what could settle acceptance? If a single test rules out every response, check its demands and the available means. If the demands conflict only because situations look alike, what observation, memory or message would let the performer tell them apart in time?
 
@@ -266,7 +273,7 @@ Fit depends on the situation, time and evidence. A description can tell us how t
 | Gericke, Eckert, and Stacey, [Elements of a design method](https://doi.org/10.1017/dsj.2022.23) | Intended use, scope, representation, procedure, tool, ecosystem, and adaptation conditions. | The conceptual elements complement rather than replace Method Content Theory and FPF subject placement. |
 | Tsai, Zdravkovic, and Söder, [situational Method Engineering in a digital business ecosystem](https://doi.org/10.1007/s10270-022-01068-z) | Empirical action-research evidence for situational requirements, construction, and selection in an ecosystem. | One action-research setting does not establish a universal criterion set or cross-domain fit. |
 | Bender, [context-specific embedded-analytics process selection](https://doi.org/10.1007/s10257-024-00675-1) | Context-specific requirement and selection questions with practical constraints. | The application population and source-local process terms do not determine Method identity or general applicability. |
-| [Acceptance test driven development](https://agilealliance.org/glossary/atdd/) | Users, testers and developers specify behaviour together before implementation. | Check what the tests leave open (§4.1.1). |
+| [Acceptance test driven development](https://agilealliance.org/glossary/atdd/) and [Gherkin scenarios](https://cucumber.io/docs/gherkin/reference/) | Users, testers and developers agree on behaviour before implementation. Scenarios can express it through observable outcomes. | Check what the scenario gives away and what the passing designs can still do (§4.1.1). |
 | [Interactive program synthesis](https://arxiv.org/abs/1703.03539) | Use feedback to refine an incomplete specification. | What the tests settle depends on the permitted designs. |
 
 Reopen when a source model changes a decision-bearing prompt, a later evaluation exposes a criterion applied to the wrong subject or used for the wrong decision, a recurring architecture failure can be prevented by one affordable criterion, or the situation family, receiving result, variation, evidence window, performer, support, authority, or burden regime changes.

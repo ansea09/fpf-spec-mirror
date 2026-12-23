@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OP.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
-line_start: 96976
-line_end: 97259
+line_start: 97281
+line_end: 97556
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -68,53 +68,45 @@ Retain an opportunity when its expected use or learning value justifies the burd
 
 #### C.40.OP:4.1 - State why and for how long something is retained
 
-Name the subject, receiving use, protected conditions, and the horizon or horizons that affect this inquiry. Use the horizon needed by the opportunity; do not impose universal near-, medium-, and long-term buckets. When horizons differ, preserve that difference rather than merging their anticipated results into one comparison.
+**What do we want to keep possible, for whom and for how long?** Use the horizon of each opportunity. Separate horizons where the consequences differ. State the protected conditions.
 
-For each retained opportunity, keep its contribution and support configuration, present qualification, source or parent candidate, retention reason, material retention burden, and revisit or discard condition recoverable. Name who will reconsider it when someone has accepted that responsibility. A source pointer may suffice for an unchanged description.
+Recover the contribution, its parent, support, present qualification and what warrants the upkeep. Who agreed to reconsider it, on what occasion, and when could we let it go? A pointer can recover an unchanged account. Who will secure the provider, renew data rights, maintain the skill or keep equipment ready? Leave the option conditional where resources or authority are missing.
 
-Distinguish preserving an account from preserving an obtainable option. Saving a direction in a note does not reserve a provider, renew data rights, maintain a skill, or keep equipment ready. If retention needs resources or continuing Work, identify that burden and the authority or arrangement. Without it, retain a conditional possibility or description, not a claim that the option remains available.
+Once those grounds are clear, a reminder can suffice.
 
-When the grounds, costs and authority are understood, a reminder may suffice.
-
-> Keep the permitted manual-review route as the current reference and the retrieval-assisted route as conditional on representative data use and evaluation. Revisit the second when those results arrive or at the end of the ninety-day inquiry; saving its description reserves no data, supplier time, or implementation budget.
+> Keep manual review as our permitted baseline. Reconsider retrieval assistance when representative data use and evaluation are reported, or after ninety days. No resources reserved.
 
 #### C.40.OP:4.2 - Make each stepping-stone claim testable
 
-Name the later option or reachable region, the proposed enabling transition, and the evidence connecting the step to that later use. Ask what becomes possible, less costly, or better qualified because of this step, and what could show that the connection fails.
+**What would this step enable?** Name the later use, what would make it possible, cheaper or better supported and what supports the connection. What could defeat it? An answer about data access can tell us which evaluations are feasible. It grants no access or warrant for model capability.
 
-When a later opportunity is unknown, a smaller retention claim may suffice: keep an examined construction for an affordable next question. [C.40](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) supplies the development and continuation Method. Preserve the material, operation and conditions that let someone try that continuation. Judge its burden against what the next answer could change; do not invent a distant payoff or call this a qualified path to an unnamed opportunity.
+**What if the next task is unknown?** Keep the means for an affordable inquiry whose answer could change a choice ([C.40](https://fpf.tools/C.40)). To retire one construction in favour of another, [try continuing from each change](https://fpf.tools/C.40:4.12.1). Can you still choose the next inquiry when you know what the change revealed? This can justify retention without predicting a distant payoff.
 
-Keep a *candidate stepping stone* distinct from one whose retention is justified under the stated policy. A plausible connection may justify a bounded inquiry, but does not by itself justify performing the step. State the value, burden, delay, uncertainty, and protected conditions that make retention worthwhile for this use.
-
-A data-access question can be a candidate stepping stone toward representative evaluation. Its possible answers change which evaluation routes remain available. The question itself grants no access and establishes no model capability. A useful course, preliminary project, archive variant, or “zone of proximal development” label likewise needs the enabling relation and holder-owned evidence.
-
-Do not require immediate dominance. Retention can be justified by later reachability, coverage, learning, or reversibility even when another candidate has a stronger current result. Conversely, novelty or diversity alone is not proof of future usefulness.
+For a course, preliminary project or archive variant, get evidence for the holder's actual opportunity. A “zone of proximal development” label, novelty or variety cannot establish it. Learning, coverage, reach or reversibility can outweigh current performance. Weigh value, delay, burden, uncertainty and conditions to protect. You may have grounds only to investigate.
 
 #### C.40.OP:4.3 - Construct paths from their stage-specific configurations
 
-For every material step in a path or branch, name its own starting configuration, finite change, and resulting candidate configuration. Write `S_i -> Δ_i -> S_i+1` only as compact notation for those three descriptions, not as evidence that the transition is feasible.
+For each branch, start where the preceding change leaves you. Which capabilities, support, access, ongoing work, costs and uncertainties carry over? Keep the start conditional until secured. What decides the branch? Where must you stop if none is supported?
 
-Recover what the starting configuration inherits: established or conditional capability, support, access, ongoing Work, resource demand, remaining uncertainty, and effects of earlier choices. If the earlier step has not occurred, the later starting configuration is conditional too. If the path can branch, name the condition that distinguishes the continuations and the stop when neither is supported.
+In `S_i -> Δ_i -> S_i+1` describe the start, finite change and its result. Charge the transition and assess reversibility and later choices. Credit only the gain over that start. In [C.11.CRC](https://fpf.tools/C.11.CRC) keep results, resources, effects on affected systems and their distribution, and protected conditions on their respective scales with their own directions. Relate horizons and scenarios on common grounds or compare separately.
 
-State each step's transition burden, reversibility, and effects on later options. Do not repeatedly credit the full difference from the original configuration as each later step's contribution. Use [C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) for finite comparisons with the complete relevant result, resource, affected-System/distributional, and protected coordinates. Each coordinate keeps its own scale and polarity under the common comparison basis. When step horizons or scenarios differ, obtain an adequate mapping or keep those comparison claims separate.
+Check the whole path with C.40.JF, including timing, shared resources and inherited obligations. A path stays conditional where the steps only work separately. Seek missing holders, access, support or implementation through A.15.9.
 
-Use C.40.JF to qualify the jointly necessary transitions, shared resources, timing, and inherited obligations. A sequence of individually plausible steps remains a conditional path until the necessary joint basis exists. Return a missing holder, access, support, or implementation result through A.15.9. Do not substitute a path diagram for the supplying practice's conclusion.
-
-A path can preserve alternatives without selecting a programme. Human capability-development programme composition and comparison remain with the applicable programme-design Method; authorized participants retain programme choice, and learning-material production Methods support realizing the selected programme and pattern contributions as a Guide.
+In human capability development, use programme design to compose and compare programmes. The authorised participants choose. Learning product methods help realise their choice and the relevant patterns in a Guide.
 
 #### C.40.OP:4.4 - Keep the set inspectable without forcing a winner
 
-Preserve materially different candidates, including conditional directions and a useful baseline, when their retention reasons remain current. Keep a candidate ruled out for this use outside its live opportunity set, with enough explanation to avoid rediscovering the same defeated claim. Preserve other uses separately when their basis remains supported. A historical record can remain useful without being a live option.
+Retain distinct directions, conditions and a useful baseline while their grounds hold. Record why you ruled a candidate out of this use. It may still serve another.
 
-**Did we reject the part or the combination?** Take a contribution missing from every arrangement you kept. Could it meet its own requirements but have no place alongside the other contributions? Try changing just the condition you expect to reconsider. Look for a combination that would now work. Which earlier test tells you that each part can do its share? A record of complete solutions can omit that evidence even if it includes every former solution.
+**Did we reject the part or the combination?** Take a contribution absent from every retained solution. Change one condition you may reconsider. Try building a solution with that contribution. Which tests show each part can do its share? Even a record of every previous solution can omit those qualifications.
 
-For example, only two specialists are available for two simultaneous jobs. Each must take one job for which they qualify. Ana qualifies for both jobs. Ben qualifies only for the second. So Ana takes the first job and Ben the second. Now Ben qualifies for the first job too. Can he take it? Yes, because Ana can take the second. The old assignment alone would tell you nothing about that qualification. C.32.MWA.PP §4.7.1 shows how to find the chain of reassignments when more people are involved.
+Only Ana and Ben are available for two simultaneous jobs. Each must take one. Ana qualifies for both, Ben only for the second, so Ana takes the first. When Ben qualifies for the first too, can they swap? We need Ana’s unused qualification for the second (C.32.MWA.PP §4.7.1).
 
-**Test what you plan to keep.** Name the change a successor may need to make, such as using the newly qualified specialist for the first job while covering both jobs. Could two different sets of eligible contributions leave exactly the same record and give opposite answers about that change? If so, recover what distinguishes them while you still can. Even when the answer is yes in every situation the record leaves open, could the successor construct one arrangement that works throughout? If that fails, what would let them choose in time (C.39 §4.3.4)?
+**Test what you plan to keep.** Could the same record conceal opposite answers about a proposed change? Recover the distinction while you can. Even if a change is always possible, can a successor make one arrangement that works throughout, or learn enough to choose in time ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4))?
 
-Use a comparison for the question it answers. To establish non-domination, identify the eligible rivals and the declared comparator. For each rival, use supported values, bounds or another justified comparison to rule out its dominating the candidate. Name any rival whose unresolved comparison could change front membership. A useful stepping stone can be retained on the strength of what it enables. Different premises or horizons may support only a partial comparison.
+To establish non-domination under a stated comparison, rule out domination by each eligible rival using supported values, bounds or another justified comparison. Name unresolved rivals that could affect membership. Different premises or horizons may allow only partial comparison. A stepping stone can earn its place through what it enables.
 
-Make resource interactions visible when retention itself competes for scarce attention, expertise, access, or maintenance. If the available retention allowance cannot support the set, return the needed allocation or reduction decision to its authorized owner. Meanwhile, describe only what the available maintenance supports. Do not silently make every member “available” by naming it in the portfolio.
+Which options compete for attention, expertise, access or upkeep? Return an unaffordable allocation to whoever can change it. Count only what current maintenance supports.
 
 Stop expanding the account when the next missing result belongs to a holder practice, a pool-treatment decision, or a local choice. The inquiry can return a useful partial set.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 90579
-line_end: 90640
+line_start: 90651
+line_end: 90712
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -38,7 +38,7 @@ Before instruction in [Glogger-Frey and colleagues’ study](https://link.spring
 
 * **Change the interpretation.** Being asked to devise criteria on supplied material separates the two achievements. Revise the initial categories and reread earlier studies for how the comparison came about (*best fit* framework synthesis).
 * **Change the question and search.** If we admitted only judgements on supplied cases, we excluded opportunities to observe selection. Ask how learners recognise an informative contrast. Their notes on discarded examples may now matter. What we find can change both the question and our reading of earlier work (*critical interpretive synthesis*).
-* **Make the missing comparison.** Give learners the criteria and let them find a case and justify the disagreement. To find one, start from what warrants a favourable judgement by one criterion. Which feature could defeat the other without disturbing that ground? Try the reverse too. A stricter criterion can disagree only by refusing what the other allows. If they agree throughout, find different material or reconsider the task. Changing the criteria tests a new comparison. Even a successful new comparison leaves the earlier learners’ ability open.
+* **Make the missing comparison.** Give learners both criteria. Leave them to find material (§4.2) and justify the disagreement. Agreement throughout the available material calls for other material or a revised task. Changing criteria changes the comparison. Success now leaves the earlier learners’ ability open.
 
 **Change the synthesis itself.** Give the next author the new study. If our common term “inventor” still merges the two achievements, even a perfect search cannot repair the attribution. Name what each contributor devised and what they received. Search again under the old names too.
 
@@ -46,7 +46,7 @@ Both review traditions seek contrary evidence. Critical interpretive synthesis a
 
 **What must survive in the synthesis?** To attribute an achievement, try changing who did the work while keeping the report true. If the attribution changes, the report leaves it open (§4.3.1). An assignment can establish who *supplied* a criterion. To establish who *devised* it, trace its origin. Match the learner’s choice of material and use of criteria to the same task before crediting their combination. Joint performance alone leaves individual capability open.
 
-**Where should we look first?** Our review records only the use of criteria. If a report identifies who devised one, recode. If our search excluded independent invention, reopen it. If learners never had to devise criteria, let them propose and justify their own. That task can guide a search for earlier evidence.
+**What else can the review now find?** [Return to the first opportunity to choose](https://fpf.tools/C.39.SMS:4.6). Who decided that a difference between criteria was worth looking for? The earlier assignment itself may have supplied that question.
 
 **Can the author choose the method?** Every technique may fit its task, even in a record including failures. Did authors choose well or did a specialist send them only suitable tasks?
 

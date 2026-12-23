@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 35658
-line_end: 35749
+line_start: 35659
+line_end: 35744
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -62,31 +62,25 @@ A shared word can suggest a method. What would it do here?
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-Choose an existing occasion: preparing a plan, receiving a result, changing a tool, estimating an addition or revisiting a commitment. Put the cue in material used at that occasion, or arrange an intervention by a participant who already attends to it.
+**A cue inside the source I would never open.** Follow an ordinary attempt up to the last time the performer could turn to the source. What do they already encounter? Put the cue there or have a participant give it. A comparison in view, a specialist at a meeting or an event sent to an AI agent may suffice. [Which decision can cut off the evidence](https://fpf.tools/B.5.PI:4.1)?
 
-A visual comparison can help a person notice a relation. A team might bring a specialist into its regular review. A software event can bring instructions to an AI agent. The means can differ even when they serve the same purpose.
+**How selective can the cue be?** Start from a missed occasion. What could trigger the cue then? When else would the same trigger occur? If a further distinction would avoid costly interruptions, can the person or device issuing the cue detect it independently? The source might send a signal. A reader who never opens it cannot use its contents to decide whether to look.
 
-A short execution checklist is one possible cue. Give it an occasion and user, express each check as something that user can inspect, and say what to do when a condition is unmet or cannot be determined. Distinguish checking a known condition from discovering whether the chosen method and its result fit the work.
+Suppose help must arrive every time the performer needs it. At the last chance to send the only timely cue, can the issuer rule out a need for it? If not, silence risks a miss. Earlier, can the issuer wait for better evidence? Could another channel cover that need? Can the recipient act on so many cues? If that help would settle the recipient’s choice, try drawing attention to an earlier decision shared by different answers. Check what the recipient already knows.
 
-A pattern's Conformance Checklist can supply content, but copying it does not automatically produce a usable execution aid.
+A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
 
-For example, before using a calculated amount in a quotation, a check can ask whether the amount is defined for these inputs and means what the quotation requires. An unresolved item leads to examination of that case, not a forced tick.
+**Could the occasion itself give away the answer?** Take a yes-or-no question. What can the performer already tell? Where both answers are possible, would both remain possible after any signal, including its timing or silence by a deadline? Even then the odds may change.
 
-Keep a way to raise a consequential concern that none of the listed checks expresses; use B.5.PI to develop the question and B.5.EA when a participant cannot yet put the difference into words. Passing the listed checks establishes only what those checks support.
-
-An explanation mid-movement can disrupt the very action it would help. Consider an agreed pause or a quiet pointer. Stay within authorized observation and access.
-
-**Could the occasion itself give away the answer?** Name the choice the performer should make. A cue can make one answer more likely without revealing it. To leave both answers to a yes-or-no question possible, group the cases by what the performer could tell apart without the cue. In each group, are both answers possible? Will both remain possible for each signal the performer could observe, including its timing or silence by a deadline?
-
-Suppose a known rule gives one fixed signal per case. If only one case in a group has the answer “no”, give the same signal throughout that group. Any other signal reveals “yes”. Apply the same reasoning with the answers reversed. Repeat for each possible starting point. When two groups each require a single signal and share a case, both groups must use the same signal. If this rules out selective help, consider a common cue or wait for the first attempt where time permits. Keep urgent help and assess independent choice on another occasion. For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
+Suppose the cue follows a known rule. Among the situations the performer sees as alike, just one requires “no”. If the signal there is fixed, every other signal reveals “yes”. To keep both answers open, use that same signal throughout. Reverse the answers and repeat for other performers. Where two groups each require a constant signal and overlap, a signal observed alike by both performers must be the same throughout both groups. If they see different parts of a message, check what each can tell. If necessary, offer common help or [check independence separately](https://fpf.tools/C.39.RQ:4.1.1). For several suitable actions see [C.44:4.6](https://fpf.tools/C.44:4.6).
 
 #### A.15.11:4.4 - Make the next operation attainable
 
-Ensure that the recipient can interpret the cue and reach enough instruction to begin. A familiar pattern name may be sufficient for an experienced practitioner; another recipient may need a small contrast showing why the method fits.
+What will let the recipient start? A colleague’s answer, a pattern name or a contrast showing why the method fits may suffice.
 
-Must recipients recognize the relation themselves? Check what they can see with the aids allowed. Give access to a missing fact. For a person, explain the distinction or demonstrate what to notice. Arrange practice if needed or commissioned. For a deployed agent, compare what reaches the running system in each case and whether its selection policy can use the difference. Check performance on the intended work before attributing a capability gain to new instructions or routing.
+For independent recognition, check what is visible with the aids allowed. Give access to a missing fact. Teach a distinction if needed. With a deployed agent, can the running system use the difference that reaches it? Check performance on the intended work before crediting instructions or routing with a capability gain.
 
-What does the task require? A clearer cue or a colleague’s answer may suffice. For repeated use, the performer may need a method or practice under changed conditions. If they recognize the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
+For repeated use, consider practice under changed conditions. If the recipient recognizes the need but cannot act, find the missing capability, resource or contribution (E.23.CDI).
 
 #### A.15.11:4.5 - Try the intended arrangement
 

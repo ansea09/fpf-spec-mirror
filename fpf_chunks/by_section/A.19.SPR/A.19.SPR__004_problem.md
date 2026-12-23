@@ -6,12 +6,12 @@ section_id: "A.19.SPR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__004_problem.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:2 — Problem"
-line_start: 38491
-line_end: 38501
+line_start: 38486
+line_end: 38496
 dependencies:
   - "A.10"
   - "A.16"

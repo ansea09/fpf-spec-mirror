@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:11 — SoTA-Echoing"
-line_start: 21563
-line_end: 21592
+line_start: 21562
+line_end: 21593
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -27,6 +27,8 @@ keywords:
 ### A.6.3.RT.OE:11 - SoTA-Echoing
 
 **Practice question and selected answer.** How can available content be made usable in a notation for an operation? Prepare the participating parts, their common relations and a workable reference; try the subject operation and repair the expression.
+
+**When maintaining the expression (§4.5)** adapt the distinction between a dependency known beforehand and one discovered during the work ([Mokhov, Mitchell and Peyton Jones](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf)). Ask when updating has the effect of a fresh computation ([Acar, Blume and Donham](https://arxiv.org/abs/1106.0478)). A fresh derivation need not recover the original evidence.
 
 **A comparison for the phrase/cycle use.** Consider a performer who knows the syllable-duration and hand-cycle conventions of :5.3 but still needs to locate the cycle boundaries within this phrase. Pulse-labelled syllables and a joint phrase/cycle expression are both available under the same pulse, duration assignments and six-pulse preparation. The compact syllable notation preserves the phrase and its durations; the performer must derive where the cycle boundaries occur. The joint expression adds the three boundary cues developed in :5.3: hold the first group's `ki` at pulse 12, begin the second group's `ṭa` at 24 and complete the final syllable as the next cycle begins at 36.
 

@@ -6,12 +6,12 @@ section_id: "E.23.CDI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:11 — SoTA-Echoing"
-line_start: 128802
-line_end: 128819
+line_start: 129089
+line_end: 129107
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -39,6 +39,7 @@ The comparison below asks which current practice changes the capability-developm
 | Engineered-system lifecycle practice | ISO/IEC/IEEE 15288:2023 supplies a current common framework for life-cycle process descriptions, iterative and concurrent use, stakeholder involvement, and organizational process improvement, while expressly not prescribing one life-cycle model, development methodology, Method, modeling approach, or technique: `https://www.iso.org/standard/81702.html`. This is a current-standard reference, not evidence that process completion changes one holder's capability. Applying its full process set would be disproportionate for a narrow CDI case. | **Adapt the non-prescription and system-boundary discipline** for technical and hybrid holders and the reopen rule in step 8. **Reject** lifecycle-process conformance, document completion, or a passed stage as capability or transfer evidence; the robotic-cell case uses its target measures in representative Work. |
 | Computational acquisition control | [Su et al. (2026), Tables 1 and 3](https://arxiv.org/pdf/2608.11746v2) use epiplexity proxies for data selection and generator training in EpiSelect and EpiGen. A larger proxy value need not imply greater epiplexity. Compare performance on the receiving task from the same starting model with comparable training resources. Other additional training can also improve on the initial model. | **Adapt the separation of adaptive action choice, its signal and receiving evidence** in :4.2.1. These algorithms remain computational alternatives, with a fixed sequence or direct provision as applicable comparators. Their results establish neither a human learning mechanism nor an acquired Method-relative profile. |
 | Learning from prior constructions | [García-Piqueras and Hernández-Orallo, §4.2](https://arxiv.org/pdf/2107.07038#page=11) show how prior knowledge can increase teaching size. [Wong et al., Table 1](https://arxiv.org/pdf/2106.11053#page=9) show how learning from language can improve program synthesis even without hints at use. | In §4.2.2, use rival rules to choose an informative contrast. [Gao et al., Definition 2](https://jmlr.org/papers/volume18/16-460/16-460.pdf#page=4) give the test for one target with a strict preference relation. For several acceptable ways, vary what demonstrations can occur together. [Ham et al.](https://doi.org/10.1111/cogs.70103) studied recovering motifs from a single necklace. Reducing ambiguity there leaves learning from combined lessons open. Check actual interpretation and subsequent use. |
+| Learning with help | [Schwartz & Martin (2004), Study 1](https://aaalab.stanford.edu/assets/papers/2004/Inventing_to_prepare_for_future_learning.pdf) found an advantage of invention with a resource for learning on the transfer test. [Another study](https://doi.org/10.1016/j.learninstruc.2025.102309) found better far transfer after self-explaining a worked solution. In [two prospective memory experiments](https://pubmed.ncbi.nlm.nih.gov/42241083/), performance suffered after reminder withdrawal. | **Adapt** in §§4.2.1–2. Vary the opportunity to learn at use as well as preparation. Check what help supplies. No general ranking of practices or withdrawal times follows. |
 
 **Currentness and reopen.** Recheck only the affected row when an official edition changes, a newer systematic review overturns a used transfer or intervention conclusion, the receiving domain supplies a better method at comparable effort, or this pattern changes the baseline, target, transfer, or direct-relation rule carried by that row.
 

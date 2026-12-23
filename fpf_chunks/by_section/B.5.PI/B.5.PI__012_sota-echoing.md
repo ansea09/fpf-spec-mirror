@@ -6,12 +6,12 @@ section_id: "B.5.PI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:11 — SoTA-Echoing"
-line_start: 54290
-line_end: 54307
+line_start: 54279
+line_end: 54298
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -37,7 +37,9 @@ A technical detector is an alternative when a suitable representation and criter
 
 **Examine what successful work required.** Marques et al., [Learning from normal work in complex sociotechnical system—Case in midstream operation](https://doi.org/10.1002/prs.70022) (2025), uses facilitated accounts of ordinary work, adaptations and constraints. This informs the non-incident entry in §4.1 and the handover case. The situated industrial study does not demonstrate spontaneous inquiry by an unsupported performer; neither its interview duration nor a permanent facilitator is prescribed here.
 
-Tucker, Edmondson and Spear, [When Problem Solving Prevents Organizational Learning](https://doi.org/10.1108/09534810210423008) (2002), supplies a historical contrast: local workarounds can sustain output while leaving recurrent conditions unchanged. Retain the adaptation's contribution before deciding whether to alter those conditions.
+Tucker, Edmondson and Spear, [When Problem Solving Prevents Organizational Learning](https://doi.org/10.1108/09534810210423008) (2002), explain how a workaround can sustain output while hiding recurrent trouble. Retain its contribution before changing it.
+
+**How did we choose what to see?** In [Kaanders et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038198/) (2022), a perceptual choice influenced where participants sought further evidence. Compare what was available, sampled and used. For a decision that determines whether its outcome can be observed, see [Wei](https://proceedings.mlr.press/v139/wei21a.html) (2021) on selective labels. One mechanism can operate without the other. Neither licenses exposing people to harm for a comparison.
 
 **A noticed discrepancy is not yet learning.** Bascandziev, [Thought Experiments as an Error Detection and Correction Tool](https://doi.org/10.1111/cogs.13401) (2024), shows the importance of representation and reasoning in bounded force-and-motion tasks. Theobald et al., [Do reflection prompts promote children's conflict monitoring and revision of misconceptions?](https://www.uni-trier.de/fileadmin/fb1/prof/PSY/SUK/Child_Development_-_2024_-_Theobald_-_Do_reflection_prompts_promote_children_s_conflict_monitoring_and_revision_of.pdf) (2024), distinguishes effects on monitoring from later learning and transfer. These comparisons support separating encounter, interpretation and later capability in §4.6; they do not establish the same learning mechanism in humans and AI systems.
 

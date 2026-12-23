@@ -6,12 +6,12 @@ section_id: "C.39.RQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__006_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:4 — Solution"
-line_start: 92674
-line_end: 92747
+line_start: 92934
+line_end: 93014
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -49,7 +49,14 @@ keywords:
 
 ##### C.39.RQ:4.1.1 - What do the tests specify?
 
-**Specify by tests.** Before choosing a design, rehearse acceptance with the user. What will we present? What can the performer know and do, with what help? Which responses would serve the use? What would the examiner see? Agree on what passes, what fails and what remains undecided. Include any required process or provenance. A test can be the first expression of a requirement. Agreement on acceptance still needs a reason to expect the intended benefit.
+**Specify by tests.** A test can be our first statement of what to build. Before choosing a design, rehearse acceptance with the user. What would we present? What could the performer know and do, with what help? Which responses would serve the user? What would the examiner see? Include required process and provenance. Agree on what passes, fails or remains undecided and why passing would matter in use.
+
+**Who sees the test, and when?** In a [Gherkin](https://cucumber.io/docs/gherkin/reference/) acceptance scenario, *Given* sets the context, *When* the event and *Then* the expected outcome. Read the scenario as the performer. What have the words or the occasion already supplied? Read it as the examiner. Could following those cues pass for work the performer must initiate?
+
+* For [checklist](https://fpf.tools/C.41:4.2) use, include the intended help. To establish unaided recognition, preserve a first choice before revealing what to look for. If the record omits when the hint arrived, seek that evidence or limit the claim. If intervention cannot wait, examine independence on other work.
+* To specify a [methodological synthesis](https://fpf.tools/C.39.SMS:4.4), ask what another author should be able to derive and revise across schools. Leave the schools’ answers in place for a moment and withdraw the proposed connection. What becomes harder to derive or change? If nothing does, did someone restore the connection, use other grounds or simply repeat the answers? To test revision, change a premise in one school. Which methods need revising? Which stand on other grounds?
+
+**What did the author discover?** To test invention, leave the connection itself for the author to find. Recover how they got it before any suggestion. To test whether they would [notice a reason to look](https://fpf.tools/B.5.PI:4.1), observe even earlier, before pointing out that anything needs reconsidering.
 
 **Build from the tests.** Try to meet all required tests with one design. Take a rule that repeats its response to the same signal. Include in the signal everything the performer can use, even a cue that the work is under test. For each signal start with the available responses. Keep those that pass all tests presenting that signal. Separate responses that fail a test from those still awaiting a verdict. When evidence is lacking, what could settle acceptance? If a single test rules out every response, check its demands and the available means. If the demands conflict only because situations look alike, what observation, memory or message would let the performer tell them apart in time?
 

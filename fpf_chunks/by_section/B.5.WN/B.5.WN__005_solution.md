@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 49955
-line_end: 50038
+line_start: 49954
+line_end: 50027
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -26,11 +26,9 @@ keywords:
 
 ### B.5.WN:4 - Solution
 
-Develop the note through its use in reasoning. Recover its meaning, formulate the thought, test a meaningful connection, follow what that connection changes, and leave a usable way to return. These operations can recur in a different order as the work reveals another gap.
+**Recover a thought → put it in your own words → try one useful connection → follow what it changes → leave a way back.**
 
-**Recover a thought → make one useful connection → follow what it changes → leave a usable return.**
-
-A collection becomes useful through these continuations.
+Revisit any of these operations as a gap appears.
 
 #### B.5.WN:4.1 - Enter through available material
 
@@ -52,33 +50,25 @@ An unresolved question can have a stable address. Its address makes it referable
 
 #### B.5.WN:4.3 - Make the connection do reasoning work
 
-Find an earlier thought that could change the new one or be changed by it. Search by the problem and possible contribution as well as by subject vocabulary. A note about obtaining a usable result may matter in testing, review and delivery although their local words differ.
+What could change this thought or change because of it? Look for a use across subjects.
 
-Read the two thoughts with their grounds. Try the relevant operation:
+**How do I find a question I never thought to ask?** Hide the decision in two notes reaching it. Exchange their grounds. Where the inference stops, did I have another reason, omit a premise or never obtain it?
 
-- compare their meanings and conditions before treating them as agreement or contradiction;
-- use one as a premise and attempt the inference the other needs;
-- use a contrary case to test a general claim;
-- carry a relation into another case and identify what makes that transfer applicable; or
-- expose an unresolved dependency that neither thought supplies.
+**I have only one note.** Where did I stop? Try completing “I set this aside because I couldn’t …”. What would I have needed first? What could I already have done with it? File the thought where I would look for that contribution. Seek a match for the need among [other unfinished work](https://fpf.tools/C.39:4.3.4.5). A failed conjecture may leave an observation I can use. If I never wrote the thought down, what would still lead me to its source?
 
-State the relation that survives this attempt. “Related to note N” can be enough for a familiar return; otherwise add the reason for the connection. For example, “This second attempt defeats the earlier assumption that one job has one occupation interval; the earlier two-job calculation is unchanged.” The relation tells the later reader what to reconsider.
+**Rearrange by how I got the evidence.** Did one procedure hide what another revealed? Seek missing evidence at the source. Where the procedure hid it, can I borrow the other operation, supply what it needs or devise another observation? Check whether the conclusions still agree.
 
-A resemblance can suggest a question even when the causes differ. Keep the observations if the conjecture fails. **Who put these notes together?** A colleague might have retrieved them, selected the pair or drawn the inference. To take over the first choice they supplied, try using their reason to find alternatives before you know which applies.
+Keep a way to recover the earlier connections and change the grouping. Try reversing the arrangement. [Two views of the same notes](https://fpf.tools/Library.Reference:7.3.3.4) may suffice. Mark what each connection contributes. “Related” could hide a premise, analogy, objection or gap. Do its conditions still hold?
 
-Use B.5.QD when the result changes the question and B.5.RR when a changed premise must be carried through dependent reasoning. Use the relevant subject method for the inference, experiment or construction. A new arrangement can make a missing premise visible without supplying it.
+Who found the material, chose the pair, supplied a reason or drew the inference? To try inventing a reason, start before hearing a colleague's. To try applying theirs, start before they name a match. Reframe with B.5.QD, revise premises with B.5.RR and settle the inference by the subject method.
 
 #### B.5.WN:4.4 - Provide entries for future occasions
 
-**How do I find this thought again before I know I need it?** What question or difficulty would you recognise before you had the answer? If you have an earlier draft, look for words or marks you used then. Start an entry from there. Keep the later discovery at the other end of the link.
+**What would make me open the note?** Start with words or marks I used before I knew the answer. Keep the discovery at the other end. Could I pass even that entry without noticing it? [Find where I decide I know enough](https://fpf.tools/B.5.PI:4.1). Put the comparison there.
 
-For instance, “apparent speed differences with different completion events” records the diagnosis. At “which was faster?” put the accounts of finishing side by side. With comparable starts, would timing both to the same finish still give that order? The earlier question can bring you to the comparison even when the apparent advantage is real ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
+At “which was faster?” bring together what counted as finishing. With comparable starts, would timing both to the same finish preserve the order? “Different definitions of completion” works as an entry once I suspect the cause ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
 
-Keep a short overview where it helps to find the connections. Distinguish what they establish from analogies and open questions.
-
-A journal preserves sequence and contemporaneous context. A note network can expose relations across episodes. A project file holds what one undertaking uses. They may refer to the same observation. Keep one observation's identity and grounds recoverable across these uses; displaying it in several views creates no additional observation.
-
-Use the access arrangement available. A link that only the author can open does not supply another reader with the note. When a collection becomes too difficult to find or maintain, the relevant knowledge-access, notation or integration method can improve that arrangement. A working pair of notes does not require that engineering work in advance.
+Use a journal for sequence, a network of notes for relations across episodes or a project file for one undertaking. Keep grounds distinct from analogies and questions. Several views of one observation still give one observation. Check the intended reader’s access. Improve the overview, notation or means of finding material when the connections become too costly to use or maintain.
 
 #### B.5.WN:4.5 - Develop or defer the emerging question
 

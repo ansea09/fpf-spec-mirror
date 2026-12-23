@@ -6,12 +6,12 @@ section_id: "B.5.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__002_problem-frame.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:1 — Problem frame"
-line_start: 53971
-line_end: 53978
+line_start: 53960
+line_end: 53967
 dependencies:
   - "A.7.1"
   - "B.5"

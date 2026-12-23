@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.RTA.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
-line_start: 71952
-line_end: 72166
+line_start: 71954
+line_end: 72174
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -124,6 +124,12 @@ For your own earlier reasoning, first ask which question you are answering. To e
 
 - **One participant chooses.** Look for cases that still look alike at the choice but admit no common action with suitable continuations. Even if every pair shares an action, the whole group may share none. Which observation would divide the group so that each resulting group permits a common choice?
 - **Several participants choose separately.** For each case, find the combinations of actions that would work. Can you pick one combination per case so that each participant takes the same action wherever **that participant** cannot tell the cases apart? Satisfy these connections for everyone at once ([C.32.LCA:4.4](https://fpf.tools/C.32.LCA:4.4)). Each participant's action may fit some successful combination in every case yet the separate rules may be incompatible. At later choices include what earlier actions change about what each participant can learn.
+
+**When can I act without acting too soon?** We can take a prepared action once. Fix one feasible observation plan for all courses of work. Checks can depend on earlier answers. Allow time for them and for uptake. Where action is needed, find its first and last useful start. For help, preserve the recipient’s own attempt and still leave time to use the help. Suppose every start in between works, opportunities lie on a shared finite schedule, waiting changes only the time and evidence available, and the participant remembers earlier observations.
+
+**For disjoint windows, distinguish the two courses by the earlier deadline.** Otherwise one requires action by then and the other still forbids it. That condition also suffices. Act at the first deadline among courses still possible. If none still needs action, stop. It cannot be too early for another course needing action or we would have missed just such a distinction.
+
+**Can I avoid interrupting work that needs no help?** Suppose an extra intervention is allowed at any time but unwelcome. The same rule interrupts only where unavoidable. Until that deadline the participant could not distinguish this work from one requiring help by then. Any rule guaranteeing help on that evidence would intervene on both. Varying the cost with timing can favour earlier action. If all courses require action, we could also act as soon as none is too early. With gaps or competing demands, use the full choice above. If timing or silence [gives away the answer](https://fpf.tools/C.44:4.6), reconsider what counts as useful.
 
 If a distinction is missing, who can obtain, recognize and use it soon enough? Include the time to communicate it. Try an earlier sign, prepare an option that keeps alternatives open, move a decision to a participant with access or change the promised result. If a rule exists but takes too long to work out, try preparing it in advance.
 

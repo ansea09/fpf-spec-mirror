@@ -6,12 +6,12 @@ section_id: "C.36.RP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:11 — SoTA-Echoing"
-line_start: 100931
-line_end: 100952
+line_start: 101220
+line_end: 101239
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -41,11 +41,9 @@ The accepted trade-off is the time and support needed to make a missing operatio
 
 #### C.36.RP:11.2 - What should remain available before its later use is known?
 
-**Adapt:** keep a promising method with the means of trying a worthwhile variation, as in §§4.1 and 4.6. The serious alternative is to retain only methods needed by currently specified work. That alternative protects time and attention when continuity of a stable activity is the task. For exploration, it can discard the very operation from which a new question could be developed.
+**Adapt** [Stanley and Lehman’s stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) (§§4.1, 4.6). Keeping only methods with a known use protects attention in stable work but can lose the means to develop a question. [Enhanced POET §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf) combines relative difficulty, novelty and transfer in computational environments. Retain a promising variation when its attainable gain warrants the cost to present work (C.18, C.19, C.40). Revisit when feasibility or cost changes or a cheaper means appears.
 
-Stanley and Lehman's [2015 stepping-stone argument](https://doi.org/10.1007/978-3-319-15524-1) supplies this challenge to selecting solely by a known destination. [Enhanced POET (2020), §§2–3](https://proceedings.mlr.press/v119/wang20l/wang20l.pdf), supplies a computational construction in which difficulty relative to available agents, novelty and transfer work together. Its experimental environments support that combination under their conditions; they do not determine how a laboratory or ensemble should teach and retain its methods.
-
-With a fixed retention and practice budget, preserving the possibility of variation consumes resources that could support present work. Accept that trade-off where an attainable continuation is worth trying; §4.6 uses C.40 to develop it and C.18/C.19 for the relevant archive and live-pool choices. Retain an earlier variant when continued use, comparison or recovery needs it (§4.3). Reconsider retention when the variation becomes unattainable, its means become too costly, or another arrangement supports the useful continuation with less burden.
+**Who maintains the transfer?** [Saral et al. (2026), experiments 1 and 2](https://academic.oup.com/pnasnexus/article/5/4/pgag090/8541945) found improvement even in the pure transmission condition. The experimenters arranged for the last two configurations and their payoffs to reach the next participant. In §4.5 separate improvement within such an arrangement from the ability to renew or redesign it. In [Perez & Derex (2026), Fig. 2c](https://doi.org/10.1098/rspb.2026.0619) each branch passed the same kind of material twice. The mixed histories in §4.6 are a proposed comparison.
 
 [Morris, *Contagion*, §5](https://snap.stanford.edu/class/cs224w-readings/morris98contagion.pdf#page=13) explains how ties can sustain a choice. Section 4.6 asks who could move first and uses [Acharya et al., Theorem 14](https://arxiv.org/pdf/1001.4213#page=5) on reachability. A contact only counts if it supports the required transfer. DTM.4 §5.3 shows what an adoption claim would require beyond a reason to change.
 

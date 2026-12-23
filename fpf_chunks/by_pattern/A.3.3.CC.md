@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 13586
-line_end: 13830
+line_start: 13587
+line_end: 13831
 dependencies:
   - "A.17"
   - "A.18"

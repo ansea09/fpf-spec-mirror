@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 67426
-line_end: 67622
+line_start: 67418
+line_end: 67624
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -100,7 +100,7 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
-**What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To require redesign, vary a demand within the family and show why it defeats every answer the old generator can supply with the means and time available. An unsuccessful search alone leaves that open.
+**What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To require redesign, vary a demand within the family and show why it defeats every answer the old generator can supply with the means and time available. An unsuccessful search alone leaves that open. [How many different answers](https://fpf.tools/C.22.1:7.2) could one ranking still give?
 
 If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
 
@@ -113,6 +113,18 @@ If the successor must be able to choose a previously excluded way, **keep an old
 To test one step, restore the state just before it. To test what one preparation makes possible, start each trial from that preparation, before the task is revealed to anyone who could tailor the setup. To test the choice of preparation itself, start before that choice. For a program you may be able to restore the same prepared version, data and settings. What covers the other possible outcomes of preparation? One trial may teach the next. If you cannot restore the starting conditions, report what the sequence shows and leave untried first choices open.
 
 With separate pass totals for the same holders, [C.2.2:4.3.1](https://fpf.tools/C.2.2:4.3.1) bounds how many met the criterion. If every change is required, count only holders passing all tests. A change nobody tested remains open unless another argument covers it. Even a full set of passes records performances under their test conditions. A guarantee for future work needs grounds covering the relevant variation (C.23:4.3).
+
+#### C.22.1:7.2 - When would the variety of answers require a new way of choosing?
+
+A team answers different requests. For each it takes the highest available alternative under one strict ranking. How many different answers could the team use? To demand more would force a change (§7.1) if the offers stay fixed. Check first that a different method could meet the demand with the means available.
+
+Start with the permitted alternatives for each request. Assume finite lists and at least one offer per request. Then [build the ranking lowest first](https://fpf.tools/C.40:4.8.4). An answer can win as soon as all its rivals on **one** request rank below it. Add any such answer. When stuck, the next answer cannot win. Try each possible next answer in turn, counting it as unused. With no earlier choices to explain, we could rank all unused answers lowest in any order.
+
+**Must the ranking still explain earlier choices?** Use C.40 §4.8.4 when possible sets of contenders can vary independently among the earlier choices. Before placing any answer, even an unused one, require that it can account for **all** its earlier wins. Place old alternatives absent from the new offers as soon as the earlier wins permit. Leave them out of the count. If nothing can go next, no single ranking explains the earlier choices.
+
+**Why does this give the maximum?** Placing a permitted answer can only help the others. The answers we count as unused must lose to someone higher on every request offering them. In any admissible ranking, moving a ready winner down to the next place preserves its win and can only help the rest. So we need to branch only when the next answer must go unused. The maximum is the number of alternatives offered now less the smallest number left unused.
+
+[Search from an empty start](https://fpf.tools/B.1.1:4.4). Stop exploring a branch once it leaves as many unused as the best completed ranking. Search can take exponential work. If interrupted, count distinct winners in a completed ranking for a lower bound. Any [cover by rows and columns](https://fpf.tools/C.39.SMS:4.6.1) bounds the count above. Take a smallest cover for the tightest such bound. To check actual choices, even below that maximum, [test them together](https://fpf.tools/C.40:4.8.4). An incompatible history leaves open what changed and who learnt to make the change (§9).
 
 ### C.22.1:8 - Corridor, transfer, and durability discipline
 
@@ -152,11 +164,9 @@ Suppose each test needs its own fixture. Knowing the pair, a supplier always man
 
 Under one ranking, join paired materials. In each connected component the lowest never wins. Start with any one lowest and repeatedly rank a neighbour above those ranked. Each addition wins a pair. The maximum across rankings thus equals materials minus components, here three. Fixing fixtures before the specialists choose takes all five under either rule. Each could win.
 
-**What if a request offers more than two possible tests for the one permitted trial?** Keep one strict ranking. Each request takes its highest test. To maximise the number of distinct winners, build the ranking lowest first. Rank a starting set in any order, then repeatedly rank the sole unranked test of any request. It wins that request. If we finish, only starting tests can go unchosen. Conversely, start with all nonwinners of any ranking. Add the winners lowest first, each via a request it wins. The maximum is therefore the number of tests minus the smallest sufficient starting size.
+For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools/C.22.1:7.2) gives the reply count. Each material names one test. Each request offers the tests of its members. With pairs and no prior commitments, one material per connected component suffices to start. Earlier choices can require more unused materials.
 
-Try an empty start. When stuck, some remaining test must join the start. Try each in turn. Drop starts as large as the smallest success so far. On a finite table this can take exponential work. If interrupted, count winners in any completed ranking for a lower bound. For an upper bound cover all permitted choices with as few rows and columns as possible ([C.39.SMS §4.6.1](https://fpf.tools/C.39.SMS:4.6.1)). Any cover gives an upper bound.
-
-**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than one ranking permits. First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
+**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than the old ranking method permits. First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
 **Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 

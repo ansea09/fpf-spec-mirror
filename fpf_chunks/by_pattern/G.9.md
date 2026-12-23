@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.9.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
-line_start: 145572
-line_end: 146153
+line_start: 145860
+line_end: 146441
 dependencies:
   - "A.19"
   - "A.2.6"

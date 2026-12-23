@@ -6,12 +6,12 @@ section_id: "C.29.PO:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__007_bias-annotation.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:6 — Bias-Annotation"
-line_start: 76394
-line_end: 76397
+line_start: 76402
+line_end: 76405
 dependencies:
   - "A.18"
   - "A.19"

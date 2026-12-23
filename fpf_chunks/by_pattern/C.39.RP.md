@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RP.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-line_start: 92421
-line_end: 92620
+line_start: 92681
+line_end: 92880
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -86,7 +86,7 @@ Recognition is cheap: a source or repository entry is worth inspecting when it m
 
 #### C.39.RP:4.1 - Pattern-Use Unfolding
 
-1. **Bind the repertoire use.** Name the focus, receiving result, decision, situation family, and what the next comparison or proposal must inspect. Work back from the decision. Which contributions are needed together and which can replace one another? Follow each route to the methods and other means that could supply them. This gives a test for relevance. Mark a missing method as a gap.
+1. **Bind the repertoire use.** Name the focus, result, decision, situations and what a comparison or proposal must inspect. Work back to contributions and their suppliers. [Which have to meet? Which could replace one another?](https://fpf.tools/B.5.RR:4.3.1) Where all entries rely on the same means, look for work that succeeds without it. Follow even a discarded proposal to [what it can supply](https://fpf.tools/Library.Reference:7.3.3). Mark gaps.
 2. **Search the contributing source lines.** Search the problem-owning practice for Methods, accounts, variants, evidence, and current operating constraints. When constructing, adapting or reusing ways of working is unresolved, include primary Method Engineering sources for the relevant construction and source-organization contribution. A sufficient domain repertoire needs no additional literature pass solely because its subject is a Method.
 
    Record source editions or dates and the claim-bearing passages or artifacts used.
@@ -176,7 +176,7 @@ Those gaps do not prevent A.3.1.QM from qualifying individual subjects or C.32.M
 - [ ] Established family relations, project-local groupings, variant claims, and lineage relations are recorded separately.
 - [ ] Every lineage claim names both subjects, the relation, and the supporting source without implying causation, superiority, or composition.
 - [ ] Publication/artifact edition and current project reliance are distinguishable. A new date alone neither defeats nor renews support; changed evidence, applicability and time boundaries govern the receiving use.
-- [ ] Missing alternatives, provenance, relations, editions, evidence, or source meanings remain visible.
+- [ ] [Missing alternatives](https://fpf.tools/Library.Reference:7.3.3), provenance, relations, editions, evidence or source meanings remain visible.
 - [ ] The result supports the assigned use of the repertoire. A claim to list every eligible way has grounds for coverage.
 
 ### C.39.RP:8 - Common Anti-Patterns and How to Avoid Them

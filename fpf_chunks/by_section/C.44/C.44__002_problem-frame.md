@@ -6,12 +6,12 @@ section_id: "C.44:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__002_problem-frame.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:1 — Problem frame"
-line_start: 100257
-line_end: 100264
+line_start: 100540
+line_end: 100547
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

@@ -6,12 +6,12 @@ section_id: "C.29.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__013_relations.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:12 — Relations"
-line_start: 75205
-line_end: 75215
+line_start: 75213
+line_end: 75223
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

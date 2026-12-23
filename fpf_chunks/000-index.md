@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `4f2ece17f0a03994781037126715cf2840540941`
+Commit SHA: `2518c6d3d0081f00da7bdc01c1570fdb1a088792`
 
 Chunking method: `pattern-aware`
 
-Patterns: `412`
+Patterns: `413`
 
 ## Patterns
 
@@ -271,6 +271,7 @@ Patterns: `412`
 - [C.38 — Construct Comparable Ways to Obtain One Result](by_pattern/C.38.md)
 - [C.39 — Find and Develop a Way to Obtain a Result](by_pattern/C.39.md)
 - [C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices](by_pattern/C.39.SMS.md)
+- [C.39.SQ — Evaluate and Improve a Synthesis](by_pattern/C.39.SQ.md)
 - [C.39.QR — Return Results to the Original Question](by_pattern/C.39.QR.md)
 - [C.39.WA — Develop an Account of the Whole Subject](by_pattern/C.39.WA.md)
 - [C.39.GA — Restore a Missing General Argument](by_pattern/C.39.GA.md)

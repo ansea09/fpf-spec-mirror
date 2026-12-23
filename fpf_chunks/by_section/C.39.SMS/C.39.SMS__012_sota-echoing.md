@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 90672
-line_end: 90705
+line_start: 90744
+line_end: 90777
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -28,7 +28,7 @@ keywords:
 
 [Kitcher, *Explanatory Unification*](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf#page=12), pp. 519–522 and 527–528, examines how the form of an argument and restrictions on substitution contribute to unification. Section 4.3 asks who can establish a restriction or arrange for it to hold. [Weiskopf, *Trading Evidence*](https://doi.org/10.1017/psa.2025.14), §§4–6, shows how models support the use of data from another field while the explanations can remain distinct.
 
-[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question.
+[Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) explain how a relation between fields can answer a question open within one of them. [Carroll and colleagues, *“Best fit” framework synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC3618126/) develop an initial framework and interpret material it fails to accommodate. [Dixon-Woods and colleagues, *Conducting a critical interpretive synthesis*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1559637/) show how findings led to changes in the review question. Both review approaches give authors reason to seek evidence against their account. Keep that search and the freedom to revise the question. [France and colleagues, eMERGe, phase 5](https://link.springer.com/article/10.1186/s12874-018-0600-0) ask how translation preserves context and addresses disagreement in meta-ethnography. Section 4.4 uses the opportunity to challenge a translation when deciding what to keep.
 
 [Mingers and Brocklesby](https://kar.kent.ac.uk/3820/) discuss combining methodologies across paradigms. [Gottschalk and colleagues](https://doi.org/10.1007/s10270-022-01018-9) examine the construction of methods from parts. Section 5.1 uses the distinction between combining available techniques and having to develop a missing condition. A workable combination can still leave practitioners with separate explanations to learn.
 

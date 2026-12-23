@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.WT.md"
-commit_sha: "4f2ece17f0a03994781037126715cf2840540941"
+commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
-line_start: 11488
-line_end: 11747
+line_start: 11489
+line_end: 11748
 dependencies:
   - "A.10"
   - "A.15.1"
