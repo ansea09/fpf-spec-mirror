@@ -6,12 +6,12 @@ section_id: "C.18:End"
 section_title: "C.18:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__014_c-18-end.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:End — C.18:End"
-line_start: 65269
-line_end: 65270
+line_start: 65302
+line_end: 65303
 dependencies:
   - "A.15"
   - "A.19"

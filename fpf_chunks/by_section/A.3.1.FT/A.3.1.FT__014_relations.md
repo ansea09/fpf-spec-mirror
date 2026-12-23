@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__014_relations.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:12 — Relations"
-line_start: 12194
-line_end: 12202
+line_start: 12195
+line_end: 12203
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

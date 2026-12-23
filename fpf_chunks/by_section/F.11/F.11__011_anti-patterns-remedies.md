@@ -6,12 +6,12 @@ section_id: "F.11:10"
 section_title: "Anti-patterns & remedies"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__011_anti-patterns-remedies.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:10 — Anti-patterns & remedies"
-line_start: 136414
-line_end: 136430
+line_start: 136959
+line_end: 136975
 dependencies:
   - "A.13"
   - "A.15"

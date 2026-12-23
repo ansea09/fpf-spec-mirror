@@ -1,0 +1,31 @@
+---
+chunk_kind: "child"
+pattern_id: "E.11.FIND"
+pattern_title: "Find a Pattern for Your Work"
+section_id: "E.11.FIND:10"
+section_title: "Rationale"
+source_path: "FPF-Spec.md"
+output_path: "by_section/E.11.FIND/E.11.FIND__011_rationale.md"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+heading_path:
+  - "E.11.FIND — Find a Pattern for Your Work"
+  - "E.11.FIND:10 — Rationale"
+line_start: 115846
+line_end: 115853
+dependencies:
+  - "B.5.PI"
+  - "E.11"
+  - "E.11.PUA"
+  - "E.11.PUR"
+  - "F.1"
+keywords:
+---
+
+### E.11.FIND:10 - Rationale
+
+A search confined to a collection can depend only on what its user and the collection can bring to the choice. If the same material and the same other available information fit two practices that require incompatible answers, choosing from those grounds alone must fail in at least one. Better ranking within the collection cannot supply the missing difference. Following the work to a place where the practices differ gives you a reason to change sources. It doesn’t guarantee that the difference has been recorded or that you can obtain it.
+
+Why work back from the decision? With no time for another inquiry, a guaranteed answer must be justified in **all** the situations that still look alike to the person choosing. There may be several such answers, or none. With one more opportunity, choose a move available in all those situations. Include what the move itself changes. For each observation available **at the final choice**, there must be an answer justified in all situations that could then look that way. For any finite number of opportunities, build the continuations on the same principle. They must work together. If earlier replies remain distinguishable, choices can depend on them. If two paths can look alike again, even to the same person later, choose the same move there or arrange to keep the difference. For people acting together, each must be able to choose their part on the information they can get. With such a plan, every possible outcome leaves a continuation with fewer steps until a justified answer is reached. Conversely, any guarantee in those terms has to provide such a first choice and continuations: the searcher cannot choose now on the strength of a distinction that will reach them only later.
+
+A single unanswered branch can defeat that guarantee for a proposed method. Showing that **no** method can work takes more: account for the other available moves and answers too. For ordinary exploration, use the argument to see where an assumption matters, without trying to list every possible search.
+

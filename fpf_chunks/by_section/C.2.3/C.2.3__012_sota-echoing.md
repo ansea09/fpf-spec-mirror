@@ -6,12 +6,12 @@ section_id: "C.2.3:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:11 — SoTA-Echoing"
-line_start: 56870
-line_end: 56880
+line_start: 56869
+line_end: 56879
 dependencies:
   - "A.16"
   - "A.18"

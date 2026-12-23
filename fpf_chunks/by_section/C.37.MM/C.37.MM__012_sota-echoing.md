@@ -6,12 +6,12 @@ section_id: "C.37.MM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:11 — SoTA-Echoing"
-line_start: 88969
-line_end: 88976
+line_start: 89012
+line_end: 89019
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.37.MM:11 - SoTA-Echoing
 
-Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change.
+Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change. To preserve opportunities alone, §4.4 derives what must stay constant from the work still promised after any further edits. Removing models with no permitted continuation uses the same reasoning as [keeping a practice going](https://fpf.tools/C.36.RP:4.6).
 
 [Singer](https://web.math.princeton.edu/~amits/publications/angular_synchronization.pdf#page=1) gives a path argument for exact angular differences. There the values wrap around. In §4.4 differences add on a line.
 

@@ -6,12 +6,12 @@ section_id: "C.39.MF:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__005_forces.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:3 — Forces"
-line_start: 92139
-line_end: 92148
+line_start: 92412
+line_end: 92421
 dependencies:
   - "A.15.6"
   - "A.3.1"

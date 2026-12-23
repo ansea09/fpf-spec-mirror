@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__014_relations.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:12 — Relations"
-line_start: 11960
-line_end: 11967
+line_start: 11961
+line_end: 11968
 dependencies:
   - "A.10"
   - "A.15.8.MS"

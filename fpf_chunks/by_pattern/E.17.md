@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
-line_start: 120076
-line_end: 120688
+line_start: 120619
+line_end: 121231
 dependencies:
   - "A.10"
   - "A.15.4"

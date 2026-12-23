@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__013_relations.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:12 — Relations"
-line_start: 11288
-line_end: 11297
+line_start: 11289
+line_end: 11298
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

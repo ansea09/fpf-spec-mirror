@@ -6,12 +6,12 @@ section_id: "E.11.DSG:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__013_relations.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:12 — Relations"
-line_start: 117237
-line_end: 117243
+line_start: 117780
+line_end: 117786
 dependencies:
   - "C.2.1"
   - "C.2.P"

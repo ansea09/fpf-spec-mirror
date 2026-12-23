@@ -6,12 +6,12 @@ section_id: "C.37.MP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__008_bias-annotation.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:6 — Bias-Annotation"
-line_start: 88536
-line_end: 88547
+line_start: 88571
+line_end: 88582
 dependencies:
   - "A.10"
   - "A.3.1"

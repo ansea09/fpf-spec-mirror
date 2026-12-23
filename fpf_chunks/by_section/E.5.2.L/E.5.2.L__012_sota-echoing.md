@@ -6,12 +6,12 @@ section_id: "E.5.2.L:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:11 — SoTA-Echoing"
-line_start: 107728
-line_end: 107731
+line_start: 108067
+line_end: 108070
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

@@ -6,12 +6,12 @@ section_id: "B.5.MR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__010_consequences.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:9 — Consequences"
-line_start: 52097
-line_end: 52100
+line_start: 52096
+line_end: 52099
 dependencies:
   - "B.1"
   - "B.5.FM"

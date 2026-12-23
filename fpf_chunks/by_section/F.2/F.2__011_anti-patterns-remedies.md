@@ -6,12 +6,12 @@ section_id: "F.2:10"
 section_title: "Anti-patterns & remedies"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__011_anti-patterns-remedies.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:10 — Anti-patterns & remedies"
-line_start: 132980
-line_end: 132998
+line_start: 133525
+line_end: 133543
 dependencies:
   - "A.11"
   - "A.7"

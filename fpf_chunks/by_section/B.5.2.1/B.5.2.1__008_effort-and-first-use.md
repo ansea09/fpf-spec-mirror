@@ -6,12 +6,12 @@ section_id: "B.5.2.1:7"
 section_title: "Effort and first use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.1/B.5.2.1__008_effort-and-first-use.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
   - "B.5.2.1:7 — Effort and first use"
-line_start: 53783
-line_end: 53790
+line_start: 53782
+line_end: 53789
 dependencies:
   - "A.17"
   - "A.18"

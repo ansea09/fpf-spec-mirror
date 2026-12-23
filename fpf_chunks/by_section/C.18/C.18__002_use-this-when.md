@@ -6,12 +6,12 @@ section_id: "C.18:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__002_use-this-when.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:0 — Use This When"
-line_start: 64768
-line_end: 64785
+line_start: 64767
+line_end: 64784
 dependencies:
   - "A.15"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.18:0 - Use This When
 
-Use this pattern to identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3).
+Use this pattern to identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before reducing an archive, [which rejections will stand as new candidates arrive?](https://fpf.tools/C.18:4.4.6)
 
 **What does the recipient need?** One authenticated entry can establish presence at a given time. A complete inventory needs evidence of coverage. For the reason behind a choice, see §4.1. For a front, establish eligibility, comparisons and what to return. Do you need all nondominated candidates, the distinct values they attain or one candidate per value (§4.4)? Report settled memberships and any still open.
 

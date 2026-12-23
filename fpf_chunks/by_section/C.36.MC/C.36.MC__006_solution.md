@@ -6,12 +6,12 @@ section_id: "C.36.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__006_solution.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:4 — Solution"
-line_start: 101319
-line_end: 101447
+line_start: 101658
+line_end: 101786
 dependencies:
   - "A.15.1"
   - "A.3.1"

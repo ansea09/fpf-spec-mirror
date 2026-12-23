@@ -6,12 +6,12 @@ section_id: "C.39.SQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__006_archetypal-grounding.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:5 — Archetypal Grounding"
-line_start: 90929
-line_end: 90955
+line_start: 91198
+line_end: 91224
 dependencies:
   - "A.19.ECS"
   - "C.16"

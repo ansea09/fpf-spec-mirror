@@ -6,12 +6,12 @@ section_id: "C.29.PO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__008_conformance-checklist.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:7 — Conformance Checklist"
-line_start: 76406
-line_end: 76409
+line_start: 76441
+line_end: 76444
 dependencies:
   - "A.18"
   - "A.19"

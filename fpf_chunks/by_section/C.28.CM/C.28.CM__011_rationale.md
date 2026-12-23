@@ -6,12 +6,12 @@ section_id: "C.28.CM:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__011_rationale.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:10 — Rationale"
-line_start: 73188
-line_end: 73191
+line_start: 73221
+line_end: 73224
 dependencies:
   - "A.15.9"
   - "B.5.2"

@@ -6,12 +6,12 @@ section_id: "C.39.SMS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__002_problem-frame.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:1 — Problem frame"
-line_start: 90277
-line_end: 90284
+line_start: 90471
+line_end: 90478
 dependencies:
   - "B.5.MR"
   - "C.36"

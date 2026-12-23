@@ -6,12 +6,12 @@ section_id: "C.44:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:11 — SoTA-Echoing"
-line_start: 100821
-line_end: 100838
+line_start: 101161
+line_end: 101178
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

@@ -6,12 +6,12 @@ section_id: "C.39.MC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:11 — SoTA-Echoing"
-line_start: 93413
-line_end: 93424
+line_start: 93686
+line_end: 93697
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"

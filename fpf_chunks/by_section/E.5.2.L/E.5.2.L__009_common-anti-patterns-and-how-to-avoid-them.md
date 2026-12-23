@@ -6,12 +6,12 @@ section_id: "E.5.2.L:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 107716
-line_end: 107719
+line_start: 108055
+line_end: 108058
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

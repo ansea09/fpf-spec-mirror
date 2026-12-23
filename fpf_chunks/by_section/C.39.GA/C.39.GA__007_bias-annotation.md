@@ -6,12 +6,12 @@ section_id: "C.39.GA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__007_bias-annotation.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:6 — Bias-Annotation"
-line_start: 91641
-line_end: 91644
+line_start: 91910
+line_end: 91913
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

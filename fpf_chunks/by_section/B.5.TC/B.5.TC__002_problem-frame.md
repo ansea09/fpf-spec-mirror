@@ -6,12 +6,12 @@ section_id: "B.5.TC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__002_problem-frame.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:1 — Problem frame"
-line_start: 52327
-line_end: 52336
+line_start: 52326
+line_end: 52335
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

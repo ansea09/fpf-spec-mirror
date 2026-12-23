@@ -6,12 +6,12 @@ section_id: "C.39.SA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__004_forces.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:3 — Forces"
-line_start: 91687
-line_end: 91690
+line_start: 91956
+line_end: 91959
 dependencies:
   - "B.1"
   - "B.5.MR"

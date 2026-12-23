@@ -6,12 +6,12 @@ section_id: "C.43:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__004_forces.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
   - "C.43:3 — Forces"
-line_start: 99965
-line_end: 99975
+line_start: 100287
+line_end: 100297
 dependencies:
   - "A.12"
   - "C.11"

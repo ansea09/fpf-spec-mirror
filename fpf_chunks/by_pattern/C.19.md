@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 65418
-line_end: 65852
+line_start: 65451
+line_end: 65885
 dependencies:
   - "A.10"
   - "A.19.CPM"

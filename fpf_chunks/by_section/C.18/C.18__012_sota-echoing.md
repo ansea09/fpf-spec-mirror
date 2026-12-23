@@ -6,12 +6,12 @@ section_id: "C.18:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:10 — SoTA-Echoing"
-line_start: 65224
-line_end: 65244
+line_start: 65255
+line_end: 65277
 dependencies:
   - "A.15"
   - "A.19"
@@ -47,6 +47,8 @@ The cited editions contribute different parts of archive and front practice. Ret
 
 | Source and scope | Contribution | Use boundary |
 | --- | --- | --- |
+| [Danilov, *Introduction to the theory of choice and stable contracts*, I §1, (1)](https://www.mathnet.ru/eng/rm10231) | Consistency and substitutability let us select again from the selections made separately. | §4.4.6 derives both conditions from the permission to keep just the selection on every offer. Keeping some rejected candidates can still allow a reduction where that permission fails. |
+| [Litvakov (1985), p. 127, Theorem 5, first row](https://www.mathnet.ru/eng/at6893) and [MathEconLib, Substitute hull](https://mathecon.dev/docs/MathEconLib/Choice/SubstituteHull.html) | Take the candidates chosen on some larger offer, including the offer itself. This gives the least enlargement under which rejection persists with additions. | To choose again from that stock by the original rule, §4.4.6 also asks what removing rejected candidates can change. |
 | [Sfikas, Liapis and Yannakakis](https://arxiv.org/abs/2104.08781) and [Calamita et al.](https://arxiv.org/abs/2611.06522) | The first use offspring survival in parent selection. In the second study a predictor of retention gave no gain when used to bias parent sampling. | Recover the actual sampling policy (§4.3). Persistence alone cannot establish the value of an edit to another lineage. |
 | [Dowson, Gandibleux and Kof, *MultiObjectiveAlgorithms.jl*, §1.1](https://optimization-online.org/wp-content/uploads/2025/07/MOAjuly2025.pdf) | Separates efficient decisions, their nondominated objective images and representative decisions for those images. | State which of these the receiving use requires and the eligible domain of the claim. |
 | [Tamby and Vanderpooten, *Enumeration of the Nondominated Set of Multiobjective Discrete Optimization Problems*](https://doi.org/10.1287/ijoc.2020.0953) | Rules out regions that could otherwise contain further nondominated points. | A valid exclusion argument can establish completeness without individually testing every candidate. |

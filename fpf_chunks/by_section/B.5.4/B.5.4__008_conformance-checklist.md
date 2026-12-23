@@ -6,12 +6,12 @@ section_id: "B.5.4:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__008_conformance-checklist.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:7 — Conformance Checklist"
-line_start: 54022
-line_end: 54030
+line_start: 54021
+line_end: 54029
 dependencies:
   - "A.7.1"
   - "B.5"

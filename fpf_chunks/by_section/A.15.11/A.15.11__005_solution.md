@@ -6,12 +6,12 @@ section_id: "A.15.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__005_solution.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:4 — Solution"
-line_start: 35659
-line_end: 35744
+line_start: 35660
+line_end: 35743
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -62,11 +62,9 @@ A shared word can suggest a method. What would it do here?
 
 #### A.15.11:4.3 - Place the cue where it can be encountered
 
-**A cue inside the source I would never open.** Follow an ordinary attempt up to the last time the performer could turn to the source. What do they already encounter? Put the cue there or have a participant give it. A comparison in view, a specialist at a meeting or an event sent to an AI agent may suffice. [Which decision can cut off the evidence](https://fpf.tools/B.5.PI:4.1)?
+**A cue inside the source I would never open.** A reader cannot use it to decide to look. [Would a search change what they could still do?](https://fpf.tools/C.39:4.3.4.1) Follow an ordinary attempt to the [last useful choice](https://fpf.tools/B.5.PI:4.1). Place the cue where someone already looks. A visible comparison, a specialist at a meeting or an event sent to an AI agent may suffice.
 
-**How selective can the cue be?** Start from a missed occasion. What could trigger the cue then? When else would the same trigger occur? If a further distinction would avoid costly interruptions, can the person or device issuing the cue detect it independently? The source might send a signal. A reader who never opens it cannot use its contents to decide whether to look.
-
-Suppose help must arrive every time the performer needs it. At the last chance to send the only timely cue, can the issuer rule out a need for it? If not, silence risks a miss. Earlier, can the issuer wait for better evidence? Could another channel cover that need? Can the recipient act on so many cues? If that help would settle the recipient’s choice, try drawing attention to an earlier decision shared by different answers. Check what the recipient already knows.
+**How selective can the cue be?** Who can recognise the need in time? At the last chance to send the only cue, silence risks a miss wherever the issuer cannot rule out a need. What else could the issuer notice without the recipient’s help? Could the source itself signal a change? Could we wait for better evidence or [let either participant initiate contact](https://fpf.tools/C.44:4.2)? Can the recipient act on so many cues? If the cue settles the choice, try pointing to an earlier decision shared by different answers. Check what the recipient already knows.
 
 A short [checklist](https://fpf.tools/C.41:4.2) can bring a known condition to mind. Who can check it, how and what if they cannot tell? A pattern’s conformance questions may need adapting. Keep a way to [raise other concerns](https://fpf.tools/B.5.PI:4.3) even before you can put them into words (B.5.EA). Use a pause or quiet pointer where explanation would disrupt a movement. Stay within authorised access.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
-line_start: 110481
-line_end: 112253
+line_start: 110820
+line_end: 112592
 dependencies:
   - "A.10"
   - "A.15"

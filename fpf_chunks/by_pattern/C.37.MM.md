@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MM.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
-line_start: 88849
-line_end: 88982
+line_start: 88884
+line_end: 89025
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -103,7 +103,15 @@ To build the editor, devise such pairings. Pair each reference model with itself
 
 **Why must this work if any such editor exists?** Exchange adjacent edits to different choices until edits to each choice come together. Keep only its last edit. Supply the current setting for untouched choices. Thus any sequence ending at the same list from the same model has the same effect. The single-setting argument applies to the entire list and gives exactly the required pairings. For an existing editor, checking the individual laws and each pair in both orders from every admitted model therefore covers arbitrary finite sequences.
 
-Check meanings, access and the cost of finding and carrying out the edits. Where earlier trials should change the next model, decide what learning to keep. [Reconsider the promise of independence](https://fpf.tools/C.39.SMS:4.6).
+**Do I need the original model back?** I might accept another model if I can still do exactly the same work. Name that work. Can I still [choose an edit on a parent](https://fpf.tools/C.40:4.12.1), challenge a translation or reopen a decision? Include the original evidence if I must still produce it. When the same work can leave different records, [keeping all the exact answers I could guarantee](https://fpf.tools/C.39:4.3.5) may still cost me a choice.
+
+**Design for another revision.** Take a finite set of models, views and possible settings. Start anywhere. The editor knows the current model. At any point I can ask to change one of the choices above to any of its settings. The editor must choose a permitted change with a definite result, preserving the other settings. Respect prescribed edits. Nothing else changes between edits. From the same start, any two finite sequences of edits ending at the same settings must leave exactly the same opportunities for work. Include the empty sequence. If reselecting a setting must leave the model itself unchanged, require that move.
+
+1. At each model draw up a table of what work to preserve at each complete list of settings. For its own list enter what the model supports now. For another list try the opportunities of any model with those settings. No model for a list I can request? The promise already fails. Include rights, means and deadlines in the model when they matter.
+2. **Using only the current model and request**, find one table per model, reconsidering earlier choices until every request permits a move to the requested settings with the **same table**. If all assignments fail, consider a record. Following these moves preserves the promise. Conversely a successful editor defines a table at any start. Request all settings in turn to fill any entry. Prepending one edit leaves the final settings unchanged, hence also the opportunities. So a move made by that editor preserves the whole table.
+3. **With a record**, try keeping just the table chosen at the start. For each possible table, list the models where it gives the right opportunities now. Repeatedly remove models where some request has no allowed reply within the remaining list at the required settings. Can each starting model keep at least one table? If so, choose one and stay on its list. Even a full history cannot do better. All models an editor can reach from one start must fit its table and allow the next edit within that reach. None can be removed. If even one start loses every table, change the available edits or revise the promise.
+
+Here the record guides the edits alone. If it helps with the subsequent work too, include it in the model. Compare storing it with [keeping different starting materials available](https://fpf.tools/C.40:4.12). Where earlier trials should teach us to change the next model, [reconsider the promise of independence](https://fpf.tools/C.39.SMS:4.6). Check meanings, access and the cost of finding and carrying out the edits.
 
 **Which differences are already settled?** On a common additive scale, link quantities by their known exact differences. Link a known value to zero. Add differences along a path, subtracting in reverse. The intermediate values cancel. If paths disagree, revisit the measurements and the identification of the quantities. With consistent differences and unrestricted shifts, a path settles the difference between its ends. Without a path, shift a whole connected group free of zero to change it while keeping the recorded differences. One known value per group suffices to recover all values.
 
@@ -141,7 +149,7 @@ The needed method concerns the relations required by the receiving use. C.13 gov
 
 ### C.37.MM:11 - SoTA-Echoing
 
-Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change.
+Megamodeling traces typed links to governing models. Architecture description selects views by concern. We still need grounds for joint inference (§4.2) and reproduction (§4.3). In bidirectional transformation, reading back checks an update. Partial requests leave values free. [Lens independence, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) relates independence to exchanging updates. Section 4.4 uses this to choose compatible edits when only certain source changes are allowed. Revisit the links when purposes or conventions change. To preserve opportunities alone, §4.4 derives what must stay constant from the work still promised after any further edits. Removing models with no permitted continuation uses the same reasoning as [keeping a practice going](https://fpf.tools/C.36.RP:4.6).
 
 [Singer](https://web.math.princeton.edu/~amits/publications/angular_synchronization.pdf#page=1) gives a path argument for exact angular differences. There the values wrap around. In §4.4 differences add on a line.
 

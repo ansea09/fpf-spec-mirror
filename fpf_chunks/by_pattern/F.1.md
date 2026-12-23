@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.1.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
-line_start: 132391
-line_end: 132874
+line_start: 132934
+line_end: 133419
 dependencies:
   - "A.10"
   - "A.7"
@@ -119,6 +119,8 @@ Use the sources together. One passage may identify the item to which another sup
 
 **Step 5 — Record exclusions, gaps, limits, and reopen conditions.**
 Name deliberate exclusions and why they do not change this answer. State a load-bearing source gap rather than treating an unavailable source as irrelevant. Say which question, use, edition, rival, counterexample, or transfer-boundary change would reopen the cut.
+
+If you rely on reopening the choice, **where could you notice the change without the sources you excluded**? A discarded report can identify the work behind two findings or supply a term needed to discover a rival. [Trace what you would miss](https://fpf.tools/C.39.SMS:4.2.1). Preserve access to that contribution or find another way to obtain it in time.
 
 **Step 6 — Return one `SourceCutNote`.**
 Identify it under C.2.1 by three values: the ClaimGraph produced by Steps 1–5, the exact receiving question from Step 1 as EntityOfConcern, and the named effective ReferenceScheme that resolves the question, cited editions, and role claims. Keep the intended use in the ClaimGraph. Use a one-screen representation when it helps the receiver hold the result in view. Detailed source analysis stays with the receiving comparison, synthesis, or evidence method.

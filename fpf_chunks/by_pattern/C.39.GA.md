@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.GA.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
-line_start: 91606
-line_end: 91672
+line_start: 91875
+line_end: 91941
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

@@ -6,12 +6,12 @@ section_id: "E.5.2.L:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__008_conformance-checklist.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:7 — Conformance Checklist"
-line_start: 107709
-line_end: 107715
+line_start: 108048
+line_end: 108054
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

@@ -6,12 +6,12 @@ section_id: "C.41.OF:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__010_consequences.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:9 — Consequences"
-line_start: 99013
-line_end: 99016
+line_start: 99335
+line_end: 99338
 dependencies:
   - "A.15.8"
   - "C.41"

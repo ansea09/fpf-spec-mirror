@@ -6,16 +6,17 @@ section_id: "E.11:4"
 section_title: "Solution - Give Each Entry Publication Unit One Job"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__005_solution-give-each-entry-publication-unit-one-job.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:4 — Solution - Give Each Entry Publication Unit One Job"
-line_start: 114591
-line_end: 115087
+line_start: 114930
+line_end: 115455
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"
@@ -64,7 +65,7 @@ A known sufficient contribution remains directly usable; an absent or stale acco
 
 Pattern count is only a diagnostic. A one-pattern edition asks whether the result is instead a seed, candidate, or contribution to an existing framework; a larger count still does not establish a pattern language. Use `E.4` and `E.4.PFAD` to decide framework architecture, `E.4.DPF.DA` or `E.2.DA` for the applicable package or whole-FPF adequacy, and `E.21` for pattern quality.
 
-When the reader's obstacle is finding material under unfamiliar source wording or incomplete access, point to `F.1:4.4`: its ordinary result is inspectable candidate material and consequential search/access limits. `F.1:4.2` justifies a source cut only when the receiving question needs one. An already identified sufficient source or direct pattern can end finding.
+Where readers need to work out whose practice to consult or what an answer still assumes, give them a first move and point to `E.11.FIND`. When the reader's obstacle is finding material under unfamiliar source wording or incomplete access, point to `F.1:4.4`: its ordinary result is inspectable candidate material and consequential search/access limits. `F.1:4.2` justifies a source cut only when the receiving question needs one. An already identified sufficient source or direct pattern can end finding.
 
 When discoverability has become use of one selected pattern, continue with `E.11.PUA`. When the live question is which applicable pattern use to recommend, how several uses relate, or whether an earlier result already answers the concern, continue with `E.11.PUR`. Neither continuation turns a public entry order into a universal workflow.
 
@@ -503,7 +504,7 @@ For titles alone, withhold fuller cues and the intended answer. For AI retrieval
 
 For a synthesis (§4.5.1), withhold its name. Can a local difficulty or familiar method lead to the shared argument and back to a warranted choice? Try a second practice. Compare what each can now find with what was available before.
 
-A desk comparison can justify a visible repair. Use an actual reading when competing interpretations affect selection or when claiming discovery. One agent’s response establishes that result under the observed conditions.
+A desk comparison can justify a visible repair. Use an actual reading when competing interpretations affect selection or when claiming discovery. One agent’s response establishes that result under the observed conditions. Could readers find and use the search advice? Could they find the needed contribution by that method? Judge these separately (§4.6.3).
 
 
 
@@ -522,6 +523,35 @@ When the comparison points to a promising direct pattern, open its `Solution` an
 For lookup, finding the requested body can suffice. To start work, check its inputs, conditions and first result (`E.11.PUA`). To recommend or combine uses, settle the choices and order that matter (`E.11.PUR`). Stop when the requested choice is justified or name the missing grounds that block it.
 
 For publication, expand an ambiguity only when compact guidance cannot resolve it truthfully. A serious consequence of a wrong choice, repeated misclassification, difficult retrieval or a materially new comparison can justify a worked case. Show the choice-changing fact and its consequence in ordinary language, retain the direct-pattern boundary, and make the relevant example findable from the working question. Readers use that explanation without becoming its authors or completing a comparison form.
+
+##### E.11:4.6.3 - Can I find a pattern when I don't yet know what to look for?
+
+You can remove every clue to forming a query without changing what it retrieves. You can also find a useful passage without typing a word. Start with the reader’s work **before the query**. If noticing a need is part of the job, start before anyone points it out (B.5.PI:4.1).
+
+Before watching the search, decide from the work what a useful passage must let the reader distinguish. Where confusion matters, identify a plausible neighbour and the difference that would favour it. Keep that judgement out of the prompt. Preserve the reader’s actual materials, language, preparation, tools and ordinary help. Set a limit on effort, including help and false starts. Even asking someone to record a search can suggest starting one. Prefer an existing account of the work when it shows those choices. Keep the edition and what the interface can expose identifiable. For an unfamiliar task use material independent of the examples and queries used to tune the entry.
+
+**1. Can the reader get and use the recommended search method?** From the ordinary starting place, how would someone meet the advice before needing the words it helps them find (A.15.11:4.3)? In this Library the README question “What if I don’t know what to search for?” leads to *Choose what to read* in *Using FPF Library* and to E.11.FIND, *Find a Pattern for Your Work*. F.1:4.4 helps locate the sources. Look separately for the encounter and the work the advice enables. Can readers turn the difficulty into a first move, tell when a hit answers a neighbouring question, change course for a reason or justify stopping? Match the choices to what the advice supplies.
+
+To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Show how to get the distinction in time or take a move that works for both. If no affordable sequence of steps can distinguish the jobs in time and no move serves both, the advice cannot guarantee the right choice for both. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
+
+**2. With that method available, can the reader find the needed contribution?** Use the same episode where it shows the method in use. To examine this question independently, give comparable new readers just the search guidance with the work. Leave them to choose the terms, path and passage. A browsed link can work as well as a query.
+
+Decide in advance which choices would show use of the method here. Allow justified shortcuts and combinations. For example, did an answer that assumed the very skill sought prompt a search for how to acquire it? Keep what the reader tried, what was returned and what they recognised before further help. Separate **using a method** from **learning it from this advice**. A reader can already work this way. Someone who opened the advice may have succeeded by another route. If the choices don’t tell, keep the attribution open.
+
+**Whose sources could matter?** Before judging the results, ask which contributions would suffice for the work. Could Library sources alone supply a sufficient answer? Could sources outside it do so on their own? Both may be possible. If neither can, could a combination do it, or would something still be missing? Establish this independently of the results returned. Leave what you cannot tell open. Include relevant local practice and domain frameworks added by participants. If discovering the source is part of the question, don’t supply its name or path. Can the reader identify the applicable edition and whose practice it describes? A correct local ruling obtained without the text can answer the job without establishing discovery of the pattern.
+
+Compare methods from like starting points: information and publications in hand, preparation, rights, ways to reach others, ordinary help and budget. Discovering a collection, securing permission in time, a refusal and the cost of asking belong in the comparison. Making the final access identical could remove the very gain sought. To judge adding a collection at the start, hold the method steady. Searching within a set already supplied answers a narrower question. To judge a reminder, keep the method available with and without the reminder. A gain that appears only when a new route and a new source are used together need not be due to either alone.
+
+Set the finish by the claim. For **finding**, the reader can point to a place and say what it offers for this job. Check that against the source. If the job needs several contributions, count a complete find only when the reader can locate and recognise every part of at least one sufficient combination and how they fit. Keep partial finds visible. One sufficient alternative will do unless the job calls for more. Finding it doesn’t establish discovery of another particular pattern. For **access to an argument**, recover the decisive step with its conditions. For **use**, follow the result into the work (E.11.PUA). A justified stop when the source is unavailable can show good search judgement without a find.
+
+**How often, and at what cost?** Define the eligible first occasions from the work, including those on which nobody searched. Set aside jobs where a known answer suffices unless you are studying unnecessary search. Decide beforehand what counts as enough and what costly error must be avoided (E.22:4.0).
+
+* **Method.** Of all first occasions needing search at the ordinary entry, on how many did readers encounter the advice in time? On how many did they also make the warranted moves within the allowance? Distinguish the two counts. When given the method, how often could readers carry it out? To decide whether to recommend it, compare what people can find, costly mistakes and effort with their best practical alternative on comparable work. Opening the instructions or copying every step is no measure of that gain.
+* **Findability.** Of all comparable first occasions assigned with the method supplied, on how many did readers make the required find by that method within the allowance? If the method accounts for only part of a combination, distinguish that part from a complete find by mixed means. Give the confirmed uses and the finds among them. Show uncertain uses separately. When even membership is uncertain, the rate among confirmed uses need not be the rate among all actual uses. Those who discovered the guidance unaided are a selected group too. Count finds by other means separately and report adequate answers by any means, counting each occasion once.
+
+Give counts with their denominators, including misses and known refusals. For a fixed group with some outcomes unknown, give the range from counting none to counting all of those as successes. With no eligible occasion there is no rate. A published link establishes a route, not an encounter. Keep prompts after a miss, prior knowledge and re-finding separate from first discovery. Include the cost of learning the method in deciding whether to offer it, even if the search allowance starts afterwards. Judge the whole journey from the same readers’ actual paths. Multiplying rates from different groups can hide the very readers who never started.
+
+**Where to intervene?** Someone may reach a sound method but never see a useful passage. Check what their route could expose before changing the method. If they saw the passage, what would have distinguished it from its neighbour? If they recognised it, can its author supply the promised argument? Fix the first supported loss. Replay a known query to check retrieval. To claim better discovery compare first encounters under comparable conditions, including failures and any lost successes (§4.7). Use evidence covering the readers and work you mean to speak about. One reading can expose a failure or establish that reader’s success. For a broader estimate justify the sample and report uncertainty.
 
 #### E.11:4.7 - Replay and currentness
 

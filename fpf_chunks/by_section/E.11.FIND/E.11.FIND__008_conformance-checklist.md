@@ -1,0 +1,31 @@
+---
+chunk_kind: "child"
+pattern_id: "E.11.FIND"
+pattern_title: "Find a Pattern for Your Work"
+section_id: "E.11.FIND:7"
+section_title: "Conformance Checklist"
+source_path: "FPF-Spec.md"
+output_path: "by_section/E.11.FIND/E.11.FIND__008_conformance-checklist.md"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+heading_path:
+  - "E.11.FIND — Find a Pattern for Your Work"
+  - "E.11.FIND:7 — Conformance Checklist"
+line_start: 115824
+line_end: 115831
+dependencies:
+  - "B.5.PI"
+  - "E.11"
+  - "E.11.PUA"
+  - "E.11.PUR"
+  - "F.1"
+keywords:
+---
+
+### E.11.FIND:7 - Conformance Checklist
+
+* What would getting the answer let the recipient do? What remains in doubt?
+* Where could a change that matters to that choice show up? Could the sources consulted reveal it? Where necessary, whose practice and which edition apply?
+* What does the passage enable, and on what conditions? If several contributions are needed, can the intended people obtain and combine them in time?
+* What justifies stopping, looking elsewhere or reopening a choice? Does the conclusion stay within what was actually found?
+* When recommending a search method, what supports the judgements about the method and about discovery by it?
+

@@ -6,16 +6,17 @@ section_id: "E.11:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__007_bias-annotation.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:6 — Bias-Annotation"
-line_start: 115228
-line_end: 115237
+line_start: 115598
+line_end: 115607
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"

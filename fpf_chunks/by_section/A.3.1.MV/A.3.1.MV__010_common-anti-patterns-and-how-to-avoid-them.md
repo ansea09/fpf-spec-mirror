@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 12381
-line_end: 12390
+line_start: 12382
+line_end: 12391
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

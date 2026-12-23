@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RO.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
-line_start: 91864
-line_end: 92095
+line_start: 92133
+line_end: 92368
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -77,6 +77,10 @@ Choose what the receiving use may vary. Give each input a meaning. Timing offset
 1. Work back one operation. Try changing the inputs, the operation or both. For an input you cannot set directly, repeat at its source until you reach a choice you can make. Can you still obtain the inputs together? Keep whole combinations where choices depend on each other. A different input and a different rule can give the same improvement. [What can you work out without trial?](https://fpf.tools/Library.Reference:7.3.3.3) Where would you still want the old rule?
 2. Follow each proposed change forward into **other uses of the same choice**. Bring their requirements back too. A single revision must work for them together. Try the revised construction from the start. It can now take a path you never traced.
 3. If a common choice fails, find the uses that pull it apart. Can you tell them apart when you choose? Use the difference as a new input (§5.3). Otherwise delay the choice, separate the operations or keep a local correction. If **no** permitted combination of inputs can produce what you need, change what the operation can do (§4.5).
+
+**What if I can get several proposals for the correction?** Before trying one, [can I combine the proposals](https://fpf.tools/C.39:4.3.4.6)? Where several later steps need the same answer, can I keep it, use it twice and still rely on it? Count each production once if so. Otherwise work back from the final use and charge each call for the calls it makes. A short instruction can require much repeated work.
+
+Suppose I have a correction for each pair of uses and an operation on three proposals that preserves suitability whenever two proposals are suitable. [Building on overlapping intervals](https://fpf.tools/C.39.SMS:4.3.4) lets me share intermediate results. If I have to repeat the work, each interval of three or more requires a call without its first use, one without its last and one for the pair of ends. The first two calls each save just one use. Instead divide the uses as evenly as possible into three groups. Build a correction omitting each group in turn and combine the three proposals. Each use still has two supporting answers. Now each call needs at most two thirds of the uses rounded up. Stop at pairs. Can I sometimes stop after two answers? Only if they settle the choice whatever the third could be and I can omit its production. If trying a correction consumes the material, even the shorter plan may be impossible. What could I establish before acting?
 
 **Could I just fix it at the end?** Take the same request and everything the finisher can see. Would one available repair serve all the beginnings still possible? If so, compare its repeated cost with changing the source. If their needs conflict, preserve what would distinguish them or intervene earlier. In either place the practitioner must be able to find a suitable repair and carry it out in time. [Can the next repair still be made separately?](https://fpf.tools/C.37.MM:4.4)
 

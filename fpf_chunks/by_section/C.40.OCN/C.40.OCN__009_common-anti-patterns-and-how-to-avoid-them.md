@@ -6,12 +6,12 @@ section_id: "C.40.OCN:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 95821
-line_end: 95829
+line_start: 96143
+line_end: 96151
 dependencies:
   - "A.15.9"
   - "C.11"

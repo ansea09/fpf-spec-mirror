@@ -6,12 +6,12 @@ section_id: "C.40:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:11 — SoTA-Echoing"
-line_start: 94967
-line_end: 95053
+line_start: 95287
+line_end: 95375
 dependencies:
   - "C.11"
   - "C.18"
@@ -22,6 +22,8 @@ keywords:
 ---
 
 ### C.40:11 - SoTA-Echoing
+
+**Which rejections should I revisit?** [Gent, Jefferson and Miguel, *Watched Literals for Constraint Propagation in Minion* (2006), §3](https://sites.cs.st-andrews.ac.uk/people/ipg1/papers/CP06WatchedLiteralsPublishedVersion.pdf#page=4), move a watch when another value can take over. Adapt this idea in §4.2.10. What justifies skipping work? When that changes, renew the grounds or do the work. In a search we may also have to recreate the very proposal we need to inspect.
 
 The [Lila research synthesis](https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness) proposes connecting generation, recognition of promising ideas and subsequent investigation. Sections 4.7 and 4.11 supply separate tests for those contributions. [Creative Priming](https://arxiv.org/html/2611.11740v1) changes how a fixed responder is prompted. [The Value of Not Knowing](https://arxiv.org/html/2611.11725v1) varies a generator's training and then adds a knowledgeable reviser. [Unified Factored Organizers](https://arxiv.org/html/2611.11862v1) changes the training pressure on a network's internal representation. [Lehman and Stanley](https://arxiv.org/html/2611.11020v1) study how a later change interacts with the existing representation and update. These experiments justify testing different components when current outputs agree. Evidence that the complete research practice sustains further development also requires an attainable next problem, means of investigation and a consequential use of the result.
 
@@ -87,7 +89,7 @@ For §4.11.4, **adapt** [Goldstein et al., *The Search for Constrained Random Ge
 
 For useful retained diversity in :4.12, **adapt** the production, local comparison and archive-reuse connection in [MAP-Elites (2015), §3](https://arxiv.org/pdf/1504.04909) and [Cully and Demiris's modular QD account (2017), §III](https://arxiv.org/pdf/1708.09251). The latter separates collection organization from parent selection and repairs an archive replacement that can erode the retained range. These historical algorithms supply constructions, not a universal requirement for grids or behavioral distance. [AURORA, §IV](https://arxiv.org/html/2106.05648), extends the line to learned descriptors and rebuilding the affected collection. [Extract-QD (2025), §§2–3](https://arxiv.org/html/2502.06585), adds budgeted reexamination, removal and reinsertion under uncertain quality and descriptors. **Adapt** those returns; the numerical parameters remain implementation choices. [Lin et al. (2026), §§2–3 and 5](https://arxiv.org/html/2602.00478v1) supplies a different set-optimization construction when differentiable quality and descriptors are available. A finite direct construction, or one conditioned way with its needed planner as in [Batra et al. (2024), §§2 and 4](https://arxiv.org/html/2407.17515v1), remains a cheaper alternative. The controller's storage bound does not establish the whole planner's cost. Reopen when changed descriptors, noise, lost intermediates or complete cost changes which collection and continuing operation are useful.
 
-For selectable edits §4.12.1 **adapts** [simulation](https://arxiv.org/pdf/2307.04235#page=2) for replacement and [strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) for grouping. A [symmetry](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can spare enumeration. For [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4), we derive what to retain for regrouping. The fraction comparison uses no exploration bonus.
+For selectable edits §4.12.1 **adapts** [simulation](https://arxiv.org/pdf/2307.04235#page=2) for replacement and [strong bisimulation](https://arxiv.org/pdf/2203.07158#page=4) for grouping. A [symmetry](https://fai.cs.uni-saarland.de/hoffmann/papers/icaps17d-tr.pdf#page=6) can spare enumeration. For [counts per parent and per cell](https://arxiv.org/pdf/2104.08781#page=3) with [moving boundaries](https://arxiv.org/pdf/1904.10656#page=4), we derive what to retain for regrouping. The fraction comparison uses no exploration bonus. For uncontrolled outcomes adapt [Calbert et al., Definitions 5 and 8](https://arxiv.org/pdf/2403.09556#page=3). A match chosen after observing a child may have to be remembered. Testing every possible match dispenses with that memory at the price of a stronger condition.
 
 Section 4.12.2 uses the inclusion test for [minimal supporting assumptions](https://dekleer.org/Publications/An%20Assumption-Based%20TMS.pdf#page=18) with permissions that enable constructions. We derive the rival and boundary tests for a fixed population. The [sliding boundaries](https://arxiv.org/pdf/1904.10656#page=4) can depend on the observed distribution. The [pyribs implementation](https://docs.pyribs.org/en/latest/_modules/ribs/archives/_sliding_boundaries_archive.html) remaps the current archive and its buffer. Keeping possible winners alone need not preserve the data to set a boundary.
 

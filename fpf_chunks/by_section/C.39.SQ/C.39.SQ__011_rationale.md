@@ -6,12 +6,12 @@ section_id: "C.39.SQ:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__011_rationale.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:10 — Rationale"
-line_start: 90982
-line_end: 90987
+line_start: 91251
+line_end: 91256
 dependencies:
   - "A.19.ECS"
   - "C.16"

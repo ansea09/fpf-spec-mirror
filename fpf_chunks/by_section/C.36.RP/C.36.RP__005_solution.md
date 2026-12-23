@@ -6,12 +6,12 @@ section_id: "C.36.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__005_solution.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:4 — Solution"
-line_start: 101060
-line_end: 101149
+line_start: 101400
+line_end: 101488
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -99,21 +99,20 @@ Two groups can sustain each other yet each need the other to start. Suppose more
 
 Each change adds or removes a contribution. Revisit affected rules. One feasible start and renewal can suffice. If withdrawal opens new ways to learn, include their effects before judging renewal. If two groups need one tutor at once, check [joint access](https://fpf.tools/C.30.ILC:4) at startup and later. Establish actual adoption separately.
 
-**When learners must teach.** A recording may let the second group recognise a contrast. If the teacher [showed only the winner](https://fpf.tools/E.23.CDI:4.2.2), can they obtain fresh material, produce a rival, vary both, interpret a reply and change what they offer?
+**When learners must teach.** Withdraw the first teacher. Can the second group, [shown only the winner](https://fpf.tools/E.23.CDI:4.2.2), obtain fresh material, make a rival, vary both and use the response to revise the lesson?
 
-**Let the first group withdraw.** What must the third group discover? Have the second group find where they themselves could skip that discovery. From what let them skip it, [design a job that needs it](https://fpf.tools/C.40:4.6.1). Now take the third group’s point of view. Can we still finish with what we have? What can we skip that our teachers could not? Can we devise our own comparison before a hint? Who can [give us the means](https://fpf.tools/C.39:4.3.4.5), including freedom to explore unfinished proposals, without [giving the choice away](https://fpf.tools/C.44:4.6)? Observe who noticed the occasion, devised the comparison and used it. Can the new teachers do the same for others?
+* Have the second group ask what the third should discover and how it could succeed without that discovery. [Close that shortcut](https://fpf.tools/C.40:4.6.1). Who can [supply the means](https://fpf.tools/C.39:4.3.4.5), including freedom to try unfinished ideas, [without giving the choice away](https://fpf.tools/C.44:4.6)?
+* What alerted the first teacher? [Who could call for comparison now](https://fpf.tools/C.44:4.2) before a rival disappears? A recording may reveal the contrast yet leave [no way to choose fresh material](https://fpf.tools/C.39.SMS:4.6). Secure both the clues and the means, or find substitutes. Leave the new teachers to decide when to compare, what to keep and how the third group could discover the need. Observe who noticed, devised and used the comparison.
 
-**Choosing help?** Hold the first handover fixed. Compare similar newcomers receiving different offers the second group can prepare. Two traditions always passing on their own material leave this open.
+**Choosing help?** Hold the first transfer fixed. Vary what comparable newcomers receive from the second group. Two traditions each passing on their own material leave this open.
 
-**Preparing teachers?** Match experience *before* preparation, work, learners’ starting capabilities and outside help. Let teachers invent what to offer. Identical lessons can erase that gain. If the whole effect travels through the material, count it only once.
+**Preparing teachers?** Match experience before preparation, work, learners’ starting capabilities and outside help. Let teachers invent the lesson. Identical lessons can erase that gain. Count a gain through the material only once.
 
-Suppose we need to keep the practice going through successive handovers. Can we keep the ability to pass it on as well as to use it? For a finite account, distinguish the situations that change how participants can work or pass on the practice. Include the available variants, people, records, time and means to replenish them. Where several people must contribute, follow the whole arrangement.
+**Could they do it again?** A repeatable arrangement can settle this. For a complete finite account with the situation known each time, [work back from a lost choice](https://fpf.tools/C.39:4.3.4.17). Each return must offer the same possibilities. Start where the practice works. Keep a situation if some feasible transfer has at least one outcome and keeps **every** outcome on the previous list. Count failed transfers even if the old teacher could try again. Repeat for the handovers required or to stability. Judge the whole group with the people, variants, time, records and means to replenish them **after** transfer. Can they continue without the previous teacher? At each step choose a transfer that secures the remaining handovers. At the last use no further teaching may be due.
 
-1. Start with all situations in which the practice works. Consider each feasible way of passing it on. From what is actually shown and retained, which situations can follow **after the handover**, with only the support then available? Count a failure to hand over as such. Retrying with the old teacher cannot stand for renewal.
-2. Cross out a situation if **no** available way has at least one possible outcome and leaves **every** outcome among the situations still in play. A rule still good for use can now lead to a situation we have crossed out. Judge the choice **with what the lesson leaves available**. The same rule with and without the only usable recording can give different prospects. Use the exclusions for rules alone (E.23.CDI §4.2.2) only if suitability stays the same across lessons for each rule. Otherwise ask which items will secure the needed support.
-3. Repeat to stability. Each removal rules out at least one situation. Revisit the transfers into it. What survives gives a way to continue. At each handover choose a way that keeps every outcome inside. Why is this the largest such set? Imagine the first removal of a member of any set that can sustain itself. Its way to continue inside would still qualify, contradicting removal.
+For each failed way of teaching find an outcome that defeats it. Can the next teacher still notice the need and prepare a comparison? What could we change while we still have access? We cannot prescribe the outcome of learning. Where the situation is uncertain, [test each teacher’s choice](https://fpf.tools/C.39:4.3.4.1) on what reaches them.
 
-This assumes the participants choosing a transfer know which situation holds and that the stated possibilities hold on every return. If they cannot tell, find a common way for the possibilities still open (C.39 §4.3.4.1). Repeat that check for the next teacher using only what survived the handover. For a limited number of handovers work back from the last use, which may require no further teaching. A repeatable arrangement can settle the question without listing all possibilities. Losing a guarantee leaves open how often a practice will actually spread.
+The same rule with and without the only usable recording can leave different prospects. Exclude by rule alone (E.23.CDI §4.2.2) only when its suitability is independent of the lesson. Otherwise choose what secures the required support. Losing a guarantee leaves open how often a practice spreads.
 
 Stop when the receiving use is supplied. Reopen the affected choice when participants, tools, explanations or needs change. For development vary a premise, recipient or operation (C.40). Keep the means to vary again (C.18, C.19).
 

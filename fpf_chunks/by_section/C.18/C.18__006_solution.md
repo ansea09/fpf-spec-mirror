@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 64813
-line_end: 65153
+line_start: 64812
+line_end: 65184
 dependencies:
   - "A.15"
   - "A.19"
@@ -246,7 +246,7 @@ In the rest of §§4.4.1–4.4.2 only eligible rivals count. One such rival domi
 
 **Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and any joint requirements for a portfolio.
 
-For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings.
+For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings. For other selection rules see [§4.4.6](https://fpf.tools/C.18:4.4.6).
 
 **Who can reach the front after withdrawals?** With fixed comparisons a surviving front member stays there. For any candidate ask whether an allowed loss can remove every dominating rival **and leave the candidate eligible**. If a source takes away tests that determine the comparison, see §4.4.5.
 
@@ -375,6 +375,38 @@ Could they choose A and B respectively? A loses to B, forcing loss of X. Now A b
 **Return to the search.** To find the earliest vulnerable choice in a recorded run, take the offers in order. Ask of each rival separately whether it could beat the recorded winner. If one can beat it, the old winner is displaced even if a third candidate wins. Stop at the first such offer. All earlier winners survive every allowed loss, so this offer will still arise if the conditions in C.40 §4.8.3 hold. See C.40 §4.12.1 for what happens when the winner generates the next candidate.
 
 Changing the encoder, averaging over neighbors or changing eligibility calls for a fresh derivation. Here one surviving entry fixes one maximum while its rival’s cannot rise.
+
+##### C.18:4.4.6 - What can I set aside before more candidates arrive?
+
+*What did I leave out? → What could make me choose it? → What else would it change? → Where could I see that coming? → What must still be within reach then?*
+
+Try bringing back a rejected candidate. What would have to arrive for it to win? Could bringing it back change the choice **between other candidates**? A report might show that two apparent successes came from a single trial. Follow the effect into the comparison you intend to repeat. To recover the same **grounds**, the same **choice** and the same [opportunity for development](https://fpf.tools/C.40:4.12) you may need different material.
+
+**When do today's choices suffice?** Suppose you want exactly the same selection by identity. Apply the same rule to any finite set of candidates, choosing from that set alone. Allow any additions. You get to keep candidates, with their evidence, and apply the rule again on what you kept plus later arrivals. Repeated offers of the same item count once. No other record enters the choice. Two questions settle whether you can always keep just the selection.
+
+* Could removing one rejected candidate change the selection? If so, after keeping just the selection, offer all the others again. Your reduced archive sees just those others. The full archive still has them all.
+* Could adding one candidate bring a rejected one into the selection? Then the reduced archive would have to return something it no longer has.
+
+If neither can happen, add the arrivals one at a time in thought. All old rejections stand. Remove the old rejects that did not arrive again, one at a time. The result stands. This explains why [the old front and newcomers suffice](https://fpf.tools/C.18:4.4.1) under fixed dominance. A rule that chooses its own test cases from the candidates needs its own argument.
+
+**An old loser could win later.** If removing rejects is harmless on every set, keep precisely those old candidates that the rule could select after some addition, including none. To prove the need for one, exhibit such an addition. To justify an omission, show why it stays out. You can discard all such permanent losers together by the removal argument above. This is the least archive by inclusion under these conditions.
+
+What if you can fetch candidates only once, before the final offer is known? At the last moment to order, take together the additions still possible on your information. Under the same removal condition, have ready every old candidate that any of them would select and that the offer need not supply again. If you can obtain them together and will see the final offer before choosing, that suffices. If you cannot tell the offers apart even then, [what choice would work for all of them?](https://fpf.tools/C.32.LCA:4.4)
+
+**Even a permanent loser can affect the choice.** Which old items could I lose together? Take a possible addition of new candidates. Find the groups of old items whose removal would change the answer with that addition. Keep track of each **minimal loss**, a group with no smaller such group inside it. Do this over all possible additions, including none. Each such loss tells you to retain **at least one** of its members.
+
+Why? If you kept none, offer the new candidates and reoffer every old one outside that loss. You would get the changed answer. Conversely, if the answer changes later, take the old items still missing after the arrivals. Their absence changed it. Among them there is a minimal loss. [Choose a package meeting these needs](https://fpf.tools/B.5.RR:4.3.1). Passing tests on isolated removals can miss a joint loss. A complete search can be costly. One damaging addition suffices to reject a proposed reduction. Where the rule tells you which comparisons could change, work back from those to the additions and omissions that could change them.
+
+The same argument works for any result determined by the set. With arbitrary additions you can reduce separate batches, combine them and reduce again. Each reduction preserves the result with the others as additions. If only certain offers are possible, test the histories the supplier can actually produce. A proposed loss might require a reoffer that cannot occur. When selection steers what gets made, [start again where generation could first change](https://fpf.tools/C.40:4.12.1).
+
+**Could I fetch the rest later?** Choose what to keep at hand and which arrivals should start recovery together. Take one of the losses above and the additions that would make it matter. Could such an addition be in front of you before you could get the missing items back?
+
+Suppose new candidates arrive one by one. Until recovery is complete, **any subset** of the old items you put aside might still be missing. Once ready, you have them all. You need the same answer at every decision.
+
+* From a proposed reserve, find the combinations of new arrivals for which a whole minimal loss could still be missing. [Choose warnings early enough](https://fpf.tools/C.44:4.2.1) to finish recovery by the first such need. If today's answer is already at risk, restore what it needs now.
+* From a proposed warning, find each combination of arrivals that could precede full recovery. For each such combination keep at hand at least one item from every minimal loss that would matter then. Otherwise just that loss could remain when you have to decide. Meeting all those needs suffices by the same argument as above.
+
+Compare the work of holding material ready, looking out for arrivals and fetching the rest, including false alarms. If you can choose what comes back first, test those actual intermediate selections. You may be able to keep less at hand.
 
 #### C.18:4.5 - Cultural And Architecture Variant Boundaries
 

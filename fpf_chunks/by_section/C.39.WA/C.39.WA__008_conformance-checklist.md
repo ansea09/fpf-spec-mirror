@@ -6,12 +6,12 @@ section_id: "C.39.WA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__008_conformance-checklist.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:7 — Conformance Checklist"
-line_start: 91544
-line_end: 91556
+line_start: 91813
+line_end: 91825
 dependencies:
   - "C.20"
   - "C.39.QR"

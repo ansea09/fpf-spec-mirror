@@ -6,12 +6,12 @@ section_id: "C.39.SA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__011_rationale.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:10 — Rationale"
-line_start: 91848
-line_end: 91853
+line_start: 92117
+line_end: 92122
 dependencies:
   - "B.1"
   - "B.5.MR"

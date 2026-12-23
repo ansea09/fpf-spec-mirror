@@ -6,12 +6,12 @@ section_id: "C.40.PC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:11 — SoTA-Echoing"
-line_start: 96791
-line_end: 96802
+line_start: 97113
+line_end: 97124
 dependencies:
   - "A.15.9"
   - "A.2.3"

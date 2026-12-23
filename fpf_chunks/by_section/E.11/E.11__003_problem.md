@@ -6,16 +6,17 @@ section_id: "E.11:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__003_problem.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:2 — Problem"
-line_start: 114571
-line_end: 114576
+line_start: 114910
+line_end: 114915
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"

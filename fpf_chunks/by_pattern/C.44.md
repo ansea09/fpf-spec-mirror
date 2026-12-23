@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
-line_start: 100534
-line_end: 100846
+line_start: 100856
+line_end: 101186
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -74,6 +74,14 @@ Consider the choices **before** you know the answer. You might continue, look el
 
 If all your proposals fail, what else might reveal the distinction or let you do without it? Before concluding that you must change the means or commitment for a guarantee, cover every permitted way of observing and responding, or show what defeats them all.
 
+**I could ask. You could warn me. When can we both leave the work alone?** Pick the jobs we want to handle without calling. Suppose we decide once, simultaneously. We can both tell in time whether contact took place. We have one way to finish on time whenever either or both call, using what each can then know. A way through on silence stays usable if fewer jobs lead to silence.
+
+* Where do **I** see just what I would on a job we chose to leave alone? I have to keep quiet there too. Apply the same reasoning to **you**.
+* Where do both tests say to keep quiet? We may each recognise a **different** job on our list. Include every possible job where this happens. Can one arrangement serve that enlarged list on what each of us knows, including what we can infer from silence?
+* If so, each calls just when their own evidence rules out the entire original list. This leaves exactly the enlarged list undisturbed. If we cannot handle even that list, having to keep quiet more often cannot help. Find a group we cannot handle together. To keep our promises we must let one of us tell a job in that group apart from **all** the jobs on the original list, or change what we can do without contact. Try the new arrangement from the start.
+
+Reconsider the choice if an extra call can hurt, silence can mean delayed delivery or [either party can wait](https://fpf.tools/C.27.RTA:4.4). Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) for the joint choice.
+
 For repeated service, can you preserve enough free attention for the next cycle under the promised workload? Check separately what prevents repeated postponement of any one job (C.27.RTA:4.4).
 
 **Could checking more often ever suffice?** For a decision at a fixed time, imagine seeing the entire signal history up to that time for free, including timing and silence. Group the situations that still look alike. If one group lacks a common response, no schedule sampling those signals alone can guarantee success. With the same initial information and random choices fixed, the same rule chooses the same first check. Equal answers give the same next check or final response, even with adaptive timing. This assumes sampling leaves the signals and work unchanged. If it affects either, follow the consequences of each possible check (C.39 §4.3.4.1).
@@ -83,6 +91,18 @@ For example, at the end of a shift a dispatcher must remind each site that still
 **Return to the design.** If the full history suffices, when does the decisive difference become visible and for how long? Can the observer capture it then and contact the recipient later, still in time for action? A history recovered afterwards may have been impossible to collect during the work.
 
 If one action already serves every case, a cue separating those cases adds nothing to that guarantee. It might save effort. For a better average outcome compare frequencies and consequences, including losses outside the prompted work. Use C.11.DUA to choose which uncertainty warrants investigation.
+
+##### C.44:4.2.1 - What should set off the first alert?
+
+Find combinations of arrivals that would first require action. Start with the consequence of continuing unassisted. When would [the material at hand cease to suffice](https://fpf.tools/C.18:4.4.6)? Work back through the grounds. What would have to arrive together for that loss to matter? Keep each combination that requires action but has no smaller such combination inside it. Check that you covered all ways the need could arise.
+
+Suppose you start with no need. Any selection from a finite list can arrive, one item at a time in any order, without repeats. The need depends only on what has arrived. You can recognise selected items on arrival. The first one you recognise starts preparation. Once ready, you stay ready. Early alerts are allowed. Which items should you watch for?
+
+If preparation requires **d further arrivals** before you can act, counting the arrival that makes action necessary, watch for at least **d + 1 items in each minimal combination**. Otherwise send all the unwatched members of such a combination first, followed by the watched ones. Even the earliest alert comes too late or never comes. Conversely, by the first need one of the combinations is present. After its first watched item, at least d more must have arrived by then. One watched item can help with several combinations.
+
+**What can I recognise before reading?** If I see only a subject heading and must treat everything under it alike, which headings will I watch? Count the arrivals they would flag in each combination. Two reports under one heading can still give two arrivals. If I cannot get enough warning at an affordable cost, what could the sender let me recognise earlier?
+
+With no delay, one per combination suffices. If a single arrival can by itself require work that takes advance preparation, be ready earlier. Check the actual time between arrivals. When they can coincide, counting them can overstate the warning. If the order is restricted, look for a warning on each permitted approach to the deadline ([C.27.RTA §4.4](https://fpf.tools/C.27.RTA:4.4)). The warning need only get preparation started. [What must I still know when I act?](https://fpf.tools/C.44:4.3)
 
 #### C.44:4.3 - Choose what to bring back into attention
 
@@ -96,6 +116,8 @@ If one action already serves every case, a cue separating those cases adds nothi
 | I cannot tell what is still outstanding. | Compare evidence of performance and effects with what would count as fulfilment. Distinguish partial performance, cancellation, replacement and unknown outcome. | An issued instruction may still await execution. A second attempt could duplicate it. |
 
 Use whichever contributions are missing. They can arise in any order, even during uninterrupted work. If the consequence of a repeat matters, establish the fate of the earlier attempt before repeating it. Stop or retarget the reminder when its purpose changes. Finishing one action can give another participant a chance to act.
+
+**What must I record before the alert?** In §4.2.1 suppose I need an exact decision at the alert and after each further arrival. The decision depends only on the set received so far. I see all arrivals from the alert on. Of earlier ones I can learn only which items on a fixed list arrived. For each unwatched item, try adding it to a possible collection that includes a watched item. Can the decision change? If so, record its arrival. It could have come first and left no trace. The same subsequent deliveries then call for two decisions. Otherwise I can leave it out. Remove all such unrecorded items one at a time, keeping the watched item. The decision holds throughout. Counts, other summaries and constraints on order can change what I need ([C.29.1 §4.4](https://fpf.tools/C.29.1:4.4)).
 
 You may also need to reconstruct the past without any prior intention to return to it. Ask what you knew then and how you can tell now. A new calculation may settle the present question while leaving your earlier belief unknown. Conversely, you can recognize a new opportunity without recalling an intention at all (A.15.8:4.2.1, A.15.11). Leave time to [look for a problem for which nobody has arranged a cue](https://fpf.tools/B.5.PI:4.1). Check [what that occasion brought to light](https://fpf.tools/B.5.PI:4.6) and whether it justified the interruption.
 
@@ -190,17 +212,13 @@ Recover the functional layers from the contributions and the connections among t
 
 **Who supplied the result?** From each credited action, trace back through retries, repairs or replacements. Who noticed the occasion, proposed the action, authorized it and carried it out? What effect can you establish? What other work did a retry or replacement delay or protect? Check the next opportunity to observe a change (§4.5). Removing the score for that step cannot undo its effect on later work. If one reply supplied several actions, recover it before later edits. Use the whole reply to bound how many actions a substitute could have supplied (A.15 §4). Leave disputed choices unattributed ([FPF.Reference §16.10](https://fpf.tools/FPF.Reference:16.10)).
 
-For a person, examine perception, recall, learning and action with the support available. For an AI agent, recover what was selected, compressed, omitted and actually shown to the model before choice. Which tools were available, which did the agent call and with what effects? Vary access separately from the occasion to retrieve. For a team, trace who noticed, who understood, who could act and what passed between participants.
+**Who chose where to look?** An agent consults an original order before revising a date. Did it spot a conflict? A service might have [prompted it](https://fpf.tools/A.15.11:4.1). The agent could itself have set up the prompt earlier, devised the repair or done both. Separate choosing what to preserve, noticing the occasion and using the reply.
 
-**Who chose where to look?** An agent requests the original order before revising a delivery date. Did it spot conflicting dates? A service might have prompted it. The agent might still have devised the repair. Recover what reached it before the request and how it used the reply.
+For a person, examine perception, recall, learning and action. For an AI agent recover what was retrieved, compressed, omitted and actually shown before choice, which tools it could call and what it did. In a team follow the exchange. Who could act in time?
 
-Who [set up the prompt](https://fpf.tools/A.15.11:4.1)? A designer? The agent itself on learning that revision overwrites the date? Both could arrange the same reminder and link before each revision. Who chose what to keep, when to show it and why?
+**Before a first hint**, keep the request, means and attempt if attribution matters. Even asking about dates can teach the distinction. If the hint came first, seek earlier evidence. Give essential help and leave unobserved choices open.
 
-Test the combination with the service. For a fresh choice withhold the suggestion but keep access to the order. The prompt might be the only link. To observe design, require grounds for the revised date. Sometimes the original survives. Sometimes the agent must save it first. Give it the means. Which loss does it anticipate and prevent?
-
-**Before a first hint** preserve the request, available means and attempt if attribution matters. Even a question about dates can teach the distinction. If it came first, seek earlier evidence. Give essential help and leave unobserved choices open.
-
-**For later independence**, vary the decisive feature on fresh comparable work so a memorised response or delay can fail. Keep ordinary means without a suggestion. Did the agent learn, keep a note, consult a service or revise its method? Include what an AI agent received through retrieval. A new session can test dependence on context. It cannot recreate the first choice. [Only success rates left?](https://fpf.tools/C.16:8.3.2)
+**For later independence**, vary the decisive feature on fresh comparable work. Where feasible withhold the suggestion but keep ordinary access. The prompt might be the only link. To observe design, require grounds for the revised date. Sometimes the original survives. Sometimes the agent must save it first. Give it the means. Who anticipates and prevents the loss? Did the agent learn, keep a note, rely on a service or revise its method? A new session can test dependence on context. It cannot recreate the first choice. [Only success rates left?](https://fpf.tools/C.16:8.3.2)
 
 **Can I help without giving away the answer?** What can the performer already do by [skipping the intended work](https://fpf.tools/C.40:4.6.1)? Include what the offer itself reveals under the known rule. What could they learn from its timing or from silence when a signal would already have reached them? Even if two answers remain possible, their odds can change.
 

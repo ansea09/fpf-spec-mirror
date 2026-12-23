@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.8.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
-line_start: 134629
-line_end: 135088
+line_start: 135174
+line_end: 135633
 dependencies:
   - "A.11"
   - "A.15"

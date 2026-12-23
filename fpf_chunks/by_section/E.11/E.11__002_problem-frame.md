@@ -6,16 +6,17 @@ section_id: "E.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__002_problem-frame.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:1 — Problem frame"
-line_start: 114553
-line_end: 114570
+line_start: 114892
+line_end: 114909
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"
@@ -44,7 +45,7 @@ A reader may arrive with a project question rather than a PatternID: for example
 
 **Primary EntityOfConcern.** One public entry or discoverability publication unit: pattern title, README first-entry guidance, architectural-reference explanation, ToC query material, retrieval cue, expanded entry-disambiguation case, or a pattern-local `Problem frame`.
 
-**Who publishes and who reads.** An FPF author or maintainer publishes or refreshes the public guidance. A practitioner, manager, or assisting agent reads it and opens the direct pattern; that reader is not thereby performing E.11 publication work.
+**Who publishes and who reads.** An FPF author or maintainer publishes or refreshes the public guidance. A practitioner, manager, or assisting agent reads it and opens the direct pattern; that reader is not thereby performing E.11 publication work. For the reader’s own question, “How can I find a pattern for my work?”, see E.11.FIND.
 
 **Practical gain.** The entry connects a project question to a direct pattern and its first useful result. The direct pattern retains the governing explanation; each navigation unit carries its own entry function.
 

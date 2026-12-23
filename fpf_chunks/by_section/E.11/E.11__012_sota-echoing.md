@@ -6,16 +6,17 @@ section_id: "E.11:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__012_sota-echoing.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:11 — SoTA-Echoing"
-line_start: 115287
-line_end: 115318
+line_start: 115657
+line_end: 115690
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"
@@ -43,6 +44,8 @@ The alternative is familiar-title or ranked-result lookup with a short topical s
 [Jin, Bai, and Oulasvirta, *Modeling Trial-and-Error Navigation With a Sequential Decision Model of Information Scent*, arXiv:2603.11759v1](https://arxiv.org/html/2603.11759v1), supplies a best-known-line candidate and counterexample to treating navigation as fully informed, one-shot selection. Its model reproduces partial inspection, premature choices, and backtracking; it does not test FPF entries or require the reader to run a navigation model.
 
 The first-result comparison and reliance-conditioned history are FPF adaptations. Reopen this choice if a same-budget title/snippet or other entry preserves result discrimination and wrong-turn recovery with less burden, or if reader evidence shows that the added return cues distract from the first useful choice.
+
+**How to measure findability?** [Borlund, *The IIR evaluation model* (2003)](https://informationr.net/ir/8-3/paper152.html) starts from a work situation the participant interprets. [Carterette et al., *TREC 2013 Session Track*, §§2–3](https://trec.nist.gov/pubs/trec22/papers/SESSION.OVERVIEW.pdf) distinguish sessions, including reformulations, for the same need. Adapt both in §4.6.3. A session can still start too late to observe discovery of the means of searching. Keep the cheaper fixed-query comparison for changes to retrieval under that query. Reopen the comparison if collecting the path itself suggests the next move.
 
 **Mnemonic question.** When is a repeatable formula worth the extra space in a cross-pattern entry? The selected line is conditional mnemonic support tested against the same truthful content without the mantra, not an acronym or repetition by default.
 

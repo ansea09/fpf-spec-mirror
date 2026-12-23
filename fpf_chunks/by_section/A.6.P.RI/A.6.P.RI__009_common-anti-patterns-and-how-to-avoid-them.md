@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 23045
-line_end: 23054
+line_start: 23046
+line_end: 23055
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

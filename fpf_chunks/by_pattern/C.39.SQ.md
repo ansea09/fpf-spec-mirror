@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SQ.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
-line_start: 90784
-line_end: 91007
+line_start: 91051
+line_end: 91276
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -103,6 +103,8 @@ For an observed tendency, identify the population, opportunities, selection, com
 This reasoning identifies a **risk**. To investigate what people or agents actually do, give comparable readers the job and the wording before the explanation that gives the answer. Observe the first choice, its consequences, later feedback and any rescue. With the same sign, role and task, compare histories in which the sign accompanied different actions. Independently vary the partner's response to the same opening. What does the recipient correct now? Return to the original job. How do they respond to the sign next time without that help (Library.Reference:7.3.3.1)? Compare alternative wording with prior usage, access and assistance accounted for. Reading the alternative second may teach the distinction. Use independent first exposures or account for that learning. Report the observed choices at their actual reach. Assigning the effect to the name or to its history needs evidence separating rival causes.
 
 **Could a successor find the reasoning?** Start both from a field question and from a proposed change to a premise. Follow the short explanation to the practitioner's own long mantra, the connected questions that guide the whole operation (C.39.SMS:4.5). Which choice does the reader still have to invent without grounds? Trace it back to the argument. If a specialist supplied a connection, ask who owed it. A learner expected to devise it still needs an opportunity without that hint. Where specialist help was part of the arrangement, judge what they accomplished together. A missing route to a sound argument, an absent argument and a task that has already made the choice require different repairs. Separate what an informed reader can reconstruct from what an unprompted reader actually did.
+
+When readers don’t know the pattern’s name, use [E.11:4.6.3](https://fpf.tools/E.11:4.6.3) to judge the search method and whether they found the contribution by it. What did they know before choosing their first words or link? A rank for supplied words settles neither question. For access here, follow them from the local difficulty to the common argument and back to the choice, also in the other practice (E.11:4.6.1).
 
 #### C.39.SQ:4.4 - How far does this version take us?
 

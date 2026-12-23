@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `2518c6d3d0081f00da7bdc01c1570fdb1a088792`
+Commit SHA: `c908946d226420652e76fedf91c15df0fa47c439`
 
 Chunking method: `pattern-aware`
 
-Patterns: `413`
+Patterns: `414`
 
 ## Patterns
 
@@ -350,6 +350,7 @@ Patterns: `413`
 - [E.10.D1 — Recovering What “Context” Means in Use](by_pattern/E.10.D1.md)
 - [E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline](by_pattern/E.10.D2.md)
 - [E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline](by_pattern/E.11.md)
+- [E.11.FIND — Find a Pattern for Your Work](by_pattern/E.11.FIND.md)
 - [E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work](by_pattern/E.11.PUA.md)
 - [E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination](by_pattern/E.11.PUR.md)
 - [E.11.PFP — Framework Publication Form Profile for Markdown](by_pattern/E.11.PFP.md)

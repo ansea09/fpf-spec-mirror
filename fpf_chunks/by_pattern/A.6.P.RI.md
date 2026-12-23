@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.RI.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
-line_start: 22896
-line_end: 23091
+line_start: 22897
+line_end: 23092
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

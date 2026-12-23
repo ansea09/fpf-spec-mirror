@@ -6,16 +6,17 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "2518c6d3d0081f00da7bdc01c1570fdb1a088792"
+commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 115088
-line_end: 115227
+line_start: 115456
+line_end: 115597
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
   - "E.11.DSG"
+  - "E.11.FIND"
   - "E.11.PFP"
   - "E.11.PUA"
   - "E.11.PUR"
@@ -65,6 +66,8 @@ If the repair changes the cross-pattern path that the mantra must help the reade
 Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentioned and the first-click rate rises. Follow-up comparison shows that more readers now open document-use patterns while the architecture subject or selected structure is still unsettled, so first-result mismatch and wrong-turn returns also rise.
 
 The visible navigation measure improved while the intended value worsened. Keep first-click rate as telemetry, apply `E.13` to the substitution, and judge the guidance by recoverable situation fit, first-result fit, and wrong-turn cost rather than by the click measure alone.
+
+Now give every reader the same list of results. One designer needs to tell reviewers what an agreed diagram means. Another cannot decide which relationships belong in the design. Better instructions for using a document might help the first and presuppose the decision the second still needs to make. Ask what they would be able to do after following that advice. The answer gives the second designer a different subject for a search. Giving both designers the right links in advance would leave us unable to assess that change of subject (§4.6.3).
 
 #### E.11:5.6 - Discharge a duplicate first-entry row by function
 
