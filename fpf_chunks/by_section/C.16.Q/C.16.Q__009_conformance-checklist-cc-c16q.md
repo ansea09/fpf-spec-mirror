@@ -6,12 +6,12 @@ section_id: "C.16.Q:7"
 section_title: "Conformance Checklist (CC-C16Q)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__009_conformance-checklist-cc-c16q.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:7 — Conformance Checklist (CC-C16Q)"
-line_start: 64184
-line_end: 64226
+line_start: 64199
+line_end: 64241
 dependencies:
   - "A.10"
   - "A.16"

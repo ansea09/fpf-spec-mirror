@@ -6,12 +6,12 @@ section_id: "B.2.4:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.4/B.2.4__007_archetypal-grounding-worked-cases.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
   - "B.2.4:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47563
-line_end: 47580
+line_start: 47564
+line_end: 47581
 dependencies:
   - "A.10"
   - "A.15"

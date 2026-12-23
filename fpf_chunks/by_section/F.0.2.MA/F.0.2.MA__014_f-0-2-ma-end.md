@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:End"
 section_title: "F.0.2.MA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__014_f-0-2-ma-end.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:End — F.0.2.MA:End"
-line_start: 132752
-line_end: 132753
+line_start: 133200
+line_end: 133201
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

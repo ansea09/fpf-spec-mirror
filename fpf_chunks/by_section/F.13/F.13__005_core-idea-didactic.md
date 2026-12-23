@@ -6,12 +6,12 @@ section_id: "F.13:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__005_core-idea-didactic.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:4 — Core idea (didactic)"
-line_start: 137457
-line_end: 137473
+line_start: 137905
+line_end: 137921
 dependencies:
   - "F.1"
   - "F.17"

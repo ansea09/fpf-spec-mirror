@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 91003
-line_end: 91044
+line_start: 91131
+line_end: 91174
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -31,6 +31,8 @@ keywords:
 [Kitcher, *Explanatory Unification*](https://web.mit.edu/bskow/www/215-S12/kitcher_explanatory-unification.pdf#page=12), pp. 519–522 and 527–528, examines how the form of an argument and restrictions on substitution contribute to unification. Section 4.3 asks who can establish a restriction or arrange for it to hold. [Weiskopf, *Trading Evidence*](https://doi.org/10.1017/psa.2025.14), §§4–6, shows how models support the use of data from another field while the explanations can remain distinct.
 
 [Darden and Maull, *Interfield Theories*](https://doi.org/10.1086/288723) show how a relation between fields can answer an open question. [Carroll and colleagues, *Best fit framework synthesis*](https://link.springer.com/article/10.1186/1471-2288-13-37) revise an initial framework using material it fails to accommodate. [Dixon-Woods and colleagues, *Critical interpretive synthesis*](https://link.springer.com/article/10.1186/1471-2288-6-35) show how findings changed the review question. Both approaches warrant seeking contrary evidence. In meta-ethnography [eMERGe, phase 5](https://link.springer.com/article/10.1186/s12874-018-0600-0) asks how translation preserves context and handles disagreement. [France and colleagues](https://link.springer.com/article/10.1186/s13643-016-0218-4) used intermediate translations to update a synthesis and revisited the original articles. In §§4.4 and 4.6 ask which challenges the final account alone still supports. Use of the translations leaves their necessity open.
+
+**Which variations put the synthesis at risk?** In their sensitivity analysis Carroll and colleagues judged that leaving out three studies would preserve their themes and model, yet one study contributed a view found nowhere else in the review. In §4.4 ask who needs that contribution. [Short and colleagues, *Multicurious*, Fig. 1](https://doi.org/10.1177/25152459261434881) ask whether the whole sequence of analytical decisions is defensible. [Rohrer, Hullman and Gelman, §4](https://doi.org/10.1007/s10182-026-00575-4) ask whether analyses still address a coherent quantity. In §4.2 keep a common question while changing both reading and translation. One tenable disagreement can defeat a claim of necessity. How often an answer occurs among the versions tried cannot establish necessity.
 
 [Armas Romero and colleagues, §3.3](https://www.cs.ox.ac.uk/isg/tools/PrisM/moduleExtractionDatalogAAAI2015.pdf#page=4) distinguish preserving consequences of individual facts from preserving them for combined inputs. [Liberatore, Lemma 5](https://arxiv.org/pdf/2006.11152#page=8) uses additions in shared vocabulary. Section 4.4 derives its own condition for exchanging reusable results. It depends on what the schools can draw on in each other’s work.
 

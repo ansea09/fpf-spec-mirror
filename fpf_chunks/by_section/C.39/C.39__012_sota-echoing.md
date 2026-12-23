@@ -6,12 +6,12 @@ section_id: "C.39:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__012_sota-echoing.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:11 — SoTA-Echoing"
-line_start: 90365
-line_end: 90443
+line_start: 90468
+line_end: 90550
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -35,6 +35,8 @@ keywords:
 For construction and connection beyond retrieval, compare operations and assumptions. [Stacey et al. (2025), §§2.4 and 4.4](https://doi.org/10.1017/dsj.2025.9) explain method knowledge as explicit how-to knowledge that connects inputs, reasoning and outputs while relying on its users and context. **Adapt** that connected explanation in §§4.3 and 4.5; keep the FPF distinctions among Method, description and Work. The source's situated method-in-use terminology is not adopted as an identification of these objects.
 
 **When can I leave work out?** In incremental builds, [Curtsinger and Barowy, *Riker* (2022), on forward build systems](https://www.usenix.org/system/files/atc22-curtsinger.pdf#page=4), include dependencies on absence. In §4.3.4.9 ask what the last decision relied on finding absent. What would tell me if it appeared? Repeating the work may recover an answer. It may be too late to recover the means of revising it.
+
+**How can I keep making progress under changes of method?** [Grädel, Lücking and Naaf, pp. 3–4 and §6](https://lmcs.episciences.org/13205/pdf#page=3) connect repeated attainment in Büchi games to the grounds for a repair. In §4.3.4.17 build the means to finish inside the search for what we can sustain. [Anand, Nayak and Schmuck, §3.2](https://link.springer.com/chapter/10.1007/978-3-031-37706-8_22) allow obligations on later choices. Here we ask when even unrestricted switching among the retained moves works. The practitioner must establish what counts as completion and what the next participant can tell.
 
 [OMG Essence 2.0 beta2](https://www.omg.org/spec/Essence/2.0/Beta2/PDF) is a concrete alternative when practices represented in its language can be composed using its common elements and merging rules. **Use** such qualified domain machinery where it answers the receiving problem. The general branch here also permits independently sourced operations and ordinary descriptions; their shared words or source units do not establish valid Method composition.
 
@@ -85,6 +87,8 @@ Section 4.3.4.17 adapts [Neider and Markgraf, Definition 1](https://theory.stanf
 [Mande and Sanyal, *One-way communication complexity and non-adaptive decision trees*, Appendix A, Definition A.1](https://eccc.weizmann.ac.il/report/2021/065/revision/1/download/#page=19) distinguish the bits of an address from the bit selected at that address. [Ghuge, Gupta and Nagarajan, *The Power of Adaptivity for Stochastic Submodular Cover*](https://arxiv.org/abs/2106.16115) compare the costs of gathering information with different opportunities to adapt. **Adapt** the distinction between choosing all inquiries in advance and using earlier answers to decide what to ask next. In §4.3.4.1 only part of the identity need be available when requesting records. The bound there follows from varying an omitted answer. It counts requests in the worst case for exact recovery under the stated access rule. An expected cost or a bound for another kind of query needs its own argument.
 
 [Zhang and Shell, *Lattices of sensors reconsidered when less information is preferred*, p. 2](https://cse-robotics.engr.tamu.edu/dshell/papers/icra2021lattice.pdf#page=2) order covers by what their possible readings leave unresolved. **Adapt** their comparison of covers under star-closure in §4.3.5 for one guaranteed choice. Say which decisions the new observations support. Additional knowledge may itself be undesirable when the task includes protecting information. [Nair, Definition 3.1](https://arxiv.org/pdf/1112.3471#page=4) builds a partition from chains of overlaps. [Ciardelli, *Question meaning = resolution conditions*, pp. 10–12](https://www.ivanociardelli.altervista.org/wp-content/uploads/2014/01/QMRC.pdf#page=10) shows why several different answers can each settle one question. We use that difference to distinguish preserving facts from preserving choices and derive how few alternatives suffice to expose a loss. The construction assumes unrestricted tasks of the stated kind. For [a specific review](https://fpf.tools/C.39.SMS:4.6), use the actual objections.
+
+[Dijkstra, EWD472 §3.2](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives obligations for alternative commands. **Adapt** in §4.3.4.4. Work back to when a move suffices and ask whether the performer can recognise a condition that warrants it. In §4.3.5 combine overlapping evidence with the choice of what to promise. Preserving that promise can leave different ways to keep it. The existence of a rule gives no assurance that an agent has learnt it.
 
 [Poole and Mackworth, *Regression Planning*](https://www.cs.ubc.ca/~poole/aibook/3e/slides/ch06/lect_06_3.pdf#page=1) work backwards from a goal through available actions. [Palacios and Geffner, *Compiling Uncertainty Away*, §2](https://arxiv.org/pdf/1401.3468#page=3) distinguish when an action can be applied from when it has a particular effect. They ask for one sequence that succeeds from every possible start in a deterministic model. **Adapt** both ideas in §4.3.4. Work out what response to seek or build into a tool when the available actions fall short. Establish separately that the tool can produce that response.
 

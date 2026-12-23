@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__011_consequences.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:9 — Consequences"
-line_start: 12174
-line_end: 12179
+line_start: 12175
+line_end: 12180
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

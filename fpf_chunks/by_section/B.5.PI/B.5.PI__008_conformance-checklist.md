@@ -6,12 +6,12 @@ section_id: "B.5.PI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__008_conformance-checklist.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:7 — Conformance Checklist"
-line_start: 54237
-line_end: 54249
+line_start: 54252
+line_end: 54264
 dependencies:
   - "A.1.STM"
   - "A.15.11"

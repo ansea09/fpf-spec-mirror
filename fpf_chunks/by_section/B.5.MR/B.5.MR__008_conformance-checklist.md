@@ -6,12 +6,12 @@ section_id: "B.5.MR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__008_conformance-checklist.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:7 — Conformance Checklist"
-line_start: 52082
-line_end: 52089
+line_start: 52097
+line_end: 52104
 dependencies:
   - "B.1"
   - "B.5.FM"

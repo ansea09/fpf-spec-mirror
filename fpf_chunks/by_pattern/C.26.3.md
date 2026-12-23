@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
-line_start: 71005
-line_end: 71397
+line_start: 71020
+line_end: 71412
 dependencies:
   - "A.10"
   - "A.15"

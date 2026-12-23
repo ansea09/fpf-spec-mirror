@@ -6,12 +6,12 @@ section_id: "B.5.WN:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__003_problem.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:2 — Problem"
-line_start: 49936
-line_end: 49941
+line_start: 49937
+line_end: 49942
 dependencies:
   - "A.15.10"
   - "A.15.11"

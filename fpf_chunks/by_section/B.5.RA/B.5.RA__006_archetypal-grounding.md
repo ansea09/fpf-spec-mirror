@@ -6,12 +6,12 @@ section_id: "B.5.RA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__006_archetypal-grounding.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:5 — Archetypal Grounding"
-line_start: 51272
-line_end: 51402
+line_start: 51273
+line_end: 51403
 dependencies:
   - "B.5"
   - "B.5.MPC"

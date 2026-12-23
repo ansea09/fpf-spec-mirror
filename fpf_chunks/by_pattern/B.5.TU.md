@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 52116
-line_end: 52319
+line_start: 52131
+line_end: 52334
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"

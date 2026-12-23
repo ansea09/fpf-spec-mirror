@@ -6,12 +6,12 @@ section_id: "C.37.MM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__001_intro.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:intro — Intro"
-line_start: 88884
-line_end: 88888
+line_start: 88949
+line_end: 88953
 dependencies:
   - "B.5.MR"
   - "C.2.1"

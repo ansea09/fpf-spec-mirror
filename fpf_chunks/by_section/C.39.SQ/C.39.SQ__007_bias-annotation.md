@@ -6,12 +6,12 @@ section_id: "C.39.SQ:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__007_bias-annotation.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:6 — Bias-Annotation"
-line_start: 91225
-line_end: 91228
+line_start: 91357
+line_end: 91360
 dependencies:
   - "A.19.ECS"
   - "C.16"

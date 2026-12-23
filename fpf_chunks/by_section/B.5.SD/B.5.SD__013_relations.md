@@ -6,12 +6,12 @@ section_id: "B.5.SD:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__013_relations.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:12 — Relations"
-line_start: 54492
-line_end: 54504
+line_start: 54507
+line_end: 54519
 dependencies:
   - "A.3.1"
   - "B.5.RA"

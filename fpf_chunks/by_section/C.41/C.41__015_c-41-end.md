@@ -6,12 +6,12 @@ section_id: "C.41:End"
 section_title: "C.41:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__015_c-41-end.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:End — C.41:End"
-line_start: 99067
-line_end: 99068
+line_start: 99215
+line_end: 99216
 dependencies:
   - "A.3.1"
   - "A.3.2"

@@ -6,12 +6,12 @@ section_id: "C.39.WI:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__003_problem.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:2 — Problem"
-line_start: 92562
-line_end: 92569
+line_start: 92694
+line_end: 92701
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

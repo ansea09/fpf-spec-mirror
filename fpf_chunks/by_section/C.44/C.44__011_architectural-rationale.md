@@ -6,12 +6,12 @@ section_id: "C.44:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__011_architectural-rationale.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:10 — Architectural Rationale"
-line_start: 101157
-line_end: 101160
+line_start: 101305
+line_end: 101308
 dependencies:
   - "A.15.8"
   - "C.27.RTA"

@@ -6,12 +6,12 @@ section_id: "B.5.RR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__002_problem-frame.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:1 — Problem frame"
-line_start: 51507
-line_end: 51516
+line_start: 51508
+line_end: 51517
 dependencies:
   - "B.5"
   - "B.5.MPC.R"

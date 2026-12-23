@@ -6,12 +6,12 @@ section_id: "A.19.CHR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 40382
-line_end: 40393
+line_start: 40383
+line_end: 40394
 dependencies:
   - "A.15.2"
   - "A.15.3"

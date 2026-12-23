@@ -6,12 +6,12 @@ section_id: "C.40:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:4 — Solution"
-line_start: 93753
-line_end: 94899
+line_start: 93885
+line_end: 95043
 dependencies:
   - "C.11"
   - "C.18"
@@ -436,13 +436,17 @@ If the required outcome or evaluation procedure changes, use E.23:4.1a and A.19.
 
 * **Two solvers tie.** What can only one do? [Make it matter](https://fpf.tools/C.40:4.6.1). Try the reverse. The lead may switch.
 * **Two challenges look alike.** Start with a solution to both. Take away what only one seems to require. Can we now solve the other and fail this one? For rankings, fix a solver and seek a rival whose order against it changes, counting a tie on only one challenge. With the same solvers and treatment of ties these comparisons determine the order. Compare after clipping scores and before arbitrary tie breaking. Which operation helps here and costs us there? Both rivals may have to be new. If both lose to every incumbent, comparing each with incumbents misses the reversal.
-* **Neither change earns a place alone.** Every current solver has a skill. Every current task offers a shortcut. If either suffices and there is no third way, only removing both reveals failure. A [hint](https://fpf.tools/E.23.CDI:4.2.2) or [test default](https://fpf.tools/C.41:4.2) can hide it. Where skill and access are both necessary and together suffice, starting with neither we need both for the first success.
+* **Neither change earns a place alone.** Every current solver has a skill. Every current task offers a shortcut. When either suffices, failure requires removing both. [What else could still guarantee success](https://fpf.tools/B.5.RR:4.3.2)? Seek a solver without the skill and a task without the shortcut that can meet under admissible conditions. Ruling out every other way to succeed makes that meeting decisive. A [hint](https://fpf.tools/E.23.CDI:4.2.2) or [test default](https://fpf.tools/C.41:4.2) can hide it. Where skill and access are both necessary and together suffice, starting with neither we need both for the first success.
 
 **Which rejections should we reopen together?** A rejected solver matches a survivor on every retained task. A rejected task matches a retained one for every surviving solver. With exact fixed judgements three results agree. Pair the rejects. A different result defeats **both** replacements. Agreement settles only this pairing. Repeating either selection on survivors misses differences confined to discarded pairings.
 
 **What if the rival has yet to be made?** Which discarded task takes away what only one solver relied on? Conversely, what does every surviving solver supply that hides the difference? [Work back](https://fpf.tools/C.39:4.3.4.5) to an edit that withholds it while keeping the rival fit for comparison. Which parent could take that edit? Can we still make both rivals and the challenge together? Before dropping the parent try building the whole comparison **without** it (§4.12). [Reopen the question as well as the material](https://fpf.tools/C.39.SMS:4.2.1).
 
 If the comparison matters, keep the means to try both solvers on an admissible task under like conditions. Can we judge the effect independently in time (§4.1)? A solver can exploit the reward. Restore access, develop an evaluation (A.19.ECS) or limit the claim.
+
+**Could both selections meet their own criteria and still [postpone the comparison](https://fpf.tools/C.39:4.3.4.17)?** Dropping the last task on which a new rival could matter can leave me no reason to breed it. Dropping the last parent able to produce it can leave me no reason to restore the task.
+
+Work back from **one comparison made and judged**. While developing either side, which changes leave me able to make and test both together? Try keeping a rival ready while we develop the task, or a task while we develop the rival. Which changes bring us closer even if I switch sides next? Before discarding a parent or task, try to justify that progress with what remains. To run another round, what must the comparison leave me? With finitely many possible pairings, I cannot test a fresh one indefinitely. What could change in generation or judgement to let me ask a new question?
 
 **Which challenges deserve work?** Can the requirements for success be met together? Failure can call the task itself into question. Compare tasks on a common repertoire. Retain attribution and reconsider when solvers change (§5.5). Which new distinction, construction or transfer matters (E.10.INT, C.17)? Whose interest does an estimate represent? Consider inherited and cheap alternatives. Use partial progress or an explained failure to improve prerequisites, feedback or the solver. [Compare learning on common ground](https://fpf.tools/C.40:4.2.5). Credit what the learner did beyond the help. Even half successes can reflect chance. Repair, vary or retire unproductive tasks.
 
@@ -537,7 +541,9 @@ If damage erases which restoration is needed, supply a target, surviving cue or 
 **Learn from the histories the learner produces.** Even a small error can take a learner beyond the expert demonstrations. Keep a fixed dataset if sufficient or use a cheaper direct rule.
 
 * Run the candidate in the permitted interaction. Keep the observations and actions it causes. At a consequential history, ask an expert, model or other qualified source for an action, distribution over continuations or component output. A correction changes the continuation. Obtain its consequences through a new run or justified model. The observed outcome belongs to the action actually taken.
-* A teacher may see a simulator’s hidden state. Pair its advice with information the learner will actually have. If the learner forgot a telling observation, restore access or memory. If entire observable histories coincide but require incompatible actions, improve observation or assistance, or narrow the use. Fitting conflicting targets will not supply a distinction. Check that access and timing again in use.
+* A teacher may see a simulator’s hidden state. Could it prescribe different actions on histories the learner sees alike? Fitting conflicting targets cannot supply that distinction. If the learner forgot a telling observation, restore memory or access. Check timing again in use.
+* **Change the target?** Must the learner copy the choice? What could it do from that history that would work in every case still possible? If such a move exists, compare teaching it with obtaining the missing observation. Can the teacher judge **that** move? Ask what makes it work. A successful demonstration can hide other good moves. If no move works throughout, invent one, improve observation or assistance, or narrow the use.
+* **Could a different teacher give targets the learner could match?** Suppose the teacher must prescribe one action per state. Group histories the learner cannot tell apart when choosing. List all possible teacher states for each group. [Join groups](https://fpf.tools/C.39:4.3.5) sharing a state. A successful match requires one action that works throughout each connected set. If the learner is fixed, check its actual choices throughout. Before training, use a common action as a candidate target. Can the learner acquire it? Could the teacher also use the history? If acting changes the histories reached, rebuild the comparison for each candidate.
 * Fit a suitable learner and run it again. Obtain targets on the new histories. Retain relevant earlier work and protect required behaviour. Stop on adequate performance in use or when further learning costs too much.
 * Can the teacher still help on these histories? Keep a teacher that suffices. If it needs adaptation and you can legitimately retrain it, try several continuations from the same history reached by the learner. Judge completed outcomes, use that feedback to train the teacher and return it to the next round. Repeat as the learner changes if worthwhile. Otherwise find another source or mark the gap. Better outcomes leave the accuracy of individual instructions open. Count collection, targets, fitting and interaction. A model trial covers its own setting. Examine physical use on its own terms.
 
@@ -785,6 +791,12 @@ Share editable or executable work and conditions for resuming it. Let recipients
 #### C.40:4.11 - Build the representation together with its changes
 
 **What should a single change affect?** When a shared rule changes too much or a grammar excludes the next design, start with what you want to vary and what you must protect. Sometimes a direct edit or a better choice of starting material or operation suffices. For a family, follow each choice from editable material through the generator into behaviour. What controls the difference? What else has to change with it? Trace an edit or establish an invariant. [SYSE.23](https://fpf.tools/SYSE.23:4.1.2) follows the change through a system design.
+
+**What if every single edit keeps the answer?** Try an edit in a different setting. What other choice made it harmless here? To find where the edit matters, [look for what forces agreement](https://fpf.tools/B.5.RR:4.3.2) between the versions with and without it. Vary that background for **both** versions. If the edit requires a companion change, test the combination. Its effect may belong to the combination.
+
+**When do separate comparisons suffice?** Start at the design you know. Follow any chain of comparisons that establish the same answer on both sides. Equality carries through the chain. If every admissible design is linked this way, you have the answer for all. You can prove this by showing how to turn any design into the known one while preserving the answer at each step. If some lie apart, settle the answer there too. A shared rule can settle it for all at once.
+
+For an edit I must actually perform, check the direction. I can reason backwards from a result I know even when I cannot undo the step that gave it. Can I [make the change](https://fpf.tools/C.40:4.11.1) in the required direction with the resources and intermediate states allowed?
 
 * **Share a decision** where two parts must take the same value. To make a change propagate, give both access to its source. **Share a rule** when each use must work out its own answer ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4)).
 * **Separate a decision** where the answers must be free to diverge. Preserve the old value on separation. For exceptions, let a local choice take precedence while present. Even an exception equal to the current default blocks its next change. Restore inheritance by withdrawing the local choice ([§5.14](https://fpf.tools/C.40:5.14)).

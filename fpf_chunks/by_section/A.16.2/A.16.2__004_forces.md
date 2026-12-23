@@ -6,12 +6,12 @@ section_id: "A.16.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__004_forces.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:3 — Forces"
-line_start: 37276
-line_end: 37283
+line_start: 37277
+line_end: 37284
 dependencies:
   - "A.16"
   - "A.16.0"

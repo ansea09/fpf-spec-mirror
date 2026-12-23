@@ -6,12 +6,12 @@ section_id: "A.16.2:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__003_problem.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:2 — Problem"
-line_start: 37273
-line_end: 37275
+line_start: 37274
+line_end: 37276
 dependencies:
   - "A.16"
   - "A.16.0"

@@ -6,12 +6,12 @@ section_id: "C.36.RP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__012_sota-echoing.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:11 — SoTA-Echoing"
-line_start: 101559
-line_end: 101578
+line_start: 101973
+line_end: 101994
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -46,4 +46,6 @@ The accepted trade-off is the time and support needed to make a missing operatio
 **Who maintains the transfer?** [Saral et al. (2026), experiments 1 and 2](https://academic.oup.com/pnasnexus/article/5/4/pgag090/8541945) found improvement even in the pure transmission condition. The experimenters arranged for the last two configurations and their payoffs to reach the next participant. In §4.5 separate improvement within such an arrangement from the ability to renew or redesign it. In [Perez & Derex (2026), Fig. 2c](https://doi.org/10.1098/rspb.2026.0619) each branch passed the same kind of material twice. The mixed histories in §4.6 are a proposed comparison.
 
 [Morris, *Contagion*, §5](https://snap.stanford.edu/class/cs224w-readings/morris98contagion.pdf#page=13) explains how ties can sustain a choice. Section 4.6 asks who could move first and uses [Acharya et al., Theorem 14](https://arxiv.org/pdf/1001.4213#page=5) on reachability. A contact only counts if it supports the required transfer. DTM.4 §5.3 shows what an adoption claim would require beyond a reason to change.
+
+**Who arranges the next encounter?** [Billett, *Learning through work*](https://research-repository.griffith.edu.au/server/api/core/bitstreams/a1269de1-0545-53eb-8cb6-3479f153113c/content), distinguishes opportunities to participate from an individual's engagement. [Brandl, Mace and Heyes, *The cultural evolution of teaching*](https://pubmed.ncbi.nlm.nih.gov/37587942/), argue that teaching practices can themselves be acquired through interaction. [Morgan and Feldman](https://pubmed.ncbi.nlm.nih.gov/39511345/) distinguish the range of new variation from cumulative improvement. In §4.6.1 follow the acquisition of the work of **providing** opportunities. A good way to repeat a lesson may exclude the unfinished work that would let successors question it. The argument for replenishment is conditional on how access is secured and consumed; these studies do not establish that a particular community can renew it.
 

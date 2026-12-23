@@ -6,12 +6,12 @@ section_id: "C.39.WI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__013_relations.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:12 — Relations"
-line_start: 92942
-line_end: 92951
+line_start: 93074
+line_end: 93083
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

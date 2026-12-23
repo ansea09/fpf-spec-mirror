@@ -6,12 +6,12 @@ section_id: "C.40.OP:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__011_rationale.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:10 — Rationale"
-line_start: 97843
-line_end: 97848
+line_start: 97991
+line_end: 97996
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

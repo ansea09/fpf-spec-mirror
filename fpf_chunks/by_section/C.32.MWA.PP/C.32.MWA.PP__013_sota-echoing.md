@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__013_sota-echoing.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:11 — SoTA-Echoing"
-line_start: 85682
-line_end: 85710
+line_start: 85746
+line_end: 85775
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -43,6 +43,7 @@ The practice question is how to make a family of Methods performable through a j
 | Tamir Tassa, [*Finding All Allowed Edges in a Bipartite Graph*, §2.1, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) | Adapt the alternating cycle test for a perfect matching to a prospective addition in §4.7.1. The new pair closes the cycle if an old chain goes back to the freed slot. The comparison of records for a successor is a separate application. |
 | A. Ben-Tal and colleagues, [*Adjustable robust solutions of uncertain linear programs*](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf), §1. J. V. Alves and colleagues, [*Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints*](https://arxiv.org/pdf/2403.06906#page=7), §3.2 | Distinguish commitments fixed in advance from choices that can use later observations. Count capacity in the period of the actual assignments. Section 4.7.1 combines these considerations for a guarantee on discrete jobs. Minimizing expected error under a workload limit answers a different question. |
 | A. Gupta, V. Nagarajan and R. Ravi, [*Thresholded Covering Algorithms for Robust and Max-Min Optimization*](https://arxiv.org/pdf/0912.1045#page=4), §2. P. Vayanos, A. Georghiou and H. Yu, [*Robust Optimization with Decision-Dependent Information Discovery*](https://arxiv.org/pdf/2004.08490#page=9), §§3.1–3.2. | In two-stage covering, one preparation must admit a completion for each possible demand. What can vary at the second decision depends on what has been observed. Section 4.7.2 combines these ideas for fixed capacities and distinct required results. It derives a feasibility test for that case. The cost criteria and approximation results of the two studies have their own assumptions. |
+| J. S. Breese and D. Heckerman, [*Decision-Theoretic Troubleshooting: A Framework for Repair and Experiment*](https://arxiv.org/abs/1302.3563), UAI 1996. Q. Zhang and W. Feng, [*A Unified Framework for Adjustable Robust Optimization with Endogenous Uncertainty*](https://arxiv.org/abs/2007.00247). | Troubleshooting uses observations after repair or reconfiguration. The optimization model separates changing the possibilities from changing when they become known. In §4.7.3 change the assignment and derive again both what help would do and who can tell when it is needed. The short dispatch calculation assumes fixed effects and tests guarantees. It does not rank probable causes or minimize expected cost. |
 
 AI performance and human acquisition need different evidence. The [Cybernetic Teammate primary abstract](https://www.nber.org/papers/w33641) supplies a bounded task-performance result, not whole-organization replacement or durable mastery. [Anthropic's skill-formation study](https://www.anthropic.com/research/AI-assistance-coding-skills) supplies immediate learning observations in one programming setting, not a universal prediction of future human–AI work. These limits motivate the separate promises and conditional capability premises in §5.6.
 

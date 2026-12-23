@@ -6,12 +6,12 @@ section_id: "C.29.BB:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 76195
-line_end: 76203
+line_start: 76210
+line_end: 76218
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"

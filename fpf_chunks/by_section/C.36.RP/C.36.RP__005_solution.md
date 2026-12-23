@@ -6,12 +6,12 @@ section_id: "C.36.RP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:4 — Solution"
-line_start: 101400
-line_end: 101488
+line_start: 101782
+line_end: 101902
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -70,9 +70,9 @@ Compare restoring access, retaining a contributor, teaching, changing the tool o
 
 **Can a successor change the method?** For use, recognise when to start and interpret the result. For adaptation, recover dependencies (B.5.RC/RA). For invention, find what the explanation leaves open. Can the successor [devise a comparison](https://fpf.tools/C.40:4.6), locate the first need for a different contribution and [change how proposals are made or selected](https://fpf.tools/Library.Reference:9.1.1.1)? What warrants the change?
 
-**Try the translation while we can still act.** Where two revisions call for different work, can the successor tell which is needed, express it and carry it out before committing? Start from the means they will have. What can they still notice and vary?
+**Try the translation while we can still act.** What could a successor devise from the work they will see? If two revisions look alike to them, could they make and justify one change serving both? [What must agree](https://fpf.tools/C.39:4.3.5)? A successor might reproduce the effect in each case without knowing in advance which effect it will be. If the original practitioner and the successor must make the same commitment before acting, which promise could each keep? Do they also owe a particular performance, the grounds of the original choice or a way to teach someone else?
 
-* If the distinction vanished in translation, restore it (C.2.8). Translation can suffice when the recipient can already do the rest.
+* If a necessary distinction vanished in translation, restore it (C.2.8). Can the recipient now recognise the need, express the change and carry it out in time? If so, translation can suffice.
 * If they can act on a cue, find what would let them recognise the occasion. Practise that choice before the cue on new work. A teacher who selected the revealing pair has made one choice [for the learner](https://fpf.tools/Library.Reference:9.3.2.2).
 * If even a prepared performer has no way to observe or intervene in time, arrange earlier access, change the performer or tool, or redesign the work. If the performer must act alone and still cannot make the distinction after training, what must they become able to sense, remember or do? When the missing sign depended on what a partner did in reply, [can a record replace that exchange](https://fpf.tools/Library.Reference:7.3.3.1)?
 
@@ -108,11 +108,43 @@ Each change adds or removes a contribution. Revisit affected rules. One feasible
 
 **Preparing teachers?** Match experience before preparation, work, learners’ starting capabilities and outside help. Let teachers invent the lesson. Identical lessons can erase that gain. Count a gain through the material only once.
 
-**Could they do it again?** A repeatable arrangement can settle this. For a complete finite account with the situation known each time, [work back from a lost choice](https://fpf.tools/C.39:4.3.4.17). Each return must offer the same possibilities. Start where the practice works. Keep a situation if some feasible transfer has at least one outcome and keeps **every** outcome on the previous list. Count failed transfers even if the old teacher could try again. Repeat for the handovers required or to stability. Judge the whole group with the people, variants, time, records and means to replenish them **after** transfer. Can they continue without the previous teacher? At each step choose a transfer that secures the remaining handovers. At the last use no further teaching may be due.
+**Could they do it again?** One repeatable arrangement can settle this. Otherwise [work back from a lost choice](https://fpf.tools/C.39:4.3.4.17). What counts as a completed handover? Which participants, variants, records, time and means of replenishment remain **after** transfer? If each transfer must succeed, count failure even where the old teacher could try again. At the last use no further teaching may be due.
 
-For each failed way of teaching find an outcome that defeats it. Can the next teacher still notice the need and prepare a comparison? What could we change while we still have access? We cannot prescribe the outcome of learning. Where the situation is uncertain, [test each teacher’s choice](https://fpf.tools/C.39:4.3.4.1) on what reaches them.
+**If they may try again**, what will they start with? Repeating a lesson can supply a clue the learner was to invent. What will each permitted change advance until the learner can teach without the old teacher? An unchanged opportunity can admit the same failure every time.
+
+We cannot prescribe the outcome of learning. [Test each teacher’s choice](https://fpf.tools/C.39:4.3.4.1) on what reaches them. Which outcome could defeat each method? Can we change what the next teacher notices or can prepare while we still have access?
 
 The same rule with and without the only usable recording can leave different prospects. Exclude by rule alone (E.23.CDI §4.2.2) only when its suitability is independent of the lesson. Otherwise choose what secures the required support. Losing a guarantee leaves open how often a practice spreads.
 
 Stop when the receiving use is supplied. Reopen the affected choice when participants, tools, explanations or needs change. For development vary a premise, recipient or operation (C.40). Keep the means to vary again (C.18, C.19).
+
+##### C.36.RP:4.6.1 - Who will find the next piece of work?
+
+*Who found this opportunity for us? What did their choice settle? After they leave, who could arrange another opportunity without settling the very question our successors need to learn to ask?*
+
+You can keep every lesson and lose the practice. A host used to notice an unfinished job, obtain access and bring in a new contributor before a decision. Now the group has only completed jobs. It can still teach execution. How will anyone learn to notice that a different method would let somebody do something new?
+
+**Start one handover further on.** Call the groups the founders, their successors and the newcomers. What should newcomers be able to do with the usual help?
+
+* For use, their predecessors may supply a working method and the occasion to use it.
+* To invent a different method, newcomers need a chance to notice a limit or a new possibility, devise a change and learn its consequences. A success can make a previously unthinkable job worth trying. If the newcomers must discover the occasion themselves, even a collection labelled by failure or success may give it away.
+* To find a worthwhile, as yet unassigned job, they must also find someone who could use the change. [Work back from a choice they could affect or effort they could save](https://fpf.tools/C.40.PC:4.1). A public record can suffice for a proposal. To reshape a decision together they need a willing participant and an answer while that decision is still open.
+
+These are different aims. An experienced inventor may need help just finding a host willing to open up the work. A practitioner who brings in promising work may need a partner to devise a new method.
+
+**Reconstruct the supply of occasions.** Take a useful discovery and go back to the last point when it could still have been missed. Who came across the work then? Who selected it, got consent, preserved the material, judged that a newcomer could contribute and secured a response? Look also at an abandoned proposal or an opportunity nobody took. Would those same arrangements have brought it within reach?
+
+**What remains for the newcomers to invent?** Put together what they already know, the work selected for them and the invitation, including its timing. What could they infer from the combination? A team knows why each of several projects stopped. The day a new tool succeeds, the team is invited to reconsider a selection of those projects. Only two in the selection had stalled for lack of the operation the tool now performs. Without naming either, the organiser may have picked out the pair worth revisiting. How to use the tool in each project may still be open.
+
+If choosing the pair is part of the job, go back to the wider collection before selection. What would let newcomers find the two proposals among the others, recover the reasons for setting them aside and try a change in time? Leave them the occasion to decide when to look, too, if that matters. When the aim is to learn a known solution, show it. In either case, [distinguish what they could infer from what they actually noticed and did](https://fpf.tools/C.44:4.6).
+
+Try removing just the founders' introduction. Keep the successors' expertise, tools and examples. If a new host could welcome the proposal, how would the two sides meet? What could the successors offer before being trusted with unfinished work? They could start with a useful comparison on open material, ask the recipient to correct it, then seek agreement on a part of the next job. A host may decline. Distinguish a way to make an offer from a way to obtain a reply or a real assignment. Compare the time and effort both sides would spend finding and supporting fresh work with those of using a continuing service. Could that service supply the same opportunities? Look for other hosts, other forms of participation or a smaller promise if needed.
+
+**Let successors prepare the next opportunity.** While the founders can still help, have the successors find work, negotiate a contribution and prepare the encounter. What can they learn from a newcomer's first attempt before anyone supplies the missing move? Leave them time and material to devise help in response. Can they tell whether the difficulty arose in finding the occasion, inventing the move, making contact or getting a response? Let them use that distinction to change what the next participant receives. If the founder identified the difficulty, ask what would alert the successors next time. Check the [time for help and correction](https://fpf.tools/C.32.MWA.PP:4.7.3) against the commitments to the host.
+
+**Why look beyond the first transfer?** Compare two ways to pass on a practice. Both give successors the same judgement and a first case. In one they can obtain another case only by asking the founder. In the other they have an independent way to obtain one. Even identical performance on the first case cannot decide which arrangement they have. A second case supplied in advance merely postpones that question.
+
+For a promised run of transfers, start at the last one. What must the last group actually obtain? Now take the preceding group. It must be able to do its own work **and leave a way to supply what is still due**. Try the two together. A promising encounter may consume the only invitation. It may instead earn a further one, or teach a participant how to arrange another. Carry each possible remainder back into the preceding choice. For a guarantee the same preparation must cover what the group cannot yet tell apart; adapt afterwards to what it can learn. Repeat to the first handover. This argument works in both directions: each viable plan leaves such a continuation, and joining a feasible first transfer to a continuation the next group can actually select supplies the rest.
+
+For continuing renewal, find conditions the next group can maintain or replace while working. If every successful handover consumes one of a finite stock of introductions and none can be replenished or bypassed, that stock bounds the number of such transfers. Conversely, a route that reliably restores its own conditions can be repeated **while those premises hold**. A continuing broker can supply the introductions if available. Then the practice depends on that service, not on every teacher becoming a broker. Test anew after a change of partners, rights or competing uses. A renewable opportunity neither compels participation nor establishes learning.
 

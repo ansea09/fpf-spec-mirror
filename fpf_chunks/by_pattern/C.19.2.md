@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.2.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
-line_start: 66097
-line_end: 66278
+line_start: 66112
+line_end: 66293
 dependencies:
   - "A.15.1"
   - "A.15.2"

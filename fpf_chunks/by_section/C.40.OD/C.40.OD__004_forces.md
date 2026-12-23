@@ -6,12 +6,12 @@ section_id: "C.40.OD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__004_forces.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:3 — Forces"
-line_start: 98146
-line_end: 98158
+line_start: 98294
+line_end: 98306
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"

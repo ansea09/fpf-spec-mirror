@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `c908946d226420652e76fedf91c15df0fa47c439`
+Commit SHA: `760d0c01aff92ffc95d8926d197f55f120b5b4d2`
 
 Chunking method: `pattern-aware`
 
-Patterns: `414`
+Patterns: `415`
 
 ## Patterns
 
@@ -306,6 +306,7 @@ Patterns: `414`
 - [C.42 — Reduce Work While Preserving the Needed Result](by_pattern/C.42.md)
 - [C.43 — Connect Observation, Choice and Action in Control](by_pattern/C.43.md)
 - [C.44 — Engineer Attention Control for Work with Multiple Demands](by_pattern/C.44.md)
+- [C.45 — Design How Signs Guide Thought and Action](by_pattern/C.45.md)
 - [C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action](by_pattern/C.36.P.md)
 - [C.36.RP — Sustain and Renew Shared Ways of Working](by_pattern/C.36.RP.md)
 - [C.36.MC — Qualify and Develop a Method Culture](by_pattern/C.36.MC.md)

@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__013_relations.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:12 — Relations"
-line_start: 132923
-line_end: 132931
+line_start: 133371
+line_end: 133379
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

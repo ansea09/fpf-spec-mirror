@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.18.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
-line_start: 64758
-line_end: 65303
+line_start: 64773
+line_end: 65318
 dependencies:
   - "A.15"
   - "A.19"

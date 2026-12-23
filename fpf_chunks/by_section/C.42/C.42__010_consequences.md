@@ -6,12 +6,12 @@ section_id: "C.42:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__010_consequences.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:9 — Consequences"
-line_start: 100206
-line_end: 100213
+line_start: 100354
+line_end: 100361
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

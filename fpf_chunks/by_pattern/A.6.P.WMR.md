@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.WMR.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
-line_start: 23093
-line_end: 23569
+line_start: 23094
+line_end: 23570
 dependencies:
   - "A.15"
   - "A.15.1"

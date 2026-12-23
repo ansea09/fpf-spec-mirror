@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RQ.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
-line_start: 93154
-line_end: 93422
+line_start: 93286
+line_end: 93554
 dependencies:
   - "A.3.1"
   - "C.11"

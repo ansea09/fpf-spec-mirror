@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.5.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
-line_start: 15186
-line_end: 15213
+line_start: 15187
+line_end: 15214
 dependencies:
 keywords:
   - "FPF architecture"

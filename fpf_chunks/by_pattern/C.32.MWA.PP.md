@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.PP.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
-line_start: 84986
-line_end: 85742
+line_start: 85012
+line_end: 85807
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -338,6 +338,44 @@ Suppose the notice now names Z or W. Prepare X and Y instead. Either rule divide
 **Can the first batch change what you learn?** Suppose, for example, that the supplier reports X or Y in time if the workshop prepares X early. Otherwise the workshop learns nothing before the last batch. The plan to prepare Z and W would leave all four tools to cover in three slots. Preparing X also fails. Even with the notice, only the pair Z and W would cover both lists. In general, if early work affects what the team can learn, try each affordable first batch, including jobs that could help obtain information. For that batch, rebuild the groups from what the team could tell in time. Check whether each group's remaining jobs fit the later slots.
 
 **Back to the arrangement.** Find who can act on the notice in time. A service that sends a selected tool to the workshop may have used the notice itself. A later message to the operator can arrive too late for the operator to make that selection. For different durations or restricted assignments, try placing the actual jobs in time (§§4.7–4.7.1). If a later change can invalidate preparation, establish which results still work in each case. When several results can substitute for one another, derive the alternatives before counting jobs. Use C.39 §4.3.4.1 when further observations can change what you do next.
+
+##### C.32.MWA.PP:4.7.3 - Can several teams rely on the same help?
+
+*What must we still deliver, explain or learn? Who could finish without help? When would stepping in spoil a result? What can the person sending help tell by then? What else have we promised with that same time?*
+
+Moving work changes what is worth finding out. A substitute might finish under every explanation of a delay. If the client also needs the cause, will the substitute destroy the only evidence? If a new operator must learn to spot exceptions, who gets the first look at an ordinary mix of work and the chance to act? Giving the operator just the exceptions can do the spotting for them.
+
+**Work from the last chance to help.** Name the contribution rather than the job title. Try finishing without it, including with the ordinary tools, a change of method or another provider. When does that fail? Now try giving it. What can the recipient no longer observe, decide or demonstrate? A correction may erase a trace. A hint can settle the question a learner was to notice. There may be a time to help after a first choice and before a loss. Allow for detection, contact, correction and acceptance. If there is no such time, try recording the original, sending a warning just to the helper, or practising elsewhere. Do not delay urgent protection to obtain a better observation.
+
+**Which differences must we discover?** Consider a single dispatch decision. Several teams can each receive one visit. Each visit takes one slot from a common pool. The dispatcher chooses the recipients together. Fix what a visit does and when. For each possible course of events, including simultaneous difficulties, work out:
+
+* Who **must** receive a visit for all the promises to hold?
+* For whom **would a visit defeat** a promise?
+* Where would either choice work?
+
+Use this short calculation only when those individual answers and the slot limit settle the whole decision. If neither choice works for a team, change the arrangement first. Include any prior agreements. A visit to a team that needs none may still be costly. Count it.
+
+Group the possibilities by what the dispatcher can distinguish when the choice binds. Allow for silence, errors or late reports where possible. In each group collect **everyone who might need a visit** and **everyone a visit might harm** in the senses above.
+
+1. A team on both lists calls for a different observation or a different way to help. More slots alone cannot work. The dispatcher would have to send and withhold the same help on the same information.
+2. With no such conflict, the first list is the smallest required set. It works if it fits. Omitting anyone can break a promise in some case the dispatcher cannot exclude. Sending to just those teams covers every need without a forbidden visit.
+3. If we can reserve interchangeable slots now and name teams later, reserve as many as the longest first list across the groups that remain possible. The groups describe alternative states of knowledge. For concurrent calls within one group we need its whole list. If we must name teams **before** the report, repeat the calculation with only the information then available.
+
+**Design the report from the work.** Start with what the dispatcher can already tell in time. Can we meet the promises with no report? If not, try [one reliable signal](https://fpf.tools/C.45:4.5). Give the same report whenever the sender sees the same thing. Try sharing it across different observations too. For each report take each possible observation of the dispatcher in turn. Combine the lists only for situations compatible with **both**. Keep the plan if every such combination works. The dispatcher can then select a feasible list from those two pieces of information.
+
+Where that fails, what must the dispatcher learn? If a team appears on both lists, find the two situations that force opposite decisions. No fixed dispatch can serve both situations. If only capacity fails, find more distinct potential recipients than there are slots and one situation requiring each. To keep the present reserve and the same visits, the dispatcher must be able to split that collection in time. If the sender too sees the same thing throughout the conflict, a larger choice of messages alone cannot help. If sending the report changes what anyone can see or do, [follow those changes](https://fpf.tools/C.45:4.2) and rebuild the groups.
+
+**More help or better information?** Suppose exactly one of three teams needs a visit, visiting the others is harmless and we have two slots. Any pair of these situations can share a dispatch, yet the three together cannot. One option is to reserve a third slot and visit all three. Another is to learn in time which team we can safely skip. We need only one such name. Compare the costs of the two arrangements. Allow for the cost of the visits as well as the reservation. What other work could use that slot? If any extra visit would break a promise, check the forbidden list again. No increase in capacity cures a direct conflict.
+
+For a finite menu of observations, try a less costly one with the changed work before commissioning further diagnosis. Rebuild both lists. A common remedy can remove a need to distinguish causes for delivery. An explanation of the original failure may still require evidence [before the change](https://fpf.tools/C.39:4.3.4.12). An affordable way to distinguish cases may free a specialist for another team. Compare what can be done with the time actually released after obtaining and checking the report, keeping cover, dealing with errors and supporting the new arrangement. A feasible addition to the work can be worth having even with no net saving.
+
+**Try a change of duties.** One editor can check and secure correction of just one of two teams’ submissions before dispatch. Exactly one needs correction. Neither team can correct unaided. The early notice says “one discrepancy”. If the editor's own log already identifies the team in time, the notice need not name it. Without that log or another clue, the same notice leaves both teams on the list. Asking for the **team**, rather than the cause, would suffice if the answer arrived in time. What if the editor must book a named team earlier? Reserve the editor’s time for either team and defer the name if the terms allow. Otherwise obtain the name earlier, make correction local or change the commitment.
+
+Now add a promise to let each team first try to detect a discrepancy for itself, without a cue. The editor must still guarantee correction, even on a miss. Telling both teams which submission needs correction could give them the answer. Give the editor the name privately and let each team commit its own judgement before the editor intervenes. Does enough time remain? If the arrival of an editor gives the answer away, reserve time out of sight or arrange the same initial review for everyone and count its cost. To decide whether the teams can now take over, examine their choices before correction under the conditions that would remain. A successful dispatch alone cannot tell us.
+
+**Return to the promises.** Ask what changed the lists: the method of diagnosis, who can act, or what recipients are owed. Revise any of the three and follow the effect through the other two. To cover several teams with one development, share the rule for finding the need, the possible loss and the last useful notice. Derive the lists locally from actual access, tools, competence and agreements. Keep an existing remedy when it already suffices. Check whether teams can renew any [opportunity to learn](https://fpf.tools/C.36.RP:4.6.1) that depended on a departing expert.
+
+For distinct qualifications or times, try assigning the necessary visits to compatible slots (§4.7.1). If a shared visit can serve several teams, a recipient can decline, earlier action changes later information, or dispatchers decide separately, check the [joint rules for acting](https://fpf.tools/C.43:4.3) with those dependencies. A visit that only reserves an option is a different action from using it. For acceptable risk instead of guaranteed coverage, compare the whole alternatives under the agreed exposure ([C.11.DUA:4.2](https://fpf.tools/C.11.DUA:4.2)). A failed guarantee does not give a probability of failure.
 
 #### C.32.MWA.PP:4.8 - Compare complete changes at proportionate effort
 
@@ -738,6 +776,7 @@ The practice question is how to make a family of Methods performable through a j
 | Tamir Tassa, [*Finding All Allowed Edges in a Bipartite Graph*, §2.1, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) | Adapt the alternating cycle test for a perfect matching to a prospective addition in §4.7.1. The new pair closes the cycle if an old chain goes back to the freed slot. The comparison of records for a successor is a separate application. |
 | A. Ben-Tal and colleagues, [*Adjustable robust solutions of uncertain linear programs*](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf), §1. J. V. Alves and colleagues, [*Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints*](https://arxiv.org/pdf/2403.06906#page=7), §3.2 | Distinguish commitments fixed in advance from choices that can use later observations. Count capacity in the period of the actual assignments. Section 4.7.1 combines these considerations for a guarantee on discrete jobs. Minimizing expected error under a workload limit answers a different question. |
 | A. Gupta, V. Nagarajan and R. Ravi, [*Thresholded Covering Algorithms for Robust and Max-Min Optimization*](https://arxiv.org/pdf/0912.1045#page=4), §2. P. Vayanos, A. Georghiou and H. Yu, [*Robust Optimization with Decision-Dependent Information Discovery*](https://arxiv.org/pdf/2004.08490#page=9), §§3.1–3.2. | In two-stage covering, one preparation must admit a completion for each possible demand. What can vary at the second decision depends on what has been observed. Section 4.7.2 combines these ideas for fixed capacities and distinct required results. It derives a feasibility test for that case. The cost criteria and approximation results of the two studies have their own assumptions. |
+| J. S. Breese and D. Heckerman, [*Decision-Theoretic Troubleshooting: A Framework for Repair and Experiment*](https://arxiv.org/abs/1302.3563), UAI 1996. Q. Zhang and W. Feng, [*A Unified Framework for Adjustable Robust Optimization with Endogenous Uncertainty*](https://arxiv.org/abs/2007.00247). | Troubleshooting uses observations after repair or reconfiguration. The optimization model separates changing the possibilities from changing when they become known. In §4.7.3 change the assignment and derive again both what help would do and who can tell when it is needed. The short dispatch calculation assumes fixed effects and tests guarantees. It does not rank probable causes or minimize expected cost. |
 
 AI performance and human acquisition need different evidence. The [Cybernetic Teammate primary abstract](https://www.nber.org/papers/w33641) supplies a bounded task-performance result, not whole-organization replacement or durable mastery. [Anthropic's skill-formation study](https://www.anthropic.com/research/AI-assistance-coding-skills) supplies immediate learning observations in one programming setting, not a universal prediction of future human–AI work. These limits motivate the separate promises and conditional capability premises in §5.6.
 

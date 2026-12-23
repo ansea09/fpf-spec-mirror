@@ -6,12 +6,12 @@ section_id: "C.29.PO:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__006_archetypal-grounding.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:5 — Archetypal grounding"
-line_start: 76431
-line_end: 76436
+line_start: 76446
+line_end: 76451
 dependencies:
   - "A.18"
   - "A.19"

@@ -6,12 +6,12 @@ section_id: "C.31:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:4 — Solution"
-line_start: 80560
-line_end: 80808
+line_start: 80575
+line_end: 80833
 dependencies:
   - "A.10"
   - "A.17"
@@ -96,6 +96,16 @@ A diagnosis can finish a request to locate a modularity problem. If the commissi
 **From a complete finite list.** Use one row per distinct combination of the selected decisions in acceptable designs. Count it once however many implementations realize it. If the implementation itself changes what the others may do, include that difference among the decisions or fix it in the conditions. With at least one row, multiply the counts of distinct options per group, stopping once the product exceeds the row count. Equality proves free combination because each row contributes a different mix. To find a missing mix without listing them, add one group at a time. Among rows matching the choices so far, select a missing option if there is one. Otherwise take an option with fewer matching rows than the product of the remaining counts. Such a shortage must persist in at least one branch. Use the same list to check completions.
 
 A log of successful trials rarely gives that complete list. Use the conditions for acceptable changes to prove compatibility or exhibit a conflict. Keep uncertain combinations open. For one workable arrangement, a restricted menu or an [order of adoption](https://fpf.tools/C.32.MWA:4.3.1), the designers may need much less freedom.
+
+**Can each author change a different step?** Must we [finish the work](https://fpf.tools/C.39:4.3.4.17) under any mix? Take a fixed finite set of known situations. Any can be a start. Include the demand to finish. Require a response to every demand and at least one outcome per move. Check that each choice preserves the requirements and stays within the set under all outcomes, including delays and failures. Allow fresh choices at every step. Draw arrows for steps **without** completion.
+
+* Can we order the situations so every arrow goes forward? Exactly when we cannot return along arrows. Then order by decreasing length of the longest path left. For a local change check the revised choices against the order and the requirements. Establish that it leaves the other steps and their grounds intact. A step against the order may still work. Look for a way back after removing superseded steps. If you accept the change, restore a valid order before relying on the order again.
+* **What must I know about the unchanged part?** At the situations where the parts meet, find which can lead to which through the unchanged part without completion. Combine these connections with the proposed arrows. Expand each connection to recover an actual path. Conversely, every return through both parts still shows up when we shorten its unchanged stretches this way. Check internal cycles too. Changes harmless alone can close a cycle together.
+* If we can add any single arrow between shared situations, we need access to each such answer. Suppose two accounts with no cycles disagree on whether A can reach B. Try adding a step from B to A without completion. Only one now permits a return. We can keep a smaller graph that implies the answers or recover them on demand.
+
+**Which changes can we make independently under a deadline?** Take finitely many moves and outcomes with known additive times. Once returns without completion are ruled out, work backwards. For each outcome take the step time plus the allowance at the next situation, using zero after a finish. At each situation allow the largest such sum across all allowed moves and outcomes. This is the longest possible time to finish, since a longest continuation is possible after the step leading to it. Compare with the deadline at each required start. Keep those allowances. Authors can now change steps independently if every new sum fits the allowance where the step starts and the progress order and other assumptions hold. This proves the bound again. If one sum exceeds its allowance, update affected bounds before reusing them. Spare time elsewhere may suffice.
+
+**What can stay fixed?** If the author fixes a whole method in advance, keep that choice in the situation. Some cycles may then be impossible. Update affected connections before reuse. Compare maintaining the order or the connections with checking afresh.
 
 #### C.31:4.1a - Filled `ModularityVectorLite`
 

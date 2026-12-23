@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.PI.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
-line_start: 54074
-line_end: 54309
+line_start: 54089
+line_end: 54324
 dependencies:
   - "A.1.STM"
   - "A.15.11"

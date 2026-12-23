@@ -6,12 +6,12 @@ section_id: "A.15.2:4"
 section_title: "Solution - U.WorkPlan as an account of intended work over a planning horizon"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__005_solution-u-workplan-as-an-account-of-intended-work-over-a-planning-horizon.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:4 — Solution - U.WorkPlan as an account of intended work over a planning horizon"
-line_start: 32471
-line_end: 32573
+line_start: 32472
+line_end: 32574
 dependencies:
   - "A.10"
   - "A.15"

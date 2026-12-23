@@ -6,12 +6,12 @@ section_id: "E.17.0:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__003_problem.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:2 — Problem"
-line_start: 119242
-line_end: 119247
+line_start: 119690
+line_end: 119695
 dependencies:
   - "A.22"
   - "A.6.3"

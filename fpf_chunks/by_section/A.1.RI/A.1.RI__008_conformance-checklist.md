@@ -6,12 +6,12 @@ section_id: "A.1.RI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__008_conformance-checklist.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:7 — Conformance Checklist"
-line_start: 3459
-line_end: 3468
+line_start: 3460
+line_end: 3469
 dependencies:
   - "A.1"
   - "A.3.3.PI"

@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 90910
-line_end: 90971
+line_start: 91032
+line_end: 91099
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -41,6 +41,12 @@ Before instruction in [Glogger-Frey and colleagues’ study](https://link.spring
 * **Make the missing comparison.** Give learners both criteria. Leave them to find material (§4.2) and justify the disagreement. Agreement throughout the available material calls for other material or a revised task. Changing criteria changes the comparison. Success now leaves the earlier learners’ ability open.
 
 **Change the synthesis itself.** Give the next author the new study. If our common term “inventor” still merges the two achievements, even a perfect search cannot repair the attribution. Name what each contributor devised and what they received. Search again under the old names too.
+
+**What could we omit from our own synthesis?** Suppose the next reviewer needs to know whether the task asked learners to devise criteria. A short summary of the task would suffice. The inventing group was asked to compare and rate four extracts and devise criteria. Who chose the four extracts for rating can stay open.
+
+Now the reviewer wants to know whether the task left **both** choices to the learners. Compare the accounts on that question. The short summary would fit both a worksheet with four extracts already on it and an assignment to find four. The study specifies the worksheet. These two readings are rivals for the **short account**. The source rules one out.
+
+**Where would cutting the text actually cost us that answer?** A review might give the instruction specifying the extracts and reproduce the worksheet with the extracts in place. Withhold either. The other can still establish what was supplied. Try both omissions together. What other evidence would the reviewer retain or be able to consult in time? Preserve one sufficient route for that use. To challenge what the study itself established, return to its evidence.
 
 Both review traditions seek contrary evidence. Critical interpretive synthesis already links revision of the question with reinterpretation (§11). What travels further is the way to **derive the comparison**. Separate contributions that could explain the same recorded success. Let one vary while the other stays supplied. This replaces separate accounts of which contrast to seek, create and preserve, even if the specialists could already cooperate (§4.4). The sources must still support the interpretation and the learner must actually be able to make the comparison.
 

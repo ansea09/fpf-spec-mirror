@@ -6,12 +6,12 @@ section_id: "C.39:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:4 — Solution"
-line_start: 89285
-line_end: 90190
+line_start: 89350
+line_end: 90293
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -398,6 +398,8 @@ If the sender can only narrow down the task, list each observation under every p
 
 For a finite proposal remove options while failure persists. When each single removal restores feasibility I have a **minimal conflict**. Any larger proposal containing it fails. Every failure contains such a conflict. Drop at least one member of each known conflict. One omission can serve several. If these are all the minimal conflicts the remainder works. Otherwise try it and look for another conflict on failure. On success try restoring each omission. If an omission costs a choice you need, try another member of that conflict. To keep every option, [change what prevents their combination](https://fpf.tools/B.5.QD.CF:4.3).
 
+**Which assumptions could I keep and still [construct a rival explanation](https://fpf.tools/B.5.RR:4.3.2)?** Here each option is to retain one assumption. The demand is to explain the same observations together while giving a different answer to the same question. A conflict tells me which assumptions together prevent that. Which of them came from my way of representing the work?
+
 **Can I replace the arrangement?** For each offer I could make before, find one way to prepare and respond under the replacement that covers the whole offer. This suffices for every part and is necessary when I can promise the whole. Check just the offer required if fixed. If the successor cannot tell which offer was made, find one rule for all the possibilities.
 
 ###### C.39:4.3.4.15 - What can I no longer change?
@@ -529,6 +531,16 @@ Try a different operation on returning. What did the trial leave that could affe
 
 **Where should the two ways meet?** Where I can both produce what I need and answer what remains. Move that point a step at a time. [Does asking before the step give the same answer as asking afterwards](https://fpf.tools/Library.Reference:7.3.3.3) throughout the intended starts? If I know only what would suffice, missing it leaves other designs open.
 
+**Must I make the same choice again?** I return to my work and cannot tell which move I had in mind. Try another. Where would the difference first matter?
+
+*What could I do with help? → What did I count on? → What can I still tell on my own? → What else would serve? → What must come out the same? → What could I now invent?*
+
+* **Follow the work.** Vary what I can no longer see. If my move fails somewhere, could another work throughout? A difference in what I would have done with the full record can suggest a new question.
+* **Transform the demand.** For each way to secure the result, derive when it suffices. Where can I tell enough to use it? Use a test I can execute as a guard in a program. Enable at least one branch at every required start. If any enabled branch may run, justify each wherever I enable it.
+* **Change what I keep.** Must I reach the same conclusion from memory and from my notes? [Find what both support](https://fpf.tools/C.39:4.3.5). What must I write down, learn to notice or secure by construction? Can I act on the mark I can copy?
+
+Try expressing the new method in the old notation. What could I have worked out there before I knew to look for it? [Compare invention with execution](https://fpf.tools/C.39:4.3.4.10).
+
 **Invent the subject of your next thought.** Which answers would let me stop tracking everything else? Take two starts agreeing on them. Could an action be available in only one or lead to different later answers? Work that difference back too. To use these answers as a [state](https://fpf.tools/A.3.3:4.4.1) they must settle available actions and how answers can change, including joint outcomes or probabilities where required. Can I initialise, update and read it? If the questions keep growing, keep the original accessible or narrow the claim. To improve today's work try one disputed action first.
 
 **Did I discover that or make it happen?** I keep correcting the result. In thought, undo the correction. What could have prompted it sooner? Turn a difference I can already detect into a cue. I can change what I work on to bring that difference into view, or change how I make it so the correction takes care of itself. Try both on the same possible starts (§4.3.4).
@@ -646,16 +658,30 @@ I can translate every finished argument yet have to pick the conclusion before s
 
 *What have I settled? → What can still change? → Who chooses next? → What can I do then? → What could that leave me with? → Could I choose again?*
 
-**Find a lost choice.** What did I still adjust after a success? Make that adjustment the next variation. Change how I generate starting points. Can I still discover when the adjustment matters and try it from the same start? Count the means to notice and act, rights and time. If I can show directly how to retain that freedom at every step, I can stop here. A single answer may suffice if I need no further choice.
+**Find a lost choice.** What did I still adjust after a success? Make that adjustment the next variation. Change how I generate starting points. Can I still discover when the adjustment matters and try it from the same start? Count the means to notice and act, rights and time. If that freedom is all I owe and I can show how to retain it at every step, I can stop here. A single answer may suffice if I need no further choice.
 
-List situations meeting present requirements. Assume a complete finite account and the situation known at each choice. Distinguish what affects later choices, including new skills. A move can include a plan for responding to what I observe.
+**Which revisions can I leave to others?** I change how I search because I cannot justify a reading. A finding changes how I read. Could I now repeat my search with the very same question open? What did one approach settle that the next could undo?
 
-1. In each situation consider each possible demand, including everything due together. Until I can tell demands apart I must meet them with one move. Can I choose a fitting move with at least one outcome and **all** outcomes still listed? If any demand defeats me, cross out that situation. Use the list at the start of the round.
-2. Repeat for the required number of steps. Choose moves into the previous list, leaving one fewer step to secure. For indefinite use repeat to stability. Each loss shortens the finite list. The survivors can sustain one another. No self-sustaining set can lose a first member. Its moves would still work.
+Compare what I still owe, can tell and can do, including time, evidence, skills and rights. New evidence can change my situation even if the question reads the same. Rewriting it may leave me where I started. Where could I notice a [change of grounds](https://fpf.tools/C.39:4.3.4.9) in time?
 
-**Invent the comparison.** Take a demand that forced removal. Stop at a failed requirement or where no reply fits. Otherwise follow one possible outcome per fitting reply to an earlier loss. The next demand can depend on the reply. No single sequence fixed in advance need defeat them all. Where do I first lose the means to see a difference, try a rival or justify the choice? Can I prepare the shared work earlier, keep alternatives ready or defer the choice until I can tell? Reconsider the earlier move with that preparation.
+**If I must finish and be able to start again**, what counts as finishing once? Include any grounds I owe. Draw on what each practitioner can recognise. Assume a complete finite account. Each situation is known and determines the possible demands, moves and outcomes. While completion is due there is at least one demand, even if only to finish the job in hand. A move can be a plan for responding to observations. We can choose afresh each time. Count delays and failures.
 
-To [replace a parent](https://fpf.tools/C.40:4.12.1), I may owe no further edit. To [renew a practice](https://fpf.tools/C.36.RP:4.6), I may owe a handover every time. Keeping a choice open does not ensure I reach a goal. If I cannot tell which situation holds, [at each choice use only what I can then tell](https://fpf.tools/C.39:4.3.4.12). A missing attempt leaves open what I could do.
+* Keep a fitting move for every demand. Meet simultaneous demands together. Until I can tell demands apart I need one response to them. Every permitted move must have at least one outcome and keep the requirements in force under **all** outcomes. After a finish I must be ready for another round.
+* Could I return to the same situation **without finishing**? I could repeat that part forever. If no such return is possible, every unfinished step shortens the longest path left to a finish. Its length measures progress whichever permitted move we choose. For a deadline check duration too.
+
+**Build the choices.** Start with every situation meeting the standing requirements.
+
+1. From this list build a fresh one, initially empty. A move qualifies if every outcome either finishes the round in a situation on the first list or continues it in one on the fresh list **before this pass**. On each pass add situations from the first list with a qualifying move for every demand. Every move we promise to leave open must qualify too. Keep the qualifying moves at entry.
+2. When additions stop, replace the first list with the fresh one. Rebuild from empty until the first list stops shrinking. With the moves from the final build each unfinished step reduces the pass number. After finishing we can start again.
+3. **Did we lose any situations we could keep?** Take any arrangement that works. While its situations remain on the first list, those certain to finish in one move enter on the first pass. Those certain to finish in two enter by the second. Continue up to the longest path. Hence none is ever lost. Both repetitions terminate on finite lists. Other measures of progress may allow different moves.
+
+**A fixed number of rounds?** Work back from acceptable ends. Build once per round, trying all eligible starts and using the previous list only for finishes. At the last use no further transfer may be due.
+
+**Keeping a choice open?** Count each requested step as a round. For each demand keep a fitting response with all outcomes on the previous list. Eliminate situations missing such a response. Repeat for the required steps or to stability. When [replacing a parent](https://fpf.tools/C.40:4.12.1) I owe no reply where the old parent allows no edit. This can happen at the first step. [Renewing a practice](https://fpf.tools/C.36.RP:4.6) may require a handover every time. Keeping choices open alone promises no progress towards a further goal.
+
+**Invent a change.** Take a situation left out when additions stopped. Find a demand defeating every reply or a promised move with an objection. Which requirement fails? Which outcome leads to an earlier loss or lets the work stay unfinished? The next demand may depend on our reply. One fixed sequence might miss the loss. Where do I first lose the means to notice a difference, make a rival or justify a choice? Go back to the decision before that loss. Could I [prepare the common work or keep alternatives ready](https://fpf.tools/C.39:4.3.4.4) until I can tell which to use? Could I [give up an option](https://fpf.tools/C.39:4.3.4.11)? Offering more choices alone cannot prevent a return we are still free to repeat.
+
+If the situation is uncertain, [start with what I can tell](https://fpf.tools/C.39:4.3.4.12). Knowing how to finish in each case may leave me unable to choose. A missing attempt leaves open what I could do. [Check a replacement](https://fpf.tools/C.31:4.1.1) against the work it leaves in place. If progress relies on switching eventually, justify that expectation separately.
 
 ##### C.39:4.3.5 - Tracking structural coordinates in reasoning
 
@@ -718,10 +744,22 @@ Suppose instead that the last report lists A, B and C. Now A and B could have be
 
 *What must I do next? → What will I know in time? → What could rule out each move? → Could all those objections still be open together? → What would let me settle one or devise another move?*
 
-Compare two ways of observing the same finite set of outcomes. Cover them all both ways. Under each **signal** group the outcomes that could give it. Include in the signal all I can tell when choosing, from memory or even silence. Groups can overlap. Allow time and means for any rule assigning one action per signal. Within each task keep the actions and where they work fixed.
+**What must come out the same?** I might have the full account or only a trace. A *signal* is everything I can tell when choosing, including what I remember, silence and the identity of the source if known. One signal can fit several cases. One case can yield different signals. Take one decision, finite possibilities and enough means to implement any rule assigning an available move to each signal.
+
+* **Enough to succeed?** For each signal keep the moves that work in every case that could give it. If I used to choose differently on cases I now see alike, I cannot always copy that choice. Could one of the moves serve throughout?
+* **Must the effects agree?** Beside each remaining move write the effect that matters in each case that can give this signal. Assume that effect is determined there. Choose one move per signal. Where two signals are possible for the same case, require the same effect **in that case**. This suffices because whichever signal I get, I secure that effect. Try matching a known method first. If I can change both methods, [choose the moves together](https://fpf.tools/C.32.LCA:4.4). For uncertain effects check the required agreement over all possible joint outcomes.
+* **Must I make the same commitment before acting?** For each signal list the acceptable promises I can keep. Beside each put one move securing it throughout the cases giving that signal. Include any grounds I owe. Join signals possible for the same case. The promise must agree along every chain. So a promise must be on every list in its connected group. Conversely I can choose any such promise per group and use its recorded move for each signal. To require the same move, let the promise name it. To copy a given choice, hold it fixed.
+
+**What could I invent?** To reproduce an effect I cannot predict, how could I get the work itself to respond to the difference I cannot see (§4.3.4.12)? If agreement on a promise fails, find a connected group where each proposed promise fails on some signal, possibly a different one each time. What links the objections? Could I leave that choice open?
+
+To keep one promise where I cannot yet choose how, take each move and find a case defeating it. The cases can differ. What could I ask that would [split the conflict](https://fpf.tools/C.39:4.3.4.2)? Each reply must rule out **all** objections to at least one move, possibly a different move each time. Or could I break the connections that forced agreement? Rebuild the lists and links. For later choices [preserve the ability to continue](https://fpf.tools/C.39:4.3.4.17).
+
+**What if I replace the old observation?**
+
+Take the same finite set of outcomes as cases under both ways of observing. Cover them all both ways. Under each signal group the outcomes that could give it. Groups can overlap. Keep the freedom to assign an action per signal. Within each task hold the actions and where they work fixed.
 
 * **For today's task** try the old rule where I can apply it. For each new group can I still find a move that works throughout it (§4.3.4)? If none works for a group, [redesign the inquiry](https://fpf.tools/C.39:4.3.4.2) or change the available moves.
-* **For every fact I could establish**, join outcomes sharing an old signal. A guaranteed exact answer must agree along chains of joins. The old signal identified the connected group. So must the new one, or I lose even the question of membership in that group. This suffices for all such answers. If each outcome gave just one old signal, I recover that signal too. A fact I could establish only on some readings can still be lost.
+* **For every fact I could establish**, apply the agreement test to old signals. Each outcome belongs to just one connected group of signals. Its group is itself a fact the old signal settled. Recover it from each new signal and I recover every such fact. If each outcome gave just one old signal, I recover that signal too. A fact I could establish only on some readings can still be lost.
 * **For every task allowing a choice of suitable moves**, fit each new group inside **one** old group. I can then use its move. Conversely ask me to name any old signal possible for the actual outcome. Before, I could name the one I saw. If the fit fails, any I now name might be wrong. This test assumes the full range of tasks, including that demand. My own work may require less.
 
 **How small a choice reveals the loss?** Inside a new group find a smallest collection no old group covers. Ask me to exclude any one of its outcomes. Each old signal excluded at least one. The new one excludes none. Conversely, for each move that could fail on a new group pick one outcome defeating it. If none of the moves is safe there but I could always choose before, no old group contains all the picks. So the smallest collection across the new groups gives the fewest moves needed. For two moves look for a pair never covered together, even if a chain joins them.
@@ -877,7 +915,7 @@ Here the same timing claim connects a comparison of statements to an investigati
 
 4. **Separate the tests.** Change the expression while keeping the subject, choices and available information fixed. Then restore the expression, change one relation in the work and supply the new fact when it would become available. Which conclusions now need revision? If the wording itself supplies the new fact, you changed the content too. For evidence about readers, let them work before asking about the particular change. Distinguish a missing fact, an unnoticed occasion and an operation the reader still needs to learn.
 
-   **Which changes would distinguish two ways of reasoning?** Take a conclusion one way could support. What would have to hold for that argument to succeed? What would make the other give a different answer or leave the question open? Try to satisfy both conditions in the same situation. Changing one fact at a time from the same starting point can miss a difference that takes several changes together. One possible case suffices to show that the two ways can diverge. Try the reverse direction if the first attempt fails or both directions matter for the question. To establish how an agent actually reached an answer, look for evidence of the operations they used on that occasion (§4.3.4).
+   **Which changes would distinguish two ways of reasoning?** Take a conclusion one way could support. What would have to hold for that argument to succeed? What would make the other give a different answer or leave the question open? Try to satisfy both conditions in the same situation. Changing one fact at a time from the same starting point can miss a difference that takes several changes together. Which choices together [force agreement](https://fpf.tools/B.5.RR:4.3.2) however I settle the rest? Reopen a choice from each such group and try both ways on the same revised situation. One possible case suffices to show that the two ways can diverge. Try the reverse direction if the first attempt fails or both directions matter for the question. To establish how an agent actually reached an answer, look for evidence of the operations they used on that occasion (§4.3.4).
 
 **When too many relations compete for attention**, follow one through the whole argument. Keep the positions of unfinished questions. Follow another from the original problem. Revisit the operations and inferences that use both, including any return to an earlier one. Compare what you can reconstruct from the account alone. Reread the transitions introduced in your own repair, including a new example or counterexample.
 

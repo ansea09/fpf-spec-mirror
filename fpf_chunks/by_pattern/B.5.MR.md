@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MR.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
-line_start: 51965
-line_end: 52115
+line_start: 51980
+line_end: 52130
 dependencies:
   - "B.1"
   - "B.5.FM"

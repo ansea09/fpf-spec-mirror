@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.21.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
-line_start: 42704
-line_end: 43009
+line_start: 42705
+line_end: 43010
 dependencies:
   - "A.10"
   - "A.15.5"

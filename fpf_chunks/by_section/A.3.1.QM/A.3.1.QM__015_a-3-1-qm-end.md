@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:End"
 section_title: "A.3.1.QM:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__015_a-3-1-qm-end.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:End — A.3.1.QM:End"
-line_start: 11488
-line_end: 11489
+line_start: 11489
+line_end: 11490
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:4 — Solution"
-line_start: 105089
-line_end: 105323
+line_start: 105497
+line_end: 105737
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -67,6 +67,8 @@ Ask whether choosing a framework, a non-framework product, a thinner route, an e
 - a publication or access consequence; or
 - for a proposed DPF Suite, the composite discipline, its constituent subdisciplines and whole-forming relations, the distribution of Methods between Core, constituent DPFs and external suppliers, and the framework assembly that describes those distinctions.
 
+
+Even if every method works, would a practitioner need to recover or revise several methods from one explanation? If so, [locate the shared argument](https://fpf.tools/E.4.PFAD:4.1.1) before closing the question.
 
 When `E.4.DPF` supplies a preliminary contribution account, compare the contributions it identifies. If same-situation comparison shows that exact current FPF or admitted-DPF owners carry every action, first result, return, and source or refresh duty—or exact external results supply them—and no decision above remains, take the smallest useful result and close without PFAD.
 
@@ -135,11 +137,15 @@ Compare acceptable result quality and constraints together with these costs. Low
 
 Identify who pays and who benefits: an aggregate saving can leave the intended user unable to afford adoption. A rare but unacceptable hazard is handled under its governing obligation. A small average cost cannot justify trading it away.
 
-**Challenge sharing by an independent change.** Vary one premise that matters to one intended use or audience: for example, a domain criterion, teaching prerequisite, available tool, or required outcome. Determine which explanations, interfaces, dependent uses and release obligations would need to change.
+**When is a synthesis a unit of the architecture?** What could we learn once and use or revise in several methods? Start with a decision in each practice. Suppose we kept all the current instructions and lost the reasoning that connects them. What could we no longer work out when conditions change?
 
-Common ideas, reused Method descriptions and a common running implementation create different dependencies. Separate files alone do not create independent change. A shared carrier alone does not prove shared semantics.
+* Try giving each practitioner only the answer they receive today. Could that answer be the same in two circumstances where they must revise their methods differently? Recover the premise that distinguishes them. Who could notice in time that it needs checking? How could they establish it? For a choice among several acceptable revisions, ask which one works across **all** the circumstances still possible. Each pair might allow a common choice without one working throughout. If one does suffice, the distinction may be dispensable for that use.
+* Work back from the common argument and each school’s own premises to its methods, in its terms. What new choice can a practitioner now make? Change a local premise. Then change a shared one. Follow each change through the reasoning, including uses in combination. Which conclusions still have [independent grounds](https://fpf.tools/B.5.RR:4.3)?
+* Where the argument does this work across schools, give the **result of the synthesis** a place where it can be used and revised as a whole. Show which objects, relations and operations the schools can describe in a common vocabulary, which distinctions to retain and why. From each application show how to find them and which local grounds to supply. From the argument show which uses to reconsider and why. One method may draw on several such results. Two explanations can overlap without either covering the other.
 
-Compare a shared supplier with a bounded interface, independent variants, and limited deliberate duplication. Retain sharing where it saves enough construction and maintenance while preserving useful independence. Split where accumulating exceptions, migration, compatibility or coordinated releases defeats that gain. Use the C.31 modularity and reuse characteristics that answer this question. Neither maximum reuse nor every coordinate is required. E.4.PFR handles edition dependence when that relation obtains.
+One field may make another's findings usable as evidence while retaining a different explanation. Preserve how to make that inference even if no shared method follows. Conversely, one argument may let two practitioners revise their methods without ever exchanging results. [Choose what needs a pattern](https://fpf.tools/E.4.CM:4.5) and [what changes the field](https://fpf.tools/E.4.DPF:4.0) separately.
+
+**Who can change what?** A common idea, a reused description and a running service introduce different dependencies. Change a domain criterion, prerequisite, tool or required outcome for one use. Which explanations, interfaces, decisions and release commitments does this affect? Compare one supplier with a limited interface, independent variants and deliberate repetition. Split where the resulting burden outweighs the saving or prevents a necessary independent change. Include exceptions, migration, compatibility and joint releases. Separate files can still force joint change. One file can carry independent results. Use [C.31](https://fpf.tools/C.31:4.1.1) for the relevant comparisons and E.4.PFR for reliance on an edition.
 
 **Spend the next effort where it could change the choice.** Try the smallest consequential uncertainty: can the intended reader find the contribution; can the intended reader recover a necessary connection from the available public explanation; can a user complete a supported case; does a changed premise force unrelated variants to change?
 

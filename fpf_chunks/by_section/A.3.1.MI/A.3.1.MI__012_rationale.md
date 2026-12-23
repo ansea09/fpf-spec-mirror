@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__012_rationale.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:10 — Rationale"
-line_start: 12658
-line_end: 12663
+line_start: 12659
+line_end: 12664
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"

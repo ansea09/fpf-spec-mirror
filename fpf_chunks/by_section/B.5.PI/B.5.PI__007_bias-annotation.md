@@ -6,12 +6,12 @@ section_id: "B.5.PI:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__007_bias-annotation.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:6 — Bias-Annotation"
-line_start: 54233
-line_end: 54236
+line_start: 54248
+line_end: 54251
 dependencies:
   - "A.1.STM"
   - "A.15.11"

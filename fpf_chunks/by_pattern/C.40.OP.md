@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OP.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
-line_start: 97603
-line_end: 97878
+line_start: 97751
+line_end: 98026
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

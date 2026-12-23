@@ -6,12 +6,12 @@ section_id: "C.39.SQ:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__005_solution.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:4 — Solution"
-line_start: 91077
-line_end: 91197
+line_start: 91207
+line_end: 91329
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -131,6 +131,8 @@ Do not infer one property from another. A general claim can address all the righ
 #### C.39.SQ:4.5 - Did the revision help?
 
 Start an improvement cycle (E.23) when you can recover the question, baseline version, grounds, evaluation rule and finding. **Where was the distinction last available?** It may have disappeared before the synthesis was commissioned, when the disciplines were connected, at a choice of name, in the reference entry or in what a teacher gave away. Change the first decision responsible. Predict what someone should now be able to do differently. Include a result that must stay the same. Show how the revised argument meets the original and an independently chosen challenge. Check affected uses downstream; keep other results within their established reach.
+
+**Has the set changed?** From the original questions, include those with no result yet. Follow each into the present account. A well-founded decision to keep methods separate can settle a question about combining them. It supplies no joint method. From the [shared arguments now available](https://fpf.tools/E.4.PFAD:4.1.1), find the old and new questions each can answer. A new use can reveal a question nobody asked. Keep that gain distinct from fulfilment of the old request. If accounts split or merge, compare the same required judgements across that change. Counting only the surviving syntheses could improve the score by losing the hardest question.
 
 **What can we count?** For a bounded comparison, take the independent obligations from §4.1. Predict the consequences of the chosen changes from the subject, before looking at either version. Use one unit per independently required judgement under one change. Include required continuities, justified uncertainty and the joint conclusion. Two quotations of the same judgement count once. When the task is to discover the contrast, keep that prediction from the practitioner.
 

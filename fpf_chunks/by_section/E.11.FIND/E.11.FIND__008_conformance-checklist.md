@@ -6,12 +6,12 @@ section_id: "E.11.FIND:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__008_conformance-checklist.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:7 — Conformance Checklist"
-line_start: 115824
-line_end: 115831
+line_start: 116268
+line_end: 116275
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -23,7 +23,7 @@ keywords:
 
 ### E.11.FIND:7 - Conformance Checklist
 
-* What would getting the answer let the recipient do? What remains in doubt?
+* What can you or the next person do with what you found? Even if it’s right, what still can’t you decide, do or justify with the help available then?
 * Where could a change that matters to that choice show up? Could the sources consulted reveal it? Where necessary, whose practice and which edition apply?
 * What does the passage enable, and on what conditions? If several contributions are needed, can the intended people obtain and combine them in time?
 * What justifies stopping, looking elsewhere or reopening a choice? Does the conclusion stay within what was actually found?

@@ -6,12 +6,12 @@ section_id: "B.5.TC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__008_conformance-checklist.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:7 — Conformance Checklist"
-line_start: 52477
-line_end: 52487
+line_start: 52492
+line_end: 52502
 dependencies:
   - "B.5.RA"
   - "B.5.RR"

@@ -6,12 +6,12 @@ section_id: "C.40:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__012_sota-echoing.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:11 — SoTA-Echoing"
-line_start: 95287
-line_end: 95375
+line_start: 95431
+line_end: 95523
 dependencies:
   - "C.11"
   - "C.18"
@@ -32,6 +32,8 @@ For §4.2.5, [Uller et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6063245/) a
 For correction in robot learning, [Bobu et al.](https://proceedings.mlr.press/v87/bobu18a.html) question whether the available objectives can explain the intervention. [Lee et al., Flex (2026 preprint), §4](https://arxiv.org/html/2610.28893v1#S4) add, generalise or mask features from language corrections before planning. In §4.2.5 ask separately which variants arise, which distinctions the selector can use and what else the revision changes.
 
 [Gallotta, Arulkumaran and Soros, *Surrogate Infeasible Fitness Acquisition FI-2Pop*](https://ieee-cog.org/2022/assets/papers/paper_155.pdf#page=1) rank infeasible parents using predicted fitness of feasible offspring weighted by the chance of producing one. Keep the distinction between selection for breeding and for delivery. In §4.11.1 derive how far beyond a single generation we may need to look under specified edits. This gives no probabilities for a particular search.
+
+**What does a succession of single edits establish?** [Nishimura, *Introduction to Reconfiguration*, §§1, 2.2](https://www.mdpi.com/1999-4893/11/4/52) separates connectivity under a move rule from determining whether two particular feasible solutions are connected. In §4.11 a path carries a judgement only when the comparisons warrant it. Agreement at the starting design and its immediate neighbours leaves later interactions open.
 
 [McColgan and DiFrisco](https://doi.org/10.1242/dev.203054) examine conserved traits with divergent developmental bases. [Franks et al.](https://doi.org/10.1111/eva.12528) distinguish comparison under common conditions from reciprocal transplant. In §4.2.5 apply the distinction to preparation and use. Revisit the comparison when storage or prior selection changes who enters it. The same question about a [cultural transmission chain](https://doi.org/10.1098/rspb.2018.0677) requires evidence of what each participant received.
 
@@ -99,6 +101,8 @@ For restarting a converged search, **adapt** the saved-base, change-population a
 
 
 For learning on the histories produced by a developing controller in :4.7, **adapt** the iterative estimator-training construction of [RMA (2021), §III](https://ashish-kmr.github.io/rma-legged-robots/rma-locomotion-final.pdf). Its privileged simulation targets and history-conditioned deployment have different available inputs; its timing and disturbance limits remain implementation conditions. The newer [SCOUT preprint (September 2026), §§3 and 5, Appendix A](https://arxiv.org/html/2609.38360v1) supports conditional teacher development on learner histories. **Adapt** that feedback connection within its access, outcome-checking and resource limits; long-horizon agent use remains unestablished.
+
+[Messikommer et al., *Student-Informed Teacher Training* (2025), §3](https://arxiv.org/pdf/2412.09149#page=3) penalise teacher behaviour hard for the student to imitate. **Adapt** the change of teacher in §4.7. They optimise expected performance with an alignment penalty. The test for exact agreement on given histories needs admissible actions for those histories. It gives no learning rate or guarantee about the histories a new policy will visit.
 
 For operation choice in :4.11, **adapt** [SNAP-NEAT (2012), §§II–III and V](https://nn.cs.utexas.edu/downloads/papers/kohl.ieeetec12.pdf)'s connection between initial examination, continued structural development and later operator credit. Its operator repertoire and numerical settings are historical realizations. [Hanna, Blot and Petke (2025), §§4 and 11](https://link.springer.com/article/10.1007/s10515-025-00501-z) supplies a newer contrasting use: improved intermediate repair outputs did not establish more bugs repaired than uniform selection. Retain that receiving-result comparison. Reopen the allocation when delayed effects, changed conditions, sparse examination or total cost defeat its useful continuation.
 

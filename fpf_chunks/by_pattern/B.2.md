@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
-line_start: 46367
-line_end: 46758
+line_start: 46368
+line_end: 46759
 dependencies:
   - "A.1"
   - "A.10"

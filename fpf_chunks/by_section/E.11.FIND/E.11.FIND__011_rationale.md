@@ -6,12 +6,12 @@ section_id: "E.11.FIND:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__011_rationale.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:10 — Rationale"
-line_start: 115846
-line_end: 115853
+line_start: 116290
+line_end: 116299
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -22,6 +22,8 @@ keywords:
 ---
 
 ### E.11.FIND:10 - Rationale
+
+The work determines which answers count. If the same reply authorises today’s action in two situations, it may settle that action in both. Suppose the reasons differ and the recipient must act again when one reason no longer holds. The reply alone cannot tell them which choice to change. Look for the condition they can recognise then, or a way to get a fresh ruling. If both routes work, there is no need to learn both. Conversely, two required uses can each have a solution yet no joint solution if they compete for the last available hour.
 
 A search confined to a collection can depend only on what its user and the collection can bring to the choice. If the same material and the same other available information fit two practices that require incompatible answers, choosing from those grounds alone must fail in at least one. Better ranking within the collection cannot supply the missing difference. Following the work to a place where the practices differ gives you a reason to change sources. It doesn’t guarantee that the difference has been recorded or that you can obtain it.
 

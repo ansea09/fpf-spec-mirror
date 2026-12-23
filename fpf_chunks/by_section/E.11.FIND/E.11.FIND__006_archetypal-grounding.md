@@ -6,12 +6,12 @@ section_id: "E.11.FIND:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__006_archetypal-grounding.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:5 — Archetypal Grounding"
-line_start: 115806
-line_end: 115819
+line_start: 116248
+line_end: 116263
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -34,4 +34,6 @@ The editor shows you a local rule for accepting revisions. It names the partner�
 For the other team you supply first drafts. There are no earlier comments to preserve, and their instructions require only the format and a language review you already have. Stop. If they start accepting revisions with comments, reopen the handover question. Don’t assume that they have adopted the first team’s rule.
 
 Now remove your access to the partner’s framework. An authorised editor might give you the required matches and rulings in time. You can complete this delivery if they cover the disputed passages and meet the team’s conditions. If your commission was to **find the method for your own team**, you still lack the explanation of how to make the matches. Ask for the method in a form you may use, or look elsewhere for how to align the spans. Doing the delivery for you has not filled that gap.
+
+**What will the next editor need?** For repeat orders under the same agreement, a working address for the authorised service and instructions for referring ambiguous matches may be enough. Suppose the team must now check a new service’s work on this revision. A file with **every** comment present can put one on the wrong passage. A count alone would pass both files. Take a comment that applies to only one side of a split. Compare where the service actually put it, **before anyone corrected the file**, with the passage the evidence supports. Where the match is ambiguous, check whether the service obtained and followed the required ruling or referred the choice as agreed. A later correction can save the delivery without showing that the service got it right. One correct match settles only that match. If you lack a way to establish the correspondence, look for one. Another guide to counting comments won’t help.
 

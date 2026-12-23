@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 114886
-line_end: 115700
+line_start: 115305
+line_end: 116125
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -575,6 +575,8 @@ Before watching the search, decide from the work what a useful passage must let 
 
 **1. Can the reader get and use the recommended search method?** From the ordinary starting place, how would someone meet the advice before needing the words it helps them find (A.15.11:4.3)? In this Library the README question “What if I don’t know what to search for?” leads to *Choose what to read* in *Using FPF Library* and to E.11.FIND, *Find a Pattern for Your Work*. F.1:4.4 helps locate the sources. Look separately for the encounter and the work the advice enables. Can readers turn the difficulty into a first move, tell when a hit answers a neighbouring question, change course for a reason or justify stopping? Match the choices to what the advice supplies.
 
+**Was the search itself part of the handover?** Keep the immediate job, access and help the same. Change only what the recipient must be able to do afterwards. Compare solving this case, repeating the work under the same conditions, handling a changed case and finding a method on unfamiliar ground. Asking explicitly for search guidance can reveal whether readers can locate it. It also tells them to look. Keep such requests separate from occasions when they had to recognise the need. Look for the first use that mattered, even after the first subject answer. Readers may get all they need from a short entry. To claim a successful transfer, follow the next person’s work with the help they actually retained.
+
 To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Show how to get the distinction in time or take a move that works for both. If no affordable sequence of steps can distinguish the jobs in time and no move serves both, the advice cannot guarantee the right choice for both. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
 
 **2. With that method available, can the reader find the needed contribution?** Use the same episode where it shows the method in use. To examine this question independently, give comparable new readers just the search guidance with the work. Leave them to choose the terms, path and passage. A browsed link can work as well as a query.
@@ -584,6 +586,10 @@ Decide in advance which choices would show use of the method here. Allow justifi
 **Whose sources could matter?** Before judging the results, ask which contributions would suffice for the work. Could Library sources alone supply a sufficient answer? Could sources outside it do so on their own? Both may be possible. If neither can, could a combination do it, or would something still be missing? Establish this independently of the results returned. Leave what you cannot tell open. Include relevant local practice and domain frameworks added by participants. If discovering the source is part of the question, don’t supply its name or path. Can the reader identify the applicable edition and whose practice it describes? A correct local ruling obtained without the text can answer the job without establishing discovery of the pattern.
 
 Compare methods from like starting points: information and publications in hand, preparation, rights, ways to reach others, ordinary help and budget. Discovering a collection, securing permission in time, a refusal and the cost of asking belong in the comparison. Making the final access identical could remove the very gain sought. To judge adding a collection at the start, hold the method steady. Searching within a set already supplied answers a narrower question. To judge a reminder, keep the method available with and without the reminder. A gain that appears only when a new route and a new source are used together need not be due to either alone.
+
+To test the cost of insisting on the full method, compare that requirement with the ordinary short entry and with no guidance supplied. Offer the revisions in the same way on the same task. Keep readers who follow a link voluntarily in their original group. Distinguish opening FIND from using it. A reader who used it by choice didn’t work without it.
+
+Count work after a first plausible answer too. What could the reader decide then? What warranted going further at that point? What did it cost and yield? It may change the decision, meet another demand, narrow the possibilities or duplicate adequate work. Even a well-chosen inquiry can get no answer or get it too late. Count a false go-ahead and an unnecessary refusal separately. Where one case is settled but another obligation remains, say which. Reusing a method may spread the cost of learning it; check that reuse before crediting the saving.
 
 Set the finish by the claim. For **finding**, the reader can point to a place and say what it offers for this job. Check that against the source. If the job needs several contributions, count a complete find only when the reader can locate and recognise every part of at least one sufficient combination and how they fit. Keep partial finds visible. One sufficient alternative will do unless the job calls for more. Finding it doesn’t establish discovery of another particular pattern. For **access to an argument**, recover the decisive step with its conditions. For **use**, follow the result into the work (E.11.PUA). A justified stop when the source is unavailable can show good search judgement without a find.
 

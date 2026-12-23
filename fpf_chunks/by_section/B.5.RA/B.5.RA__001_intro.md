@@ -6,12 +6,12 @@ section_id: "B.5.RA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__001_intro.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:intro — Intro"
-line_start: 51116
-line_end: 51121
+line_start: 51117
+line_end: 51122
 dependencies:
   - "B.5"
   - "B.5.MPC"

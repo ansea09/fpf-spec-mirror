@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.FIND.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
-line_start: 115701
-line_end: 115871
+line_start: 116126
+line_end: 116319
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -48,11 +48,26 @@ How do you find a method you could use **before** you know its name or which pub
 
 ### E.11.FIND:4 - Solution
 
+**Where would you or the next person have to guess?** Take the work as far as you can (§4.1). Try the next choice with only what will be available to whoever makes it. Have an answer? Even if it’s right, what’s still open? Stop searching for what it already settles. Do you owe anything else, such as reasons or a source? If the job is done, stop.
+
+Know where to get what’s missing? Start there. Unsure? Hold the answer or observation fixed. What could change in the work that would call for a different action? Who would notice, and where? Follow that difference to the missing fact, decision or method. Check the conditions there and bring the result back. Can the recipient use the parts together in time?
+
+Keep what holds. Say what’s still missing. Look further only when required or worth the cost. Share only what you may disclose.
+
 **A long mantra for finding a method**
 
-*What are we trying to do? → Where would we have to guess? → What difference would settle that? → Who else faces that choice? What words do they use? → Where can we check? → What does the answer give us, and what does it assume? → Can we use the answers together here? → If not, what’s missing, and where could we get it?*
+*Who needs to do what next? → Where would we have to guess? If we have an answer, what’s still open even if it’s right? → What difference would settle that? → Who else faces that choice? What words do they use? → Where can we check? → What does the answer give us, and what does it assume? → Can we use the answers together here? → If not, what’s missing, and where could we get it?*
 
-Start where you’re stuck. The way to get the next question is to try using the answer. Work back from anything you would still have to guess. Ask where that difference would show in the work and who could help you see it. Bring what you learn forward to the original choice. The questions remind you of turns you can take, not of steps to complete.
+Use the questions where you get stuck. You needn’t work through the list.
+
+**What will they need next?** Take away help that will end. Keep what they can count on.
+
+* For **a ruling**, the authorised decision may suffice. To **justify it**, find the deciding condition and its grounds.
+* To **check the actual result**, don’t rely on the merits of the method alone. What would distinguish a correct result from a plausible mistake? Could the proposed check pass both? Use a check you already have if it settles the question. If you don’t know how to make the distinction, that’s the method to look for.
+* To **repeat the work**, they may need only a cue and a reliable instruction. If they must **adapt it**, find out when repeating it would be wrong. How will they notice and obtain the alternative in time?
+* To **find a method on unfamiliar ground**, check how far the leads they’ll keep will take them. Where those leads run out, what in the work could point them to someone who faces that choice? How could they recognise and check a useful source? Pass on that turn in the search, even if you learnt it after solving today’s problem.
+
+One job can require several of these uses together. A hundred repeats might need no further search.
 
 #### E.11.FIND:4.1 - I have no words for the problem yet
 
@@ -73,7 +88,7 @@ You can ask, “When did you last have to do this differently? What told you to 
 In the FPF ecosystem, look for the contribution you need:
 
 * **How could this work across fields?** A general method in FPF Core (L3) can show you what a solution would have to accomplish.
-* **How do people in this field actually obtain that result?** Look for a Domain Principle Framework (DPF, L2) that explains the operation. Participants may use their own DPFs alongside those in FPF Library. Ask what they add, borrow or replace. Search those publications where you have access, even when the Library returns a good general answer.
+* **How do people in this field actually obtain that result?** Look for a Domain Principle Framework (DPF, L2) that explains the operation. Participants may use their own DPFs alongside those in FPF Library. Ask what they add, borrow or replace. Look there if a general answer leaves the operation open or the particular source itself is wanted. A sufficient answer needn’t be found again in another book.
 * **How is this done here, and who can decide?** Find the practice of those who must act or accept the result. Their Local Practice Framework (LPF, L1) may tell you which edition, variation or exception they have adopted. Their current agreement may cover a matter the LPF leaves open.
 
 L3, L2 and L1 distinguish what the model says about the work. When a team adopts a disciplinary rule unchanged, that rule can stay at L2. Which rule the team uses for recurring work is a local question at L1. Who is on duty tonight is a question about a particular occasion.
@@ -95,6 +110,8 @@ Open the passage in context. A summary may be enough to find it. To rely on it, 
 #### E.11.FIND:4.4 - I found a pattern. Why can’t I use the answer?
 
 Try finishing this sentence in terms of the work: **“With this, I can now … provided that …”** Can you get from what you actually have to that starting point? Can the intended recipient use the result? The first missing connection gives you a more precise question.
+
+**Or have you already found enough?** A refusal may settle whether to proceed. It needn’t explain what went wrong, tell you how to put it right or settle another question you were asked. Keep the refusal. Look only for what is still owed. Conversely, if one way fails, could another already authorised way do the job? Check what they depend on in common before treating one as a fallback.
 
 * **The answer settles a neighbouring question.** Name the difference the advice did not have to consider. Advice on resolving a conflict may assume you can already recognise one. If that is where you need help, look for how to spot it before a decision is made.
 * **The answer assumes a result I cannot yet produce.** Look for how someone gets that result. Work back as far as necessary. Then go forward again: does the proposed supplier actually give the next person what they need, in a usable form and in time? A criterion for accepting a measurement can send you looking for a way to make the measurement and then for a way to obtain the sample.
@@ -139,13 +156,15 @@ For the other team you supply first drafts. There are no earlier comments to pre
 
 Now remove your access to the partner’s framework. An authorised editor might give you the required matches and rulings in time. You can complete this delivery if they cover the disputed passages and meet the team’s conditions. If your commission was to **find the method for your own team**, you still lack the explanation of how to make the matches. Ask for the method in a form you may use, or look elsewhere for how to align the spans. Doing the delivery for you has not filled that gap.
 
+**What will the next editor need?** For repeat orders under the same agreement, a working address for the authorised service and instructions for referring ambiguous matches may be enough. Suppose the team must now check a new service’s work on this revision. A file with **every** comment present can put one on the wrong passage. A count alone would pass both files. Take a comment that applies to only one side of a split. Compare where the service actually put it, **before anyone corrected the file**, with the passage the evidence supports. Where the match is ambiguous, check whether the service obtained and followed the required ruling or referred the choice as agreed. A later correction can save the delivery without showing that the service got it right. One correct match settles only that match. If you lack a way to establish the correspondence, look for one. Another guide to counting comments won’t help.
+
 ### E.11.FIND:6 - Bias-Annotation
 
 Your own vocabulary favours practices like yours. An expert’s quick correction can hide a whole operation from you. Ask how another participant handles the same difficulty without that expert. An agent confined to a public index may be very good at finding passages in that index. Establish what the person or agent could see, whom they could ask and what their answer leaves for somebody else to do.
 
 ### E.11.FIND:7 - Conformance Checklist
 
-* What would getting the answer let the recipient do? What remains in doubt?
+* What can you or the next person do with what you found? Even if it’s right, what still can’t you decide, do or justify with the help available then?
 * Where could a change that matters to that choice show up? Could the sources consulted reveal it? Where necessary, whose practice and which edition apply?
 * What does the passage enable, and on what conditions? If several contributions are needed, can the intended people obtain and combine them in time?
 * What justifies stopping, looking elsewhere or reopening a choice? Does the conclusion stay within what was actually found?
@@ -167,6 +186,8 @@ A colleague can tell you where a contribution fits even without supplying the te
 
 ### E.11.FIND:10 - Rationale
 
+The work determines which answers count. If the same reply authorises today’s action in two situations, it may settle that action in both. Suppose the reasons differ and the recipient must act again when one reason no longer holds. The reply alone cannot tell them which choice to change. Look for the condition they can recognise then, or a way to get a fresh ruling. If both routes work, there is no need to learn both. Conversely, two required uses can each have a solution yet no joint solution if they compete for the last available hour.
+
 A search confined to a collection can depend only on what its user and the collection can bring to the choice. If the same material and the same other available information fit two practices that require incompatible answers, choosing from those grounds alone must fail in at least one. Better ranking within the collection cannot supply the missing difference. Following the work to a place where the practices differ gives you a reason to change sources. It doesn’t guarantee that the difference has been recorded or that you can obtain it.
 
 Why work back from the decision? With no time for another inquiry, a guaranteed answer must be justified in **all** the situations that still look alike to the person choosing. There may be several such answers, or none. With one more opportunity, choose a move available in all those situations. Include what the move itself changes. For each observation available **at the final choice**, there must be an answer justified in all situations that could then look that way. For any finite number of opportunities, build the continuations on the same principle. They must work together. If earlier replies remain distinguishable, choices can depend on them. If two paths can look alike again, even to the same person later, choose the same move there or arrange to keep the difference. For people acting together, each must be able to choose their part on the information they can get. With such a plan, every possible outcome leaves a continuation with fewer steps until a justified answer is reached. Conversely, any guarantee in those terms has to provide such a first choice and continuations: the searcher cannot choose now on the strength of a distinction that will reach them only later.
@@ -174,6 +195,8 @@ Why work back from the decision? With no time for another inquiry, a guaranteed 
 A single unanswered branch can defeat that guarantee for a proposed method. Showing that **no** method can work takes more: account for the other available moves and answers too. For ordinary exploration, use the argument to see where an assumption matters, without trying to list every possible search.
 
 ### E.11.FIND:11 - SoTA-Echoing
+
+**Which question earns another search?** [Byström and Kumpulainen (2020)](https://doi.org/10.1016/j.ipm.2019.102065) relate the work to the search and distinguish parallel information needs. Hence the return to each required use in §4. [Lee et al., *Not All Information Is Worth Asking For*, §3.3 (2026 preprint)](https://arxiv.org/pdf/2610.32181) compare the decision value of further evidence with its cost. Their DIVA-DP variant values a check that helps only in combination with later ones. Use that comparison when the choices and possible checks are known. Where the action, the supplier or a further use is still to be discovered, start by trying the handover. Allow for a small inquiry to reveal a choice you did not know you had (§§4.1–4.2). Neither result predicts how often a reader here will benefit.
 
 **Can I use a prepared route?** [Kampffmeyer and Zschaler’s design pattern intent ontology](https://steffen-zschaler.de/assets/pdf/models07_dpio.pdf) supports selection by problem. [Zdun’s pattern language grammars](https://doi.org/10.1002/spe.799) connect choices to permissible continuations and quality effects. [Weigold et al., *Pattern Views*, §§2–3](https://doi.org/10.1007/978-3-030-64846-6_6) connect patterns across languages. Use such routes where their distinctions fit. When the recipient changes, the same route can remain available while the reason for following it disappears. Section 4.2 asks what the current decision depends on, including contributions the view doesn’t represent.
 

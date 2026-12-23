@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.CF.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
-line_start: 88642
-line_end: 88883
+line_start: 88707
+line_end: 88948
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"

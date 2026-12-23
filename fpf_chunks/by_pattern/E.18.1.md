@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.1.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
-line_start: 124334
-line_end: 124987
+line_start: 124782
+line_end: 125435
 dependencies:
   - "A.15"
   - "A.15.PROD"

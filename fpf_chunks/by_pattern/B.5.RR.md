@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RR.md"
-commit_sha: "c908946d226420652e76fedf91c15df0fa47c439"
+commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
-line_start: 51501
-line_end: 51708
+line_start: 51502
+line_end: 51723
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -79,7 +79,7 @@ Sketch the dependencies if useful. A reasoning dependency tells you which premis
 
 Work from available premises through the affected transitions. Reuse a contribution whose conditions and required result fit. Where they do not, derive the replacement, select an adequate alternative or identify the unresolved step.
 
-Withdrawing a premise removes that premise as a basis for asserting the conclusion. Another sufficient argument may support it. To assert the opposite conclusion, obtain a reason for that assertion. The conditional argument can remain available for situations in which its premises hold.
+Withdrawing a premise removes that premise as a basis for asserting the conclusion. Another sufficient argument may support it. To assert the opposite conclusion, obtain a reason for that assertion. The conditional argument can remain available for situations in which its premises hold. When you need a different answer, [find what would allow one](https://fpf.tools/B.5.RR:4.3.2).
 
 Follow the change through each needed use of a shared prerequisite. Keep the premises of an alternative argument together: pieces from two incompatible situations do not form a supported argument for either situation. If conclusions refer back to one another, recover the grounding of that reasoning, such as an initial case and induction step. Mutual repetition alone cannot replace the starting support.
 
@@ -112,6 +112,18 @@ A fault tree can miss a failure of choice. If the fault indicator fails, [can th
 **Which premises could matter together?** Suppose we can retain any selection. When would we need two particular premises? Retain just a minimal sufficient set containing both. Withhold either and the argument fails. Could either replace the other? Take a minimal loss containing both and keep everything outside it. Restoring either now suffices. The same pair can play both roles on different grounds.
 
 Why does this find every such pair? Where both are needed, trim the sufficient grounds until nothing else can go. Both stay. A guarantee may need both in reserve even if we use just one after learning more. Where either alone restores support, return as much as possible while support still fails. The loss left is minimal and still includes both. **After dropping one premise, what became indispensable?** Take one surviving argument. A newly indispensable premise must occur in it. For each premise we could previously spare, can we still conclude without it by any route? If not, losing both defeats the conclusion. This is exactly a minimal loss of two. After several withdrawals look for larger losses too. [How can I make the difference matter?](https://fpf.tools/C.40:4.6.1)
+
+##### B.5.RR:4.3.2 - Could another answer fit the same evidence?
+
+Start with one account that fits. Fix the question, the evidence and what counts as an admissible account. Decide what would count as a different answer. If I need the opposite conclusion, I must show why it follows. Separate what the sources establish from choices I made to interpret them. Losing the arguments I know may still leave the original answer as the only possibility.
+
+* **Find what would have to change.** Take one reason why my answer must stand. Which assumptions together exclude the rival, however I settle the rest? Reopen at least one from each such group I know. Keep the others fixed.
+* **Build the rival.** Take an observation my explanation accounts for. How else could it arise if the rival were right? Follow the consequences of that proposal to the other observations. Where it fails, what did that failure depend on? Try another way to account for the observation. One rival has to explain them all together.
+* **Learn from the obstacle.** Can I show that **every** such attempt fails while certain choices stand? I have found another group. Identify the choices the argument actually needs. Reopen one of those too or [try another combination](https://fpf.tools/C.39:4.3.4.14). If the evidence and rules alone rule it out, stop. Failing to invent a rival leaves the question open.
+
+Here is why this works. A rival must depart from every group that rules it out. If I have reopened at least one choice from **every** such group, a rival exists. Otherwise the choices left fixed would themselves form a group I missed. This argument works even when some choices make others impossible. It concerns what we **allow to vary**. A reopened choice may keep its old value. Requiring each reopened choice to change could eliminate the very account we seek.
+
+**Which changes does a rival really need?** Starting with one that works, try fixing each reopened choice back to its old value. Allow the other open choices to be made afresh. Keep the restriction if any rival remains. A proved impossibility persists as you add restrictions. With finitely many choices and each question settled, one pass leaves a set from which you cannot spare a single change. Another set may cost less. Whether the rival describes what happened or [can be reached by the permitted moves](https://fpf.tools/C.40:4.11) needs its own grounds.
 
 #### B.5.RR:4.4 - Choose the result the present reasoning supports
 
@@ -209,6 +221,8 @@ When a former parameter becomes an unknown, derive the family of answers as it v
 **Which part of an argument needs revision?** Adapt the assumption-sensitive reasoning of de Kleer's [*A General Labeling Algorithm for Assumption-Based Truth Maintenance* (1988), §§2–3](https://dekleer.org/Publications/Corrected%20AAAI88.pdf#page=2). Compared with discarding every conclusion that used a removed premise, §4.3 retains sufficient alternatives and their shared conditions. This historical computational method supplies a model of conditional support. The present method uses that insight without requiring an ATMS or exhaustive assumption labels for an ordinary inquiry.
 
 **How much reasoning should you retain?** Section 4.3.1 uses the positive case of sufficient fact sets in Bourgaux, Bourhis, Peterfreund and Thomazo, [*Revisiting Semiring Provenance for Datalog* (2022), Property 2](https://arxiv.org/pdf/2202.10766#page=7). It keeps enough to test support after an input change. Different proofs using the same premises can disappear in this representation. Fan, Koutris and Roy, [*Circuits and Formulas for Datalog over Semirings* (2025), §§1, 2.4](https://arxiv.org/pdf/2504.08914), explain how computations can share intermediate results. Keeping the rules and shared subarguments can avoid listing every alternative.
+
+**What could overturn an answer?** [Ignatiev and colleagues, Theorem 1 and the distinction following it](https://alexeyignatiev.github.io/assets/pdf/inams-aiia20-preprint.pdf#page=9) relate sufficient feature values to the changes that allow a different classification. [Cooper and Amgoud, §§1–2](https://arxiv.org/pdf/2409.12154#page=1) show why dependencies matter to such explanations. In §4.3.2 compare whole admissible accounts. A constraint can rule out a seemingly decisive variation. To seek one particular outcome, keep asking what rules out **that** outcome. A change in classification alone need not yield it.
 
 **When is incremental repair cheaper than starting again?** Adapt the comparison in Hu, Motik and Horrocks, [*Optimised Maintenance of Datalog Materialisations* (2018), §§1–4](https://www.cs.ox.ac.uk/people/boris.motik/pubs/hmh18optimised-maintenance.pdf): eagerly finding alternative derivations can avoid unnecessary deletion, but that search can be costly; recursive support needs more than simple counting. Section 4.3 therefore compares recovery and repair with a fresh answer. These are results for Datalog maintenance; selecting subject premises and interpreting empirical change require further reasoning.
 
