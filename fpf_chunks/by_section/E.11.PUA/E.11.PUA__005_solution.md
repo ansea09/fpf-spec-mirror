@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 116366
-line_end: 116841
+line_start: 116453
+line_end: 116928
 dependencies:
   - "A.13"
   - "A.15"

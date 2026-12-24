@@ -6,12 +6,12 @@ section_id: "E.10.DEV:11"
 section_title: "SoTA Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.DEV/E.10.DEV__012_sota-echoing.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
   - "E.10.DEV:11 — SoTA Echoing"
-line_start: 113606
-line_end: 113627
+line_start: 113693
+line_end: 113714
 dependencies:
   - "A.15"
   - "A.2.2"

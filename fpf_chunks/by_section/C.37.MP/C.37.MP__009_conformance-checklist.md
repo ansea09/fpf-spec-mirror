@@ -6,12 +6,12 @@ section_id: "C.37.MP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__009_conformance-checklist.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:7 — Conformance Checklist"
-line_start: 88648
-line_end: 88660
+line_start: 88694
+line_end: 88706
 dependencies:
   - "A.10"
   - "A.3.1"

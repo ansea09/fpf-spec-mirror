@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 92892
-line_end: 92989
+line_start: 92938
+line_end: 93035
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

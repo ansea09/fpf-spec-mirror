@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__007_archetypal-grounding.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:5 — Archetypal Grounding"
-line_start: 85449
-line_end: 85646
+line_start: 85479
+line_end: 85686
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -218,4 +218,14 @@ If the analyst will also have to recognize when this comparison is called for, g
 When the claim concerns unfamiliar work or retained ability, use an assessment Method for that transfer or retention claim under the required support and timing conditions. One successful attempt supports only what was exercised. If the later work permits a source or AI aid, test the person's required contribution with that support instead of silently changing the goal to unaided recall.
 
 Suppose the learner now notices that two apparently comparable notices use different order-date conventions. Recover the conventions from their sources, or ask a domain practitioner for the missing interpretation. Use C.39.MC if the comparison Method needs to change, and preserve comparisons whose premises hold. Use each result at its supported scope: the report supports this week's decision, the observed learning response informs further practice, and a qualified Method change can be reused under its conditions.
+
+##### C.32.MWA.PP:5.7.3 - Which source of revision numbers can we give up?
+
+Keep the twenty notices and the Thursday deadline. Now the planning team must be able to catch an omission by the drafting service itself. A supplier sometimes replaces a notice before 09:00. The replacement can change which orders qualify. A draft based on the old text can look exactly like the draft for a week with no replacement. Which parts of the checking can the team give up?
+
+The supplier assigns every revision a fresh number and makes the final text available by that number. The draft cites the twenty numbers it used. The team has two ways to learn the final numbers independently of the service. It can receive the complete issue list directly or read the numbers from the supplier’s signed notices in its own inbox. Either comparison fits the first ten minutes of the checking hour. The remaining fifty minutes suffice to obtain any changed texts and check the claims. The planner can require a correction and use the corrected dates in the reserved final hour.
+
+The team can have the drafting service manage one or both channels. For each channel it hands over it loses independent access to that source. Assume no other source can tell the team in time and the service returns only the draft. Either transfer works. Give up both and the team can receive the same twenty numbers whether or not a notice has changed. The planner still has an hour to check and the authority to correct the dates. Neither supplies the missing comparison.
+
+**Who will notice that this safeguard has gone?** Consider keeping only the direct list. The supplier could start issuing that list through the drafting service next month. Even a complete list today gives the planner no warning of that change. Before handing over the inbox, arrange for the supplier to notify the planner directly while the team can still reclaim the inbox before the next check. Obtain the right to take it back and allow time to restore access and qualify the comparison. If those terms are unavailable, keeping the inbox now may be worth its cost. A different design is to let the service administer both channels while the supplier sends the team just the final numbers directly. The team needs the comparison, not the two administrative jobs.
 

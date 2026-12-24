@@ -6,12 +6,12 @@ section_id: "C.37.MP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 88661
-line_end: 88672
+line_start: 88707
+line_end: 88718
 dependencies:
   - "A.10"
   - "A.3.1"

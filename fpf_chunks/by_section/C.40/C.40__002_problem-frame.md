@@ -6,12 +6,12 @@ section_id: "C.40:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__002_problem-frame.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:1 — Problem frame"
-line_start: 93848
-line_end: 93868
+line_start: 93894
+line_end: 93914
 dependencies:
   - "C.11"
   - "C.18"
@@ -33,7 +33,7 @@ Sections 4.5–4.12 develop conditional uses:
 
 - opponents that respond to a candidate;
 - a set of challenges whose selection changes as candidate ways improve;
-- ways compared through the results of their application;
+- ways compared through the results of their application, including [what learning adds to a ready rule](https://fpf.tools/C.40:4.7.1);
 - policies developed through models of their consequences;
 - development guided by pairwise comparisons;
 - human contributions that change the continuing development;

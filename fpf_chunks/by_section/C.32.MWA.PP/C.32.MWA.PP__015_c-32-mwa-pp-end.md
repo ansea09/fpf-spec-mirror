@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:End"
 section_title: "C.32.MWA.PP:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__015_c-32-mwa-pp-end.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:End — C.32.MWA.PP:End"
-line_start: 85806
-line_end: 85807
+line_start: 85852
+line_end: 85853
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"

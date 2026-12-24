@@ -6,12 +6,12 @@ section_id: "C.39.WI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__008_conformance-checklist.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:7 — Conformance Checklist"
-line_start: 92996
-line_end: 93008
+line_start: 93042
+line_end: 93054
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

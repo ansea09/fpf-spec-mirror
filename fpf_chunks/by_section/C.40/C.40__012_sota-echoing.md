@@ -6,12 +6,12 @@ section_id: "C.40:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__012_sota-echoing.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:11 — SoTA-Echoing"
-line_start: 95431
-line_end: 95523
+line_start: 95510
+line_end: 95606
 dependencies:
   - "C.11"
   - "C.18"
@@ -107,6 +107,10 @@ For learning on the histories produced by a developing controller in :4.7, **ada
 For operation choice in :4.11, **adapt** [SNAP-NEAT (2012), §§II–III and V](https://nn.cs.utexas.edu/downloads/papers/kohl.ieeetec12.pdf)'s connection between initial examination, continued structural development and later operator credit. Its operator repertoire and numerical settings are historical realizations. [Hanna, Blot and Petke (2025), §§4 and 11](https://link.springer.com/article/10.1007/s10515-025-00501-z) supplies a newer contrasting use: improved intermediate repair outputs did not establish more bugs repaired than uniform selection. Retain that receiving-result comparison. Reopen the allocation when delayed effects, changed conditions, sparse examination or total cost defeat its useful continuation.
 
 For developing persistence and recovery in :4.7, **adapt** the repeated-use and state-return construction of [Growing Neural Cellular Automata (2020), Experiments 1–3](https://distill.pub/2020/growing-ca/). Its longer-trajectory alternative explains the memory trade-off behind pooled starts; the pool does not establish recovery from arbitrary damage. [Horibe et al. (2022), §§2–5](https://arxiv.org/pdf/2206.06674v1) connects discovery of a functioning body, learning from original and damaged starts, and simulated function after recovery. **Adapt** that connection and its observed separation between shape similarity and locomotion, without attributing the whole comparison to optimizer choice. A sufficient direct rule and long trials with repeated examination remain alternatives.
+
+For §4.7.1 **adapt** [Javdani et al. (2014), equation 2](https://proceedings.mlr.press/v33/javdani14.pdf#page=3): stop when one decision works throughout the remaining possibilities. Here that decision can itself be a rule for later designs. A destructive trial changes the available designs as well as the information. We ask for a guarantee under stated limits, not the paper's expected test cost. [Abel et al. (2020)](https://proceedings.mlr.press/v108/abel20a.html) connect available actions and the distinctions a state must retain to preserve value. **Adapt** the joint choice of actions and distinctions. Keeping an adequate continuation need not preserve optimal value.
+
+[Wang et al. (2016), §2](https://arxiv.org/pdf/1611.05763#page=3) show how feedback can change later choices through recurrent activity with weights fixed during use. **Adopt** the distinction between those two sites of change. Neither new outputs nor unchanged weights settle what the performer learnt. Reassess the comparison when acquired state, permitted feedback, preparation cost or the jobs change.
 
 The newer [Smart cellular bricks study (2026), Damage detection and recovery and Discussion](https://www.nature.com/articles/s41467-026-75166-7) adds an ambiguity: damage can make the intended shape indistinguishable from another legitimate shape; a supplied target embedding changes that information. **Adapt** this return to the missing target and means of repair. Its physical shape-recognition results and simulated directional detection/regrowth have different grounds. Moving and attaching physical material remain additional operations. Reopen the development arrangement when state compatibility, missing target information, tested disturbance range, actual function or complete cost changes the supported continuation.
 

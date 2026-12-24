@@ -6,12 +6,12 @@ section_id: "C.40:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__008_conformance-checklist.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:7 — Conformance Checklist"
-line_start: 95379
-line_end: 95406
+line_start: 95457
+line_end: 95485
 dependencies:
   - "C.11"
   - "C.18"
@@ -35,6 +35,7 @@ keywords:
 - The return supports the commissioned use. A known option can finish an order for one way. An order for a search design, a performed search or an account of what was tried is complete when its own result is supported.
 - Archive, front, selection, capability and permission claims keep their separate meanings.
 - When the candidate is an obtaining way, the comparison identifies its application and produced result, any approximation or inherited state, and the conditions of the receiving-use claim.
+- For a claim about what learning adds, could a supplied rule use the same evidence and means? What difference, if any, results from changing how the performer obtains designs? What could a successor use without learning again?
 - When learning changes the histories later encountered, targets correspond to those reached histories and the learner's available inputs; missing teaching or information has an explicit return.
 - For persistence or recovery, continuation states are realizable and compatible with the rule; original-start ability and functioning after recovery receive the trials required by their claims.
 - Adaptive operation choice supplies execution after selection, a result-update rule and the continuation conditions of its comparison.

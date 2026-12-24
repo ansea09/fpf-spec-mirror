@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.PFP.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
-line_start: 117442
-line_end: 117894
+line_start: 117529
+line_end: 117981
 dependencies:
   - "A.3.2"
   - "C.29"

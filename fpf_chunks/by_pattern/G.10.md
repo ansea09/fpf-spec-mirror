@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.10.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
-line_start: 147435
-line_end: 147850
+line_start: 147522
+line_end: 147937
 dependencies:
   - "A.10"
   - "A.15.3"

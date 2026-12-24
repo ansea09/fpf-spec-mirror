@@ -6,12 +6,12 @@ section_id: "C.40:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__005_solution.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:4 — Solution"
-line_start: 93885
-line_end: 95043
+line_start: 93931
+line_end: 95121
 dependencies:
   - "C.11"
   - "C.18"
@@ -375,7 +375,7 @@ Rescoring the same successors on a comparable scale adds `Σⱼ qⱼ (wⱼ − v
 
 If credit cannot be divided, try the joint source as a unit on both sides or keep just its dependencies. Do not invent ancestry for an independent discovery. For an unassigned share `rⱼ = qⱼ − Σᵢ cᵢⱼ ≥ 0`, centre all scores on the predecessor mean. Add `Σⱼ rⱼ vⱼ` in these centred scores to the right side. The assigned and unassigned terms now use the whole successor share. Missing attribution alone cannot establish independent discovery. If the scores no longer mean the same thing, name the newly possible change (§4.3).
 
-**Across timescales**, what did the fast adjustments leave in the more persistent structure? Two histories can give the same present performance and leave different ways of adapting again. Can the retained state stand in for the history? For histories grouped together, check that the same choices and information remain available to the chooser. For each choice, derive the possible pairs of next observation and next retained state, or their joint probabilities when those matter. If they agree across those histories at every reachable step, the same update gives the same possibilities or probabilities for any finite continuation under the same rules of choice. This covers the distinctions the comparison preserves. Include hidden costs or loss of capability when the conclusion depends on them. At a divergence, recover the missing distinction (A.3.3.PI §4.2.1, C.40 §4.12.1). Reconsider the comparison when a new operation becomes available.
+**Across timescales**, what did the fast adjustments leave in the more persistent structure? Two histories can give the same present performance and leave different ways of adapting again. Can the retained state stand in for the history? For histories grouped together, check that the same choices and information remain available to the chooser. For each choice, derive the possible pairs of next observation and next retained state, or their joint probabilities when those matter. If they agree across those histories at every reachable step, the same update gives the same possibilities or probabilities for any finite continuation under the same rules of choice. This covers the distinctions the comparison preserves. Include hidden costs or loss of capability when the conclusion depends on them. At a divergence, [check whether the required choice changes](https://fpf.tools/C.40:4.7.1). To preserve the wider comparison, recover the missing distinction (A.3.3.PI §4.2.1, C.40 §4.12.1). Reconsider the comparison when a new operation becomes available.
 
 ##### C.40:4.2.6 - Which records show what succeeded without a given contribution?
 
@@ -550,6 +550,38 @@ If damage erases which restoration is needed, supply a target, surviving cue or 
 **What did the search discover?** Return the trained product if that suffices. For a reusable method supply the construction, initialisation, support, settings or adaptation rule, comparison, important failures and grounds for its reach. What depends on the search setup? Prove a simplification preserves the computation or compare again under the conditions of use. A strange instruction can carry the gain. Remove a step or separate contributions only when the revised method still delivers.
 
 Compare development cost, cost per use and delay separately. Count construction, short, full and repeated trials, tuning, prediction and its upkeep, saved states and examination in use. Collecting features can use up the saving. Less waiting can mean more work. Keep a sufficient method or conditional alternative when improvement costs too much. Reopen comparisons affected by new inputs, training horizon, help or criterion.
+
+##### C.40:4.7.1 - What would we gain by learning to produce new designs?
+
+A team has learnt to design a tool. Should every workshop learn again? Try supplying the design first. If the jobs vary, try supplying the **way to design**. A rule chosen once can still produce a different design for each job.
+
+*What must we be able to make again? → What can we prepare once? → Which new demands defeat that preparation? → What must survive from earlier work? → Who could learn what is still missing?*
+
+**Give the ready way its best chance.** Pick the performer and the change you propose to learn from experience. Perhaps it is a new relation between shape and load that the designer can use on later jobs. Which alternative could do without acquiring that relation? And which could use it if supplied? Allow the same initial equipment, records, trials, rights, time and help. Let a prepared rule calculate, adjust, search, read trial results and respond to the job as it arrives. Include combinations a workshop could actually use. In [§5.6](https://fpf.tools/C.40:5.6), computing both schedules and comparing them can dispose of the problem. Charge for doing so.
+
+What would count as acquiring the relation? A fixed program could infer it afresh from the records each time. That can replace **retaining** what was learnt. It still does the work of inferring it. If the question is whether to acquire it at all, compare with ways that do without that inference. Rewriting the program as a table of responses to histories need not change the work accomplished. A difference in behaviour alone may leave the mechanism undecided.
+
+**Find the limit of one preparation.** For a guarantee, specify the jobs that must remain possible together, what arrives when and what must be left for later use. For each possible demand keep the preparations that can meet it. Include in each preparation the complete rule for acting on later information. Where two runs look the same to the performer, the rule must give the same decision until the performer can tell them apart. Count shared preparation once, and follow joint loads and stocks through any required succession of jobs. Use entire sequences as demands if one job affects the next.
+
+A common preparation suffices: install it and follow its rule. Conversely any successful prepared way belongs to every set. Different preparations that would work **if told the demand earlier** do not supply one now. With a large space of ways, derive a shared construction or a restriction on all of them. Failure to find one may say only where the search stopped.
+
+* For successively stronger promises, keep the original demands. Where does the last common option disappear?
+* For several additions with no natural order, start with a failing collection. Remove an addition whenever the rest still defeat every prepared way. For a finite collection one pass suffices if the alternatives and conditions stay fixed: a way that worked without one addition will still work after more removals. Each remaining addition matters. Another order of removal may give a different minimal conflict. Compare against the original promise first.
+* Try [building a common rule from the operations you already have](https://fpf.tools/C.39:4.3.4.5). Would a later reading or earlier access to a tool now suffice for the conflicting demands?
+
+**Where would learning have to help?** Suppose the performer knew the exact operating conditions in time for the choice. If even that leaves no feasible design, seek another construction. If a design exists but the performer cannot obtain it in time, ask which steps could be learnt in advance. If knowing the condition would suffice, return to the evidence actually available. Can the performer [find out just enough](https://fpf.tools/C.39:4.3.4.2) to choose a design? An acquired ability to recognise when to use a familiar design and an acquired ability to generate another design answer different needs.
+
+**Can one workshop learn for all?** Take any attainable finish of the proposed training. Suppose the guarantee covers every intended job under every intended condition even from that finish. Suppose you can supply that very capability, including what it needs to work, to each workshop within the allowance. If it can finish the jobs without further learning, you have a prepared alternative. The first workshop may still have needed to learn. To decide on starting again, count what it took to obtain that capability, not just what it costs to copy it.
+
+Locate the failed premise if the transfer breaks down. Local trials may reveal which conditions persist, change the equipment itself or produce a skill you cannot ship. Try sending a menu and a rule for choosing from it. Would reporting a condition suffice? Would importing a different tool suffice? Does a workshop need to learn the relation between the condition and a design? Match the means of finding out, including permission to repeat earlier trials. Give neither side an observation obtainable only at the end of a trial without charging for the trial and accounting for what it consumes.
+
+**Derive the memory from the new work.** Start with all the history the performer could use. At the point where a design has to be chosen, keep the continuations that fulfil the promise after each history. Group histories by what the performer will still know. Can you pick one continuation for the entire group? It may use later observations in time. If yes, retain its means of use. If no, which histories have to come apart? Seek a distinction that leaves a common continuation in each group, or invent a continuation that works across them. Before relying on a shorter record, [show how to update it](https://fpf.tools/MMP.8.SD:4.3) as the work proceeds. Decisions made at different points must fit one executable rule.
+
+Run that argument twice, with the old operations and with the proposed ones. Adding an optional operation cannot undo an old guarantee if all its conditions survive. To preserve an **improvement**, restrict the continuations to those that deliver it. The old summary can then fail: the new option may help after one history and hurt after another. Conversely a new tool can serve both histories and spare you the distinction. Preserving [the consequences of every choice](https://fpf.tools/C.40:4.2.5) can require more memory than preserving a way of doing the work.
+
+**What would justify investing in learning?** Trace a feasible path from experience through a change in how this performer produces designs to an otherwise missing result. Derive what the trials must distinguish from the conflicting design choices. How could the performer infer a usable relation from their outcomes? On what grounds will it hold for later work? Show how to apply it with the time, material and authority left. If the available evidence fits two histories that call for incompatible choices, rearranging that evidence cannot tell them apart. A direct observation may be unnecessary. Could the performer infer what happened from other records? If only the predecessor could observe it, arrange transmission before it disappears.
+
+Failure of every ready alternative in the declared class only rules out that class. Show separately that the proposed learning works. If both ways suffice, compare the actual differences in performance, development effort, delay, cost per use and the ability to revise again. The gain can be an affordable way to obtain an existing design. If giving both sides the same reading removes the difference, justify the reading. If supplying the acquired method removes it, ask who still has to acquire it and how often. To explain an improvement across generations, trace [what was passed on, developed and selected](https://fpf.tools/C.40:4.2.5) separately.
 
 #### C.40:4.8 - Search for a way to act through a model of its consequences
 

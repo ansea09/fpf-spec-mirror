@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__006_solution.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:4 — Solution"
-line_start: 85088
-line_end: 85448
+line_start: 85090
+line_end: 85478
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -150,6 +150,32 @@ For a decision on an assignment, distinguish the options the brief provided from
 Treat central, local, specialized, federated and external descriptions as properties of the resulting candidates. They are not a catalogue from which the Method starts. One candidate can centralize common tools, distribute performance and retain an external specialist at the same time.
 
 Keep the adequate incumbent and its smallest useful repair in the comparison. Generate further alternatives only while a new mechanism or failure mode can change the choice. Do not manufacture token rivals to a sufficient answer.
+
+##### C.32.MWA.PP:4.5.1 - What can we hand over and still change our minds?
+
+*What might make us change course? Who must spot it, who can question the answer and who can still change what happens? What work gives them that chance? Who will get to do it next time?*
+
+Start with a decision someone will make on the strength of the work. Look at the terms they rely on, a correction they have had to make or a change they would welcome. What could make it worth doing something different? Include a missed opportunity as well as a mistake. Which change would make you want to **take back or reassign the work itself**? If a supplier can keep the whole promise, including any corrections, you may be able to hand over the whole job. Who, if anyone, needs a judgement of their own?
+
+**Work back from the last chance to act.** Find what would have to change in the work that uses the answer. Who could still change it? If the decision needs reopening, what grounds would that participant accept, who could present them and what would bring the matter to their attention? Allow time for the reply and the correction to reach everyone relying on the result. A right to object can secure a hearing without securing a remedy. If refusal or silence is possible, who can suspend the work or take another course? A pause buys time only if the remaining work can still be done.
+
+**Find what the transfer would take away.** Follow an ordinary job from its first inputs, including jobs nobody questioned. Where could someone first notice a reason to reconsider? What would still reach them if the new performer missed that very reason? Try removing the other party’s selection of the case, their hint and their interpretation in turn. Someone can recognise a good objection yet need a prompt to look. If the assignment calls for independent detection, establish what they can tell before the prompt, with the means they are to keep. If it calls for an independent ruling on referred cases, the referral may be indispensable.
+
+Put two possible courses of events side by side. Leave the returned answer the same. Vary a ground that matters to the decision. If the reviewer has to respond differently, find something they can observe in time that separates the two. Follow it through three possible breaks in the work.
+
+* Can the reviewer get at the evidence? Work out who produces it, what disappears in processing and who may keep or obtain it. If the same answer is possible with and without the change and nothing else tells the reviewer which occurred, reading it again cannot settle the matter.
+* Can they say or show what difference it makes? Ask what they would do in the two cases. Where their terms cover both, try a contrast they can point out to the next participant. Can that participant tell which decision to reopen and why? [Develop the distinction together](https://fpf.tools/C.45:4.6) if necessary.
+* Can they get the work changed? Follow a justified objection past the person who receives it. Who has the power, means and incentive to respond? Compare the agreement with actual responses, including contested ones. Where the two differ, which response can you count on?
+
+**Derive alternatives from the answers.** Take one way of getting a correction through. Start with the contributions that only particular participants can supply under the agreement, with the evidence and time available. Try supplying the rest separately. Can another party collect the evidence while you decide when to use it? Can you give away the calculation and keep access to its premises? Now start from another way of securing the change. An independent source, a second provider able to intervene or a different promise of service can make different work transferable. Include the means of securing that promise. Count preparation, review and recovery against the same people, equipment and time as delivery (§4.7). Doing more yourself can crowd out the only chance to intervene.
+
+**May we transfer both parts?** List the different ways still open to obtain a required revision. For each way, mark the contributions you would have to retain. Suppose that one way must be secured in advance. Check that the marked contributions are necessary and together suffice for that way, with the other arrangements fixed. Suppose a transfer simply removes contributions. If the lists exhaust the alternatives, a proposed transfer preserves this possibility of revision exactly when it leaves at least one list intact. Keeping one list supplies everything needed for that way. Strike one mark on every list and each way loses something it needs. Two transfers that each leave a way open may together close them all. A list with no marks means that this revision requires no retained contribution. Rebuild the lists if a transfer supplies a new means or changes the work that remains.
+
+For a guarantee across several changes, put the responses together. Can the participants cover everything the proposed arrangement could leave them facing? Where a participant cannot yet tell situations apart, they need a move that works across the whole group. It can include obtaining a further observation. A single workable response can suffice for delivery and still deprive someone of a promised choice. For that promise keep each option live until the holder can choose it. [Derive compatible choices across participants](https://fpf.tools/C.32.LCA:4.4) and allow for demands that can come together. An uncovered case defeats the guarantee. Missing evidence about a possible response leaves it open.
+
+**Can we still reconsider this division of work next time?** Follow the work forward once with each serious proposal. Who will now see the original material, try a judgement, hear an objection and learn what followed? Where the participants disagree, have each show what would change their decision. Try using the contrast to frame a request the other can answer. They may discover a useful term, arrange a new reading or agree when to stop and correct the job. Find out which of these they can now use without the original intervention. Giving up a routine operation can also remove the occasion on which a reviewer used to discover changes.
+
+Take the proposed next assignment back through the same questions with what the first one leaves behind. If you expect to transfer more once a capability develops, what evidence will warrant that step? If you expect to take work back on signs of decline, how will you get those signs and restore the means **while you can still act**? Where only the departing party could arrange the return, secure a handover while they are available, maintain another way in or narrow the promise. An opportunity to practise establishes neither learning nor loss of skill. [Establish what the holder can now do](https://fpf.tools/C.40.JD:4.3). Repeat for as long as the promise requires, or show why the same conditions will recur. Compare the resulting arrangements, including the cost of keeping a choice open (§4.8).
 
 #### C.32.MWA.PP:4.6 - Expose contradictions across structures, participants and scales
 
@@ -357,6 +383,8 @@ Require a usable defect return. If the action did not occur, inspect capability,
 #### C.32.MWA.PP:4.10 - Change the arrangement while preserving its valid uses
 
 Reopen the smallest affected connection when its basis changes, then follow the consequences far enough to protect receiving uses. A new Method edition can affect subject criteria, materials, tools, provider qualification and interpretation of earlier results. A provider change can leave the Method unchanged while changing access, support or authority. A shift in demand can invalidate capacity without invalidating competence.
+
+**What would tell us to change the assignment itself?** When someone else takes over the work, follow the first warning back to its source. Can the person or agent who needs to act still get it in time? If that warning used to come from doing the very work we handed over, [reconsider the alternatives](https://fpf.tools/C.32.MWA.PP:4.5.1) before giving up the means to change back.
 
 Compare the same serious choices again when they become live. Increased local capability can permit less central execution. Recurring specialty failures can warrant separate expertise. Shared tooling can make previously duplicated work reusable. A qualified autonomous AI can make an office unnecessary or make a maintained common service more valuable. None of these changes imposes a universal direction of organizational evolution.
 

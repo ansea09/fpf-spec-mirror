@@ -6,12 +6,12 @@ section_id: "C.39.SQ:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__003_problem.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:2 — Problem"
-line_start: 91197
-line_end: 91202
+line_start: 91243
+line_end: 91248
 dependencies:
   - "A.19.ECS"
   - "C.16"

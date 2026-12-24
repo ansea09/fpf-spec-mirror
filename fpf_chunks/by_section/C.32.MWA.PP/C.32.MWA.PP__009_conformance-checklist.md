@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__009_conformance-checklist.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:7 — Conformance Checklist"
-line_start: 85667
-line_end: 85690
+line_start: 85707
+line_end: 85731
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -35,6 +35,7 @@ Use these questions on the arrangement being constructed; they do not require a 
 - [ ] The account shows how the contributions can be obtained together. For a comparison it also identifies interactions or transfers of burden that can reverse the choice, including demands on shared resources, recurring work, deadlines, continuing obligations and transition costs.
 - [ ] When preparation has to start before demand is known, the proposed early work can serve every request in scope with the observations, time and means actually available for finishing it.
 - [ ] Commitments distinguish who can assess, assign, authorize, supply and accept. Agreements or changed authority remain conditional until effective.
+- [ ] Where a later revision matters, the proposed division of work leaves the participants able to recognise the need, obtain a decision and act on it under the promised conditions.
 - [ ] A sufficient current arrangement or realization is preserved. Additional implementation or trial has a worthwhile contribution, feasible conditions, observations, stop and recovery.
 - [ ] The realization receives the remaining contribution and return condition; it distinguishes a supplied result, Method enactment, supported capability and unpromised rescue.
 - [ ] A change to a Method, means, provider, demand or authority reaches affected receiving uses without erasing valid independent work or performed history.

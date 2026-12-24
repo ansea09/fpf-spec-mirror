@@ -6,12 +6,12 @@ section_id: "C.39.SA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__013_relations.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:12 — Relations"
-line_start: 92259
-line_end: 92262
+line_start: 92305
+line_end: 92308
 dependencies:
   - "B.1"
   - "B.5.MR"

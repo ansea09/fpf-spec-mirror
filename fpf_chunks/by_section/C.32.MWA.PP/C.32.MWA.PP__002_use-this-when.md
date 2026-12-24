@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__002_use-this-when.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:0 — Use This When"
 line_start: 85018
-line_end: 85049
+line_end: 85051
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -28,6 +28,8 @@ Use this pattern when a result depends on how several Methods can be performed a
 The practical question is how the related contributions can become obtainable together. A Method may need a qualified judgement before work begins, while the proposed expert is available only later. A common service may save preparation but delay local decisions. Learning may consume the only expert time needed for current delivery. Assigning names to boxes does not settle these interactions.
 
 Start with what the practice must enable its recipients to obtain or maintain. If several outcomes are due, establish which must hold together and when. Follow the needed contributions to the Methods, performers and support that could provide them. Consider competence, time, equipment, evidence, permission and access where they affect this work. For one feasible arrangement, show how the contributions can meet those conditions together. To compare proposed arrangements, trace their differences through to the recipients. If the commission also asks you to develop another arrangement, change a relevant connection and examine its consequences.
+
+**What can we hand over and still put right?** [Start with a change that could matter](https://fpf.tools/C.32.MWA.PP:4.5.1). The way we divide the work today can change who will notice, question and correct the next result.
 
 A comparison uses at least two serious arrangements, including the feasible incumbent where applicable, and exposes local gains and burdens moved across participants, scopes, Systems or times. It can retain an incumbent, select a conditional future arrangement, warrant a bounded attempt, return one missing contribution or reject an unavailable promise. It does not itself make proposed relations actual or provide every subject Method needed to realize them.
 

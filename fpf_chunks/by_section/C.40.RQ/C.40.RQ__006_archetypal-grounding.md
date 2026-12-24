@@ -6,12 +6,12 @@ section_id: "C.40.RQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.RQ/C.40.RQ__006_archetypal-grounding.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
   - "C.40.RQ:5 — Archetypal Grounding"
-line_start: 98146
-line_end: 98193
+line_start: 98229
+line_end: 98276
 dependencies:
   - "A.10"
   - "A.10.1"

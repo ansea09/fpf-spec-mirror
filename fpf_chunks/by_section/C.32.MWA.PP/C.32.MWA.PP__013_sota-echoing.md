@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__013_sota-echoing.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:11 — SoTA-Echoing"
-line_start: 85746
-line_end: 85775
+line_start: 85788
+line_end: 85821
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -30,6 +30,10 @@ The practice question is how to make a family of Methods performable through a j
 | Source line | Choice used here, its advantage and its limit |
 | --- | --- |
 | [UK Delivery Model Assessment](https://assets.publishing.service.gov.uk/media/60a387d5e90e07357422eb45/Delivery_model_assessment_guidance_note_May_2021.pdf), especially service components and delivery alternatives | Adapt the comparison of provision options for each component into §§4.5–4.8. It improves on a whole-office make/buy label. Procurement-specific rules and automatic weighted scoring are not imported; the comparison retains actual authority and distinct consequences. |
+| Stephen Kemmis, [Theory of Practice Architectures](https://stephenkemmis.com/the-theory-of-practice-architectures/), and Steven Alter, [Work System Theory](https://aisel.aisnet.org/jais/vol14/iss2/1/) (2013) | §4.5.1 looks for what local language, material arrangements and relations of power enable together in human practice. Follow changes in the whole system of work, including adaptations nobody planned. For an AI participant establish the actual input, operation and authority separately. |
+| UK Cabinet Office, [Sourcing Playbook §3](https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html) and [Knowledge and Skills Guidance §5.2](https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html). S. Brusoni, A. Prencipe and K. Pavitt, [Why Do Firms Know More than They Make?](https://doi.org/10.2307/3094825) (2001) | Compare combinations of service components and arrange for learning during delivery. The aircraft study gives a reason to keep knowledge beyond in-house production when technologies interact. Here derive what to keep from the changes the recipient must still be able to make. A continuing service can suffice. |
+| M. Johnson et al., [Coactive Design, pp. 15–16 of the PDF](https://intimate-computing.net/my-papers/2014/johnson14jhri.pdf#page=15) (2014). K. Alfrink et al., [Contestable AI by Design, §6.1](https://doi.org/10.1007/s11023-022-09611-z) | After changing the division of labour, reconsider what partners can observe, anticipate and direct. Distinguish explanations and requests for intervention. In §4.5.1 work back from an effective correction, even when nobody has drawn attention to the need for it. |
+| F. M. Affonso and M. Steyvers, [Interdependent conditions for successful human–AI delegation](https://doi.org/10.1016/j.tics.2026.10.007) (2026). L. Huang and N. K. Vishnoi, [Path Dependence under Adaptive AI Delegation](https://arxiv.org/abs/2603.02950v2) (2026, model) | The review connects monitoring with task design, estimates of AI capability and communication of uncertainty. The model shows how reliance and skill can change each other under specified learning and decay assumptions. §4.5.1 also covers changes in access and authority with unchanged skill. Establish the mechanism in the work at hand before predicting a change. |
 | [Microsoft agent CoE operating models](https://learn.microsoft.com/en-us/agents/center-of-excellence/operating-models) and [Fabric CoE roadmap](https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-center-of-excellence) | Adapt their separation of common means, delivery and local expertise. Revisit allocation as capability and controls change. Their IT arrangements are useful candidates, not universal office forms; the local Method and receiving result govern transfer. |
 | [PMI PMO Value Ring overview](https://pmoga.pmi.org/resources/pmo-value-ring/apps) | Retain recipient value and a revisable mix of services when defining the remit. A service portfolio alone does not supply the transformation network or its execution architecture; §§4.1–4.7 make those additional connections. The public overview is the source used here, not an assumed reading of the entire current guide. |
 | [Implementation Support Practitioner Practice Guide](https://cippro.wpengine.com/wp-content/uploads/2022/10/ISP-Practice-Guide-v1-10.27.22.pdf), co-design, tailoring support, teams and capacity | Adopt adaptable help and linked capacity-building while separating intervention-specific expertise from general support. The source's human-services context does not supply every subject Method. Section 4.2 preserves the unknown-method and research branches rather than converting them into adoption. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JD.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
-line_start: 98600
-line_end: 98838
+line_start: 98683
+line_end: 98925
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -95,6 +95,10 @@ Use the development or provision Method selected for the holder to make the name
 
 Local adaptation changes the construction, not just its names. Begin with the operative condition that differs; follow only the joins whose receiving result depended on it; reconstruct those joins; and compare the changed whole with the original intended result.
 
+**What will the new performer have to learn?** Take the first decision that used to depend on the contribution that changed. Recover what made the old contribution useful: who found a reason to ask, who supplied evidence, who judged it and who could get the decision changed? Move one of those jobs. For each participant try making the next choice with what will now reach them. Keep a way of working that still suffices. If evidence no longer arrives, find a source or a way to decide without it. If the judgement exceeds the performer’s present ability, arrange help or practice. If the objection goes unheard, establish who could receive it and act, and on what terms. If several divisions of work could meet the need, [derive them from what the participants must still be able to revise](https://fpf.tools/C.32.MWA.PP:4.5.1).
+
+**How can the work change the next assignment?** Follow what each participant can now notice, express and get done through the others. What can they do on the next job with the help they will still have? For instance, a specialist can give a colleague a name for a difference the colleague can already see. Have the colleague use it to query a decision. If the reply exposes two readings, let each participant show what they would change under each reading. They may need a new observation, an agreed distinction or an undertaking to respond. Once they can obtain that response in ordinary work, try leaving the next query to the colleague. If the specialist still picks the cases, establish separately who can find a reason to ask. A change in authority or in what the work reveals can change the division again with nobody gaining or losing a skill. Use §4.3 to distinguish these results.
+
 Consider a team developing its ability to frame and revise consequential operating decisions. Its first construction requires development of a technical calculation, learning how to interpret the result, use in a real decision and cultural continuation to another team. Two alternatives differ substantively:
 
 | Connected contribution | Locally developed calculation | Adequate external calculation becomes obtainable |
@@ -150,7 +154,7 @@ Compare at least the serious feasible alternatives exposed by the case, not ever
 | External or inter-organizational provision | Rare expertise and scale unavailable internally | Purchase and availability, confidential information, local adaptation and transfer after the engagement |
 | Extensive AI provision | Cheap retrieval, construction, rehearsal, monitoring or execution where capability and access support it | Reliability, permissions, context, tool dependence, correlated failure, adaptation and the retained human result |
 
-Provider remit and realization arrangement are coupled choices. “All needed masteries are obtainable” does not entail “one office owns and teaches them all.” A tunnelling company can use specialist technical providers for tunnelling mastery and a narrower development practice for constructing its next worthwhile transitions. MIM can coherently specialize in development while referring a client's geological problem to another provider. Both must connect the obtained result to their receiving work.
+Provider remit and realization arrangement are coupled choices. “All needed masteries are obtainable” does not entail “one office owns and teaches them all.” A tunnelling company can use specialist technical providers for tunnelling mastery and a narrower development practice for constructing its next worthwhile transitions. A development adviser can help the tunnelling company learn to recognise when to call a geologist. Can the company still recognise that occasion when the adviser stops selecting the sites for discussion? The geologist can retain the technical investigation.
 
 In an organization with autonomous AI agents, distinguish development of the agents, development of the human participants, and improvement of the combined arrangement. A cheaper AI answer can remove an unnecessary human processing job; it does not demonstrate human mastery. Conversely, preserving human mastery as an explicit objective can justify practice that would not be needed to obtain the immediate answer.
 

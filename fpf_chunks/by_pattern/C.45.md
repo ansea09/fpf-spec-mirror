@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.45.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
-line_start: 101335
-line_end: 101568
+line_start: 101422
+line_end: 101655
 dependencies:
   - "A.15.11"
   - "A.16.1"

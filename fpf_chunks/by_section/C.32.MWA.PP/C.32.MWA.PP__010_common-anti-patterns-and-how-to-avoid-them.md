@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "760d0c01aff92ffc95d8926d197f55f120b5b4d2"
+commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 85691
-line_end: 85715
+line_start: 85732
+line_end: 85757
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -38,6 +38,7 @@ keywords:
 | --- | --- | --- |
 | Choose a CoE, office or federation and allocate the remaining boxes to it. | The form can hide missing Methods, incompatible results or unprovided work. | Recover the network's contributions and the operative difficulty; construct alternative relations before choosing the form. |
 | Treat every Method step as one organizational unit. | Method composition and division of work answer different questions. A performer can use several Methods, and one Method can need several performers. | Preserve the separate structures and explain the necessary correspondences. |
+| Expect the reviewer to spot a case left out by the service. | Only selected cases reach the reviewer. Nothing in them or in the other available evidence indicates whether the service omitted a case. | Compare the referrals with an independent record of incoming work, or change who can see the work before selection (§4.5.1). |
 | Treat every performance difficulty as a skill gap. | Missing access, unsuitable inputs, authority or capacity can defeat competent performance. | Localize the missing contribution before commissioning learning. |
 | Make a shared carrier the universal subject expert. | Routing, maintaining access and scheduling do not supply every professional judgement. | Obtain the subject contribution and keep its boundary and failure return visible. |
 | Balance hours while ignoring qualification and timing. | Another person's free hour or a late response may be unusable at the needed point. | Compare qualified demand in the relevant windows and repair the overload or incompatibility. |
