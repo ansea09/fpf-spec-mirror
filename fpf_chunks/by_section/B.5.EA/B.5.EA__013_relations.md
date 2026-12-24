@@ -6,12 +6,12 @@ section_id: "B.5.EA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__013_relations.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:12 — Relations"
-line_start: 49909
-line_end: 49916
+line_start: 49923
+line_end: 49930
 dependencies:
   - "B.5"
   - "B.5.4"

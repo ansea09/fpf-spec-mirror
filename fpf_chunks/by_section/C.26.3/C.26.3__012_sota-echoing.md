@@ -6,12 +6,12 @@ section_id: "C.26.3:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__012_sota-echoing.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:11 — SoTA-Echoing"
-line_start: 71376
-line_end: 71394
+line_start: 71412
+line_end: 71430
 dependencies:
   - "A.10"
   - "A.15"

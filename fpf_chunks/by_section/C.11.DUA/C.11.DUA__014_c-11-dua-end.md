@@ -6,12 +6,12 @@ section_id: "C.11.DUA:End"
 section_title: "C.11.DUA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__014_c-11-dua-end.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:End — C.11.DUA:End"
-line_start: 61746
-line_end: 61747
+line_start: 61782
+line_end: 61783
 dependencies:
   - "A.10"
   - "C.11"
@@ -19,6 +19,7 @@ dependencies:
   - "C.18"
   - "C.19.2"
   - "C.28"
+  - "C.28.CM"
   - "D.4"
   - "E.11.PUA"
   - "E.19"

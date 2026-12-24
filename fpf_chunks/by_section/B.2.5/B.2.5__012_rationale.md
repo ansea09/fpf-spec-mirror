@@ -6,12 +6,12 @@ section_id: "B.2.5:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__012_rationale.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:9 — Rationale"
-line_start: 47844
-line_end: 47847
+line_start: 47858
+line_end: 47861
 dependencies:
   - "A.1"
   - "A.10"

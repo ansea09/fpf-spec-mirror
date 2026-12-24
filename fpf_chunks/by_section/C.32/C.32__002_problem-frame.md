@@ -6,12 +6,12 @@ section_id: "C.32:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__002_problem-frame.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:1 — Problem frame"
-line_start: 81788
-line_end: 81914
+line_start: 81859
+line_end: 81987
 dependencies:
   - "A.10"
   - "A.15"
@@ -65,9 +65,9 @@ keywords:
 
 ### C.32:1 - Problem frame
 
-Use this pattern when a practitioner has a C.30-grounded architecture question for one described holon and needs to synthesize several candidate architecture configurations across selected structures before comparison, archive or front-policy work, selected-set result declaration, publication, or decision. Keep any obtaining C.30 `ArchitectureRelation` occurrences, the selected `U.Structure` values they relate to the holon, and any candidate, required, desired, or expected structures named only in an `ArchitectureClaim` distinct throughout the synthesis.
+Use this pattern to develop structurally different arrangements for one architecture question grounded in C.30. You may be designing a new whole, changing an existing one or considering a substitute that could meet the same requirements. Build the configurations before comparison, archive or front-policy work, selected-set result declaration, publication or decision. Keep any obtaining C.30 `ArchitectureRelation` occurrences, the selected `U.Structure` values they relate to the holon, and any candidate, required, desired, or expected structures named only in an `ArchitectureClaim` distinct throughout the synthesis.
 
-Primary working reader: an architect or architecture-responsible practitioner preparing alternatives for one described holon before comparison, selection, selected-set result declaration, publication, local choice, or project decision.
+Primary working reader: an architect or architecture-responsible practitioner preparing alternatives for one architecture question before comparison, selection, selected-set result declaration, publication, local choice, or project decision.
 
 Typical entry phrases:
 
@@ -87,7 +87,7 @@ Follow one field replacement through removal, fitting and acceptance. Keeping a 
 
 The team can describe these candidates before any field unit has been changed. To decide which to carry forward, establish which sites each can serve and compare the work left to the field team.
 
-The primary `EntityOfConcern` is the candidate architecture palette for one C.30-grounded synthesis question. Its inputs are the described holon, any obtaining `ArchitectureRelation` occurrences and their selected `U.Structure` participants, and any candidate, required, desired, or expected structures stated only in an `ArchitectureClaim`.
+The primary `EntityOfConcern` is the candidate architecture palette for one C.30-grounded synthesis question. For each configuration identify the holon it describes, any obtaining `ArchitectureRelation` occurrences and their selected `U.Structure` participants, and any candidate, required, desired, or expected structures stated only in an `ArchitectureClaim`.
 
 The described holon may be a system, product family, organization-as-system, discipline, AI-agent setup, built asset, episteme, Work occurrence, or another admitted holon kind. Do not admit a source label as a holon.
 
@@ -101,7 +101,7 @@ What C.32 buys in practice: a practitioner can build a small set of candidate ar
 
 Ordinary working move: name the selected structures and architecture characteristics that make the question consequential, then construct the structurally different configurations needed by the comparison, with expected gains, relevant preservation or loss, and next receiving use. A supported account that already settles the question can finish without constructing another option.
 
-A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
+A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. Count across the whole comparison. Two eligible wholes can supply one configuration each if their structures differ in a way that matters to the question. Different names or identities alone supply no structural difference. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
 
 Use C.32 only for candidate palette construction. Do not use it to ground the architecture claim, recover one structure, build characteristic criteria rows, design eval programs, handle architecture-influence correspondence, run archive or front-policy work, declare a selected-set result, publish it to an audience, choose locally, or decide the project architecture.
 
@@ -119,9 +119,11 @@ Common exits by claim kind:
 
 The first useful output is the small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
 
+When several wholes are eligible, use one description per whole and group them under the common question, requirements and intended use. If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
+
 For a first pass, identify:
 
-- the described holon, synthesis question and intended palette use;
+- one synthesis question, the intended use of the palette and the described holon for each configuration;
 - relevant actual and proposed structures and what they contribute;
 - the architecture characteristics under pressure;
 - the configurations; and

@@ -6,12 +6,12 @@ section_id: "C.28.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__005_solution.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:4 — Solution"
-line_start: 73294
-line_end: 73351
+line_start: 73365
+line_end: 73422
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -47,7 +47,7 @@ Recover only the mechanisms needed to determine the queried consequence and thei
 
 Replace each targeted mechanism by the specified constant or function. Keep the other functions and joint input law. For randomization give the law and any dependence on existing inputs. Include changes of environment or population explicitly. State which updates or events trigger replacement (A.3.3.TR).
 
-**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If eliciting N changes the mechanism, represent that change (C.28.CM:5.3).
+**If the new rule acts on the proposal, keep the computation that makes it.** Suppose ordinary work uses X = f(H, U) at history H with inputs U. Compute N = f(H, U), then set X = g(Z, N) with the information Z available before action (C.28:4.10). Use that X downstream. Drawing a fresh proposal from its marginal distribution can sever its relation to the job. Check that an authorized participant can obtain N in time to change X. If asking changes the mechanism, derive the proposal under the request and follow its other effects too. What would change if the rule used that reply rather than the ordinary proposal ([C.28.CM:4.6.2](https://fpf.tools/C.28.CM:4.6.2))?
 
 For example, after changing which prototypes go to trial, recompute the next recommendation from the results the revised search would receive. Reclassifying past results answers a historical question. You can also apply a new admission rule to the old queue if you retained its rejected proposals and required observations. But once an earlier admission changes how later proposals are generated, the old queue no longer supplies that continuation. Keep the old proposal only where its determining conditions still hold.
 

@@ -6,12 +6,12 @@ section_id: "C.45:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__004_forces.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:3 — Forces"
-line_start: 101442
-line_end: 101448
+line_start: 101525
+line_end: 101531
 dependencies:
   - "A.15.11"
   - "A.16.1"

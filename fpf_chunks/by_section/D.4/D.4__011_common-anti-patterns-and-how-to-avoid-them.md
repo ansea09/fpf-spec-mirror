@@ -6,12 +6,12 @@ section_id: "D.4:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 103308
-line_end: 103316
+line_start: 103603
+line_end: 103612
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.3"
   - "D.5"
+  - "D.6"
 keywords:
 ---
 
@@ -40,4 +41,5 @@ keywords:
 | Automatic priority | The interests of a whole automatically override those of its constituents. | Recover the affected sides through D.3 and compare their consequences and value premises through :2.1; a larger scale alone supplies no priority. |
 | Unsupported stronger use | A decision or recommendation relies on a claim whose needed support is missing. | Qualify that claim and obtain the required basis for its use, or select a supported narrower continuation through C.11.DUA. An accepted residual does not make the missing claim true. |
 | Permission by assurance | A passed assurance relation is treated as moral authorization. | Keep B.3 assurance and D.4 ethical use distinct. |
+| Silence counts as protection | The new arrangement receives fewer objections because some people can no longer object. | Work back from the last effective remedy. Include those who never reached the complaint procedure (§2.1.1). |
 

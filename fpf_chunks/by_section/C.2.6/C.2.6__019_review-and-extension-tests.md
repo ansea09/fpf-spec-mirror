@@ -6,12 +6,12 @@ section_id: "C.2.6:18"
 section_title: "Review and Extension Tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__019_review-and-extension-tests.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:18 — Review and Extension Tests"
-line_start: 57938
-line_end: 57948
+line_start: 57952
+line_end: 57962
 dependencies:
   - "A.10"
   - "A.16"

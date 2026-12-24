@@ -6,12 +6,12 @@ section_id: "D.4:End"
 section_title: "D.4:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__016_d-4-end.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:End — D.4:End"
-line_start: 103343
-line_end: 103344
+line_start: 103641
+line_end: 103642
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.3"
   - "D.5"
+  - "D.6"
 keywords:
 ---
 

@@ -6,12 +6,12 @@ section_id: "A.19.USCM:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__005_forces.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:3 — Forces"
-line_start: 41237
-line_end: 41252
+line_start: 41251
+line_end: 41266
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

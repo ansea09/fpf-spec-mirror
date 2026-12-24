@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.43 — Connect Observation, Choice and Action in Control"
-line_start: 100490
-line_end: 101090
+line_start: 100573
+line_end: 101173
 dependencies:
   - "A.12"
   - "C.11"

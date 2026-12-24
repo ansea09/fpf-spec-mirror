@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.5.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
-line_start: 47636
-line_end: 47872
+line_start: 47650
+line_end: 47886
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 73037
-line_end: 73138
+line_start: 73081
+line_end: 73206
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -118,6 +118,30 @@ Start with a change to one fact about the past. What else would that change? Inc
 Now choose a test. You can perform it in either history and obtain the same reading with the same resulting state. After that result you face the same problem again. Even choosing each test in light of all the earlier answers cannot guarantee a distinction. This argument needs a reason why the two histories can stay indistinguishable through **any available test**. Identical readings from a single test do not by themselves establish this.
 
 **Go back to the last choice before the loss.** Which observation could you make then? Could you change the order of the work so that the response itself reveals the difference? Try each possible report, including an inconclusive one if that can happen. At each choice, check that one course still works for all the cases the person choosing cannot yet distinguish ([C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4)). If you have to explain a past event as well as restore a function, follow both questions through to the end. Identifying an earlier state still leaves you to establish how it contributed to the event (§4.7).
+
+##### C.28.CM:4.6.2 - What if asking changes the answer?
+
+*Which decision would be made in ordinary work? What does asking for a decision change? What does the advice add after that? Which of these procedures will we use?*
+
+**Put the question into the model.** Work back to the first point where the alternatives could differ. Knowing that a proposal will be inspected can change how it is prepared. The request can give a clue, require a commitment or delay action. Trace those changes through the action, its outcome and which cases you get to see. Would moving the question help? A later report can reflect what the recipient has learned from the advice. Sorting cases by that report can put different kinds of cases in the groups you intend to compare.
+
+If you need the ordinary proposal, look for evidence produced in ordinary work. How did it come to be recorded? Was the choice still open? What else could have produced the entry? Can the agent who must act on the proposal obtain it in time? An investigator might discover the proposal afterwards. Asking may give you a new proposal instead. You can design a rule for using **that** answer without treating it as the earlier choice (C.28:4.10).
+
+**Which comparison answers the question?** Compare giving advice with the relevant alternative. If you ask first in both, you learn what the advice adds *after asking*, provided the comparison supports a causal inference. To find out what the same advice would add in ordinary work, look for a comparison without the question. Where permitted, one design randomly assigns both asking and giving advice independently before either can affect the work. Use comparable starts, distinguish assignment from receipt and follow the assigned cases, including refusals. Allow for effects on other cases. Repeating the work with the same participant after a hint may leave no unprompted attempt.
+
+**Can the conclusion travel?** Where a difference of means answers the question, take one population, outcome and horizon. Let A and B be the means under the two alternatives without asking. Let A′ and B′ be their counterparts with the same prior question. These are the means the procedures would produce, not necessarily the averages among those who chose them. Establish each contrast you use from the design, the mechanisms and the observations (C.28 §§4.4–4.6). Evidence can bound a difference directly even when you cannot estimate the two means separately. Subtracting the two gains gives
+
+`(A′ − B′) − (A − B) = (A′ − A) − (B′ − B)`.
+
+Asking can shift both results substantially and leave the gain unchanged. What matters here is **how differently asking affects the two alternatives**. A small average effect of asking across them can hide opposite shifts. Which responses to the question could differ between the courses? Follow them to the outcome. A shift common to both cancels on this scale. Bound what remains from the supported range of each differing consequence and their possible combinations. Include estimation uncertainty. If no defensible limits follow, leave the transfer open. Finding little change when the question is moved earlier gives a comparison of timings. Both can differ from never asking. Failure to detect a difference does not establish equality.
+
+**How far could the question reach?** In each alternative trace every way the question could affect the outcome, including anticipation and effects through others. Whose results are beyond its reach? Use the work arrangements and available records to justify upper bounds p and q on the respective shares of the target population it could affect. Use the same population weights as for the means. Count uncertain cases as reachable. A list of respondents can miss effects on others.
+
+Suppose all outcomes lie in a common interval of width W. In the first alternative, asking can shift any one outcome by at most W. At least a fraction 1 − p cannot shift at all. The mean therefore moves by at most pW in either direction. Likewise the other mean moves by at most qW. Even if the two shifts go opposite ways, the gain can change by at most `(p + q)W`. Compare that allowance with the margin that matters to the decision. A wide bound can leave room for a better one.
+
+If the gain after asking lies between L and U and the unequal shift on the right lies between d and e, the gain without asking lies between L − e and U − d. To get the lower limit, subtract the largest plausible extra shift from the smallest plausible measured gain. Reverse the choices for the upper limit. Use bounds that hold together. Shared constraints can narrow this range. If every value in it warrants the same decision on this ground, it suffices. If it straddles a decision boundary, check what values are jointly possible before concluding that the choice is open. For other outcome comparisons derive the required relation on their own terms.
+
+**What if the advice uses the answer?** Without asking, that rule may be impossible to run. Compare asking and tailoring the advice with a feasible course without asking. This answers the question about changing the whole service. To isolate the value of using the reply, compare two courses with the same request, one using the answer and one proceeding without it, if both are permissible. Check when the recipient can anticipate the difference. If that changes the reply, the comparison includes that change too. A result about the whole service can stand when these separate contributions remain unknown.
 
 #### C.28.CM:4.7 - Return the model with the use it can support
 

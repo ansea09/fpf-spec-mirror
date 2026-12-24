@@ -6,12 +6,12 @@ section_id: "C.37.MM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__012_sota-echoing.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:11 — SoTA-Echoing"
-line_start: 89123
-line_end: 89130
+line_start: 89206
+line_end: 89213
 dependencies:
   - "B.5.MR"
   - "C.2.1"

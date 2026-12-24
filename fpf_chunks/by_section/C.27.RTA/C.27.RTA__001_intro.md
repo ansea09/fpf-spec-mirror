@@ -6,12 +6,12 @@ section_id: "C.27.RTA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__001_intro.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:intro — Intro"
-line_start: 72002
-line_end: 72007
+line_start: 72038
+line_end: 72043
 dependencies:
   - "A.1.STM"
   - "A.15.8"

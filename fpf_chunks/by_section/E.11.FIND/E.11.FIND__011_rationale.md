@@ -6,12 +6,12 @@ section_id: "E.11.FIND:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__011_rationale.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:10 — Rationale"
-line_start: 116377
-line_end: 116386
+line_start: 116892
+line_end: 116901
 dependencies:
   - "B.5.PI"
   - "E.11"

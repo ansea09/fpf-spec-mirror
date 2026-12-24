@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__013_relations.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:12 — Relations"
-line_start: 23083
-line_end: 23091
+line_start: 23097
+line_end: 23105
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

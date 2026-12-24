@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.CRC.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
-line_start: 61092
-line_end: 61295
+line_start: 61106
+line_end: 61309
 dependencies:
   - "A.1.CSD"
   - "A.10"

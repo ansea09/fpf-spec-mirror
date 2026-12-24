@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.18.2.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
-line_start: 125523
-line_end: 125806
+line_start: 126038
+line_end: 126321
 dependencies:
   - "A.10"
   - "A.15"

@@ -6,12 +6,12 @@ section_id: "C.16.IR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__013_relations.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:12 — Relations"
-line_start: 63090
-line_end: 63099
+line_start: 63126
+line_end: 63135
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"

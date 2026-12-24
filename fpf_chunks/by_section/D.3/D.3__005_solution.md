@@ -6,12 +6,12 @@ section_id: "D.3:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__005_solution.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:2 — Solution"
-line_start: 102895
-line_end: 102978
+line_start: 103162
+line_end: 103247
 dependencies:
   - "A.1"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.4"
   - "D.5"
+  - "D.6"
   - "E.10.ROLE"
   - "E.17"
   - "E.24.PUB"
@@ -50,6 +51,8 @@ Identify the sides needed to explain the conflict. At least two claims are invol
 4. the value premise under which the consequence matters, with a frame-edition reference when the reasoning uses one;
 5. the expected benefit, harm, or constraint and its consequence horizon; and
 6. the evidence use or uncertainty only when the side relies on it.
+
+**When the conflict crosses scales.** How does the achievement of a part impair something worth protecting in the whole, or the reverse? Give the connection, including what happens when others follow suit and how the changed conditions affect the parts in turn (D.6:4.2). The same fact can support a local claim of improvement and a wider objection. State the grounds for both, even when one side has no spokesperson. A shortfall in a required contribution establishes a practical difficulty. To call it an ethical conflict, show what justifies the competing claims. A clash under this arrangement may disappear under another.
 
 An analyst can describe a concern under an explicit value premise. Report a representative’s act with its mandate and its effect for the represented party. To attribute words, personal endorsement or an act reserved to the affected party, establish that party’s own contribution. Explain which claims can hold together and what makes them incompatible or leaves the answer open. When several arrangements meet the constraints, explain what each would preserve or sacrifice under the competing value premises, or why their priority remains unsettled. Three claims can be jointly incompatible although each pair can be met. For one agreed combination, a feasible arrangement can establish compatibility. If the parties retain choices about future work, identify who decides, what each can know in time and which combinations the arrangement must accommodate. A plan for one combination establishes that combination. A constraint covering every permitted arrangement can establish impossibility. Give the conclusion this supports for the original decision and the alternatives that still matter.
 

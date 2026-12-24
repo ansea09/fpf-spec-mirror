@@ -6,12 +6,12 @@ section_id: "A.22:End"
 section_title: "A.22:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__014_a-22-end.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:End — A.22:End"
-line_start: 43516
-line_end: 43517
+line_start: 43530
+line_end: 43531
 dependencies:
   - "A.1"
   - "A.1.1"

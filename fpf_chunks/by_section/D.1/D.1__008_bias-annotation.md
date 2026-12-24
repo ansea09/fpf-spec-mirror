@@ -6,12 +6,12 @@ section_id: "D.1:4.1"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__008_bias-annotation.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:4.1 — Bias-Annotation"
-line_start: 102634
-line_end: 102642
+line_start: 102899
+line_end: 102907
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -29,6 +29,7 @@ dependencies:
   - "D.3"
   - "D.4"
   - "D.5"
+  - "D.6"
   - "E.2"
 keywords:
 ---

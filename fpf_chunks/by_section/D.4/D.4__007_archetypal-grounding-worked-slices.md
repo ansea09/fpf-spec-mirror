@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 103247
-line_end: 103283
+line_start: 103538
+line_end: 103578
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.3"
   - "D.5"
+  - "D.6"
 keywords:
 ---
 
@@ -56,6 +57,10 @@ For this constructed decision, the participants' stated orderings are:
 The voluntary option ranks first under both orderings. The team can recommend it on this basis without adding the ordinal ranks or deciding how much privacy one unit of access is worth. If even an availability window would expose sensitive information, ask whether the requester can send a question privately and let the specialist propose a time. Include the time spent handling those requests and any new disclosure in the comparison. The technical feature, the permitted voluntary arrangement and each participant's choice are separate contributions to its use.
 
 If the team also promises help throughout a shift, two offers for the same hour may leave a gap. If the total hours offered earn credit for continuous cover, [which gaps would have to earn it too?](https://fpf.tools/E.13:4.5.1) Match agreed times to the shift, including substitutions after withdrawal. Ask whether handovers are acceptable. [Who can tell in time that the promise will hold?](https://fpf.tools/Library.Reference:1.1.10) Seek another assignment, arrange other support or ask the parties to revise the promise.
+
+**Can the scheduler fill a gap without learning why someone withdrew?** Suppose a scheduler must approve a withdrawal for a medical appointment and refuse it for any other reason. Yet the reason must stay private, even from the scheduler. Telling the scheduler just the verdict would still reveal whether the withdrawal was for a medical appointment. If the parties can allow withdrawal for any reason, the scheduler can instead call a reserve whenever cover falls short. Check the reserve’s consent and capacity, the extra burden and what the call might reveal.
+
+Suppose the reserve must receive the call by noon. Even without a complaint, the scheduler can detect gaps in the agreed rota if all withdrawals appear there in time to check and call. Late changes and failures to turn up need separate provision. Anyone entitled to contest a refusal still needs a hearing even if the shift is covered.
 
 If a second team asks only how to find a willing specialist, it can use the same recommendation when the feature is available, the applicable permission covers that use and the affected participants’ privacy and access judgements still support that option. To find someone this way, the team still needs a specialist willing to offer a suitable time. A decision to offer the feature across the organization can authorize making it available to both teams. Each disclosure still depends on the choice or other authority governing that disclosure.
 

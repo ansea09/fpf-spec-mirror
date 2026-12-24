@@ -6,12 +6,12 @@ section_id: "C.39.GA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__002_problem-frame.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:1 — Problem frame"
-line_start: 92059
-line_end: 92062
+line_start: 92142
+line_end: 92145
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

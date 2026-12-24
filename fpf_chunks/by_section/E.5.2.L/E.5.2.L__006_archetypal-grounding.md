@@ -6,12 +6,12 @@ section_id: "E.5.2.L:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2.L/E.5.2.L__006_archetypal-grounding.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
   - "E.5.2.L:5 — Archetypal Grounding"
-line_start: 108544
-line_end: 108549
+line_start: 109059
+line_end: 109064
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"

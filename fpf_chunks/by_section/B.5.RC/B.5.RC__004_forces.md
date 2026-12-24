@@ -6,12 +6,12 @@ section_id: "B.5.RC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__004_forces.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:3 — Forces"
-line_start: 50930
-line_end: 50939
+line_start: 50944
+line_end: 50953
 dependencies:
   - "A.6.3.RT"
   - "B.5"

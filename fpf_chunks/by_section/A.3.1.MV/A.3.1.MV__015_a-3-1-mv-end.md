@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:End"
 section_title: "A.3.1.MV:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__015_a-3-1-mv-end.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:End — A.3.1.MV:End"
-line_start: 12423
-line_end: 12424
+line_start: 12437
+line_end: 12438
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

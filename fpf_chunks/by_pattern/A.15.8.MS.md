@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.8.MS.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
-line_start: 34837
-line_end: 35206
+line_start: 34851
+line_end: 35220
 dependencies:
   - "A.15.8"
   - "A.19"

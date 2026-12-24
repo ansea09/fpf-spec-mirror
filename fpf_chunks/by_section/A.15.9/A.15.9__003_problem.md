@@ -6,12 +6,12 @@ section_id: "A.15.9:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__003_problem.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:2 — Problem"
-line_start: 35229
-line_end: 35236
+line_start: 35243
+line_end: 35250
 dependencies:
   - "A.10"
   - "A.13"

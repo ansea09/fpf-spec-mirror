@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__013_sota-echoing.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:11 — SoTA-Echoing"
-line_start: 11731
-line_end: 11740
+line_start: 11745
+line_end: 11754
 dependencies:
   - "A.10"
   - "A.15.1"

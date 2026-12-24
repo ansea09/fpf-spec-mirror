@@ -6,12 +6,12 @@ section_id: "C.39.SMS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__006_archetypal-grounding.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:5 — Archetypal Grounding"
-line_start: 91078
-line_end: 91145
+line_start: 91161
+line_end: 91228
 dependencies:
   - "B.5.MR"
   - "C.36"

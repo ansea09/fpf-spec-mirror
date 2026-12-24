@@ -6,12 +6,12 @@ section_id: "D.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__001_intro.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:intro — Intro"
-line_start: 102470
-line_end: 102485
+line_start: 102734
+line_end: 102749
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -29,6 +29,7 @@ dependencies:
   - "D.3"
   - "D.4"
   - "D.5"
+  - "D.6"
   - "E.2"
 keywords:
 ---
@@ -43,7 +44,7 @@ keywords:
 Use `A.1.CSD` when the judgement depends on who could bear a consequence and the affected systems are still unclear. A conditional value premise can be examined for a class of participants. To apply it to a proposed action, establish whom the action reaches and which conditions of the premise hold. Retain a missing participant or consequence as an open question when it could change the judgement.
 
 
-**Not this pattern when.** If the question is already a conflict between specified ethical claims, use `D.3`. If the question is how to mediate that conflict or use it in a decision, use `D.4`. If the question is bias, fairness, an audit of effects on the affected parties, causal-fairness audit consumption, or ethical assurance, use `D.5`.
+**Not this pattern when.** If the question is already a conflict between specified ethical claims, use `D.3`. If the question is how to mediate that conflict or use it in a decision, use `D.4`. If the question is bias, fairness, an audit of effects on the affected parties, causal-fairness audit consumption, or ethical assurance, use `D.5`. Use `D.6` when the way parts and wholes sustain or harm one another puts the aim, the means or your own participation in question.
 
 **What goes wrong if missed.** FPF looks ethically neutral because it names evidence, method, architecture, or work but leaves the value frame and affected EntityOfConcern implicit.
 

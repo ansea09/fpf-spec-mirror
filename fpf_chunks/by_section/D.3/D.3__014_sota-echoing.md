@@ -6,12 +6,12 @@ section_id: "D.3:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__014_sota-echoing.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:10 — SoTA-Echoing"
-line_start: 103070
-line_end: 103105
+line_start: 103339
+line_end: 103374
 dependencies:
   - "A.1"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.4"
   - "D.5"
+  - "D.6"
   - "E.10.ROLE"
   - "E.17"
   - "E.24.PUB"
@@ -58,13 +59,13 @@ The comparison below selects contributions from the named sources and editions f
 
 **Decision, receiving locus, and reopen.** **Adapt** traceability from each value-frame claim to the affected design move and receiving decision in D.3:2.2-2.3; **reject** compulsory transfer of the full process. Reopen on a new edition or evidence that a lighter method gives better traceability.
 
-**Must every value conflict become a single-scale trade-off or optimization?**
+**Must every value conflict be settled by a trade-off or optimization on a single measure?**
 
 **Source and status.** Atay Kozlovski, “Parity and the Resolution of Value Conflicts in Design,” *Science and Engineering Ethics* 28, 22 (2022), DOI `10.1007/s11948-022-00375-4`.
 
 **Selected contribution and limit.** The paper compares three VSD conflict approaches and argues that incommensurable values may stand in parity rather than in a better, worse, or equal ordering. It is a proposed repair, not a universal conflict-resolution procedure.
 
-**Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing one scale in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
+**Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing all values onto one scale of evaluation in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
 
 **How can cross-scope benefits, harms, and uncertainty be mapped in a living technical programme?**
 

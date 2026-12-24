@@ -6,12 +6,12 @@ section_id: "D.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__001_intro.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:intro — Intro"
-line_start: 103119
-line_end: 103132
+line_start: 103388
+line_end: 103401
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -29,6 +29,7 @@ dependencies:
   - "D.2"
   - "D.3"
   - "D.5"
+  - "D.6"
 keywords:
 ---
 
@@ -38,9 +39,9 @@ keywords:
 > **Status:** Stable
 
 
-**Use this when.** You need to develop and assess ways of responding to a described ethical conflict.
+**Use this when.** You face an ethical conflict. Fulfilling a duty or securing a benefit puts another interest at risk. You need to develop ways to respond, compare those already proposed or decide what to recommend if the conflict remains.
 
-**Not this pattern when.** If the conflict has not been described, use `D.3`. If the issue is only value plurality, use `D.1`. If the issue is only entry recognition, use `D.2`. If the work is bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance, use `D.5`.
+**Not this pattern when.** To examine whether to pursue an aim or take part, including before any objection arises, use `D.6`. If a conflict has been identified but not yet described, use `D.3`. If the issue is only value plurality, use `D.1`. If you only need to identify who might benefit or bear harm, use `D.2`. Use `D.5` to check what a claim about bias, fairness, impact or ethical assurance establishes.
 
 **What goes wrong if missed.** Naming the conflict or filling in a decision record replaces the work of developing options and judging what each would require or change.
 

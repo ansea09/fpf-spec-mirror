@@ -6,12 +6,12 @@ section_id: "C.11.DUA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__008_conformance-checklist.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:7 — Conformance Checklist"
-line_start: 61684
-line_end: 61698
+line_start: 61718
+line_end: 61733
 dependencies:
   - "A.10"
   - "C.11"
@@ -19,6 +19,7 @@ dependencies:
   - "C.18"
   - "C.19.2"
   - "C.28"
+  - "C.28.CM"
   - "D.4"
   - "E.11.PUA"
   - "E.19"
@@ -40,4 +41,5 @@ The following conditions concern the advice being composed or examined. They req
 | CC-C11DUA.6 | Any reason or limitation needed by the decision or a later recipient remains in the same result. Changed use can make previously unnecessary inquiry worthwhile. |
 | CC-C11DUA.7 | Can the recipient carry out the proposed work from what they can know and do then? Supply the missing operation or identify the impasse. Do not count future authorizations or observations as already obtained. |
 | CC-C11DUA.8 | Domain inference, choice, ethical and assurance claims retain their direct methods. Explanatory and future-option gains are judged at their receiving horizon. |
+| CC-C11DUA.9 | If giving advice can affect the inquiry or the inquiry can affect the advice, compare the orders that could change what participants can do or learn. Include the effect of asking. |
 

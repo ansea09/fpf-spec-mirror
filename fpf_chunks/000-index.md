@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `23799eb0e8ff25ae71cddc2e0b5101f2f05235d8`
+Commit SHA: `891e266e252832781c8ffc078cddff0eb0a77958`
 
 Chunking method: `pattern-aware`
 
-Patterns: `415`
+Patterns: `417`
 
 ## Patterns
 
@@ -307,6 +307,7 @@ Patterns: `415`
 - [C.43 — Connect Observation, Choice and Action in Control](by_pattern/C.43.md)
 - [C.44 — Engineer Attention Control for Work with Multiple Demands](by_pattern/C.44.md)
 - [C.45 — Design How Signs Guide Thought and Action](by_pattern/C.45.md)
+- [C.46 — Choose and Revise Help by What It Makes Possible](by_pattern/C.46.md)
 - [C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action](by_pattern/C.36.P.md)
 - [C.36.RP — Sustain and Renew Shared Ways of Working](by_pattern/C.36.RP.md)
 - [C.36.MC — Qualify and Develop a Method Culture](by_pattern/C.36.MC.md)
@@ -315,6 +316,7 @@ Patterns: `415`
 - [D.3 — Describe the Claims and Grounds of an Ethical Conflict](by_pattern/D.3.md)
 - [D.4 — Ethical Mediation and Decision Use](by_pattern/D.4.md)
 - [D.5 — Bias Audit and Ethical Assurance](by_pattern/D.5.md)
+- [D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work](by_pattern/D.6.md)
 - [E.1 — Vision & Mission](by_pattern/E.1.md)
 - [E.2 — FPF's Eleven Pillars and Bitter-Lesson Preference (BLP)](by_pattern/E.2.md)
 - [E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)](by_pattern/E.2.DA.md)

@@ -6,12 +6,12 @@ section_id: "C.11.DUA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__002_problem-frame.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:1 — Problem frame"
-line_start: 61497
-line_end: 61508
+line_start: 61511
+line_end: 61524
 dependencies:
   - "A.10"
   - "C.11"
@@ -19,6 +19,7 @@ dependencies:
   - "C.18"
   - "C.19.2"
   - "C.28"
+  - "C.28.CM"
   - "D.4"
   - "E.11.PUA"
   - "E.19"
@@ -29,6 +30,8 @@ keywords:
 ### C.11.DUA:1 - Problem frame
 
 **Use this when** a report, expert answer, review comment, rule or checklist asks somebody to act, wait, investigate or supply evidence, but it is unclear how that demand helps their present question or whether they can carry it out.
+
+If the advice could change the very evidence you need, start [before the first question or suggestion](https://fpf.tools/C.11.DUA:4.2.2).
 
 **What would a better answer let the recipient do?** The same uncertainty can justify different amounts of work. For example, an engineer recalls a discharge limit below the incoming background level. To explain what such a limit might govern, distinguish the total level from the contribution of the operation. To publish who set this limit, look for the record of that decision. The purpose of the inquiry determines which evidence is worth seeking.
 

@@ -6,12 +6,12 @@ section_id: "C.29.BB:End"
 section_title: "C.29.BB:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__014_c-29-bb-end.md"
-commit_sha: "23799eb0e8ff25ae71cddc2e0b5101f2f05235d8"
+commit_sha: "891e266e252832781c8ffc078cddff0eb0a77958"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:End — C.29.BB:End"
-line_start: 76257
-line_end: 76258
+line_start: 76328
+line_end: 76329
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
